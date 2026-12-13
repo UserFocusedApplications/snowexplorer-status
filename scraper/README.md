@@ -104,6 +104,9 @@ several pages.
 A source that closes every lift outside operating hours may set `"zero_open_ok": true`; otherwise
 the evening report looks like the collapse the plausibility check rejects.
 
+A resort that publishes pistes without lifts — Loveland's trail report has no lift table at all —
+sets `"allow_no_lifts": true` and ships a piste-only report.
+
 Two smaller switches:
 
 - `"method": "POST"` with `"body": { … }` sends a JSON body — Serre-Chevalier's widget answers only a

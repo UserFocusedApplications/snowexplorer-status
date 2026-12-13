@@ -592,7 +592,9 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
 def plausible(document: dict, previous: dict | None, source: dict | None = None) -> tuple[bool, str]:
     """Reject extractions that look like a layout change rather than a report."""
     lifts = document["lifts"]
-    if not lifts:
+    if not lifts and not (source or {}).get("allow_no_lifts"):
+        # A resort can publish pistes without lifts (Loveland's trail report lists trails only).
+        # Such a source says so and ships a piste-only report instead of failing every run.
         return False, "no lifts extracted"
     unknown = document["counts"]["unknown"]
     if lifts and unknown == len(lifts):

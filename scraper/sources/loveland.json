@@ -7,24 +7,18 @@
   "osmIDs": [],
   "url": "https://skiloveland.com/trail-lift-report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en" },
+  "allow_no_lifts": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
   "extract": {
-    "lifts": {
-      "rows": "h2.tablepress-table-name",
-      "name": [],
-      "status": [],
-      "open": ["open"],
-      "closed": ["closed"]
-    },
     "pistes": {
-      "rows": "tr",
-      "name": [".column-1", "text"],
-      "status": ["img[src*='icon_']", "@src"],
+      "rows": "table.tablepress tbody tr",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td:nth-of-type(2) img", "@src"],
       "open": ["icon_open"],
       "closed": ["icon_closed"],
       "skip": "^\\s*$"
     }
   },
   "license": "Loveland trail and lift report",
-  "notes": "Geo-blocked outside the US: from a German connection every path answers 403, including robots.txt. The GitHub runner sits in the US and reaches it; the rules were derived from a US proxy and are unverified from this machine. The lift heading reads 'Lift 2 - OPEN', so the status is part of the name — the name keeps that suffix rather than guessing where it ends. Pistes carry their state only as the src of icon_open.png / icon_closed.png."
+  "notes": "Geo-blocked outside the US: from a German connection every path answers 403, including robots.txt, so this rule is only testable in the GitHub runner. The page carries its pistes in thirteen TablePress tables with the columns DIFFICULTY, STATUS, NAME, GROOMING, LOCATION; the STATUS cell holds no text at all, only an icon image, so the state is read from the image filename. There is no per-lift table on this page, hence allow_no_lifts and a piste-only report. The difficulty column is empty in the delivered HTML too, filled by script, and is not read. osmIDs stay empty until an OSM object for Loveland is picked deliberately."
 }
