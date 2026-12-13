@@ -32,7 +32,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install parser
-        run: pip install --quiet beautifulsoup4 lxml playwright
+        # paho-mqtt and websocket-client carry the DigiSnow sources: those operators publish
+        # their whole board only over MQTT-over-WebSocket. Without them the run dies with
+        # ModuleNotFoundError in the middle of the source list, long before the commit step.
+        run: pip install --quiet beautifulsoup4 lxml playwright paho-mqtt websocket-client
 
       - name: Install the browser the firewalled sources need
         run: playwright install --with-deps chromium
