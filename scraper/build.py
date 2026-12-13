@@ -91,9 +91,20 @@ def fetch(
         data=data,
         method=method,
     )
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        charset = response.headers.get_content_charset() or "utf-8"
-        return response.read().decode(charset, errors="replace")
+    # The GitHub runner times out on two or three Italian sites almost every run while the same
+    # pages answer in two seconds from here — a transient stall, not a block. One retry turns a
+    # missed report into a loaded one; a permanent 403 still fails after it.
+    last = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                charset = response.headers.get_content_charset() or "utf-8"
+                return response.read().decode(charset, errors="replace")
+        except (TimeoutError, urllib.error.URLError) as error:
+            last = error
+            if attempt == 0:
+                time.sleep(3)
+    raise last
 
 
 def folded(text: str) -> str:
