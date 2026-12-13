@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-13",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-13T22:42:34+00:00",
-  "validUntil": "2026-12-20T22:42:34+00:00",
+  "fetchedAt": "2026-12-13T23:24:17+00:00",
+  "validUntil": "2026-12-20T23:24:17+00:00",
   "source": {
     "name": "Snowbird",
     "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
@@ -20,16 +20,16 @@
     "license": "Resort's own lift and trail report"
   },
   "counts": {
-    "open": 6,
+    "open": 2,
     "closed": 7,
-    "unknown": 1,
+    "unknown": 5,
     "total": 14
   },
   "lifts": [
     {
       "id": "snowbird-0",
       "name": "Aerial Tram",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "snowbird-4",
       "name": "Little Cloud",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "snowbird-7",
       "name": "Chickadee Conveyor",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "snowbird-9",
       "name": "Gadzoom",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
