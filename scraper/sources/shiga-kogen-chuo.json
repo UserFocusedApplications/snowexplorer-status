@@ -1,0 +1,24 @@
+{
+  "id": "shiga-kogen-chuo",
+  "name": "志賀高原 中央エリア",
+  "scope": "Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["overview/jp/shiga-kogen-central"],
+  "url": "https://www.shigakogen-ski.or.jp/lift/index.php",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".live-box:has(a[href=\"/lift/sunvalley/\"]) .live-list, .live-box:has(a[href=\"/lift/maruike/\"]) .live-list, .live-box:has(a[href=\"/lift/hasuike/\"]) .live-list, .live-box:has(a[href=\"/lift/giant/\"]) .live-list, .live-box:has(a[href=\"/lift/hoppobunadaira/\"]) .live-list, .live-box:has(a[href=\"/lift/nishitateyma/\"]) .live-list, .live-box:has(a[href=\"/lift/higashitateyama/\"]) .live-list, .live-box:has(a[href=\"/lift/terakoya/\"]) .live-list, .live-box:has(a[href=\"/lift/takamagahara/\"]) .live-list, .live-box:has(a[href=\"/lift/tannenomoriokojo/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinosefamily/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinosediamond/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinoseyamanokami/\"]) .live-list",
+      "name": [".live-list-a", "text"],
+      "status": [".live-list-b > p:nth-of-type(1)", "text"],
+      "kind": [".live-list-b > p:nth-of-type(2)", "text"],
+      "open": ["運行中"],
+      "closed": ["運休中", "閉鎖中", "滑走不可"],
+      "unknown": ["準備中"]
+    }
+  },
+  "license": "Shiga Kogen lift status page (一般社団法人志賀高原索道協会)",
+  "notes": "What this file covers: the central area as the operator groups it — サンバレー・丸池・蓮池・ジャイアント (top-page area 03) plus 一の瀬・高天ヶ原・東館山・西館山・発哺ブナ平・タンネの森・寺小屋 (area 02), 13 ski areas. The operator's own site for this area, https://shigakogen.co.jp/lift, has no status of its own: it literally iframes this exact page, so /lift/index.php (志賀高原索道協会, the ropeway association of the lift operators) is the operator's report. The page lists all 18 areas at once, so the rows selector keeps only the .live-box blocks whose '詳細はこちら' link points at one of the 13 central area pages; the outlying boxes (/lift/yakebitaiyama/, /lift/okushigakogen/, /lift/kumanoyu/ and the two /lift/yokoteyama-shibutoge/ boxes) are left to the whole-resort source shiga-kogen.json. There is no heading text to anchor on — the area name in a box exists only as that href — hence :has() on the link instead of context. Each box: div.live-box > div.live-r > div.live-list per lift, so the selector resolves to 24 lifts on the operator page (18 in area 02 + 6 in area 03, including 法坂第1クワッド which lives in the サンバレー box). The status cell is .live-list-b > p:nth-of-type(1), which reads '× 運休中 Closed' / '△ 準備中 Standby'; 準備中 is listed as unknown so a standby lift is not read as open, and 滑走不可 is kept from the whole-resort file. No piste status is included: course status is not server-rendered on this page, and the per-area pages' 'Sliding Situation' block is empty markup filled by <area>/lift.js from https://system.shigakogen.gr.jp/api/lift (course objects with numeric status 1 全面滑走可 / 2 一部滑走可 / 3 天候回復待 / 4 滑走不可 / 5 準備中 / 6 閉鎖中), so a named piste report would have to be a JSON part, not HTML. Counts: this entry's OSM overview has 32 mapped lifts while the operator reports 24 here; the association's JSON API for the same 13 areas carries one extra lift, 前山リフト (id 76), which the status page does not list at all, so 25 is the maximum a source can see. On the operator's 2026/12/14 report all 24 read 運休中 except 高天ヶ原第2トリプル (準備中) — early season, the whole resort has a single open lift (横手山第4ペア, outlying area). The tourism association's https://www.shigakogen.gr.jp/lift_information/ renders the same lifts and the named courses server-side (the only HTML carrying course status), but that is the tourism board's page, not the operator's."
+}

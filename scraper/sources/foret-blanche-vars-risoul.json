@@ -1,0 +1,41 @@
+{
+  "id": "foret-blanche-vars-risoul",
+  "name": "Forêt Blanche (Vars/Risoul)",
+  "scope": "Vars & Risoul, Hautes-Alpes, France — domaine skiable La Forêt Blanche (1 650–2 750 m)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/17247901"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=foretblanche&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine, La Forêt Blanche — Vars/Risoul (Lumiplan, foretblanche)",
+  "notes": "The joint Vars/Risoul snow and opening bulletin, the Lumiplan board the two lift companies publish for La Forêt Blanche (logo image/logo/foretblanche/logo.jpg, title 'Bulletin neige Forêt Blanche'). One server-rendered HTML document covers both sides: 'Vars - …' areas (LIAISON, LOISIRS, PISTES, REMONTEES, LUGE, PARC DE L EYSSINA, BOARDERCROSS, PARK, PISTES DE RANDONNEE, PIETONS, RAQUETTES, RAQUETTES ET PIETONS) and 'Risoul - …' areas (CESIER - HOMME DE PIERRE, ESPACES LUDIQUES, ITINERAIRES PIETONS, LIAISON, PLATE, SKI DE RANDONNEE). No JavaScript, no cookies, no XHR — curl returns the full report, so no browser is needed. Layout: each area is a h2.bloc_title_text plus one or more div.card-content.remontee_pistes, each starting with a div.POI_title heading ('Remontées Mécaniques', 'Pistes et activités', 'Liaisons') and followed by a div.liaisons of div.POI_info rows, the name in span.nom. The Vars side separates lifts (REMONTEES, 18 rows) from pistes (PISTES, 66 rows), but BOTH Risoul blocks titled 'Remontées Mécaniques' mix lifts and pistes in one list (CESIER - HOMME DE PIERRE 32 rows = 9 lifts + 22 pistes + 1 airbag; PLATE 27 rows = 7 lifts + 20 pistes), so lifts cannot be selected by block heading on this page. The row selectors therefore key on the icon type instead: the lift rule keeps rows whose poi_type_picto icon is a lift type (CHAIRLIFT/DETACHABLE_CHAIRLIFT/SURFACE_LIFT/COMBINED_CHAIR_GONDOLA_LIFT end in LIFT, GONDOLA, MAGIC_CARPET, CABLE_CAR, ROPE_TOW are the remaining lift types of the board's own legend), the piste rule keeps img.img_type[src*='DOWNHILL_SKIING'] like the other Lumiplan sources. That yields exactly the operator's own catalogue: 34 lifts (18 Vars + 16 Risoul) and 108 downhill pistes (66 Vars + 42 Risoul), the numbers the page's own 'État du domaine' counters name as /34 and /106 — the row count is two higher than the piste counter, which is the known operator-counter quirk (the build follows rows). The queue's 37 lifts / 169 pistes are OSM counts of relation/17247901, which include facilities outside the operator's lift table. The state sits only in the filename of the second img.img_status (alt='statut ouverture'), never in text: …_trail_opened.svg (Ouvert), …_trail_closed.svg (Fermé), …_trail_out_period.svg (Hors période), …_trail_scheduled.svg (Prévision), …_trail_delayed.svg (Retardé), …_trail_on_hold.svg (Arrêt). read of the @src is required; the row text is the name plus opening hours, so reading the text would mistake hours for a status. Vocabulary follows the repo's stance from review/FINDINGS.md: opened = open; closed, out_period and on_hold = closed (the operator says the lift/trail is not running); scheduled (Prévision) and delayed = unknown — a planned opening is not an open lift, even though the operator's evening bulletin renders the very same rows as 'Ouvert' and its counters count them (the isSoir=true variant of this URL shows 28/34 'open' for today's plan; this file reads the day bulletin, isSoir=false, like praz-de-lys-sommand and les-sybelles). zero_open_ok is set because the board is reset to 'Prévision' every evening, so a night run legitimately reports 0 open where the afternoon run had 20. The lift type and the piste colour come from the same img.img_type icon (kind field: DETACHABLE_CHAIRLIFT, SURFACE_LIFT, GREEN/BLUE/RED/BLACK). Piste names are the operator's as-is (ADROIT, ACCES RISOUL, ACCES VARS, …); lift names are the operator's catalogue labels with the local number prefix (TMX CHABRIERES, R5 Plate, TK CREVOUX 1).",
+  "engine_needs": [
+    "A reformat option for `updated`: this board stamps the document as prose ('Mis à jour le 13/12/2026 à 23:25', day-first, local time) and `normalise_timestamp` accepts only ISO 8601, so the source publishes `operatorUpdatedAt: null` although the page carries an operator timestamp. An `updated` object with a strptime format (selector, pattern, format '%d/%m/%Y %H:%M', timezone) would let every Lumiplan-HTML source keep the operator stamp instead of dropping it."
+  ]
+}

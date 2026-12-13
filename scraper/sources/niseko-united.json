@@ -1,0 +1,48 @@
+{
+  "id": "niseko-united",
+  "name": "Niseko United",
+  "scope": "Hokkaido, Japan — Grand Hirafu, Hanazono, Niseko Village, Annupuri",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [],
+  "url": "https://www.niseko.ne.jp/ja/niseko-lift-status/",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Accept-Encoding": "identity"
+  },
+  "lifts_urls": [
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=393&lang=ja&facilityType=lift",
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=394&lang=ja&facilityType=lift",
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=390&lang=ja&facilityType=lift",
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=379&lang=ja&facilityType=lift"
+  ],
+  "pistes_urls": [
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=394&lang=ja&facilityType=slope",
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=390&lang=ja&facilityType=slope",
+    "https://web-api.yukiyama.biz/web-api/latest-facility/backward?skiareaId=379&lang=ja&facilityType=slope"
+  ],
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "results",
+      "name": "name",
+      "status": "status",
+      "open": ["OPERATING", "OPERATION_SLOWED"],
+      "closed": ["TODAY_CLOSED", "SUSPENDED"],
+      "unknown": ["OPERATION_TEMPORARILY_SUSPENDED", "STANDBY"]
+    },
+    "pistes": {
+      "root": "results",
+      "name": "name",
+      "status": "status",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"]
+    }
+  },
+  "license": "Niseko United — the operator's own lift and slope status (niseko.ne.jp, web-api.yukiyama.biz)",
+  "engine_needs": [
+    "fetch() in build.py should decompress Content-Encoding: gzip (or send Accept-Encoding: identity itself). web-api.yukiyama.biz serves three of the four canonical lift URLs (facilityType first) from a CloudFront entry that is already gzip-encoded, even to a client that sends no Accept-Encoding, and urllib does not decompress — json.loads then fails on the binary body. Cache-Control: no-cache does not bypass that key. This source works around it by writing the query string in a different order (skiareaId first), which is a separate cache key that the origin answers as identity; if the workaround ever breaks, this is the fix to build once."
+  ],
+  "notes": "Niseko United (ニセコユナイテッド) is the joint report for the four Niseko areas: Annupuri, Niseko Village, Grand Hirafu and Hanazono. The human page https://www.niseko.ne.jp/ja/niseko-lift-status/ lists all four, but it is only a shell: rows are pre-rendered with placeholder opening times ('00:00 ～ 00:00') and a default CLS_PICT.png icon, and the real status is injected by yukiyama2niseko_2022.js from the yukiyama web API. Reading the static HTML therefore reports every lift closed all day — that is why this source reads the API instead. Endpoints are the ones the page itself builds: https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId=<id>, with skiareaId 393 Annupuri, 394 Niseko Village, 390 Grand Hirafu, 379 Hanazono (the ids appear in the page's own `areaCd` map). Each answers {\"results\": [{name, status, start_time, end_time, updateDate, ...}]}, one row per lift / slope, and the page and the feed agree row for row (27 lifts: 6 + 8 + 9 + 4; four names are spelled slightly differently, e.g. the feed's エースゴンドラ(10人乗り) is the page's エースゴンドラ). Lift vocabulary, per the page legend and the JS: OPERATING 運行中 and OPERATION_SLOWED 減速運転 run, SUSPENDED 運休 and TODAY_CLOSED 本日営業終了 are shut, STANDBY 運行待ち and OPERATION_TEMPORARILY_SUSPENDED 待機調査中 are a hold — declared unknown, not closed, as the other sources do with 'on hold'. OPERATION_TEMPORARILY_SUSPENDED must stay in the unknown list: it contains the word 'suspended'. zero_open_ok is set because the operator marks every lift closed or on hold from about 19:30 to 08:30, so the overnight report is legitimately 0 open. Pistes come from facilityType=slope (OPEN/CLOSED), which the union page does not render but the same feed publishes. Annupuri's slope rows are deliberately NOT read: all twelve still carry OPEN with updateDate 2026-02-13 and were never reset after the 2025-26 season (only 深雪林間コース, closed 2026-04-05, differs), whereas Hirafu (2026-10-28), Hanazono (2026-11-26) and Niseko Village (2026-12-02) were refreshed — reporting Annupuri's would show twelve open pistes that are last season's. Add ...skiareaId=393 to pistes_urls once Annupuri resets its own feed. Annupuri's lifts are fresh (updateDate 2026-12-11) and are read normally. The query-string order (skiareaId first) is deliberate — see engine_needs; do not 'tidy' it back to the canonical order or the four lift URLs come back gzip-encoded and the build fails. The page's English tab (/en/) returns the same data through the same ids if the Japanese names are ever unwanted."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "espace-lumiere",
+  "name": "Espace Lumière",
+  "scope": "Pra Loup / Val d'Allos — Alpes-de-Haute-Provence, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/19325191"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-d-allos&lang=fr&isSoir=false",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold",
+        "lp_runway_trail_delayed"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold",
+        "lp_runway_trail_delayed"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Val d'Allos (Lumiplan)",
+  "engine_needs": [
+    "browser/shadow DOM: the joint board of the lift company (Pra Loup's own status page, https://www.praloup.ski/fr/ouverture-pistes) fills a <widget-digisnow-ski-area station=\"praloup\"> custom element whose rows live in a shadow root, and browser.render() returns page.content(), which serialises only the light DOM — so the widget's 36 lifts and 101 pistes (Pra Loup LAC 7/26, PEGUIEOU 12/34, La Foux d'Allos 17/41) cannot be read. A render mode that returns shadow-root text (an `evaluate` over element.shadowRoot, or Playwright's aria_snapshot) would make the whole domain readable from one page.",
+    "mqtt: the DigiSnow widget has no data endpoint. Its REST surface (probed through the page's own network traffic) is only /v1/widget/widgetversion, /v1/widget/config/{service}/{id}/{origin} (styling only) and /v1/widget-map/1 (map pins and asset ids). The statuses, names and the board's own 'Mise à jour du 13/12/2026 18:30' stamp arrive over wss://mqtt.digibox.app (topics DigiSnow/praloup/…), which the engine cannot subscribe to.",
+    "updated: the operator stamp is prose ('Mis à jour le 13/12/2026 à 23:24', day-first, local time) and normalise_timestamp accepts only ISO 8601, so operatorUpdatedAt stays null although the page carries a stamp. An `updated` object with a strptime format (selector, pattern, format '%d/%m/%Y %H:%M', timezone) would keep it — the same need already filed by foret-blanche-vars-risoul."
+  ],
+  "notes": "The joint Espace Lumière board of the lift company is praloup.ski (DigiSnow widget: 36 lifts and 101 pistes across Pra Loup LAC, Pra Loup PEGUIEOU and La Foux d'Allos, all rendered into a shadow root from MQTT) and is not readable by the engine — see engine_needs. This source uses the other half of the domain as the operator publishes it server-side: the official Lumiplan bulletin of Val d'Allos, the document valdallos.com/piste-val-d-allos-la-foux.html iframes verbatim (the site says the bulletin is filled in daily 'par les domaines skiables'), which covers the La Foux d'Allos side of Espace Lumière in per-lift and per-piste detail. Layout is the La Norma / La Clusaz bulletin: each site is a div.meteo_card with a div.POI_title heading ('Remontées Mécaniques', 'Liaisons', 'Pistes et activités'), and the rows are the div.POI_info children of the div.liaisons that follows the heading, so the adjacency in `rows` is what separates lifts from the 'Liaisons' link row (img.img_type LINK, 'ESPACE LUMIERE LA FOUX - PRA LOUP') and from the piste block. Piste rows are further filtered to img.img_type DOWNHILL_SKIING_* so the COASTER row (VERDON EXPRESS, luge sur rails) and the SNOWSHOE row in the 'ESPACES LUDIQUES LA FOUX D'ALLOS' card stay out. Names come from span.nom; the state is an icon only — img[alt='statut ouverture'] @src gives lp_runway_trail_opened / _closed / _scheduled / _out_period / _on_hold / _delayed, while the sibling img[alt='statut damage'] is ignored. 'Prévision' (_scheduled) is a planned opening and maps to unknown, never to open; the board flips to forecast after closing time — the Val d'Allos visitor site prints 'From 4pm to 9am ski runs are closed, only forecast informations with an orange button are given at this moment' — so at 23:24 on 13/12/2026 every row reads Prévision for the next day and the report is 0 open / 11 unknown, which is the operator's real state, hence zero_open_ok. Coverage is partial and that is the operator's own publication, not a lost selector: the bulletin currently lists 11 lifts and 16 pistes for La Foux d'Allos, while the DigiSnow board shows 17 lifts and 41 pistes for the same village and 36 lifts/101 pistes for the whole Espace Lumière (Pra Loup has 19 lifts: TC Costebelle, TS Agneliers, TS Quartiers, TK Gimette, TK Lac 1, TK Lac 2, Tapis du Sorbiers, TC Molanes, Télémix Clappe, TSD6 Bergeries, TSD6 Peguieou, TK Baby Costebelle, TK Belière, TK Courtil 1, TK Courtil 2, TK Sestriere, Tapis des Clapiers, Tapis du Serre, Télécorde du Serre — a side of the domain that the Lumiplan config does not carry at all). The Lumiplan bulletin does exist for Pra Loup too (bulletinv3.lumiplan.pro/bulletin.php?station=praloup, 'Bulletin Neige Pra Loup') but its 'État du domaine' totals and 'Pistes et remontées' block render empty, and its news text still describes the 2025/26 season, so it carries no lift rows. Le Seignus (station=seignus, 4 lifts/19 pistes) is the valley's third area and is not part of Espace Lumière, so it is not included. The queue's 39 lifts and 467 pistes are the OSM relation's individual ways, not the operator's inventory. The operator timestamp is present ('Mis à jour le 13/12/2026 à 23:24') but does not survive normalise_timestamp — see engine_needs."
+}

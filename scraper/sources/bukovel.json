@@ -1,0 +1,31 @@
+{
+  "id": "bukovel",
+  "name": "Bukovel",
+  "scope": "Carpathians, Ukraine",
+  "country": "ua",
+  "timezone": "Europe/Kyiv",
+  "osmIDs": ["way/418063764"],
+  "url": "https://bukovel.com/api/v2/status-lifts-trails",
+  "kind": "json",
+  "headers": { "Accept": "application/json", "Accept-Language": "en,uk;q=0.8" },
+  "extract": {
+    "lifts": {
+      "root": "data.lifts",
+      "name": "title",
+      "status": "status",
+      "kind": "type.type",
+      "open": ["OPEN"],
+      "closed": ["CLOSE"]
+    },
+    "pistes": {
+      "root": "data.lifts[*].trails",
+      "name": "title",
+      "status": "status",
+      "kind": "type.type",
+      "open": ["OPEN"],
+      "closed": ["CLOSE"]
+    }
+  },
+  "license": "Bukovel (ТзОВ «Буковель») – live lift & trail status",
+  "notes": "The operator's status page is https://bukovel.com/en/status (Ukrainian twin https://bukovel.com/status). Its server-rendered HTML carries no rows: __NEXT_DATA__.props.initialState.status.statuses is null and the table is filled client-side from https://bukovel.com/api/v2/status-lifts-trails (API base https://bukovel.com/api/v2/ found in the _app chunk), so the API is read directly as kind 'json'. The payload is {data:{counter, lifts}}; lifts[] (19) each carry title='1','2R','M'... , status='OPEN'|'CLOSE', type.type='4SEAT'/'6SEAT'/'3SEAT'/'2SEAT'/'BUGIL' and type.name in Ukrainian. Pistes are not a top-level array: each lift holds its own trails[] and the same trail can be reached via several lifts, so the piste root is 'data.lifts[*].trails', which flattens them; on 2026-12-13 that yielded exactly 71 rows with no duplicate titles, matching data.counter.trails.allCount=71, so no dedupe is needed. The 71 include 3 PLAYGROUND_SLOPE (1D, 2D, 7E) and 2 TRAINING rows, which the operator counts among its trails (its legend has separate 'навчальні траси' and 'могул' categories), so they are kept rather than filtered; difficultyLevel is 'BLUE' on every row and useless, hence kind reads type.type (EASY/MEDIUM/HARD) as on Jasná. The operator's counter of lifts is internally inconsistent on 2026-12-13 (allCount 19 = openCount 14 + closeCount 6 = 20); the per-row statuses (14 OPEN, 5 CLOSE) are authoritative and match the news post's working lifts. No operator timestamp is exposed by the payload, so 'updated' is omitted. lift startDate (e.g. 2026-12-09) marks planned launch dates for rows still closed but is not read as status. The queue's 43 lifts is the OSM lift count (way/418063764 is the ski-area way from the queue, not the operator's own 19-lift list)."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "laax",
+  "name": "LAAX",
+  "scope": "Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/3578610"],
+  "url": "https://www.laax.com/de/map",
+  "kind": "join",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "join": {
+    "left": {
+      "url": "https://www.laax.com/api/public/maps/b09f74b0-e9e6-4683-91fe-1d97efcb104b",
+      "root": "snapshot.objects",
+      "id": "publicId",
+      "name": "name.de",
+      "kind": "type"
+    },
+    "right": {
+      "url": "https://www.laax.com/api/public/maps/b09f74b0-e9e6-4683-91fe-1d97efcb104b/operations?includeMachineTranslations=1",
+      "root": "operatingStates",
+      "id": "resortObjectPublicId",
+      "status": "effective.status"
+    }
+  },
+  "extract": {
+    "lifts": {
+      "kind": ["lift"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["soon", "hold", "scheduled", "not-in-operation", "unknown", "unavailable"]
+    },
+    "pistes": {
+      "kind": ["slope"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["soon", "hold", "scheduled", "not-in-operation", "unknown", "unavailable"]
+    }
+  },
+  "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)",
+  "engine_needs": [
+    "join: select_rows can only filter joined rows by kind; LAAX's map marks 8 of its 147 slopes with slopeCategory='snowpark' (the operator counts snowparks separately), and the join kind has no skip_filter/filter/skip to drop them.",
+    "join: no way to read the operator's timestamp; the operations document carries networkMetrics.observedAt next to operatingStates."
+  ],
+  "notes": "laax.com's live map (live.laax.com) has no server-rendered lift table: the page is a JS app fed by two public JSON documents on the operator's own domain. The map publication under /api/public/maps/<mapId> lists every object with publicId, type and multilingual name; /operations carries one row per object keyed by resortObjectPublicId with effective.status (open/closed/soon/hold/scheduled/not-in-operation/unknown/unavailable). The join is on publicId, the type field selects lifts vs slopes (31 lifts, 147 slopes in the winter map), and the operator's 'soon' (opens tomorrow) is mapped to unknown rather than open. zero_open_ok is set because LAAX shuts every lift at the end of the operating day, so the evening build legitimately shows 0 open. The map id is the winter map; /api/public/maps/<id> always answers the latest publication, so no version hash is pinned."
+}

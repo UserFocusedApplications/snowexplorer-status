@@ -1,0 +1,75 @@
+# Was die Engine noch braucht
+
+Gesammelt aus den Wellen, in denen Agenten Quellen gebaut haben. Jeder Punkt ist eine
+Fähigkeit, die mehr als eine Quelle freischaltet — nicht der Sonderfall eines einzelnen Gebiets.
+
+## 1. `mqtt` — DigiSnow
+
+Die französischen DigiSnow-Gebiete veröffentlichen ihre Lift- und Pistenzettel **nur** über
+MQTT-over-WebSocket, nicht über HTTP. Drei Quellen sind daran gescheitert, eine vierte
+(`espace-lumiere`) hat deshalb nur die Hälfte ihres Gebiets abgedeckt.
+
+- Endpunkt: `wss://wss.mqtt.digibox.app:443/mqtt` (bei Pra Loup: `wss://mqtt.digibox.app`)
+- Topics: `poulpe/DigiSnow/<station>/assets/all` (die Tabelle), `.../lastUpdate/assets`,
+  `config/station/all`, `stats/estate/all`
+- REST daneben liefert nur Styling und Karten-Pins: `/v1/widget/widgetversion`,
+  `/v1/widget/config/{service}/{id}/{origin}`, `/v1/widget-map/1`
+- Betroffen: Ax 3 Domaines, Châtel/Espace Liberté, Pra Loup (Espace Lumière), La Norma
+
+Ein `kind: "mqtt"` mit Station, Topic und JSON-Pfaden würde die ganze Familie auf einmal
+abdecken — das ist der größte einzelne Hebel, den die Wellen zutage gebracht haben.
+
+## 2. Shadow-DOM im Browser-Modus
+
+`browser.render()` gibt `page.content()` zurück, und das serialisiert nur das Light-DOM.
+Die DigiSnow-Widgets rendern in einen offenen Shadow Root, also ist der gerenderte Text da,
+aber unerreichbar.
+
+- Beispiel: `https://www.ax.ski/fr/ouverture-pistes` — 21 Lifte und 45 Pisten im
+  Shadow Root von `<widget-digisnow-ski-area station="ax-ski">`, im zurückgegebenen HTML
+  kein einziger Liftname
+- Ein Modus, der `element.shadowRoot.textContent` oder Playwrights `aria_snapshot` liefert,
+  macht daraus lesbaren Text
+
+## 3. gzip in `fetch()`
+
+`web-api.yukiyama.biz` (Niseko United) liefert gzip-kodierte Antworten auch an Clients, die
+kein `Accept-Encoding: gzip` geschickt haben. Der Build bricht dann mit einem JSON-Fehler ab.
+
+Der Agent hat es über eine andere Query-Reihenfolge umgangen (anderer Cache-Key, identische
+Antwort) — das ist eine Falle, kein Fix. Eine Zeile Dekompression in `fetch()` nimmt die
+Fragilität raus.
+
+## 4. `updated` mit eigenem Zeitformat
+
+`normalise_timestamp()` akzeptiert nur ISO. Die Lumiplan-Bulletins stempeln
+`Mis à jour du 13/12/2026 à 23:25` — Tag/Monat/Jahr. Der Selektor stimmt, der Wert fällt
+trotzdem auf `null`.
+
+Betroffen: `foret-blanche-vars-risoul`, `espace-lumiere` und jede weitere Lumiplan-Quelle.
+Ein `strptime`-Format im `updated`-Block löst es für alle.
+
+## 5. `skip_filter` für `join`-Zeilen
+
+Bei `kind: "join"` lassen sich Zeilen nur über `kind` filtern. Laax führt acht Snowparks in
+derselben Liste wie die Pisten (`slopeCategory: "snowpark"`), und es gibt keinen Weg, sie
+beim Join wegzuwerfen.
+
+## 6. `region` aus HTML-Regeln
+
+Die japanischen Statusseiten taggen jede Zeile mit ihrem Teilgebiet
+(`li.liftArea_node`), aber HTML-Regeln können kein `region` setzen. Als `kind` gelesen würde
+es den Lifttyp überschreiben, also bleibt die Information draußen.
+
+## Ausfälle ohne Engine-Bedarf
+
+Diese fünf Gebiete haben keine Statusseite, die man lesen könnte — daran ändert keine
+Engine-Fähigkeit etwas:
+
+| Gebiet | Grund |
+|---|---|
+| Oi-Qaragai | Status nur in der eigenen App (`kz.qaragai`), Web zeigt ausschließlich Webcams |
+| Ski Tatyr | Zwei Schlepplifte, Kommunikation über WhatsApp und Instagram, keine Website mit DNS |
+| Plai (Ukraine) | Betreiber veröffentlicht nur Schneehöhe und eine Karte ohne Statusfeld |
+| Espace Liberté | DigiSnow/MQTT (siehe Punkt 1) |
+| Ax 3 Domaines | DigiSnow/MQTT (siehe Punkt 1) |

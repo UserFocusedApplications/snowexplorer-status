@@ -1,0 +1,34 @@
+{
+  "id": "neko-mata",
+  "name": "Nekoma Mountain",
+  "scope": "Kitashiobara, Fukushima, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/322310180"],
+  "url": "https://nekoma.co.jp/liftguide",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.statusTab_liftNode",
+      "name": ["p.liftText_name .c-content-inline-jp", "text"],
+      "status": ["div.liftStatus img", "@alt"],
+      "open": ["circle"],
+      "closed": ["cross"]
+    },
+    "pistes": {
+      "rows": "li.statusNode[data-id^='course_']",
+      "name": ["p.statusName .c-content-inline-jp", "text"],
+      "status": ["p.statusStat_open", "text"],
+      "open": ["OPEN"],
+      "closed": ["CLOSE"],
+      "unknown": ["準備中", "PREPARING"]
+    }
+  },
+  "zero_open_ok": true,
+  "engine_needs": [
+    "html: a `region` spec. The status page tags every row with its area — li.liftArea_node ('北エリア' / '南エリア') for lifts, li.statusArea_node for courses — and NEKOMA Mountain is two former ski areas joined, but extract_html has no region field (only the JSON rule path does), so the area cannot be carried into the report. Reading it as `kind` would overwrite the lift type."
+  ],
+  "license": "Hoshino Resorts NEKOMA Mountain — リフト&コースガイド (lift & course status page)",
+  "notes": "Official Hoshino Resorts NEKOMA Mountain (星野リゾート ネコマ マウンテン) lift & course guide, server-rendered: no JavaScript, no API. OSM still carries the pre-merger name 星野リゾート 猫魔スキー場 for way/322310180, but the operator merged the old 猫魔 north area and old アルツ磐梯 south area into one ski area in 2024/25 and this page reports both under the tabs リフト / コース / パーク. Each tab is a separate list in the same document: lifts are li.statusTab_liftNode (15 rows = 13 chairs plus the north and south snow escalators), courses are li.statusNode with a data-id prefixed course_ (37 rows — the operator advertises 33 courses, the extra rows are the upper/lower splits ズナイ１下部, ダット上部/下部, ピーク3尾根 and ブラックバレー2迂回路). Lift state exists only as the status icon: assets/images/liftguide/lift_status_circle.jpg (alt=\"circle\", running) and lift_status_cross.jpg (alt=\"cross\", not running); the rule reads the img alt, and 4 circles currently matches the operator's own line リフト4本、コース6本で営業中！ Course state is the text of p.statusStat_open, OPEN or CLOSE, mirrored by the row's is-open/is-closed class. Park rows carry the same statusNode class but a park_ data-id and are excluded by the [data-id^='course_'] selector (two of them have an empty status). The sidebar 'daily comment' on the same page repeats the open lift and course names as prose — not used, it duplicates the tables. The page carries no update timestamp (the 運行予定 date lives on /lift-sign only), so operatorUpdatedAt stays null. zero_open_ok is set because the north area is running on 4 of 15 lifts in thin early-season snow and closes the whole mountain on storm days; an all-closed day is a real report, not a broken selector. OSM maps 37 lifts at this way while the operator lists 15 — the OSM count includes the old Alts Bandai side and ways the operator no longer runs; the operator roster is authoritative for status."
+}
