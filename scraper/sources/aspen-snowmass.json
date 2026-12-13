@@ -1,0 +1,35 @@
+{
+  "id": "aspen-snowmass",
+  "name": "Aspen Snowmass",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1144096092"],
+  "url": "https://www.aspensnowmass.com/AspenSnowmass/LiftStatus/Feed?mountain=Snowmass&areas=&isSummer=False",
+  "pistes_url": "https://www.aspensnowmass.com/AspenSnowmass/GroomingReport/Feed?mountain=Snowmass&area=",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdated",
+    "lifts": {
+      "root": "liftStatuses",
+      "name": "liftName",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "opening soon", "expected"]
+    },
+    "pistes": {
+      "root": "areas[*].trails",
+      "name": "name",
+      "status": "isOpen",
+      "kind": "difficulty",
+      "skip": "Uphill Route",
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "Aspen Snowmass's own lift status and grooming report",
+  "notes": "The OSM polygon way/1144096092 is tagged landuse=winter_sports, name 'Aspen Snowmass', website .../four-mountains/snowmass, so this entry is the Snowmass mountain (its 18 mapped lifts), not the other three Aspen mountains; its lift count matches the Snowmass feed (20 rows incl. carpets and the Sky Cab village gondola). The lift-status pages are client-rendered: /four-mountains/snowmass/lift-status ships an empty div.lift-status-report with data-endpoint=/AspenSnowmass/LiftStatus/Feed, data-feed-key=Snowmass, data-area-key='' and data-is-summer=False, and main.bundle.js chunk 32 (axios) calls that endpoint with params {mountain: feedKey, areas: areaKey, isSummer: isSummer}. A bare GET on /AspenSnowmass/LiftStatus/Feed 302s to /errors/error; the three query parameters are required, and with them the endpoint answers JSON {lastUpdated, liftStatuses[]} — kind is json. Fields: liftName, status (Open / Closed / On Hold per the page's legend labels), type (a bare capacity number: 1, 2, 4, 6, 8 — not a usable lift type, so no kind is extracted for lifts), area, hoursOfOperation, elevationGainFeet/Meters, time. Pistes come from the grooming report behind /four-mountains/snowmass/snow-and-grooming-report: data-module=groomingReport, data-mountain=Snowmass, data-area='', data-endpoint=/AspenSnowmass/GroomingReport/Feed, params {mountain, area}. Its JSON is {noonGroom, areas:[{name, trails:[{name, isOpen, isDayOpen, isGroomed, difficulty, ...}]}]}; root 'areas[*].trails' flattens all twelve area arrays. status reads isOpen (today's status, the page's 'Open' column; isDayOpen matched it row for row on 13 Dec 2026), which the engine turns into 1/0 booleans, so open/closed are ['1']/['0']. difficulty is beginner/intermediate/advanced/expert/extreme/terrain-park and is carried as the piste kind. The five 'Uphill Route' rows (Campground, Elk Camp, High Alpine, Sam's Knob, Two Creeks) are uphill skinning routes, not pistes, and are dropped by the name skip; the six Pipes/Parks rows are the mountain's terrain parks and are kept. 135 rows minus 5 uphill = 130 piste segments (the operator counts 98 named trails; upper/lower segments such as Coffee Pot (Lower)/(Upper) are listed separately). lastUpdated was null on the live feed (the sibling SnowReport feed publishes a prose stamp '03:50 AM Dec 13, 2026' that normalise_timestamp cannot parse), so operatorUpdatedAt stays empty today; the path is still declared so a populated value is used when the operator writes one. zero_open_ok is set because Snowmass runs no night skiing — the last lift closes at 4:00 PM and the board shows every lift Closed outside operating hours. First captured at 16:03 MST on 13 Dec 2026 with 9 of 20 lifts open and 38 of 130 pistes open."
+}

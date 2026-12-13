@@ -1,0 +1,42 @@
+{
+  "id": "sorenberg",
+  "name": "Sörenberg",
+  "scope": "Luzern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/5637888"],
+  "url": "https://api.siscontrol.ch/api/webreport/soerenberg-winter",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "de,en;q=0.8",
+    "Origin": "https://www.siscontrol.ch",
+    "Referer": "https://www.siscontrol.ch/report/soerenberg-winter"
+  },
+  "extract": {
+    "lifts": {
+      "root": "webReportAssetsByCategory.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "typeDescription",
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["0", "3"]
+    },
+    "pistes": {
+      "root": "webReportAssetsByCategory.slope",
+      "name": "name",
+      "status": "status",
+      "kind": "typeDescription",
+      "filter": {
+        "type": ["pisteleicht", "pistemittel", "pisteschwer"]
+      },
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["0", "3"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bergbahnen Sörenberg AG — SISControl-Pistenbericht (soerenberg.ch)",
+  "notes": "The operator's own status board is the SISControl webreport iframe on https://www.soerenberg.ch/de/infos-service/bergbahnen/pistenplan (src https://www.siscontrol.ch/report/soerenberg-winter). siscontrol.ch is an Angular app that renders nothing server-side; its data comes from https://api.siscontrol.ch/api/webreport/soerenberg-winter, which is what this file reads. That endpoint answers 401 Unauthorized unless an Origin header is sent — no key or login, just the browser origin the widget itself uses — so the Origin/Referer headers are mandatory, and dropping them is the failure to expect if this source starts returning FAIL. status is the SISControl enum, which is NOT 0/1-boolean: 0 Disabled (no status), 1 Closed, 2 Open, 3 Preparation, 7 Free, 8 Full. Verified against the frontend bundle and against the rendered board, where every status-1 lift draws the red sis-closed icon and the two status-2 slopes draw the green sis-open one. Hence \"open\": [\"2\"] and \"closed\": [\"1\"] — reading \"1\" as open, as the engine's fallback vocabulary does, would invert the whole report. The lift array holds the 12 winter lifts the operator runs; the app maps 18 OSM lifts, so a lower count here is the operator's board, not a short extraction. The slope array mixes 22 pistes (type pisteleicht/pistemittel/pisteschwer) with 5 cross-country loipes (type langlauf), 2 toboggan runs (type schlitteln) and a timed speed-check course (type speedcheck); the filter keeps only the three piste types. zero_open_ok is set because the board is switched to all-closed outside operating hours (lifts run 08:30-16:30 per the tenant's own sisMediaSetting) and outside the season — at 00:03 on 14 Dec 2026 all 12 lifts read status 1 while the area reopens on 19 Dec, so an all-closed report is a real state here, not a broken selector. There is no operator last-update stamp in the payload, so no \"updated\" field; reportedAt therefore falls back to the fetch time. engine_needs: the piste difficulty arrives as typeDescription (\"Rote Piste\" / \"Blaue Piste\" / \"Schwarze Piste\") because a JSON rule has no value mapping, while other German-language sources in this repo publish \"rot\" / \"blau\" / \"schwarz\"; a per-field value map would make that consistent."
+}

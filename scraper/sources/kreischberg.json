@@ -1,0 +1,41 @@
+{
+  "id": "kreischberg",
+  "name": "Kreischberg",
+  "scope": "Kreischberg – St. Georgen am Kreischberg – Murau, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/340487306"],
+  "url": "https://winter.intermaps.com/kreischberg/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.additional-info.difficulty",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"],
+      "skip_filter": {
+        "type": ["2631-difficult", "2631-medium", "2631-easy"]
+      }
+    }
+  },
+  "license": "Murtal Seilbahnen Betriebs GmbH — Live-Status des eigenen Pistenplans (kreischberg.at, intermaps-Karte)",
+  "notes": "Betreiber: Murtal Seilbahnen Betriebs GmbH, kreischberg.at. Die einzige Live-Statusfläche des Betreibers ist der Pistenplan unter https://www.kreischberg.at/pisten/pistenplan/ — eine intermaps-Karte im iframe (winter.intermaps.com/kreischberg?show=lifts:status,slopes:nostatus,...), also JavaScript, im HTML steht kein Status. Die Karte holt ihren Stand selbst von https://winter.intermaps.com/kreischberg/data?lang=de (Pfad steht als data-Feld in der config der Karten-HTML); daher kind=json auf diesen Endpunkt statt auf das DOM. Payload: {lifts[], slopes[], routes[], pois[], lookup{}, lastUpdate}. lifte 13, slopes 33, routes 7. name = popup.title (z.B. 'A 10er Gondelbahn 1. Sektion', 'L 6er Sesselbahn Sixpack', 'G Schlepplift Kreischi'), status = popup.status mit den Werten 'open'/'closed', Lifttyp = popup.subtitle ('Einseilumlaufbahn', '4er Sesselbahn', '6er Sesselbahn', '8er Sesselbahn', 'Skilift', 'Zauberteppich', 'Tellerlift'). Pisten: popup.title = 'Piste 1' … 'Piste 19', Schwierigkeit als kind aus popup.additional-info.difficulty ('leicht'/'mittel'/'schwer'). WICHTIG Pisten: slopes[] enthält 33 Zeilen, davon zwei als Skiroute ausgewiesen (type 2631-difficult, popup.subtitle 'Skirouten, schwer'); der lookup der Karte selbst nennt sie 'Piste 7 | Skirouten, schwer' und 'Piste 11 | Skirouten, schwer' — sie tragen also dieselbe Nummer wie die echte Piste 7 (rot) bzw. Piste 11 (schwarz). Sie fliegen per skip_filter auf type raus, sonst stünden zwei Zeilen 'Piste 7' und zwei 'Piste 11' mit unterschiedlichem Status im Report. Danach 31 Pisten; bergfex nennt für denselben Tag 26 von 33 offenen Abfahrten, also inklusive der beiden Skirouten — die 26 offenen decken sich mit dem Feed. Lifte: der Betreiber schreibt auf kreischberg.at '13 Seilbahnen und Lifte', der Feed listet genau 13 (inkl. 'E Tubing Lift' und '4 Zauberteppich', die beide zum Betreiber gehören und deshalb drin bleiben); die 18 Lifte in scraper/queue/gap-targets.json (way/340487306) sind die OSM-Zählung. routes[] (7: Speedstrecke, Höhenloipe, Winterwanderwege) und pois[] werden nicht gelesen. Der Feed ist ein Tagesstatus, kein Nachtstatus: um 00:03 Ortszeit standen noch 11 von 13 Liften auf 'open' (quergeprüft mit mayrhofen am selben Endpunkt, 40/47 offen um Mitternacht). zero_open_ok steht trotzdem auf true: der Betreiber nennt auf kreischberg.at nur den Tagesstart ('täglich schon ab 08.30 Uhr'), einen Nachtbetrieb gibt es nicht (Saisonfenster laut steiermark.biz 8.30–16.00 Uhr), alle Anlagen stehen also über Nacht still. Aktuell führt die Karte den Tagesstatus über Nacht weiter; stellt der Betreiber den Stand abends doch auf geschlossen, soll der Abendlauf nicht als Kollaps verworfen werden. Betreiber-Zeitstempel: lastUpdate = '2026-12-12T09:32:38' (Ortszeit ohne Zone; die Engine normalisiert zonelose Stempel als UTC, der Report ist damit eine Stunde zu frisch datiert — kosmetisch). Stand 14.12.2026 00:03: 11 von 13 Liften offen (geschlossen: 'E Tubing Lift', 'C Vierersesselbahn Schopfart'), 24 von 31 Pisten offen (7 geschlossen: Piste 17, 17a, 19, 1a, 1b, 5a, 7a)."
+}

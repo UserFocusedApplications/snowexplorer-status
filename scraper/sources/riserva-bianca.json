@@ -13,6 +13,7 @@
       "rows": "article.impianto",
       "name": [".toggle-title", "text"],
       "status": ["img.stato", "@src", "([a-z]+)\\.jpg"],
+      "kind": ["img[src*='/img/icons/impianti-']", "@src", "impianti-([a-z_]+)\\.png"],
       "open": ["aperto"],
       "closed": ["chiuso"]
     },
@@ -20,10 +21,11 @@
       "rows": "div.pista",
       "name": ["h3", "text"],
       "status": ["img.stato", "@src", "([a-z]+)\\.jpg"],
+      "kind": ["div.toggle-header label", "text"],
       "open": ["aperto", "aperta"],
       "closed": ["chiuso", "chiusa"]
     }
   },
   "license": "Riserva Bianca — stato impianti e piste (riservabianca.it)",
-  "notes": "Pagina ufficiale dell'operatore (Limone Piemonte), renderizzata lato server: una GET semplice riceve già le 16 schede impianto e le 43 schede pista, nessun JavaScript né endpoint XHR. Gli impianti sono <article class=\"toggle impianto aperto|chiuso\"> con il nome in .toggle-title; le piste sono <div class=\"row mb-5 pb-5 pista\"> con il nome in <h3>. In entrambi i casi lo stato non è affidabile come testo (l'etichetta della pista è 'aperta'/'chiusa', quella dell'impianto manca del tutto), ma è l'icona <img class=\"stato\" src=\"/img/icons/aperto.jpg|chiuso.jpg\">: lo stato si legge con l'attributo @src e la regex ([a-z]+)\\.jpg. I contatori in testa alla pagina ('Aperti 7 su 16', 'Aperte 7 su 43') confermano i conteggi. L'operatore pubblica 16 impianti (11 seggiovie, 2 skilift, 1 cabinovia, 2 tapis roulant), non i 18 del bundle OSM che conta anche singoli tratti e tappeti in più; le piste pubblicate sono 43 e alcuni nomi si ripetono tra zone (Alpetta Olimpica, Vallone dei Pastori, Morel), ma gli id sono per indice. La pagina non espone un timestamp di aggiornamento. La board NON si azzera di notte: alle 00:01 del 14/12/2026 mostrava ancora 7/16 impianti aperti, cioè lo stato dell'ultimo giorno di esercizio, quindi zero_open_ok resta false; l'operatore però pubblica anche giornate di chiusura totale ('MERCOLEDI' 9 E GIOVEDI' 10 DICEMBRE COMPRENSORIO CHIUSO' in home page), e in quei giorni un report legittimo 0/16 verrebbe scartato dal controllo di plausibilità se il giorno prima c'erano almeno 3 impianti aperti."
+  "notes": "Pagina ufficiale dell'operatore (Limone Piemonte), renderizzata lato server: una GET semplice riceve già le 16 schede impianto e le 43 schede pista, nessun JavaScript né endpoint XHR. Gli impianti sono <article class=\"toggle impianto aperto|chiuso\"> con il nome in .toggle-title; le piste sono <div class=\"row mb-5 pb-5 pista\"> con il nome in <h3>. In entrambi i casi lo stato non è affidabile come testo (l'etichetta della pista è 'aperta'/'chiusa', quella dell'impianto manca del tutto), ma è l'icona <img class=\"stato\" src=\"/img/icons/aperto.jpg|chiuso.jpg\">: lo stato si legge con l'attributo @src e la regex ([a-z]+)\\.jpg. Il tipo di impianto sta solo nel nome file dell'icona (impianti-chairlift / skilift / cableway / tapis_roulant, 11+2+1+2 come dichiarato dall'operatore) e la difficoltà della pista nell'etichetta di div.toggle-header. I contatori in testa alla pagina ('Aperti 7 su 16', 'Aperte 7 su 43') confermano i conteggi. L'operatore pubblica 16 impianti, non i 18 del bundle OSM che conta anche singoli tratti e tappeti in più; le piste pubblicate sono 43 e alcuni nomi si ripetono tra zone (Alpetta Olimpica, Vallone dei Pastori, Morel), ma gli id sono per indice. La pagina non espone un timestamp di aggiornamento. La board NON si azzera di notte: alle 00:01 del 14/12/2026 mostrava ancora 7/16 impianti aperti, cioè lo stato dell'ultimo giorno di esercizio, quindi zero_open_ok resta false; l'operatore però pubblica anche giornate di chiusura totale ('MERCOLEDI' 9 E GIOVEDI' 10 DICEMBRE COMPRENSORIO CHIUSO' in home page), e in quei giorni un report legittimo 0/16 verrebbe scartato dal controllo di plausibilità se il giorno prima c'erano almeno 3 impianti aperti."
 }

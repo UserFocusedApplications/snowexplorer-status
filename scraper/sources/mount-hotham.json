@@ -1,0 +1,47 @@
+{
+  "id": "mount-hotham",
+  "name": "Mount Hotham",
+  "scope": "Victoria, Australia",
+  "country": "au",
+  "timezone": "Australia/Melbourne",
+  "osmIDs": [
+    "way/1225428207"
+  ],
+  "url": "https://www.mthotham.com.au/mountain/conditions/lifts-terrain",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-AU,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#chair-lifts div.lift--item",
+      "name": [
+        "span.mx-3.text-shade05",
+        "text"
+      ],
+      "status": [
+        "span.btn-status",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled"
+      ]
+    },
+    "updated": {
+      "selector": "h3.lift--status--title + p",
+      "pattern": "\\d{1,2} [A-Za-z]+ \\d{1,2}:\\d{2}\\s*[AP]M"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mount Hotham Alpine Resort lift status",
+  "notes": "The operator's own Lifts & Terrain board (Perceptive/Portals CMS), server-rendered, so plain HTML is enough. The board is a set of Bootstrap tab panes; div.lift--item is reused in every pane, so the lift rule is scoped to #chair-lifts. That pane holds 15 rows: Village, Big D, Blue Ribbon, The Drift, Gotcha, Heavenly Valley, Keogh's, Orchard, Road Runner, Summit Quad, Summit Trainer, Dinner Plain, Bunderool, Pup's Playground and Harry's Hideaway Carpet. The name is the span.mx-3.text-shade05 inside the row's flex-grow-1 block and the state is span.btn-status (btn-green 'Open' / btn-red 'Closed'); the same markup repeats inside each lift's modal, which the row selector never matches. #terrain-parks (3 parks), #toboggan-parks (1) and #cross-country-trails (15 trails, Open in summer) are all div.lift--item too and are deliberately not read — an unscoped selector would report XC walking trails as lifts. There is no downhill piste table on this board: the only per-run information is inside the lift modals as prose notes ('Poor Cover.') against the runs a lift serves, so the source ships lifts only. Harry's Hideaway Carpet is published with unrendered CMS tokens ('[HarrysHideawayCarpetStatus]', '[HarrysHideawayCarpetStatusClass]'), so that row extracts as unknown until the operator finishes the template; 'Scheduled' is listed as unknown because the resort's own app/board uses it for a planned opening. zero_open_ok is set because an Australian resort closes every lift at night and this board is all-Closed through the southern summer (14 Dec 2026: 14 closed, 1 unknown). OSM maps 18 aerialways here while the operator's winter board lists 15 lifts (Dinner Plain and the carpets included); counts are the operator's own. The board's stamp is 12-hour prose without a year ('Issued: Mon 14 December 12:00AM'), which normalise_timestamp cannot parse, so operatorUpdatedAt stays null.",
+  "engine_needs": [
+    "normalise_timestamp needs a year-less 12-hour format ('%d %B %I:%M%p', case-insensitive am/pm) with the operatingDay's year filled in, to carry Mount Hotham's 'Issued: Mon 14 December 12:00AM' board stamp; without it operatorUpdatedAt is null."
+  ]
+}

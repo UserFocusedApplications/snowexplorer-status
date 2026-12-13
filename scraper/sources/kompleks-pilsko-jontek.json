@@ -1,0 +1,45 @@
+{
+  "id": "kompleks-pilsko-jontek",
+  "name": "Kompleks Pilsko-Jontek",
+  "scope": "Korbielów, Beskid Żywiecki, Polen",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/695832451"
+  ],
+  "url": "https://pilsko.org/stacja-narciarska/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "pl,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table tr",
+      "context": {
+        "selector": "h3",
+        "contains": "Wyciągi"
+      },
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(1) img", "@src"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["/czynny.gif"],
+      "closed": ["/nieczynny.gif"],
+      "skip": "^Nazwa"
+    },
+    "pistes": {
+      "rows": "table tr",
+      "context": {
+        "selector": "h3",
+        "contains": "Trasy"
+      },
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(4)", "text"],
+      "open": ["otwarta", "otwarte", "otwarty"],
+      "closed": ["zamknięta", "zamknięte", "zamknięty"],
+      "skip": "^Nazwa"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report",
+  "notes": "The operator's own board is the Elementor 'Warunki narciarskie' section of https://pilsko.org/stacja-narciarska/ (the menu link 'Warunki narciarskie' points here). That page embeds the newest post of the 'Warunki' category (currently https://pilsko.org/warunki/2026-12-10/) through an Elementor Posts widget with the full-content skin, so the stable URL always carries the current report while the dated post URLs go stale. Two plain tables sit in that article, no ids or classes: pistes first under h3 'Trasy narciarskie', lifts second under h3 'Wyciągi narciarskie' — the h3 is what the context rule uses to tell them apart. Lift state is ONLY an image in the first cell: https://pilsko.org/wp-content/uploads/czynny.gif (running) vs nieczynny.gif (stopped); there is no status text column and no alt text (alt=\"\"). The status words are therefore the slashed file paths '/czynny.gif' and '/nieczynny.gif', never the bare words: 'nieczynny' contains 'czynny' and the open list is checked first, so a plain 'czynny' would read every stopped lift as running. Piste state is the text of the fourth cell, the operator's own 'otwarta'/'zamknięta'. The lift table's 'Typ' column ('Kolej 4 osobowa', 'Orczyk', 'Talerzyk') is passed through as liftType; the piste table publishes no difficulty, so pistes carry no kind. The operator lists 5 lifts (Jontek-Buczynka, Kamienna-Solisko, Hala Szczawiny-Hala Miziowa, Hala Miziowa-Pilsko, Plaj) and 7 pistes, while OSM maps 18 lifts — the board is the operator's own selection, not the full terrain. Piste names keep the operator's trail number ('1 Buczynka-Kamienna'): the number was NOT stripped because a regex extraction would drop any row that ever lacks one. No timestamp is rendered on the page (the post date is the title of the embedded post but the widget hides the title), so operatorUpdatedAt stays null. zero_open_ok is set because the lifts run on daytime hours only (08:30-16:00, Jontek-Buczynka to 17:00; evening skiing only on the Kamienna-Solisko section), so every night is legitimately 0 open."
+}

@@ -33,7 +33,13 @@
         "should-close",
         "unknown",
         "maintenance"
-      ]
+      ],
+      "filter": {
+        "sector": [
+          "LAC",
+          "PEGUIEOU"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes[*]",
@@ -51,10 +57,16 @@
         "should-close",
         "unknown",
         "maintenance"
-      ]
+      ],
+      "filter": {
+        "sector": [
+          "LAC",
+          "PEGUIEOU"
+        ]
+      }
     }
   },
   "zero_open_ok": true,
   "license": "Pra Loup, Live-Board über DigiSnow",
-  "notes": "DigiSnow über MQTT (kind=mqtt): Der Betreiber veröffentlicht Lift- und Pistenstatus nur über das retained Topic poulpe/DigiSnow/praloup/assets/all auf wss.mqtt.digibox.app; die REST-Oberfläche liefert Styling und Karten-Pins, die Widgets liegen in einem Shadow Root. should-open/open gilt als offen, should-close als unbekannt (geplante Schliessung ist kein geschlossener Lift). Zugangsdaten sind die des öffentlichen Widgets. zero_open_ok, weil nach Betriebsschluss alles auf geschlossen steht."
+  "notes": "DigiSnow über MQTT (kind=mqtt): Der Betreiber veröffentlicht Lift- und Pistenstatus nur über das retained Topic poulpe/DigiSnow/praloup/assets/all auf wss.mqtt.digibox.app; die REST-Oberfläche liefert Styling und Karten-Pins, die Widgets liegen in einem Shadow Root. should-open/open gilt als offen, should-close als unbekannt (geplante Schliessung ist kein geschlossener Lift). Zugangsdaten sind die des öffentlichen Widgets. zero_open_ok, weil nach Betriebsschluss alles auf geschlossen steht. Sektorfilter LAC + PEGUIEOU: Die Pra-Loup-Station fuehrt unter demselben Topic auch LA FOUX D'ALLOS (17 Lifte), die ein eigenes Skigebiet ist und eine eigene Quelle hat. Ohne Filter meldete diese Datei 36 statt 19 Lifte."
 }

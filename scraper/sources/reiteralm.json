@@ -1,0 +1,33 @@
+{
+  "id": "reiteralm",
+  "name": "Reiteralm",
+  "scope": "Reiteralm – Pichl-Preunegg – Gleiming, Schladming-Dachstein, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/341898617"],
+  "url": "https://www.reiteralm.at/de/info-und-service/bergbericht/reiteralm_resort_6326",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".lift-status-area tr.table-area__table-row--facilities",
+      "name": ["div.table-area__lift-item-title", "text"],
+      "status": ["span.table-area__status-icon", "@class"],
+      "open": ["table-area__indicator--open"],
+      "closed": ["table-area__indicator--closed"],
+      "unknown": ["table-area__indicator--maintenance"]
+    },
+    "pistes": {
+      "rows": ".slope-status-area tr.table-area__table-row",
+      "name": ["td:last-child", "text"],
+      "status": ["span.table-area__indicator", "@class"],
+      "kind": ["span.table-area__category", "@class", "table-area__category--([a-z]+)"],
+      "open": ["table-area__indicator--open"],
+      "closed": ["table-area__indicator--closed"],
+      "unknown": ["table-area__indicator--maintenance"]
+    }
+  },
+  "license": "Reiteralm Bergbahnen GmbH & Co KG — Bergbericht (Betreibermeldung)",
+  "notes": "Betreiberseite: reiteralm.at/de/info-und-service/bergbericht/reiteralm_resort_6326 ('Bergbericht | Reiteralm & Fageralm – geöffnete Anlagen im Überblick'). Der Bergbericht ist serverseitig gerendert (kein JS nötig, kein XHR): zwei Tabellen, 'Anlagen (13/13)' und 'Pisten (20/25)', jeweils in <section class=\"lift-status-area\"> bzw. <section class=\"slope-status-area\">. Liftzeilen tragen zusätzlich table-area__table-row--facilities, Pistenzeilen nur table-area__table-row (daher die Sektion im rows-Selektor, sonst kämen die Lifte mit). Status steht nur in der Icon-Klasse: span.table-area__status-icon.table-area__indicator--open|--closed|--maintenance (Legende der Seite: geöffnet/geschlossen/Wartung); dieselben drei Klassen auch in der Pistenspalte. 'in Aufbereitung' ist nicht im aktuellen Markup, aber die Legende führt nur diese drei Zustände. Pistenname = letzte Tabellenzelle ('1 Gasselhöhe Abfahrt, Weltcupstrecke', Nummer ist Teil des Textes, die Nummern-Spalte ist leer); Schwierigkeit aus span.table-area__category--red|blue|black. Die 25 Pistenzeilen sind exakt der Betreiberzähler (20/25) und enthalten auch die Skiwege/Skirouten mit Nummer 'S' (S Skiweg …) — bewusst kein skip_filter, weil der Betreiber sie mitzählt. Lifte: der Betreiber führt 13 Anlagen (Silver Jet, Preunegg Jet, Gasselhöhebahn II, Schoberbahn, Sepp'n Jet, DSL Reiteralm I, Muldenlift I/II, Haseck I/II, Übungslift, Übungswiese, Verbindungslift); die OSM-Zuordnung way/341898617 zählt 18 Lifte (ältere/nicht mehr betriebene Anlagen und Nachbarbereiche), nicht korrigiert — es ist die Betreiberliste, identisch mit Bergfex' 13 Reiteralm-Liften. Kein Betreiber-Zeitstempel auf der Seite gefunden, daher kein 'updated'. zero_open_ok: Liftbetrieb 08:15–16:30, das Live-Board schaltet nach Betriebsschluss alle Lifte auf geschlossen. Achtung: die Seite ist der Reiteralm-Bericht (resort 6326); Fageralm hat einen eigenen Bericht, und der Header-Livestatus (62/83 Lifte) zählt die ganze 4-Berge-Skischaukel — beides nicht Teil dieser Quelle."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sauze-d-oulx",
+  "name": "Sauze d'Oulx",
+  "scope": "Piemont, Italien — Via Lattea, Sauze d'Oulx (Sportinia, Clotes, Jouvenceaux)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/45438173"],
+  "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.ws-digisnow-last-update",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} \\d{2}h\\d{2})"
+    },
+    "lifts": {
+      "rows": "li.lift-infos",
+      "name": ["div.lift-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période"],
+      "context": { "within": "details.sector-details", "contains": "SAUZE D'OULX" }
+    },
+    "pistes": {
+      "rows": "li.slopes-infos",
+      "name": ["div.slope-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période"],
+      "context": { "within": "details.sector-details", "contains": "SAUZE D'OULX" }
+    }
+  },
+  "license": "Via Lattea — Bollettino apertura impianti-piste, published as the Via Lattea 'DigiSnow' board on montgenevre.com (Montgenèvre, the French end of the same ski area)",
+  "notes": "Sauze d'Oulx is the Italian half of the Via Lattea and has no readable status page of its own. vialattea.it is the consortium's site (Sestrieres S.p.A. is the copyright holder in its footer) and publishes the real report at https://vialattea.it/en/slopes-and-facilities/, but the host answers Akamai 'Access Denied' (HTTP 403, 368 bytes) to every request from here with a browser UA and Accept-Language, and its bollettino is a PDF generated on demand by /pdf-generator/?loc_set=…&pdf_request=1 ('BOLLETTINO APERTURA IMPIANTI-PISTE'), which this engine cannot parse (kinds html/json/text only) — the same block sestriere.json documents. sauzedoulx.net is the Comune's tourism site ('© Comune di Sauze d'Oulx'), not the lift operator, and the queue's website sauzedoulxproject.it is the Sauze Project ski school (Squarespace, no lift table). This file therefore reads the same Via Lattea report in its server-rendered HTML form: the DigiSnow board on montgenevre.com, which montgenevre.json and sestriere.json already use for the MONTGENEVRE and SESTRIERE blocks. The page is one details.sector-details per sector; the block whose summary is SAUZE D'OULX holds 13 lifts and 82 pistes (the five winter blocks MONTGENEVRE 22, CLAVIERE 8, SAUZE D'OULX 13, SESTRIERE 19, SANSICARIO 7 sum to 69 lifts, exactly the 69 impianti Via Lattea publishes, so 13 is the operator's complete Sauze allocation — not a truncated table). The queue's 18 lifts are the OSM ways of way/45438173; the rows are kept as the operator groups them, not second-guessed with a name regex. Markup: li.lift-infos with div.lift-name and a div.status whose visible text follows an inline SVG, pistes are li.slopes-infos with div.slope-name and the same div.status; everything is server-rendered, no JavaScript, no XHR. The name SAUZE D'OULX appears twice on the page — the Liaisons section further down repeats it as a details.sector-details too, but its rows are li.link-infos (SAUZE D'OULX - SANSICARIO, i.e. the piste link between the two villages) and it carries no lift or slope rows, so the context rule picks up nothing there. Status vocabulary is French because the board is served by the Montgenèvre site: ouvert / fermé / devrait ouvrir / hors période. A planned opening ('devrait ouvrir') and a lift out of period ('hors période') are neither open nor closed and are listed under unknown, checked before 'ouvert'; 'devrait ouvrir' must never be read as an open lift. zero_open_ok: the board is reset outside operating hours — on 14/12/2026 at 00h00 the Sauze block read 0 open, 7 fermé, 6 devrait ouvrir while 31 of its 82 pistes were already open — so an evening run legitimately reports no open lift and the plausibility check must not reject it. The operator's piste table also carries its snowpark as a row ('Snowpark Zona SPORTINIA-ROCCE NERE', closed); it is kept because the operator lists it among its pistes, the same way sestriere.json keeps the rows Sestriere groups. Operator's stamp: 'Dernière mise à jour : dd/mm/yy hhmm' in div.ws-digisnow-last-update (2026-12-14T00:00:00Z on this run)."
+}

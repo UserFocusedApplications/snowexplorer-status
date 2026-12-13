@@ -1,0 +1,72 @@
+{
+  "id": "val-d-allos-la-foux",
+  "name": "Val d'Allos - La Foux",
+  "scope": "La Foux d'Allos, Espace Lumière — Alpes-de-Haute-Provence, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/19325367"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/praloup/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "filter": {
+        "sector": [
+          "LA FOUX D'ALLOS"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "filter": {
+        "sector": [
+          "LA FOUX D'ALLOS"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Val d'Allos - La Foux, Live-Board über DigiSnow",
+  "notes": "DigiSnow über MQTT (kind=mqtt): Die Lifte und Pisten von La Foux d'Allos werden vom Espace-Lumière-Betreiber nur über das retained Topic poulpe/DigiSnow/praloup/assets/all auf wss.mqtt.digibox.app veröffentlicht; das Widget ist das Element <widget-digisnow-ski-area station=\"praloup\"> auf https://www.praloup.ski/fr/ouverture-pistes (Schatten-DOM, die REST-Oberfläche liefert nur Styling und Karten-Pins). Zugangsdaten sind die des öffentlichen Widgets, dieselben wie in pra-loup-1600.json. Das Dokument ist nach Sektoren geteilt; sector_la-foux-d-allos heißt 'LA FOUX D'ALLOS' und trägt genau die 17 Lifte und 41 Pisten dieser Station, während LAC und PEGUIEOU zu Pra Loup gehören und 'ESPACES LUDIQUES LA FOUX D'ALLOS' Snowpark-, Luge- und Schneeschuhzeilen enthält. Der Filter {\"sector\": [\"LA FOUX D'ALLOS\"]} hält deshalb nur die Zeilen dieser Station. should-open/open gilt als offen, closed/out-of-period als geschlossen, should-close/unknown/maintenance als unbekannt (geplante Schliessung ist kein geschlossener Lift). Das ist das vollständige Board: die 17 Lifte decken sich namentlich mit den 18 aerialway-Ways der OSM-Relation 19325367 bis auf einen unbenannten rope_tow (way/1423966398), den der Betreiber nicht führt. Die HTML-Alternativen sind bewusst nicht verwendet: https://www.valdallos.com/piste-val-d-allos-la-foux.html iframed das Lumiplan-Bulletin, das espace-lumiere.json bereits liest, und https://www.valdallos.com/ouverture-des-pistes.html liefert dieselbe Inventur über eine Skiplan/ingenie-Oberfläche (11 Lifte, 16 Alpinpisten, identische Namen und Zustände) — eine zweite HTML-Quelle würde also eine bestehende Datei duplizieren und sechs Lifte verlieren (TS PONT DE L'ABRAU, TS POURET, TK LA TARDEE, TK PLAINES, TK SIGNAL, TK PLATEAU II). zero_open_ok, weil die Station nach Betriebsschluss alle Lifte schließt und das Board dann überall 'closed' meldet."
+}

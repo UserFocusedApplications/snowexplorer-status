@@ -1,0 +1,70 @@
+{
+  "id": "palandoken-kayak-merkezi",
+  "name": "Palandöken Kayak Merkezi",
+  "scope": "Erzurum, Türkei",
+  "country": "tr",
+  "timezone": "Europe/Istanbul",
+  "osmIDs": ["way/1476486723"],
+  "url": "https://ejder3200.com/api/lifts",
+  "pistes_url": "https://ejder3200.com/api/pistes",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "tr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "",
+      "name": "name",
+      "status": "status",
+      "kind": "liftType",
+      "filter": { "locationBranchId": [11] },
+      "open": ["open", "açık", "acik"],
+      "closed": ["closed", "kapalı", "kapali"],
+      "unknown": [
+        "maintenance",
+        "bakım",
+        "bakim",
+        "bakımda",
+        "bakimda",
+        "opening",
+        "açılması planlanıyor",
+        "acilmasi planlaniyor",
+        "planlanıyor",
+        "planlaniyor",
+        "planned",
+        "beklemede",
+        "hazırlanıyor",
+        "hazirlaniyor"
+      ]
+    },
+    "pistes": {
+      "root": "",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "filter": { "locationBranchId": [11] },
+      "open": ["open", "açık", "acik"],
+      "closed": ["closed", "kapalı", "kapali"],
+      "unknown": [
+        "maintenance",
+        "bakım",
+        "bakim",
+        "bakımda",
+        "bakimda",
+        "opening",
+        "açılması planlanıyor",
+        "acilmasi planlaniyor",
+        "planlanıyor",
+        "planlaniyor",
+        "planned",
+        "beklemede",
+        "hazırlanıyor",
+        "hazirlaniyor"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ejder Kayak Merkezleri A.Ş. (Ejder3200) — betreibereigene Live-Status-API",
+  "notes": "Betreiber ist die Ejder Kayak Merkezleri A.Ş. (Ejder3200), eine Gesellschaft der Stadt Erzurum; sie betreibt Palandöken und Konaklı. Die öffentliche Statusseite https://ejder3200.com/merkez/palandoken steht komplett hinter einer Cloudflare-Turnstile-Challenge (urllib und auch headless Chromium bekommen nur 'Just a moment…', HTTP 403), aber ihre Tabelle kommt aus der offenen JSON-API derselben Domain: /api/lifts und /api/pistes antworten ohne Login und ohne Challenge (Accept: application/json). Beide Feeds enthalten Palandöken UND Konaklı; /api/branches weist locationBranchId 11 = 'Palandöken Kayak Merkezi' (Code LOK-01, 39.8605/41.2751) und 12 = 'Konaklı Kayak Merkezi' (LOK-02) aus, deshalb filtert dieses File beide Listen auf 11 — sonst landen die Lifte des rund 12 km entfernten Konaklı im Palandöken-Report. Kein Betreiber-Zeitstempel in der API (keine updatedAt/statusUpdatedAt-Felder), deshalb kein 'updated'. Am 14.12.2026 02:05 Europe/Istanbul, also nach Betriebsschluss, meldet die API für Palandöken 10 Lifte und 30 Pisten, alle 'closed'; die Saison 2026/27 ist im System aktiv (/api/seasons), tagsüber werden Lifte geöffnet, deshalb zero_open_ok. Lifttypen: telesiyej/gondol/babylift, Pistenfarben türkisch (siyah/kırmızı/mavi/yeşil)."
+}

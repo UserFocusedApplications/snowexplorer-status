@@ -1,0 +1,64 @@
+{
+  "id": "vitosha",
+  "name": "Vitosha",
+  "scope": "Витоша, Sofia, Bulgaria",
+  "country": "bg",
+  "timezone": "Europe/Sofia",
+  "osmIDs": [
+    "way/1274875129"
+  ],
+  "url": "https://vitoshaski.com/information/lifts",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "bg,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.table_list:has(th:-soup-contains(\"име\")) tr",
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(?:[A-Z]\\s+)?(.+)$"
+      ],
+      "status": [
+        "td:nth-child(5) i",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "table.table_list:has(th:-soup-contains(\"писта\")) tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3) div",
+        "@class",
+        "ol-level (\\w+)$"
+      ],
+      "status": [
+        "td:nth-child(4) i",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "updated": {
+      "selector": ".last-update",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s+\\d{2}:\\d{2}"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Vitosha Ski (Витоша ски) own lift and piste report",
+  "notes": "Operator board, server-rendered HTML at https://vitoshaski.com/information/lifts (same site as skivitosha.com and vitosha-ski.com; vitoshaski.com is the canonical host today). Two tables share the class table_list inside div.table-responsive, so each rows selector is anchored on its column header — the lift table has th 'име', the piste table th 'писта'; :has()/:soup-contains() is soupsieve, which the engine already uses. The lift name cell carries a Latin letter badge (A–K) in span.ol-label that the regex strips so the name matches OSM ('Лалето 1', not 'B Лалето 1'). State is only in the icon class of the last cell — i.icon.open / i.icon.closed — both defined in style.css; the row's own class also says closed/open but the icon is the column the operator labels 'състояние'. The lift table lists 12 lifts and the board's own header counter agrees ('0 / 12'); OSM maps 18 lift ways for way/1274875129, the gap being the Simeonovo cabin lift ('Кабинков лифт', listed here though the operator's notices say it has not run since the end of 2023) plus drags OSM keeps that the board does not publish. Pistes are published in the same page: 17 rows including the 3 km cross-country track, the snowpark, the sledging run and the ski road — kept as the operator lists them on the piste board. Lift type is only encoded in the icon class (k-6 cabin, s-3 chair, v-1/v-2 drag, l-1 belt); the codes are undocumented so no liftType is claimed. zero_open_ok is set: outside operating hours every lift is shut (the operator's night-skiing page runs one lift only, Vitoshko Lale 1, Tue–Fri 18:30–22:00, weather permitting) and the board legitimately reads 0/12 for whole weeks between seasons — at the 13.12.2026 16:00 stamp it showed all 12 lifts closed with one piste (Меча поляна) open. Last-update stamp sits in div.last-update under the lift table: 'последна промяна: 13.12.2026 16:00'."
+}

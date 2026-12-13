@@ -1,0 +1,35 @@
+{
+  "id": "ski-area-san-pellegrino-falcade",
+  "name": "Ski Area San Pellegrino - Falcade",
+  "scope": "Passo San Pellegrino (Moena, TN) – Falcade (BL) – Col Margherita, Dolomiti, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/542227211"],
+  "url": "https://www.skiareasanpellegrino.it/piste-e-impianti/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "table.tab_impianti_gestione tr.riga_impianto",
+      "name": ["span.lblImpianto", "text", "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"],
+      "status": ["span.icoStato", "@class"],
+      "open": ["statoAperto"],
+      "closed": ["statoChiuso"],
+      "unknown": ["statoND"],
+      "skip": "^Collegamento S\\. Pellegrino"
+    },
+    "pistes": {
+      "rows": "table.tab_impianti_gestione tr:not(.riga_impianto):not(.tab_impianti_intestazione)",
+      "name": ["span.lblPista", "text", "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"],
+      "status": ["span.icoStato", "@class"],
+      "open": ["statoAperto"],
+      "closed": ["statoChiuso"],
+      "unknown": ["statoND"]
+    }
+  },
+  "engine_needs": [
+    "A per-field 'map' (regex capture → value) would let this source carry the lift type and the piste colour: both exist only as opaque tokens — the lift icon file (impianto_ca.svg = cabinovia, impianto_im.svg = funivia, impianto_se4.svg = seggiovia 4 posti, impianto_ag.svg = seggiovia ad agganciamento, impianto_sk.svg = skilift, impianto_bu.svg = skibus) and the piste class (difficolta_a/r/n, whose meaning is only in the page's own CSS: blue/red/black). Today they are dropped rather than shipped as 'se4' or 'a'."
+  ],
+  "license": "Resort's own report — Ski Area San Pellegrino (skiareasanpellegrino.it), table «Stato apertura piste e impianti»",
+  "notes": "Operator's own status page: https://www.skiareasanpellegrino.it/piste-e-impianti/ (the menu path /skiarea/piste-e-impianti/ is the same document byte for byte). Server-rendered WordPress/Elementor page, one GET is enough: no JavaScript, no XHR, no JSON endpoint behind it — the table is written straight into an Elementor HTML widget (wp-json and admin-ajax references on the page belong to the booking plugin, none of them refreshes the status). One table, table.tab_impianti_gestione, 57 rows: a header row (tr.tab_impianti_intestazione), 16 lift rows (tr.riga_impianto) and 40 piste rows (plain tr). State is never text: every row carries <span class=\"icoStato statoAperto|statoChiuso|statoND\"> as a coloured dot (the page CSS: statoAperto green, statoChiuso red), so status is read with [\"span.icoStato\", \"@class\"]. Names sit in span.lblImpianto / span.lblPista with the operator's course number in a leading span.colore_n (\"301 Campigol\", \"49a Le Coste A\"); the third element of the field spec cuts the number so the app can match OSM names — \"Campigol\", \"Le Coste A\", \"Collegamento ...\" without a number pass through unchanged. Lifts: 16 rows, but one of them is the ski bus «Collegamento S. Pellegrino - Fassa» (its icon is impianto_bu.svg, a bus, as confirmed by rendering the operator's own symbol), skipped by regex, which leaves exactly the 15 impianti di risalita the page itself advertises («60 km di piste, 15 moderni impianti di risalita»); the queue's 18 OSM lifts include split segments. Pistes: 40 rows with the operator's numbering and colour class; the piste rows have no class of their own, so rows are the table minus the header and minus tr.riga_impianto, and any future footer row drops out through the empty name. No operator timestamp anywhere on the page (no «ultimo aggiornamento»), so operatorUpdatedAt stays null. zero_open_ok is NOT set: the table is hand-maintained HTML and keeps the last operating day's state overnight — at 00:05 CET on 14 Dec 2026 it still reported 14/15 lifts and 21/40 pistes open, so an evening run does not collapse to zero. Snapshot 14 Dec 2026 00:07 CET: 15 lifts (14 open, 1 closed — Cima Uomo), 40 pistes (21 open, 15 closed, 4 unknown/statoND: Campagnola, Martinet, Capanna Margherita, Raccordo Monzoni). The Dolomiti Superski live board behind https://dolomitisuperski.com/it/widgets/... answers this client with 403 (Cloudflare), so the operator's own table is the readable source."
+}

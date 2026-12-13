@@ -1,0 +1,39 @@
+{
+  "id": "skipisten-titlis-bergbahnen",
+  "name": "Titlis Bergbahnen",
+  "scope": "Engelberg – Titlis, Obwalden/Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/9202820"],
+  "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "tenants.0.lifts",
+      "name": "name.de",
+      "status": "status",
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["3", "0"],
+      "skip_filter": { "status": [0] }
+    },
+    "pistes": {
+      "root": "tenants.0.slopes",
+      "name": "name.de",
+      "status": "status",
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["3", "0"],
+      "filter": { "type": [1, 2, 3, 8] }
+    }
+  },
+  "engine_needs": [
+    "map numeric type ids through the feed's own liftTypes/slopeTypes tables: lifts carry type 1/2/3/6/7/9/14 (Pendelbahn, Gondelbahn, Skilift, Sesselbahn 4er/6er, Standseilbahn, Förderband) and pistes carry type 1/2/3/8 (blau, rot, schwarz, Talabfahrt), but extract.kind can only read a dotted path inside the row, so the readable lift type and piste difficulty names in the document header never reach the output"
+  ],
+  "license": "Titlis Bergbahnen AG — Live-Status, SisControl/SisMedia-Export der Betreiber-Website",
+  "notes": "Operator's own live page: https://www.titlis.ch/de/live ('TITLIS Live'). It is a Next.js app behind a Vercel Security Checkpoint that answers urllib with HTTP 429, so the DOM cannot be fetched; the page itself loads its board from https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7, the operator's SisControl/SisMedia JSON export, which is reachable and is what this file reads. Verified against the rendered page on 2026-12-14 00:03 CET: the page's 'Bahnen' section lists exactly the 18 lifts and the same statuses (5/18 open) as the feed, matching name for name. The feed is {version, tenants:[{tenantName:'Titlis', lifts[], slopes[], trails[], pois[], gastros[], meteo[], texts[]}], liftTypes[], slopeTypes[], ...}. Status codes are in the document's own statusTypes: 0 Disabled, 1 Closed, 2 Open, 3 Preparation — 1/2/3 map to closed/open/unknown, and 0 is unknown. The lifts array holds 20 winter rows; Gerschnialp – Trübsee and Trübsee – Stand carry status 0 (Disabled, decommissioned alongside the TITLIS Xpress) and are hidden by the operator's page, so skip_filter drops status 0 and leaves exactly the 18 lifts the page prints and the queue's OSM relation/9202820 maps. Season 0 rows are summer-and-winter lifts and stay in winter. The slopes array holds 30 rows in winter; filter type [1,2,3,8] keeps the 26 downhill pistes (blue/red/black plus Talabfahrt) that the page's 'Pisten' section lists, and drops the 2 Schlitteln (toboggan), 1 Langlauf and 1 Speed Check row that sit in the same array. The tenant counters (numberOfLiftsWinter 20, numberOfOpenLiftsWinter 5, numberOfSlopes 27) count Disabled lifts and the Speed Check, so they exceed this file's 18 lifts / 26 pistes; the page's visible tables are the authority. No status timestamp is published in the feed — meteo[].lastChange is the OpenWeather refresh, not the lift report — so 'updated' is omitted. zero_open_ok is deliberately not set: after midnight the board still reported 5 of 18 lifts open (the operator does not switch the report to all-closed outside operating hours, and the glacier runs year-round)."
+}

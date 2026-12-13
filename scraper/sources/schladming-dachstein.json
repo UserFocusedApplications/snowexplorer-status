@@ -1,0 +1,65 @@
+{
+  "id": "schladming-dachstein",
+  "name": "Schladming Dachstein",
+  "scope": "Schladming, Rohrmoos, Haus im Ennstal, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/8896546"
+  ],
+  "url": "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/planai_resort_6324",
+  "lifts_urls": [
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/planai_resort_6324",
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/hochwurzen_resort_6325",
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/hauser-kaibling_resort_6323"
+  ],
+  "pistes_urls": [
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/planai_resort_6324",
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/hochwurzen_resort_6325",
+    "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/hauser-kaibling_resort_6323"
+  ],
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.lift-status-area tr.table-area__table-row--facilities",
+      "name": [
+        ".table-area__table-item-title",
+        "text"
+      ],
+      "status": [
+        "span.table-area__status-icon",
+        "@class"
+      ],
+      "open": [
+        "indicator--open"
+      ],
+      "closed": [
+        "indicator--closed"
+      ],
+      "skip": "^Skischaukel"
+    },
+    "pistes": {
+      "rows": "section.slope-status-area tr.table-area__table-row",
+      "name": [
+        "td:last-child",
+        "text"
+      ],
+      "status": [
+        "span.table-area__indicator",
+        "@class"
+      ],
+      "open": [
+        "indicator--open"
+      ],
+      "closed": [
+        "indicator--closed"
+      ]
+    }
+  },
+  "license": "Planai-Hochwurzen-Bahnen und Hauser Kaibling Bergbahnen, Betriebsstatus über das Regionsportal schladming-dachstein.at",
+  "notes": "Die Regionsseite 'Geöffnete Lifte & Pisten' ist das Statusbrett für die 4-Berge-Skischaukel; gelesen werden die drei Bergseiten Planai (resort_6324), Hochwurzen (resort_6325) und Hauser Kaibling (resort_6323). Reiteralm (resort_6326) gehört zu einem eigenen Quelleneintrag und wird hier bewusst nicht mitgelesen. Das Markup ist das feratel-Modul 'facilities-detail' und serverseitig gerendert (kein JavaScript): Lifte stehen in section.lift-status-area, Pisten in section.slope-status-area, die 'Zusatzeinrichtungen' (Funcross, Ski-Movie, Funpark, Klangpiste, Kinderland) in section.additional-facilities-area — durch die beiden Bereichsselektoren fallen sie ohne skip-Liste heraus. Der Status steht ausschließlich in der Indikator-Klasse, und die beiden Tabellen benennen sie unterschiedlich: die Liftzeile trägt span.table-area__status-icon, die Pistenzeile span.table-area__indicator (und jeweils nicht die Klasse der anderen Tabelle) — daher zwei verschiedene Statusselektoren. Gelesen wird nur 'indicator--open'/'indicator--closed'; ein 'indicator--maintenance' (Legende: Wartung) bleibt dadurch unknown statt fälschlich offen. Pistenname ist die letzte Zelle: Planai und Hochwurzen führen die Nummer in einer eigenen Spalte, Hauser Kaibling stellt sie dem Namen voran ('1 FIS-Abfahrt'). Die Zeile 'Skischaukel Schladming' auf der Hauser-Kaibling-Seite ist der Verbindungseintrag ohne Typ und ohne Höhenangaben und wird per skip entfernt (die Seite zählt sie als Anlage: 'Anlagen 14/15', nach skip bleiben 14 Liftzeilen). Gegenprobe mit den Überschriften der Seiten: Planai Anlagen 13/14 und Pisten 20/24, Hochwurzen 7/8 und 14/17, Hauser Kaibling 14/15 und 18/24 — Extraktion trifft alle sechs Zahlen. Die Pistenzahl enthält, was die Seite selbst in derselben Tabelle führt: Skirouten ('Skiroute Burgstallalm', 'Skiroute Untertal') und die Einträge 'Nachtskifahren Hochwurzen' und 'Skitouren Aufstiegsspur Hochwurzen' — der Betreiber zählt sie zu seinen 65 Pisten, deshalb bleiben sie drin. zero_open_ok, weil Planai und Hochwurzen um 16:15/17:00 schließen und die Nachtskifahr-Tage an der Hochwurzen nur ausgewählte Termine sind; abends ist null offen also möglich. Beim Abruf um 00:05 Ortszeit standen auf dem Brett allerdings noch 13/14 bzw. 7/8 offen — die Seite behält den Stand des letzten Betriebstags über Nacht, statt auf null zu gehen; zero_open_ok ist damit nur Rückversicherung, kein erwarteter Tageszustand. planai.at (Bergbericht) zeigt dieselben Tabellen für Planai und Hochwurzen, das Regionsportal wird genommen, weil es zusätzlich Hauser Kaibling führt. Kein Betreiber-Zeitstempel im HTML, daher kein updated."
+}

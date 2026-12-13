@@ -1,0 +1,189 @@
+{
+  "id": "klewenalp-stockhutte",
+  "name": "Klewenalp - Stockhütte",
+  "scope": "Nidwalden, Schweiz — Beckenried, Emmetten, Klewenalp, Stockhütte",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1225716833"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?tab=web&xid=64&saison=1&lang=de",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen"
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen"
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen"
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Anlagen- und Pistenbericht der Bergbahnen Beckenried-Emmetten AG, veröffentlicht über infosnow.ch / APG Montagne (xid=64)",
+  "engine_needs": [
+    "table with several items per row: the bulletin packs three lifts (and three pistes) into one flat <tr> as td[status icon] + td[type icon] + td[name], repeated; CSS has no previous-sibling read, so this file is a 'parts' source that fetches the same page three times with nth-of-type offsets. A 'cells per item' rule would read the whole table in one fetch (same need as zinal-grimentz).",
+    "parts keep no timestamp: each part of a 'parts' source loses its operator stamp, so the report's own 'Letzte Änderung: 14.12.2026 00:00' (div.box > div:nth-of-type(2)) cannot become operatorUpdatedAt."
+  ],
+  "notes": "Official winter report of the Bergbahnen Beckenried-Emmetten AG, published through the infosnow.ch / APG Montagne feed. The operator's own page https://www.klewenalp.ch/live-am-berg/statusbericht is broken server-side — it renders only 'ERROR: Content Element with uid \"846\" and type ndsseasonreport_info_snow has no rendering definition!' — and every status link in the operator's own navigation ('Anlagen' in the header, 'Anlagebericht' in the Schnellzugriff and on /erleben/winter/skifahren-und-snowboarden) points at https://www.infosnow.ch/~apgmontagne/?tab=web2&xid=64&saison=1&lang=de. The tab=web form of the same bulletin (used here) is plain server-rendered HTML in German; tab=web2 is the JavaScript wrapper that document.write's the same rows into a div, so the HTML tab is the readable document. Layout is a flat 600px table with THREE items per <tr> (td.iconBox status gif, td.iconBox type svg, td.txtBox name), which is why the file is a 'parts' source read three times with nth-of-type offsets 1/3, 4/6 and 7/9. State exists only as an icon filename: data/status/8/1.gif = offen, /2.gif = in Vorbereitung (kept unknown — the page's own legend), /3.gif = geschlossen, /0.gif = no report (kept unknown; used only on the Postauto row under Diverses). Sections are separated by <h1> only, so rows are kept by the nearest preceding heading: 'Anlagen (0 von 15 Anlagen in Betrieb)' and 'Pisten (0 von 16 Pisten geöffnet)'; Gastronomie, Schlittelpisten, Wanderwege, Diverses, Bogenpark and Bikeboard reuse the same table and are excluded by their own headings. On 14.12.2026 the bulletin reads 0/15 lifts and 0/16 pistes — the season only starts 19.12.2026 and the board was last changed at 00:00, outside the 08:00/08:30–16:15/18:00 operating hours, hence zero_open_ok. The 15 installations are the feeder cable car Beckenried-Klewenalp, the Emmetten-Stockhütte gondola, 4 chairlifts (Klewenstock, Chälen, Aengi, Twäregg), 5 ski lifts (Klewenboden, Ergglen, Junior 1, Junior 2, Herti), Verbindungslift Twäregg, Telecord Stockhütte plus Theo's Zauberteppich and Zauberteppich Stockhütte; the operator counts 15, the OSM extract holds 18 lift ways. The 16 pistes are the operator's own list including the two Kinderland areas (Klewenboden, Stockhütte) and the Abfahrtsroute Klewenstock; piste difficulty is only an icon (13/14/16.gif) and is not carried by the rule."
+}

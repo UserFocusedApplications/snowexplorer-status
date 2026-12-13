@@ -1,0 +1,41 @@
+{
+  "id": "sun-valley-bald-mountain",
+  "name": "Sun Valley - Bald Mountain",
+  "scope": "Idaho, USA",
+  "country": "us",
+  "timezone": "America/Boise",
+  "osmIDs": ["way/1244099443"],
+  "url": "https://www.sunvalley.com/The-Mountain/Mountain-Report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": ".mc__timestamp",
+      "pattern": "Last Updated:?\\s*[A-Z][a-z]{2} \\d{1,2}, \\d{1,2}:\\d{2} [AP]M MT"
+    },
+    "lifts": {
+      "rows": "[data-tab=\"lifts-bald\"] .mc-lifts__table tbody tr",
+      "name": ["td:nth-child(1)", "text", "^(.+?)(?:\\s+(?:Access to|DOWNLOAD ON)\\b.*)?$"],
+      "status": ["td:nth-child(3) .mc__icon", "@class"],
+      "kind": ["td:nth-child(2) .sr-only", "text"],
+      "open": ["mc__icon-open"],
+      "closed": ["mc__icon-closed"],
+      "unknown": ["mc__icon-scheduled", "mc__icon-expected", "mc__icon-delayed", "mc__icon-hold"]
+    },
+    "pistes": {
+      "rows": "[data-tab=\"trails-bald\"] .mc-trails__table tbody tr",
+      "name": ["td:nth-child(1)", "text", "^(.+?)(?:\\s+(?:MANDATORY|Open from)\\b.*)?$"],
+      "status": ["td:nth-child(2) .mc__icon", "@class"],
+      "kind": ["td:nth-child(1) .mc__icon", "@class", "mc__icon-([a-z-]+)"],
+      "open": ["mc__icon-open"],
+      "closed": ["mc__icon-closed"],
+      "unknown": ["mc__icon-scheduled", "mc__icon-expected", "mc__icon-delayed", "mc__icon-hold"]
+    }
+  },
+  "license": "Sun Valley Resort mountain report",
+  "engine_needs": [
+    "A year-less timestamp: the operator prints 'Last Updated: Dec 13, 5:01 AM MT' — month-day and a 12-hour clock with the zone abbreviation, no year. DATE_FORMATS has neither a '%b %d, %I:%M %p' entry nor a way to supply the year, so extract.updated finds the stamp but operatorUpdatedAt comes out null. A month-day + AM/PM format (taking the year from operatingDay) would carry it."
+  ],
+  "notes": "The operator's Mountain Report is plain server-rendered HTML (200, ~917 KB, no JavaScript needed; curl with a browser User-Agent is enough). The page carries Bald Mountain and Dollar Mountain tabs in the same document, so the rows are scoped to div.mc__tab[data-tab=\"lifts-bald\"] and div.mc__tab[data-tab=\"trails-bald\"]; without the scope the 5 Dollar Mountain lifts and its 22 trails would be folded into this resort. Lift board: 12 rows in five .mc-lifts__table tables (Bowls 3, Frenchman's 1, River Run 5, Seattle Ridge 1, Warm Springs 2) against 18 lifts mapped in OSM — the operator does not list the other six at all, so they are left without a status rather than guessed. The name cell is the first td; the River Run rows append a note in the same cell ('Access to Roundhouse Restaurant…', 'DOWNLOAD ON THE GONDOLA…'), so the name is cut at ' Access to' / ' DOWNLOAD ON' by the regex, otherwise the note ends up in the name. Lift type comes from the second td's .sr-only ('Detachable Chairlift', 'Gondola', 'Chair', 'Conveyor Lift', 'Rope Tow'). Status is the class on the icon in the third td, never the hours in the fourth. The report's own legend names six states: Open, Closed, On Hold, Scheduled, Delayed, Expected; scheduled/expected (a planned opening) and delayed/on hold are reported as unknown, not open. At 05:01 MT on the winter morning read, 7 lifts were scheduled and 5 closed, which is why zero_open_ok is set: the resort closes every lift overnight. Pistes: 113 rows across seven .mc-trails__table tables (Bowls 17, Frenchman's 11, River Run 36, Seattle Ridge 9, Sunrise 5, Terrain Park 4, Warm Springs 31). Trail status is the icon class in the second td; the first td's icon is the difficulty and is read as kind (easy/moderate/difficult/most-difficult/terrain-park). Several trail names carry notes in the same cell ('MANDATORY: Hike thru terrain only…' on the nine bowls, 'Open from Flying Squirrel…' on Maiden Lane) and are cut the same way. The update stamp is the first .mc__timestamp ('Last Updated: Dec 13, 5:01 AM MT'); it has no year and is not normalisable (see engine_needs), so operatorUpdatedAt stays null rather than guessing. Open lifts read mc__icon-open, which currently only appears in the legend — the state did not occur in this sample, but it is the legend's own class for Open."
+}
