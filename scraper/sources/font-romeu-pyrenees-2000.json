@@ -4,7 +4,9 @@
   "scope": "Cerdagne, Pyrénées-Orientales (Katalonien), Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/2946754"],
+  "osmIDs": [
+    "relation/2946754"
+  ],
   "url": "https://www.altiservice.com/font-romeu-pyrenees-2000/info-pistes",
   "kind": "html",
   "headers": {
@@ -18,19 +20,52 @@
     },
     "lifts": {
       "rows": "div.right-section div.result-wrapper",
-      "name": ["div.name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert", "open"],
-      "closed": ["fermé", "closed"],
-      "unknown": ["prévision", "prévue", "prévu"]
+      "name": [
+        "div.name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "open"
+      ],
+      "closed": [
+        "fermé",
+        "closed"
+      ],
+      "unknown": [
+        "prévision",
+        "prévue",
+        "prévu"
+      ]
     },
     "pistes": {
       "rows": "div.left-section div.result-wrapper",
-      "name": ["div.name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert", "open"],
-      "closed": ["fermé", "closed"],
-      "unknown": ["prévision", "prévue", "prévu"]
+      "name": [
+        "div.name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "open"
+      ],
+      "closed": [
+        "fermé",
+        "closed"
+      ],
+      "unknown": [
+        "prévision",
+        "prévue",
+        "prévu"
+      ],
+      "skip": "Nordique|Piéton|Sentiers Givrés|Luge|SnowTubing|Ski rando"
     }
   },
   "license": "Altiservice / Font-Romeu Pyrénées 2000 snow report",

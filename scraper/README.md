@@ -94,6 +94,11 @@ Four more kinds cover operators that hide their report behind their own plumbing
 A `join` rule filters the merged rows with `extract.lifts.kind` / `extract.pistes.kind`, a list of
 the type values to keep (`["LIFT"]`, `["TRAIL"]`).
 
+To drop rows by a marker instead of a name, use `"skip_filter": {"TrailIcon": ["Park", "Snowshoe"],
+"Glades": ["Yes"]}` — a row matching any listed value is discarded. Blue Mountain tags its terrain
+parks, snowshoe routes and glades that way while the operator counts 43 trails and the feed holds
+64; a whitelist on the difficulty would lose rows the day the operator adds a word.
+
 A plain JSON rule can filter too: `"filter": {"trailType": ["DOWNHILL_SKIING"]}` keeps only rows
 whose field holds one of the listed values. Feeds habitually mix pistes, ski routes, snowparks and
 attractions into one array, and without a filter they all arrive as pistes. With two fields both

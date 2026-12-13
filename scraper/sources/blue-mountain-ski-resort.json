@@ -4,10 +4,14 @@
   "scope": "Ontario, Canada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["way/1040649718"],
+  "osmIDs": [
+    "way/1040649718"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=3",
   "kind": "json",
-  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
   "extract": {
     "updated": "LastUpdate",
     "lifts": {
@@ -16,18 +20,54 @@
       "status": "StatusEnglish",
       "kind": "LiftType",
       "region": "MountainAreaName",
-      "open": ["open"],
-      "closed": ["closed", "hold"],
-      "unknown": ["opening", "scheduled", "pending", "projected"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "hold"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "projected"
+      ]
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "Difficulty",
-      "open": ["open"],
-      "closed": ["closed", "hold"],
-      "unknown": ["opening", "scheduled", "pending", "projected"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "hold"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "projected"
+      ],
+      "skip": "^Touring|^Nordic|Snowshoe",
+      "skip_filter": {
+        "TrailIcon": [
+          "Park",
+          "Snowshoe"
+        ],
+        "Glades": [
+          "Yes"
+        ],
+        "Touring": [
+          "Yes"
+        ],
+        "Nordic": [
+          "Yes"
+        ]
+      }
     }
   },
   "license": "Blue Mountain Resort's own Mountain Report (mtnpowder/mtnfeed widget feed)",

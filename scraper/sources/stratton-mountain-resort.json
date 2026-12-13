@@ -4,19 +4,33 @@
   "scope": "Vermont, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/682228180"],
+  "osmIDs": [
+    "way/682228180"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=1",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "MountainAreas[*].Lifts",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed", "hold"],
-      "unknown": ["opening", "scheduled", "pending", "projected"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "hold"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "projected"
+      ]
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
@@ -24,11 +38,28 @@
       "status": "StatusEnglish",
       "kind": "Difficulty",
       "filter": {
-        "MountainAreaName": ["Glades", "Learning Areas", "Lower Mountain", "Sun Bowl", "Upper Mountain"]
+        "MountainAreaName": [
+          "Glades",
+          "Learning Areas",
+          "Lower Mountain",
+          "Sun Bowl",
+          "Upper Mountain"
+        ]
       },
-      "open": ["open"],
-      "closed": ["closed", "hold"],
-      "unknown": ["opening", "scheduled", "pending", "projected"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "hold"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "projected"
+      ],
+      "skip": "^Village Walk$"
     },
     "updated": "LastUpdate"
   },

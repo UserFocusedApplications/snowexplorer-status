@@ -322,6 +322,13 @@ def extract_json(payload, rule: dict) -> list[dict]:
         skip = rule.get("skip")
         if skip and re.search(skip, name, re.I):
             continue
+        # Some feeds mark a non-piste with a field instead of the name — Blue Mountain tags its
+        # snowshoe and cross-country routes with Touring/Nordic = Yes, Sunday River keeps uphill
+        # routes in the same array. A whitelist on another field would lose rows whenever the
+        # operator adds a difficulty word; dropping by the marker is exact.
+        drop = rule.get("skip_filter")
+        if drop and any(dig_one(item, field) in values for field, values in drop.items()):
+            continue
         keep = rule.get("filter")
         # Every named field has to match; one field's value list is an OR. An OR across fields
         # could not say "type is lift AND season is winter", which a feed repeating each lift

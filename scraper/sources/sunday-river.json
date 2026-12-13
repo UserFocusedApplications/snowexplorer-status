@@ -4,28 +4,50 @@
   "scope": "Maine, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["relation/14637842"],
+  "osmIDs": [
+    "relation/14637842"
+  ],
   "url": "https://www.sundayriver.com/api/reportpal?resortName=sr&useReportPal=true",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "facilities.areas.area[*].lifts.lift",
       "name": "name",
       "status": "status",
       "kind": "type",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "opening soon", "scheduled"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "opening soon",
+        "scheduled"
+      ]
     },
     "pistes": {
       "root": "facilities.areas.area[*].trails.trail",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["open", "event"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "opening soon", "scheduled"]
+      "open": [
+        "open",
+        "event"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "opening soon",
+        "scheduled"
+      ],
+      "skip": "^Uphill|Uphill Route"
     },
     "updated": "liftsUpdated"
   },
