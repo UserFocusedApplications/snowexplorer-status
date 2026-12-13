@@ -1,0 +1,56 @@
+{
+  "id": "egitim-pisti",
+  "name": "Uludağ",
+  "scope": "Uludağ, Bursa, Türkei",
+  "country": "tr",
+  "timezone": "Europe/Istanbul",
+  "osmIDs": ["way/1461286980"],
+  "url": "https://gouludag.com/api/content/lifts?lang=tr",
+  "pistes_url": "https://gouludag.com/api/content/pistes?lang=tr",
+  "kind": "json",
+  "headers": { "Accept": "application/json", "Accept-Language": "tr,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "root": "",
+      "name": "translations.0.name",
+      "status": "status",
+      "kind": "liftType",
+      "open": ["open", "açık", "acik"],
+      "closed": ["closed", "kapalı", "kapali"],
+      "unknown": [
+        "maintenance",
+        "bakım",
+        "bakim",
+        "bakımda",
+        "opening",
+        "açılması planlanıyor",
+        "planlanıyor",
+        "beklemede",
+        "on hold",
+        "planned"
+      ]
+    },
+    "pistes": {
+      "root": "",
+      "name": "translations.0.name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["open", "açık", "acik"],
+      "closed": ["closed", "kapalı", "kapali"],
+      "unknown": [
+        "maintenance",
+        "bakım",
+        "bakim",
+        "bakımda",
+        "opening",
+        "açılması planlanıyor",
+        "planlanıyor",
+        "beklemede",
+        "on hold",
+        "planned"
+      ]
+    }
+  },
+  "license": "Uludağ Alan Başkanlığı (staatliche Gebietsdirektion Uludağ) — Live-Anlagendaten",
+  "notes": "Uludağ (Bursa) hat keine Statusseite pro Piste; die OSM-Fläche way/1461286980 ist der 'Eğitim Pisti' (P5b, 1. Bölge) mitten im Skigebiet, gemeldet wird daher das ganze Gebiet. gouludag.com ist die offizielle Seite der Uludağ Alan Başkanlığı; die Tabellen werden clientseitig aus zwei JSON-Endpunkten gefüllt (/api/content/lifts und /api/content/pistes, beide mit ?lang=tr für türkische Namen). Die API liefert die Enum-Werte 'open'/'closed' (englisch), die Oberfläche zeigt AÇIK/KAPALI — beide Wortlisten stehen deshalb im File, dazu Bakım/Açılması Planlanıyor/Beklemede als unknown. Kein Betreiber-Zeitstempel: 'updatedAt' der Zeilen ist ein Redaktionsdatum (2026-07-18), nicht der Statuswechsel, deshalb kein 'updated'. Am 13.12.2026 vor Saisonstart (18.12.2026): 3/24 Lifte offen (Karkay Telesiyej, beide Teleferik-Segmente), alle 43 Pistensperren — plausibel für Vorseaison."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bakuriani",
+  "name": "Bakuriani",
+  "scope": "Samtskhe-Javakheti, Georgien — Didveli, Kokhta, Mitarbi",
+  "country": "ge",
+  "timezone": "Asia/Tbilisi",
+  "osmIDs": ["relation/21094167"],
+  "url": "https://mta.ski/api/operations-inventory?slug=bakuriani&locale=en",
+  "kind": "json",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "en,ka;q=0.8,ru;q=0.7"
+  },
+  "extract": {
+    "updated": "generatedAt",
+    "lifts": {
+      "root": "assets",
+      "name": "name",
+      "status": "effectiveStatus",
+      "kind": "liftType",
+      "filter": { "type": ["lift"] },
+      "open": ["open", "operational"],
+      "closed": ["closed", "maintenance", "suspended"],
+      "unknown": ["unconfirmed", "pending", "unknown"]
+    },
+    "pistes": {
+      "root": "assets",
+      "name": "name",
+      "status": "effectiveStatus",
+      "kind": "difficulty",
+      "filter": { "type": ["trail"] },
+      "open": ["open", "operational"],
+      "closed": ["closed", "maintenance", "suspended"],
+      "unknown": ["unconfirmed", "pending", "unknown"]
+    }
+  },
+  "license": "MTA — Mountain Trails Agency, live operations data (mta.ski, 'Today in the Mountains' / 'Mountain Live')",
+  "notes": "Operator is MTA (Mountain Trails Agency, formerly Mountain Resorts Development Company), which runs all three state areas — Didveli, Kokhta and Mitarbi — under one Bakuriani pass. Human pages: https://mta.ski/en/today ('Today in the Mountains') prints one card per resort with '12 Lifts / Open: 0' and '39 Trails / Open: 0'; https://mta.ski/en/resorts/bakuriani lists the same 51 items as details.rp-infra-accordion. Both are empty shells in curl and fill client-side from this endpoint (the weather block comes from /api/resort-conditions, map counts from /api/map-counts). The old boards status.mta.ski/bakuriani/{didveli,kokhta,mitarbi} that search engines still index are gone — the host answers NXDOMAIN; MTA moved to the mta.ski app (header x-mta-release: iis02-20261119-195000). The payload is {state, areas[], assets[], generatedAt}; every asset is a flat record with type 'lift' or 'trail', effectiveStatus, liftType (gondola / chairlift / drag-lift / funicular), difficulty, reason, lastVerifiedAt and the day's operatingFrom/operatingTo window. One root ('assets') therefore feeds both rules; extract.pistes.filter {\"type\": [\"trail\"]} and extract.lifts.filter {\"type\": [\"lift\"]} split it. Status is a closed English enum (CLOSED here; OPEN when running, and the catalog-side value is PENDING_CONFIRMATION / 'Unconfirmed'), so the word lists stay English regardless of the locale parameter; locale=en only picks the Latin names ('SLALOM', 'KOKHTA-PLATO', 'NODO'), ka and ru exist. generatedAt is regenerated per request and is the report stamp; lastVerifiedAt sits at 2026-11-04T12:57Z for every asset — the operator's last manual inventory confirmation before the season, not a live tick. Snapshot 13 Dec 2026 19:10 UTC (23:10 local): 12 lifts and 39 trails, all 51 CLOSED with reason PLANNED_OPEN_CLOSE — the 2026/27 season opens 20 December (announced 28 Oct 2026), so zero open is the true state, not a broken selector. effectiveStatus is computed against the day's operating window (10:00–17:00 Asia/Tbilisi), so any run after closing time legitimately reads every lift closed; zero_open_ok is set for that. The queue's 30 lifts / 65 pistes are a wider catalogue count: MTA itself publishes 12 lifts and 39 trails (36 km), skiresort.info lists 20 including the private Crystal chairlift and the 25 Ski Park platter lifts, which MTA neither operates nor reports — the remaining difference is retired or planned aerialways in OSM. Trail names repeat by design (Mitarbi-Kokhta ×2, Kokhta-Plato ×3, Toboggan ×2, Mitarbi 3 ×2, Shno ×2, Ski Cross ×2, Panorama 2 ×2, Kokhta-Gora 1 ×2), because the feed lists per-area segments; ids are index-based so they stay unique. The feed also types the toboggan run as 'trail' and the Panorama funicular as a lift — that is the operator's own classification and is kept."
+}

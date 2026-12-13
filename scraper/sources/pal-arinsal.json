@@ -1,0 +1,37 @@
+{
+  "id": "pal-arinsal",
+  "name": "Pal-Arinsal",
+  "scope": "Andorra",
+  "country": "ad",
+  "timezone": "Europe/Andorra",
+  "osmIDs": ["relation/4638280"],
+  "url": "https://www.palarinsal.com/ca/estacio/comunicat-neu",
+  "kind": "html",
+  "headers": { "Accept-Language": "ca,es;q=0.8,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Instal·lacions" }
+    },
+    "pistes": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Pistes" }
+    },
+    "updated": {
+      "selector": ".board-panel__subtitle",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Pal Arinsal — Estat de pistes i remuntadors (palarinsal.com)",
+  "notes": "The Catalan status page is server-rendered (Drupal/nevasa board components), the same component set as GrandValira; no JS or XHR needed. The report is split by sector: a <details> for Pal and one for Arinsal, each with panes for installations and pistes. Rows are div.badge: the label is the name and the state is the aria-label of span.badge__icon as 'Tipus - Estat' (e.g. 'Telecadira - Obert', 'Pista Blava - Tancat'), so opening hours and numbers never leak into the status. Both lifts and pistes share the row selector and are separated by the pane they sit in: 'Instal·lacions' vs 'Pistes' (context). The same pane label also groups raquetes, skimo, Winter Bike Park and activitats; those badges are excluded by the context word. 'Parcialment obert'/'Parcialment habilitat' count as open, matching the page's own 10/17 and 8/27 sector headers; 'Previsió d'obertura' is listed as unknown before 'obert' can match inside 'obertura'. Page totals at the time of writing: 25 installations (17 Pal + 8 Arinsal) and 47 pistes (27 + 20) — the app's bundled 34/117 are OSM counts and older."
+}

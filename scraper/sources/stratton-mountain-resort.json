@@ -1,0 +1,41 @@
+{
+  "id": "stratton-mountain-resort",
+  "name": "Stratton Mountain Resort",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/682228180"],
+  "url": "https://www.mtnpowder.com/feed?resortId=1",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed", "hold"],
+      "unknown": ["opening", "scheduled", "pending", "projected"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": {
+        "MountainAreaName": ["Glades", "Learning Areas", "Lower Mountain", "Sun Bowl", "Upper Mountain"]
+      },
+      "open": ["open"],
+      "closed": ["closed", "hold"],
+      "unknown": ["opening", "scheduled", "pending", "projected"]
+    },
+    "updated": "LastUpdate"
+  },
+  "license": "Stratton Mountain Resort's own Mountain Report (mtnpowder/mtnfeed widget feed)",
+  "engine_needs": [
+    "json: a 'skip' regex or a field exclusion list — the feed's Lifts/Trails arrays mix counted and uncounted rows (Stratton's 'Uphill Travel' area holds six uphill routes that are not pistes). The JSON reader only has a whitelist filter, so the source names the five counted areas instead of just excluding 'Uphill Travel'; a new area or rename would silently drop rows.",
+    "json: rows the operator does not count cannot be dropped — the 17 glade trails and 'Village Walk' carry statuses but sit outside TotalTrails 99."
+  ],
+  "notes": "The official page stratton.com/the-mountain/mountain-report stands behind Incapsula (a plain curl gets the 212-byte block page) and the lifts/trails render client-side as a React widget. The widget's own config is https://v4.mtnfeed.com/resorts/stratton.json, which pins resortIds [1] and a public bearer token; the page then fetches the mtnpowder v3 feed. This source reads the same document through the tokenless https://www.mtnpowder.com/feed?resortId=1 — a plain GET returns it, no browser and no credential needed. The resort is split into six MountainAreas (Glades, Learning Areas, Lower Mountain, Sun Bowl, Uphill Travel, Upper Mountain); without the [*] in the root the engine would read only the first area, and 'Learning Areas'/'Lower Mountain'/'Sun Bowl'/'Upper Mountain' alone are the areas whose totalTrailsCount sums to the operator's TotalTrails. StatusEnglish ('open', 'closed') is read rather than Status ('Open', 'Closed'), the display text that follows the page language; 'closed_race_in_progress' and similar still resolve through 'closed', and 'opening' stays unknown because it contains 'open'. Rows against the operator's SnowReport at capture: lifts 14, exactly TotalLifts 14 and TotalOpenLifts 4 (American Express, URSA Express, Gondola, Snow Bowl Express); trail rows 117 after the area filter, 12 open, matching TotalOpenTrails 12 exactly — the operator's TotalTrails is 99 because it does not count the 17 glade trails, the six uphill routes, or 'Village Walk', all of which the feed still reports with statuses. The queue's 33 lifts and 201 pistes are the OSM counts, not the operator's winter list."
+}

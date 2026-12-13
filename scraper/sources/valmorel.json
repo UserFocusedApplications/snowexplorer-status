@@ -1,0 +1,45 @@
+{
+  "id": "valmorel",
+  "name": "Valmorel",
+  "scope": "Savoie, Frankreich — Valmorel, Doucy, Celliers",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/20046699"],
+  "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "[*].lifts",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "liftType",
+      "filter": {
+        "liftType": ["GONDOLA", "DETACHABLE_CHAIRLIFT", "CHAIRLIFT", "SURFACE_LIFT", "ROPE_TOW", "MAGIC_CARPET"]
+      },
+      "open": ["OPEN", "FORECAST"],
+      "closed": ["CLOSED", "OUT_OF_PERIOD"],
+      "unknown": ["DELAYED", "STOPPED", "UNDEF"]
+    },
+    "pistes": {
+      "root": "[*].trails",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "trailType",
+      "filter": {
+        "trailType": ["DOWNHILL_SKIING"]
+      },
+      "open": ["OPEN", "FORECAST"],
+      "closed": ["CLOSED", "OUT_OF_PERIOD"],
+      "unknown": ["DELAYED", "STOPPED", "UNDEF"]
+    }
+  },
+  "license": "Domaine Skiable de Valmorel, données Lumiplan",
+  "notes": "Valmorel is the western half of Le Grand Domaine (see le-grand-domaine.json, which reads it as part of a `parts` source together with Saint-François-Longchamp); this file publishes the Valmorel/Doucy/Celliers operator alone for relation/20046699. Source is the Lumiplan feed the resort's own trail-status page calls (lbm-lumiplan-api.vercel.app/pois?resort=884, the 'Valmorel' entry of the Labellemontagne resort selector). The answer is one array per sector — BEAUDIN, DOUCY/LANCHETTES, MADELEINE, PIERRAFORT MOTTET, plus CHEMIN PIETON and LIAISONS — so root is '[*].lifts' / '[*].trails'; reading a single sector would report a quarter of the resort. Both rules read the same one fetch, only the root differs. `filter` keeps the feed's mixed arrays apart: the trail sectors also carry snowparks, boardercross, fun zones and a pedestrian path, so only trailType DOWNHILL_SKIING counts as a piste (57 named runs), and the lift rule drops liftType CABRIOLET_GONDOLA — TELEBOURG, the village cabin car from Le Bourg Morel to the Crève-Coeur and Mottet hamlets, which is not one of the ski area's 30 lifts (30 rows remain, matching relation/20046699). Statuses are the feed's own: OPEN 'Ouvert', CLOSED 'Fermé', OUT_OF_PERIOD 'Fermé / Hors exploitation' (the whole domain reads this before its 18 Dec opening), FORECAST 'Prévision d'ouverture', DELAYED 'Retardé', STOPPED 'Arrêté'. FORECAST counts as open because it is the operator's planned opening for the day and its own counters count it, so the evening report does not read 0 open and trip the plausibility guard; DELAYED and STOPPED stay unknown (neither running nor shut for the season). No timestamp: lastModified sits on every row rather than the document, which a dotted `updated` path cannot reach.",
+  "engine_needs": [
+    "A `updated` path that reaches a field inside the rows (here `[*].lastModified`, the newest row wins) — the operator stamps each lift and piste instead of the document, so this source publishes no operator timestamp."
+  ]
+}

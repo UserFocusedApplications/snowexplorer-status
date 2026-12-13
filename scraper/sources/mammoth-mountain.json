@@ -1,0 +1,37 @@
+{
+  "id": "mammoth-mountain",
+  "name": "Mammoth Mountain",
+  "scope": "Kalifornien, USA — Mammoth Lakes",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["way/682231907"],
+  "url": "https://www.mtnpowder.com/feed?resortId=60",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": {
+        "Difficulty": ["Easiest", "Slightly Difficult", "Difficult", "Very Difficult", "Extremely Difficult", "Uphill Access", "Adventure Zone"]
+      },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "updated": "LastUpdate"
+  },
+  "license": "Mammoth Mountain's own mountain report (mtnpowder widget feed)",
+  "notes": "Alterra-Resort (Ikon Pass). Die Statusseite mammothmountain.com/on-the-mountain/mountain-report ist client-gerendert; sie trägt ihre Datenquelle selbst im __NEXT_DATA__ (mtnPowderInfo.winterSnowReportingUrl = mtnpowder.com/feed?resortId=60, im Sommer resortId=90), und genau dieser Feed wird hier gelesen — ohne Token, ohne Header-Tricks. Er teilt den Berg in 15 MountainAreas, von denen nur Main Lodge (12 Lifte), Canyon Lodge (10) und Eagle Lodge (3) Lifte führen; die übrigen (Main, Canyon, Eagle, Upper Mountain, Backside, Lincoln, Cloud Nine) sind reine Terrain-Zonen und in dieser Jahreszeit leer. Das [*] im root ist trotzdem nötig, sonst liest die Engine nur ein Lodge-Gebiet. Gelesen wird StatusEnglish ('open'/'closed'), nicht Status ('Open'/'Closed'): das ist das maschinenlesbare Feld, unabhängig von der Anzeigesprache. Lifte: 25 Zeilen, exakt die TotalLifts=25, die der Betreiber im SnowReport führt und die die Seite als '22/25 LIFTS OPEN' anzeigt — die 33 im Queue sind die OSM-Zählung; der Betreiber selbst führt 25, und die Differenz sind Anlagen, die OSM als Seilbahn führt, die im Statusreport aber nicht auftauchen. Pisten: der Feed führt 192 Trail-Zeilen, darin sind aber 10 Freestyle-Terrain-Parks und 2 Halfpipes, die der Betreiber getrennt als 'PARKS 8/10' und 'HALFPIPES 0/2' zählt; der filter behält deshalb nur die fünf Schwierigkeitsgrade, die 'Uphill Access'-Routen und die 'Adventure Zone'-Zonen (beide stehen auf der Seite in derselben Trail-Liste, u.a. Jill's Run Uphill Route) und lässt die Parks und Halfpipes draußen. Es bleiben 180 Zeilen gegen TotalTrails=181 des Betreibers — die eine Differenz ist 'Forest Trail', den der Feed als Difficulty 'Freestyle Terrain' führt, der Betreiber aber als Trail zählt; der filter kann nur eine Whitelist, keine Ausschlussliste, und ein zusätzliches Behalten von 'Freestyle Terrain' würde die zehn Parks mit hereiholen (192 Zeilen, 11 über dem Betreiberwert). 'hold' steht bewusst in keiner Liste: ein angehaltener Lift fällt auf unknown statt als geschlossen zu gelten."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bad-kleinkirchheim",
+  "name": "Bad Kleinkirchheim",
+  "scope": "Bad Kleinkirchheim – St. Oswald – Brunnach, Kärnten, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/341904633"],
+  "url": "https://badkleinkirchheim.com/skigebiet/pisten-anlagen/",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9" },
+  "extract": {
+    "updated": {
+      "selector": "div.infrastructures div.small.text-right",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{2}\\s+\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "table.lift tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(1) i", "@class"],
+      "open": ["fa-check"],
+      "closed": ["fa-times"]
+    },
+    "pistes": {
+      "rows": "table.slope tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(1) i", "@class"],
+      "open": ["fa-check"],
+      "closed": ["fa-times"]
+    }
+  },
+  "license": "Pisten- und Anlagenstatus der Bad Kleinkirchheimer Bergbahnen (badkleinkirchheim.com)",
+  "notes": "Die Statusseite ist serverseitig gerendert (TYPO3-Extension webx_feratel_infrastructure, Daten von Feratel) und enthaelt drei Tabellen: table.lift (Anlagen), table.slope (Abfahrten) und table.infrastructure (Snowpark, Rennen, Therme, Bob). Der Status steht nur im Icon der ersten Spalte: <i class=\"fa fa-check\"> = offen, <i class=\"fa fa-times\"> = geschlossen; es gibt keinen dritten Zustand, spaeter startende Anlagen (z.B. Kaiserburgbahn I/II ab 18.12.) stehen als geschlossen. Die vierte Spalte (geplante Betriebszeiten) wird bewusst nicht gelesen, sonst wuerde ein Datum wie 18.12.2026 als Statuswort missdeutet. Die Anlagentabelle listet 23 Zeilen (Nummern 1-25 mit Luecken bei 4 und 16; die Seite selbst zaehlt im Kopf 'Lifte x / 23'), die Pistentabelle 37 Zeilen inklusive Skiroute FIS K70 und Naturschneeroute, die dauerhaft geschlossen sind. Die 31 Lifte / 162 Pisten aus scraper/queue/bad-kleinkirchheim.json entsprechen nicht dieser Betreiberliste — vermutlich OSM-Zaehlung; massgeblich ist, was die Bergbahnen veroeffentlichen. Zeitstempel 'letztes Update: TT.MM.JJ HH:MM' steht in div.small.text-right oberhalb der Tabs."
+}

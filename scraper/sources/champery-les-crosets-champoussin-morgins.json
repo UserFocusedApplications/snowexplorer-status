@@ -1,0 +1,41 @@
+{
+  "id": "champery-les-crosets-champoussin-morgins",
+  "name": "Champéry – Les Crosets – Champoussin – Morgins",
+  "scope": "Valais, Schweiz (Portes du Soleil)",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/20949264"],
+  "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/champery/",
+  "lifts_urls": [
+    "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/champery/",
+    "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morgins/"
+  ],
+  "pistes_urls": [
+    "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/champery/",
+    "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morgins/"
+  ],
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    },
+    "pistes": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    }
+  },
+  "license": "Portes du Soleil – état des pistes et remontées (Télé Champéry-Crosets, Télémorgins)",
+  "notes": "The Swiss half of Portes du Soleil is published by the association on the same Woody/snowflake CMS as Avoriaz and Les Gets, split over two station pages: champery/ carries the Télé Champéry–Crosets domain (Champéry, Planachaux, Les Crosets; sector card 'Remontees champery', 17 lifts) and morgins/ carries Morgins plus the Champoussin lifts (sector card 'Remontees morgins', 19 lifts). val-dilliez-les-crosets-champoussin/ serves a byte-identical copy of the champery page, so it is not read twice. Each page has three sector cards ('Remontées mécaniques', 'Pistes', 'Liaisons'); rows are kept by the heading of the card they sit in, so cross-resort 'Liaisons' rows are deliberately not read as lifts or pistes. Status is the text of span.status: 'Ouverte' / 'Fermée'. 36 lifts and 53 pistes in total; the queue's 32 lifts appears to be the OSM figure and excludes the four magic-carpet/baby rows (baby planachaux, Kids club, fil neige, tapis mini-gourtet). The 202 piste figure is OSM's segment count, not the operator's named runs."
+}

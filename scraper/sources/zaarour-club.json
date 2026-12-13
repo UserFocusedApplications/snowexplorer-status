@@ -9,6 +9,7 @@
   ],
   "url": "https://zaarourclub.com/slopes",
   "kind": "html",
+  "zero_open_ok": true,
   "headers": {
     "Accept-Language": "en,fr;q=0.8,ar;q=0.6"
   },
@@ -32,5 +33,5 @@
     }
   },
   "license": "Zaarour Club – The Slopes (zaarourclub.com/slopes), operator's own lift status",
-  "notes": "The status lives in the 'Lifts' tab of the static /slopes page (Joomla/K2). Each lift is a div.catitem-view inside #lifts; div.status holds one span whose text is 'Open Lift' or 'Closed Lift'. The page legend uses the same two spans in .lifts-status .legend outside the cards, so the rows selector must stay scoped to #lifts .catitem-view and the status cell to .status span. The operator publishes six lifts for the station (Mountain Express, Blue Track, La Cabane, Red Rock, Magic Carpet 1/2) — the 37 in the resort metadata is the historic/OSM inventory, not what the station reports; the status page is authoritative for the lifts. No piste status is published anywhere on the site: the Trail Map tab is an image and the webcam page is image-only, so extract.pistes is omitted. The site is fully server-rendered (no JS needed) and answers a plain GET with a browser-like User-Agent."
+  "notes": "The status lives in the 'Lifts' tab of the static /slopes page (Joomla/K2). Each lift is a div.catitem-view inside #lifts; div.status holds one span whose text is 'Open Lift' or 'Closed Lift'. The page legend uses the same two spans in .lifts-status .legend outside the cards, so the rows selector must stay scoped to #lifts .catitem-view and the status cell to .status span. The operator publishes six lifts for the station (Mountain Express, Blue Track, La Cabane, Red Rock, Magic Carpet 1/2) — the 37 in the resort metadata is the historic/OSM inventory, not what the station reports; the status page is authoritative for the lifts. No piste status is published anywhere on the site: the Trail Map tab is an image and the webcam page is image-only, so extract.pistes is omitted. The site is fully server-rendered (no JS needed) and answers a plain GET with a browser-like User-Agent. zero_open_ok is set because the station closes completely out of season while the page keeps publishing all six lifts as 'Closed Lift'; without it the first all-closed run after a day with open lifts would be rejected as a broken extraction."
 }

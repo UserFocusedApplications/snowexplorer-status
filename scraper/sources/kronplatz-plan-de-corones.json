@@ -1,0 +1,35 @@
+{
+  "id": "kronplatz-plan-de-corones",
+  "name": "Kronplatz - Plan de Corones",
+  "scope": "Dolomiten, Italien — Südtirol (Bruneck, Olang, St. Vigil, Piculin, Gsies, Terenten)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/474258174"],
+  "url": "https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes/ski-lifts-winter",
+  "pistes_url": "https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes/ski-slopes",
+  "kind": "html",
+  "headers": { "Accept-Language": "en,de;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "table.live-table__table tr",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(4)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["open", "geöffnet", "offen", "in betrieb"],
+      "closed": ["closed", "geschlossen", "außer betrieb"],
+      "unknown": ["in preparation", "in vorbereitung", "planned", "geplant"],
+      "skip": "Sponata|Train"
+    },
+    "pistes": {
+      "rows": "table.live-table__table tr",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(4)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["open", "geöffnet", "offen"],
+      "closed": ["closed", "geschlossen"],
+      "unknown": ["in preparation", "in vorbereitung", "planned", "geplant"]
+    }
+  },
+  "license": "Resort's own report — Skirama Kronplatz / kronplatz.com",
+  "notes": "Status page https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes (German: /de/der-kronplatz/... — the CMS slugs differ per language, the English ones are stable). The landing page only embeds an intermaps iframe (id='intermap-iframe', winter.intermaps.com/kronplatz, data at /kronplatz/data?lang=de with popup.title/popup.status and a top-level lastUpdate) and has no status table of its own; the two sub-pages 'Ski Lifts' and 'Slopes' carry the server-rendered table 'table.live-table__table' (data-live-table-sort), one <tr> per row, header cells are <th> so the header row drops out because it has no second <td>. Lifts: No. | Name | Typ | Status | Timetable | Info — the status cell is the whole state and nothing else (the planned opening date for a closed lift sits in the Info column, e.g. Berglift '18/12/2026', so it can never be read as open). Pistes: No. | Name | Difficulty | Status | Length | Altitude | Info. On 13 Dec 2026 19:15 the lift table held 35 rows (32 open / 3 closed: Berglift, Riepenlift, Antermoia) of which 3 are not lifts by the operator's own Typ column — two 'Skibus' rows for the Sponata/Piculin connection ('Piculin-Sponata / Sompunt', 'Sompunt / Sponata-Piculin') and 'Train Vierschach - Percha', the Pustertal railway — so they are skipped by name and the file reports the 32 real lifts, which is exactly the set the intermaps map draws. The slope table held 50 rows (47 open / 3 closed: 55 Berglift, 51 Riepen, 59 Antermoia); the operator counts 52 pistes, the table lists 50 named ones. Cross-check against Open Data Hub (rawfilter=eq(Mapping.dss.regionId,\"2\") on source=dss, the syntax alta-badia.json documents): 35 lifts, 32 open, same three closed, and 59 slopes of which 11 closed — ODH adds the connection slopes ('Verbindung St. Vigil', 'Bus - Piculin', ...) and disagrees on 4 Herrnegg, which this page and the map both show open, so the resort's own table is used. No operator timestamp is published on these pages, so reportedAt stays null; the intermaps feed (lastUpdate) is the same data with fewer rows if a stamp is ever needed. dolomitisuperski.com answers 403 behind Cloudflare to a plain client. The queue's 'pistes: 234' is not this page's slope count."
+}

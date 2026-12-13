@@ -1,0 +1,34 @@
+{
+  "id": "deer-valley-resort",
+  "name": "Deer Valley Resort",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/682241434"],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=8zk0rB6eD5vUFSnE3svXQaj2JlVyp0Nhi2m3SbwJCUQ&resortId[]=49",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": "LastUpdate",
+    "lifts": {
+      "root": "Resorts.0.MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    },
+    "pistes": {
+      "root": "Resorts.0.MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    }
+  },
+  "license": "Deer Valley Resort's own Mountain Report (mtnpowder feed)",
+  "notes": "deervalley.com/explore-the-mountain/mountain-report renders an empty div#root and fills it with a React bundle from v4.mtnfeed.com; the bundle reads its config from v4.mtnfeed.com/resorts/deer-valley.json (resortIds [49], bearer token) and then fetches this mtnpowder feed. The token is the Alterra-wide one published in that config and the feed answers every resort without it, so resortId[]=49 pins the response to winter Deer Valley ('Deer Valley Summer' is a separate entry in the same feed). Lifts and trails are split per mountain area (Bald Mountain, Flagstaff, Park Peak, Keetley, ...); the [*] wildcard flattens all 18 areas, eight of which (the SUMMIT/BASE/MID-MOUNTAIN headings plus Dining, Shopping, Resources and Adventures) carry no lifts. Status words are Open/Closed/Delayed, read from StatusEnglish so the comparison is case-exact; a delayed East Village Gondola maps to unknown rather than closed. 33 lifts and 234 named runs in the report versus 34/402 in the queue: the queue counts OSM lift ways and piste segments, the report lists the resort's own chairs and named runs."
+}

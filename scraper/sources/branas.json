@@ -1,0 +1,32 @@
+{
+  "id": "branas",
+  "name": "Branäs",
+  "scope": "Branäs, Värmland, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1274870476"],
+  "url": "https://www.branas.se/skidakning-i-branas/backar-och-vader/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": "table.slopes-table--lifts tr[data-openess]",
+      "name": ".bold-text",
+      "status": ["td:last-child", "text"],
+      "kind": ["td.slopes-table--description", "text"],
+      "open": ["Öppen"],
+      "closed": ["Stängd", "Tekniskt fel"],
+      "unknown": ["Prognos", "Öppnar"]
+    },
+    "pistes": {
+      "rows": "table.slopes-table--slopes tr[data-openess]",
+      "name": ".bold-text",
+      "status": ["td:last-child", "text"],
+      "open": ["Öppen"],
+      "closed": ["Stängd", "Tekniskt fel"],
+      "unknown": ["Prognos", "Öppnar"]
+    }
+  },
+  "license": "Branäs – lift- och backstatus",
+  "notes": "Server-rendered page (no JavaScript needed). The same document carries five tables: slopes-table--slopes (53 pistes), slopes-table--lifts (33 lifts), slopes-table--trails (6 cross-country trails) plus two empty area tables. Only the lift and piste tables are read; the trails table uses the same markup and would otherwise leak 'Blått spår' etc. into the lift list. Each data row is <tr data-openess=\"1|7|9|10\"> — 1 open, 10 closed, 9 forecast, 7 'Öppnar' — but the attribute is NOT used as the status source: its values are the strings '1' and '10', and the engine's word lists match by substring, so open:'1' would also match '10'. The last cell's text carries the operator's own Swedish word instead (Öppen: HH:MM–HH:MM / Stängd / Prognos 18 dec / Öppnar 18 dec / Tekniskt fel). Status must be read from td:last-child, not from a bare .slopes-status-text: the description cell (td.slopes-table--description) holds an EMPTY <span class=\"slopes-status-text\"></span> placeholder, which a bare selector returns first — that made Storbacken, an open piste, read blank. 'Tekniskt fel' (X3. Solbandet, technical fault) is mapped to closed, since the lift is not running; 'Prognos'/'Öppnar' are goals for a later date and stay unknown. The operator publishes no update stamp ('uppdaterad' appears nowhere on the page), so 'updated' is omitted; each lift row instead carries its own opening hours. On 2026-12-13 the page read 20/33 lifts open and 28/53 pistes open, matching the resort's advertised 33 lifts. The queue's 178 pistes is an OSM piste-segment count, not the operator's slope list — the page lists 53 rows, including the five Skidväg ski roads and the fun parks, which the operator counts as slopes. The lift type column (Knapplift/Stollift/Gondollift/Åkband/Replift/Ankarlift) is read as 'kind'."
+}

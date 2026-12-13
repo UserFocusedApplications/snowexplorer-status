@@ -1,0 +1,38 @@
+{
+  "id": "palisades-tahoe-olympic-valley",
+  "name": "Palisades Tahoe Olympic Valley",
+  "scope": "Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/13336421"],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=Y26uNVrzhDYinDaF3moN4v_IXa-H07iIlS8pWZHOVOY&resortId[]=61",
+  "kind": "json",
+  "headers": { "Accept-Language": "en" },
+  "extract": {
+    "lifts": {
+      "root": "Resorts.0.MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "Status",
+      "kind": "LiftType",
+      "filter": {
+        "MountainAreaName": ["Palisades Peak", "Emigrant Peak", "High Camp", "Granite Peak", "Snow King Peak", "KT Peak"]
+      },
+      "open": ["Open"],
+      "closed": ["Closed"]
+    },
+    "pistes": {
+      "root": "Resorts.0.MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "Status",
+      "kind": "Difficulty",
+      "filter": {
+        "MountainAreaName": ["Palisades Peak", "Emigrant Peak", "High Camp", "Granite Peak", "Snow King Peak", "KT Peak", "Terrain Parks"]
+      },
+      "open": ["Open"],
+      "closed": ["Closed"]
+    },
+    "updated": "Resorts.0.SnowReport.LastUpdate"
+  },
+  "license": "Palisades Tahoe mountain report via mtnpowder feed",
+  "notes": "Same mtnpowder v3 feed as the overview file palisades-tahoe.json (resortId 61, public widget bearer token, not a credential), but this file covers only the Olympic Valley half of the resort. The feed splits both mountains into 18 MountainAreas and every lift and trail carries its MountainAreaName, so the filter keeps the six Olympic Valley areas (Palisades Peak, Emigrant Peak, High Camp, Granite Peak, Snow King Peak, KT Peak) plus Terrain Parks on the piste side (Belmont Park, Gold Coast Park, High Camp Start Park, Riviera Boardercross, SnoVentures Start Park — all Olympic Valley). The three Alpine Meadows areas — Summit Peak, Scott/Lakeview Peak, Sherwood Bowl — are excluded here and stay in the overview file; without the filter this source would report both mountains (39 lifts) under one osmID. Two things to know: the feed lists the Base to Base Gondola twice, once per mountain, and the Olympic Valley entry ('… to Alpine', in KT Peak) is the one kept; and the operator's report does not publish the five children's magic carpets that OSM has inside the relation polygon (Boone, Murphy, Tucker, Wylee, Snow Venture Carpet) nor the two aerialway=station ways, so this source reads 26 lifts against the 32 in the queue, which is the OSM count of the polygon (30 named aerialways plus 2 station ways in the relation's bounds). Pistes are the operator's own named runs for those areas — 192, five of them terrain-park trails — not the 152 OSM downhill segments the queue counts; Big Sky's file draws the same line. LiftType (e.g. 'High-Speed 6 Chair', 'Magic Carpet') is passed through as kind; Difficulty ('Intermediate', …) is the piste kind. Status words are the feed's own Open/Closed; 'Open to Mid-Station Only' would count as open via substring, but it only appears on Alpine's Treeline Cirque and is filtered out here."
+}

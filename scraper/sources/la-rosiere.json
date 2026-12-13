@@ -1,0 +1,36 @@
+{
+  "id": "la-rosiere",
+  "name": "La Rosière",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5752780"],
+  "url": "https://www.larosiere.net/ouverture-des-pistes/",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.remontee",
+      "name": ["span.titre", "text"],
+      "status": ["i[class*=icon-statut]", "@class"],
+      "kind": ["span.propriete", "@title"],
+      "open": ["icon-statut-ouvert"],
+      "closed": ["icon-statut-ferme"]
+    },
+    "pistes": {
+      "rows": "li.piste",
+      "name": ["span.titre", "text"],
+      "status": ["i[class*=icon-statut]", "@class"],
+      "kind": ["span.difficulte", "@title"],
+      "skip": "^PARCOURS",
+      "open": ["icon-statut-ouvert"],
+      "closed": ["icon-statut-ferme"]
+    },
+    "updated": {
+      "selector": "div.intro",
+      "pattern": "Dernière mise à jour\\s*:\\s*(.+)"
+    }
+  },
+  "license": "Bulletin d'ouverture officiel La Rosière – Espace San Bernardo (larosiere.net)",
+  "notes": "Page « Ouverture des pistes » du site officiel de la station, servie en HTML par le serveur : chaque remontée est un li.remontee (38 lignes), chaque piste un li.piste (100 lignes), regroupés par secteur (LA ROSIERE, FORT, MONT-VALAISAN côté français ; BELVEDERE, LES SUCHES-CHAZ DURA, ARGILLIEN-ARNOUVAZ, LA THUILE-LES SUCHES côté italien). L'état n'est pas dans le texte mais dans la classe de l'icône i.icon-statut-ouvert / i.icon-statut-ferme ; l'infobulle donne le libellé (« Ouvert », « Ouverture décalée », « Fermé plusieurs jours », « Hors exploitation »). Lire la classe et non l'infobulle est indispensable : « Ouverture décalée » contient « ouvert » et serait comptée ouverte alors que l'exploitant la compte fermée (0/97 pistes et 2/38 remontées ouvertes à 18h42). Les mots open/closed sont donc les noms de classe, pas les libellés. Le type de remontée est le title du premier span.propriete (Télésiège débrayable, Téléski, Télécabine…), la difficulté de piste le title de span.difficulte (Verte, Bleue, Rouge, Noire). Les trois « PARCOURS … » du secteur ski de randonnée (PARCOURS A SERGE, PARCOURS DU ROC, PARCOURS FRONTALIER/DE LA REDOUTE) sont exclus par skip : ce sont des itinéraires de randonnée, et c'est bien 97 pistes une fois exclus, exactement le total affiché par l'exploitant. La page couvre tout l'Espace San Bernardo, y compris les remontées et pistes de La Thuile (Italie), d'où 38 remontées et 97 pistes contre 30 et 253 dans la file d'attente (décompte OSM de la seule relation française) : c'est le bulletin officiel de l'espace skiable commun, on garde les deux versants. Pas de cookie ni de JavaScript nécessaire, mais le certificat de www.la-rosiere.com est auto-signé — utiliser larosiere.net."
+}

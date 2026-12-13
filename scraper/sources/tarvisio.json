@@ -1,0 +1,30 @@
+{
+  "id": "tarvisio",
+  "name": "Tarvisio",
+  "scope": "Tarvisiano, Friaul-Julisch Venetien, Italien — Monte Lussari, Priesnig, Duca d'Aosta, Florianca, Campi Scuola",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/601126670"],
+  "url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9" },
+  "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=1",
+  "extract": {
+    "lifts": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*=\"tablerowname\"] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"]
+    },
+    "pistes": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*=\"tablerowname\"] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"]
+    }
+  },
+  "license": "Resort's own report — PromoTurismoFVG Infoneve (turismofvg.it)",
+  "notes": "Betreiber ist PromoTurismoFVG; dessen Infoneve-Widget liegt auf turismofvg.it/montagna365/tarvisio und laedt die Tabellen serverseitig ueber /montagna/infoneve?hub=tarvisio&day=today&type=N. type=4 ist der Tab 'Impianti Tappeti' (Lifte und Foerderbaender), type=1 der Tab 'Piste'; beide werden ohne JavaScript und ohne XHR-Header als vollstaendiges HTML ausgeliefert, deshalb url + pistes_url mit derselben Zeilenregel. Der Zustand steht nur in der Klasse des Icon-Spans ('o-status o-status--open' / 'o-status o-status--close'), gelesen mit @class auf span.o-status; die Zelle selbst ist leer. Die Zeile enthaelt den Namen zweimal (Portrait- und Landscape-Layout), div[class*=\"tablerowname\"] span greift bewusst das erste Vorkommen, also das Portrait-Layout. Kein Betreiber-Zeitstempel auf der Seite. Stand 13 Dec 2026 20:05: 12/13 Lifte offen (inkl. 3 Tappeti, geschlossen nur 109 Seggiovia Nuova Tarvisio) und 20/26 Pisten offen (6 geschlossen: 3 Dell'Angelo, 7 Pista D, 8 Pista C, 8a C2, 9 Pista A, d Skiweg B). Die Kopfzeile der Seite traegt zusaetzlich den Hinweis 'Chiuse piste MALGA - FORESTA E A'; die Tabelle selbst fuehrt Foresta und Malga als offen, gelesen wird die Tabelle, nicht der Freitext. Die 32 Lifte aus der Queue sind eine Katalogzahl (OSM zaehlt auch Schlepplifte und Anlagen ausserhalb des aktuellen Berichts); der Betreiber fuehrt live 10 Lifte + 3 Tappeti = 13 Zeilen und 26 Pisten, mehr Statuszeilen gibt es auf der Seite nicht. Kein engine_needs."
+}

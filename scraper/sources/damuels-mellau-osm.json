@@ -1,0 +1,32 @@
+{
+  "id": "damuels-mellau-osm",
+  "name": "Skigebiet Damüls-Mellau",
+  "scope": "Damüls – Mellau – Faschina, Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/19792988"],
+  "url": "https://winter.intermaps.com/damuels_mellau_faschina/data?lang=de",
+  "kind": "json",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["closed"],
+      "kind": "subtitle"
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["closed"],
+      "kind": "subtitle"
+    }
+  },
+  "license": "Damülser Seilbahnen GmbH & Co KG / Bergbahnen Mellau GmbH & Co KG – intermaps Panorama",
+  "notes": "Second source for relation/19792988 next to damuels-mellau.json (Micado): this one reads the intermaps data feed that the resort's own interactive panorama (winter.intermaps.com/damuels_mellau_faschina, embedded on damuels-mellau.at and damuels.at) is built from. The feed is OSM-derived (ski-arlberg.json uses the same family of feed) and carries every lift/slope of the Schneereich Damüls-Mellau-Faschina in one document: 28 lifts, 65 pistes. It therefore includes the Faschina-Fontanella lifts, which the OSM site relation/19792988 itself excludes (that is the separate object relation/6940815); the operator does not publish a Damüls-Mellau-only feed, so the whole connected area is read. lastUpdate is the panorama's own stamp (ISO 8601, no timezone). Names come from popup.title ('6er Sesselbahn Elsenkopf'), status from the flat status field (open/closed); subtitle is the lift/piste type. The queue's 33 lifts are OSM member counts, not the operator's published list."
+}

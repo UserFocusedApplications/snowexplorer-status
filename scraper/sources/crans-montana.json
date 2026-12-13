@@ -1,0 +1,48 @@
+{
+  "id": "crans-montana",
+  "name": "Crans-Montana",
+  "scope": "Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/3162703"],
+  "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
+      "extract": {
+        "lifts": {
+          "rows": "#collapseSKI_ALPIN div.item_cma",
+          "name": [".tx_cma", "text"],
+          "status": [".badge", "text"],
+          "open": ["ouvert"],
+          "closed": ["fermé"],
+          "unknown": ["préparation"],
+          "skip": "^(Crans-Merbé-Cry d'Er|Montana - Arnouva|Barzettes-Marolires-Violettes|Funitel Violettes-Plaine-Morte)$"
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://connect.spotlio.com/integration/skitude/v2/integrationsData?api=&resortUuid=8a92942ab3ba0dae7198913ace8b83d9cf19d276e0cf301fac1e94bbab82d4d3",
+      "extract": {
+        "pistes": {
+          "root": "facilities[*].list",
+          "name": "name",
+          "status": "state",
+          "filter": { "type": ["slope"] },
+          "open": ["open"],
+          "closed": ["closed"],
+          "unknown": ["in-preparation"]
+        }
+      }
+    }
+  ],
+  "engine_needs": [
+    "extract.*.filter should AND its fields (or offer a season field): the Spotlio feed lists every lift once with timeofyear winter and once with timeofyear summer, so type=lift AND timeofyear=winter is needed to read the 24 lifts; today the filter ORs its fields, which would keep every winter row (lifts, slopes and itineraries) and duplicate the five summer lifts."
+  ],
+  "license": "Crans-Montana Tourisme & Congrès / Crans-Montana Aminona (CMA) SA",
+  "notes": "Two sources, one operator: the tourism office's page prints the alpine lifts server-side out of CMA's feed (24 lifts, matching the page's own '0/24 ouverte(s)'), the lift company's Spotlio endpoint carries the pistes. The lift accordion #collapseSKI_ALPIN holds 28 .item_cma rows: four are untyped summary rows for the two access routes ('Accès au domaine skiable': Crans-Merbé-Cry d'Er, Montana - Arnouva, Barzettes-Marolires-Violettes; 'Accès au glacier': Funitel Violettes-Plaine-Morte) that repeat lifts listed again with their type prefix further down, hence the skip regex. Statuses are the badge text: Ouvert / Fermé / En préparation. The slope feed lists 73 slopes (all winter) with state open/closed/in-preparation; the lifts in that same JSON cannot be read cleanly with the current engine because each lift exists twice (timeofyear winter and summer) and extract.lifts.filter ORs its fields, so lifts come from the HTML part instead."
+}

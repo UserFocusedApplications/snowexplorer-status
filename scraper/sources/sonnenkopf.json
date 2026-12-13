@@ -1,0 +1,55 @@
+{
+  "id": "sonnenkopf",
+  "name": "Sonnenkopf",
+  "scope": "Klösterle am Arlberg (Sonnenkopf), Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539409756"
+  ],
+  "url": "https://winter.intermaps.com/sonnenkopf/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "updated": "lastUpdate"
+  },
+  "license": "Bergbahnen Sonnenkopf / intermaps live map data (interaktiver Pistenplan auf sonnenkopf.com)",
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die sonnenkopf.com als iframe einbettet (winter.intermaps.com/sonnenkopf, kein eigener Host sonnenkopf.intermaps.com — der Name löst nicht auf). Ein Request liefert lifts[] (10) und slopes[] (23) mit popup.title, popup.status und popup.subtitle sowie lastUpdate. Die offizielle Seite sonnenkopf.com/de/skigebiet-sonnenkopf/lifte-pisten.html nennt '30 Pistenkilometer | 8 Liftanlagen'; das Feed zählt zwei mehr, weil Übungslift (Zauberteppich) und Verbindungslift mitlaufen — beide gehören zum Operator, darum bleiben sie drin. Die 37 Lifte / 137 Pisten im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl. slopes[] enthält vier Skirouten (subtitle 'Skirouten'); sie zählen als Pisten, weil der Betreiber sie in seiner eigenen Liste führt, difficulty ist bei ihnen leer, deshalb kommt der kind aus popup.subtitle ('Pisten, leicht/mittel/schwer', 'Skirouten') statt aus popup.additional-info.difficulty, das bei den Skirouten 'None' liefern würde. Am 13.12.2026 meldet das Feed alles geschlossen und lastUpdate 2026-12-02T14:31:05; das ist korrekt, die Saison läuft laut Startseite erst vom 15.12.2026 bis 11.04.2027 ('Das Skigebiet ist derzeit geschlossen und Sie sehen keinen aktuellen Pistenstatus. Die nächste Aktualisierung erfolgt zum Saisonstart.'). Der Übungshang trägt als einzige Zeile den Operator-Status 'unknown'. lastUpdate (ISO, Europe/Vienna, ohne Zeitzonen-Suffix) landet als operatorUpdatedAt."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "schmittenhohe-zell-am-see",
+  "name": "Schmittenhöhe Zell am See",
+  "scope": "Zell am See – Kaprun, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/319914086"],
+  "url": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "#tab-text-img tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td.state-icon-container i.icon", "@aria-description"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"],
+      "unknown": ["in Vorbereitung"],
+      "kind": ["td:nth-of-type(3) i", "@aria-description"]
+    },
+    "pistes": {
+      "rows": "#tab-table tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td.state-icon-container i.icon", "@class"],
+      "unknown": ["blink"],
+      "open": ["offen"],
+      "closed": ["gesperrt"],
+      "kind": ["td:nth-of-type(2) i", "@aria-label"]
+    }
+  },
+  "license": "Schmittenhöhe Bergbahnen – schmitten.at, Öffnungszeiten der Anlagen & Pisten",
+  "notes": "Die Seite liefert die Tabellen serverseitig (kein JS, kein XHR): Reiter 'Anlagen' = id tab-text-img (27 Zeilen, Spalten Status/Seilbahn/Anlagentyp/Saison- und Öffnungszeiten), Reiter 'Pisten' = id tab-table (52 Zeilen, Spalten Status/Pisten). Der dritte Reiter (tab-webcam-map, Highlights wie Aussichtsplattform, Ausstellung, Höhenloipe) ist weder Lift noch Piste und wird bewusst nicht gelesen. Bei den Liften steht der Status als aria-description am Icon ('geöffnet', 'geschlossen', 'in Vorbereitung'); bei den Pisten fehlt aria-description, dort traegt nur die Klasse den Zustand: icon-status-offen = offen, icon-status-gesperrt = geschlossen, und 'in Vorbereitung' ist icon-status-offen PLUS icon--blink (deshalb steht 'blink' in unknown, sonst würde eine geplante Piste als offen gelesen). Die Pisten-Zeilen tragen zusätzlich ein Schwierigkeits-Icon mit aria-label (leicht/mittel/schwer), das als kind mitgeht; Pisten mit zwei Schwierigkeitsabschnitten erscheinen deshalb zweimal unter demselben Namen. Liftnamen enthalten die Nummer aus dem Pistenplan ('7 Schmittenhöhebahn') – so beschriftet der Betreiber sie selbst. Die Seite hat KEINEN Aktualisierungs-Stempel. Nach 17:00 setzt der Betreiber alle Pisten auf 'gesperrt' (Pistensperre für die Präparierung), die Liftzeilen bleiben davon unberührt; die Cron-Läufe um 08:20/09:40/13:40 CET liegen innerhalb der Betriebszeit. Der Betreiber weist 27 Lifte aus (die Zahl 37 im Queue-Eintrag stammt aus OSM inkl. Teilstrecken/Tellerlifte), die Seite listet genau diese 27."
+}

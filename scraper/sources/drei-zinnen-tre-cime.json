@@ -1,0 +1,33 @@
+{
+  "id": "drei-zinnen-tre-cime",
+  "name": "Drei Zinnen - Tre Cime",
+  "scope": "Dolomiten, Italien — Südtirol (Sexten, Innichen, Toblach, Niederdorf, Prags, Kreuzbergpass) und Belluno (Padola)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/7751878"],
+  "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&rawfilter=or(eq(Mapping.dss.regionId,%227%22),eq(Mapping.dss.skiresort_pid,%22152%22))&language=de&fields=Id,Shortname,IsOpen",
+  "pistes_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&rawfilter=or(eq(Mapping.dss.regionId,%227%22),eq(Mapping.dss.skiresort_pid,%22152%22))&language=de&fields=Id,Shortname,IsOpen",
+  "kind": "json",
+  "headers": { "Accept": "application/json" },
+  "extract": {
+    "lifts": {
+      "root": "Items",
+      "name": "Shortname",
+      "status": "IsOpen",
+      "open": ["1", "true"],
+      "closed": ["0", "false"]
+    },
+    "pistes": {
+      "root": "Items",
+      "name": "Shortname",
+      "status": "IsOpen",
+      "open": ["1", "true"],
+      "closed": ["0", "false"]
+    }
+  },
+  "engine_needs": [
+    "A name spec that reads only an element's own text and ignores nested children, e.g. [\"div.col-span-9\", \"text\", \"direct\"]. dreizinnen.com repeats each lift's opening hours in a mobile-only <div class=\"md:hidden\"> inside the name cell, so a plain CSS read returns \"Kreuzberg 08:00 - 16:30\" and the operator's own table (30 lifts, 81 pistes, live) cannot be used."
+  ],
+  "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dreizinnen.com, 3 Zinnen AG)",
+  "notes": "Official live status page of the operator: https://www.dreizinnen.com/de/die-bergbahnen/info-service/lift-info (it: /it/impianti-di-risalita/info-e-assistenza/info-impianti), piste table /de/skifahren/skifahren/pisten. Both are server-rendered by Symfony UX LiveComponents (no JavaScript, every row is a div[data-live-name-value=\"Live:Facility\"]), and on 13 Dec 2026 20:10 they showed 26/30 lifts open and 71% of the pistes. Their markup cannot be read with the current engine: each lift row repeats the opening hours in a mobile-only div inside the name cell, so a CSS name read returns \"Kreuzberg 08:00 - 16:30\" (see engine_needs). The same report is published as open data — the Dolomiti Superski dss dataset in the Open Data Hub Tourism API (CC0, LicenseHolder dolomitisuperski.com), the source dolomiti-superski.json already uses for all twelve areas. Every active DSS lift carries a top-level IsOpen boolean and a Shortname; the engine maps True/False to 1/0. Region filter: Mapping.dss.regionId 7 is 3 Zinnen and yields 28 lifts; the two lifts of the Padola/Croda Rossa side (Col d'la Tenda, Cenerentola, season 19/12/26-14/03/27) are filed under regionId 0 with skiresort_pid 152, so the filter is or(regionId=7, skiresort_pid=152) and the file reads all 30. Checked name by name against the operator table at 20:20: all 30 statuses agree (26 open: Kreuzberg, Rotwand, Rotwandwiesen, Porzen, Heinrich Harrer, Brugger, both Waldheim, Signaue, Helmjet, Hawaii, Helmissimo, Mittelstation, Übungslift, Hasenköpfl, Wiese, Raut, Haunold, Untertal, Lärchen, Erschbaum, Trenker, Sonnleiten, Kameriot, Stiergarten, Drei Zinnen; 4 closed: Doris, Rienz, Col d'la Tenda, Cenerentola). The queue's 31 lifts is the Dolomiti Superski table, which also lists the Versciaco-Perca train; the feed has no row for it, so 30 is the full lift inventory. Pistes come from the same dataset's slopes tag: 86 rows, 61 open / 25 closed = 70.9%, matching the operator's 71% geöffnet. Two of the 86 are the toboggan runs Rodelbahn Haunold and Rodelbahn Rotwand, which DSS tags as slopes — the aggregate dolomiti-superski.json carries the same two rows; the operator's own piste table (81 rows) has the same pistes without them but under German spellings (Übungslift, Lärchen, Hasenköpfl, Cross-Slope). Names are the operator's Shortname in DSS spelling, so 'Waldheim' (Skilift + Förderband), 'Sonnleiten', 'Uebungslift' and 'Variante Family Drei Zinnen' each appear twice as different facilities; the generated ids stay unique. The feed carries no operator timestamp."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "vail",
+  "name": "Vail Mountain",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/531009607"],
+  "url": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Vail Mountain terrain and lift status",
+  "notes": "Vail Resorts, same platform as Breckenridge and Northstar: Akamai answers every plain HTTP request (curl, with or without browser headers) with a 457-byte 'Access Denied' page and the tables only exist after the page's JavaScript has filled them, so kind is browser. Lifts: 34 rows in .liftStatus__lifts__row, state is a class on the leading icon (icon-status-open / icon-status-closed); the second icon names the lift type (icon-lift-*) and is ignored by the [class*='icon-status-'] prefix. The name must come from the first .liftStatus__lifts__row__title span — the opening hours sit in a second span with the identical class. Pistes: 277 rows in .trailStatus__trails__row, split over thirteen winter area panels (Blue Sky Basin, China Bowl, Game Creek Bowl, Golden Peak, Lionshead, Mid-Vail, Mongolia Bowl, North East Bowl, Siberia Bowl, Sun Down Bowl, Sun Up Bowl, Tea Cup Bowl, Vail Village); the fourteenth panel 'All Summer Terrain' renders empty in winter and contributes no rows. A trail row leads with its status icon and follows it with the difficulty icon, both icon-status-*, so the selector takes the first match, which is the status. The queue's 33 lifts / 360 pistes are OSM counts: the resort lists 34 lifts (Adventure Ridge Tubing #28 is a conveyor the resort counts) and names trails per segment, so its 277 named runs are fewer than OSM's piste ways. zero_open_ok is set because Vail closes every lift outside operating hours, which would otherwise trip the open-fell-to-zero guard every evening."
+}

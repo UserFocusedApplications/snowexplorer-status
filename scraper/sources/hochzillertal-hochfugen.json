@@ -1,0 +1,55 @@
+{
+  "id": "hochzillertal-hochfugen",
+  "name": "Hochzillertal-Hochfügen",
+  "scope": "Kaltenbach, Hochfügen, Aschau im Zillertal — Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/5675207"
+  ],
+  "url": "https://zillertal.intermaps.com/hochfuegen/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "updated": "lastUpdate"
+  },
+  "license": "Hochzillertal Bergbahnen / Hochfügen Bergbahnen — intermaps live map data (Pistenplan auf hochzillertal.com)",
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die hochzillertal.com unter /skiregion/pistenpanorama als iframe einbettet. Die Website selbst rendert keinen Status; der dort verlinkte Schneebericht (sdds4.intermaps.com/best_of_zillertal) zeigt nur die Summen je Teilgebiet (Hochzillertal 13/25 Lifte, Hochfügen 10/12 = 23/37) und keine einzelnen Anlagen. Der Feed zillertal.intermaps.com/hochfuegen/data enthält beide Teilgebiete in einem Dokument: lifts[] (37) und slopes[] (50), jeweils mit popup.title, popup.status und popup.subtitle; der json-Modus des Engines liest die verschachtelten popup-Pfade direkt. Wichtig: die Karte hochzillertal_spieljoch (das iframe-Ziel der Seite) enthält zusätzlich das separate Skigebiet Spieljoch/Fügen (47 Lifte) und wäre für diesen OSM-Datensatz zu viel; hochfuegen ist die richtige, auf Hochzillertal-Kaltenbach plus Hochfügen beschränkte Karte. slopes[] enthält auch Skirouten, Funpark und die geplante Piste '10a Projekt'; alle bleiben drin, weil der Betreiber sie selbst in der Pistenliste führt. lastUpdate (ISO, Europe/Vienna) wird als updated gelesen; am 13.12.2026 17:20 standen 23/37 Lifte offen, passend zum Schneebericht. Die 35 Lifte im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl."
+}

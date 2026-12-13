@@ -1,0 +1,55 @@
+{
+  "id": "grand-tourmalet",
+  "name": "Grand Tourmalet",
+  "scope": "Hautes-Pyrénées, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/2927196"
+  ],
+  "url": "https://www.n-py.com/fr/grand-tourmalet/infos-neige",
+  "kind": "text",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"sector\\\\\":\\\\\"[^\\\\\"]*\\\\\",\\\\\"status\\\\\":\\\\\"(?P<status>[A-Z_]+)\\\\\",\\\\\"type\\\\\":\\\\\"(?P<kind>GONDOLA|DETACHABLE_CHAIRLIFT|CHAIRLIFT|SKI_LIFT|MAGIC_CARPET|ROPE_TOW|TRAM)\\\\\"",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "out_of_period",
+        "delayed"
+      ],
+      "unknown": [
+        "in_prevision"
+      ]
+    },
+    "pistes": {
+      "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"sector\\\\\":\\\\\"[^\\\\\"]*\\\\\",\\\\\"status\\\\\":\\\\\"(?P<status>[A-Z_]+)\\\\\",\\\\\"difficulty\\\\\":\\\\\"(?P<kind>[A-Z]+)\\\\\",\\\\\"type\\\\\":\\\\\"DOWNHILL\\\\\"",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "out_of_period",
+        "delayed"
+      ],
+      "unknown": [
+        "in_prevision"
+      ]
+    },
+    "updated": {
+      "selector": "div.relative.w-full.z-10 span.whitespace-nowrap",
+      "pattern": "Dernière mise à jour le ([^<]+)"
+    }
+  },
+  "license": "Grand Tourmalet / N'PY — Infos neige (n-py.com)",
+  "notes": "Grand Tourmalet's own live report on the N'PY platform. The page is a Next.js App Router server component: there is no status table in the initial DOM and no XHR — the browser only shows the 'Détails' modal because the whole list is already in the RSC flight payload (self.__next_f.push) as JSON escaped inside a JS string (\\\"name\\\":\\\"TC Tournaboup\\\",...). The engine has no flight parser, so this source reads those escaped objects with two text patterns: the lift pattern requires a lift type from the schema enum, the piste pattern requires difficulty plus type DOWNHILL, so neither matches the snowshoe trails or the fun zones that share the payload. Both patterns rely on the field order name, sector, status, (difficulty,) type, which is how the server component serializes them; if a run ever returns zero rows, that order is the first thing to re-check. Counts at the time of writing (13 Dec 2026, before the 19 Dec opening): 27 lifts and 51 alpine pistes, all OUT_OF_PERIOD; the page also reports 4 snowshoe trails and 7 fun zones that are deliberately not read. The operator's lift/piste list is smaller than the queue's OSM counts (33/99): OSM counts every lift and every trail segment of both sectors (Barèges and La Mongie), while the N'PY list is the operated domain. Status enum: OPEN, CLOSED, DELAYED, OUT_OF_PERIOD, IN_PREVISION; OUT_OF_PERIOD (off-season) and DELAYED count as closed, IN_PREVISION ('En prévision', the operator's forecast for the day) as unknown, matching the summary badges. zero_open_ok is set because the report is read outside the lift day and out of season, when every lift legitimately shows CLOSED or OUT_OF_PERIOD; without it an evening run after a skiing day would trip the open-fell-to-zero guard. The live stamp sits in the header badge ('Dernière mise à jour le 13 décembre 2026 à 20:00').",
+  "engine_needs": [
+    "A Next.js/RSC kind: parse the self.__next_f.push flight payload of an App Router page as JSON, so a source can use dotted paths (detailsList, poiTypeKey) instead of regexing escaped \\\"name\\\":\\\"...\\\" strings. N'PY (grand-tourmalet) and other Next.js resort sites publish lifts and pistes only inside that payload; here the fallback text pattern is tied to the server component's field order."
+  ]
+}

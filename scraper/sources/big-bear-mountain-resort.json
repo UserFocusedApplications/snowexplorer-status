@@ -1,0 +1,40 @@
+{
+  "id": "big-bear-mountain-resort",
+  "name": "Big Bear Mountain Resort",
+  "scope": "Kalifornien, USA — Big Bear Lake (Snow Summit, Bear Mountain, Snow Valley)",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["way/682224991"],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=5pGMqUcRBEG4kmDJyHBPJA9kcynwUrQoGKDxlOLfVdQ&resortId[]=173&resortId[]=58&resortId[]=57",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": "LastUpdate",
+    "lifts": {
+      "root": "Resorts[*].MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    },
+    "pistes": {
+      "root": "Resorts[*].MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": {
+        "Difficulty": ["Easier", "More Difficult", "Most Difficult", "Expert"]
+      },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["work in progress", "delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    }
+  },
+  "engine_needs": [
+    "Lift names collide across the three mountains this report covers (Chair 1–9 exist at two or three of Snow Summit / Bear Mountain / Snow Valley; 9 of the 28 names are duplicates). A `parts` source and a dotted `name` path can both only return one raw field, so there is no way to prefix the mountain area — e.g. \"Snow Summit · Chair 5\" — and the app cannot tell the open Bear Mountain Chair 5 from the closed Snow Summit one. Either allow a name template (\"{MountainAreaName} · {Name}\") or carry the area as a separate field on the lift entry."
+  ],
+  "license": "Big Bear Mountain Resort's own Mountain Report (mtnpowder / mtnfeed v3 widget feed)",
+  "notes": "Big Bear Mountain Resort is one brand over three separate mountains — Snow Summit, Bear Mountain and Snow Valley — and its own report publishes them together, so all three are read here. bigbearmountainresort.com/winter/mountain-information/mountain-info/trail-status (the URL search engines still index) now answers 404; the live page is /mountain-information, and it is only a div#root filled by a React bundle from v4.mtnfeed.com. That bundle takes its config from v4.mtnfeed.com/resorts/big-bear-mountain.json — resortIds [173, 58, 57], primaryResort 57, and the public widget bearer token used above (not a credential; the feed also answers without it) — and then fetches this mtnpowder v3 feed. One URL with three resortId[] parameters returns all three mountains in a single payload, which is what the [*] wildcard needs at two levels: Resorts[*].MountainAreas[*].Lifts walks the three resort objects and their five mountain areas (Snow Valley, Snow Summit, Bear Mountain plus an empty 'Night Session' area each). Status is read from StatusEnglish ('open'/'closed') rather than the display field Status, and lift type from LiftType (Double, Triple Chair, High-Speed Quad, 6 Chair, Magic Carpet). Counts in this snapshot: 28 lifts, 14 open (Snow Valley 10, Snow Summit 11, Bear Mountain 7) — exactly the operator's own SnowReport.TotalLifts 10+11+7. The queue's 34 lifts / 84 pistes are OSM counts of the landuse way and include retired chairs and carpets the mountain no longer runs (the same gap as Mammoth, 33 OSM vs 25 reported). Trails: the feed returns 93 rows; Bear Mountain's two halfpipes (Half Pipe 13ft, Modified Pipe 18ft, Difficulty 'Halfpipe') are dropped by the difficulty filter, which leaves 91 against the operator's TotalTrails 32+31+26 = 89 — the two remaining extras are Snow Summit's Westridge Park (Upper/Lower) and ZZYZX Park, which the resort counts as terrain parks but tags as ordinary 'More Difficult' runs, and a JSON reader cannot separate them without a name filter. Trail statuses include 'Work in progress' (2 rows), listed under unknown so a rebuild does not read as open. Names are not unique: Chair 1–9 recur across mountains (and 'Pipeline' appears at both Snow Valley and Bear Mountain) — see engine_needs; the app should not use the name alone to key two rows of this resort."
+}

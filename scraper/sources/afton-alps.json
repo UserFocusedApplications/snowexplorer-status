@@ -1,0 +1,32 @@
+{
+  "id": "afton-alps",
+  "name": "Afton Alps",
+  "scope": "Minnesota, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": ["way/543987749"],
+  "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Afton Alps lift and terrain status",
+  "notes": "Vail Resorts, same platform as Breckenridge and Northstar: Akamai answers every plain HTTP request (page, sitecore API, cache.snow.com/api/TerrainApi/GetTerrainStatus) with a 1 867-byte 'system cannot process your request' block, so kind is browser. wait_for the first lift row instead of the network idle state — the page keeps analytics beacons open and networkidle can time out. Lifts and trails share the rendered document: 20 lift rows in .liftStatus__lifts__row and 35 trail rows in .trailStatus__trails__row. Each row leads with a status icon whose class carries the state (icon-status-open / -closed, plus icon-status-scheduled for a lift due to open later, which is neither open nor closed and must be listed under unknown — 'scheduled' is not in the engine's fallback vocabulary). The second icon names the lift type (icon-lift-*) or the trail difficulty (icon-status-beginner/-intermediate/…), always after the status, which is why the selector is pinned to the icon-status- prefix and only the first match is read. The lift name must come from the first .liftStatus__lifts__row__title span: a second span with the identical class holds the hours and renders as 'Invalid date - Invalid date'. The queue's 31 lifts / 63 pistes are the OSM count (surface lifts and individual trail segments included); the resort itself publishes 20 lifts and 35 trails, so the file reports those."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "villars-gryon-les-diablerets",
+  "name": "Villars/Gryon/Les Diablerets",
+  "scope": "Waadt, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/660210948"],
+  "url": "https://lifts-trails.s-trevissick.workers.dev/all/html/fragment?season=wi&lang=fr",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.sector-content div.list > div.item",
+      "name": ["span.title", "text"],
+      "status": ["div.status-badge", "@class"],
+      "open": ["status-badge open"],
+      "closed": ["status-badge closed", "status-badge onhold"],
+      "unknown": ["status-badge prep"],
+      "context": { "within": "details", "contains": "Remontées" }
+    },
+    "pistes": {
+      "rows": "div.sector-content div.list > div.item",
+      "name": ["span.title", "text"],
+      "status": ["div.status-badge", "@class"],
+      "open": ["status-badge open"],
+      "closed": ["status-badge closed", "status-badge onhold"],
+      "unknown": ["status-badge prep"],
+      "context": { "within": "details", "contains": "Pistes" }
+    },
+    "updated": {
+      "selector": "div.meta",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s+\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Télé-Villars-Gryon-Diablerets SA — Informations en direct",
+  "notes": "The human page https://tvgd.ch/live/ is a Next.js shell that mounts a Spotlio-style widget; the widget frame (console.tvgd.online/public/live/modules/tvgd-.../frame) only contains a loader that XHRs this fragment, so the rule reads the fragment directly. It is the operator's own live report in French, split per sector (Villars, Gryon, Les Diablerets) and per category (Remontées / Pistes / Activités / Restaurants / Liaisons); `context` keeps only the Remontées respectively Pistes lists, which reproduces the header counters 17/33 lifts and 18/50 pistes exactly at the time of writing. The glacier sector of infosnow.ch's aggregate report (pid=60) is deliberately NOT read: Glacier 3000 is a separate resort with its own queue entry and its own operator. Status is the class of div.status-badge: open, closed, prep (En préparation, a planned opening — mapped to unknown), onhold (En attente, the operator's own definition is 'temporairement fermée pour une période allant jusqu'à 24 heures' — mapped to closed). Liaisons (Villars<->Gryon, Villars<->Diablerets) are links between sectors, not lifts, and the operator does not count them in Remontées, so they are left out. The queue's 35 lifts / 355 pistes are OSM way counts (the 355 in particular is not the operator's 50 pistes)."
+}

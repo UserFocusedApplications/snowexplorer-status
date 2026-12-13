@@ -1,0 +1,33 @@
+{
+  "id": "mount-snow",
+  "name": "Mount Snow",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/860260235"],
+  "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Mount Snow lift and terrain status",
+  "notes": "Vail Resorts, same platform as Breckenridge and Park City: Akamai answers every plain HTTP request with a 1 867-byte 'Request Rejected' block, and the lift and trail tables only exist after the page's JavaScript has run, so kind is browser with scroll. Each row carries its state as a class on its leading icon (icon-status-open / -closed / -scheduled); the selector is pinned to the icon-status- prefix and only the first match is read, because trails follow their status icon with a difficulty icon (icon-status-beginner/-intermediate/-mostdifficult/-expert/-terrainpark, not to be confused with the state) and a grooming icon (icon-status-snowcat). 'scheduled' (a lift due to open later) and 'hold' are listed as unknown so a planned opening never reads as open. The lift name must come from the first .liftStatus__lifts__row__title span, because the opening hours sit in a second span with the same class and render as 'Invalid date - Invalid date'. Lift type comes from the row's first .sr-only ('quad', 'triple', …); the second .sr-only holds the status word. Trails sit in five panels on the same page — All Summer Terrain (empty in winter), Carinthia, Main Face, North Face, Sunbrook — all read by one rule. 18 lifts and 86 trails are the resort's own winter list; the queue's 36/136 are the OSM count and include surface/other aerialways and glades. Like the other Vail sources, kind browser cannot carry the operator's timestamp (the engine drops 'updated' on that path), so operatorUpdatedAt stays null."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "zoncolan",
+  "name": "Zoncolan",
+  "scope": "Ravascletto / Zoncolan — Carnia, Friuli-Venezia Giulia, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/9343793"
+  ],
+  "url": "https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4",
+  "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=1",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": [
+        "div[class*='tablerowname@portrait'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ]
+    },
+    "pistes": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": [
+        "div[class*='tablerowname@portrait'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ]
+    }
+  },
+  "license": "Resort's own report — PromoTurismoFVG Infoneve (turismofvg.it/montagna/infoneve, polo Ravascletto/Zoncolan)",
+  "notes": "Betreiber ist PromoTurismoFVG (regionale Agentur, betreibt alle FVG-Skigebiete). Die Statusseite ist die Infoneve-Sektion; der Polo Ravascletto/Zoncolan wird per Query-Parameter gewaehlt: ?hub=zoncolan&day=today&type=4 sind die Lifte inkl. Tappeti (Tab 'Impianti / Tappeti'), type=1 die Pisten (Tab 'Piste'). Beide Antworten sind serverseitig gerendert (curl mit Safari-UA liefert die kompletten Tabellen, kein JavaScript); die Tabs sind einfache Links auf dieselbe Seite mit anderem type, deshalb reichen url + pistes_url. Der Zustand steht nicht als Text, sondern als Klasse des Icon-Spans: 'o-status o-status--open' bzw. 'o-status o-status--close'; gelesen mit @class und den Praefixen 'o-status--open' / 'o-status--close' als Statuswoerter, damit nicht 'close' in 'closed' o.ae. verrutscht. Jede Zeile enthaelt das Icon zweimal (Portrait- und Landscape-Layout des responsive Tabellenmarkups) — beide tragen denselben Zustand, select_one nimmt das erste. Zeilen sind div.c-snowreportdetail__tablerow; der Name haengt in div.c-snowreportdetail__tablerowname@portrait (das @ im Klassennamen ist kein gueltiger CSS-Identifier, daher [class*='tablerowname@portrait']), die Detail-/Akkordeon-Zeile wiederholt den Namen und die Statusklasse ebenfalls. Der Betreiber listet 11 nummerierte Anlagen (101-111) plus zwei Anlagen der Nebenarea Pradibosco ('Pradibosco|Skilift', 'Pradibosco|Tappeto'), also 13 Zeilen, und 35 Pisten (32 plus drei 'Pradibosco|...'); die 32 Lifte / 74 Pisten aus der Queue sind OSM-Katalogzahlen, die auch Sommer- und Teilanlagen zaehlen — PeakVisor/skionline nennen ebenfalls 11 Anlagen. Die Kopfkarte der Seite bestaetigt die Tabelle unabhaengig: 'impianti aperti 6/7' + 'tappeti aperti 2/4' = 8/11. Kein Betreiber-Zeitstempel auf der Seite (nur Datum/Tab 'Oggi'); der Hub-Schalter day=tomorrow/weekend wuerde Prognosen liefern, deshalb bewusst day=today. Der Senkrechtstrich in den Pradibosco-Namen ist die Operator-Schreibweise (Area|Anlage) und wird unveraendert uebernommen."
+}

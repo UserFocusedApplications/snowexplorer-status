@@ -1,0 +1,31 @@
+{
+  "id": "obertauern",
+  "name": "Obertauern",
+  "scope": "Obertauern, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/3165847"],
+  "url": "https://www.ski-obertauern.at/proxy.php",
+  "kind": "text",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.5" },
+  "extract": {
+    "updated": {
+      "selector": "zuletzt_aktualisiert",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s+\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "pattern": "<LIFT><GUID>[^<]*</GUID><ID>(?!16[0-3]<)[^<]*</ID>(?:(?!</LIFT>).)*?<NAME>(?:\\d+\\s+)?(?P<name>[^<]+)</NAME>(?:(?!</LIFT>).)*?<TYPNAME>(?P<kind>[^<]+)</TYPNAME>(?:(?!</LIFT>).)*?<STATUS>(?P<status>[^<]+)</STATUS>",
+      "flags": "s",
+      "open": ["offen"],
+      "closed": ["gesperrt", "geschlossen"]
+    },
+    "pistes": {
+      "pattern": "<PISTE>(?:(?!</PISTE>).)*?<NAME>(?P<name>[^<]+)</NAME>(?:(?!</PISTE>).)*?<TYPNAME>(?P<kind>[^<]+)</TYPNAME>(?:(?!</PISTE>).)*?<STATUS>(?P<status>[^<]+)</STATUS>",
+      "flags": "s",
+      "open": ["offen"],
+      "closed": ["gesperrt", "geschlossen"]
+    }
+  },
+  "license": "Lift- und Pistenstatus der Obertauern Bergbahnen (ski-obertauern.at, feratel-Statusfeed)",
+  "notes": "Die Statusseite https://www.ski-obertauern.at/lifte-pisten/offene-lifte ist serverseitig gerendert, zeigt die Statusspalte der Lifttabelle aber nur als generisches Icon; die Live-Zahl (22/26) füllt JavaScript aus https://www.ski-obertauern.at/proxy.php. proxy.php ist der feratel-Statusfeed der Obertauern Bergbahnen (XML, XOWNER OBERT, COPYRIGHT feratel) und enthält alle Anlagen und Pisten mit STATUS 'offen' bzw. 'gesperrt / geschlossen' sowie ZULETZT_AKTUALISIERT (Ortszeit) – er wird deshalb als kind 'text' mit Regex gelesen, nicht über einen XML-Parser. Die LIFTE-Liste enthält 30 Einträge: die 26 nummerierten Anlagen plus vier Zubringer-/Fußgänger-Varianten (IDs 160–163: '1 Zehnerkar Talfahrt', '3 Plattenkar Fußgänger', '8 Grünwaldkopf Fußgänger', '18 Edelweiß Fußgänger'), die die Betreiberseite in eigenen Blöcken unter 'Berg- und Talfahrten für Fußgänger' bzw. 'Nachtskilauf' zeigt und aus ihrem eigenen Zähler ausschließt (dieselben vier IDs stehen als excludedLiftIds im Seiten-JavaScript). Sie werden per ID-Lookahead ausgeschlossen, sonst stünden sie doppelt in der Liste. Die führende Nummer wird aus dem Liftnamen entfernt, weil die Seite sie in einer eigenen Spalte ('01' + 'Zehnerkar') zeigt; Pistennamen wie '1a Zehnerkar' behalten ihre Nummer. Stand 13.12.2026: 22/26 Anlagen offen (4 geschlossen), 51/86 Pisten. Die UEBERSICHT des Feeds nennt 25/30 Lifte – die Differenz sind genau die vier ausgeschlossenen Fußgänger-Einträge. Der Zeitstempel wird über den HTML-Parser aus dem XML gelesen; der dabei auf stderr erscheinende XMLParsedAsHTMLWarning ist harmlos und ändert das Ergebnis nicht. Die 31 Lifte / 539 Pisten aus scraper/queue/obertauern.json entsprechen nicht der Betreiberliste (die Bergbahnen nennen 26 Anlagen und 86 Pisten, letztere inklusive einer Skiroute und einer allgemeinen Route); maßgeblich ist, was der Betrieb veröffentlicht."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "villard-de-lans-correncon",
+  "name": "Villard de Lans - Corrençon",
+  "scope": "Vercors, Isère, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/1137880487"],
+  "url": "https://live.aten-altitude.com/villard/index.php?lang=fr",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": ".divUpdateAfter",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "#zoneAll table[id^='tableREMONTEE'] tr",
+      "name": ["#name", "text"],
+      "status": ["#status img", "@src"],
+      "open": ["statuts/o.png"],
+      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/h.png"],
+      "unknown": ["statuts/p.png"]
+    },
+    "pistes": {
+      "rows": "#zoneAll table[id^='tablePISTE'] tr",
+      "name": ["#name", "text"],
+      "status": ["#status img", "@src"],
+      "open": ["statuts/o.png"],
+      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/h.png"],
+      "unknown": ["statuts/p.png"]
+    }
+  },
+  "license": "Bulletin « Informations neige » de la SEVLC / Villard-Corrençon, servi par ATEN Live (live.aten-altitude.com)",
+  "notes": "Page officielle du domaine : le rapport ATEN « Informations neige » de Villard de Lans, rendu côté serveur (aucun JavaScript nécessaire), qui couvre les deux secteurs Villard de Lans et Corrençon. L'URL sans index.php (/villard/) redirige vers une 404 ; c'est index.php?lang=fr qui répond. #zoneAll est l'onglet « Tout le domaine » et contient exactement une table par remontée (20) et une par piste (42, dont une ligne « Divers » sans nom que le moteur écarte de lui-même) ; les onglets zone1-1 (Villard) et zone1-2 (Corrençon) répètent les mêmes tables par secteur, d'où le cadrage sur #zoneAll pour éviter les doublons. L'état n'existe que dans le nom du fichier image de td#status : statuts/o.png ouvert, p.png ouverture décalée, f.png fermé, m.png fermeture momentanée, n.png fermée pour la nuit, h.png hors période d'exploitation (absent de la légende de la page, lu dans atenlive.xml : status=\"hors période d'exploitation\"). Seul o.png compte comme ouvert ; f, m, n et h comme fermés — une ouverture décalée n'est pas une remontée ouverte et reste « unknown ». Une icône inconnue sortirait en unknown plutôt qu'en faux. Le flux atenlive.xml confirme les mêmes totaux (20 remontées, 42 pistes) : l'écart avec les 37 remontées et 185 pistes du relevé OSM vient des appareils historiques/fermés et des tronçons de piste, pas d'un sélecteur incomplet. La page affiche « Mise à jour : jj/mm/aaaa hh:mm » dans .divUpdateAfter ; elle n'est présente qu'en saison (le reste du temps le domaine est hors période)."
+}

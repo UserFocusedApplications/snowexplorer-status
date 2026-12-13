@@ -1,0 +1,38 @@
+{
+  "id": "les-7-laux",
+  "name": "Les 7 Laux",
+  "scope": "Isère, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/294826110"],
+  "url": "https://infomontagne.les7laux.com/infos-pistes.php",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "p.updated",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": ".poi-group[data-kind='lifts'] tbody tr",
+      "name": ["span.poi-title", "text"],
+      "status": ["td[data-label='État']", "html"],
+      "open": ["state-open", "trail-open-sign", "panneau-ouvert", "ouvert"],
+      "closed": ["panneau-ferme", "trail-closed-sign", "state-closed", "state-close", "state-out_of_period", "hors période"],
+      "unknown": ["state-forecast", "state-delayed", "ouverture prévue", "prévision"]
+    },
+    "pistes": {
+      "rows": ".poi-group[data-kind='trails'] .sector[data-sector='205'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='208'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='209'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='210'] tbody tr",
+      "name": ["span.poi-title", "text"],
+      "status": ["td[data-label='État']", "html"],
+      "open": ["state-open", "trail-open-sign", "panneau-ouvert", "ouvert"],
+      "closed": ["panneau-ferme", "trail-closed-sign", "state-closed", "state-close", "state-out_of_period", "hors période"],
+      "unknown": ["state-forecast", "state-delayed", "ouverture prévue", "prévision"]
+    }
+  },
+  "license": "Les 7 Laux — report « En live des 7 Laux » (infomontagne.les7laux.com), embedded as an iframe on les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/infos-pistes/",
+  "notes": "The les7laux.com 'Infos pistes' page only iframes this report (id='infomontagne-les7laux', title 'Les 7 Laux : ouvertures, neige et risque d’avalanche'), so the iframe URL is read directly; it is plain server-rendered HTML with no JavaScript needed (the only scripts animate the summary rings and the height postMessage). The report is split into two div.poi-group blocks, data-kind='lifts' and data-kind='trails', each with one section.sector per area (Prapoutel, Pleynet, Pipay, plus nordic/Freeski/Snowpark for the trails), so the two row selectors never overlap. The state sits in td[data-label='État'] as markup rather than text: a closed row carries only <img class='trail-closed-sign' src='panneau-ferme-multilingue.svg' alt='Fermé — Closed / Gesperrt / Chiuso'>, an out-of-period row <span class='state state-out_of_period'>Hors période</span>, a planned opening <span class='state state-forecast'>Ouverture prévue</span>, and an open row the CSS-declared but currently unused <span class='state state-open'>Ouvert</span> (infos-pistes-public.css defines .state-open/.state-closed/.state-forecast). Status therefore reads the cell's html and matches the class/src/word tokens, not get_text — the closed cell has no text at all. 'Ouverture prévue' is listed under unknown before open is checked, so a planned opening is never read as an open lift. Pistes are limited to the four alpine sectors (205 Snowpark, 208 Pipay, 209 Pleynet, 210 Prapoutel) — 53 rows, exactly the operator's own headline 'Pistes 0/53' — because the same trails block also carries the nordic domain (Beldina, Nordique Pleynet), freeride itineraries, the ludique parcours and a sector 'Activités Outdoor' whose rows are a swimming pool, a downhill MTB area and a toboggan (all 'Hors période'); counting those would inflate the piste figure with things that are not pistes. The report lists 22 lifts across the three villages (Prapoutel 10, Pleynet 8, Pipay 4); the queue's 29 lifts / 130 pistes are OSM counts (29 lift ways, 130 piste ways), while the operator itself publishes 22 lifts and 53 alpine pistes. zero_open_ok is set because the report is collected after closing time and shows every lift closed at night (this snapshot at 20:00: 0/22 lifts, 0/53 pistes), which would otherwise trip the open-fell-to-zero guard every evening. The page prints 'Dernière collecte : dd/mm/yyyy à hh:mm' in p.updated and refreshes itself every 300 s."
+}

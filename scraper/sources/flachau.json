@@ -1,0 +1,38 @@
+{
+  "id": "flachau",
+  "name": "Flachau – Snow Space Salzburg",
+  "scope": "Flachau (Snow Space Salzburg), Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341994404"
+  ],
+  "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+  "pistes_url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+  "kind": "json_html",
+  "html_root": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "X-Requested-With": "XMLHttpRequest"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.live-infos-table tbody tr",
+      "name": ["td.live-infos-table__name", "text"],
+      "status": [".live-infos-table__state use", "@xlink:href"],
+      "open": ["state-opened"],
+      "closed": ["state-closed"],
+      "unknown": ["state-preparation"]
+    },
+    "pistes": {
+      "rows": "table.live-infos-table tbody tr",
+      "name": ["td.live-infos-table__name", "text"],
+      "status": [".live-infos-table__state use", "@xlink:href"],
+      "open": ["state-opened"],
+      "closed": ["state-closed"],
+      "unknown": ["state-preparation"]
+    }
+  },
+  "license": "Ski amadé / Snow Space Salzburg Betriebsstatus (skiamade.com)",
+  "notes": "Quelle ist die Flachau-Seite des Ski-amadé-Portals (Micado-gestützt, serverseitig gerendert), gleiche Technik wie scraper/sources/wagrain.json. Der Lifte/Pisten-Umschalter ist ein AJAX-Formular: mit X-Requested-With: XMLHttpRequest und ajax=1 antwortet die Seite mit JSON {\"success\":true,\"html\":\"<Fragment>\"} (kind json_html, html_root html); ohne den Header kommt die komplette Seite mit derselben Tabelle. Der Status steckt nur im Sprite-Icon (#state-opened / #state-closed / #state-preparation); die Zeilen existieren doppelt für Desktop und Mobil, deshalb liest name die Desktop-Zelle td.live-infos-table__name, wodurch die Mobilzeilen ohne Namen wegfallen. Flachau ist nur der Talort-Teil von Snow Space Salzburg: Flachauwinkl-Kleinarl und Zauchensee-Flachauwinkl haben eigene Seiten (/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl bzw. /zauchensee-flachauwinkl) und eigene Resort-Dateien, sie sind hier bewusst nicht enthalten. Die 32 Lifte / 90 Pisten aus scraper/queue/flachau.json sind die OSM-Zählung des größeren Polygons way/341994404 (landuse=winter_sports, name=Flachau), nicht die Anlagenliste dieses Talorts: die Betreiberseite führt 15 Lifte (Starjet 1-3, Achterjet, Spacejet 1-3, Übungslifte Bingojet/Dinojet/Minijet/Rodeljet/Piggyjet/Hofleitenjet/Speedyjet, SL Lackner) und 13 Pistenzeilen; in der Pistenliste stehen auch 'Alpine Coaster Lucky Flitzer' und die '5a Zeitmessstrecke', die der Betreiber selbst in dieser Tabelle führt. Ein operator-Update-Zeitstempel steht nicht im Fragment."
+}

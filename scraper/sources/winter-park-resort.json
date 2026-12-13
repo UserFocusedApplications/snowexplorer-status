@@ -1,0 +1,37 @@
+{
+  "id": "winter-park-resort",
+  "name": "Winter Park Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/460246666"],
+  "url": "https://www.mtnpowder.com/feed?resortId=5",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "updated": "SnowReport.LastUpdate"
+  },
+  "license": "Winter Park Resort mountain report (mtnfeed/mtnpowder widget feed)",
+  "engine_needs": [
+    "json: a 'skip' regex for rows that are not lifts — the feed lists 'Wild Spur Express Mid-Way Station' (a mid station) and 'Cirque Sled' (an uphill sled) in the same Lifts array as the chairs, and the JSON reader can only filter rows in, never out."
+  ],
+  "notes": "Alterra resort. The official page winterparkresort.com/the-mountain/mountain-report is a client-side mtnfeed widget: its inline config names liftsAndTrailsBuilderBasePath v4.mtnfeed.com and resortPath 'winter-park', and v4.mtnfeed.com/resorts/winter-park.json resolves that to resortId 5 plus the widget's public bearer token. The feed read here is the same document the widget asks for; a plain HTTP GET returns it, no browser needed. The resort is split into seven MountainAreas (Winter Park, Terrain Park, Mary Jane, Parsenn Bowl, Vasquez Ridge, Eagle Wind, The Cirque) — without the [*] in the root the engine would read only the first area and report a third of the mountain. StatusEnglish ('open', 'closed', 'open_ski_ride_school_only', 'upper_open') is read rather than the display Status, which flips with the page language; 'Upper Open' resolves through 'open' and 'Open Ski & Ride School Only' also counts as open, which is how the operator counts it. Feed rows against the operator's own SnowReport totals at capture: 26 lift rows vs TotalLifts 24 (the mid station and the sled are not counted as lifts) and 13 open vs TotalOpenLifts 12 (the operator leaves the Cabriolet people mover out of the open count); 172 trail rows vs TotalTrails 171 and 29 open, matching TotalOpenTrails 29 exactly. The queue's 29 lifts and 206 pistes are the OSM counts, not the operator's winter list."
+}

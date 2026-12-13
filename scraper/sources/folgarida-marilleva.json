@@ -1,0 +1,34 @@
+{
+  "id": "folgarida-marilleva",
+  "name": "Folgarida-Marilleva",
+  "scope": "Folgarida, Marilleva 900/1400 und Daolasa, Val di Sole, Trentino, Italien — Teil der SkiArea Madonna di Campiglio Pinzolo Folgarida Marilleva",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/540714398"],
+  "url": "https://www.ski.it/it/live/impianti-aperti",
+  "pistes_url": "https://www.ski.it/it/live/piste",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div[data-locality=\"R_FM\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"]
+    },
+    "pistes": {
+      "rows": "div[data-locality=\"R_FM\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"]
+    }
+  },
+  "license": "Resort's own report — Funivie Folgarida Marilleva S.p.A. / SkiArea Madonna di Campiglio Pinzolo Folgarida Marilleva (ski.it)",
+  "notes": "ski.it ist die Seite des Betreibers: im Footer steht Funivie Folgarida Marilleva S.p.A., P.IVA 00124610221, info@ski.it. Die Statusseite /it/live/impianti-aperti ist serverseitig gerendert (curl bekommt alle Zeilen, kein JavaScript) und enthaelt drei Tabellen, eine je Gebiet (Madonna di Campiglio R_MC, Pinzolo R_PI, Folgarida Marilleva R_FM); nur die dritte ist dieses Resort. Jede Tabelle sitzt in einem div.container mit data-locality, daher der stabile Selektor div[data-locality=\"R_FM\"] tr.tr-data — die Tabellen-IDs (tb-lifts-<hash>-3) enthalten einen Deploy-Hash und taugen nicht. Spalten: Nummer, Typ, Name, td.td-state, Zeiten, Zeitraum, Pisten, Wartezeit, Fahrzeit, Hoehenlage; Name und Typ stehen in td:nth-of-type(3)/(2), der Status als Text 'Aperto'/'Chiuso' in td.td-state (das img dort hat nur alt-Text, keinen eigenen Text). Pisten stehen auf einer zweiten Seite /it/live/piste mit demselben Tabellen-Markup und derselben data-locality; deshalb pistes_url und dieselbe Regel. Stand 13 Dec 2026 20:10: 20/23 Lifte offen (Folgarida, Belvedere, Spolverino, Brenzi, Vigo, Malghette, Orso Bruno, Bamby, Malghet Aut 1/2, Marilleva 900, Ometto, Albare', Marilleva, Panciana, Sghirlat, Mastellina, Bassetta, Daolasa 1/2; geschlossen: Doss della Pesa als Seggiovia und als Skilift, Biancaneve) und 24/42 Pisten offen. Die 37 Lifte / 100 Pisten aus der Queue sind OSM-Katalogzahlen (die ganze SkiArea hat 59 Lifte in der Betreiber-Tabelle, davon 21 Madonna di Campiglio und 15 Pinzolo); der Betreiber fuehrt fuer Folgarida-Marilleva 23 Lifte mit Status, marilleva.it nennt daneben nur 'Casina' und 'Ottava (solo serale)' ohne Live-Status, die ski.it nicht fuehrt. Kein Betreiber-Zeitstempel auf der Seite ('si aggiorna in tempo reale' ohne Uhrzeit). Zwei Zeilen heissen 'Doss della Pesa' (Seggiovia und Skilift), die generierten ids bleiben per Index eindeutig."
+}

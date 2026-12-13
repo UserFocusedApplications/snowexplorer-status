@@ -1,0 +1,34 @@
+{
+  "id": "whistler-blackcomb",
+  "name": "Whistler Blackcomb",
+  "scope": "British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": ["way/474288286"],
+  "url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "kind": [".sr-only", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    }
+  },
+  "license": "Whistler Blackcomb terrain and lift status",
+  "notes": "Vail Resorts (Epic), same platform as Breckenridge and Northstar: Akamai answers every plain HTTP request with a 1 867-byte block (no browser header combination gets through), and the tables are filled by JavaScript from an inline FR.TerrainStatusFeed object, so kind is browser and wait_for the first lift row. Rows carry the state as a class on the leading icon (icon-status-open / icon-status-closed / icon-status-hold / icon-status-scheduled); the second icon in a row names the lift type (icon-lift-*) or, on trails, the difficulty (icon-status-beginner/intermediate/expert/mostdifficult), and both sit inside the row, so the selector takes the first match, which is the status. Lift names must come from the first .liftStatus__lifts__row__title span: the opening hours sit in a second span with the same class plus __time. The resort's own feed currently publishes only lifts that are in operation for the day (17 on 2026-12-13, all open, mostly gondolas and the Blackcomb/Whistler core), so the report is smaller than the queue's 37 OSM lifts and grows as the resort opens more of the mountain; closed trails are published, closed lifts are not. Trails are the resort's own named runs (295: 106 open, 189 closed), not OSM piste segments (834). Two area columns hold the lifts and nine trail panels hold the runs, all read by the flat row selectors."
+}
