@@ -230,6 +230,17 @@ def in_section(node, spec) -> bool:
     return True
 
 
+def decode_escaped_html(page: str) -> str:
+    """Turn a page that ships its list as an escaped HTML string inside a script into markup.
+
+    Matterhorn Paradise renders the lift table as markup but the slope table only as
+    `\\u003Cli class=\\u0022facilities-pist-item...` inside the page's JavaScript. Unescaping the
+    sequences first turns those rows into ordinary elements that the same rule can read.
+    """
+    page = re.sub(r"\\u([0-9a-fA-F]{4})", lambda match: chr(int(match.group(1), 16)), page)
+    return page.replace("\\/", "/")
+
+
 def extract_html(html: str, rule: dict) -> list[dict]:
     if BeautifulSoup is None:
         raise RuntimeError("beautifulsoup4 is not installed")
@@ -477,6 +488,8 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
             wait_for=source.get("wait_for"),
             scroll=bool(source.get("scroll")),
         )
+        if source.get("decode_escaped_html"):
+            html = decode_escaped_html(html)
         return (
             extract_html(html, rule["lifts"]) if rule.get("lifts") else [],
             extract_html(html, rule["pistes"]) if rule.get("pistes") else [],
