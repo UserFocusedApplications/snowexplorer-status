@@ -1,0 +1,76 @@
+{
+  "id": "first-grindelwald",
+  "name": "First – Grindelwald",
+  "scope": "Grindelwald First, Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/599436179"
+  ],
+  "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "resorts[*].lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "liftType",
+      "filter": {
+        "sismediaResortId": [
+          "3"
+        ],
+        "isSkiLift": [
+          true
+        ]
+      },
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ]
+    },
+    "pistes": {
+      "root": "resorts[*].tracks",
+      "name": "name",
+      "status": "status",
+      "kind": "trackType",
+      "filter": {
+        "sismediaResortId": [
+          "3"
+        ],
+        "trackType": [
+          "PISTE_EASY",
+          "PISTE_MEDIUM",
+          "PISTE_HARD",
+          "PISTE_VARIANT",
+          "PISTE_COMBINED",
+          "VALLEY_RUN"
+        ]
+      },
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ]
+    },
+    "updated": "lastUpdated"
+  },
+  "zero_open_ok": true,
+  "engine_needs": [
+    "`updated` cannot be narrowed to one area of a multi-area feed: the stamps live at resorts[*].lastUpdated and dig_one takes no wildcard, so this file falls back to the feed-wide lastUpdated, which ran ~4 h ahead of this area's own stamp (11:45Z vs 07:35Z). A path-plus-filter for `updated` (the way `extract.*.filter` works for rows) would let it read the right one."
+  ],
+  "license": "Jungfraubahnen live report (jungfrau.ch)",
+  "notes": "Zweite Quelle auf dem Jungfrau-Feed. Derselbe Endpunkt liefert alle drei Gebiete in einem Dokument; sismediaResortId 3 ist Grindelwald-First (1 = Grindelwald-Wengen, 2 = Mürren-Schilthorn). Die Quelle entstand, weil der Agent der vierten Welle den Feed bereits dokumentiert hat: eine URL, drei Gebiete, nur der Filter unterscheidet sie."
+}
