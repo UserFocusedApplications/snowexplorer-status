@@ -1,0 +1,32 @@
+{
+  "id": "ski-geilo",
+  "name": "Ski Geilo",
+  "scope": "Buskerud, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/17004845"],
+  "url": "https://www.skigeilo.no/webkamera-og-vaer",
+  "kind": "html",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "#lifts ul.list-group > li.list-group-item",
+      "name": ["", "text", "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"],
+      "status": ["span", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    },
+    "pistes": {
+      "rows": "#slopes ul.list-group > li.list-group-item",
+      "name": ["", "text", "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"],
+      "status": ["span", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "SkiGeilo's own status board (skigeilo.no, supplied by fnugg.no)",
+  "notes": "SkiGeilo's 'Webkamera og vær' page carries the operator's whole live board, server-rendered in two sibling blocks: div#lifts (one ul.list-group, one li.list-group-item per lift) and div#slopes (four ul.list-group accordions, one per difficulty — black/red/blue/green — all under the same #slopes container, so one rows selector reads all 46 pistes). The page is bilingual by URL: /webkamera-og-vaer is Norwegian (Åpen/Stengt, the words in this file) while /en/webcam-and-weather is English (Open/Closed); both render the same 20 lifts and 46 pistes and their headers agree with the rows on the Norwegian page (Heiser 10/20, Løyper 14/46). The li has no wrapper around the name — the name is the row's own bare text node followed by a span holding the status — so the name is read as the whole row text and cut with a regex before the trailing status word; if the operator adds an unknown status word the optional group leaves it on the name rather than emptying it. zero_open_ok: Geilo closes every lift outside operating hours (lifts run 09:30–15:30, to 16:30 from 5 February; only two Vestlia lifts run Friday evenings to 20:00), so an evening run is legitimately all-closed. The board prints its own 'Sist oppdatert December 13 08:43' stamp (month-first, no year), which normalise_timestamp cannot turn into ISO, so no updated rule is declared and operatorUpdatedAt stays null like most sources. The task's 20 mapped lifts match the operator's 20 lift rows; the operator counts 46 pistes."
+}

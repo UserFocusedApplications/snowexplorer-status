@@ -1,0 +1,60 @@
+{
+  "id": "ax-3-domaines",
+  "name": "Ax 3 Domaines",
+  "scope": "Ax-les-Thermes, Ariège, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/2927215"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/ax-ski/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "open": [
+        "should-open",
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "open": [
+        "should-open",
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ax 3 Domaines, Live-Board über DigiSnow",
+  "notes": "DigiSnow über MQTT (kind=mqtt): Der Betreiber veröffentlicht Lift- und Pistenstatus nur über das retained Topic poulpe/DigiSnow/ax-ski/assets/all auf wss.mqtt.digibox.app; die REST-Oberfläche liefert Styling und Karten-Pins, die Widgets liegen in einem Shadow Root. should-open/open gilt als offen, should-close als unbekannt (geplante Schliessung ist kein geschlossener Lift). Zugangsdaten sind die des öffentlichen Widgets. zero_open_ok, weil nach Betriebsschluss alles auf geschlossen steht."
+}

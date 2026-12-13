@@ -1,0 +1,40 @@
+{
+  "id": "domaine-skiable-chamrousse",
+  "name": "Chamrousse",
+  "scope": "Chamrousse 1650/1750, Belledonne, Isère, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/121493889"],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/chamrousse/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "open": ["should-open", "open"],
+      "closed": ["closed"],
+      "unknown": ["should-close", "unknown", "maintenance"]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "open": ["should-open", "open"],
+      "closed": ["closed"],
+      "unknown": ["should-close", "unknown", "maintenance"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Régie des remontées mécaniques de Chamrousse, Live-Board über DigiSnow",
+  "notes": "Erste Quelle auf dem neuen kind=mqtt. DigiSnow veröffentlicht den Lift- und Pistenstatus ausschliesslich über MQTT-over-WebSocket (wss.mqtt.digibox.app:443/mqtt, retained topic poulpe/DigiSnow/<station>/assets/all); die REST-Oberfläche liefert nur Styling und Karten-Pins, und die gerenderten Widgets liegen in einem Shadow Root, den page.content() nicht sieht. Fünf französische Gebiete hängen an diesem Stack, vier Agenten sind unabhängig voneinander dagegen gelaufen. Die Zugangsdaten (digiPoulpe) sind die des öffentlichen Widgets und stehen in jedem Besucher-Bundle, kein Geheimnis. Chamrousse liefert 14 Lifte und 53 Pisten; Statuswerte should-open/open gelten als offen, should-close als unbekannt (geplante Schliessung ist kein geschlossener Lift). Pisten-Schwierigkeit kommt als difficulty (XL, L, M, S ...) und wird nicht auf die App-Vokabeln abgebildet, deshalb bleibt das Pisten-kind roh. zero_open_ok, weil die Regie nach Betriebsschluss alles auf geschlossen setzt."
+}

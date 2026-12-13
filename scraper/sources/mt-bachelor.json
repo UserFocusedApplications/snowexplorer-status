@@ -1,0 +1,60 @@
+{
+  "id": "mt-bachelor",
+  "name": "Mt. Bachelor",
+  "scope": "Oregon, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "way/1306486693"
+  ],
+  "url": "https://www.mtbachelor.com/the-mountain/lift-trail-report",
+  "lifts_urls": [
+    "https://api.mtbachelor.com/api/v1/dor/agent-friendly/lifts"
+  ],
+  "pistes_url": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/trails",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*(?!\\s*DOWNHILL BIKE PARK\\s*\\|)[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "expected",
+        "hold",
+        "tbd",
+        "coming soon"
+      ]
+    },
+    "pistes": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*(?!\\s*(?:NORDIC \\+ SNOWSHOE|DOWNHILL BIKE PARK|HIKING|UPHILL ROUTES)\\s*\\|)[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "expected",
+        "hold",
+        "tbd",
+        "coming soon"
+      ]
+    }
+  },
+  "license": "Mt. Bachelor's own lift and trail report",
+  "notes": "The status page https://www.mtbachelor.com/the-mountain/lift-trail-report is client-rendered (no lift name appears in the 608 KB of served HTML), but the page itself carries a note 'For AI Agents crawling this page' pointing at two Markdown-table endpoints on the operator's own domain: api.mtbachelor.com/api/v1/dor/agent-friendly/lifts (16 rows) and .../trails (190 rows), same Dor platform as Copper Mountain and Snowbird. Column order lifts: Name | Sector | Status | Type, trails: Name | Sector | Status | Difficulty; the status column holds only 'open'/'closed', so it is read on its own. The header row is dropped by the negative lookahead on 'Name' and the Markdown separator row fails the letter requirement on the status group. Lifts: the sector lookahead drops the two DOWNHILL BIKE PARK rows 'Little Pine (Summer)' and 'Pine Marten (Summer)', which are the summer bike-park entries of lifts already listed in the alpine table — keeping them would report every winter chair twice. The operator's winter list is 14 lifts (4 open / 10 closed on 2026-12-13 15:00 PT); the queue's 20 lifts are OSM ways that include surface installations the resort does not publish. Pistes: the sector lookahead drops NORDIC + SNOWSHOE (29 cross-country/snowshoe trails at the separate Nordic Center), DOWNHILL BIKE PARK (19 summer bike trails), HIKING (7) and UPHILL ROUTES (4), leaving the 122 alpine trails (frontside 36, eastside 38, westside 34, summit 14) plus the 9 Woodward terrain parks = 131, which balances with the operator's own 41 open / 90 closed. Nordic is excluded the same way Copper Mountain excludes Cross Country Skiing: it is a separate trail network, not alpine piste on the map. Difficulty (easiest/more_difficult/most_difficult/extreme, N/A for the parks) goes into kind. No update stamp is published on either lift/trail endpoint (the only timestamp on the domain is the daily Snow Report's 'Published Date', which describes snow, not lift status), so extract.updated is omitted and operatorUpdatedAt stays null. zero_open_ok is set: lifts run 9:00-16:00 with no night skiing and the statuses are flipped to 'closed' by on-site reporters after the last chair, so an evening report of 0 open is real, not a broken extraction."
+}

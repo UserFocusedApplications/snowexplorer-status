@@ -1,0 +1,33 @@
+{
+  "id": "mountain-creek",
+  "name": "Mountain Creek",
+  "scope": "New Jersey, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/972064114"],
+  "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.pt tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2) img", "@title"],
+      "open": ["open", "yes"],
+      "closed": ["closed"],
+      "context": { "selector": "thead", "contains": "Lift" }
+    },
+    "pistes": {
+      "rows": "table.pt tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2) img", "@title"],
+      "kind": ["td:nth-child(3) img", "@title"],
+      "open": ["open", "yes"],
+      "closed": ["closed"],
+      "context": { "selector": "thead", "contains": "Trail" }
+    }
+  },
+  "license": "Mountain Creek Resort snow and lift report",
+  "notes": "Operator's own report, server-rendered: the tables are in the raw HTML and curl gets the full page with plain browser headers. The page groups the resort into four peaks (Vernon, Granite, South, Bear), each with a lift table and a trail table, all 8 carrying class 'pt' and separated only by the <thead> row 'Lift Status Hours' vs 'Trail Status Difficulty'; CSS cannot tell them apart, so both rules share rows 'table.pt tbody tr' and use context on the nearest preceding <thead>, which in_section finds by walking previous_elements — it resolves to the same table's own thead for every row (verified). One weather-forecast table also has class 'pt' but an empty tbody, so it contributes nothing. The state is never text: each status cell holds <img class='trailicon' src='.../icon_closed.svg' title='Closed'>, so status reads the img title in cell 2 (preferring the operator's human-readable word over the filename; a future icon_open.svg or icon_scheduled.svg would still read 'Open'/'Scheduled'). The third cell of a trail row is the difficulty icon, whose title ('Beginner', 'Intermediate', 'Difficult', 'Freestyle') is the piste kind. Currently 9 lifts (5 Vernon, 1 Granite, 2 South, 1 Bear) and 46 named runs versus the queue's 20 mapped lifts and 46 OSM piste ways — the operator lists 9 lifts, while OSM maps every surface lift and piste segment separately. The report's stamp ('Updated: Tuesday, December 1st', in p.large > strong) carries no year and does not match any DATE_FORMATS pattern, so 'updated' is omitted and operatorUpdatedAt stays null rather than publishing a guessed date. zero_open_ok is set because Mountain Creek is a night-skiing mountain: every lift closes at the end of the evening session, so an all-closed evening report is real, not a broken extraction."
+}

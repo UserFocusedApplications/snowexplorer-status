@@ -21,6 +21,8 @@ import re
 import sys
 import time
 import unicodedata
+import gzip
+import threading
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -99,7 +101,12 @@ def fetch(
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 charset = response.headers.get_content_charset() or "utf-8"
-                return response.read().decode(charset, errors="replace")
+                payload = response.read()
+                # One API sends gzip even to a client that never asked for it, and the JSON parse
+                # then fails on binary noise. Cheap to handle here instead of per source.
+                if (response.headers.get("Content-Encoding") or "").lower() == "gzip":
+                    payload = gzip.decompress(payload)
+                return payload.decode(charset, errors="replace")
         except (TimeoutError, urllib.error.URLError) as error:
             last = error
             if attempt == 0:
@@ -478,6 +485,46 @@ def select_rows(rows: list[dict], spec: dict) -> list[dict]:
     return selected
 
 
+def mqtt_fetch(source: dict) -> dict:
+    """Read one retained DigiSnow topic and return its JSON document.
+
+    DigiSnow publishes the whole lift and piste board only over MQTT-over-WebSocket; its REST
+    surface carries styling and map pins, and the rendered widgets live in a shadow root that
+    `page.content()` cannot see. Five French resorts are on this stack (Ax 3 Domaines, Châtel,
+    Chamrousse, Pra Loup, La Norma) and several agents hit the same wall independently.
+
+    The credentials are the widget's own, printed in every visitor's browser bundle — not a
+    secret, but they stay in the source file so the engine holds no account of its own.
+    """
+    import paho.mqtt.client as mqtt
+
+    topic = source["topic"]
+    auth = source.get("auth") or {}
+    received: dict[str, bytes] = {}
+    done = threading.Event()
+
+    def on_message(client, userdata, message):
+        received[message.topic] = message.payload
+        done.set()
+
+    client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, transport="websockets")
+    client.ws_set_options(path=source.get("path", "/mqtt"))
+    if auth.get("user"):
+        client.username_pw_set(auth["user"], auth.get("password"))
+    client.tls_set()
+    client.on_message = on_message
+    client.connect(source.get("host", "wss.mqtt.digibox.app"), int(source.get("port", 443)), 30)
+    client.subscribe(topic, qos=1)
+    client.loop_start()
+    try:
+        if not done.wait(int(source.get("timeout", 30))):
+            raise RuntimeError(f"no message on {topic} within the timeout")
+    finally:
+        client.loop_stop()
+        client.disconnect()
+    return json.loads(received[topic])
+
+
 def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     """Fetch one source and return its lifts, its pistes and the operator's timestamp.
 
@@ -488,6 +535,25 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     """
     rule = source.get("extract") or {}
     kind = source.get("kind", "html")
+    if kind == "mqtt":
+        # DigiSnow keys its board by sector (sector_recoin, sector_nordique, ...). Flattening them
+        # into two lists lets one rule reach every sector without a wildcard on object keys.
+        document = mqtt_fetch(source)
+        flattened = {"lifts": [], "slopes": []}
+        stamp = None
+        for key, sector in document.items():
+            if not isinstance(sector, dict):
+                continue
+            stamp = stamp or sector.get("lastUpdated")
+            for bucket, name in (("lifts", "lifts"), ("slopes", "slopes")):
+                for item in sector.get(bucket) or []:
+                    if isinstance(item, dict):
+                        flattened[name].append({**item, "sector": sector.get("name")})
+        return (
+            extract_json(flattened, rule["lifts"]) if rule.get("lifts") else [],
+            extract_json(flattened, rule["pistes"]) if rule.get("pistes") else [],
+            stamp,
+        )
     if kind == "browser":
         # A page behind a web application firewall or filled only by JavaScript. The renderer is
         # imported here so a plain HTML/JSON run needs neither Playwright nor a browser.
@@ -594,6 +660,18 @@ def counted(entries: list[dict]) -> dict:
     return counts
 
 
+DATE_FORMATS = (
+    "%d.%m.%Y %H:%M",
+    "%d.%m.%Y %H:%M Uhr",
+    "%d/%m/%Y %H:%M",
+    "%d/%m/%Y à %H:%M",
+    "%d/%m/%y %H:%M",
+    "%d/%m/%y %Hh%M",
+    "%d %B %Y %H:%M",
+    "%Y-%m-%d %H:%M",
+)
+
+
 def normalise_timestamp(value):
     """Return a timestamp the app can decode, or None.
 
@@ -606,12 +684,24 @@ def normalise_timestamp(value):
         return None
     text = value.strip()
     text = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", text)      # -0700 -> -07:00
-    text = re.sub(r"(\.\d{3})\d+", r"\1", text)                 # keep milliseconds, drop the rest
-    text = re.sub(r"\.\d+(?=Z|[+-]\d{2}:\d{2}$)", "", text)     # no fractional seconds at all
+    if "T" in text:                                               # only ISO stamps carry a time part
+        text = re.sub(r"(\.\d{3})\d+", r"\1", text)             # keep milliseconds, drop the rest
+        text = re.sub(r"\.\d+(?=Z|[+-]\d{2}:\d{2}$)", "", text) # no fractional seconds at all
     try:
         parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
     except ValueError:
-        return None
+        # Lumiplan, infosnow and several Italian boards publish day-first prose
+        # ("Mis à jour du 13/12/2026 à 23:25", "13.12.2026 08:16"). The source names the format
+        # because guessing between day-first and month-first would silently swap dates.
+        parsed = None
+        for pattern in DATE_FORMATS:
+            try:
+                parsed = datetime.strptime(text, pattern)
+                break
+            except ValueError:
+                continue
+        if parsed is None:
+            return None
     # A stamp without a zone is the one shape ISO8601DateFormatter rejects outright; the source
     # wrote local wall time, so treat it as UTC rather than claim an offset we do not know.
     if parsed.tzinfo is None:
@@ -657,7 +747,8 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
         "validUntil": valid_until.isoformat(),
         "source": {
             "name": source["name"],
-            "url": source["url"],
+            # An mqtt source has no page; the topic is the thing a reader would want to open.
+            "url": source.get("url") or f"mqtt://{source.get('host')}/{source.get('topic')}",
             "provider": "snowexplorer-status",
             "license": source.get("license", "Resort's own report"),
         },

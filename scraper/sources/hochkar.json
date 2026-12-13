@@ -1,0 +1,50 @@
+{
+  "id": "hochkar",
+  "name": "Hochkar",
+  "scope": "Hochkar – Göstling an der Ybbs, Ybbstaler Alpen, Niederösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/340480816"
+  ],
+  "url": "https://cpsnet.feratel.com/cpsnet20/internet/?id=FINET,83,1&language=de&view=anlagen",
+  "pistes_url": "https://cpsnet.feratel.com/cpsnet20/internet/?id=FINET,83,1&language=de&view=pisten",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<img src=\"\\./img/standard/werte/\\d+\\.png\"[^>]*alt=\"(?P<status>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>\\s*<img src=\"\\./img/standard/leds/\\d+\\.png\"[^>]*alt=\"(?P<kind>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>(?P<name>[^<]+)</td>",
+      "flags": "s",
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
+    },
+    "pistes": {
+      "pattern": "<img src=\"\\./img/standard/werte/\\d+\\.png\"[^>]*alt=\"(?P<status>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>\\s*<img src=\"\\./img/standard/leds/\\d+\\.png\"[^>]*alt=\"(?P<kind>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>(?P<name>[^<]+)</td>",
+      "flags": "s",
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
+    },
+    "updated": {
+      "selector": ".tableBottom",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s+\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Hochkar & Ötscher Tourismus GmbH — Lift- und Pistenstatus über Feratel CPS.NET (Betreibermeldung)",
+  "notes": "Betreiberseite: https://www.hochkar.com/liftstatus ('Geöffnete Anlagen' / 'Geöffnete Pisten'). Die Seite ist TYPO3 und rendert die Tabellen nicht serverseitig: im HTML steht nur der Platzhalter 'Feratel-Daten werden geladen …' mit einem Link auf den CPS.NET-Feed, den ein Inline-Skript per fetch() nachlädt. Dieses Skript ist die Quelle der hier verwendeten Struktur: Status aus img[src*='/werte/'] (alt 'offen' / 'gesperrt / geschlossen'), Typ aus img[src*='/leds/'], Name aus der dritten Zelle. Der Feed selbst ist eine serverseitig gerenderte HTML-Tabelle (kein JSON, kein JS nötig), deshalb kind=text auf die beiden CPS.NET-URLs: view=anlagen für Lifte, view=pisten für Pisten. WICHTIG: jede <tr> enthält ZWEI Anlagen (7 Zellen: Status/Typ/Name, Lücke, Status/Typ/Name) — 'rows' kann so eine Zeile nicht in zwei Datensätze teilen, und CSS erreicht von der Namenszelle keine vorangehende Statuszelle; darum eine Ganzseiten-Regex, die Status-, Typ- und Namenszelle als Tripel liest. Die Legende des Betreibers kennt genau zwei Zustände ('offen', 'gesperrt / geschlossen'); 'gesperrt' steht bewusst vor 'geschlossen', damit die Schreibweise egal ist. Timestamp: '.tableBottom' ('Zuletzt aktualisiert 13.12.2026 15:36'). zero_open_ok, weil das Gebiet täglich 09:00–16:00 fährt (Betriebszeiten-Seite) und der Abendabruf alle 8 Anlagen als gesperrt sieht. Zählung am 13.12.2026: 8 Lifte (3 offen), 27 Pisten (9 offen) — deckungsgleich mit der Betreiber-Übersicht (view=uebersicht: 'Anzahl Anlagen gesamt 8', 'Anzahl Pisten gesamt 27', 'Derzeit geöffnete Anlagen 3', 'Derzeit befahrbare Pisten 9'). Die Pistenliste enthält zwei Skirouten (7c Draxlerloch Steilhang, 9a Leckerplanabfahrt); sie stehen in derselben Tabelle wie die Pisten und bleiben deshalb drin, ihr kind ist der Legendentext ('Skiroute schwarz', 'Skiroute (unpräpariert, …)'). Die Queue nennt 22 Lifte/92 Pisten — das ist die OSM-Zählung des Polygons way/340480816 (kurze Teil-Anlagen und Pistenstücke einzeln), nicht die Anlagenliste des Betreibers; maßgeblich ist der Betreiberbericht mit 8 Anlagen/27 Pisten. Die Betreiberseite zeigt für 'VIII Zagerlboden - Kinderland' im Browser den Typ 'Förderband' (per JS überschrieben), der Feed selbst sagt 'Schlepplift' — hier steht der Feed-Wert, nichts erfunden. Nicht gelesen: view=infra (Parkplätze, Kassa, Langlaufloipe, Funslope) und view=lawinen.",
+  "engine_needs": [
+    "html-Regeln: eine Zeile mit mehreren Datensätzen. Feratel CPS.NET setzt zwei Anlagen in eine <tr> (Status/Typ/Name, Lücke, Status/Typ/Name) und trennt sie nur durch eine leere Zelle; 'rows' liefert einen Knoten pro Datensatz, und von der Namenszelle ist die Statuszelle ein vorangehendes Geschwister, das CSS nicht erreicht. Ein Modus 'rows': '<tr>', 'fields': [{'name': 'td:nth-child(3n)', 'status': 'td:nth-child(3n-2)', 'kind': 'td:nth-child(3n-1)'}] (Spalten-Tripel pro Zeile) würde das ohne Ganzseiten-Regex lösen; betrifft alle Feratel-CPS-Betreiber."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "belvedere-col-rodella-passo-pordoi",
+  "name": "Belvedere - Col Rodella - Passo Pordoi",
+  "scope": "Dolomiten, Italien — Trentino, Val di Fassa (Canazei - Belvedere und Campitello Col Rodella)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/13830109"],
+  "url": "https://dolomitisuperski.com/it/widgets/Val-di-fassa/impianti",
+  "pistes_url": "https://dolomitisuperski.com/it/widgets/Val-di-fassa/piste",
+  "kind": "parts",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "div.itemsNameContainer_winter table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.type-lift", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["in preparazione"],
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Canazei - Belvedere" }
+        },
+        "pistes": {
+          "rows": "table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.level", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["in preparazione"],
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Canazei - Belvedere" }
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "div.itemsNameContainer_winter table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.type-lift", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["in preparazione"],
+          "skip": "^Campitello - Pozza$",
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Campitello Col Rodella" }
+        },
+        "pistes": {
+          "rows": "table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.level", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["in preparazione"],
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Campitello Col Rodella" }
+        }
+      }
+    }
+  ],
+  "license": "Betreibereigener Live-Bericht — Dolomiti Superski / Ski Area Val di Fassa (dolomitisuperski.com)",
+  "notes": "Offizielle Live-Tafel der Dolomiti Superski für die Val di Fassa: https://dolomitisuperski.com/it/widgets/Val-di-fassa/impianti (Pisten: .../piste). Die normale Seite dolomitisuperski.com/it/live-info/impianti/val-di-fassa-carezza antwortet einem einfachen Client mit 403 hinter Cloudflare; der /widgets/-Pfad derselben Seite ist die iframe-Einbettung, die den Betreibern und Tourismusseiten ausgeliefert wird, und antwortet dem Engine-Client mit 200. EINE TAFEL, MEHRERE ORTE: die Widget-Seite enthält die komplette Val di Fassa in fünf Ortsabschnitten — Canazei - Belvedere, Campitello Col Rodella, Alba - Ciampac, Pozza - Buffaure, Vigo - Catinaccio —, jeder mit eigener h3 und eigener Tabelle. Dieses Resort (relation/13830109, 19 gemappte Lifte) sind die ersten zwei Abschnitte; Alba-Ciampac und Pozza-Buffaure gehören zu Buffaure - Ciampac (relation/13830110) und werden hier bewusst NICHT mitgelesen. Ein einziges Quellfile kann also mehrere DSS-Orte abdecken: dieselbe URL und dieselbe Regel mit einem anderen context.contains (z. B. 'Buffaure - Ciampac') liefert den Nachbarort; deshalb ist das File mit kind 'parts' gebaut, ein Teil je Ortsabschnitt, weil das Engine-context nur ein contains-Wort kennt. Struktur: server-gerendert, pro Ort article > h3 > strong mit dem Ortsnamen, dann div.table-wrapper > table.itemsTableList; jede Zeile tr[class^=tr-] (tr-open-item/tr-close-item) mit p.title (Name), p.status (Stato: Aperto/Chiuso) und p.type-lift (Tipo: Cabinovia, Funivia, Funivia 3S, Seggiovia 4/6, Skilift). Die Lifttabelle erscheint zweimal auf der Seite — einmal im winter-section-Container (div.itemsNameContainer_winter) und einmal im summer-section-Container (div.itemsNameContainer_summer, andere Namen wie 'Canazei - Col dei Rossi' als Sommer-Kombifahrt); rows ist auf itemsNameContainer_winter eingegrenzt, sonst kämen die Sommerzeilen doppelt dazu. Die Pistenseite hat nur einen Container und fünf Tabellen; dort liefert p.level die Schwierigkeit samt Nummer ('3 Facile', '11 Medio'). Status am 13.12.2026 23:45: 16/19 Lifte offen, 3 geschlossen (Passo Pordoi - Sass Pordoi, Avisio, Col de Lin), 14/26 Pisten offen; der dss-Feed (regionId 5, skiarea 5a) führt für genau diese 19 Lifte dieselben IsOpen-Werte. Kein Betreiber-Zeitstempel auf der Widget-Seite (kein 'Ultimo aggiornamento'), reportedAt bleibt deshalb null. Die Zeile 'Campitello - Pozza' ist ein Skibus (p.type-lift 'Skibus') und wird per skip entfernt, damit die Lifizahl bei den 19 gemappten Liften bleibt. Cross-Check: der Open-Data-Hub-dss-Feed (siehe dolomiti-superski.json, regionId 5, skiarea 5a) führt dieselben Lifte mit denselben IsOpen-Werten; die Tafel hier ist aktueller als der Feed. Nachts schließt die Tafel nicht auf null — sie hält den Tagesstatus (23:45 noch 16 offen), deshalb kein zero_open_ok."
+}

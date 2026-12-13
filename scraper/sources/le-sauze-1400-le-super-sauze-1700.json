@@ -1,0 +1,35 @@
+{
+  "id": "le-sauze-1400-le-super-sauze-1700",
+  "name": "Le Sauze 1400 / Le Super-Sauze 1700",
+  "scope": "Alpes-de-Haute-Provence, France — vallée de l'Ubaye (Enchastrayes)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/19550313"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sauze&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine du Sauze / Super-Sauze, Lumiplan",
+  "notes": "Official Le Sauze bulletin, served by Lumiplan under the operator's own logo and title ('Bulletin météo & d'ouverture du domaine', 'Bulletin de la station de LE SAUZE'). The resort's own live page sauze.com/ski/bulletin-neige/ ('En temps réel — Ouverture des pistes et remontées mécaniques', Dernière mise à jour 13/12/2026 23:16) prints the same board from the same feed: the identical 20 lift rows in the identical order (TK Fours, TK Grand-Quartier, TK La Rente, TK Les Amoureux, TK Pré-Clos, TSF de L'Alp, TK Le Dome, TK Le Jouquet, TK Les Bergeres, TSF Sauze, TK Bologne, TK Les Clots, TK Pré-Guérin, TK Savonnette I, TK Savonnette II, TSD6 Brec, TK Brec II, TK Les Vallons, TK Petit-Brec, Tapis débutant Pré-L'Adroit), the identical 35 downhill pistes and the identical closed rows (TSF Sauze, TSD6 Brec, piste C, Carole Merle, Zone Ludique), so this URL is the operator's report in the form the engine reads; the only row it does not carry is the tourist-office 'Sauze Super Line Tyrolienne' activity, which is not a lift. Server-rendered HTML with one div.meteo_card per sector — FOURS (5 lifts), L'ALP (4), SAUZE (6) and SUPER-SAUZE (5) — each card repeating the headings 'Remontées Mécaniques' and 'Pistes et activités', each followed by div.liaisons with one div.POI_info per row; the :-soup-contains() pseudo-class on the heading keeps lifts and pistes apart. State exists only as an icon filename, so status reads @src of img[alt='statut ouverture'] (lp_runway_trail_opened / _closed / _scheduled / _out_period / _on_hold / _delayed); the img with alt='statut damage' is ignored. 'Hors période', 'Fermé' and 'Arrêt' count as closed; 'Prévision' (_scheduled) and 'Retardé' (_delayed) are unknown, never open. The lift rule keeps LIFT/GONDOLA/MAGIC_CARPET icon types and the piste rule keeps DOWNHILL_SKIING_* only, so the snowparks (Pistache park, Park de la Rente), boardercrosses, ski-touring itineraries, luge runs, snowshoe trails and 'Zone Ludique' rows in the same 'Pistes et activités' cards are not counted as pistes — that leaves exactly the 35 alpine runs the operator's own page lists. Lift type (SURFACE_LIFT, CHAIRLIFT, DETACHABLE_CHAIRLIFT, MAGIC_CARPET) and piste colour (GREEN/BLUE/RED/BLACK) come from the icon filename via the third-element regex. Lifts run 09:00-16:45 and the resort runs nothing after closing, so the evening report is legitimately all-closed (zero_open_ok). Outside the season the whole board reads 'Hors période', which is closed, not unknown."
+}

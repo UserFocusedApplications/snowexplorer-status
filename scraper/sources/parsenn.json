@@ -1,0 +1,43 @@
+{
+  "id": "parsenn",
+  "name": "Parsenn",
+  "scope": "Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/5974629"],
+  "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
+  "pistes_url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos?active=slopes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.data-row--facilities",
+      "context": {
+        "within": "div.accordion-collapse",
+        "selector": "h2.accordion-header",
+        "contains": "Parsenn"
+      },
+      "name": ["p.font-bold", "text"],
+      "status": ["div.state-circle", "@class"],
+      "kind": [".state-circle__icon", "@aria-label"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    },
+    "pistes": {
+      "rows": "div.data-row--slopes",
+      "context": {
+        "within": "div.accordion-collapse",
+        "selector": "h2.accordion-header",
+        "contains": "Parsenn"
+      },
+      "name": ["p.font-bold", "text"],
+      "status": ["div.state-circle", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    }
+  },
+  "license": "Davos Klosters Mountains live info",
+  "notes": "Parsenn is a sub-area of Davos Klosters: the operator publishes ONE board for the whole destination (Aktuelle Betriebsinfos) with the six areas as accordion sections — Parsenn Davos, Parsenn Klosters/Gotschna, Jakobshorn, Rinerhorn, Pischa, Madrisa. There is no Parsenn-only status page; /de/mountains/berge/parsenn is marketing copy with no lift table. Parsenn therefore occupies two adjacent sections, 'Parsenn Davos' (12 lifts) and 'Parsenn Klosters' (6 lifts), selected here by the accordion heading. State is the class on div.state-circle: is-open / is-closed (a season-start is-preparation falls through to unknown via the general vocabulary). Lifts are the default view; pistes for the same two sections are on ?active=slopes (20 + 9 rows, class list also carries the difficulty is-easy/is-mediate/is-difficult, which does not collide with the status words). No operator last-update stamp on the page — the dates under Betriebszeiten are season periods, so no updated field. The board carries the day's operating status and was still showing 19 of 45 lifts open at 23:41 local time across the destination, so it does not collapse to zero overnight: zero_open_ok is not set. davos-klosters.json reads the same board unfiltered for the whole destination."
+}

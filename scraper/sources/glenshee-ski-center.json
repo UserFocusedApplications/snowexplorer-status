@@ -1,0 +1,48 @@
+{
+  "id": "glenshee-ski-center",
+  "name": "Glenshee Ski Center",
+  "scope": "Aberdeenshire, Scotland",
+  "country": "gb",
+  "timezone": "Europe/London",
+  "osmIDs": [
+    "way/1266093483"
+  ],
+  "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.runtable:has(label)",
+      "name": [
+        "label",
+        "text"
+      ],
+      "status": [
+        "span.tag",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected to open",
+        "expected",
+        "opening",
+        "on hold",
+        "standby",
+        "delayed"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report",
+  "notes": "Server-rendered board, no JavaScript needed. The 22 lift rows are div.runtable blocks that each carry a <label> name and one <span class=\"tag ...\"> state; the same page's six weather measuring points are also div.runtable but have no <label>, which is what the rows selector uses to keep them out. Three states exist: 'Open' (tag open), 'Closed' (tag closed) and 'Expected to Open' (tag opening) — the last is a planned opening, so it is listed under unknown before 'open' can match the word inside it. There is no per-run table at all: 'Condition of Runs' is a free sentence (e.g. 'Snowsports is closed…'), so the report is lifts-only and the 72 mapped pistes get no statuses. The board's own stamp ('Lift Status at Fri 27 Nov 11:58am') has no year, an abbreviated month and am/pm, so the engine cannot normalise it and operatorUpdatedAt stays null. zero_open_ok is set because every lift is reported Closed after the 16:45 close and on any snowless day — an all-closed board is this resort's normal state, not a broken scrape (at capture the 2026/27 season had not opened yet, 0/22). The page refreshes every 12 minutes.",
+  "engine_needs": [
+    "normalise_timestamp needs a 12-hour, year-less form for this board's stamp ('Lift Status at Fri 27 Nov 11:58am', also 'Sun 19 Jan 16:31pm'): abbreviated month, no year, lowercase am/pm. Without it operatorUpdatedAt/reportedAt stay null even though the page carries an operator timestamp. The year could be inferred from the current season, but nothing in the rule can supply it."
+  ]
+}

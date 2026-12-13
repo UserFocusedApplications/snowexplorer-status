@@ -1,0 +1,32 @@
+{
+  "id": "schnalstal",
+  "name": "Schnalstal",
+  "scope": "Südtirol, Italien — Alpin Arena Schnals (Kurzras, Schnalstaler Gletscher, Lazaun)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/542239467"],
+  "url": "https://www.schnalstal.com/de/schnalstal-suedtirol/live/lifte",
+  "pistes_url": "https://www.schnalstal.com/de/schnalstal-suedtirol/live/pisten",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div[data-tab=\"lifte\"] table.opening-hours tbody tr[data-expand-id]",
+      "name": ["th[data-cell-title=\"Lifte:\"]", "text"],
+      "status": ["td[data-cell-title=\"Status:\"]", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "div[data-tab=\"pisten\"] table.pisten tbody tr[data-expand-id]",
+      "name": ["th[data-cell-title=\"Piste:\"]", "text"],
+      "status": ["td[data-cell-title=\"Status:\"]", "text"],
+      "kind": ["td[data-cell-title=\"Schwierigkeit:\"]", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "license": "Resort's own report — Alpin Arena Schnals (schnalstal.com)",
+  "notes": "Operator's own live board: https://www.schnalstal.com/de/schnalstal-suedtirol/live/lifte and .../live/pisten (alpinarena.it redirects here). Server-rendered TYPO3 (zeppelin_default_template), no JavaScript and no login — curl gets the whole table. Both pages carry the same five tabs (lifte, pisten, rodelbahnen, langlaufen, berge) and only the active tab's table holds rows, so the row selector is scoped by the stable data-tab attribute (the class 'active' moves between tabs). Expandable detail rows use data-expand-content-id, so tr[data-expand-id] picks exactly the 11 lift rows / 22 piste rows and never a detail row. The name uses the per-column data-cell-title label ('Lifte:' / 'Piste:'), which also drops any row from a neighbouring tab that ever fills up. Status is plain text inside td[data-cell-title=\"Status:\"] — the leading span only holds an SVG icon with no text — printed as 'geöffnet' or 'geschlossen' with a led-green / led-red class as decoration; the word list uses those two words (verified against the 2024-02-23 archive snapshot, which shows 6 geöffnet / 5 geschlossen with led-green, so the board is live and not an always-closed placeholder). Difficulty sits in td[data-cell-title=\"Schwierigkeit:\"] as leicht/mittel/schwer. The board flips to all 11 lifts 'geschlossen' after the 16:30 close (checked 13 Dec 2026 23:55: 0/11), hence zero_open_ok. It publishes no last-update stamp, so 'updated' is omitted. The operator lists 11 lifts to the OSM bundle's 19 (the bundle also counts the Gletschersee 1 chair, mid stations and individual sections); 'Sessellift Gletschersee 2' is the only Gletschersee chair the board prints. Pistes: 22 published (OSM/queue 22) — the Talabfahrt is split into T1, T2 - Weg, T2 - Steilhang and Transhumanz."
+}

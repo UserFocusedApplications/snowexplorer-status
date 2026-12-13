@@ -1,0 +1,36 @@
+{
+  "id": "estacio-d-esqui-port-del-comte",
+  "name": "Estació d'esquí Port del Comte",
+  "scope": "Port del Comte, Solsonès (Lleida), Catalonia, Spain",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["way/738136889"],
+  "url": "https://portdelcomte.net/pistes/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "ca,es;q=0.9,en;q=0.5" },
+  "extract": {
+    "updated": { "selector": "div.actualizacion-pistas", "pattern": "\\d{2}/\\d{2}/\\d{2}[^<]*" },
+    "lifts": {
+      "rows": "div.remontes-contenedor div.remonte",
+      "name": ["div.remonte-nombre", "text"],
+      "status": ["div.remonte-estado span", "@class"],
+      "kind": ["div.remonte-tipo", "text", "T\\. Instalación:\\s*(.+)"],
+      "open": ["obert"],
+      "closed": ["tancat"]
+    },
+    "pistes": {
+      "rows": "div.pistas-contenedor div.pista",
+      "name": ["div.pista-nombre", "text"],
+      "status": ["div.pista-estado span", "@class"],
+      "kind": ["div.pista-tipo", "text", "Tipus:\\s*(\\w+)"],
+      "open": ["obert"],
+      "closed": ["tancat"]
+    }
+  },
+  "engine_needs": [
+    "A timestamp reformat: the operator prints 'ÚLTIMA ACTUALITZACIÓ: 06/12/26 (11:00 AM)' — a day-first date with the time in AM/PM inside parentheses. DATE_FORMATS has '%d/%m/%y %H:%M' but cannot drop the ' (' and the ' AM', so the stamp is found by extract.updated yet operatorUpdatedAt comes out null. A '%d/%m/%y %I:%M %p' entry after stripping the parentheses, or a per-field regex replace, would carry it."
+  ],
+  "license": "Estació d'esquí Port del Comte — Pla de pistes i remuntadors (portdelcomte.net)",
+  "notes": "Official operator site portdelcomte.net (WordPress; the board is rendered server-side by the site's own d3sparza-custom-wp shortcodes, so plain urllib gets the full table — no JavaScript, no API). Page https://portdelcomte.net/pistes/ carries the summary block (ESTACIÓ, ÚLTIMA ACTUALITZACIÓ, ACCÉS, GRUIX MÀXIM/MÍNIM, QUALITAT, KM. ESQUIABLES, 'Total pistas oberts') and then two tables in div.pistas-contenedor / div.remontes-contenedor. Lifts: 13 div.remonte rows; name in div.remonte-nombre; state in the span of div.remonte-estado. The state is only reliable as the span's class — the page prints the word 'TANCAT' but the label above it is the Spanish 'Estado:' for lifts and the Catalan 'Estat:' for pistes, and the row div of a lift does not carry the state class (a closed piste's row does: class='pista tancat'). The plugin stylesheet https://portdelcomte.net/wp-content/plugins/d3sparza-custom-wp/css/d3_style.css defines exactly the two span classes used here, '.pistas-contenedor .pista span.obert'/'.remontes-contenedor .remonte span.obert' and the matching '.tancat' rules (green/red), so reading @class gives the resort's own two words 'obert'/'tancat' independently of the page language and of the notificacion div that also carries a state class. Pistes: 34 div.pista rows; name in div.pista-nombre; state in the span of div.pista-estado; difficulty cut out of div.pista-tipo ('Tipus: blava|verda|vermella|negra|fora_pista|trineus'). The 34 rows are the operator's complete 'Pistes' table, including TUBBYS (a sled track, Tipus trineus) and EL BOSQUET (fora_pista); the resort's marketing figure is 29 named pistes, so the board reports more rows than the brochure — they are kept because the operator itself lists them with a status and labels the difficulty, and dropping them would need name-based skips that the next layout change would break. Lift type comes from div.remonte-tipo ('T. Instalación: cinta|telecadira|telesqui|Telecadira desenbragable'); the operator's spelling 'desenbragable' is kept. The queue's OSM numbers (way/738136889, 21 lift ways, 52 piste ways) count every mapped way and piste segment; this report carries the operator's own 13 lifts and 34 piste rows. On 13 Dec 2026 the season had not started (opening was announced for 5 Dec but the board's last update is 06/12/26 11:00 AM and every row is TANCAT, ESTACIÓ TANCAT, ACCÉS TANCAT, 'Total pistas oberts: 0', 0,0 km), so all-closed is the real state. zero_open_ok is set because the resort closes every lift at night (lifts run 9:00-16:30, pistes 9:00-17:00 per the site's FAQ) and the board is reset to TANCAT after closing, which would otherwise trip the open-fell-to-zero guard every evening. The operator timestamp is found by extract.updated but cannot be normalised from the AM/PM form (see engine_needs); no other machine-readable last-update exists on the page or in the headers. The page is the same in Catalan and Spanish (only the ?lang=es translations differ); no separate lift/piste URLs, tabs or pagination."
+}

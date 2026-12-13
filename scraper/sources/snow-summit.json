@@ -1,0 +1,38 @@
+{
+  "id": "snow-summit",
+  "name": "Snow Summit",
+  "scope": "Big Bear Lake, Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/4642556"],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=5pGMqUcRBEG4kmDJyHBPJA9kcynwUrQoGKDxlOLfVdQ&resortId[]=58",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "Resorts.0.SnowReport.LastUpdate",
+    "lifts": {
+      "root": "Resorts.0.MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    },
+    "pistes": {
+      "root": "Resorts.0.MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": {
+        "Difficulty": ["Easier", "More Difficult", "Most Difficult", "Expert"]
+      },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["work_in_progress", "work in progress", "delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+    }
+  },
+  "license": "Snow Summit's own Mountain Report (Big Bear Mountain Resort, mtnfeed v3 widget feed)",
+  "notes": "Snow Summit is one of the three mountains Big Bear Mountain Resort operates, and one board covers all of them: bigbearmountainresort.com/mountain-information ('Mountain Report, Lift & Trail Status') publishes Snow Valley, Snow Summit and Bear Mountain together. That page is only a div#root React shell filled by v4.mtnfeed.com/static/js/main.js — its HTML carries no lift or trail rows, and the old /winter/mountain-information/mountain-info/trail-status URL still answers 404. The widget config at v4.mtnfeed.com/resorts/big-bear-mountain.json names resortIds [173, 58, 57] and primaryResort 57; fetching each id alone shows 173 = Snow Valley, 58 = Snow Summit, 57 = Bear Mountain. This file therefore reads the same mtnfeed v3 payload as big-bear-mountain-resort.json but narrows it to resortId 58, so Snow Summit's Chair 1-10 are unambiguous — the same chair names exist at all three mountains, which is why the parent source reads them together and cannot prefix the area. The bearer token is the widget's public one (not a credential) and is required: the feed answers 401 without it. Status comes from StatusEnglish ('open'/'closed') rather than the display field Status; lift type from LiftType (High-Speed Quad, Triple Chair, Double, Magic Carpet); piste difficulty from Difficulty. The report object also carries a second, empty 'Night Session' MountainArea (LastUpdate 2022-12-26); reading all areas adds nothing today but will pick up night-session lifts if the feed ever fills it. zero_open_ok is set because the mountain shuts every lift outside operating hours — after the 4 PM close, and after Night Sessions on select dates, the board reports all lifts closed. Snapshot at this run: 11 lifts (5 open) and 33 trail rows (8 open, 2 'work_in_progress', 23 closed); the operator's own SnowReport says TotalLifts 11 / TotalTrails 31, and its trail-maps page says 33 trails / 10 lifts — the feed counts MC 1 (magic carpet) as a lift and lists Westridge Park (Upper/Lower) plus ZZYZX Park among the 33, so the operator's own stats disagree with each other. The Difficulty filter keeps the four trail ratings; a row tagged otherwise (as Bear Mountain's halfpipes are) would otherwise arrive as a piste. OSM's 21 lifts / 38 pistes are larger because they include retired chairs, carpets and runs the mountain no longer operates."
+}

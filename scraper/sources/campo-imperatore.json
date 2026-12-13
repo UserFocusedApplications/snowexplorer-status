@@ -1,0 +1,35 @@
+{
+  "id": "campo-imperatore",
+  "name": "Campo Imperatore",
+  "scope": "Abruzzo, Italien — Campo Imperatore (L'Aquila), Altopiano di Campo Imperatore, Parco Nazionale del Gran Sasso e Monti della Laga",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/1442304111"],
+  "url": "https://www.ilgransasso.it/piste-e-impianti/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.gransassoimpianti tbody tr",
+      "name": ["td:first-child", "text"],
+      "status": ["td:last-child", "text"],
+      "kind": ["td:first-child", "@class", "\\b(funivia|seggiovia)\\b"],
+      "open": ["aperta", "aperto", "in funzione", "funzionante"],
+      "closed": ["chiusa", "chiuso", "sospesa", "sospeso", "inattiva", "inattivo"],
+      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+    },
+    "pistes": {
+      "rows": "table.gransassopiste tbody tr",
+      "name": ["td:first-child", "text"],
+      "status": ["td:last-child", "text"],
+      "kind": ["td img", "@src", "difficult-([a-z]+)\\.png"],
+      "skip": "snow ?park",
+      "open": ["aperta", "aperto", "in funzione", "funzionante"],
+      "closed": ["chiusa", "chiuso", "sospesa", "sospeso", "inattiva", "inattivo"],
+      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+    }
+  },
+  "license": "Resort's own report — Centro Turistico del Gran Sasso S.p.A. (ilgransasso.it), pagina «Piste e impianti»",
+  "notes": "Betreiber ist das Centro Turistico del Gran Sasso S.p.A. (ilgransasso.it, Sitz Fonte Cerreto/Assergi), das auch die Funivia und die beiden Sessellifte fuehrt; Telefon und Mail im Abruzzo-Bollettino zeigen auf dieselbe Gesellschaft. Die Startseite hat ein Widget «La situazione in diretta», das nur drei Zeilen wiederholt (FUNIVIA, Seggiovia Fontari, Seggiovia Scindarella) und fuer die Pisten auf /piste-e-impianti/#Piste verweist — gelesen wird deshalb diese Seite; beide Quellen stimmen am 13.12.2026 ueberein (alles chiusa). Serverseitig gerendert (WordPress + WPBakery), die Tabellen liegen als vc_tta-Akkordeon-Panels vollstaendig im HTML — kein JavaScript, kein XHR, kein Browser-Kind noetig. Zwei Tabellen: table.gransassoimpianti mit Kopfzeile in thead und drei Zeilen (Funivia del Gran Sasso D'Italia, Seggiovia Esaposto Fontari, Seggiovia Quadriposto Scindarella), table.gransassopiste mit elf Zeilen. Der Name steht in der ersten Zelle — bei den Liften td.contenuto-cella.nome, bei den Pisten ein <strong> in der ersten Zelle; die Zeile «Compressione» traegt gar keine Klassen, deshalb td:first-child statt .nome (sonst faellt genau diese Piste weg). Der Zustand steht in der letzten Zelle als <span class=\"chiusa\">chiusa</span> und wird als Text gelesen; die Klasse spiegelt das Wort (CSS kennt .aperta und .chiusa), ein Statuswort ohne Text waere als @class lesbar. Die Zelle enthaelt nur das Statuswort, keine Oeffnungszeiten und keine Notiz, ein geplanter Betrieb kann also nicht als offen gelesen werden. Kein Betreiber-Zeitstempel auf der Seite (weder dd/mm/yyyy noch ausgeschriebene Daten im HTML), deshalb operatorUpdatedAt null. Lifttyp nur als Klasse der Namenszelle (funivia/seggiovia), Pisten-Schwierigkeit nur als Icon-Dateiname difficult-{green,blue,red,black}.png — beides per Dritt-Element-Regex gelesen. «Snow Park» wird per skip verworfen (Funpark, keine Piste); «Campo Scuola» bleibt, obwohl der Betreiber in der Ueberschrift «die 9 Pisten» sagt: die neun sind Genziana, Genziana variante, Osservatorio, Del Parco, Narciso, Mirtillo, Aquila Bianca, Variante Aquila Bianca und Compressione, Campo Scuola ist die gruene Uebungspiste ohne Quoten, die im selben Table steht. Zaehlung weicht bewusst von der Queue ab: dort 22 Lift-Ways und 18 Pisten-Ways aus OSM, der Betreiber publiziert 3 Lifte und 11 Pistenzeilen — OSM zaehlt jede Linie in Segmenten und fuehrt die stillgelegten Anlagen des Plateaus mit. Am 13.12.2026 steht jede Zeile auf «chiusa»: Vorsaison ohne Schnee, zusaetzlich ist die Funivia laut Hinweis auf ilgransasso.it/skipass ausser Betrieb, bis ANSFISA die jaehrliche Inspektion durchgefuehrt hat. zero_open_ok, weil die Funivia nur 8.00–17.00 faehrt (letzte Talfahrt 17.00) und die Station nachts saemtliche Anlagen schliesst; ausserhalb der Saison steht monatelang alles auf chiusa."
+}

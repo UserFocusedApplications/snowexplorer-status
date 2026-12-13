@@ -1,0 +1,38 @@
+{
+  "id": "isola-2000",
+  "name": "Isola 2000",
+  "scope": "Alpes-Maritimes, France — station de la Tinée (Mercantour)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/3545221"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine, Isola 2000 (Lumiplan)",
+  "notes": "Isola 2000's own opening board: the Lumiplan bulletin the station publishes, title 'Bulletin d'Isola 2000', logo image/logo/isola-2000/logo.jpg, stamp 'Mis à jour le 13/12/2026 à 23:43' in span.intro_maj. Server-rendered — curl returns the whole report with no JavaScript, cookie or token. Same Lumiplan family as La Norma/Peyragudes: one div.meteo_card per area (Lombarde, Pelevos, Saint Sauveur, plus the STATION card holding the funitel/tapis and the CINE 2000 cinema), each starting with a div.POI_title heading ('Remontées Mécaniques' or 'Pistes et activités') followed by div.liaisons of div.POI_info rows with the name in span.nom. Rows are split by img.img_type icon, so the lift rule keeps LIFT/GONDOLA/MAGIC_CARPET (DETACHABLE_CHAIRLIFT, CHAIRLIFT, SURFACE_LIFT, GONDOLA, MAGIC_CARPET) and the piste rule keeps DOWNHILL_SKIING_* only; the snowparks (SNOWPARK_GREEN/RED, TERRAIN_PARK_BLUE/RED), boardercross, snowmobile, movie theatre, panoramic viewpoint and the snowshoe/ski-touring rows (img_type UNDEF: BALADE RAQUETTE, SKI DE RANDONNEE) are therefore not counted as pistes. The state is an icon only, img[alt='statut ouverture'] @src = image/etats/lp_runway_trail_*.svg; the page's own legend reads lp_runway_trail_opened = Ouvert, _scheduled = Prévision, _delayed = Retardé, _on_hold = Arrêt, _closed = Fermé, _out_period = Hors période. Prévision and Retardé stay unknown (a planned opening is not an open lift, the same stance as the other French boards), Arrêt and Hors période count as closed. The operator's totals bar prints '8 / 18' lifts and '18 / 45' pistes, but both first numbers count the Prévision rows as open (8 = the Prévision lifts, 18 = the non-closed pistes); the rows themselves read 8 Prévision + 10 Fermé at night, so 0 open is the honest reading after closing time — hence zero_open_ok. Lift type comes from the same img_type icon. The board's own totals (18 lifts, 45 pistes) match the extraction exactly; OSM maps 19 aerialways and 44 pistes, the board adds the STADE SLALOM run. Names are the bulletin's own spelling (uppercase, e.g. 'PISTE A GEANTS', 'ACCES CHALETS MERCANTOUR')."
+}
