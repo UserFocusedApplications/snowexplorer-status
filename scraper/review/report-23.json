@@ -1,0 +1,39 @@
+{
+  "group": "23",
+  "checkedAt": "2026-12-13T20:02:13Z",
+  "results": [
+    {
+      "id": "la-plagne",
+      "build": "OK la-plagne: 3/77 lifts, 139 pistes",
+      "page": "200, 6.7 kB JS-Widget; Zähler 3/77 Lifte, 0/139 Pisten",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "breckenridge",
+      "build": "OK breckenridge: 22/35 lifts, 0 pistes",
+      "page": "200 (browser), 22/35 Lifte offen; TRAILS-Tab 21/226",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Quelle liest nur Lifte: Build 0 Pisten, Betreiber-Tab TRAILS zeigt 21/226 offen (226 Pisten gesamt)."
+      ]
+    },
+    {
+      "id": "palisades-tahoe",
+      "build": "OK palisades-tahoe: 19/39 lifts, 301 pistes",
+      "page": "200, 19/39 Lifte, 103/296 Pisten offen",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 104/301 offen, Betreiber 103/296 — die 5 Terrain-Park-Runs (SmallPark, davon Belmont Park offen) werden als Pisten mitgezählt.",
+        "operatorUpdatedAt liest SnowReport.LastUpdate (08:48 PST, Tagesmeldung); Feed-LastUpdate ist 11:54 PST, Seite zeigt 'Updated 4 minutes ago'."
+      ]
+    },
+    {
+      "id": "campo-felice",
+      "build": "OK campo-felice: 0/14 lifts, 24 pistes",
+      "page": "200, 40.7 kB; Bollettino 0/14 Lifte, 0/24 Pisten",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "group": "25",
+  "checkedAt": "2026-12-13T20:00:38Z",
+  "results": [
+    {
+      "id": "les-portes-du-mont-blanc",
+      "build": "OK les-portes-du-mont-blanc: 0/22 lifts, 65 pistes",
+      "page": "200, 78 kB — bulletinv3.lumiplan.pro/bulletin.php?station=portes-du-mont-blanc&lang=fr; Kartenzähler „Remontées Mécaniques 0/18“, „SECTEUR CORDON Remontées 0/4“, „Pistes et activités 0/52“, „Liaisons 0/2“, Cordon-Pisten 0/12; „Mis à jour le 13/12/2026 à 20:51“",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: 18 (Portes du Mont-Blanc) + 4 (Cordon) = 22, alle „hors période“; Build 0/22 — deckungsgleich.",
+        "Pisten: 52 (Hauptgebiet) + 2 Liaisons + 11 (Cordon) = 65, wie im Build. Die Cordon-Karte nennt „0/12“, weil sie die Zeile „CAISSE CORDON DANDRY“ (Kasse, SALES_OFFICE) mitzählt; der Build lässt sie weg, das ist korrekt.",
+        "Nicht als Pisten gezählt und im Build nicht enthalten: 5 Kassen (Karte „0/5“), 13 Aktivitäten und Dienste (Karte „2/13“) und 12 Ski-de-fond-/Raquette-Itinerare (Karte „0/0“) — der Betreiber führt sie in eigenen Karten.",
+        "Um 20:51 steht jede Zeile auf trail_out_period (außerhalb der Betriebszeit), 0 offen ist also stimmig. Namen gegengeprüft: TC BEAUREGARD, TK MOWGLI, TELECORDE DES LUTINS."
+      ]
+    },
+    {
+      "id": "sonnenkopf",
+      "build": "OK sonnenkopf: 0/10 lifts, 23 pistes",
+      "page": "200, 25 kB (Feed winter.intermaps.com/sonnenkopf/data) — sonnenkopf.com/de 200 (92 kB) mit Statusbox „offene Lifte / 9“, „offene Pisten / 22“; lifte-pisten.html 200 (109 kB): „30 Pistenkilometer | 8 Liftanlagen“, Saison 15.12.2026–11.04.2027",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Statusbox der Startseite nennt 9 Lifte, die Seite „Lifte & Pisten“ beschreibt 8 Liftanlagen (ohne Übungslift und Verbindungslift); der Build meldet 10.",
+        "Pisten: Betreiber-Statusbox nennt 22, Build 23 — das Feed führt zusätzlich den Übungshang (Status „unknown“).",
+        "Status selbst stimmt: 0 offen, lastUpdate 2026-12-02T14:31:05. Die Seite sagt „Das Skigebiet ist derzeit geschlossen und Sie sehen keinen aktuellen Pistenstatus. Die nächste Aktualisierung erfolgt zum Saisonstart.“, Saisonstart wurde auf 15.12.2026 verschoben — alles geschlossen ist plausibel, der alte lastUpdate erklärt.",
+        "Namen gegengeprüft: A Sonnenkopfbahn, C Obermoos, F Riedboden, I Verbindungslift — deckungsgleich mit Feed und Bergbahnliste."
+      ]
+    },
+    {
+      "id": "sunday-river",
+      "build": "OK sunday-river: 7/19 lifts, 144 pistes",
+      "page": "200, 58 kB (ReportPal-Feed) — sundayriver.com/mountain-report: „Lifts 7 of 19“, „Trails 26 of 140“; Feed-Kopf: numLiftsTotal 19, numLiftsOpen 7, numTrailsTotal 144, numTrailsOpen 26",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen: Betreiber „7 of 19“, Build 7/19 offen.",
+        "Pisten: Betreiber nennt „Trails 26 of 140“ (auch „Groomed Trails 27 of 140“), Build 26 offen / 144 gesamt.",
+        "Die vier Zeilen der Sektion „Uphill Routes“ (North Peak, Barker, White Cap, Jordan) stehen im Feed unter trails.trail und werden als Pisten mitgezählt; der Betreiber zeigt sie in einem eigenen Block und zählt sie nicht in seine 140.",
+        "Offene Pisten stimmen: 24 Open + 2 Event = 26 = numTrailsOpen 26. Namen gegengeprüft: Little White Cap Quad #11, White Heat Quad #10, Jordan Mountain Double #13; Pisten Bear Paw, Cutback."
+      ]
+    },
+    {
+      "id": "winter-park-resort",
+      "build": "OK winter-park-resort: 13/26 lifts, 172 pistes",
+      "page": "200, 104 kB (mtnpowder-Feed) — winterparkresort.com/the-mountain/mountain-report: „12/24 OPEN LIFTS“, „29/171 OPEN TRAILS“; Feed-SnowReport: TotalLifts 24, TotalOpenLifts 12, TotalTrails 171, TotalOpenTrails 29",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 12/24, Build 13/26. Der Build zählt „Wild Spur Express Mid-Way Station“ (Mittelstation) und „Cirque Sled“ (Rodellift) als Lifte mit — genau die zwei Zeilen, die in engine_needs als fehlender Skip-Regex vermerkt sind.",
+        "Offene Lifte: Build 13 (inkl. Cabriolet und der beiden „Open Ski & Ride School Only“-Teppiche Meteor und Spirit), Betreiber 12.",
+        "Pisten: Betreiber 29/171, Build 29/172. Die Seite listet 172 Pistenzeilen; Mary Jane zeigt 58 Zeilen, ihr eigenes TotalTrailsCount ist 57 — der Betreiberzähler bleibt um eins unter seiner eigenen Liste.",
+        "Offene Pisten stimmen (29). Namen gegengeprüft: Arrow, Cabriolet, Cirque Sled; Trails Allan Phipps, Balch, West Headwall."
+      ]
+    }
+  ]
+}

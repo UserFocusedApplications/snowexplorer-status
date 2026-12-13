@@ -1,0 +1,51 @@
+{
+  "group": "10",
+  "checkedAt": "2026-12-13T20:05:00Z",
+  "results": [
+    {
+      "id": "valmorel",
+      "build": "OK valmorel: 0/30 lifts, 57 pistes",
+      "page": "200, 47 kB — lbm-lumiplan-api.vercel.app/pois?resort=884; valmorel.com/en/live-slopes-snow (200, 369 kB) verweist auf die Live-Karte, Dossier de presse 2026/27: Saison 18.12.2026–10.04.2027",
+      "verdict": "ok",
+      "issues": [
+        "Feed liefert 31 Lift- und 64 Trail-Zeilen über sechs Sektoren (BEAUDIN, CHEMIN PIETON, DOUCY/LANCHETTES, LIAISONS, MADELEINE, PIERRAFORT MOTTET); nach Filter 30 Lifte (CABRIOLET_GONDOLA/TELEBOURG fällt raus) und 57 DOWNHILL_SKIING — deckungsgleich mit dem Build.",
+        "Alle 100 Zeilen stehen auf OUT_OF_PERIOD (letzte Änderung 11.12.2026), weil die Saison laut Betreiber-Dossier erst am 18.12.2026 beginnt; 0 offene Lifte und Pisten sind der Vor-Saisonstand, kein Ausfall.",
+        "Namen gegengeprüft: TC PLANCHAMP, TSD BIOLLENE, TSF DU ROSET, TSD MADELEINE — stehen so im Feed und auf der Live-Seite (skipass.valmorel.com/fr/temps-reel).",
+        "Hinweis: Der Feed führt noch TSD COMBELOUVIERE und TK CHARMETTES 1/2; laut Dossier ersetzt ab 18.12.2026 die neue 10er-Gondel Combelouvière den Sessel und die beiden Charmettes-Schlepplifte. Beim Saisonstart prüfen, ob der Feed nachzieht (sonst zwei Lifte zu viel)."
+      ]
+    },
+    {
+      "id": "skiwelt",
+      "build": "OK skiwelt: 65/83 lifts, 233 pistes",
+      "page": "200, 125 kB Lifte / 129 kB Pisten (Micado-API); liftstatus.html 83 Kacheln (65 offen, 18 zu), pistenstatus.html 233 Kacheln (128 offen, 105 zu)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte deckungsgleich: Build 65/83 = count.open/count.total der API; die Seite rendert 83 Kacheln, davon 65 mit aria-label 'Geöffnet' und 18 'Geschlossen'.",
+        "Pisten: Build 233 (128 offen) = 233 Kacheln der Seite; der Betreiberzähler im selben Payload nennt aber count.total 232 (open 128). Die Liste hat 233 eindeutige pagenames ohne Aggregat-Zeile, ihre Längen summieren sich exakt auf count.length (269.936 m) — der Zähler liegt eine Zeile unter seiner eigenen Liste.",
+        "Namen gegengeprüft: 6er Gondelbahn Hochbrixen, Kälbersalvenbahn, Zinsbergbahn, Kaslach Abfahrt, Streif — Status wie im Build; keine Menü- oder Überschriftenzeilen."
+      ]
+    },
+    {
+      "id": "schmittenhohe-zell-am-see",
+      "build": "OK schmittenhohe-zell-am-see: 16/27 lifts, 52 pistes",
+      "page": "200, 292 kB — schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten; Kopf 'Für Sie geöffnet: 17 Geöffnete Anlagen', Tabellen 27 Anlagen / 52 Pisten",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Offene Lifte: Die Seite nennt im Kopf '17 Geöffnete Anlagen', der Build meldet 16 offen. Die Tabelle zeigt 16x 'geöffnet', 1x 'in Vorbereitung' (16 Hahnkopflift) und 10x 'geschlossen' — der Betreiberzähler rechnet die Anlage in Vorbereitung mit, der Build führt sie als unknown.",
+        "Anlagen 27 und Pisten 52 stimmen mit den Tabellenzeilen; Namen 1:1 (7 Schmittenhöhebahn, 15 trassXpress, 1 areitXpress, 4 cityXpress).",
+        "Pisten um 21:00 alle 'gesperrt' — der Betreiber sperrt ab 17:00 für die Präparierung; das ist der erwartete Abendzustand, kein Fehler."
+      ]
+    },
+    {
+      "id": "stoten-i-salen",
+      "build": "OK stoten-i-salen: 0/26 lifts, 70 pistes",
+      "page": "200, 5,9 kB — stoten.se/wp-json/wp/v3/slopesinfo; backar-vader Zähler '9/51' Skidbackar, '0/24' Liftar, '0/7' Längdspår, '2/9' Adventures",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 70 Zeilen (14 offen), Betreiberzähler 9/51. Die 70 Feed-Zeilen enthalten die övre/mitten/nedre-Teilstrecken; die Seite zählt nur die 51 numerierten Abfahrten (gerenderte Liste: 51 section.table_row, davon 9 mit is-open).",
+        "Lifte: Build 0/26, Betreiber 0/24. Der Build überspringt die Gruppen-Eltern Trippelliften/Dubbelliften, zählt aber deren vier Kinder Trippelliften 1/2 und Dubbelliften 1/2 als eigene Lifte — die Seite führt 24 Anlagen (N und S mit Kindern, nicht als eigene Lifte).",
+        "Status sind plausibel: 0 offene Lifte um 21:00 (Betrieb bis 15:30/18:00) und 14 offene Pistenzeilen (Flutlicht) passen; Längdspår 0/7 und Adventures 2/9 gehören nicht zu den beiden Regeln der Quelle."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "group": "3",
+  "checkedAt": "2026-12-13T20:01:00Z",
+  "results": [
+    {
+      "id": "whistler-blackcomb",
+      "build": "OK whistler-blackcomb: 17/17 lifts, 295 pistes",
+      "page": "200 (curl: 1,9 kB Akamai-Block), Browser-DOM 789 kB",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber veröffentlicht nur die heute in Betrieb befindlichen Lifte: FR.TerrainStatusFeed enthält 17 Lifte, alle Status 'Open', keine geschlossene Liftzeile — 17/17 ist die Betreiberliste, kein Vollbild des Berges.",
+        "Kein Zähler und kein 'last updated' auf der Seite; Feed-Datum 2026-12-13T12:54-07:00 (11:54 Ortszeit) passt zu 17 offenen Liften und 106/295 offenen Pisten.",
+        "Pisten 295 = 106 offen / 189 geschlossen, im DOM 1:1 nachgezählt; Namen (z. B. Greenline Lower, Mainline Lower, Merlin) sind Pisten, keine Menü- oder Überschriftenzeilen."
+      ]
+    },
+    {
+      "id": "quatre-vallees",
+      "build": "OK quatre-vallees: 2/71 lifts, 100 pistes",
+      "page": "200, 215 kB",
+      "verdict": "ok",
+      "issues": [
+        "Kopfzähler der Seite ('Open lifts 0 / 10', 'open alpine ski runs 0 / 14', 'ski lifts 0 / 10') gelten nur für den Sektor Thyon: Thyon hat genau 10 Lifte und 14 Pisten, alle zu; nach Umschalten auf Verbier bleiben die Zähler unverändert. Sie sind nicht mit den 71 Liften/100 Pisten des ganzen Domain vergleichbar.",
+        "Alle sieben Sektorblöcke (Verbier, Nendaz, Mont Fort, Thyon, Bruson, Savoleyres, Veysonnaz) im DOM nachgezählt: 71 Lifte (2 offen, 34 in Vorbereitung, 35 zu) und 100 Pisten (0 offen, 47 in Vorbereitung, 53 zu) — deckungsgleich mit dem Build.",
+        "Betreiber-Zeitstempel 'Dernière actualisation 13.12.2026 20:51' steht auf der Seite, wird von der Quelle nicht ausgelesen (operatorUpdatedAt null).",
+        "Um 20:51 meldet die Seite 2 offene Lifte (Le Châble-Verbier, Funiculaire Ecluses - Telecabine) bei 0 offenen Pisten."
+      ]
+    },
+    {
+      "id": "mayrhofen-hippach",
+      "build": "OK mayrhofen-hippach: 40/47 lifts, 62 pistes",
+      "page": "200, 111 kB (JSON)",
+      "verdict": "ok",
+      "issues": [
+        "Plausibilität: Feed-Update 17:20, Abruf 20:55 — weiterhin 40/47 Lifte und 43/62 Pisten 'open', obwohl die Bergbahnen laut mayrhofen.at täglich 08.00–16.00 Uhr fahren (letzte Bergfahrt 16.30). Der Feed führt den Tagesstatus und schaltet abends nicht auf geschlossen.",
+        "Kein Betreiber-Zähler: mayrhofen.at bettet nur die intermaps-Karte ein; die Zahlen sind die 47 Lift- und 62 Slope-Objekte des Feeds (35 Routen und 102 POIs bewusst nicht gezählt).",
+        "lastUpdate 2026-12-13T17:20 wird von der Quelle nicht ausgelesen (operatorUpdatedAt null)."
+      ]
+    },
+    {
+      "id": "aletsch-arena",
+      "build": "OK aletsch-arena: 21/35 lifts, 118 pistes",
+      "page": "200, 605 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 118, Betreiberzähler 'Skipisten 0 von 121 offen' — Differenz 3; im Dokument existieren genau 118 Kacheln data-element-type=\"slopes\", keine weiteren, auch keine mit Status 'in Vorbereitung'.",
+        "Anlagen: 21/35 deckt sich mit dem Betreiberzähler 'Anlagen 21 von 35 offen'; Liftnamen (data-title) und Status stimmen 1:1.",
+        "Pistenkacheln: 118 Kacheln = 114 eindeutige Namen (4 doppelt), davon 10 als 'Gelbe Piste (Skiroute)'; alle geschlossen bzw. ausser Betrieb."
+      ]
+    }
+  ]
+}

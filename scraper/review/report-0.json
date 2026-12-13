@@ -1,0 +1,53 @@
+{
+  "group": "0",
+  "checkedAt": "2026-12-13T20:01:48Z",
+  "results": [
+    {
+      "id": "zieleniec",
+      "build": "OK zieleniec: 19/31 lifts, 47 pistes",
+      "page": "200, 21 kB — api.zieleniec.pl/v1/conditions; Seite zieleniec.pl/zima/aktualne-warunki (200, 281 kB) rendert „19/31 wyciągów i 27/47 tras jest otwartych“",
+      "verdict": "ok",
+      "issues": [
+        "Global-Block des Feeds: lifts_total 31 / lifts_open 19, slopes_total 47 / slopes_open 27; die gerenderte Seite zeigt denselben Zähler — deckungsgleich mit dem Build (19 offen / 12 zu, 27 offen / 20 zu).",
+        "Liftnamen gegengeprüft: Taśma duża, Skyway Express, Mieszko Czerwona, Gryglówka, Dziesiątka — stehen so auf der Seite; keine Menü- oder Überschriftenzeilen.",
+        "Die 47 Pisten sind die Betreiber-Slope-Liste über alle neun Teilgebiete (Antki führt keine Lifte); die 109 Pisten der Queue sind eine OSM-Zählung, nicht der Betreiberzähler."
+      ]
+    },
+    {
+      "id": "paradiski",
+      "build": "OK paradiski: 6/129 lifts, 353 pistes",
+      "page": "200, 469 kB — lesarcs.com Live-Tabelle mit „Remontées ouvertes 3/52“, „Pistes ouvertes 0/115“, „Espaces ludiques 0/19“; La Plagne statics 81 kB + dynamics 109 kB, Statistik „3 remontées sur 77“, „0 pistes sur 139“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen: Build 129 (6 offen) = Les Arcs 52 (3 offen, Betreiberzähler 3/52) + La Plagne 77 (3 offen, Betreiberzähler 3/77).",
+        "Pisten: Build 353 (2 offen), Betreiber 254 (0 offen) = Les Arcs 115 + La Plagne 139. Die 99 zusätzlichen Zeilen sind keine Alpinpisten.",
+        "Les Arcs: der Selektor liest alle 133 data-item-type=trail-Zeilen; 18 sind Fremdzeilen (4 SLEDDING_HILL, 8 FUN_ZONE, 3 SNOWPARK, 2 BOARDERCROSS, 1 SLALOM_STADIUM). Die beiden einzigen als offen gemeldeten „Pisten“ sind Rodelbahnen (Luge Bosse De La Flamme, Luge Front De Neige 1800); die Seite führt „Espaces ludiques 0/19“ separat.",
+        "La Plagne: der trails-Root filtert trailType nicht; 220 Zeilen = 139 DOWNHILL_SKIING + 81 Fremdzeilen (20 PEDESTRIAN, 18 CROSS_COUNTRY_SKIING, 17 SNOWSHOE, 10 UNDEF, 7 SKI_TOURING, 5 FUN_ZONE, 2 BOARDERCROSS, 1 SLEDDING_HILL, 1 SNOWPARK).",
+        "Liftnamen gegengeprüft: Funiculaire, Dahu, Cabriolet offen; Arpette, Grand Fond geschlossen — deckungsgleich mit der Les-Arcs-Tabelle. La Plagne: VANOISE EXPRESS MONTCHAVIN, BELLE PLAGNE., TÉLÉBUS."
+      ]
+    },
+    {
+      "id": "ski-arlberg",
+      "build": "OK ski-arlberg: 59/85 lifts, 199 pistes",
+      "page": "200, 267 kB — skiarlberg.at/de/live-infos/anlagen mit „Anlagen 59/85 geöffnet“, „Skiabfahrten 126 km geöffnet“; Feed skiarlberg.intermaps.com/skiarlberg/data (200, 342 kB)",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: Build 59/85 = Betreiber-Kopfzähler „Anlagen 59/85 geöffnet“; Galzigbahn, Arlenmähderbahn, Albonabahn I und Dorfbahn Warth stehen offen in der Betreiber-Tabelle.",
+        "Pisten: Der Betreiber nennt nur „Skiabfahrten 126 km geöffnet“, keine Pistenanzahl; die 199 Feed-Zeilen (76 offen, davon 54 Skirouten) sind gegen keinen Betreiber-Zähler prüfbar. Betreiber-Facts: 85 Anlagen, 301 Skiabfahrtskilometer.",
+        "Feed-lastUpdate lautet „Skigebiet derzeit geschlossen … Stand von 13.12.2026, 17:00 h, nächstes Update 14.12.2026, 08:00 h“, während Einzelstatus und Kopfzähler 59/85 offen melden — End-of-Day-Stand, wie in den Quell-Notes vorgesehen.",
+        "Namen gegengeprüft: 51 Osthang (Typ Skiroute) und 52 Kandahar Galzig (Typ Skipiste) — Status wie im Build."
+      ]
+    },
+    {
+      "id": "skigebiet-garmisch-classic",
+      "build": "OK skigebiet-garmisch-classic: 6/17 lifts, 24 pistes",
+      "page": "200, 272 kB — zugspitze.de/de/Service-Informationen/Anlagen; Abschnitt Garmisch-Classic mit „6 von 17 geöffnet“ (Anlagen) und „5 von 24 geöffnet“ (Pisten)",
+      "verdict": "ok",
+      "issues": [
+        "Build deckungsgleich mit dem Garmisch-Classic-Block: 17 Lifte (6 offen) und 24 Pisten (5 offen), Namen und Status 1:1 (Alpspitzbahn, Hochalmbahn, Kreuzwankl, Kochelberg-Abfahrt Oben …).",
+        "Die aria-labelledby-Bindung trifft nur den Garmisch-Classic-Abschnitt; Zugspitze (8 Lifte), Wank (1 Lift) und die Infrastruktur-/Angebotszeilen bleiben außen vor.",
+        "Abschnittsköpfe „6 von 17 geöffnet“ und „5 von 24 geöffnet“ stimmen; kein Betreiber-Zeitstempel auf der Seite."
+      ]
+    }
+  ]
+}

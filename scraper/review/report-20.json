@@ -1,0 +1,43 @@
+{
+  "group": "20",
+  "checkedAt": "2026-12-13T20:02:16Z",
+  "results": [
+    {
+      "id": "serre-chevalier",
+      "build": "OK serre-chevalier: 0/57 lifts, 82 pistes",
+      "page": "200, 73 kB (Widget-API POST)",
+      "verdict": "ok",
+      "issues": [
+        "31x 'Prévision ouverture' und 24x 'Hors exploitation' zählt die Quelle beide als unknown (55 unknown, 2 closed); 0/57 offen ist um 21:00 korrekt, weil die Seite außerhalb 9h–16h15 alle Anlagen als 'Prévision ouverture' zeigt.",
+        "Kein Status-Zeitstempel im Widget (operatorUpdatedAt null); der Seitenstempel 'Données mises à jour le 7 décembre 2026 à 09:07' betrifft nur die Schneedaten."
+      ]
+    },
+    {
+      "id": "palisades-tahoe-olympic-valley",
+      "build": "OK palisades-tahoe-olympic-valley: 12/26 lifts, 192 pistes",
+      "page": "200, 413 kB (mtnpowder Feed v3)",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Zähler resortweit 19/39 Lifte und 103/296 Pisten (Tagesmeldung nennt 114 offene Pisten, Area-Zeilen summieren 104); Olympic-Valley-Areas ergeben 12/26 Lifte und 64/192 Pisten inkl. 5 Terrain-Park-Trails – exakt der Build.",
+        "updated = SnowReport.LastUpdate (08:48 PST), Feed-Resort 11:48 PST, einzelne Areas 09:02/09:27 PST."
+      ]
+    },
+    {
+      "id": "les-orres",
+      "build": "OK les-orres: 7/16 lifts, 37 pistes",
+      "page": "200, 342 kB",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Zeitstempel 14h27, um 21:00 unverändert; Lifte schließen laut Seite 16h30, der Build gibt 7/16 offen mit diesem Stand weiter.",
+        "Kein Zähler auf der Seite; 37 Pisten = 39 Tabellenzeilen minus 2 Kommentarzeilen ohne Namen."
+      ]
+    },
+    {
+      "id": "grand-tourmalet",
+      "build": "OK grand-tourmalet: 0/27 lifts, 51 pistes",
+      "page": "200, 1.0 MB (RSC-Payload)",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

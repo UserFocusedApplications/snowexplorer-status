@@ -1,0 +1,38 @@
+{
+  "group": "32",
+  "checkedAt": "2026-12-13T19:58:32Z",
+  "results": [
+    {
+      "id": "jasna-low-tatras",
+      "build": "OK jasna-low-tatras: 10/21 lifts, 40 pistes",
+      "page": "200, 30 kB (GOPASS-API); gopass.travel/SK/resort/jasna zeigt 10/21 Lifte und 17/40 Pisten",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "sugarloaf",
+      "build": "OK sugarloaf: 4/15 lifts, 176 pistes",
+      "page": "200, 72 kB (ReportPal); Mountain Report: 4 of 15 lifts, 10 of 176 trails, 60 of 1,360 acres",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "bolton-valley",
+      "build": "OK bolton-valley: 2/6 lifts, 71 pistes",
+      "page": "200, 48 kB; Printable Report: Lifts Open 2, Trails Open 2, 6 Lift-Zeilen, 71 Trail-Zeilen",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "yllas",
+      "build": "OK yllas: 8/25 lifts, 61 pistes",
+      "page": "200, 69 kB + 63 kB (zwei panoraama-JS-Dateien); ski.yllas.fi: 8/63 Rinteitä avoinna, 9/26 Hissejä avoinna*",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Betreiber nennt 8/63 offen, Build 8/61 — zwei Pistenzeilen fehlen; die Regel verwirft Zeilen ohne Längenangabe (u. a. 'Harjoittelualue / Training Area', 'Junior Park', 'Lännenleveä 1 ja 2'). Die offene Zahl (8) stimmt.",
+        "Lifte: Betreiber nennt 9/26 offen, Build 8/25 — 25 Zeilen stehen für 26 Lifte ('Ylläs 1 ja 2' deckt zwei Lifte ab), und eine Zeile im Kids-North-Bereich bündelt 'Matto' und 'Naruhissi', die der Betreiber als zwei offene Lifte führt (Frontseite: Tenava, Perhe, Matto, Naruhissi).",
+        "Kein Betreiber-Zeitstempel im Build (engine_needs); die JS-Datei trägt paivitysaika='13.12.2026 00:12', der Status ist der Tagesstand von 00:12, nicht live."
+      ]
+    }
+  ]
+}

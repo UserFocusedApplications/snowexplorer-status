@@ -1,0 +1,20 @@
+{
+  "group": "43",
+  "checkedAt": "2026-12-13T19:55:15Z",
+  "note": "groups.json enthält für Gruppe 43 nur eine Quelle (livigno), nicht vier.",
+  "results": [
+    {
+      "id": "livigno",
+      "build": "OK livigno: 23/32 lifts, 0 pistes",
+      "page": "200, 390 kB — skipasslivigno.com/it/impianti-e-piste",
+      "verdict": "ok",
+      "issues": [
+        "Seite widerspricht sich selbst: Untertitel H4 „29/32 impianti sciistici aperti“ ist statischer Saison-Text (29 = 23 offen + 6 „Momentaneamente chiuso“), die Live-Tabelle darunter hat 23 offen / 9 zu. Der Build folgt korrekt der Tabelle; die H4 nicht als Zähler verwenden.",
+        "Status nur als Row-Class: 6 „Momentaneamente chiuso“ und 3 „Chiuso“ fallen beide auf --closed. Die Detail-Karten unterscheiden resort-card__state--intermediate (6) und --close (3); die Quelle liest das nicht, die App kann temporär und saisonal geschlossen nicht trennen.",
+        "Keine Pistenstatus auf der Seite: statische Tabelle mit 82 Tracciati (n° impianto / nome impianto / nome pista / difficoltà), keine Statusspalte, kein data-Attribut. extract.pistes fehlt deshalb, Build meldet 0 Pisten; der Pisten-Zähler „-%“ ist JS und im HTML leer.",
+        "Plausibilität: um 20:51 Europe/Rome stehen noch 23 Lifte auf „opened“ — die Tabelle ist Tagesstatus, nicht Echtzeit; kein Update-Zeitstempel auf der Seite (reportedAt null).",
+        "Gegenprobe livigno.eu (Infolive Impianti, gleicher Tag): 23 Aperto / 6 Chiuso temporaneamente / 2 Chiuso bei 31 Anlagen (Olympic Park führt nur Skipass) — die 23 offenen decken sich mit dem Build."
+      ]
+    }
+  ]
+}

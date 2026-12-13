@@ -1,0 +1,57 @@
+{
+  "group": "21",
+  "checkedAt": "2026-12-13T20:05:00Z",
+  "results": [
+    {
+      "id": "murren-schilthorn",
+      "build": "OK murren-schilthorn: 14/19 lifts, 28 pistes",
+      "page": "200, 390 kB — jungfrau.ch/de-ch/live/pistendaten/?resort=muerren_schilthorn (Client-Render, geprüft im Browser): Kopfzähler „Anlagen geöffnet 4 / 9“ und „5 / 28 Pisten“ (12 km / 54 km); Anlagenliste 14 Lifte mit 9 offen; API /api/live-data/resort 200, 145 kB, lastUpdated 2026-12-13T11:45:05Z (12:45 lokal)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Build 14/19 offen, Seite „Anlagen geöffnet 4 / 9“; die Anlagenliste der Seite führt 14 Lifte mit 9 offen. Der Kopfzähler zählt nur Sessel- und Skilifte (4 CHAIR_LIFT_2_SEATS + 3 CHAIR_LIFT_4_SEATS + 2 SKI_LIFT = 9, davon 4 offen), der Build nimmt alle 19 Nicht-Lawinen-Zeilen mit, darunter 4 Funiculaires und 6 Luftseilbahnen (zusammen 10, alle offen) — daher 19 statt 9 bzw. 14 offen statt 4.",
+        "Der Betreiber verwendet drei verschiedene Liftzähler: Kopf 4/9, Anlagenliste 9/14, API-Summary 8/13; der Build (14/19) passt zu keinem davon.",
+        "Pisten stimmen: Build 28 (5 offen, 21 zu, 2 unknown) = Seite „5 / 28 Pisten“; Namen Dreistern, Maulerhubel, Palace-Run, Schilthorn Abfahrt stehen so in der Liste, keine Menü- oder Überschriftszeilen.",
+        "Datenstand 12:45 lokal (operatorUpdatedAt 11:45:05Z), um 20:52 nicht tagesaktuell — die offenen Lifte sind der Mittagsstand des Betreibers, kein Echtzeitwert."
+      ]
+    },
+    {
+      "id": "silvretta-arena-ischgl-samnaun",
+      "build": "OK silvretta-arena-ischgl-samnaun: 34/46 lifts, 89 pistes",
+      "page": "200, 1,2 MB — ischgl.com/de/winter/silvretta-arena/geoeffnete-anlagen: 46 Liftzeilen (34 offen, 12 zu, Konsolenzähler 34); ?type=slope 88 Pistenzeilen (56 offen, 32 zu). Feed winter.intermaps.com/silvretta_arena/data 200, 140 kB, lastUpdate 2026-12-13T20:39:57",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 89 (56 offen, 33 zu), Betreiberliste 88 Zeilen (56 offen, 32 zu). Die eine Zusatzzeile ist „Neue rote Piste (80-41)“ (geschlossen), die nur im Feed steht und auf der Seite fehlt.",
+        "Die Erklärung in den Quell-Notes trifft nicht zu: nicht die doppelte „34 Höllspitz - Bodenalpbahn Bergstation“ ist die Differenz — die Seite listet beide Zeilen (einmal als „Höllspitz - Bodenalpbahn Bergstation“, einmal als „Bodenalpbahn Bergstation - Paznauner Thaya“), sondern die neue rote Piste.",
+        "Lifte stimmen: Build 34/46 offen = Seite 34/46 (Konsolenzähler 34, 46 Zeilen); Namen A1 Silvrettabahn, A2 Pardatschgratbahn, B1 Velillbahn, Greitspitzlift stehen so auf der Seite.",
+        "Alle 88 gemeinsamen Pistenzeilen tragen denselben Status wie der Feed (0 Abweichungen); die 56 offenen Pisten stimmen, nur der Gesamtzähler weicht um 1 ab.",
+        "Feed-Stand 20:39:57, Seite „AKTUALISIERUNG täglich ab 08:30“ — der Stand ist aktuell."
+      ]
+    },
+    {
+      "id": "tignes-val-disere",
+      "build": "OK tignes-val-disere: 0/68 lifts, 198 pistes",
+      "page": "200, 452 kB — admin-ajax-Endpoint (data.resume/data.details); Live-Seite tignes.net/ski/domaine-skiable/ouvertures-temps-reel: „Remontées mécaniques 0 / 68“, „Ski Alpin 0 /158“ (blau 65, rot 44, grün 21, schwarz 28), daneben Snowpark 3, Boardercross 3, Ski de rando 4, Zone ludique 5, Ski de fond 7, Piéton 17, Luge 1; Aktualisierung 15h40",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 198, Betreiberzähler „Ski Alpin 0 /158“. Die 40 Zusatzzeilen sind andere Kategorien: Piéton 17, Ski de fond 7, Zone ludique 5, Ski de rando 4, Snowpark 3, Boardercross 3, Luge 1.",
+        "Der Selektor liest jeden datas__titre mit „pistes“ und damit alle Kategorien; der Typ steht nur im Namenssuffix („- Ski Alpin“, „- Piéton“, „- Luge“ …), den die Regel nicht filtern kann. Ergebnis: 198 Zeilen statt der 158 Alpinpisten.",
+        "Lifte stimmen: Build 0/68 = Seite „Remontées mécaniques 0 / 68“; 29 prevision- und 5 hors-periode-Zeilen sind als unknown geführt (34 unknown, 34 closed), die Seite zeigt für dieselben Zeilen Prévision/Fermé.",
+        "Pistenschwierigkeit und Lifttyp bleiben bei allen Zeilen null — die Pistenfarbe steht nur in der Icon-Klasse (pbleu/prouge/pvert/pnoir), der Lifttyp im Icon (icon-telesiege-debrayable …), die Regel liest beides nicht.",
+        "Namen gegengeprüft: FUNICULAIRE - Funiculaire, TP DE GRANDE MOTTE - Téléphérique, TSD DE LA VANOISE - Télésiège débrayable; Pisten CAIRN, GENEPY., ISOLEE — keine Menü- oder Überschriftszeilen.",
+        "Plausibilität: 0 offen um 20:52, Seite um 15h40 aktualisiert und überwiegend „Prévision“ — abends schlüssig."
+      ]
+    },
+    {
+      "id": "les-arcs-peisey-vallandry",
+      "build": "OK les-arcs-peisey-vallandry: 3/52 lifts, 115 pistes",
+      "page": "200, 469 kB — lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques: 52 Lifte (3 offen, 12 zu, 37 forecast), 115 DOWNHILL_SKIING-Pisten (0 offen); Live-Seite /fr/les-arcs-en-direct: „Remontées ouvertes 3/52“, „Pistes ouvertes 0/115“; Stand 13/12/26 à 3h04",
+      "verdict": "ok",
+      "issues": [
+        "Zähler stimmen exakt: Build 3/52 Lifte offen = „Remontées ouvertes 3/52“; Build 115 Pisten (0 offen) = „Pistes ouvertes 0/115“. Die 18 übrigen trail-Zeilen (FUN_ZONE 8, SLEDDING_HILL 4, SNOWPARK 3, BOARDERCROSS 2, SLALOM_STADIUM 1) bleiben per data-trail-type=DOWNHILL_SKIING korrekt außen vor.",
+        "Status: 52 Lifte = 3 open/12 closed/37 unknown (Seite: 3 open/12 closed/37 forecast); 115 Pisten alle geschlossen. forecast ist bewusst unknown, nicht offen.",
+        "Namen gegengeprüft: Funiculaire, Dahu, Cabriolet offen; Arpette, Cachette forecast; Pisten Sollieres, Solliet, Clocheret — 1:1 in der Betreiberliste, keine Menü- oder Überschriftszeilen.",
+        "Stand 13/12/26 à 3h04 (Nacht-Update), um 20:52 der Tagesstand des Betreibers; die drei offenen Lifte (Funiculaire bis 21:00) sind plausibel."
+      ]
+    }
+  ]
+}

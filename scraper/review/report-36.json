@@ -1,0 +1,40 @@
+{
+  "group": "36",
+  "checkedAt": "2026-12-13T19:59:21Z",
+  "results": [
+    {
+      "id": "zermatt",
+      "build": "OK zermatt: 1/34 lifts, 0 pistes",
+      "page": "HTTP 200, 5 Tabs (17-54 kB JSON je Tab), letztes Update 13.12.2026 20:50",
+      "verdict": "broken",
+      "issues": [
+        "Pisten-Selektor greift nicht: '#slopes .facilities-collapse-item' findet 0 Zeilen, der Build gibt 0 Pisten aus. Die Seite listet die Pisten in jedem Tab als 'li.facilities-pist-item' (8+18+6+37+15 = 84 über die fünf Tabs, z. B. Adlerpiste 6a, Brunnjeschbord 4, Rotweng oben 11, Fluhalp 19), alle als Closed.",
+        "operatorUpdatedAt bleibt null, obwohl jeder Tab 'Last update: 13.12.2026 - 20:50 h' ausweist; die Quelle hat keine updated-Regel.",
+        "Lifte stimmen: 34 Zeilen in den fünf #lifts-Sektionen, Namen und Status deckungsgleich mit dem Build (u. a. Zermatt - Sunnegga, Hublot-Express: Gant - Blauherd, Matterhorn Glacier Ride I); 1 offen (Zermatt - Riffelalp) um 20:52 plausibel."
+      ]
+    },
+    {
+      "id": "zillertal-arena",
+      "build": "OK zillertal-arena: 36/52 lifts, 85 pistes",
+      "page": "HTTP 200, 257 kB JSON, lastUpdate 2026-12-13T17:00:37; Schneebericht: Geöffnete Anlagen Gesamt 36 / 52 (Seilbahnen 13/15, Sessellifte 15/19, Schlepplifte 8/18), 98 / 150 Pistenkilometer",
+      "verdict": "ok",
+      "issues": [
+        "Pistenanzahl nennt die Betreiber-Seite nicht, nur Pistenkilometer (98 / 150). Die Summe der slope-length im Feed ergibt 150,1 km, der Nenner passt also; ein Zähler zum Abgleich mit den 85 Zeilen (inkl. 2 Skirouten) fehlt."
+      ]
+    },
+    {
+      "id": "the-summit-at-snoqualmie",
+      "build": "OK the-summit-at-snoqualmie: 0/25 lifts, 126 pistes",
+      "page": "HTTP 200, 70 kB JSON, liftsUpdated 2026-12-13T15:29:53Z; Mountain Report: 0 of 19 lifts / 0 of 78 trails, Alpental 0 of 6 / 0 of 22; Feed resortwide 25 Lifte / 126 Trails / 0 offen, resortStatus Closed",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "klappen",
+      "build": "OK klappen: 13/22 lifts, 41 pistes",
+      "page": "HTTP 200; Öppna liftar 13/22, Öppna backar 19/41; 22 Lift- und 41 Pistenzeilen in den Listen",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

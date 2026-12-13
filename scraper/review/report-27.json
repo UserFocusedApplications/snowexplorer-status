@@ -1,0 +1,53 @@
+{
+  "group": "27",
+  "checkedAt": "2026-12-13T19:57:54Z",
+  "results": [
+    {
+      "id": "les-deux-alpes",
+      "build": "OK les-deux-alpes: 0/37 lifts, 78 pistes",
+      "page": "200, 84 kB — Zähler „0/38 Remontées ouvertes“ und „0/79 Pistes ouvertes“, Mise à jour 13/12/2026 20:51",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiberzähler 38 Remontées / 79 Pistes gegen Build 37 Lifte / 78 Pisten: die 38. Liftzeile ist „Grotte de glace“ (skip-Regel der Quelle, der Betreiber zählt sie als Anlage mit).",
+        "Die 79. Pistenzeile hat keinen Namen (leeres span.secteurDetailTitle, Piktogramm b.png, Zeit 09:10–16:30) und wird vom Build verworfen; der Betreiberzähler zählt sie mit.",
+        "Offene Zahlen stimmen: 0 offen um 20:51, alle 38 Liftzeilen n.png (nachts geschlossen), Pisten 73×n.png + 6×f.png — zur Uhrzeit plausibel.",
+        "Der Stand in den Quellen-Notes („37 lifts and 78 pistes“) ist veraltet; die Seite liefert aktuell 38/79."
+      ]
+    },
+    {
+      "id": "banff-sunshine-village",
+      "build": "OK banff-sunshine-village: 9/12 lifts, 139 pistes",
+      "page": "200, 279 kB — Zähler „9 of 12 lifts Open“ und „68 of 139 trails Open“",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen exakt: 12 Liftzeilen (9 Open/3 Closed), 139 Trailzeilen (68 Open/71 Closed), Schwierigkeiten Easiest 28 / More Difficult 35 / Most Difficult 65 / Experts Only 11 wie auf der Seite.",
+        "Namen kommen HTML-escaped an: 11 Lift- und 10 Pistennamen mit &#039; statt Apostroph („Goat&#039;s Eye Express Quad“, „Kid&#039;s Play“, „Hell&#039;s Kitchen“) — der Text-Regex dekodiert nicht, in der App matchen diese Namen nicht; in der Quelle als engine_need dokumentiert.",
+        "Kein Update-Stempel auf der Report-Seite (nur Öffnungszeiten), operatorUpdatedAt bleibt null.",
+        "9/12 Lifte offen um 12:52 Ortszeit (America/Edmonton) — plausibel."
+      ]
+    },
+    {
+      "id": "saas-fee",
+      "build": "OK saas-fee: 7/23 lifts, 35 pistes",
+      "page": "200, 172 kB — Zähler „7 von 23 Anlagen in Betrieb“ und „18 von 35 Anlagen in Betrieb“, Stand 13.12.2026 20:38",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen: 23 Liftkarten (7 Offen/16 Geschlossen), 35 Pistenkarten (18 Offen/17 Geschlossen).",
+        "Pistennamen ohne das „Länge: … km“-Kinddiv („01 Plattjen“, „02 Galen (rot)“); Liftnamen deckungsgleich (Metro Alpin bis Stafelwald 2).",
+        "operatorUpdatedAt null, obwohl „Stand: 13.12.2026 20:38“ im Footer steht — Prosa-Datum, das der ISO-Decoder verwerfen würde (in der Quelle dokumentiert)."
+      ]
+    },
+    {
+      "id": "silvretta-montafon",
+      "build": "OK silvretta-montafon: 16/36 lifts, 93 pistes",
+      "page": "200, 496 kB — 36 Liftzeilen in 4 Ortstabellen, 93 Pistenzeilen (Hochjoch 27, Nova 66), Tabellenstempel 13.12.2026 | 20:50 Uhr",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen: 36 Lifte (16 geöffnet/20 geschlossen, Seitenkopf „16 geöffnet“), 93 Pisten (31 geöffnet/59 geschlossen/3 „Status in Vorbereitung“ → unknown).",
+        "Kein Pisten-Gesamtzähler; die 93 Zeilen sind eindeutig (Hochjoch 27 + Nova 66), doppelte Nummern (20a, 21, 30) sind separate Betreiberzeilen.",
+        "Liftnamen deckungsgleich inkl. Stichprobe (Zamang Bahn, Valisera Bahn II, Lifinar Lift); das „Status“-Präfix der Zellen wird nicht als Name gelesen.",
+        "Teilgebiet steht nur als Tabellenüberschrift (Schruns/Silbertal/St. Gallenkirch/Gaschurn), region bleibt null (engine_need); der Betreiberstempel 20:50 Uhr wird für HTML nicht als operatorUpdatedAt übernommen."
+      ]
+    }
+  ]
+}

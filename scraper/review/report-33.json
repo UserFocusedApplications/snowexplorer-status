@@ -1,0 +1,56 @@
+{
+  "group": "33",
+  "checkedAt": "2026-12-13T20:02:15Z",
+  "results": [
+    {
+      "id": "nassfeld",
+      "build": "OK nassfeld: 20/28 lifts, 41 pistes",
+      "page": "200, 438 kB (Anlagen) / 429 kB (Pisten) — Tabs „Geöffnete Anlagen“ (20 Zeilen) und „Alle Anlagen“ (28 Statuszeilen + Platzhalterzeile „Weissensee Bergbahn“), „Geöffnete Pisten“ 22, „Alle Pisten“ 41; Betriebszeiten 9:00–16:00",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: 20/28 offen = die Tabs der Seite (20 offene Zeilen, 28 Statuszeilen). Die 29. Tabellenzeile ist „Weissensee Bergbahn“ ohne Nummer und Typ, mit Platzhalter-Status „facility.none“ (Klasse status-closed) — ein 40 km entferntes Partnergebiet, das per skip entfernt wird; die Prosa „29 Liftanlagen“ zählt es mit.",
+        "Pisten: 22/41 offen, Zeile für Zeile mit der Betreibertabelle deckungsgleich (Namen, Status, Schwierigkeit aus dem aria-label leicht/mittel/schwer).",
+        "Namen gegengeprüft: Watschiger-Alm-Lift, 4er-SB FIS-Bahn, 6er-SB Garnitzenbahn I 'La Prima', Trogkofelbahn — keine Menü- oder Überschriftszeilen im Build.",
+        "Plausibilität: um 20:52 Europe/Vienna führt der Intermaps-Tagesstand noch 20 Lifte und 22 Pisten als offen, obwohl die Seite 9:00–16:00 als Betriebszeit nennt; kein Betreiber-Zeitstempel auf der Seite (operatorUpdatedAt null)."
+      ]
+    },
+    {
+      "id": "hemsedal-skisenter",
+      "build": "OK hemsedal-skisenter: 9/22 lifts, 44 pistes",
+      "page": "200, 547 kB — Kopfzähler „9 / 22 Åpne heiser akkurat nå“ und „15 / 47 Åpne bakker akkurat nå“; Gruppenzähler Lifte 3/5 + 0/2 + 5/10 + 1/5, Pisten 10/21 + 4/10 + 0/9 + 0/4, dazu Gruppe „Andre“ mit 3 Snowpark-Zeilen; „Oppdatert: I dag 09:34“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Betreiber-Kopfzähler „15 / 47 Åpne bakker akkurat nå“, Build 14 offen von 44. Die Differenz sind die 3 Zeilen der Gruppe „Andre“ (SkiStar Fun Ride, SkiStar Snow Park Blue „Delvis åpen“, Ski Cross Arena), die der Betreiber in seinen Pisten-Zähler aufnimmt; Snow Park Blue ist der 15. offene.",
+        "Lifte stimmen: Kopfzähler 9/22 = Build 9/22; die vier Gruppenzähler (3/5, 0/2, 5/10, 1/5) ergeben dieselben 22 Zeilen, die Avvik-Gruppe (Tindenheisen, Fjellheisen 2) ist per Selektor ausgeschlossen und wird nicht doppelt gezählt.",
+        "Pisten-Gruppenzähler 10/21 + 4/10 + 0/9 + 0/4 = 14/44 = Build; der Hero-Text „11 av 22 heiser åpne for sesongen“ ist Saison-Marketing, nicht der Live-Zähler.",
+        "operatorUpdatedAt bleibt null, obwohl die Seite „Oppdatert: I dag 09:34“ zeigt; die Zeilen tragen den Tagesstand von 09:34 (Åpen 9:00–15:30), um 20:52 also nicht mehr tageszeitaktuell.",
+        "Namen gegengeprüft: Hollvin Express, Lodge Express, Skarsnuten offen, Tindenheisen „Stengt pga preparering“. Seitenhinweis „Hallinghovdløypa (25) stengt grunnet trening“, die Zeile selbst und der Gruppenzähler (4/10) führen sie aber als „Åpen“ — der Build folgt der Zeile."
+      ]
+    },
+    {
+      "id": "corviglia",
+      "build": "OK corviglia: 19/23 lifts, 34 pistes",
+      "page": "200, 61 kB JSON (infosnow 41); Human-Seite mountains.ch/de/anlagen (297 kB) zeigt „Anlagen 19/23“ und im Pisten-Tab „Pisten 19/34“",
+      "verdict": "ok",
+      "issues": [
+        "Zähler stimmen exakt: 41.lifts count 23 / open 19, 41.slopes count 34 / open 19; state 1 = 19 Lifte + 19 Pisten offen, state 7 = 4 + 15 geschlossen, keine Zwischencodes und keine unknown-Zeilen.",
+        "Muottas Muragl (infosnow 44, „Anlagen 0/1“, „Pisten 0/1“) ist ein eigener Berg und bleibt korrekt außerhalb der Corviglia-Zahlen.",
+        "Namen ohne Nummer/Buchstaben: das Feld „initial“ („01“, „13a“, „A“) wird nicht vorangestellt, daher zwei Pisten „Runzöl“ (13a/13b) und Liftnamen ohne Buchstaben; in der Quelle als engine_needs dokumentiert.",
+        "Plausibilität: 19 Lifte offen um 20:52, letzte Talfahrt laut Seite 17:00 — Tagesstand des Betreibers, kein Echtzeitwert."
+      ]
+    },
+    {
+      "id": "groarltal-dorfgastein",
+      "build": "OK groarltal-dorfgastein: 12/18 lifts, 45 pistes",
+      "page": "200, 11 kB (Lifte) + 21 kB (Pisten) JSON — count open 12 / total 18 und 23 / 45; Human-Seite 420 kB rendert 17 Lifte (12 offen) und 40 Pisten (22 offen), Stempel „Zuletzt aktualisiert am 13.12.2026, 18:45 Uhr“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Seite rendert 17 Zeilen (12 offen), Build 18 (12 offen). Der Unterschied ist „58 Sonnenbahn“ — in der Micado-API als geschlossene Anlage ohne Nummer enthalten, im HTML der Seite nicht gerendert.",
+        "Pisten: Seite zeigt 40 Zeilen mit 22 offen, Build 45 mit 23 offen. Es fehlen „Skiroute Haarlehenalm“, ST8, ST9a, ST9b und „D2a Schuhflickerpiste“; die D2a ist laut API offen (status 1), die Seiten-Notes behaupten dagegen, alle Zusatzzeilen seien geschlossen.",
+        "Die API-Zähler selbst stimmen exakt mit dem Build: Lifte open 12 / total 18, Pisten open 23 / total 45; alle 40 gemeinsamen Pistenzeilen tragen denselben Status wie die API, der Selektor liest also richtig — die Differenz ist die Filterung der Betreiber-Seite.",
+        "Zeitstempel: Seitenstempel 18:45 vs. meta.lastUpdate 19:30:45 (Lifte) / 19:45:45 (Pisten) — der Build übernimmt den API-Wert.",
+        "Namen gegengeprüft: Kieserlbahn I/II, Harbach, Gipfelbahn Fulseck I/II; zwei Zeilen „Kreuzkogel“ (2er geschlossen, 6er offen) sind Betreiberzeilen."
+      ]
+    }
+  ]
+}

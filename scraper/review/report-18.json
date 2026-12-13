@@ -1,0 +1,53 @@
+{
+  "group": "18",
+  "checkedAt": "2026-12-13T19:58:40Z",
+  "results": [
+    {
+      "id": "folgaria",
+      "build": "OK folgaria: 30/40 lifts, 86 pistes",
+      "page": "200 — 4 Seiten auf alpecimbra.it: Impianti/Piste Folgaria-Fiorentini (132/170 kB), Impianti/Piste Ski Center Lavarone (118/126 kB); kein Betreiber-Zähler",
+      "verdict": "ok",
+      "issues": [
+        "Kein Zähler auf der Seite: die Statusspalten der vier Tabellen ergeben 40 Lifte (23+7 = 30 offen, 3+7 = 10 geschlossen) und 86 Pisten (42+8 = 50 offen, 22+14 = 36 geschlossen) — deckungsgleich mit dem Build.",
+        "Der Zeilenselektor '.tr.small' trifft auch die Kopfzeile (div.tr.head.bghighlight.small); sie hat keinen Status und wird verworfen, die 40 Datenzeilen bleiben sauber.",
+        "Lavarone führt 'Tubing 1-2' und 'Moos - pista slitte' in der Pistentabelle; beide zählen als Pisten mit (je offen), weil der Betreiber sie dort führt.",
+        "Die Tabellen zeigen um 20:56 noch 30 Lifte als 'Aperto'; der Build gibt den Seitenstand korrekt wieder, tageszeitabhängig ist er nicht. Liftnamen gegengeprüft: Fondo Grande - Dosso Martinella, Costa - Dosso della Madonna, Vesan, Vezzena - Virgo Maria."
+      ]
+    },
+    {
+      "id": "avoriaz",
+      "build": "OK avoriaz: 0/35 lifts, 67 pistes",
+      "page": "200, 362 kB — portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/; Zähler 'Remontées mécaniques 28/35', 'Pistes 48/67'",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 28/35, Build 0/35 offen. Die 28 sind genau die Zeilen mit 'En préparation' (Build: unknown), dazu 7 × 'Fermée' — der Zähler rechnet Vorbereitung als offen.",
+        "Pisten: Betreiber 48/67, Build 0/67 offen. 48 × 'En préparation' (unknown), 19 × 'Fermée'; auch hier ist die Zähler-Differenz vollständig die Vorbereitungszeilen.",
+        "Gesamtzahlen stimmen (35 Lifte, 67 Pisten über fünf Sektoren). Die 7 'Liaisons'-Zeilen (LINK) bleiben außen vor; Liftnamen gegengeprüft: Td4 choucas, Tk chavanette 1, Tph prodains 3s.",
+        "Um 20:56 steht keine Zeile auf 'Ouverte'; der Betreiber-Zähler ist ein Tageszähler (geplante Öffnungen), kein Live-Status."
+      ]
+    },
+    {
+      "id": "snowbird",
+      "build": "OK snowbird: 7/14 lifts, 199 pistes",
+      "page": "200 — api.snowbird.com/api/v1/dor/agent-friendly/lifts (1,2 kB) und /trails (20 kB); Markdown-Tabellen, kein Zähler und kein Update-Stempel",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: 14 Zeilen, 7 offen / 7 geschlossen — exakt der Build. Pisten: 201 Trail-Zeilen (111 offen, 90 geschlossen), davon 2 cross_country_trail (Big MTN Trail, Little MTN Trail) ausgeschlossen → 199 (111 offen, 88 geschlossen).",
+        "Status um 12:56 Ortszeit plausibel (7 Lifte offen, u. a. Aerial Tram, Little Cloud, Mineral Basin); Liftnamen gegengeprüft: Aerial Tram offen, Peruvian geschlossen, Gadzoom offen.",
+        "Die Endpunkte tragen keinen Zeitstempel, operatorUpdatedAt bleibt null; das Banner der Betreiber-Seite ('opens November 25') ist statisch und steht im Widerspruch zum Live-Feed, nicht die Quelle."
+      ]
+    },
+    {
+      "id": "la-clusaz",
+      "build": "OK la-clusaz: 22/25 lifts, 47 pistes",
+      "page": "200, 107 kB — bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false; Zähler 'État du domaine' 22/24 Lifte, 22/41 Pisten, Stand 13/12/2026 à 20:52",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 22/24, Build 22/25 offen — offene Zahl stimmt, Gesamtzahl ist um 1 zu hoch.",
+        "Pisten: Betreiber 22/41, Build 23/47 offen. Die Seite listet 47 Downhill-Zeilen, die Farbzähler (grün 9, blau 14, rot 13, schwarz 5 = 41) zählen 6 Pistenzeilen (davon 1 offen) und 1 Liftzeile (geschlossen) nicht mit; welche Zeilen, sagt die Seite nicht.",
+        "Tagesbulletin (isSoir=false): 'Prévision' wird als offen gelesen, deshalb 22 Lifte offen um 20:56, obwohl die Lifte 16:20–17:00 schließen; der Betreiber-Zähler nennt dieselben 22.",
+        "Keine Fremdzeilen: XC-, Pedestrian-, Schlitten- und Tourenkarten bleiben außen vor; Liftnamen gegengeprüft: Fernuy offen, Cret du Merle geschlossen, Riffroids. offen, Stade geschlossen."
+      ]
+    }
+  ]
+}

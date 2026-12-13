@@ -1,0 +1,43 @@
+{
+  "group": "5",
+  "checkedAt": "2026-12-13T19:59:50Z",
+  "results": [
+    {
+      "id": "loveland",
+      "build": "FAIL loveland: HTTP Error 403: Forbidden",
+      "page": "403 (nginx), 146 B; über US-Proxy 200, 47,9 kB",
+      "verdict": "unreachable",
+      "issues": [
+        "HTTP 403 Forbidden (nginx) von dieser Verbindung, auch der Browser bekommt 403 — die Seite ist laut source-notes ausserhalb der USA geo-blockiert; der Build bricht vor dem Parsen ab.",
+        "Über den US-Proxy r.jina.ai gelesen (200, 47,9 kB): 10 Tabellen mit DIFFICULTY-Kopfzeile und den Spalten DIFFICULTY/STATUS/NAME/GROOMING/LOCATION, wie im Selektor erwartet; Liftstatus steht nur in den Tabellen-Überschriften (5 OPEN, 5 CLOSED), 96 benannte Pistenzeilen (8 open, 88 closed) plus leere Spacer-Zeilen. Struktur unverändert, von hier aber nicht ausführbar."
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "build": "OK forni-di-sopra: 7/8 lifts, 14 pistes",
+      "page": "200, 97,5 kB (Lifte) / 108,2 kB (Pisten)",
+      "verdict": "ok",
+      "issues": [
+        "Hinweis: der Pisten-Zähler der Seite ist km-gewichtet (37 % = 4.785 von 12.665 km offen), das entspricht 6 von 14 Pistenzeilen — kein Widerspruch zum Build."
+      ]
+    },
+    {
+      "id": "les-menuires",
+      "build": "OK les-menuires: 0/31 lifts, 89 pistes",
+      "page": "200, 531,9 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber-Zähler: Remontées 23/31 offen, Pistes ski alpins 49/89 offen; Build: 0/31 Lifte und 0/89 Pisten offen.",
+        "Ursache: um 20:51 tragen alle 23 Lifte und 49 Pisten den Tag 'Prévision' (Prognose), den die Quelle als unknown wertet; 8 Lifte und 40 Pisten (22 Fermé + 18 Fermé hors saison) sind geschlossen. Der Seiten-Zähler zählt 'Prévision' als offen.",
+        "Gesamtzahlen und Namen stimmen: 31 Lifte, 89 Pisten, z. B. BECCA, BETTEX, 3 Marches, 4 Vents."
+      ]
+    },
+    {
+      "id": "andermatt-disentis-sedrun",
+      "build": "OK andermatt-disentis-sedrun: 17/31 lifts, 82 pistes",
+      "page": "200, 5 Anlagen-Seiten 34,8-44,3 kB + 5 Pisten-Seiten 32,3-95,1 kB, Startseite 86,6 kB",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

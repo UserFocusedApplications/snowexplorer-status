@@ -1,0 +1,42 @@
+{
+  "group": "7",
+  "checkedAt": "2026-12-13T19:58:00Z",
+  "results": [
+    {
+      "id": "les-trois-vallees",
+      "build": "OK les-trois-vallees: 3/158 lifts, 383 pistes",
+      "page": "200, 1.4 MB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber-Kopfzähler 'Ouvertures des 3 Vallées en direct': Remontées 108/158, Pistes 215/361 (Farben 36/58 grün, 98/142 blau, 68/123 rot, 13/38 schwarz); die vier Massif-Zähler nennen Remontées 41/57, 15/41, 23/31, 29/29 und Pistes 72/115, 31/92, 49/89, 73/87. Build: 3/158 Lifte offen, 0/383 Pisten offen.",
+        "Ursache sind die Statuszeilen, nicht der Selektor: 105 Lifte und 225 Pisten stehen auf 'Prévision' (geplante Öffnung, u. a. 'Ouverture prévue samedi 19 décembre 2026') und werden als unknown gezählt, während die Betreiber-Zähler sie als offen mitrechnen (41/57 = 39 Prévision + 2 Ouvert). Nur 3 Lifte (Grangettes, Praz, Chalets, Öffnungszeiten bis 23:30) stehen auf 'Ouvert'.",
+        "Pistensumme weicht auch in der Gesamtzahl ab: 383 Zeilen aus den vier Tabellenköpfen (115+92+89+87) gegen 361 im Kopfzähler (Summe der Farben 58+142+123+38); die Seite widerspricht sich hier selbst. Lifte 158 = 158, Namen (Aiguille du Fruit, Thorens, Télécabine d'Orelle) stimmen mit der Seite."
+      ]
+    },
+    {
+      "id": "font-romeu-pyrenees-2000",
+      "build": "OK font-romeu-pyrenees-2000: 0/24 lifts, 87 pistes",
+      "page": "200, 327 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber-Kopfzähler: 'Pistes ouvertes 0/41', 'Remontées ouvertes 0/24', 'Pistes prévision 14/41', 'Remontées prévision 11/24' (Farben 0/16 grün, 0/10 blau, 0/7 rot, 0/8 schwarz = 41). Build: 0/24 Lifte, aber 87 Pisten.",
+        "Der Pisten-Selektor 'div.left-section div.result-wrapper' greift alle zehn Sektoren der Seite. 40 Zeilen sind keine Alpinpisten: Nordique Estanyols (5), Nordique La Calme (14), Piéton Farneils (3), Sentiers Givrés (6), Luge/SnowTubing (6), Ski rando (6). Auch die vier Alpinsektoren liefern 47 Zeilen statt 41, weil Snowpark-, Boarder-Cross-, Ski-Cross- und Fun-Zonen als Pisten mitlaufen.",
+        "Lifte stimmen (24 = 24, 13 geschlossen, 11 'Prévision d'ouverture'); Pisten-Prevision 26 im Build gegen 14/41 beim Betreiber, Folge derselben Fremdzeilen. Namen (TK Ecole, TC Airelles Express, TSD Belvédère) stehen so auf der Seite; Zeitstempel 13/12/2026 17:45 in Build und Seite identisch."
+      ]
+    },
+    {
+      "id": "killington-resort",
+      "build": "OK killington-resort: 7/19 lifts, 155 pistes",
+      "page": "200, 381 kB",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "afton-alps",
+      "build": "OK afton-alps: 3/20 lifts, 35 pistes",
+      "page": "browser (Akamai), 20 Lift- und 35 Pistenzeilen im DOM",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

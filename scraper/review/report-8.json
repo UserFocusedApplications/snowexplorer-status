@@ -1,0 +1,53 @@
+{
+  "group": "8",
+  "checkedAt": "2026-12-13T19:51:37Z",
+  "results": [
+    {
+      "id": "domaine-skiable-valberg",
+      "build": "OK domaine-skiable-valberg: 0/21 lifts, 56 pistes",
+      "page": "200, 15 kB staticPoiData + 10 kB dynamicPoiData; valberg.com/pratique/enneigement/ 200 (204 kB) bettet bulletinv3.lumiplan.pro/bulletin.php?station=valberg ein (200, 23 kB, „Mis à jour le 13/12/2026 à 20:51“)",
+      "verdict": "ok",
+      "issues": [
+        "Kein Betreiber-Zähler: das Bulletin zeigt am 13.12. nur den Sektor Les Launes mit 1 Lift (TK Collet de Burles) und 1 Downhill-Piste (Débutants Launes), beide „Hors période“; die Felder totaux_lift_inter/totaux_trails sind leer. Die 21 Lifte / 56 Pisten sind daher nur gegen den Kartenfeed prüfbar, den valberg.com/pratique/plan-des-pistes/ als „plan interactif“ mit derselben Map-ID 09fb8612… verlinkt.",
+        "Der Feed enthält 110 POIs (21 LIFT, 73 TRAIL, 13 OTHER, 3 ACTIVITY); die 56 Pisten sind exakt die TRAIL-Zeilen mit trailType DOWNHILL_SKIING (5 Loipen, 5 Schneeschuh-, 3 Rodel-, 2 Fun-Zone-, 1 Snowpark- und 1 Freeride-POI fallen heraus). Die zwei OPEN im dynamicPoiData sind Aktivitäten (Espace Valberg Aventure, Luge d'été), keine Lifte/Pisten — 0/21 offen ist korrekt.",
+        "Namen gegengeprüft: TK Collet de Burles und Débutants Launes stehen so im Bulletin; TS Barzès, TSD Eguilles, TK Cinivières sind die Kartenlabels des Betreibers. Keine Menü- oder Überschriftenzeilen im Build.",
+        "Plausibilität: Saisonstart 19.12.2026, alle Lifte OUT_OF_PERIOD → 0 offen um 20:51 plausibel; zero_open_ok ist gesetzt."
+      ]
+    },
+    {
+      "id": "spindleruv-mlyn",
+      "build": "OK spindleruv-mlyn: 7/14 lifts, 24 pistes",
+      "page": "200, 130 kB skiareal.cz/resort/zima/sjezdovky-lanovky; lanovky 200 (9,6 kB), snehove-zjazdovky 200 (20,8 kB)",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen deckungsgleich mit den beiden API-Tabellen: Lifttabelle 14 Zeilen / 7 „V provozu“ (Audi Line Přehradní, Hromovka, innogy line Svatý Petr, Špindlerův Mlýn - Medvědín, Stoh, Harmony, Horní Mísečky - Medvědín), Pistentabelle 24 Zeilen / 11 „V provozu“ — Build 7/14 Lifte und 24 Pisten (11 offen).",
+        "Die Betreiber-Seite nennt keinen Zähler (nur „Sjezdové tratě a lanové dráhy jsou v provozu od 8:30 do 16:00!“); sie lädt genau die beiden Quell-URLs per jQuery in ihre leeren Status-Container.",
+        "Lift-tfoot-Stempel „aktualizace: 1.12.2026 10:45“ ist 12 Tage alt, Pisten-tfoot „13.12.2026 20:46“ aktuell; die Quelle setzt operatorUpdatedAt nicht (kein updated-Extrakt), damit der Build nicht den veralteten Lift-Stempel als Gesamtstand ausgibt.",
+        "Namen gegengeprüft: Audi Line Přehradní, Hromovka, Stoh, Svatý Petr - Černá — deckungsgleich mit td.name; keine Menü-/Überschriftenzeilen in den Tabellen. Um 20:51 steht der Tagesstatus (Betrieb 8:30–16:00) noch im Cube, plausibel als End-of-Day-Stand."
+      ]
+    },
+    {
+      "id": "estacio-d-esqui-baqueira-beret",
+      "build": "OK estacio-d-esqui-baqueira-beret: 0/36 lifts, 133 pistes",
+      "page": "200, 403 kB baqueira.es/es/estado-de-la-estacion mit „Remontes 0/36“, „Pistas abiertas 0/133“; summary 200 (217 B); Zonen baqueira/beret/baciver/bonaigua je 200 (6,7/8,0/2,1/5,8 kB)",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Zähler deckungsgleich: die Seite bettet „Remontes 0/36“, „Pistas abiertas 0/133“ und „Kilómetros esquiables 0/175“ ein; /bb-content/headless/spotlio/summary antwortet remontes 0/36, pistas 0/133. Build 0/36 Lifte, 133 Pisten.",
+        "Zonen-Summe stimmt: Baqueira 12 Lifte/39 Pisten, Beret 12/49, Baciver 2/14, Bonaigua 10/31 = 36/133; alle Items „close“ (Saisonstart wegen Schneemangels verschoben), zero_open_ok ist gesetzt.",
+        "Namen gegengeprüft: CT Bosque, TSD Bosque, TSD Dossau, TQ Baciver stehen so in den Zonen-Endpunkten. „CT Parc Infantil“ erscheint zweimal (Baqueira und Beret) — zwei getrennte Betreiber-Anlagen mit eigenen IDs, im Betreiber-Zähler 36 enthalten, keine Doppel-Lesung. Die 133 enthalten 7 Itinerarios (3/2/2), die der Betreiber mitzählt."
+      ]
+    },
+    {
+      "id": "obertauern",
+      "build": "OK obertauern: 22/26 lifts, 86 pistes",
+      "page": "200, 208 kB ski-obertauern.at/lifte-pisten/offene-lifte; proxy.php 200 (47 kB XML), „13.12.2026 15:56“",
+      "verdict": "ok",
+      "issues": [
+        "Seite und Feed deckungsgleich: das Seiten-JavaScript zählt Lifte mit STATUSWERT „1“ und schließt die IDs 160–163 (Talfahrt/Fußgänger) aus → 22/26, genau wie der Build. Feed: 30 LIFT-Einträge (26 + 4 Fußgänger) und 86 PISTE-Einträge, davon 51 STATUSWERT „1“.",
+        "UEBERSICHT im Feed nennt 25/30 Lifte und 51/86 Pisten; die Liftdifferenz sind genau die vier ausgeschlossenen Fußgänger-Einträge (3 davon offen), kein Widerspruch zum Seitenzähler 22/26. Stand beider Quellen „13.12.2026 15:56“ (als operatorUpdatedAt übernommen); Abruf 20:51 — 22/26 ist der letzte Betriebszustand, kein Abend-Livewert.",
+        "Namen gegengeprüft: Zehnerkar, Schaidberg, Gamsleiten 1, Kringsalm, Übungslift — deckungsgleich mit der nummerierten Tabelle 01–26. Die Verbindungs-/Fußgänger-/Nachtski-Zeilen der Seite stehen nicht im Feed und werden nicht doppelt gezählt.",
+        "Zwei Feed-Pisten heißen „3e Plattenkar“ (IDs 44 schwer, 115 mittel) — Betreiber-Varianten mit eigenen IDs, keine Doppel-Lesung."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "group": "37",
+  "checkedAt": "2026-12-13T19:59:00Z",
+  "results": [
+    {
+      "id": "deer-valley-resort",
+      "build": "OK deer-valley-resort: 12/33 lifts, 234 pistes",
+      "page": "200, 85 kB (React-Shell mit leerem #root); Widget-Feed mtnpowder 216 kB — SnowReport 12/32 Lifte, 41/209 Pisten, Stand 2026-12-13T05:24-0700",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Build 12/33 offen, Betreiber SnowReport 12/32 — der Feed enthält 33 Liftzeilen, darunter die Mittelstation „East Village Gondola Mid Station“ als eigene Zeile.",
+        "Pisten: Build 44/234 offen, Betreiber 41/209 — 23 Zusatzzeilen entstehen durch (Lower)/(Mid)/(Upper)-Segmentierung (z. B. Homeward Bound 3×, McHenry 3×, Green Monster 3×), die der Betreiber als je eine Piste zählt.",
+        "Offene Pisten: Build 44 Zeilen, Betreiber 41 — welche drei Zeilen der Zähler abzieht, ist aus dem Feed nicht eindeutig; zwei der offenen Zeilen sind Gladen (Son of Rattler, Gumby Glade).",
+        "Die Quell-Notes vergleichen 33/234 nur mit der Queue (34/402), nicht mit den Betreiberzählern 32/209."
+      ]
+    },
+    {
+      "id": "stratton-mountain-resort",
+      "build": "OK stratton-mountain-resort: 4/14 lifts, 117 pistes",
+      "page": "stratton.com 200, 212 B (Incapsula-Bot-Sperrseite); Widget-Feed mtnpowder 81 kB — SnowReport 4/14 Lifte, 12/99 Pisten, Stand 2026-12-13T14:56-0500",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 12/117 offen, Betreiber 12/99 — der Filter schließt „Uphill Travel“ aus, zählt aber die 17 Glade-Zeilen und „Village Walk“ mit, die außerhalb der 99 liegen.",
+        "Lifte stimmen exakt: 4/14 offen (American Express, URSA Express, Gondola, Snow Bowl Express), 14 Liftzeilen = TotalLifts 14.",
+        "stratton.com liefert an curl nur die 212-Byte-Incapsula-Sperrseite; geprüft wurde der Widget-Feed (HTTP 200, 81 kB), den die Seite selbst lädt."
+      ]
+    },
+    {
+      "id": "blue-mountain-ski-resort",
+      "build": "OK blue-mountain-ski-resort: 0/11 lifts, 64 pistes",
+      "page": "200, 81 kB, Banner „Opening Day is postponed“; Widget-Feed mtnpowder 49 kB — SnowReport 0/11 Lifte, 0/43 Pisten, Stand 2026-11-30T10:03-0500",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 0/64 offen, Betreiber 0/43 — die Trails-Liste enthält 4 Terrainparks, 4 Snowshoe-/Cross-Country-Routen und 7 Gladen, die der Betreiber nicht als Pisten zählt.",
+        "Lifte stimmen: 0/11 offen, alle „closed_for_season“; die Seite meldet „Opening Day is postponed“, daher zur Uhrzeit plausibel.",
+        "Der SnowReport-Zähler ist zuletzt 2026-11-30 aktualisiert, der Feed selbst 2026-12-13 — der 0/43-Stand ist 13 Tage alt."
+      ]
+    },
+    {
+      "id": "pec-pod-snezkou",
+      "build": "OK pec-pod-snezkou: 5/14 lifts, 20 pistes",
+      "page": "200, 94 kB — Zähler „Vleky a lanovky 4/12 + 1/2“ = 5/14 und „Sjezdovky 5,2 / 14,2“ km = 6 offene Pistenzeilen; kein Betreiber-Zeitstempel",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

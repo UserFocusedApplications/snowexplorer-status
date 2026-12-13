@@ -1,0 +1,58 @@
+{
+  "group": "22",
+  "checkedAt": "2026-12-13T20:02:00Z",
+  "results": [
+    {
+      "id": "valle-nevado",
+      "build": "OK valle-nevado: 0/13 lifts, 52 pistes",
+      "page": "200, 196 kB — vallenevado.com/es/pistas/ (Cwicly, serverseitig gerendert); kein Betreiber-Zähler, Kopfhinweis „CENTRO DE SKI CERRADO“, 13 Andariveles und 52 Pisten, alle „Cerrado“",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen: 13 Andariveles-Zeilen (Prado, Góndola, Carrusel, Vaivén, Mirador, Escondida, Candonga, Andes Express, Ballicas, Embalse, Tres Puntas, Valle del Inca, Ancla — alle „Cerrado“) und 52 Pistenzeilen, ebenfalls alle „Cerrado“. Build: 0/13 Lifte offen, 52 Pisten; die Seite nennt keinen Zähler, die 52 sind die Zeilen der Gruppen Prado/Góndola, Freestyle, Sector Mirador, Ballicas, Andes, Sector Inca, Tres Puntas, Ski In/Out, Sector Ancla und Conexiones.",
+        "Fünf Pisten stehen im Build trotzdem auf unknown: Ski In/Out Mirador del Inca, Ski In/Out Valle del Sol, Ski In/Out Valle Blanco/Cerro Pintor, La Parva und Colorado. Der Status-Selektor „div:last-child > p“ trifft in den letzten beiden Gruppen den Namensabsatz der Zeile — rawStatus ist dort der Pistenname selbst, obwohl die Seite „Cerrado“ zeigt. Ursache: Bei diesen fünf Zeilen ist das Zeilen-Div selbst das letzte Kind seines Parents, und soupsieve wertet :last-child außerhalb des Zeilen-Subtrees aus.",
+        "Wirkung: keine auf die offenen Zahlen (0 Lifte, 0 Pisten), aber 5 von 52 Statuszeilen fehlen (Build 47 geschlossen / 5 unknown statt 52 geschlossen). Die betroffenen Zeilen sind die einzigen, die als letztes Kind ihres Parents hängen.",
+        "Liftnamen gegengeprüft: Prado, Góndola, Andes Express, Ancla; Pisten: Cuando I, La Oficina, Colorado — stehen so auf der Seite, keine Menü-, Überschrifts- oder Datumszeilen im Build.",
+        "Plausibilität: 17:02 Ortszeit (America/Santiago), Südhalbkugel-Hochsommer — das Skigebiet ist geschlossen, „Cerrado“ auf allen Zeilen ist der echte Betreiberstand."
+      ]
+    },
+    {
+      "id": "mammoth-mountain",
+      "build": "OK mammoth-mountain: 22/25 lifts, 180 pistes",
+      "page": "200, 115 kB (mtnpowder-Feed) + 234 kB Mountain-Report (Chromium-gerendert); Kopfzähler „22/25 LIFTS OPEN“, „169/181 TRAILS OPEN“, „8/10 PARKS OPEN“, „0/2 HALFPIPES OPEN“; Feed-LastUpdate 2026-12-13T11:48:39-0800",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen exakt: Build 22 offen / 3 geschlossen / 25 = Betreiberzähler „22/25 LIFTS OPEN“; die drei geschlossenen sind Chair 7, Chair 20 und Chair 25, im gerenderten Lift-Panel dieselben drei (22 × Open).",
+        "Pisten weichen ab: Betreiber „169/181 TRAILS OPEN“, Build 161 offen von 180 Zeilen. Die 8 offenen Differenz sind die 8 offenen Freestyle-Terrain-Parks, die der Betreiber zusätzlich als „8/10 PARKS OPEN“ führt (161 + 8 = 169); die eine Gesamtzeile ist Forest Trail, den der Feed als Difficulty „Freestyle Terrain“ führt, der Betreiber aber als Trail zählt (180 + 1 = 181).",
+        "Der Filter (fünf Schwierigkeitsgrade + Uphill Access + Adventure Zone) hält 10 Parks und 2 Halfpipes draußen: 192 Feed-Zeilen → 180. Die 8 Uphill-Access-Routen sind im Feed und auf der Seite geschlossen (Jill's Run Uphill Route „CLOSED“, Lost in the Woods, West Summit, Big Bird, Canyon Lodge, Skiback Trail, Eagle Lodge), erklären die 8 fehlenden offenen Zeilen also nicht.",
+        "Namen gegengeprüft: Broadway Express 1, Stump Alley Express 2, Chair 25; Pisten Agee's Run, Forest Trail, Disco Playground — keine Menü- oder Überschriftenzeilen.",
+        "Plausibilität: 11:52 Ortszeit (America/Los_Angeles), 22 Lifte offen bei laufendem Betrieb — passt; der Feed-Zeitstempel 11:48 liegt vier Minuten vor dem Abruf."
+      ]
+    },
+    {
+      "id": "are",
+      "build": "OK are: 8/48 lifts, 93 pistes",
+      "page": "200, 432 kB Übersicht + 4 SimpleView-Fragmente (117/64/77/82 kB); Zähler „8 / 48 Öppna liftar just nu“ und „14 / 92 Öppna pister just nu“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen exakt: Build 8/48 = Betreiberzähler „8 / 48 Öppna liftar just nu“. Die vier Fragmente liefern 16 (Åre by) + 7 (Högzon) + 13 (Björnen) + 12 (Duved/Tegefjäll) = 48 Zeilen ohne Doppelung; die „Avvikelser“-Gruppe, die Bräckeliften bzw. Hamreliften wiederholt, wird durch den :not(:has(...--deviation))-Guard verworfen.",
+        "Pisten: Betreiberzähler „14 / 92 Öppna pister just nu“, Build 14 offen von 93 Zeilen. Die eine zusätzliche Zeile ist „48,46,34 Valles Ski Adventure“ in der Gruppe „Övriga“ — eine kombinierte Route (Pisten 48, 46, 34), die der Zähler nicht separat führt; sie steht auf geschlossen, deshalb stimmt die offene Zahl trotzdem.",
+        "Namen gegengeprüft: VM8:an, Bräckeliften, Hamreliften offen; Garden (belyst parkområde), Hamrebacken, Rödhaken offen; Ullåmon, Kabinbanan geschlossen — deckungsgleich mit den is-open/is-closed-Klassen der Seite (der Zelltext trägt Öffnungszeiten wie „Öppen 9:30–16:30“ und wird bewusst nicht gelesen).",
+        "Die Gebietsköpfe („9 av 16 liftar öppna för säsongen“ u. a.) sind Saisonzahlen und widersprechen den Typzählern im selben Block; maßgeblich ist der Übersichtszähler 8/48 und 14/92, den der Build bis auf die eine Valles-Zeile reproduziert.",
+        "Plausibilität: 21:02 Ortszeit; die Seite führt noch 8 Lifte als offen, obwohl die Betriebszeiten 16:30 enden — Tagesstand des Betreibers, kein Selektorfehler."
+      ]
+    },
+    {
+      "id": "niseko-grand-hirafu",
+      "build": "OK niseko-grand-hirafu: 0/9 lifts, 22 pistes",
+      "page": "200, 312 kB — grand-hirafu.jp/snow/status/; Panel グラン・ヒラフ mit 9 Liften und 22 Kursen, alle Kurse „クローズ“, Schnee-Info 2026.12.13 7:43AM",
+      "verdict": "broken",
+      "issues": [
+        "Pisten-Status wird überhaupt nicht gelesen: der Selektor .p-status__course-status existiert auf der Seite nicht. Das Statusfeld heißt .p-status__course-state (Klasse is-close/is-open, der Text „クローズ“ steht in einem c-visually-hidden-Span). Build: 22 Pisten, alle unknown.",
+        "Die Seite führt alle 22 Kurse (1. ファミリーコース bis 22. ダイナミックコース) als „クローズ“ — der Build müsste 0/22 offen melden, nicht 22 unbekannt. Mit dem richtigen Feld wäre die Zuordnung eindeutig.",
+        "Lifte stimmen: 9 Zeilen im Panel data-content=hirafu, 6 × „本日営業終了“ (エースゴンドラ, キングゴンドラ, エース第3クワッド, キング第３シックス, キングホリデーペア, スインギングモンキー) und 3 × „運休/閉鎖中“ (エースファミリークワッド, エース第4ペア, キング第４シングル) = 0 offen wie die Seite.",
+        "Panel-Abgrenzung korrekt: das 全山-Panel (ニセコユナイテッド) mit 27 Liften bleibt außen vor, gelesen werden nur die 9 Grand-Hirafu-Anlagen; die geplanten Öffnungen (12/15, 12/19, „オープン日調整中“) stehen in p-status__lift-note und werden nicht als Status gelesen.",
+        "Seitenstand: Schnee-Info „2026.12.13 7:43AM“, Abruf 05:02 JST am 14.12. — die Liftzeilen tragen noch den End-of-Day-Stand des 13.12. („本日営業終了“); als Tagesstand plausibel, aber nicht frisch."
+      ]
+    }
+  ]
+}

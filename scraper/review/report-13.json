@@ -1,0 +1,55 @@
+{
+  "group": "13",
+  "checkedAt": "2026-12-13T20:08:14Z",
+  "results": [
+    {
+      "id": "mount-snow",
+      "build": "OK mount-snow: 3/18 lifts, 86 pistes",
+      "page": "200, 514 kB gerendert (Akamai blockt Plain-HTTP, Playwright) — mountsnow.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx; Kopfzähler „3 / 18 Lifts Open“, „6 / 86 trails Open“, „6 % Terrain Open“",
+      "verdict": "ok",
+      "issues": [
+        "Zähler deckungsgleich: Seite 3/18 Lifte und 6/86 Pisten, Build 3 offen / 13 geschlossen / 1 unknown bei 18 Liften und 86 Pisten (6 offen).",
+        "Ein Build 40 Minuten früher meldete 4/18 — Outpost war da noch offen; die Seite stand bei der Gegenprobe auf 3/18. Live-Drift zwischen den Abrufen, kein Selektorfehler.",
+        "Statusbild passt zur Ortszeit (15:00 in Vermont): Canyon Express, Discovery Shuttle und Challenger offen; Bluebird Express „Scheduled“ 8:00–9:00 wird korrekt als unknown geführt, nicht als offen.",
+        "Keine Fremdzeilen: die 86 Pistenzeilen sind echte Trailnamen (Grommet, Inferno, Iron Run, Junkyard …), das leere Panel „All Summer Terrain“ liefert keine Zeile. Liftnamen gegengeprüft: Nitro Express, Grand Summit Express, Sunbrook Express."
+      ]
+    },
+    {
+      "id": "sinaia",
+      "build": "OK sinaia: 4/12 lifts, 22 pistes",
+      "page": "200, 580 B (instalatii) + 874 B (partii) — PostgREST-Feed; sinaiago.ro/partiile-de-schi/ 200, 180 kB, Startseite 200, 203 kB",
+      "verdict": "ok",
+      "issues": [
+        "Feed exakt wiedergegeben: 12 Installationen (4 offen), 22 Pisten (1 offen: Lăptici 1); Build zählt dieselben Zeilen und Namen (Telegondola Carp 2000, Telescaun Valea Soarelui, Lăptici 1).",
+        "Betreiber-Update 10.30 auf sinaiago.ro nennt genau diese vier laufenden Anlagen (Gondola Carp, Telescaunul Soarelui, Gondola Sinaia ab Cota 1000, Telecabina tronson 1) und Lăptici 1 als einzige offene Piste; die Zona de inițiere Cota 1400 ist laut Text „în amenajare“, also zu — deckungsgleich mit dem Build.",
+        "Die zwei Zähler der Startseite („Instalații deschise 0 din 11“, „Pârtii deschise 0 din 25“) sind statische Elementor-Platzhalter: sie bleiben auch nach dem JS-Lauf auf 0 und passen weder zum Feed (12/22) noch zum eigenen Update — als Betreiberzähler unbrauchbar.",
+        "Die Pisten-Tabelle auf /partiile-de-schi/ hilft nicht als Gegenprobe: die Stare-Spalte wird per Ninja-Tables-JS aus dem Feed gefüllt, im Rendering bleiben die Zeilen leer (die 22 Namen PARTIA NOUA … LACULUI stehen nur im Rohtext).",
+        "Der Feed hält nach Betriebsschluss den letzten Zustand: 4 offene Lifte um 22:07 Ortszeit, obwohl die Anlagen um 16:00/16:30 eingestellt haben (in den notes als Feed-Verhalten dokumentiert) — abends nicht uhrzeitgenau, aber so veröffentlicht der Betreiber."
+      ]
+    },
+    {
+      "id": "charlotte-pass",
+      "build": "FAIL charlotte-pass: The read operation timed out",
+      "page": "HTTP 000 — TCP/TLS zum Cloudflare-Edge ok, danach 0 Bytes (curl 28 nach 45 s, fünf Versuche 20:00–20:05 UTC, auch Playwright-Timeout); /robots.txt 200 in 64 ms",
+      "verdict": "unreachable",
+      "issues": [
+        "Direkter Abruf antwortet nicht: HTTP-Status 000 (keine Header, 0 Bytes) nach 45 s; der TLS-Handshake läuft durch (Zertifikat gültig bis 21.01.2027), die GET-Anfrage wird gesendet und bleibt unbeantwortet — der Build bricht mit „The read operation timed out“ ab.",
+        "Keine Bot-Sperre: /robots.txt liefert 200 in 64 ms aus dem Edge-Cache, nur die HTML-Seiten („/“ und „/on-mountain/“) hängen — der Origin antwortet nicht.",
+        "Über r.jina.ai gelesen (200, 354 kB): Struktur wie im Selektor erwartet — ul.et_pb_tabs_controls mit fünf Liften (Kosciuszko Triple Chair, Kosi Carpet, Guthries Double Chair, Pulpit T-Bar, Basin Poma), alle „Lift Status: CLOSED“; 25 Run-Zeilen (dvmd_tm_tblock) alle CLOSED, „LIFTS OPEN 0“, „Closed for the Winter 2026 season“, „Last updated: 27 October 2026“.",
+        "Das deckt sich mit dem letzten erfolgreichen Lauf (v1, 19:43 UTC: 0/5 Lifte, 25 Pisten) — die Quelle selbst ist intakt, von hier derzeit aber nicht ausführbar."
+      ]
+    },
+    {
+      "id": "nozawa-onsen",
+      "build": "OK nozawa-onsen: 0/34 lifts, 45 pistes",
+      "page": "200, 88 kB (lift_time) + 136 kB (course) — nozawaski.com; 運行状況-Tabellen mit 20 Liften, Stempel „更新日時：12/13 15:59“; Pisten-Tabelle 45 aktive Zeilen, Stempel „12/02 07:36“",
+      "verdict": "broken",
+      "issues": [
+        "Lift-Selektor liest die falsche Spalte: „table tbody tr“ trifft alle vier Tabellen der Seite; in den beiden 運行状況-Tabellen ist td:nth-of-type(1) die Spalte „リフトNo.“, deshalb heißen 15 Lifte im Build „1“, „2“, … „19“ statt 長坂ゴンドラ, 日影ゴンドラ, やまびこフォー.",
+        "Dazu 14 Zeilen aus der 運行時間-Tabelle (echte Liftnamen, aber Zeitfenster in der Statusspalte) und 5 Zeilen aus der コース閉鎖時間-Tabelle (やまびこA・B・C・Dコース, スカイラインコース, ブナ林コース入り口, 上ノ平ゲレンデ, パラダイスゲレンデ): Build zählt 34 Lifte, die Seite listet 20 (Nr. 1–20 plus Unterzeile 長坂ゴンドラ(第2区)), alle × — die 長坂ゴンドラ läuft laut Seitenhinweis nur als Sightseeing-Gondel.",
+        "Pisten: die Seite markiert やまびこゲレンデDコース mit 〇 (U+3007), die Quelle öffnet auf ○ (U+25CB) — die einzige offene Piste wird als unknown gelesen (Build: 44 closed, 1 unknown, 0 open).",
+        "Die Pistenliste selbst stimmt: 45 aktive Zeilen (50 minus 5 auskommentierte: Dコース上部/下部, パラダイス連絡, 湯の峰A/B), Namen und × korrekt; die Pisten-Tabelle ist mit 12/02 07:36 aber vor Saisonstart datiert."
+      ]
+    }
+  ]
+}

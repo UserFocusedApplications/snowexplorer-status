@@ -1,0 +1,49 @@
+{
+  "group": "34",
+  "checkedAt": "2026-12-13T20:00:23Z",
+  "results": [
+    {
+      "id": "les-sybelles",
+      "build": "OK les-sybelles: 38/55 lifts, 121 pistes",
+      "page": "200, 147 kB — bulletinv3.lumiplan.pro/bulletin.php?station=sybelles, Stand 13/12/2026 20:51; Zähler 38/55 Lifte, 59/121 Pisten",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten offen: Betreiber 59/121, Build 55/121. Die Differenz sind genau die 4 Zeilen mit Status 'scheduled' — LES 3 LOUVETEAUX, CHARDON HAUT, JONQUILLES, STADE SLALOM —, die die Quelle als unknown führt; die Farbzähler der Seite (grün 16/24, blau 27/45, rot 12/38, schwarz 4/14 = 59/121) rechnen sie als offen.",
+        "Lifte stimmen exakt: 38/55 offen; die Gesamtzahlen 55 Lifte und 121 Pisten stimmen. Alle 55 Liftnamen sind deckungsgleich mit der Seite, keine Menü- oder Überschriftenzeilen.",
+        "Plausibilität: 38 offene Lifte um 20:51 sind der Tagesstand des Bulletins (isSoir=false), nicht Echtzeit; der Betreiber-Zähler nennt dieselben 38."
+      ]
+    },
+    {
+      "id": "davos-klosters",
+      "build": "OK davos-klosters: 19/45 lifts, 66 pistes",
+      "page": "200, 284 kB (Lifte) / 253 kB (Pisten) — Sektor-Zähler 6/12 + 3/6 + 10/12 + 0/5 + 0/1 + 0/9 = 19/45 Lifte, 8/20 + 4/9 + 9/12 + 0/12 + 0/13 = 21/66 Pisten",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "espace-diamant",
+      "build": "OK espace-diamant: 0/77 lifts, 300 pistes",
+      "page": "200, 69 kB — espacediamant.com: 0/30 Lifte, 0/136 Pisten; Lumiplan-Map-Totals: 16/59 Lifte, 96/199 Trails",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber nennt 0/30 Lifte und 0/136 Pisten; Build zählt 0/77 Lifte und 0/300 Pisten.",
+        "Der Build übernimmt alle LIFT-/TRAIL-POIs ohne Perioden- und Trail-Typ-Filter: 46 Lifte und 144 Pisten stehen auf OUT_OF_PERIOD; unter den 300 Pisten sind 109 keine Alpinpisten (40 MTB-Trails, 22 Langlauf-, 18 Fußweg-, 8 Schneeschuh-Trails u. a.).",
+        "Auch die Map selbst summiert nur 59 Lifte und 199 Trails (Sektor-Totals), davon 16 Lifte/96 Trails offen (Forecast mitgezählt) — 77/300 und 0 offen passen zu keiner Betreiberangabe.",
+        "Die 0 offenen Lifte/Pisten stimmen mit der Homepage überein; die Abweichung liegt ausschließlich in den Gesamtzahlen."
+      ]
+    },
+    {
+      "id": "val-thorens-2",
+      "build": "OK val-thorens-2: 0/29 lifts, 87 pistes",
+      "page": "200, 511 kB — les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens; Zähler Remontées 29/29, Pistes ski alpins 73/87",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 29/29, Build 0/29 offen. Alle 29 Zeilen stehen auf 'Prévision'; die Quelle wertet Prévision als unknown.",
+        "Pisten: Betreiber 73/87, Build 0/87 offen. 73 × 'Prévision', 14 × 'Fermé (hors saison)'.",
+        "Gesamtzahlen stimmen (29 Lifte inkl. Orelle, 87 Pisten); der Selektor trifft Block 1/2, keine Menüzeilen. Liftnamen inkl. der Betreiber-Punkte ('3 Vallées.', 'Boismint.') sind deckungsgleich.",
+        "Die Quelle liest dieselbe Betreiber-Seite wie val-thorens (andere OSM-Relation 3962222 statt 19757448) und liefert deshalb identische 29 Lifte/87 Pisten; die OSM-Zuordnung unterscheidet sich, der Betreiberbericht nicht.",
+        "Plausibilität: Um 20:52 zeigt die Seite nur den Prognosestand für den Folgetag; 0 offen / 29 unknown gibt das korrekt wieder."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "group": "24",
+  "checkedAt": "2026-12-13T19:56:02Z",
+  "results": [
+    {
+      "id": "jay-peak",
+      "build": "OK jay-peak: 2/9 lifts, 95 pistes",
+      "page": "200, 44 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber nennt 6/82 offene Pisten, der Build zählt 7/95.",
+        "Der Pisten-Selektor article.SnowReport-Trail umfasst auch die Sektionen Terrain Park (5 Zeilen) und Intermediate/Advanced Glade (25 Zeilen), die der Betreiber nicht als Trails zählt.",
+        "Status 'Partially Open' (Paradise Meadows) wird als offen gewertet und erklärt die 7 statt 6 offenen Pisten.",
+        "Die Seite zeigt 'Sunday December 13 at 2:38 PM' als Stand; operatorUpdatedAt bleibt null, weil die Quelle keinen updated-Selektor hat."
+      ]
+    },
+    {
+      "id": "le-grand-bornand",
+      "build": "OK le-grand-bornand: 9/24 lifts, 49 pistes",
+      "page": "200, 360 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Betreiber 19/47 (Sektionszähler 1/13 + 0/3 + 4/15 + 14/16), Build 19/49.",
+        "Zwei Sektoren rendern je eine Zeile mehr als ihr Header nennt (13→14 und 15→16); der Betreiber zählt diese Zeilen in seinen Pisten-Zählern nicht mit."
+      ]
+    },
+    {
+      "id": "wagrain",
+      "build": "OK wagrain: 16/21 lifts, 37 pistes",
+      "page": "200, 116 kB (JSON-Fragment)",
+      "verdict": "ok",
+      "issues": [
+        "Die Betreiber-Seite führt um 20:55 noch 16 Lifte und 20 Pisten als 'geöffnet', obwohl die Betriebszeiten 08:30–16:00 lauten; die Quelle gibt den Seitenstatus korrekt wieder, er ist aber nicht tageszeitabhängig."
+      ]
+    },
+    {
+      "id": "villard-de-lans-correncon",
+      "build": "OK villard-de-lans-correncon: 0/20 lifts, 41 pistes",
+      "page": "200, 113 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Betreiber zeigt 0/42, Build 0/41.",
+        "Die 42. Pistentabelle ist eine leere Platzhalterzeile ohne Namen (div#name leer, Bild 'vide.png'); der Motor verwirft sie, der Betreiber zählt sie mit."
+      ]
+    }
+  ]
+}

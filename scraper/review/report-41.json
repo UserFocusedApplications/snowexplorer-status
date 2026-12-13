@@ -1,0 +1,41 @@
+{
+  "group": "41",
+  "checkedAt": "2026-12-13T19:59:47Z",
+  "results": [
+    {
+      "id": "mount-washington",
+      "build": "OK mount-washington: 8/11 lifts, 97 pistes",
+      "page": "200, 513 kB (Daily Dispatch) + 523 kB (Alpine Grooming); Kopfblock '8 / 10 lifts open', '15 / 97 runs open', 'Updated December 13, 2026 7:08 am'; Lifttabelle 11 Zeilen (8 offen), Grooming 97 Zeilen (15 offen); API /wp-json/mw/v1/dispatch bestätigt lifts_open 8 / lifts_total 10, trails_open 15 / trails_total 97",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte gesamt: Betreiber-Kopf und -API nennen 10 Lifte (8 offen), der Build zählt 11 — die Lifttabelle führt 'Boomerang Quad' zweimal (Position 6 und 10, beide Closed); es sind 10 verschiedene Lifte.",
+        "operatorUpdatedAt bleibt null, obwohl die Seite 'Updated December 13, 2026 7:08 am' und die API updated_at 2026-12-13T14:08:17Z liefert.",
+        "Pistennamen tragen das Schwierigkeitszeichen (● ■ ◆) und bei vier Pisten zusätzlich das Snowmaking-Icon ❄ (z. B. '● Big Easy ❄'); die Seite führt beides als getrennte Icons neben dem Namen, der Build nimmt es in den Namen auf."
+      ]
+    },
+    {
+      "id": "champery-les-crosets-champoussin-morgins",
+      "build": "OK champery-les-crosets-champoussin-morgins: 2/36 lifts, 53 pistes",
+      "page": "200, 342 kB (champery) + 340 kB (morgins); Sektorkarten 'Remontees champery 1/17', 'Remontees morgins 1/19', 'Pistes 0/26' und '0/27'; 17+19 Liftzeilen und 26+27 Pistenzeilen, Status 'Ouverte'/'Fermée' und alle Namen identisch mit dem Build; Liaisons-Karten (2/7, 0/6) bleiben bewusst außen vor",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "solden",
+      "build": "OK solden: 26/31 lifts, 59 pistes",
+      "page": "200, 985 kB; Karten 'Lifte 26 von 31 geöffnet' und 'Pisten 126,3 von 147,2 km geöffnet' (Detaildaten 37/59); 31 Liftzeilen und 59 Pistenzeilen im data-data-JSON, Namen und Status identisch mit dem Build",
+      "verdict": "ok",
+      "issues": [
+        "Zwei Liftnamen kommen mit literalen Escapes an: '8SK Silberbr\\u00fcnnl' und '10EUB Hochs\\u00f6lden-Rotkogl' statt '8SK Silberbrünnl' / '10EUB Hochsölden-Rotkogl' (kind=text liest das JSON im data-data-Attribut roh; in der Quelle als engine_needs dokumentiert).",
+        "Plausibilität, kein Quellenfehler: um 20:57 Europe/Vienna führt die Seite noch 26/31 Lifte und 37/59 Pisten als offen — das ist der Tagesstand (Aktualisierung laut Seite täglich ab 08:00), kein Live-Wert."
+      ]
+    },
+    {
+      "id": "brauneck",
+      "build": "OK brauneck: 3/12 lifts, 19 pistes",
+      "page": "200, 86 kB (lift-pistenstatus) + 94 kB (pistenstatus); 12 Liftzeilen A-L (3 Geöffnet), 19 Pistenzeilen (7 Geöffnet), Footer 'Zuletzt aktualisiert am 13.12.2026, 19:00 Uhr' entspricht reportedAt des Builds",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

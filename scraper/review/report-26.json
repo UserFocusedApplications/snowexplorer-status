@@ -1,0 +1,46 @@
+{
+  "group": "26",
+  "checkedAt": "2026-12-13T20:00:14Z",
+  "results": [
+    {
+      "id": "galibier-thabor",
+      "build": "OK galibier-thabor: 0/30 lifts, 86 pistes",
+      "page": "200, 100 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Kopfzähler 'État du domaine' der Seite: 0/22 Lifte und 0/51 Pisten (14 grün, 17 blau, 19 rot, 1 schwarz); die Sektorenzähler derselben Seite ergeben 30 Lifte und 87 Pistenzeilen, der Build liest 30 Lifte und 86 Pisten.",
+        "Sektorkarte 'CREY DU QUART - VALLOIRE / Pistes et activités' ist mit 0/20 beschriftet, enthält im HTML aber nur 19 Zeilen (ANCOLIE bis MEREGERS) — eine der 20 angekündigten Zeilen fehlt in der Ausgabe des Betreibers, nicht im Selektor."
+      ]
+    },
+    {
+      "id": "la-rosiere",
+      "build": "OK la-rosiere: 2/38 lifts, 97 pistes",
+      "page": "200, 451 kB",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "le-grand-massif",
+      "build": "OK le-grand-massif: 7/62 lifts, 151 pistes",
+      "page": "200, 318 kB (5 Fragmente)",
+      "verdict": "ok",
+      "issues": [
+        "Les Carroz (lescarroz.com) führt um 21:00 noch 7 Lifte und 17 Pisten als 'Ouvert', obwohl die hinterlegten Betriebszeiten um 16:00 enden; Flaine, Morillon, Samoëns und Sixt stehen auf 'Fermé'/'Prévision'. Der Betreiber hat den Tagesstand dort noch nicht zurückgesetzt, der Build gibt ihn unverändert wieder.",
+        "Der les-carroz-Widget auf grand-massif.com antwortet weiterhin mit HTTP 500; Les Carroz kommt deshalb aus lescarroz.com (14 Lifte, 29 Pistenzeilen).",
+        "Weder die Seite noch die fünf Fragmente nennen einen Aktualisierungszeitpunkt; operatorUpdatedAt fehlt im Build."
+      ]
+    },
+    {
+      "id": "salen",
+      "build": "OK salen: 43/104 lifts, 110 pistes",
+      "page": "200, 427 kB (4 Fragmente)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Seite: 43 / 104 Öppna liftar (deckt sich mit dem Build) und 31 / 101 Öppna pister; Build: 32 offene Pisten von 110 Zeilen.",
+        "Die 110 Pistenzeilen enthalten 12 Einträge aus den 'Övriga'-Gruppen (Valletorget, SkiStar Snow Park Green/Blue/Red, Pepsi Fun Ride, Valleslingan, Tandådalen Big Air Arena, Genvägen, Trollsvansen, Lavenvägen, Fun Ride) — ohne sie bleiben 98 Zeilen; der Betreiber zählt 101.",
+        "Die Gruppenzähler des Betreibers sind in Tandådalen inkonsistent: 2/5 + 0/8 + 0/5 + 2/7 = 25, im Block stehen aber 27 Zeilen; eine exakte Zuordnung zu 101 ist von der Seite her nicht möglich.",
+        "Die Übersichtsseite nennt 'Uppdaterad: Idag 07:42', die SimpleView-Fragmente enthalten keinen Zeitstempel; der Build hat daher kein operatorUpdatedAt."
+      ]
+    }
+  ]
+}

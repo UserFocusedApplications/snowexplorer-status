@@ -1,0 +1,42 @@
+{
+  "group": "40",
+  "checkedAt": "2026-12-13T19:58:35Z",
+  "results": [
+    {
+      "id": "kagura",
+      "build": "OK kagura: 0/16 lifts, 29 pistes",
+      "page": "200, 116 kB; Kopfzähler 'コース 0 /29 リフト 0 /16'; alle 16 Liftzeilen ski_status_close_02, alle 29 Kurszeilen geschlossen",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "skigebiet-damuls-mellau-faschina",
+      "build": "OK skigebiet-damuls-mellau-faschina: 16/27 lifts, 63 pistes",
+      "page": "200; Damüls-Micado 20 Lifte (16 offen), 51 Pisten (9 offen, 97,1 km, davon 11,0 km offen); Faschina 87/91 kB, Zähler '0 Liftanlagen' / 0 Pisten, alle 7+12 Zeilen data-status=1",
+      "verdict": "ok",
+      "issues": [
+        "Plausibilität, kein Quellenfehler: Micados Status ist ein Tagesstatus — meta.lastUpdate 20:45 meldet noch 16/20 Lifte offen, obwohl die Anlagen laut Seite um 16:00 schließen; Faschina meldet zur selben Zeit 0/7."
+      ]
+    },
+    {
+      "id": "big-white",
+      "build": "OK big-white: 6/14 lifts, 0 pistes",
+      "page": "200, 248 kB; Legende 'Open (6) Closed (8) Standby (0)'; 14 div.row.panel, 6x open_icon, 8x closed_icon; keine Pistenzahlen (Grooming-Report nur als Bild)",
+      "verdict": "ok",
+      "issues": [
+        "Tube Park Lift: Icon closed_icon, danebenstehender Text 'Open' — Build wertet das Icon, das zur Legende Open (6)/Closed (8) und zu den Betriebszeiten 16:00-20:00 passt (Abruf 11:52 Ortszeit)."
+      ]
+    },
+    {
+      "id": "tarvisio",
+      "build": "OK tarvisio: 12/13 lifts, 26 pistes",
+      "page": "200; Kopfzähler 'impianti aperti 9/10', 'tappeti aperti 3/3', 'piste aperte 65 %'; Lifttabelle 13 Zeilen (nur 109 Seggiovia Nuova geschlossen), Pistentabelle 26 Zeilen mit 20 offen",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten offen: Betreiber-Zähler 'piste aperte 65 %' gegen Build 20/26 offen (77 %).",
+        "Kopfzeile 'Chiuse piste MALGA - FORESTA E A': die Tabelle führt 12 Foresta und 13 Malga als o-status--open, nur 9 Pista A ist geschlossen — 65 % entsprechen 17/26, also zwei Pisten weniger als der Build liest.",
+        "Lifte stimmen: 9/10 Impianti + 3/3 Tappeti = 12/13 wie im Build."
+      ]
+    }
+  ]
+}

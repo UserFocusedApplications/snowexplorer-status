@@ -1,0 +1,54 @@
+{
+  "group": "39",
+  "checkedAt": "2026-12-13T20:01:18Z",
+  "results": [
+    {
+      "id": "park-city-mountain-resort",
+      "build": "OK park-city-mountain-resort: 17/43 lifts, 349 pistes",
+      "page": "200, 813 kB (Chromium-gerendert); Zähler „19 / 44 LIFTS OPEN“, „82 / 349 TRAILS OPEN“; DOM: 43 Liftzeilen (17 Open, 24 Closed, 1 On-Hold, 1 Scheduled), 349 Pistenzeilen (82 Open, 267 Closed)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Zähler „19 / 44 LIFTS OPEN“, Build 17/43 offen. 19 = 17 Open + 1 On-Hold (Crescent Lift) + 1 Scheduled (Mule Train); die Quelle führt Hold und Scheduled als unknown. Der Nenner 44 steht gegen 43 gerenderte Liftzeilen — eine 44. Anlage ist im DOM nicht auffindbar.",
+        "Pisten stimmen exakt: Zähler 82/349, DOM 349 Zeilen (82 Open, 267 Closed), Build 82/349.",
+        "Selektor trifft nur Statuszeilen: alle 43 Lift- und 349 Pistennamen stimmen 1:1 mit dem DOM (Stichprobe Bonanza Lift, McConkey's Lift, Pioneer Lift; Bonanza, Flat Iron, Homerun (Full)); das „Invalid date“-Zeitfeld wird über __title nicht als Name gelesen.",
+        "17 offene Lifte um 12:52 Ortszeit (America/Denver) plausibel, u. a. Silverlode Lift, Thaynes Lift, 9990 Express."
+      ]
+    },
+    {
+      "id": "praz-de-lys-sommand",
+      "build": "OK praz-de-lys-sommand: 0/23 lifts, 56 pistes",
+      "page": "200, 89 kB; „État du domaine“ 9/9 Lifte, 16/16 Pisten (grün 6/6, blau 9/9, rot 1/1); HTML-Zeilen: 23 Lifte, 56 Downhill-Pisten; Stand 13/12/2026 à 20:52",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Zähler 9/9 offen, Build 0/23 offen (9 unknown). Die 9 sind genau die Zeilen mit lp_runway_trail_scheduled („ouverture prévue“); 14 Zeilen stehen auf out_period und fehlen im Zähler-Nenner.",
+        "Pisten: Betreiber 16/16 offen, Build 0/56 offen (16 unknown, 40 closed). Die 16 sind genau die 16 Downhill-Zeilen mit „ouverture prévue“ (3 PRAZ DE LYS, 3 PRAZ DE LYS DEBUTANT, 7 SOMMAND, 3 SOMMAND DEBUTANT).",
+        "Gesamtzahlen stimmen: 23 Liftzeilen und 56 Downhill-Zeilen im HTML (PRAZ DE LYS 25 Downhill; Boarder Cross, Ski-Touring, Nordik und Luge fallen unter den DOWNHILL_FILTER). Namen 1:1, Stichprobe TSF Brésy, TSF Haut Fleury, TK Betex; Accès Planey, Brésy, Canevet.",
+        "Plausibilität: Die Seite kündigt den Saisonstart für den 19.12.2026 an; um 20:52 sind 0 offene Anlagen richtig. „État du domaine“ ist ein Tages-/Planstand (geplante Öffnungen), kein Live-Status."
+      ]
+    },
+    {
+      "id": "centar-nordijskog-skijanja-dvorista-jahorina",
+      "build": "OK centar-nordijskog-skijanja-dvorista-jahorina: 0/14 lifts, 25 pistes",
+      "page": "200, 185 kB; Zähler „0/14 Lifts · running“, „1/25 Slopes · open“, „Last updated 13.12.2026. 17:36“",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen exakt: Zähler 0/14 Lifte und 1/25 Pisten = Build; 14 Liftzeilen alle Closed, 25 Pistenzeilen mit 24 Closed und „Slope 8 – Novak Đoković“ Open.",
+        "Namen deckungsgleich (Gondola Poljice, Six-seat chairlift Trnovo, Ski lift Oštra glava; Slope 1 – Poljice, Slope 8 – Novak Đoković); Kindergarten (0/4), Snowboardpark, Ski bike und Sledding (je 0/1) liegen in eigenen Cards und werden nicht als Lifte/Pisten gelesen.",
+        "operatorUpdatedAt bleibt null, obwohl die Seite „Last updated 13.12.2026. 17:36“ zeigt — die Quelle hat keinen updated-Selektor.",
+        "Plausibilität: 17:36 Ortszeit, Betriebsschluss 16:00 — 0 Lifte offen richtig; die Novak-Đoković-Piste ist die einzige geöffnete."
+      ]
+    },
+    {
+      "id": "bakuriani",
+      "build": "OK bakuriani: 0/12 lifts, 39 pistes",
+      "page": "200, 20 kB (api/operations-inventory, generatedAt 2026-12-13T19:52:57Z); mta.ski/en/today gerendert: „12 Lifts / Open: 0“, „39 Trails / Open: 0“, Operating 10:00–17:00",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen exakt: areas.liftsTotal 12 = 12 Assets type 'lift', trailsTotal 39 = 39 Assets type 'trail', alle effectiveStatus CLOSED; Build 0/12 Lifte, 0/39 Pisten.",
+        "mta.ski/en/today ist ein JS-Shell (curl 317 kB, Text nur „Loading mountain conditions“); Chromium-gerendert zeigt die Bakuriani-Karte „12 Lifts / Open: 0“ und „39 Trails / Open: 0“ — deckungsgleich mit API und Build.",
+        "Neun Pistennamen kommen mehrfach (Kokhta-Plato 3×, Shno/Mitarbi-Kokhta/Toboggan/Panorama 2/Ski Cross/Mitarbi 3/Kokhta-Gora 1/Kokhta-Mitarbi je 2×), aber mit eigenen assetIds und Build-IDs — Betreiber-Duplikate, keine Doppel-Lesung.",
+        "operatorUpdatedAt = generatedAt (Abrufzeit), reason überall PLANNED_OPEN_CLOSE; um 23:52 Ortszeit nach Betriebsschluss 17:00 ist 0 offen plausibel."
+      ]
+    }
+  ]
+}

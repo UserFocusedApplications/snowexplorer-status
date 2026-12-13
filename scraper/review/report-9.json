@@ -1,0 +1,43 @@
+{
+  "group": "9",
+  "checkedAt": "2026-12-13T19:56:49Z",
+  "results": [
+    {
+      "id": "jackson-hole-mountain-resort",
+      "build": "OK jackson-hole-mountain-resort: 10/13 lifts, 155 pistes",
+      "page": "200, 75 kB (JSON-Feed /api/all.json)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen: Betreiber liftStatus 10/13 offen, Build 10/13.",
+        "Pisten: Betreiber trailStatus nennt 62/140 Trails offen, Build gibt 155 Pisten mit 64 offen aus. Die trails-Liste führt 15 Zeilen mehr als der Betreiberzähler, darunter 4 Terrain Parks (totalParks 4/openParks 1)."
+      ]
+    },
+    {
+      "id": "meribel",
+      "build": "OK meribel: 1/41 lifts, 92 pistes",
+      "page": "200, 510 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte offen: Seite nennt Remontées 15/41, Build 1/41. 14 Lifte stehen aktuell auf 'Prévision', das der Build als unknown zählt.",
+        "Pisten offen: Seite nennt Pistes ski alpins 31/92, Build 0/92. 31 Pisten stehen auf 'Prévision'."
+      ]
+    },
+    {
+      "id": "lindvallen",
+      "build": "OK lindvallen: 21/43 lifts, 43 pistes",
+      "page": "200, 151 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte offen: Seite nennt 23 av 43 liftar öppna för säsongen, Build 21/43. Örnen 1 und 2 sind saison-offen, heute aber 'Stängd pga tävling/träning'.",
+        "Pisten: Seite nennt 42 pister, Build 43. Valletorget aus der Gruppe 'Övriga' (Dorfplatz) wird mitgezählt; offen 17 = 17."
+      ]
+    },
+    {
+      "id": "skiliftkarussell-winterberg",
+      "build": "OK skiliftkarussell-winterberg: 21/46 lifts, 66 pistes",
+      "page": "200, 363 kB; Pisten-Feed 200, 105 kB",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

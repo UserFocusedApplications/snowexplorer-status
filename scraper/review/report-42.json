@@ -1,0 +1,50 @@
+{
+  "group": "42",
+  "checkedAt": "2026-12-13T19:59:36Z",
+  "results": [
+    {
+      "id": "big-bear-mountain-resort",
+      "build": "OK big-bear-mountain-resort: 13/28 lifts, 91 pistes",
+      "page": "200, 184 kB — mtnpowder.com/feed/v3.json (Betreiber-Feed; bigbearmountainresort.com/mountain-information, 200/85 kB, ist nur die React-Hülle)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 91, Betreiber TotalTrails 32+31+26 = 89. Die zwei zusätzlichen Zeilen sind Cruiser und Sundown (Snow Summit, StatusEnglish work_in_progress, Build-Status unknown); der Betreiber zählt sie nicht in TotalTrails. Offene Pisten 22 = 22, geschlossene 67 = 67.",
+        "Liftnamen sind über die drei Berge nicht eindeutig: 28 Lifte, nur 15 verschiedene Namen; Chair 3/6/8/9 kommen je drei Mal vor, Chair 1/2/4/5/7 je zwei Mal (Snow Valley, Snow Summit, Bear Mountain). Der Bergname steht nur auf MountainArea-Ebene, der Build kann ihn nicht an den Lift hängen (steht als engine_needs in der Quelle).",
+        "Lifte 13/28 stimmen mit TotalOpenLifts 5+4+4 und TotalLifts 10+11+7; Feed-Zeitstempel 2026-12-13T12:51:38-07:00, 13 offene Lifte um 11:59 Ortszeit plausibel."
+      ]
+    },
+    {
+      "id": "zaarour-club",
+      "build": "OK zaarour-club: 5/6 lifts, 0 pistes",
+      "page": "200, 31 kB — zaarourclub.com/slopes",
+      "verdict": "ok",
+      "issues": [
+        "6 Liftkarten in #lifts .catitem-view, 5 „Open Lift“ / 1 „Closed Lift“ (La Cabane) — 1:1 mit dem Build; die Seite nennt keinen Zähler und keinen Zeitstempel.",
+        "Keine Pistenstatus veröffentlicht (Trail Map nur als Bild), Build 0 Pisten — korrekt.",
+        "Plausibilität: um 21:59 Asia/Beirut stehen 5/6 Liften auf „Open Lift“; ohne Update-Zeitstempel ist das der Tages-/Saisonstatus, nicht Echtzeit. Die Extraktion ist korrekt, die App zeigt nach Betriebsschluss aber offene Lifte."
+      ]
+    },
+    {
+      "id": "orcieres-merlette",
+      "build": "OK orcieres-merlette: 0/26 lifts, 52 pistes",
+      "page": "200, 216 kB — pass.orcieres.com/fr/ouverture",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Build 52, Betreiber-Zähler 0/58 (Summe der sechs ORCIERES-MERLETTE-Blöcke: 2+4+7+12+15+18). Die sechs Snowpark-/Boardercross-Zeilen JARDIN, PIOUPIOU, SNOW PARK XS, ZONE BLEUE S MOYEN, ZONE ROUGE M DIFFICILE und BOARDERCROSS XS werden per skip entfernt; der Betreiber zählt sie als Pisten. Offene Pisten 0 = 0.",
+        "Lifte: Build 26, Betreiber-Zähler 0/26 (3+2+3+3+8+7) — stimmt; alle 26 „closed“, 0 offen um 20:59 Europe/Paris plausibel.",
+        "Der Kontextfilter „ORCIERES MERLETTE“ umfasst auch den LUGE-Block; dessen zwei Zeilen (LUGE BERGERIE, LUGE DRAILLE) werden per skip entfernt. 60 Rohzeilen → 52 Pisten."
+      ]
+    },
+    {
+      "id": "flachau",
+      "build": "OK flachau: 9/15 lifts, 13 pistes",
+      "page": "200, 84 kB Lifte + 83 kB Pisten — skiamade.com/.../flachau/anlagen (AJAX, json_html)",
+      "verdict": "broken",
+      "issues": [
+        "Pistenliste enthält „Alpine Coaster Lucky Flitzer“ — Typ-Icon #rodelbahn, also eine Rodelbahn, keine Piste. Der Selektor liest die gesamte Pistentabelle; 13 Zeilen, davon 12 Pisten. „5a Zeitmessstrecke“ (Typ medium, Nr. 5a) ist eine Zeitmessstrecke auf der Piste, keine eigene Piste.",
+        "Lifte 15 (9 offen / 6 zu) und Pisten 13 (6 offen / 7 zu) stimmen zeilenweise mit der AJAX-Tabelle; die Seite nennt keinen Zähler und keinen Zeitstempel.",
+        "Plausibilität: um 20:59 Europe/Vienna stehen 9/15 Lifte und 6/13 Pisten offen; die Tabelle zeigt den Tagesstatus, nicht Echtzeit."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "group": "31",
+  "checkedAt": "2026-12-13T19:58:00Z",
+  "results": [
+    {
+      "id": "villars-gryon-les-diablerets",
+      "build": "OK villars-gryon-les-diablerets: 17/33 lifts, 50 pistes",
+      "page": "200, 148 kB (Fragment)",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "lech-zuers",
+      "build": "OK lech-zuers: 14/25 lifts, 0 pistes",
+      "page": "200, 720 kB",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "megeve",
+      "build": "OK megeve: 4/31 lifts, 68 pistes",
+      "page": "200, 232 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte offen: Build 4/31, Betreiber-Zähler 0/19 (ROCHEBRUNE) + 0/8 (MONT D'ARBOIS) + 0/4 (PRINCESSE) = 0/31",
+        "Pisten offen: Build 11/68, Betreiber-Zähler 2/49 + 0/21 + 0/13 = 2 offen von 83 gelisteten Zeilen",
+        "Ursache: 'ouverture prévisionnelle' (trail_scheduled) wird als offen gewertet (4 Lifte, 9 Pisten), der Betreiber zählt nur trail_opened; um 20:52 meldet die Seite 0 offene Lifte. Pisten-Nenner 68 statt 83, weil der Selektor auf DOWNHILL_SKIING filtert."
+      ]
+    },
+    {
+      "id": "ski-civetta",
+      "build": "OK ski-civetta: 15/22 lifts, 47 pistes",
+      "page": "200, 75 kB",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Stempel '12 dicembre 2026 alle ore 07:23': Zähler 15/22 und 19/47 stimmen exakt, Datenstand ist aber vom Vortag"
+      ]
+    }
+  ]
+}

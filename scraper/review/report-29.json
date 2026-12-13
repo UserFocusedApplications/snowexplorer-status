@@ -1,0 +1,37 @@
+{
+  "group": "29",
+  "checkedAt": "2026-12-13T19:57:06Z",
+  "results": [
+    {
+      "id": "zinal-grimentz",
+      "build": "OK zinal-grimentz: 9/21 lifts, 47 pistes",
+      "page": "200, 44 kB — Zähler \"Installations (9 sur 21)\" und \"Pistes (10 sur 47)\", Mise à jour 13.12.2026 20:45",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "snowbasin-resort",
+      "build": "OK snowbasin-resort: 10/13 lifts, 122 pistes",
+      "page": "200, 691 kB — Zähler \"10 / 13 Lifts Open\" und \"58 / 115 Trails Open\", Last Updated Dec 13 5:01 AM MT",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Seite nennt 58/115 Trails offen, Build liest 59/122 (Lifte stimmen: 10/13 offen)",
+        "Doppelter Eintrag \"The Wallow\": die Access-Gates-Tabelle führt eine Zeile ohne \"Gate\"-Suffix (\"The Wallow\"), die der Skip-Regex \"Gate$\" nicht fasst und die zusätzlich als Piste gezählt wird"
+      ]
+    },
+    {
+      "id": "kopaonik",
+      "build": "OK kopaonik: 10/24 lifts, 49 pistes",
+      "page": "200, 154 kB — kein eigener Zähler; Tabellenzeilen gezählt: 30 Installations (24 Lifte nach 6 Attraktionen), 10 \"Da\"; 51 Ski-staze-Zeilen, 49 mit Oznaka, 15 \"Da\"",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "seiser-alm-mont-de-seuc-alpe-di-siusi",
+      "build": "OK seiser-alm-mont-de-seuc-alpe-di-siusi: 20/24 lifts, 65 pistes",
+      "page": "200, 284 kB (Lifte) / 401 kB (Pisten) — Zähler \"20 / 24\" Aufstiegsanlagen und \"51 / 65\" Pisten",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

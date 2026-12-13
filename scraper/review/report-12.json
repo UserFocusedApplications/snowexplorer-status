@@ -1,0 +1,53 @@
+{
+  "group": "12",
+  "checkedAt": "2026-12-13T20:02:10Z",
+  "results": [
+    {
+      "id": "montgenevre",
+      "build": "OK montgenevre: 0/22 lifts, 49 pistes",
+      "page": "200, 678 kB — montgenevre.com/hiver/en-direct/infos-neige; MONTGENEVRE-Block 22 Lift-/49 Pistenzeilen, Pisten-Zähler „domaine de Montgenèvre“ 0/9 + 0/14 + 0/17 + 0/9 = 0/49, Betreiberstempel 13/12/26 20h52",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen: 22 Lifte (0 offen / 3 geschlossen / 19 unknown) und 49 Pisten (0 / 11 / 38) exakt wie im MONTGENEVRE-Block; der Pisten-Zähler des Betreibers (0 grün, 0 blau, 0 rot, 0 schwarz = 0/49) deckt sich mit pisteCounts.",
+        "Statusbild identisch: 12× „devrait ouvrir“ + 7× „hors période“ = 19 unknown, 3× „fermé“; um 20:52 ist der Betrieb beendet, „devrait ouvrir“ ist die geplante Öffnung für den Folgetag, nicht offen — 0 offen ist plausibel.",
+        "Kontext-Regel korrekt: CLAVIERE (8/55), SAUZE D'OULX (13/82), SESTRIERE (19/83) und SANSICARIO (7/48) bleiben außen vor; die leeren Blöcke „MONTGENEVRE 1850“ und „ACTIVITÉS MONTGENÈVRE“ liefern keine Zeilen.",
+        "Liftnamen gegengeprüft: TK COL, TSF4 BROUSSET, TC10 CHALVET (hors période) — so auf der Seite."
+      ]
+    },
+    {
+      "id": "crans-montana",
+      "build": "OK crans-montana: 0/24 lifts, 73 pistes",
+      "page": "200, 156 kB — crans-montana.ch/fr/etat_des_pistes_et_installations; Zähler „Remontées mécaniques: 0/24 ouverte(s) et 8 en préparation“; Spotlio-Feed 200, 87 kB — slope total 73, snowreport winter „open_lifts_vs_total 0/24“, „open_slopes_vs_total 0/58“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Zähler 0/24 offen und 8 in Vorbereitung = Build 0/24, 8 unknown; von den 28 .item_cma-Zeilen sind 4 untypisierte Summary-Zeilen (skip-Regex), die 24 echten Lifte stimmen (Namen gegengeprüft: Téléski Verdets, Télésiège Bellalui, Télécabine Montana - Arnouva).",
+        "Pisten: Betreiber-Snowreport nennt 0/58, Build 0/73. Der Feed selbst listet 73 Winter-Slope-Zeilen (56 closed, 17 in-preparation), darunter 7 Freeride-Itinerare, 4 Double-Black-Zeilen und mehrfach geführte Varianten (Chetseron 3×, Mont-Lachaux 3×); der Zähler 58 meint offenbar nur die nummerierten Pisten.",
+        "Auf der HTML-Seite steht kein Pisten-Zähler (nur Lifte 0/24, Ski de fond 0/5, Adrénaline 1/6, Raquettes 4/8); die 58 kommt aus dem snowreport-Block des Betreiber-Feeds (Update 20:45, gleiche Minute wie die Pistenzeilen)."
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "build": "OK piancavallo: 4/12 lifts, 22 pistes",
+      "page": "200, 105 kB (type=4) + 200, 123 kB (type=1) — turismofvg.it/montagna/infoneve?hub=piancavallo; Hub-Zähler „impianti aperti 1/6“, „tappeti aperti 3/6“, „piste aperte 3 %“",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: 12 Zeilen (6 Sessel + 6 Tappeti), 4 offen — 101 Tappeto Daini, 102 Tappeto Genzianella, 108 Seggiovia Tremol 1, 111 Tappeto Busa; der Hub-Zähler 1/6 Impianti + 3/6 Tappeti = 4/12, deckungsgleich.",
+        "Pisten: 22 Zeilen, 3 offen (1 Campo Scuola Daini, 2 Genzianella, a Skiweg Sauc), 19 geschlossen; der Hub nennt nur „piste aperte 3 %“ (Längenanteil, kein Stück-Zähler).",
+        "Keine Fremdzeilen: type=4 und type=1 liefern serverseitig genau die 12 Lift- bzw. 22 Pistenzeilen; Namen gegengeprüft: 103 Seggiovia Casere, 107 Seggiovia Tremol 2, 112 Tappeto Tremol.",
+        "Kein Betreiber-Zeitstempel; 4/12 offen um 20:52 ist der Tagesstand der Seite, kein Selektorfehler."
+      ]
+    },
+    {
+      "id": "monterosa-ski",
+      "build": "OK monterosa-ski: 21/28 lifts, 38 pistes",
+      "page": "200, 78 kB (Champoluc) + 83 kB (Gressoney) + 73 kB (Alagna) + 59 kB (Skirama); Zähler „Impianti aperti 10/10, 8/11, 3/7“ und „Piste aperte 11/19, 8/26, 5/18“, Stempel 13/12/2026 - 17:00",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen: 10/10 + 8/11 + 3/7 = 21/28 = Build 21/28 (6 closed, 1 unknown: „47 - CIMALEGNA-SALATI“ = „Evaluating“).",
+        "Pisten: Betreiber-Zähler 11/19 + 8/26 + 5/18 = 24/63, Build 18/38. Die Skirama-Karte (auch die -inverno-Variante) trägt nur 38 Slope-Icons (18 open, 20 closed) — der Build gibt den Kartenstand wieder, nicht die Betreiber-Zähler.",
+        "Die Lokalberichte widersprechen sich selbst: Champoluc Farbzähler 4/4 + 6/12 + 1/2 = 11/18 gegen Kopfzähler 11/19; Gressoney 2/2 + 4/19 + 1/3 = 7/24 gegen 8/26.",
+        "Liftnamen gegengeprüft: 1 - CHAMPOLUC-CREST, 24 - STAFAL-SANTANNA, 42 - ALAGNA-PIANALUNGA; Betreiberstempel 13/12/2026 - 17:00 in Build und Seite identisch."
+      ]
+    }
+  ]
+}

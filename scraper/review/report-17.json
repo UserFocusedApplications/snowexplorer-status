@@ -1,0 +1,54 @@
+{
+  "group": "17",
+  "checkedAt": "2026-12-13T20:00:00Z",
+  "results": [
+    {
+      "id": "lookout-pass",
+      "build": "OK lookout-pass: 2/5 lifts, 59 pistes",
+      "page": "200, 302 kB — skilookout.com/snow-report/; Header „Sunday – Lift Hours: 9am to 3pm“, Text „chairs 1 & 4 spinning 9am to 3pm, 19 trails“; Plugin-Felder operations_lifts=2, operation_lifts_list=„Chair 1: Peak 1 Quad, Chair 4: Success Triple“, operations_trails=19",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen stimmen: Betreiber nennt 2 offene Lifte (Chairs 1 und 4) und 19 offene Trails; Build 2/5 Lifte offen, 19/59 Pisten offen.",
+        "Kein Gesamt-Zähler auf der Seite: die 59 Pistenzeilen sind die fünf Lift-Tabellen (24+13+5+1+16), alle 59 Namen distinct — keine Doppelzählung, aber die Gesamtsumme 59 ist nur durch Zählen der Zeilen belegt, nicht durch eine Betreiberzahl.",
+        "extract.kind ist bei Liften und Pisten leer; die Pistenzeilen tragen eine Difficulty-Zelle (td.difficulty-cell mit div.difficult*), die nicht gelesen wird — alle kind bleiben null.",
+        "Plausibilität: 11:53 Ortszeit (America/Los_Angeles), Betrieb 9am–3pm, 2 von 5 Liften offen. Namen gegengeprüft: Chair 1: Peak 1 Quad, Chair 4: Success Triple, Black Bear, Thunderbird."
+      ]
+    },
+    {
+      "id": "hochkonig",
+      "build": "OK hochkonig: 26/36 lifts, 53 pistes",
+      "page": "200, 531 kB — hochkoenig.at/de/winter/skigebiet/lift-und-pistenstatus.html; Kacheln „Geöffnete Pisten 36“, „Geöffnete Lifte 26“, Regionen Maria Alm 16/14, Dienten 12/7, Mühlbach 8/5, „Zuletzt aktualisiert am 13.12.2026 20:30:43“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten offen: Betreiber-Kachel „Geöffnete Pisten 36“, Build 35 offen (von 53). Die fehlende Zeile ist die offene Skiroute „Aufstiegsspur Dientner Sattel - Kings Cab“ (typeName Skiroute, state 1): die Regionstile Dienten nennt 12 offen = 11 Pisten + diese Aufstiegsspur, die Quelle lässt die vier Skirouten laut notes bewusst außen vor.",
+        "Pisten gesamt: das Betreiber-JSON enthält 57 Objekte (24 leicht, 23 mittel, 6 schwer, 4 Skirouten) → Build 53 Pisten; der Betreiber nennt keine Gesamtzahl, nur die Kachel 36 offen.",
+        "Die Betreiber-Seite widerspricht sich selbst: Kachel „Aufstiegsspuren 0/4“, obwohl eine der vier Aufstiegsspuren state 1 (offen) trägt.",
+        "Lifte stimmen exakt: 36 Anlagen, 26 offen = Kachel „Geöffnete Lifte 26“ (Regionen 14+0+7+3+2); operatorUpdatedAt 13.12.2026 20:30:43 = „Zuletzt aktualisiert am 13.12.2026 20:30:43“. Namen gegengeprüft: Natrunbahn, Sonnbergbahn, Abergbahn, Gabühelbahn; Pisten z. B. „10 Familienabfahrt Aberg“, „31 Hochmaisabfahrt“."
+      ]
+    },
+    {
+      "id": "rukatunturi",
+      "build": "OK rukatunturi: 14/23 lifts, 41 pistes",
+      "page": "200, 28 kB — ruka.fi/fi/api/slopes_and_lifts?routes=…&lifts=…&season=winter; Betreiber-Zähler /fi/tanaan „Open lifts: 14/23“ (Liste enthält Village-2-Valley B), Seitenkopf /en/skiresort/slopes „41 slopes, 22 lifts“",
+      "verdict": "ok",
+      "issues": [
+        "Lifte stimmen exakt: /fi/tanaan „Open lifts: 14/23“ = Build 14/23; die 23 Zeilen sind 22 Lifte + Ruka Coaster, den der Betreiber in derselben Zählung führt.",
+        "Pisten: 41 Zeilen = Betreiber-Text „41 slopes“; einen Pisten-Zähler gibt es nicht (/fi/tanaan listet nur Lifte, das Rinnen-Widget ist JS) — die 16 offenen Pisten sind aus dem Betreiber-Feed selbst gezählt (25 × „Suljettu“).",
+        "Village-2-Valley Maisemagondoli (B): Feed führt info und exceptions „suljettu teknisen vian vuoksi“, opening_hours.0.opens ist aber „9:30-23:00“ → Build meldet offen; der Betreiber-Zähler 14/23 zählt sie ebenfalls offen, sein Widget zeigt sie dagegen als gestört. Widerspruch im Betreiber-Datensatz, kein Zählfehler der Quelle.",
+        "Statik vs. live: „22 lifts“ im Seitenkopf gegen 23 Zeilen im Live-Feed (Ruka Coaster ohne Lifttyp); kein Betreiber-Zeitstempel, operatorUpdatedAt bleibt null."
+      ]
+    },
+    {
+      "id": "paganella",
+      "build": "OK paganella: 19/23 lifts, 33 pistes",
+      "page": "200, 180 kB (impianti-orari) / 173 kB (piste-da-sci) — paganella.net; Tabellen „Impianti Andalo / Fai“ 20, „Impianti Molveno“ 3, „Piste Andalo / Fai“ 31, „Piste Molveno“ 2; kein Betreiber-Zähler",
+      "verdict": "ok",
+      "issues": [
+        "Kein Betreiber-Zähler: „Impianti aperti“ auf /it/live/info-live ist reines JavaScript. Zeilen selbst gezählt: 20 + 3 Lifte, davon 19 offen (geschlossen nur Tapis R. Primi Passi Snow Kids und alle drei Molveno-Anlagen); 31 + 2 Pisten, davon 28 offen (La Rocca, Skiweg La Rocca, Olimpionica 2, Pista Cerbiatto, Pista Pradel).",
+        "Build deckungsgleich mit den Tabellen: dieselben 23 Lift- und 33 Pistennamen und dieselben icon-open/icon-closed-Bilder; die verschachtelten „Accede alle piste“-Dropdowns (46 Zeilen in der Andalo/Fai-Tabelle) und die Snowpark-/Campi-scuola-Tabellen bleiben korrekt außen vor.",
+        "Der Seitenkopf nennt „50km di piste“ (Kilometer, keine Zeilenzahl) — für die 33 Pistenzeilen gibt es keine Betreiberzahl, die Zeilen sind aber eindeutig zählbar.",
+        "Plausibilität: 20:53 Europe/Rome, alle Andalo/Fai-Anlagen außer einem Förderband „Aperto“ — die Seite ist ein Tagesstatus, kein Echtzeitstand. Namen gegengeprüft: Andalo - Doss Pelà, Dosson - Selletta, Meriz - La Selletta, Olimpionica 1."
+      ]
+    }
+  ]
+}

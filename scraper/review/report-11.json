@@ -1,0 +1,51 @@
+{
+  "group": "11",
+  "checkedAt": "2026-12-13T19:56:20Z",
+  "results": [
+    {
+      "id": "courchevel",
+      "build": "OK courchevel: 2/57 lifts, 115 pistes",
+      "page": "200, 567 kB — les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/courchevel; Zähler „Remontées 41/57“, „Pistes ski alpins 72/115“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 41/57, Build 2/57 offen. Die Differenz sind exakt die 39 Zeilen mit Status „Prévision“ (41 = 2 Ouvert + 39 Prévision); die Quelle führt Prévision als unknown, der Betreiber zählt sie in den Zähler.",
+        "Pisten: Betreiber 72/115, Build 0/115 offen. Alle 72 offenen Zeilen der Seite stehen auf „Prévision“ (72 = 0 Ouvert + 72 Prévision); dazu 41 „Fermé“ und 2 „Fermé (hors saison)“.",
+        "Gesamtzahlen stimmen (57 Lifte, 115 Pisten): der Selektor trifft genau Block 1 (Remontées) und Block 2 (Pistes ski alpins), keine Menü- oder Überschriftenzeilen. Liftnamen gegengeprüft: Aiguille du Fruit, Altiport., Vizelle."
+      ]
+    },
+    {
+      "id": "ski-arlberg-2",
+      "build": "OK ski-arlberg-2: 59/85 lifts, 199 pistes",
+      "page": "200, 334 kB — skiarlberg.intermaps.com/skiarlberg/data?lang=de; skiarlberg.at/de/live-infos/anlagen 200 (266 kB) mit Kopfzeile „Anlagen 59/85 geöffnet“, „Skiabfahrten 126 km geöffnet“",
+      "verdict": "ok",
+      "issues": [
+        "Pisten: Der Betreiber nennt nur „126 km geöffnet“, keinen Pisten-Zähler; die 199 Feed-Zeilen (76 offen) sind gegen keine Betreiberzahl prüfbar.",
+        "Zwei Pisten-Doppelnamen im Feed („103 Mittelstation–Rauz-Stuben“ 2×, „226 Geißrück“ 2×) sind Betreiber-Varianten mit eigenen IDs (leicht/mittel bzw. Piste/Skiroute), keine Doppel-Lesung des Selektors.",
+        "Feed-lastUpdate lautet „Skigebiet derzeit geschlossen … nächstes Update 14.12.2026, 08:00“, während Einzelstatus und Betreiber-Kopfzeile 59/85 offen melden — End-of-Day-Stand um 20:53, wie in den Quell-Notes vorgesehen.",
+        "Liftnamen gegengeprüft: Galzigbahn offen, Vallugabahn I geschlossen, Albonabahn I offen, Dorfbahn Warth offen — deckungsgleich mit dem Feed und der Betreiber-Tabelle."
+      ]
+    },
+    {
+      "id": "val-thorens",
+      "build": "OK val-thorens: 0/29 lifts, 87 pistes",
+      "page": "200, 500 kB — les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens; Zähler „Remontées 29/29“, „Pistes ski alpins 73/87“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 29/29, Build 0/29 offen. Alle 29 Zeilen stehen auf „Prévision“ (kein „Ouvert“ um 20:52); die Quelle wertet Prévision als unknown.",
+        "Pisten: Betreiber 73/87, Build 0/87 offen. 73 × „Prévision“, 14 × „Fermé (hors saison)“.",
+        "Gesamtzahlen stimmen (29 Lifte inkl. Orelle-Sektor, 87 Pisten); der Selektor trifft Block 1/2, keine Menüzeilen. Mehrere Namen tragen im Betreiber-Markup einen Punkt als Suffix („3 Vallées.“, „Boismint.“) — kein Selektorfehler, aber so im Build.",
+        "Plausibilität: Um 20:52 zeigt die Betreiber-Seite selbst nur Prévision, also den Prognosestand für den Folgetag; der Build gibt das korrekt als 0 offen / 29 unknown wieder."
+      ]
+    },
+    {
+      "id": "egitim-pisti",
+      "build": "OK egitim-pisti: 3/24 lifts, 43 pistes",
+      "page": "200, 11 kB /api/content/lifts + 17 kB /api/content/pistes; gouludag.com/tr 200 (85 kB) mit Widget „Açık teleferik: 3“, „Açık pist: Yok“",
+      "verdict": "ok",
+      "issues": [
+        "Das Betreiber-Widget nennt nur offene Zahlen (3 Lifte, 0 Pisten), keine Gesamtzahlen; die 24 Lifte / 43 Pisten sind die Zeilenzahl der beiden API-Endpunkte, die dasselbe Widget speisen.",
+        "Offene Lifte deckungsgleich mit der Seite: Karkay Telesiyej, Teleferik Bursa -> Sarıalan, Teleferik Sarıalan -> Uludağ; Pisten 43/43 geschlossen — plausibel vor Saisonstart am 18.12.2026."
+      ]
+    }
+  ]
+}

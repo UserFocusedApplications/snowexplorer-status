@@ -1,0 +1,42 @@
+{
+  "group": "1",
+  "checkedAt": "2026-12-13T20:02:01Z",
+  "results": [
+    {
+      "id": "dolomiti-superski",
+      "build": "OK dolomiti-superski: 351/439 lifts, 958 pistes",
+      "page": "403 Cloudflare direkt; via Reader-Proxy 200, 37 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Offene Lifte: Build 351/439, Betreiber-Seite summiert 362/441 über die zwölf Wintergebiete (Abruf 21:01; Kopfzeile der Seite nennt 450 Lifte / 77 %).",
+        "Der Open-Data-Feed wurde zuletzt am 13.12. um 09:00 Ortszeit aktualisiert (_Meta.LastUpdate 08:00Z) und hinkt der Betreiber-Seite um 11 offene Lifte hinterher; die Gebietszuordnung weicht ab (z. B. Val di Fiemme/Obereggen 32/35 im Feed vs. 39/46 auf der Seite).",
+        "Pisten: Die Betreiber-Seite veröffentlicht nur Kilometer (784/1337 km offen), keine Pistenanzahl; die 958 Pisten-Elemente des Feeds sind damit nicht direkt vergleichbar."
+      ]
+    },
+    {
+      "id": "les-contamines",
+      "build": "OK les-contamines: 0/25 lifts, 49 pistes",
+      "page": "200, 100 kB",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: 49 im Build vs. 50 Pistenzeilen in der Betreiberliste — 'Verte LES FOYERES' (geschlossen) steht nur in der Liste, nicht auf dem Pistenplan; die statische Meta-Beschreibung nennt 48 Pistes. Lifte 25/25 und alle Status stimmen (0 offen, 13 geschlossen, 12 Prévision; 26 offene Pisten)."
+      ]
+    },
+    {
+      "id": "val-cenis",
+      "build": "OK val-cenis: 9/28 lifts, 65 pistes",
+      "page": "200, SkiOnLive-Feed 9 kB/19 kB; displayPage 200, 1,3 kB (JS-Hülle ohne Zähler)",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "campiglio-dolomiti-di-brenta",
+      "build": "OK campiglio-dolomiti-di-brenta: 20/21 lifts, 44 pistes",
+      "page": "200, 353 kB/393 kB",
+      "verdict": "ok",
+      "issues": [
+        "Tabelle führt um 21:00 noch 20/21 Lifte als 'Aperto' und 34/44 Pisten als offen (Öffnungszeiten 08:30–16:45, letzte Rückfahrten 15:45/16:15); kein Betreiber-Zeitstempel — der Status ist tagesbezogen, nicht uhrzeitgenau."
+      ]
+    }
+  ]
+}

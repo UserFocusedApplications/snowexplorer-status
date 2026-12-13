@@ -1,0 +1,37 @@
+{
+  "group": "16",
+  "checkedAt": "2026-12-13T19:59:58Z",
+  "results": [
+    {
+      "id": "skiregion-dachstein-west",
+      "build": "OK skiregion-dachstein-west: 17/21 lifts, 54 pistes",
+      "page": "200, 418 kB (dachstein.at) / 78 kB (intermaps-Feed) — Betreiber-Übersicht: 22 Lifte gesamt, 17 offen; 57 Pisten gesamt, 25 offen (Stand 13.12.2026 20:51)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Seite nennt 22 Anlagen (17 offen, 5 geschlossen), Build liest 21 (17 offen, 4 geschlossen); es fehlt Z5 Gosaukammbahn (im Betreiber-Datensatz geschlossen, nicht in der sichtbaren Anlagentabelle).",
+        "Pisten: Seite nennt 57 (25 offen, 32 geschlossen), Build liest 54 (25 offen, 27 geschlossen, 2 unknown); die offene Zahl stimmt, die Gesamtzahl nicht (u. a. führt die Seite 7 Gletscherblickabfahrt und Skiweg 17/18, der Feed 15/15a Riedlgratabfahrt als unknown)."
+      ]
+    },
+    {
+      "id": "grandvalira",
+      "build": "OK grandvalira: 25/73 lifts, 140 pistes",
+      "page": "200, 831 kB — Sektorzähler summieren 25/73 Installations und 22/140 Pistes; Darrera actualització 13/12/2026 11:09",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "shiga-kogen",
+      "build": "OK shiga-kogen: 1/48 lifts, 0 pistes",
+      "page": "200, 119 kB — 48 .live-list-Zeilen: 1 運行中, 45 運休中, 2 準備中; 更新 2026/12/14",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "alpe-dhuez",
+      "build": "OK alpe-dhuez: 0/53 lifts, 122 pistes",
+      "page": "200, 521 kB — Zähler \"Remontées mécaniques 0 / 53\", \"Pistes 0 / 122\"; Mise à jour 13/12/2026 20:49",
+      "verdict": "ok",
+      "issues": []
+    }
+  ]
+}

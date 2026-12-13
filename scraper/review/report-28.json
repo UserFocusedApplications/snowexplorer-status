@@ -1,0 +1,49 @@
+{
+  "group": "28",
+  "checkedAt": "2026-12-13T19:59:41Z",
+  "results": [
+    {
+      "id": "mont-tremblant-resort",
+      "build": "OK mont-tremblant-resort: 6/15 lifts, 130 pistes",
+      "page": "200, 81 kB — mtnpowder.com/feed?resortId=4 (JSON, 6 MountainAreas); Betreiber-Zähler im SnowReport: TotalOpenLifts 7 / TotalLifts 15, TotalOpenTrails 5 / TotalTrails 103; LastUpdate 2026-12-13T06:25:57-0500",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Offene Lifte: Betreiber 7/15, Build 6/15. Die Differenz ist Télécabine Express (StatusEnglish 'scheduled' → unknown im Build); der Betreiber-Zähler rechnet sie als offen mit.",
+        "Pisten: Betreiber 5/103, Build 4/130. Offen: North Side zählt Beauchemin Haut ('hold') mit (Areal-Zähler 3 offen bei 2 offenen Zeilen). Gesamt: die 130 Feed-Zeilen enthalten die 15 Zeilen aus 'Alpine Touring & Snowshoeing' und die Terrain Parks, die der Betreiber nicht zu seinen 103 Pisten zählt (Areal-Zähler South Side 2/41 bei 47 Zeilen, North Side 3/40 bei 45, The Edge 0/7 bei 8, Versant Soleil 0/15 bei 15).",
+        "Selektor sauber: alle 15 Lift- und 130 Pistenzeilen tragen die Namen des Feeds, Status 1:1 ohne Abweichung ('closed_race_in_progress' 2× und 'hold' 1× als geschlossen, 'scheduled' 1× als unknown); liftType (Gondola, High-Speed Quad, Magic Carpet …) und Difficulty werden gelesen.",
+        "Liftnamen gegengeprüft: Télécabine Express (scheduled), TGV (open), Duncan Express (open), Flying Mile (closed)."
+      ]
+    },
+    {
+      "id": "vail",
+      "build": "OK vail: 12/34 lifts, 277 pistes",
+      "page": "200, 719 kB DOM — vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx; Zähler '12 / 34 LIFTS OPEN' und im Trails-Tab '76 / 277 TRAILS OPEN'",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "stubaier-gletscher",
+      "build": "OK stubaier-gletscher: 17/25 lifts, 29 pistes",
+      "page": "200, 222 kB — stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/; Kacheln 'Geöffnete Anlagen 17 / 25' und 'Geöffnete Abfahrten 20 / 40'",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten gesamt: Betreiber-Kachel nennt 40 Abfahrten, der Build 29. Die Pisten-Tabelle der Seite selbst führt nur 29 Zeilen (1 Seeblick bis 29 Rotadl); die 40 ist die Summe inkl. Varianten, für die es keine eigenen Zeilen gibt.",
+        "Offene Werte stimmen: 17/25 Anlagen und 20 offene Abfahrten = Build (17 offene Lifte, 20 offene Pisten).",
+        "Selektor sauber: 25 Lift- und 29 Pistenzeilen exakt wie die Tabellen, Status aus fa-check/fa-xmark; die Pisten-Tabelle steht im mit 'hide' versteckten Tab und wird korrekt gelesen, Skirouten (7) und Snowpark bleiben außen vor.",
+        "Kein Betreiber-Zeitstempel. Um 20:52 Ortszeit stehen noch 17 Lifte offen — Tagesstatus der feratel-Seite, kein Echtzeitstand."
+      ]
+    },
+    {
+      "id": "tandadalen",
+      "build": "OK tandadalen: 12/26 lifts, 31 pistes",
+      "page": "200, 109 kB — skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/tandadalen/SimpleView/; Kopfzeilen '12 av 26 liftar öppna för säsongen' und '4 av 27 pister öppna för säsongen'; Gruppenzähler Stolliftar 1/2, Bygelliftar 2/8, Knappliftar 6/12, Rullband 3/4, Mycket lätt 2/5, Lätt 0/8, Medelsvår 0/5, Svår 2/7, Övriga ohne Zähler",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten gesamt: Betreiber 27, Build 31. Die 27 sind alle Zeilen der vier Schwierigkeitsgruppen (7+8+5+7); die 4 Zeilen der Gruppe 'Övriga' (Valleslingan, Tandådalen Big Air Arena, SkiStar Snow Park Red/Blue) stehen in der Pistentabelle, zählt der Betreiber nicht als Pisten.",
+        "Offene Werte stimmen: 12/26 Liftar und 4 offene Pisten = Build (12 offene Lifte; offen sind Familjebacken, Barnens Fjäll, Specialen, Stora Backen).",
+        "Selektor sauber: 26 Lift- und 31 Pistenzeilen, Namen und is-open/is-closed-Klassen 1:1 wie im Fragment; kein 'Avvikelser'-Block vorhanden, der deviation-Guard greift also nicht ein.",
+        "Die Kopfzeile sagt 'öppna för säsongen' — Saisonstatus, kein Live-Status um 20:52."
+      ]
+    }
+  ]
+}

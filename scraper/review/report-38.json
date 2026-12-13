@@ -1,0 +1,55 @@
+{
+  "group": "38",
+  "checkedAt": "2026-12-13T20:00:07Z",
+  "results": [
+    {
+      "id": "station-de-ski-de-super-besse",
+      "build": "OK station-de-ski-de-super-besse: 0/21 lifts, 34 pistes",
+      "page": "200, 17 kB staticPoiData + 9 kB dynamicPoiData — public.lumiplay.link/interactive-map/v1/map/917ab92c-…; Karte lumiplay.link/interactive-map/Super-Besse/fr 200 (73 kB, Angular-Shell); 94 POIs (21 LIFT, 53 TRAIL, 11 ACTIVITY, 9 OTHER), davon 34 TRAIL/DOWNHILL_SKIING; kein eigener Zähler (totals 0/0); superbesse.com/domaine-skiable 200 (1,8 MB) mit „19 remontées mécaniques“ / „32 pistes“",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Website nennt 19 remontées mécaniques (1 téléphérique, 4 télésièges, 12 téléskis, 2 tapis couverts), der Build zählt 21.",
+        "Pisten: Betreiber nennt 32 pistes (6 grün / 12 blau / 9 rot / 5 schwarz), der Build zählt 34.",
+        "Die gelesene lumiplay-Karte selbst führt genau die Build-Zahlen (21 LIFT-, 34 DOWNHILL_SKIING-Zeilen, 7/12/9/6 nach trailLevel) — die Differenz entsteht durch vier statt zwei Tapis-/Kinderzeilen (TAPIS LOU MADELIOT, TAPIS LOU PETIOT, TAPIS PATINOIRE, ESPACE PIOUPIOU) sowie je eine zusätzliche grüne (zwei Bois-Joli-Abschnitte statt einer) und schwarze Zeile (Stade des Dames); die Quelle übernimmt die Karte verbatim.",
+        "Status: 19 Lifte / 33 Pisten FORECAST, 2 Lifte / 1 Piste OUT_OF_PERIOD, also 0 offen / 21 unknown — Saisonstart 19.12.2026, der Vor-Saison-Stand ist plausibel.",
+        "Selektor sauber: die übrigen 39 POIs (12 DOWNHILL_MOUNTAIN_BIKING, 2 SLEDDING_HILL, 3 FUN_ZONE, 1 BOARDERCROSS, 1 FREERIDE_AREA_OFF_PIST, 11 ACTIVITY, 9 OTHER) bleiben draußen; Liftnamen gegengeprüft: TPH PERDRIX, TSD FALAISE, TK BERGERIE."
+      ]
+    },
+    {
+      "id": "cerro-catedral",
+      "build": "OK cerro-catedral: 0/25 lifts, 60 pistes",
+      "page": "200, 10 kB — ws.busplus.com.ar/centrosesqui/partediario/estados?Centro=CA (mit PUBLIC-KEY); 4 Sektoren (Base/Centro-Nubes/Norte-Séxtuple/Sur-Amancay), 25 Medios, 60 Pistas; catedralaltapatagonia.com/parte-de-nieve/ 200 (308 kB, React-Shell ohne Liftnamen); Stempel …/partediario/versiones/estado = 2026-11-13 17:25:39",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Stempel steht in einem separaten 65-Byte-Endpunkt (…/partediario/versiones/estado?Centro=CA → „2026-11-13 17:25:39“); der Build setzt operatorUpdatedAt null, weil die Quelle diesen Endpunkt nicht liest. Off-Season in Patagonien, seit Saisonende unverändert.",
+        "Status deckungsgleich: 24 Medios „Cerrado“, Cable Carril ohne EstadoEsquiadores (Nur-Passagier-Gondel) → unknown, alle 60 Pistas „Cerrada“; 0 offen ist der echte Sommer-Stand, kein Extraktionsfehler.",
+        "Die öffentliche Seite ist eine Vite/React-Shell ohne statische Liftnamen und ohne eigenen Zähler; die Tabelle kommt ausschließlich aus diesem Feed.",
+        "Pistenliste enthält Betreiber-eigene Sonderzeilen (Área Play Park, Pista Patrulla, 22 „Camino …“-Verbindungen) — so im Feed, nicht vom Selektor erzeugt. Liftnamen gegengeprüft: Magic I, TS Séxtuple Express, TC Amancay."
+      ]
+    },
+    {
+      "id": "la-norma",
+      "build": "OK la-norma: 0/13 lifts, 30 pistes",
+      "page": "200, 49 kB — bulletinv3.lumiplan.pro/bulletin.php?station=la-norma&lang=fr&isSoir=false; Zähler „État du domaine“: 0/13 Lifte, 0/30 Pisten (0/7 grün, 0/8 blau, 0/13 rot, 0/2 schwarz); „Mis à jour le 13/12/2026 à 20:53“",
+      "verdict": "ok",
+      "issues": [
+        "Betreiber-Zähler und Build deckungsgleich: 0/13 Lifte, 0/30 Pisten, Farben 0/7-0/8-0/13-0/2; Build 0 offen, 13 Lifte und 30 Pisten — alle auf closed.",
+        "13 Lifte = 1 GONDOLA (TC Le Mélezet), 4 CHAIRLIFT, 1 DETACHABLE_CHAIRLIFT (TSD La Repose), 6 SURFACE_LIFT, 1 MAGIC_CARPET (TLC Pré Pinet); 30 Pisten = 7 grün / 8 blau / 13 rot / 2 schwarz.",
+        "Nicht als Pisten gelesen: 6 PEDESTRIAN/SNOWSHOE-Zeilen der Karte „Pietons - Raquettes“, Espace Luge (SLEDDING_HILL_GREEN), Snowpark und Fun Zone „Les Amis de Timo“ — der DOWNHILL_SKIING-Filter greift, keine Menü- oder Überschriftenzeilen.",
+        "Alle Zeilen lp_runway_trail_closed um 20:53, Saisonstart 19.12.2026 → plausibel. Liftnamen gegengeprüft: TC Le Mélezet, TS Le Carrelet, TLC Pré Pinet."
+      ]
+    },
+    {
+      "id": "branas",
+      "build": "OK branas: 20/33 lifts, 53 pistes",
+      "page": "200, 156 kB — branas.se/skidakning-i-branas/backar-och-vader/; Tabellen slopes-table--lifts (33 Zeilen), --slopes (53), --trails (6); Hinweis „Idag stänger alla liftar och backar 15.00.“; kein Update-Stempel",
+      "verdict": "ok",
+      "issues": [
+        "Zeilen und Status deckungsgleich: Lifte 20 Öppen / 7 Stängd oder Tekniskt fel / 6 Prognos; Pisten 28 Öppen / 19 Stängd / 6 Prognos oder Öppnar — Build 20/33 und 28/53.",
+        "Betreiber-Tabelle um 20:52 noch mit Tagesstatus: die 20 offenen Lifte stehen auf „Öppen“ mit Betriebszeiten 09:00–15:00 (einer 10:00–15:00), obwohl die Seite selbst „Idag stänger alla liftar och backar 15.00.“ meldet; der Status wird abends nicht auf „Stängd“ zurückgesetzt. Die Quelle gibt die Seite korrekt wieder, der Stand ist aber nicht tageszeitabhängig.",
+        "X3. Solbandet „Tekniskt fel“ → closed; A. Parkliften „Prognos 23 dec“, fünf Lifte „Prognos 18 dec“, eine Piste „Öppnar 18 dec“ → unknown.",
+        "Nicht gelesen: die 6 Zeilen der Langlaufloipen (slopes-table--trails) und die leeren slopes-table--slopes2/--slopes3; der Liftselektor trifft nur table.slopes-table--lifts. Liftnamen gegengeprüft: P. Gondolen offen, U. Strömmen geschlossen, Piste Storbacken offen."
+      ]
+    }
+  ]
+}

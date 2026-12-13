@@ -1,0 +1,38 @@
+{
+  "group": "14",
+  "checkedAt": "2026-12-13T19:58:42Z",
+  "results": [
+    {
+      "id": "heavenly-mountain-resort",
+      "build": "OK heavenly-mountain-resort: 15/27 lifts, 113 pistes",
+      "page": "200, 61 kB (Chromium-gerendert, 27 Lift- und 113 Pistenzeilen im DOM)",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "levin-hiihtokeskus",
+      "build": "OK levin-hiihtokeskus: 12/28 lifts, 44 pistes",
+      "page": "200, 31 kB (lifts) + 48 kB (slopes) JSON; levi.fi zeigt HISSIT 12/28, RINTEET 9/44",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "zao-onsen",
+      "build": "OK zao-onsen: 0/26 lifts, 24 pistes",
+      "page": "200, 26 kB",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "les-7-laux",
+      "build": "OK les-7-laux: 0/22 lifts, 53 pistes",
+      "page": "200, 118 kB; Zähler 'Remontées mécaniques' 0/22, 'Pistes et itinéraires' 0/73",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Betreiber-Zähler 'Pistes et itinéraires' 0/73, Build 0/53",
+        "Die Seite zählt alle 73 Zeilen des trails-Blocks (Sektoren 202 Activités Outdoor, 203 Beldina, 204 Freeski, 206 Ludique, 207 Nordique Pleynet, 205/208/209/210) und weist im Hinweis ausdrücklich 'y compris ceux hors période' aus; die Quelle begrenzt sich auf die vier alpinen Sektoren 205/208/209/210 (53 Zeilen).",
+        "Die Notes der Quelldatei berufen sich auf einen Betreiber-Zähler 'Pistes 0/53' — diese Zahl steht nicht mehr auf der Seite (kein '53' im HTML); Lifte 0/22 stimmen weiterhin."
+      ]
+    }
+  ]
+}

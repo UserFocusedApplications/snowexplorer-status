@@ -707,6 +707,29 @@ def main() -> int:
             encoding="utf-8",
         )
 
+    if not args.check and not args.only:
+        # One document with every report, so the app refreshes with a single request. Fetching
+        # 172 files in a burst hits GitHub's throttle; a third of the resorts stayed on their
+        # previous copy because their download never got through.
+        reports = []
+        for entry in index_entries:
+            path = out_dir / entry["file"]
+            if path.exists():
+                reports.append(json.loads(path.read_text(encoding="utf-8")))
+        (out_dir / "bundle.json").write_text(
+            json.dumps(
+                {
+                    "schemaVersion": 1,
+                    "generatedAt": now.replace(microsecond=0).isoformat(),
+                    "reports": sorted(reports, key=lambda report: report["resort"]["id"]),
+                },
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+
     print(f"{written} written, {failed} failed", file=sys.stderr)
     return 0 if written else 1
 

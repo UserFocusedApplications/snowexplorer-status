@@ -1,0 +1,40 @@
+{
+  "group": "35",
+  "results": [
+    {
+      "id": "les-gets-morzine",
+      "build": "OK les-gets-morzine: 0/24 lifts, 37 pistes",
+      "verdict": "broken",
+      "issues": [
+        "Build läuft, aber die Lifte-Regel führt 'status open' in der unknown-Liste. Die Engine prüft unknown zuerst (build.interpret('status open') ergibt unknown), und die Seite markiert offene Anlagen mit .status.open – jede offene Anlage würde als unknown erscheinen, die Quelle kann nie einen offenen Lift melden. Bei 0/24 offen um 20:55 bleibt der Fehler im Build unsichtbar.",
+        "Die Seite widerspricht sich: Sektor Chavannes zeigt '3/14 Remontées mécaniques' und nennt Télécabine des Chavannes, Télésiège de la Croix und Tapis des Chavannes unter 'Remontées ouvertes'; die Zeilen selbst stehen auf 'En préparation', der globale Zähler sagt 0/24. Der Build folgt den Zeilen (3 unknown, 0 offen).",
+        "Liftnamen kommen kleingeschrieben aus dem DOM ('Tc chavannes'), die Seite zeigt sie per CSS kapitalisiert."
+      ]
+    },
+    {
+      "id": "drei-zinnen-tre-cime",
+      "build": "OK drei-zinnen-tre-cime: 26/30 lifts, 86 pistes",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte stimmen: 26/30 offen, alle 30 Namen und Status identisch mit der Betreibertabelle. Pisten weichen ab: Betreiber-Pistentabelle 81 Zeilen / 57 offen, Build 86 / 61.",
+        "Die 86 Pistenzeilen enthalten die DSS-Rodelbahnen Haunold und Rotwand sowie Splits, die die Betreibertabelle nicht als Pisten führt; der von der Seite genannte Wert 71% stimmt (61/86 = 70,9%).",
+        "'Waldheim I/BIS' ist auf der Betreiber-Pistentabelle offen (Zeile 9 L), im Build closed.",
+        "Pistennamen in DSS-ASCII (Hasenkoepfl, Laerchen, Rienza, Uebungslift) statt Betreiberschreibweise (Hasenköpfl, Lärchen, Rienz, Übungslift)."
+      ]
+    },
+    {
+      "id": "beaver-creek-resort",
+      "build": "OK beaver-creek-resort: 9/25 lifts, 182 pistes",
+      "verdict": "ok",
+      "issues": []
+    },
+    {
+      "id": "kitzski",
+      "build": "OK kitzski: 44/59 lifts, 105 pistes",
+      "verdict": "ok",
+      "issues": [
+        "Hinweis: Die Seite nennt 58 Liftanlagen; Lifttabelle und Build führen 59 Zeilen (44 offen). Die 59. Zeile ist 'Schneekatze' (Förderband/Shuttle, showInReport=false), der API-Zähler count.total ist 58. Pisten 51/105 stimmen mit der Pistenseite (51 offen, 54 geschlossen) und dem Badge 51."
+      ]
+    }
+  ]
+}

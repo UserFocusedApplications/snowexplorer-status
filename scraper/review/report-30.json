@@ -1,0 +1,51 @@
+{
+  "group": "30",
+  "checkedAt": "2026-12-13T20:02:38Z",
+  "results": [
+    {
+      "id": "st-anton-st-christoph-stuben",
+      "build": "OK st-anton-st-christoph-stuben: 23/40 lifts, 81 pistes",
+      "page": "200 — skiarlberg.at/de/st-anton/live-infos/anlagen 281 kB; POST /de/live-info/table/lifts?regionId=164 151 kB (38 Zeilen), slopes?regionId=164 325 kB (81 Zeilen), lifts?regionId=4 128 kB (Flexenbahn offen, Zugerbergbahn geschlossen); Kopfzähler „Anlagen 59/85 geöffnet“ = ganzes Ski Arlberg",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: Regionstabelle regionId=164 („St. Anton – St. Christoph – Stuben“) hat 38 Zeilen, 22 offen; dazu die zwei Stuben-Lifte aus regionId=4 (Flexenbahn offen, Zugerbergbahn geschlossen) = 40 Lifte, 23 offen — exakt Build 23/40. Der Kopfzähler „59/85 geöffnet“ umfasst das ganze Ski Arlberg (St. Anton + Lech/Zürs + Warth), nicht diese Region, und ist daher nicht vergleichbar.",
+        "Pisten: 81 Zeilen, 29 offen / 52 geschlossen = Build 81/29; Liftnamen deckungsgleich (Albonabahn II zu, Vallugabahn I zu, Flexenbahn offen), keine Menü-, Überschrifts- oder Datumszeilen.",
+        "Plausibilität: 20:52 Europe/Vienna, 23/40 Lifte offen, u. a. Rendlbahn, Vallugabahn I/II und Riffelbahn I/II geschlossen — Tagesstatus, plausibel."
+      ]
+    },
+    {
+      "id": "kronplatz-plan-de-corones",
+      "build": "OK kronplatz-plan-de-corones: 29/32 lifts, 50 pistes",
+      "page": "200 — kronplatz.com/.../ski-lifts-winter 224 kB, .../ski-slopes 243 kB; Statusleiste „29/29 lifts open“ (100 %) und „47/50 pists open“ (94 %); Tabellen 35 Liftzeilen / 50 Pistenzeilen",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Statusleiste 29/29, Build 29/32. Die Tabelle selbst führt 35 Zeilen = 32 Lifte (29 offen / 3 geschlossen: Berglift, Antermoia, Riepenlift) plus 3 per skip entfernte Nicht-Lift-Zeilen (2× Skibus Piculin–Sponata/Sompunt, 1× Zug Vierschach–Percha, alle offen). Die Statusleiste zählt nur die 29 in Betrieb befindlichen Lifte; Berglift und Antermoia haben geplanten Saisonstart 18./19.12., Riepenlift „Opening hours on request“.",
+        "Pisten: Betreiber-Zähler 47/50 = Build 47/50 (50 Zeilen, 3 geschlossen: 55 Berglift, 51 Riepen, 59 Antermoia).",
+        "Selektor sauber: Namen deckungsgleich (Sonne, Plateau, Alpen connecting, Guggenberg; geschlossen Berglift), keine Menü- oder Überschriftszeilen.",
+        "Plausibilität: 20:52 Europe/Rome zeigt die Tabelle noch 29 Lifte offen (Betriebszeiten 08:40–16:30) — Tagesstatus, kein Echtzeitstand."
+      ]
+    },
+    {
+      "id": "folgarida-marilleva",
+      "build": "OK folgarida-marilleva: 20/23 lifts, 42 pistes",
+      "page": "200 — ski.it/it/live/impianti-aperti 361 kB, /it/live/piste 402 kB; Tabellen R_MC 21, R_PI 15, R_FM 23 Lifte bzw. 44/24/42 Pistenzeilen; kein Betreiber-Zähler, kein Zeitstempel",
+      "verdict": "ok",
+      "issues": [
+        "Zahlen exakt: Tabelle R_FM 23 Liftzeilen (20 Aperto / 3 Chiuso: Doss della Pesa als Seggiovia und als Skilift, Biancaneve) = Build 20/23; 42 Pistenzeilen (24 Aperto / 18 Chiuso) = Build 24/42.",
+        "Namen 1:1, inklusive der zwei „Doss della Pesa“-Zeilen und der Family-Park-/Snowpark-Zeilen; nur R_FM wird gelesen, R_MC (21 Lifte) und R_PI (15) bleiben korrekt außen vor.",
+        "Die Seite nennt keinen Zähler und keinen Zeitstempel („si aggiorna in tempo reale“ ohne Uhrzeit); 20:52 Europe/Rome zeigt sie noch 20/23 Lifte offen — Tagesstatus, plausibel."
+      ]
+    },
+    {
+      "id": "obergurgl-hochgurgl",
+      "build": "OK obergurgl-hochgurgl: 17/26 lifts, 50 pistes",
+      "page": "200 — winter.intermaps.com/obergurgl_hochgurgl/data?lang=de 75 kB (lifts 26, slopes 50, lastUpdate 2026-12-13T20:44:38); gurgl.com/.../skigebietsplan-lifte-pisten 529 kB („Insgesamt 25 Lifte“); obergurgl-hochgurgl.at/de/schneebericht.php 27 kB („Lifte in Betrieb 17 von 25“, „92,3 von 112,2 km“)",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 25 (gurgl.com „Insgesamt 25 Lifte“; Schneebericht „17 von 25“ in Betrieb), Build 17/26. Das Feed führt 26 Zeilen, weil Kinderland Obergurgl (Zauberteppich) zusätzlich drin ist; die Zeile ist geschlossen, die 17 offenen stimmen exakt.",
+        "Pisten: Betreiber veröffentlicht nur Kilometer (92,3 von 112,2 km offen), keinen Pisten-Zähler; die 50 Feed-Zeilen (33 offen / 17 geschlossen, inkl. 4 Skirouten) sind gegen keine Betreiberzahl prüfbar.",
+        "Feed-Zeitstempel lastUpdate 2026-12-13T20:44:38 = operatorUpdatedAt im Build; 17/26 offen um 20:52 plausibel. Namen deckungsgleich: 4SB TOP - Wurmkogl II (zu), 10EUB Kirchenkarbahn I (offen), Kinderland Obergurgl (zu)."
+      ]
+    }
+  ]
+}

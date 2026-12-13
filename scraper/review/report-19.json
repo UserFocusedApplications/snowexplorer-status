@@ -1,0 +1,54 @@
+{
+  "group": "19",
+  "checkedAt": "2026-12-13T20:00:00Z",
+  "results": [
+    {
+      "id": "trysil",
+      "build": "OK trysil: 5/40 lifts, 79 pistes",
+      "page": "200 — 426 kB Übersicht, vier SimpleView-Fragmente 87/68/91/62 kB; Gebietszähler Lifte 5/14, 0/8, 0/16, 1/2 und Pisten 10/23, 0/13, 0/23, 2/13",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte offen: Summe der vier Gebietszähler 6/40, Build 5/40. Die Differenz ist Høgegga: Kopfzähler 1/2, die Zeile und die Avvik-Gruppe stehen auf „Stengt pga konkurranse/trening“, der Gruppenkopf nennt 0/1.",
+        "Pisten: Summe der Gebiets-Kopfzähler 12/72, Build 11 offen / 79 Zeilen. Die Gruppenköpfe nennen 70 Pisten (Turistsenteret 21, Skihytta 13, Høyfjell 23, Høgegga 13), die Schwierigkeitsgruppen führen 79 Zeilen: +1 Turistsenteret, +3 Skihytta (Veldig lett 7 Zeilen bei Kopf 5, Lett 4 bei 3), +3 Høyfjell (Veldig lett 16 bei 13), +2 Høgegga (Veldig lett 4 bei 2). Die 72 im Gebietskopf entstehen, weil Turistsenteret die zwei „Andre“-Zeilen (Fun Ride, Snowpark) mitzählt. Offen stehen im Kopf 12, in den Zeilen 11 — Høgegga-Kopf 2/13 gegen nur 17 als „Delvis åpen“.",
+        "Namen gegengeprüft: Trysilgondolen, Fjellekspressen, Tussi offen, Høgekspressen geschlossen — deckungsgleich mit der Seite; keine Menü- oder Überschriftszeilen im Build.",
+        "Abendstand 20:51 Europe/Oslo: die Seite führt noch 5 Lifte als „Åpen 9:00 – 15:30“; das ist der Tagesstatus des Betreibers, nicht tageszeitabhängig."
+      ]
+    },
+    {
+      "id": "steamboat-ski-resort",
+      "build": "OK steamboat-ski-resort: 12/24 lifts, 184 pistes",
+      "page": "200, 110 kB — mtnpowder.com/feed?resortId=6; SnowReport TotalLifts 23 / TotalOpenLifts 11, TotalTrails 184 / TotalOpenTrails 20, LastUpdate 2026-12-13T05:11:17-0700",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber 23 Lifte / 11 offen, Build 24 / 12. Der Feed führt „Wild Blue Gondola Lower“ und „Wild Blue Gondola Upper“ als zwei Zeilen (eine Gondel, Mittelstation Bashor); der Betreiber zählt sie als einen Lift — in der Quelle als engine_need dokumentiert.",
+        "Pisten: Betreiber 184 / 20 offen, Build 184 / 20 — deckungsgleich (19 × open + 1 × lower_open). Der Filter MountainAreaName=Steamboat hält Terrain Parks (3), Boundary Access Gates (9) und Snowshoe Trails (2) draußen.",
+        "Namen gegengeprüft: Steamboat Gondola und Wild Blue Gondola Lower/Upper offen, Bar-UE und Bashor geschlossen. LastUpdate 05:11 Ortszeit, Abruf 12:52 Ortszeit — der Betreiber aktualisiert den Schneebericht morgens; Lift- und Trailzustände sind derselbe Stand.",
+        "Zwei Trailnamen enden im Feed auf ein Leerzeichen („Lower Concentration “, „Valley View “); der Build trimmt sie, sonst sind die 184 Namen identisch."
+      ]
+    },
+    {
+      "id": "bad-kleinkirchheim",
+      "build": "OK bad-kleinkirchheim: 11/23 lifts, 37 pistes",
+      "page": "301 → www.badkleinkirchheim.com/skigebiet/pisten-anlagen/, 200, 132 kB; Zähler Lifte 11/23, Abfahrten 13/35, letztes Update 13.12.26 20:45",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Pisten: Betreiberzähler „Abfahrten 13 / 35“, Build 13 offen / 37 Zeilen. Die Pistentabelle führt 37 Zeilen, darunter als einzige ausdrücklich als „Skiroute“ bezeichnet „6 FIS K70 - Skiroute“ und „17 Priedröf Skiroute“; welche zwei Zeilen sein Zähler auslässt, sagt die Seite nicht.",
+        "Lifte: Zähler 11/23, Build 11/23 — deckungsgleich. Status steht nur im Icon (fa-check/fa-times), alle 23 Zeilen sauber zugeordnet; die vierte Spalte mit den geplanten Betriebszeiten wird nicht als Status gelesen.",
+        "Namen gegengeprüft: 14 Priedröflift offen, 1 Kaiserburgbahn I geschlossen, 25 Millstätter See Bahn offen; die „AKTUELL GEÖFFNET“-Listen nennen dieselben 11 Lifte und 13 Abfahrten.",
+        "11 Lifte offen um 20:45 ist der Tagesstand der Seite (operatorUpdatedAt 13.12.26 20:45); die Betriebszeiten enden 16:00/16:30, der Status ist nicht tageszeitabhängig."
+      ]
+    },
+    {
+      "id": "serfaus-fiss-ladis",
+      "build": "OK serfaus-fiss-ladis: 34/38 lifts, 104 pistes",
+      "page": "200, 768 kB; Kopfzähler Lifte 34/38 (data-open 34, data-total 38), Pisten 104 Zeilen (52 offen, 2 „In Vorbereitung“), Betreiber nennt nur „125 von 214 km Pisten“",
+      "verdict": "ok",
+      "issues": [
+        "Lifte: Kopfzähler 34/38, Build 34/38 — deckungsgleich (38 Tabellenzeilen inkl. U-Bahn Serfaus und zwei Strickliften; die 30 Förderbänder sind eine separate Kategorie).",
+        "Pisten: 104 Zeilen, 52 offen / 50 geschlossen / 2 „In Vorbereitung“ (unknown), Status und Namen exakt wie die Tabelle; die Seite nennt keinen Pisten-Zähler, nur 125 von 214 km — die Zeilenzahl ist gegen keine Betreiberzahl prüfbar.",
+        "Namen gegengeprüft: 12er-Bahn, Alpkopf, Almbahn offen; Gamplelift, Wonnelift, Stierlerhüttelift geschlossen.",
+        "Plausibilität: um 20:52 Europe/Vienna führt die Seite noch 34 Lifte als „Geöffnet“ (Betriebszeiten bis 16:20) — Tagesstatus des Betreibers, kein Echtzeitstand; der Build gibt ihn korrekt wieder."
+      ]
+    }
+  ]
+}

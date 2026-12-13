@@ -1,0 +1,49 @@
+{
+  "group": "6",
+  "checkedAt": "2026-12-13T20:01:44Z",
+  "results": [
+    {
+      "id": "skicircus-saalbach-hinterglemm-leogang-fieberbru",
+      "build": "OK skicircus-saalbach-hinterglemm-leogang-fieberbru: 61/70 lifts, 138 pistes",
+      "page": "200, 43 kB — saalbach.com/de/live-info/lifte-und-pisten; Kopfzähler „Geöffnete Bahnen 64/73“, Gruppen Kabinenbahnen 29/30, Sesselbahnen 21/22, Schlepplifte 11/18, Skirouten 1/19; Navigation „64 Lifte offen“, „87 Pisten offen“; Letztes Update: Heute, 20:53",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Kopfzähler 64/73 gegen Build 61/70. Die drei Gruppenzähler der Seite (29/30 + 21/22 + 11/18) summieren sich exakt auf 61/70; die 3 fehlenden Anlagen (73−70) haben keine Tabellenzeile, der Selektor liest alle 70 Zeilen samt 9 geschlossenen vollständig.",
+        "Pisten: Kopfzeile „87 Pisten offen“ gegen Build 86 offene von 138. Die 87 ergeben sich nur, wenn man die eine offene Skiroute (4a, Skirouten 1/19) mitzählt; der Build schließt den Skirouten-Block bewusst aus (138 Abfahrten + 19 Skirouten = 157 Zeilen).",
+        "Selektor sauber, keine Menü- oder Überschriftszeilen; Liftnamen gegengeprüft: B1 12er KOGEL I offen, A1 Schattberg X-press I offen, E5 TirolS I geschlossen, B6 Seekarlift geschlossen — deckungsgleich mit dem Build."
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "build": "OK zoncolan: 8/13 lifts, 35 pistes",
+      "page": "200, 105 kB (Lifte) + 145 kB (Pisten) — turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4 bzw. type=1; Kopfkarte „impianti aperti 6/7“, „tappeti aperti 2/4“, „piste aperte 45 %“; 13 Lift- und 35 Pistenzeilen",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Karte „impianti aperti 6/7“ + „tappeti aperti 2/4“ = 8/11 gegen Build 8/13. Die 8 offenen stimmen; die zwei Zusatzzeilen sind Pradibosco|Skilift und Pradibosco|Tappeto (beide geschlossen), die die Kopfkarte nicht mitzählt.",
+        "Pisten: Betreiber nennt „piste aperte 45 %“ (km-Anteil der Hauptarea: 10.850 m offen von 24.054 m = 45,1 %), Build 15/35 = 42,9 % (43,0 % km inkl. Pradibosco). Ohne die drei Pradibosco-Pisten (1.180 m) sind es 15/32 = 45,1 % — die Prozentzahl passt nur ohne Pradibosco.",
+        "Selektor sauber: 13 Lift- und 35 Pistenzeilen, Status aus o-status--open/--close; Namen gegengeprüft: 101 Funifor Monte Zoncolan offen, 106 Seggiovia Cima Tamai geschlossen, 107 Sciovia Arvenis offen. Kein Betreiber-Zeitstempel auf der Seite (nur Tab „Oggi“)."
+      ]
+    },
+    {
+      "id": "northstar-at-tahoe-resort",
+      "build": "OK northstar-at-tahoe-resort: 10/19 lifts, 108 pistes",
+      "page": "curl 200, 1,9 kB (Akamai-Blockseite); Chromium-DOM 19 Lift- und 108 Pistenzeilen, Zähler „10 / 19 LIFTS OPEN“, Trails-Tab data-open=72/data-total=108",
+      "verdict": "ok",
+      "issues": [
+        "Zähler „10 / 19 LIFTS OPEN“ und im Trails-Tab data-open=72/data-total=108 — beides exakt der Build (10/19 Lifte, 72/108 Pisten).",
+        "Selektor sauber: 19 Liftzeilen, 108 Pistenzeilen in den sieben Areal-Blöcken; Namen gegengeprüft: Martis Camp Express offen, Lookout Link Platter geschlossen, Comstock Express offen. Abruf 11:52 Ortszeit, 10 offene Lifte plausibel."
+      ]
+    },
+    {
+      "id": "les-arcs",
+      "build": "OK les-arcs: 40/52 lifts, 115 pistes",
+      "page": "200, 28 kB — lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques; Zähler „Remontées ouvertes 3/52“, „Pistes ouvertes 0/115“ (0/14 grün, 0/49 blau, 0/35 rot, 0/17 schwarz), „Espaces ludiques 0/19“; Mis à jour le 13/12/26 à 3h04",
+      "verdict": "numbers_differ",
+      "issues": [
+        "Lifte: Betreiber-Zähler „Remontées ouvertes 3/52“ gegen Build 40/52. Die 37 zusätzlichen Zeilen tragen data-status=forecast; der Betreiber zählt in seinen Zähler nur data-status=open (Funiculaire, Dahu, Cabriolet), die Quelle rechnet Prognose als offen.",
+        "Pisten: Betreiber „Pistes ouvertes 0/115“ gegen Build 0/115 — deckungsgleich, auch je Farbe (14/49/35/17); Espaces ludiques (0/19) bleiben korrekt außen vor.",
+        "Selektor sauber: 52 Liftzeilen inkl. Snowpark, 115 DOWNHILL_SKIING-Zeilen; Namen gegengeprüft: Funiculaire (open), Arpette (forecast), Cachette (forecast), Millerette (closed). Seitenstand „Mis à jour le 13/12/26 à 3h04“ — Tagesstand von 3 Uhr, um 20:52 kein Live-Stand."
+      ]
+    }
+  ]
+}
