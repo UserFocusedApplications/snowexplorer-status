@@ -1,0 +1,37 @@
+{
+  "id": "zermatt",
+  "name": "Zermatt - Breuil-Cervinia",
+  "scope": "Wallis, Schweiz und Aostatal, Italien",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/540681046"],
+  "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
+  "lifts_urls": [
+    "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
+    "https://www.matterhornparadise.ch/en/facility-tab?tab=3000416&date=",
+    "https://www.matterhornparadise.ch/en/facility-tab?tab=3000412&date=",
+    "https://www.matterhornparadise.ch/en/facility-tab?tab=3000414&date=",
+    "https://www.matterhornparadise.ch/en/facility-tab?tab=3000413&date="
+  ],
+  "kind": "json_html",
+  "html_root": "html",
+  "headers": { "Accept-Language": "en,de;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "#lifts .facilities-collapse-item",
+      "name": [".facilities-collapse-item__name", "text"],
+      "status": [".facilities-collapse-item__text", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    },
+    "pistes": {
+      "rows": "#slopes .facilities-collapse-item",
+      "name": [".facilities-collapse-item__name", "text"],
+      "status": [".facilities-collapse-item__text", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    }
+  },
+  "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report",
+  "notes": "The status page is tab-based: the HTML holds only the tab navigation and each area answers a separate XHR, /en/facility-tab?tab=<id>&date=, as JSON with the table escaped into an html string — hence kind json_html. Five tabs cover the whole domain (Zermatt, Furi, Sunnegga-Rothorn, Gornergrat, Breuil-Cervinia/Valtournenche): 34 lifts. There is no aggregate endpoint; tab=all returns the first tab only, so reading one tab would report a fifth of the resort. Sections inside each fragment are #lifts, #slopes, Other and Sales Points."
+}

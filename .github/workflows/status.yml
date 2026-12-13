@@ -32,7 +32,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install parser
-        run: pip install --quiet beautifulsoup4 lxml
+        run: pip install --quiet beautifulsoup4 lxml playwright
+
+      - name: Install the browser the firewalled sources need
+        run: playwright install --with-deps chromium
 
       - name: Read the sources
         run: |

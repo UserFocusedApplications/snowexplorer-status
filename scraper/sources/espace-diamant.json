@@ -1,0 +1,42 @@
+{
+  "id": "espace-diamant",
+  "name": "Espace Diamant",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5993384"],
+  "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
+  "kind": "join",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "join": {
+    "left": {
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
+      "root": "items",
+      "id": "data.id",
+      "name": "data.name",
+      "kind": "data.type"
+    },
+    "right": {
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/dynamicPoiData?lang=fr",
+      "root": "items",
+      "id": "id",
+      "status": "openingStatus"
+    }
+  },
+  "extract": {
+    "lifts": {
+      "kind": ["LIFT"],
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+    },
+    "pistes": {
+      "kind": ["TRAIL"],
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+    }
+  },
+  "license": "Espace Diamant interactive map (Lumiplan)",
+  "notes": "The official site prints only aggregates (0/136 pistes, 0/30 lifts) with no names. The map widget behind it answers two documents that have to be joined on the id: staticPoiData holds 485 POIs with name and type (77 LIFT, 300 TRAIL, plus LINK, ACTIVITY, WEBCAM and ARTICLE which are filtered out), dynamicPoiData holds the opening status per id. The two lists are not in the same order, so a positional zip would attach one lift's status to another's name. 'Forecast' is later today, not open now."
+}

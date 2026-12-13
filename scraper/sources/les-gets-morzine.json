@@ -1,0 +1,33 @@
+{
+  "id": "les-gets-morzine",
+  "name": "Les Gets - Morzine",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/1422098961"],
+  "url": "https://www.lesgets.com/live/",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "@class"],
+      "open": ["status open"],
+      "closed": ["status closed"],
+      "unknown": ["prepare", "status open"]
+    },
+    "pistes": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "@class"],
+      "open": ["status open"],
+      "closed": ["status closed"],
+      "unknown": ["prepare"]
+    }
+  },
+  "license": "Les Gets live snow report",
+  "notes": "The page prints one card per sector and each card starts with its own heading ('Remontées mécaniques', 'Pistes', 'Activités', 'Liaisons'), so rows are kept when their card's text carries the right word. Eleven cards in total; lifts sit in four of them and pistes in the others. The status is the class on span.status: open / closed / prepare. 'En préparation' stays unknown because a prepared lift is not an open one. This source covers Les Gets only — Morzine's half loads through a Digisnow MQTT widget with no readable REST endpoint, so it is not included rather than invented."
+}

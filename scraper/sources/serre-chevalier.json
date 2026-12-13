@@ -1,0 +1,64 @@
+{
+  "id": "serre-chevalier",
+  "name": "Serre-Chevalier",
+  "scope": "Hautes-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/3160540"],
+  "url": "https://api.websenso.com/api/snowreport/onecall/serre-chevalier.com",
+  "kind": "parts",
+  "method": "POST",
+  "headers": {
+    "Accept": "application/json",
+    "Origin": "https://www.serre-chevalier.com",
+    "Referer": "https://www.serre-chevalier.com/"
+  },
+  "body": {
+    "data": {
+      "clusters": {
+        "c1": {
+          "clusterType": "poi-type",
+          "filterBy": "{\"category\":\"lifts\"}",
+          "sortBy": "{\"name\":\"ASC\"}"
+        },
+        "c2": {
+          "clusterType": "poi-difficulty",
+          "filterBy": "{\"category\":\"slopes\",\"type\":\"alpine\"}",
+          "sortBy": "{\"name\":\"ASC\"}"
+        }
+      }
+    }
+  },
+  "parts": [
+    {
+      "kind": "json_html",
+      "html_root": "content.c1",
+      "extract": {
+        "lifts": {
+          "rows": "div.ws-snowreport--block",
+          "name": ["dl.ws-snowreport--name dd.value", "text"],
+          "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
+          "open": ["open"],
+          "closed": ["closed"],
+          "unknown": ["should-open", "out-of-period"]
+        }
+      }
+    },
+    {
+      "kind": "json_html",
+      "html_root": "content.c2",
+      "extract": {
+        "pistes": {
+          "rows": "div.ws-snowreport--block",
+          "name": ["dl.ws-snowreport--name dd.value", "text"],
+          "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
+          "open": ["open"],
+          "closed": ["closed"],
+          "unknown": ["should-open", "out-of-period"]
+        }
+      }
+    }
+  ],
+  "license": "Serre-Chevalier snow report via the Websenso widget",
+  "notes": "The official piste map renders entirely client-side from custom elements; the data comes from a POST to the Websenso onecall endpoint whose body names two clusters (c1 lifts, c2 alpine slopes). filterBy is a JSON string inside the JSON, not an object. The answer maps each cluster key to an HTML fragment, so both parts unwrap their own content.c1 / content.c2. The status is an attribute, data-opening-status: open / closed / should-open / out-of-period. 'Prévision ouverture' (should-open) is a planned opening and stays unknown."
+}

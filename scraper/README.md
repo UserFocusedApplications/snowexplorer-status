@@ -80,7 +80,29 @@ Others split one report across tabs: `"lifts_urls": ["https://…?tab=1", "https
 the same lift rule to every page and concatenates the rows — Zermatt publishes five area tabs, and
 reading one would report a fifth of the resort.
 
-## Status words
+### When the page is not the data
+
+Four more kinds cover operators that hide their report behind their own plumbing:
+
+| `kind` | Use when | Key fields |
+| --- | --- | --- |
+| `json_html` | The endpoint answers JSON whose payload is an HTML string | `html_root` (`data.details`) |
+| `join` | Name and state sit in two documents, linked by an id | `join.left`, `join.right`, each with `url`, `root`, `id`, and `name` / `status` |
+| `parts` | One resort, several operators with unrelated sources | `parts: [ … ]`, each part a source of its own |
+| `browser` | The page is behind a firewall or only fills after JavaScript | `wait_for` (selector), `scroll` |
+
+A `join` rule filters the merged rows with `extract.lifts.kind` / `extract.pistes.kind`, a list of
+the type values to keep (`["LIFT"]`, `["TRAIL"]`).
+
+Two smaller switches:
+
+- `"method": "POST"` with `"body": { … }` sends a JSON body — Serre-Chevalier's widget answers only a
+  POST, and its `filterBy` is a JSON string inside the JSON.
+- Under `extract.lifts`, `"context": {"within": "div.block", "contains": "lifts"}` keeps only rows
+  whose block announces them, for pages that separate lifts from pistes with a heading instead of a
+  different class. Add `"selector"` when the heading is a sibling before the block.
+
+### Status words
 
 List the resort's own words first. The engine falls back to a general vocabulary (open/closed/
 geöffnet/geschlossen/yes/no/…), but it does not know "Betrieb" or "滑走可" unless you say so.

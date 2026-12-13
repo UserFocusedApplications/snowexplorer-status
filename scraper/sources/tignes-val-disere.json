@@ -1,0 +1,72 @@
+{
+  "id": "tignes-val-disere",
+  "name": "Tignes - Val d'Isère",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/45421423"
+  ],
+  "url": "https://www.tignes.net/wp-admin/admin-ajax.php?action=get_lumiplan_data_pistes&saison=hiver&station=all&type=details&lang=fr_FR",
+  "kind": "json_html",
+  "html_root": "data.details",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.datas__detail",
+      "context": {
+        "selector": "div.datas__titre",
+        "contains": "remont",
+        "within": "div.datas__details"
+      },
+      "name": [
+        ".datas__detail-name",
+        "text"
+      ],
+      "status": [
+        ".datas__detail-status",
+        "@class"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "ferme"
+      ],
+      "unknown": [
+        "prevision",
+        "hors-periode"
+      ]
+    },
+    "pistes": {
+      "rows": "div.datas__detail",
+      "context": {
+        "selector": "div.datas__titre",
+        "contains": "piste",
+        "within": "div.datas__details"
+      },
+      "name": [
+        ".datas__detail-name",
+        "text"
+      ],
+      "status": [
+        ".datas__detail-status",
+        "@class"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "ferme"
+      ],
+      "unknown": [
+        "prevision",
+        "hors-periode"
+      ]
+    }
+  },
+  "license": "Tignes - Val d'Isère live opening feed",
+  "notes": "The live page loads its report from a WordPress admin-ajax endpoint that answers a plain GET with JSON whose data.details is an escaped HTML fragment — hence json_html. Lifts and pistes share the same row class and are separated only by the datas__titre heading before each block, which is what the context filter reads. The status is the class on datas__detail-status (ouverte / ferme / prevision / hors-periode), not its text. Two district names repeat under different sectors; the generated ids keep them apart."
+}

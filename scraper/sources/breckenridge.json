@@ -1,0 +1,23 @@
+{
+  "id": "breckenridge",
+  "name": "Breckenridge Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/531005985"],
+  "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Breckenridge terrain and lift status",
+  "notes": "Vail Resorts serves this through Akamai: every plain HTTP request, with or without browser headers, gets a 1 867-byte block, and the page itself is empty until its JavaScript runs. kind browser therefore renders it in Chromium first. Each row carries the state as a class on its icon (icon-status-open / icon-status-closed) next to a second icon naming the lift type, so the selector is pinned to the status prefix. Pistes are on a sibling tab in a different wrapper and are not read yet."
+}

@@ -28,8 +28,10 @@ from pathlib import Path
 
 try:
     from bs4 import BeautifulSoup
+    import soupsieve
 except ImportError:  # the workflow installs it; a bare checkout still runs the JSON sources
     BeautifulSoup = None
+    soupsieve = None
 
 ROOT = Path(__file__).resolve().parent
 SOURCES = ROOT / "sources"
@@ -66,10 +68,28 @@ STATUS_WORDS = {
 }
 
 
-def fetch(url: str, headers: dict | None = None, timeout: int = 30) -> str:
+def fetch(
+    url: str,
+    headers: dict | None = None,
+    timeout: int = 30,
+    method: str = "GET",
+    body=None,
+) -> str:
+    """Fetch one URL.
+
+    A few operators only answer a POST with a JSON body (Serre-Chevalier's Websenso widget); the
+    method and body come from the rule so the source file says what it sends.
+    """
+    data = None
+    merged = {"User-Agent": USER_AGENT, "Accept-Language": "en,de;q=0.8", **(headers or {})}
+    if body is not None:
+        data = json.dumps(body).encode("utf-8")
+        merged.setdefault("Content-Type", "application/json")
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": USER_AGENT, "Accept-Language": "en,de;q=0.8", **(headers or {})},
+        headers=merged,
+        data=data,
+        method=method,
     )
     with urllib.request.urlopen(request, timeout=timeout) as response:
         charset = response.headers.get_content_charset() or "utf-8"
@@ -148,6 +168,56 @@ def pick(node, spec) -> str:
     return ""
 
 
+def in_section(node, spec) -> bool:
+    """Tell whether a row belongs to the block its heading announces.
+
+    Tignes and Les Gets put lifts and pistes in one container and separate them only by a heading
+    ("remontées mécaniques" / "pistes"). CSS cannot express "rows after this heading", so the row
+    looks back for the nearest matching heading and is kept when it carries the expected word.
+    """
+    if not spec:
+        return True
+
+    if spec.get("within") and not spec.get("selector"):
+        # The heading is inside the block container itself (Les Gets prints it as the first line of
+        # each card), so the container's own text decides.
+        try:
+            box = next((p for p in node.parents if soupsieve.match(spec["within"], p)), None)
+        except Exception:
+            box = None
+        if box is None:
+            return False
+        return folded(spec.get("contains", "")) in folded(box.get_text(" ", strip=True))
+
+    anchor = None
+    if spec.get("within"):
+        # The heading is the sibling of the block container, not of the row: climb to the container
+        # first (Tignes' div.datas__details, Les Gets' piste-wrapper). BeautifulSoup's find_parent
+        # treats its argument as a tag name, not as CSS, so the climb is done by hand.
+        try:
+            container = next((p for p in node.parents if soupsieve.match(spec["within"], p)), None)
+        except Exception:
+            container = None
+        if container is not None:
+            for sibling in container.previous_siblings:
+                if getattr(sibling, "name", None) and soupsieve.match(spec["selector"], sibling):
+                    anchor = sibling
+                    break
+    if anchor is None and spec.get("selector"):
+        for sibling in node.previous_elements:
+            if getattr(sibling, "name", None) and soupsieve.match(spec["selector"], sibling):
+                anchor = sibling
+                break
+    if anchor is None:
+        return False
+    text = folded(anchor.get_text(" ", strip=True))
+    if "contains" in spec:
+        return folded(spec["contains"]) in text
+    if "equals" in spec:
+        return text == folded(spec["equals"])
+    return True
+
+
 def extract_html(html: str, rule: dict) -> list[dict]:
     if BeautifulSoup is None:
         raise RuntimeError("beautifulsoup4 is not installed")
@@ -161,6 +231,8 @@ def extract_html(html: str, rule: dict) -> list[dict]:
         if not name:
             continue
         if rule.get("skip") and re.search(rule["skip"], name, re.I):
+            continue
+        if not in_section(node, rule.get("context")):
             continue
         raw_status = pick(node, rule.get("status"))
         if rule.get("status_attr"):
@@ -176,11 +248,17 @@ def extract_html(html: str, rule: dict) -> list[dict]:
     return rows
 
 
+def split_path(path: str) -> list[str]:
+    """Split a dotted path, keeping a trailing [*] as its own segment.
+
+    A plain split leaves "MountainAreas[*]" glued together, which no lookup ever matches.
+    """
+    return [part for part in str(path or "").replace("[*]", ".[*].").split(".") if part]
+
+
 def dig_one(node, path: str):
     """Follow a dotted path to a single value, returning None the moment it leaves the document."""
-    for part in (path or "").split("."):
-        if not part:
-            continue
+    for part in split_path(path):
         if isinstance(node, dict):
             node = node.get(part)
         elif isinstance(node, list) and part.isdigit() and int(part) < len(node):
@@ -216,7 +294,7 @@ def dig_many(node, parts: list[str]) -> list:
 
 
 def extract_json(payload, rule: dict) -> list[dict]:
-    parts = [part for part in (rule.get("root") or "").split(".") if part]
+    parts = split_path(rule.get("root"))
     found = dig_many(payload, parts)
     node = found[0] if len(found) == 1 and isinstance(found[0], list) else found
     if not isinstance(node, list):
@@ -270,6 +348,79 @@ def extract_text(text: str, rule: dict) -> list[dict]:
     return rows
 
 
+def extract_join(source: dict) -> list[dict]:
+    """Merge two documents over a shared id.
+
+    Espace Diamant's map API splits a lift into two answers: staticPoiData carries the name and the
+    type, dynamicPoiData carries the opening status. Neither alone is a status report, and the two
+    lists are not in the same order, so they are joined on the id rather than zipped by position.
+    """
+    spec = source.get("join") or {}
+    headers = source.get("headers")
+
+    def by_id(part: dict) -> dict:
+        if not part.get("url"):
+            return {}
+        payload = json.loads(fetch(part["url"], headers, method=source.get("method", "GET"), body=source.get("body")))
+        node = dig_many(payload, split_path(part.get("root")))
+        node = node[0] if len(node) == 1 and isinstance(node[0], list) else node
+        if not isinstance(node, list):
+            return {}
+        out: dict = {}
+        for item in node:
+            if not isinstance(item, dict):
+                continue
+            key = dig_one(item, part.get("id", "id"))
+            if key is None:
+                continue
+            out[str(key)] = item
+        return out
+
+    left = by_id(spec.get("left") or {})
+    right = by_id(spec.get("right") or {})
+    left_spec = spec.get("left") or {}
+    right_spec = spec.get("right") or {}
+    rows = []
+    for key, item in left.items():
+        other = right.get(key) or {}
+        name = dig_one(item, left_spec.get("name") or right_spec.get("name") or "name")
+        if name is None:
+            name = dig_one(other, right_spec.get("name") or "name")
+        raw = dig_one(other, right_spec.get("status") or "status")
+        kind = dig_one(item, left_spec.get("kind") or "type")
+        if kind is None:
+            kind = dig_one(other, right_spec.get("kind") or "type")
+        rows.append(
+            {
+                "name": "" if name is None else str(name).strip(),
+                "rawStatus": "" if raw is None else str(raw),
+                "status": "unknown",
+                "kind": None if kind is None else str(kind),
+            }
+        )
+    return rows
+
+
+def select_rows(rows: list[dict], spec: dict) -> list[dict]:
+    """Apply a kind filter and the status words to joined rows."""
+    wanted = spec.get("kind")
+    selected = []
+    for row in rows:
+        if wanted and row.get("kind") not in wanted:
+            continue
+        if not row.get("name"):
+            continue
+        row = dict(row)
+        row["status"] = interpret(
+            row.get("rawStatus") or "",
+            spec.get("open") or [],
+            spec.get("closed") or [],
+            spec.get("unknown"),
+        )
+        selected.append(row)
+    return selected
+
+
 def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     """Fetch one source and return its lifts, its pistes and the operator's timestamp.
 
@@ -280,17 +431,61 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     """
     rule = source.get("extract") or {}
     kind = source.get("kind", "html")
+    if kind == "browser":
+        # A page behind a web application firewall or filled only by JavaScript. The renderer is
+        # imported here so a plain HTML/JSON run needs neither Playwright nor a browser.
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from browser import render
+
+        html = render(
+            source["url"],
+            wait_for=source.get("wait_for"),
+            scroll=bool(source.get("scroll")),
+        )
+        return (
+            extract_html(html, rule["lifts"]) if rule.get("lifts") else [],
+            extract_html(html, rule["pistes"]) if rule.get("pistes") else [],
+            None,
+        )
+    if kind == "parts":
+        # One resort, several operators with unrelated sources: Paradiski is Les Arcs (HTML) and
+        # La Plagne (two joined JSON documents). Each part is read by the same engine, recursively.
+        lifts_all: list[dict] = []
+        pistes_all: list[dict] = []
+        for part in source.get("parts") or []:
+            sub = {**source, **part}
+            sub.pop("parts", None)
+            got_lifts, got_pistes, _ = read_source(sub)
+            lifts_all.extend(got_lifts)
+            pistes_all.extend(got_pistes)
+        return lifts_all, pistes_all, None
+    if kind == "join":
+        # The joined list is built once and filtered twice, so each selection works on its own copy.
+        joined = extract_join(source)
+        return (
+            select_rows(joined, rule.get("lifts") or {}),
+            select_rows(joined, rule.get("pistes") or {}),
+            None,
+        )
     lift_urls = source.get("lifts_urls") or [source["url"]]
-    bodies = [fetch(url, source.get("headers")) for url in lift_urls]
+    call = {"headers": source.get("headers"), "method": source.get("method", "GET"), "body": source.get("body")}
+    bodies = [fetch(url, **call) for url in lift_urls]
     piste_body = bodies[-1]
     if source.get("pistes_url"):
-        piste_body = fetch(source["pistes_url"], source.get("headers"))
+        piste_body = fetch(source["pistes_url"], **call)
 
     def rows_for(body: str, spec) -> list[dict]:
         if not spec:
             return []
         if kind == "json":
             return extract_json(json.loads(body), spec)
+        if kind == "json_html":
+            # Some operators answer with JSON whose payload is an HTML fragment, escaped into a
+            # string (Zermatt's tab endpoint, Tignes' admin-ajax). Unwrap it, then read it as HTML.
+            fragment = dig_one(json.loads(body), source.get("html_root") or "html")
+            if not isinstance(fragment, str) or not fragment.strip():
+                return []
+            return extract_html(fragment, spec)
         if kind == "text":
             return extract_text(body, spec)
         return extract_html(body, spec)

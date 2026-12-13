@@ -1,0 +1,87 @@
+{
+  "id": "paradiski",
+  "name": "Paradiski",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5994227"],
+  "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
+      "extract": {
+        "lifts": {
+          "rows": "li.LiveSkiLiftItem[data-item-type=lift]",
+          "name": [".LiveSkiLiftItem-name", "text"],
+          "status": ["", "@data-status"],
+          "open": ["open", "forecast"],
+          "closed": ["closed"]
+        },
+        "pistes": {
+          "rows": "li.LiveSkiLiftItem[data-item-type=trail]",
+          "name": [".LiveSkiLiftItem-name", "text"],
+          "status": ["", "@data-status"],
+          "open": ["open", "forecast"],
+          "closed": ["closed"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+      "join": {
+        "left": {
+          "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+          "root": "poi[*].lifts",
+          "id": "id",
+          "name": "name",
+          "kind": "liftType"
+        },
+        "right": {
+          "url": "https://ouvertures.la-plagne.com/datas_dynamics.json",
+          "root": "poi[*].lifts",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+      "join": {
+        "left": {
+          "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+          "root": "poi[*].trails",
+          "id": "id",
+          "name": "name",
+          "kind": "trailType"
+        },
+        "right": {
+          "url": "https://ouvertures.la-plagne.com/datas_dynamics.json",
+          "root": "poi[*].trails",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "pistes": {
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST"]
+        }
+      }
+    }
+  ],
+  "license": "Les Arcs live domain page and La Plagne opening data",
+  "notes": "Paradiski has no shared status bulletin: paradiski.com is a tourism site and the Lumiplan bulletin answers 'indisponible' for it. Les Arcs publishes its half as server-rendered HTML, La Plagne as two JSON documents joined on the lift id. 'forecast' on Les Arcs is today's prediction outside operating hours, verified against lifts open late — it is counted as open; a real future opening carries data-status=closed with 'Ouverture prévue le …'. La Plagne's FORECAST stays unknown."
+}
