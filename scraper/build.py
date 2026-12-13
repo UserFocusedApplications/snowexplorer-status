@@ -81,23 +81,37 @@ def folded(text: str) -> str:
     return "".join(ch for ch in text if not unicodedata.combining(ch))
 
 
-def interpret(value: str, open_words: list[str], closed_words: list[str]) -> str:
+def interpret(
+    value: str,
+    open_words: list[str],
+    closed_words: list[str],
+    unknown_words: list[str] | None = None,
+) -> str:
     """Map whatever the page says onto open/closed/unknown.
 
     The resort's own words win; the general vocabulary is only a fallback, so a page writing
     "Betrieb" for open does not have to teach the engine German.
+
+    `unknown_words` exists because "in Vorbereitung", "Prévision" and "準備中" are neither open nor
+    closed — a planned opening is not an open lift — and a source must be able to say so explicitly
+    instead of leaving it to the fallback.
     """
     text = folded(value)
     if not text:
         return "unknown"
+    for word in unknown_words or []:
+        if folded(word) in text:
+            return "unknown"
     for word in open_words or []:
         if folded(word) in text:
             return "open"
     for word in closed_words or []:
         if folded(word) in text:
             return "closed"
+    # The fallback compares whole values. A substring match here read "thy_openingIcon-pending" as
+    # open because "opening" contains "open".
     for word, status in STATUS_WORDS.items():
-        if folded(word) == text or (len(word) > 2 and folded(word) in text):
+        if folded(word) == text:
             return status
     return "unknown"
 
@@ -155,44 +169,80 @@ def extract_html(html: str, rule: dict) -> list[dict]:
             {
                 "name": re.sub(r"\s+", " ", name).strip(),
                 "rawStatus": raw_status,
-                "status": interpret(raw_status, rule.get("open") or [], rule.get("closed") or []),
-                "kind": pick(node, rule.get("kind")) or None,
+                "status": interpret(raw_status, rule.get("open") or [], rule.get("closed") or [], rule.get("unknown")),
+                "kind": (pick(node, rule["kind"]) or None) if rule.get("kind") else None,
             }
         )
     return rows
 
 
-def extract_json(payload, rule: dict) -> list[dict]:
-    node = payload
-    for part in (rule.get("root") or "").split("."):
+def dig_one(node, path: str):
+    """Follow a dotted path to a single value, returning None the moment it leaves the document."""
+    for part in (path or "").split("."):
         if not part:
             continue
-        if isinstance(node, list):
-            node = node[int(part)] if part.isdigit() and int(part) < len(node) else None
-        elif isinstance(node, dict):
+        if isinstance(node, dict):
             node = node.get(part)
+        elif isinstance(node, list) and part.isdigit() and int(part) < len(node):
+            node = node[int(part)]
         else:
-            node = None
-        if node is None:
-            break
+            return None
+    return node
+
+
+def dig_many(node, parts: list[str]) -> list:
+    """Follow a path that may flatten, collecting every value the rest of the path reaches.
+
+    `[*]` means "for each item here, apply the rest and concatenate". That is what a feed split into
+    per-area arrays needs: `Resorts.0.MountainAreas[*].Lifts` reaches a list per mountain area, and
+    without the wildcard the engine could only read one of them.
+    """
+    if not parts:
+        return list(node) if isinstance(node, list) else [node]
+    head, rest = parts[0], parts[1:]
+    if head == "[*]":
+        items = list(node.values()) if isinstance(node, dict) else (node if isinstance(node, list) else [])
+        collected: list = []
+        for item in items:
+            collected.extend(dig_many(item, rest))
+        return collected
+    if isinstance(node, dict):
+        if head not in node:
+            return []
+        return dig_many(node[head], rest)
+    if isinstance(node, list) and head.isdigit() and int(head) < len(node):
+        return dig_many(node[int(head)], rest)
+    return []
+
+
+def extract_json(payload, rule: dict) -> list[dict]:
+    parts = [part for part in (rule.get("root") or "").split(".") if part]
+    found = dig_many(payload, parts)
+    node = found[0] if len(found) == 1 and isinstance(found[0], list) else found
     if not isinstance(node, list):
         return []
     rows = []
     for item in node:
         if not isinstance(item, dict):
             continue
-        name = str(item.get(rule.get("name", "name"), "")).strip()
+        name = dig_one(item, rule.get("name", "name"))
+        name = "" if name is None else str(name).strip()
         if not name:
             continue
-        raw = item.get(rule.get("status", "status"))
+        raw = dig_one(item, rule.get("status", "status"))
         if isinstance(raw, bool):
             raw = "1" if raw else "0"
         rows.append(
             {
                 "name": name,
-                "rawStatus": str(raw),
-                "status": interpret(str(raw), rule.get("open") or [], rule.get("closed") or []),
-                "kind": item.get(rule.get("kind", "kind")) if rule.get("kind") else None,
+                "rawStatus": "" if raw is None else str(raw),
+                "status": interpret(
+                    "" if raw is None else str(raw),
+                    rule.get("open") or [],
+                    rule.get("closed") or [],
+                    rule.get("unknown"),
+                ),
+                "kind": (str(dig_one(item, rule["kind"])) if rule.get("kind") else None),
             }
         )
     return rows
@@ -213,7 +263,7 @@ def extract_text(text: str, rule: dict) -> list[dict]:
             {
                 "name": name,
                 "rawStatus": raw,
-                "status": interpret(raw, rule.get("open") or [], rule.get("closed") or []),
+                "status": interpret(raw, rule.get("open") or [], rule.get("closed") or [], rule.get("unknown")),
                 "kind": group.get("kind"),
             }
         )
@@ -223,41 +273,50 @@ def extract_text(text: str, rule: dict) -> list[dict]:
 def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     """Fetch one source and return its lifts, its pistes and the operator's timestamp.
 
-    Some resorts publish lifts and pistes on two pages (Big White, Mount Washington). `pistes_url`
-    names the second one; without it both come from the same body.
+    `lifts_urls` reads lifts and pistes from several pages with the same rule — Zermatt publishes
+    five area tabs that each answer with their own document, and reading one would understate the
+    resort. Without it the single `url` is used. `pistes_url` names a second page for the piste
+    rule only (Big White, Mount Washington, Nozawa Onsen).
     """
-    body = fetch(source["url"], source.get("headers"))
     rule = source.get("extract") or {}
     kind = source.get("kind", "html")
-    piste_body = body
+    lift_urls = source.get("lifts_urls") or [source["url"]]
+    bodies = [fetch(url, source.get("headers")) for url in lift_urls]
+    piste_body = bodies[-1]
     if source.get("pistes_url"):
         piste_body = fetch(source["pistes_url"], source.get("headers"))
-    if kind == "json":
-        payload = json.loads(body)
-        lifts = extract_json(payload, rule.get("lifts") or {})
-        if source.get("pistes_url"):
-            # A second endpoint is fetched and read as its own document, so the piste rule may
-            # carry its own root path even when the lift rule does not.
-            piste_payload = json.loads(piste_body)
-            pistes = extract_json(piste_payload, rule.get("pistes") or {})
-        else:
-            pistes = extract_json(payload, rule.get("pistes") or {})
-        stamp = None
-        if rule.get("updated"):
-            node = payload
-            for part in rule["updated"].split("."):
-                node = node.get(part) if isinstance(node, dict) else None
-            stamp = node if isinstance(node, str) else None
-        return lifts, pistes, stamp
-    if kind == "text":
-        lifts = extract_text(body, rule.get("lifts") or {})
-        pistes = extract_text(piste_body, rule.get("pistes") or {}) if rule.get("pistes") else []
-        return lifts, pistes, None
-    lifts = extract_html(body, rule.get("lifts") or {})
-    # A source without a piste rule has no pistes. Handing the whole document to an empty rule
-    # would produce one row holding the page text.
-    pistes = extract_html(piste_body, rule["pistes"]) if rule.get("pistes") else []
-    return lifts, pistes, None
+
+    def rows_for(body: str, spec) -> list[dict]:
+        if not spec:
+            return []
+        if kind == "json":
+            return extract_json(json.loads(body), spec)
+        if kind == "text":
+            return extract_text(body, spec)
+        return extract_html(body, spec)
+
+    lifts: list[dict] = []
+    for body in bodies:
+        lifts.extend(rows_for(body, rule.get("lifts")))
+    pistes = rows_for(piste_body, rule.get("pistes"))
+
+    stamp = None
+    updated = rule.get("updated")
+    if updated:
+        if isinstance(updated, str):
+            stamp = dig_one(json.loads(bodies[0]), updated)
+        elif isinstance(updated, dict) and BeautifulSoup is not None:
+            # HTML sources carry their timestamp as prose ("Letzte Aktualisierung 13.12.2026 19:05").
+            soup = BeautifulSoup(bodies[0], "lxml" if "lxml" in sys.modules else "html.parser")
+            node = soup.select_one(updated["selector"])
+            if node is not None:
+                text = node.get_text(" ", strip=True)
+                match = re.search(updated.get("pattern", "(.+)"), text)
+                stamp = (match.group(1) if match else text).strip()
+        if not isinstance(stamp, str):
+            stamp = None
+
+    return lifts, pistes, stamp
 
 
 def counted(entries: list[dict]) -> dict:
@@ -324,7 +383,14 @@ def plausible(document: dict, previous: dict | None) -> tuple[bool, str]:
         return False, "no lifts extracted"
     unknown = document["counts"]["unknown"]
     if lifts and unknown == len(lifts):
-        return False, "every lift came out unknown"
+        # Every row unknown is a real state — Val Thorens reads "Prévision" on every lift after
+        # closing time — and also the shape of a selector that lost its status column. A first run
+        # cannot tell them apart, but a run with history can: the previous file had statuses.
+        had_status = any(
+            lift.get("status") in ("open", "closed") for lift in (previous or {}).get("lifts") or []
+        )
+        if had_status:
+            return False, "every lift came out unknown, the previous report had statuses"
     if previous and previous.get("lifts"):
         before = sum(1 for lift in previous["lifts"] if lift.get("status") == "open")
         after = document["counts"]["open"]

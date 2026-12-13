@@ -1,0 +1,30 @@
+{
+  "id": "mayrhofen-hippach",
+  "name": "Mayrhofen Hippach – Mountopolis",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/539196496"],
+  "url": "https://zillertal.intermaps.com/mayrhofen/data",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\"lynx-type\"\\s*:\\s*\"lift\".{0,120}?\"title\"\\s*:\\s*\"(?P<name>[^\"]+)\"(?:(?!\"lynx-type\").){0,700}?\"status\"\\s*:\\s*\"(?P<status>[^\"]+)\"",
+      "flags": "s",
+      "open": ["open", "offen", "geöffnet", "in Betrieb"],
+      "closed": ["closed", "geschlossen", "außer Betrieb"]
+    },
+    "pistes": {
+      "pattern": "\"lynx-type\"\\s*:\\s*\"slope\".{0,300}?\"title\"\\s*:\\s*\"(?P<name>[^\"]+)\"(?:(?!\"lynx-type\").){0,700}?\"status\"\\s*:\\s*\"(?P<status>[^\"]+)\"",
+      "flags": "s",
+      "open": ["open", "offen", "geöffnet", "in Betrieb"],
+      "closed": ["closed", "geschlossen", "außer Betrieb"]
+    }
+  },
+  "license": "Mayrhofner Bergbahnen / intermaps live map data (mayrhofen.at Pistenplan)",
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die mayrhofen.at unter /mountopolis/winter/pistenplan-geoeffnete-anlagen einbettet (zillertal.intermaps.com/mayrhofen). Die mayrhofen.at-Seite selbst ist eine Nuxt-App ohne Status im HTML. Im JSON stehen Name und Status verschachtelt unter popup.title / popup.status; der json-Modus des Engines liest nur flache Schlüssel, deshalb kind=text mit Regex. Jeder Lift/Slope ist ein lynx-type-Objekt (lift/slope; routes und pois haben route/poi und werden nicht erfasst); die tempered-dot-Konstruktion verhindert, dass ein Treffer in das nächste Objekt läuft. lastUpdate im JSON (2026-12-13T17:20) wird vom Engine nicht ausgelesen."
+}

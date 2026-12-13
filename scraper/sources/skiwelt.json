@@ -1,0 +1,46 @@
+{
+  "id": "skiwelt",
+  "name": "SkiWelt Wilder Kaiser-Brixental",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/4643831"
+  ],
+  "url": "https://www.skiwelt.at/webapi/micadoweb?api=Micado.Ski.Web/Micado.Ski.Web.IO.Api.FacilityApi/List.api&client=https%3A%2F%2Fsgm.skiwelt.at&lang=de&region=skiwelt&season=winter&typeIDs=1",
+  "pistes_url": "https://www.skiwelt.at/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api&client=https%3A%2F%2Fsgm.skiwelt.at&lang=de&region=skiwelt&type=piste",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "Referer": "https://www.skiwelt.at/de/liftstatus.html"
+  },
+  "extract": {
+    "updated": "meta.lastUpdate",
+    "lifts": {
+      "root": "items",
+      "name": "title",
+      "status": "state",
+      "kind": "facilityTypeIdentifier",
+      "open": [
+        "opened"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "pistes": {
+      "root": "facilities",
+      "name": "title",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ]
+    }
+  },
+  "license": "SkiWelt Betriebsstatus (skiwelt.at, Micado Web API)",
+  "notes": "Lift- und Pistenstatus kommen aus der Micado-Web-API, die die Seiten skiwelt.at/de/liftstatus.html und /de/pistenstatus.html clientseitig laden; das HTML enthält nur Skeletons. Lifte: state ist 'opened'/'closed', facilityTypeIdentifier liefert den Lifttyp. Pisten: numerischer status, 1 = offen, 2 = geschlossen (verifiziert gegen count.open der Antwort). Die Pistenliste enthält auch Skirouten und alle Ortsteile; count.total zählt 232, die Liste liefert 233 Einträge (Aggregat-Zeile des Betreibers). lastUpdate steht in meta."
+}

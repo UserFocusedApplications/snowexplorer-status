@@ -1,0 +1,35 @@
+{
+  "id": "serfaus-fiss-ladis",
+  "name": "Serfaus-Fiss-Ladis",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/5644297"],
+  "url": "https://www.serfaus-fiss-ladis.at/de/winterurlaub/skigebietsstatus-und-pistenplan",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#nav-lift table tr",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(1)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["geöffnet", "offen", "in betrieb"],
+      "closed": ["geschlossen", "außer betrieb", "gesperrt"],
+      "skip": "^Status$"
+    },
+    "pistes": {
+      "rows": "#nav-slope table tr",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(1)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["geöffnet", "offen", "in betrieb"],
+      "closed": ["geschlossen", "außer betrieb", "gesperrt"],
+      "skip": "^Status$"
+    }
+  },
+  "license": "Resort's own report",
+  "notes": "The winter status page renders all tabs server-side. Lifts live in the #nav-lift tab pane (38 rows), pistes in #nav-slope (104 rows); the other tabs (kids, fun areas, attractions, winter hiking, cross-country, restaurants) are separate tables and are not read. The status cell holds only the word (icon + label), the type sits in the third cell. 'In Vorbereitung' has no open/closed word and stays unknown."
+}

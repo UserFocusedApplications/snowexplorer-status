@@ -1,0 +1,26 @@
+{
+  "id": "lech-zuers",
+  "name": "Lech Zürs",
+  "scope": "Vorarlberg, Österreich (Ski Arlberg)",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/3506940"],
+  "url": "https://lech-bergbahnen.at/lifte-bahnen/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.desktop-only tr[data-status]",
+      "name": ["td.title", "text"],
+      "status": ["div.status > div:last-child", "text"],
+      "kind": ["div.type span.cable-car-text-title", "text"],
+      "open": ["Offen", "geöffnet", "in Betrieb"],
+      "closed": ["Geschlossen", "außer Betrieb"],
+      "skip": "^\\s*(Bahn|Status)\\s*$"
+    }
+  },
+  "license": "Lech Bergbahnen AG — Lifte & Bahnen",
+  "notes": "Operator's own live table (25 lifts for Lech–Oberlech–Zürs), server-rendered WordPress page — no JS needed. Rows carry data-status=1/0 as well; the visible label in div.status is read instead. The page ships the same table twice: table.desktop-only (with td.title) and table.mobile-only (no td.title), so the rows selector is pinned to table.desktop-only to avoid double counting. Status text is only 'Offen'/'Geschlossen'; opening hours sit in a separate cell and are deliberately not read. No per-piste status exists on Lech's own pages: lechzuers.com/de/live-infos/lifte-und-pisten only prints aggregates (126 km open, 59/85 lifts = the whole Ski Arlberg), so pistes are omitted rather than guessed or borrowed from another operator."
+}

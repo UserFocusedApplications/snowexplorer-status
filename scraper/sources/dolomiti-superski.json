@@ -1,0 +1,30 @@
+{
+  "id": "dolomiti-superski",
+  "name": "Dolomiti Superski",
+  "scope": "Dolomiten, Italien — Südtirol, Trentino, Veneto (12 Skigebiete)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/13798382"],
+  "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
+  "pistes_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
+  "kind": "json",
+  "headers": { "Accept": "application/json" },
+  "extract": {
+    "lifts": {
+      "root": "Items",
+      "name": "Shortname",
+      "status": "IsOpen",
+      "open": ["1"],
+      "closed": ["0"]
+    },
+    "pistes": {
+      "root": "Items",
+      "name": "Shortname",
+      "status": "IsOpen",
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dolomitisuperski.com)",
+  "notes": "The official aggregate status page https://www.dolomitisuperski.com/en/live-info/lifts is behind Cloudflare and answers a plain HTTP client with 403 'Sorry, you have been blocked' (checked from this machine, IPv4 and IPv6, and with browser headers). The same lift-by-lift status is published as open data: the Open Data Hub Tourism API imports the DSS dataset (importer source dss.lifts) with license CC0 and LicenseHolder dolomitisuperski.com. Every active DSS lift carries a top-level IsOpen boolean and a Shortname; the engine maps True/False to 1/0. 439 lifts across all twelve areas (regionId 1-12: Cortina, Kronplatz, Alta Badia, Val Gardena/Alpe di Siusi, Val di Fassa/Carezza, Arabba/Marmolada, 3 Zinnen, Val di Fiemme/Obereggen, San Martino, Rio Pusteria, Alpe Lusia, Civetta) — close to the 441 the official page totals. Cross-check on 13 Dec 2026 16:00: the official table summed to 364/441 open, this feed gave 351/439, area by area within a few lifts (Alta Badia 40/47 vs 44/53, Val Gardena 67/76 vs 71/79, 3 Zinnen 26/28 vs 26/30), so the feed lags the website by a handful of lifts rather than by days. Pistes come from the same dataset's 'slopes' tag in a second request; some slope names are numbers ('2000') and a handful of names repeat across areas, the generated ids stay unique. Lift names are the operator's Shortname; lift type would need Mapping.dss.lifttype_rid, which the engine cannot read from a nested object."
+}

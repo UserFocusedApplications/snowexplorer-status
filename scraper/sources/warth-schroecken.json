@@ -1,0 +1,42 @@
+{
+  "id": "warth-schroecken",
+  "name": "Warth-Schröcken",
+  "scope": "Vorarlberg, Österreich (Ski Arlberg)",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/3509387"],
+  "url": "https://www.warth-schroecken.at/de/winter/skigebiet/bahnen-lifte.html",
+  "pistes_url": "https://www.warth-schroecken.at/de/winter/skigebiet/pisten-skirouten.html",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div[data-state][class*=\"facilityItem\"]",
+      "name": ["[class*=\"title\"] span", "text"],
+      "status": ["[class*=\"state\"] p", "text"],
+      "status_attr": "data-state",
+      "kind": [],
+      "open": ["Geöffnet", "offen", "in Betrieb", "open"],
+      "closed": ["Geschlossen", "außer Betrieb", "closed"],
+      "skip": "^\\s*(Status|Titel|Bahn)\\s*$"
+    },
+    "pistes": {
+      "rows": "div[data-state][class*=\"facilityItem\"]",
+      "name": ["[class*=\"title\"] span", "text"],
+      "status": ["[class*=\"state\"] p", "text"],
+      "status_attr": "data-state",
+      "kind": ["[data-type]", "@data-type"],
+      "open": ["Geöffnet", "offen", "in Betrieb", "open"],
+      "closed": ["Geschlossen", "außer Betrieb", "closed"],
+      "skip": "^\\s*(Status|Titel|Bahn)\\s*$"
+    }
+  },
+  "engine_needs": [
+    "attribute_regex: the lift type exists only as an icon class on the row title (class=\"n3vzNG_icon icon-ski-chairlift6\"); a regex transform on an attribute would turn that into 'chairlift6'. Until then liftType stays null.",
+    "operator_timestamp: the page publishes its own 'Zuletzt aktualisiert am 13.12.2026, 19:00 Uhr' line (lastUpdatedDateString in the embedded RSC payload, not in a plain element), and 'kind: html' has no field to capture it, so operatorUpdatedAt stays null."
+  ],
+  "license": "Warth-Schröcken Tourismus — Liftstatus / Pisten & Skirouten",
+  "notes": "The resort's own status pages on warth-schroecken.at (Next.js, fully server-rendered — plain curl/urllib sees every row, the embedded RSC payload repeats the same list). Lifts from bahnen-lifte.html: the 15 facilities of the Warth-Schröcken area only; the sibling page ski-arlberg-bahnen-lifte.html lists the whole Arlberg and is deliberately not read. Both pages render one component per facility: div.h4sohq_facilityItem carrying data-state=open|closed, name in .h4sohq_title span, visible word in .bSotGq_label ('Geöffnet'/'Geschlossen'). The selectors are written as class-substring matches ([class*=\"facilityItem\"]) so a rebuild that changes the CSS-module hash keeps working; the exact current classes are h4sohq_facilityItem / h4sohq_title / bSotGq_label. data-state is read as the status because it is a plain attribute, not a hashed class; the visible label is the fallback. Pistes come from pisten-skirouten.html: 46 pistes and ski routes in the same component, difficulty in the type cell's data-type (easy-piste / medium-piste / difficult-piste2 / skiroute). Piste names carry no number and one row ('307 Sichelmahd') has its number baked into the title by the operator. liftType is left null on purpose: the lift page only exposes the type as an icon class (icon-ski-chairlift6) and the engine has no regex-on-attribute transform."
+}

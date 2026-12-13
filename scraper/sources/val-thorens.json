@@ -1,0 +1,31 @@
+{
+  "id": "val-thorens",
+  "name": "Val Thorens - Orelle",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/19757448"],
+  "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".prl__state-table-body > .prl__state-table-item:nth-child(1) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme", "hors saison"],
+      "unknown": ["prevision"]
+    },
+    "pistes": {
+      "rows": ".prl__state-table-body > .prl__state-table-item:nth-child(2) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme", "hors saison"],
+      "unknown": ["prevision"]
+    }
+  },
+  "license": "Les 3 Vallées live opening page",
+  "notes": "The first table body holds the 29 lifts including the Orelle sector, the second the 87 pistes. Prévision is a forecast for later today, not an open lift, so it is listed under unknown — without that the evening report would come out as 'every lift unknown' and be rejected."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "les-sybelles",
+  "name": "Les Sybelles",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/6960124"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": [],
+      "open": ["trail_opened"],
+      "closed": ["trail_closed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": [],
+      "open": ["trail_opened"],
+      "closed": ["trail_closed"]
+    }
+  },
+  "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)",
+  "notes": "Official Les Sybelles snow/opening bulletin served by Lumiplan for the whole linked area (Le Corbier, La Toussuire, Saint Sorlin d'Arves, Saint Jean d'Arves, Les Bottières). Server-rendered HTML: every lift and piste row carries the state only in an icon filename, hence status reads @src of img[alt='statut ouverture'] (…_trail_opened.svg / …_trail_closed.svg). Other states (scheduled, delayed, on_hold, out_period) deliberately stay unknown: a planned opening is not an open lift. The page repeats the blocks 'Remontées Mécaniques', 'Pistes et activités' and 'Liaisons' (ski links) per village, so the rows selectors use the :-soup-contains() pseudo-class on the preceding block title to keep lifts and pistes apart; ':has(img.img_type[src*=DOWNHILL_SKIING])' drops beginner areas, snowparks, sledging and snowshoe trails so the piste count matches the operator's own 121 downhill pistes. Lift names are the operator's own labels including the catalogue number and type abbreviation ('45-TSD SYBELLES EXPRESS', '43-TK BERGER'); the engine has no regex to strip them. liftType/piste kind are left null on purpose (kind: []): the type only exists as an icon filename ('image/type/DETACHABLE_CHAIRLIFT.svg') and the engine has no attribute transform. The bulletin lists the 55 facilities currently in the plan (38 open today); lifts withdrawn for the season do not appear at all."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "davos-klosters",
+  "name": "Davos Klosters Mountains",
+  "scope": "Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/9326273"],
+  "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
+  "pistes_url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos?active=slopes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.data-row--facilities",
+      "name": ["p.font-bold", "text"],
+      "status": ["div.state-circle", "@class"],
+      "kind": [".state-circle__icon", "@aria-label"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    },
+    "pistes": {
+      "rows": "div.data-row--slopes",
+      "name": ["p.font-bold", "text"],
+      "status": ["div.state-circle", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    }
+  },
+  "license": "Davos Klosters Mountains live info",
+  "notes": "One operator, six areas (Parsenn Davos, Parsenn Klosters/Gotschna, Jakobshorn, Rinerhorn, Pischa, Madrisa) on one page, grouped by h2 headings that are not rows. The state is the class on div.state-circle: is-open / is-closed (is-preparation can appear at season start; the generic vocabulary maps it to unknown). Pistes live on the same URL with ?active=slopes and are selected via div.data-row--slopes; their class list also carries the difficulty (is-easy/is-mediate/is-difficult), which does not interfere with the status words. Slope names are prefixed with their piste number."
+}

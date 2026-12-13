@@ -1,0 +1,65 @@
+{
+  "id": "zao-onsen",
+  "name": "Zao Onsen",
+  "scope": "Yamagata, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/488305112"
+  ],
+  "url": "https://zaomountainresort.com/area-information/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.tbl_ropeway tr",
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.jyoko",
+        "text"
+      ],
+      "kind": [],
+      "open": [
+        "平常運転",
+        "運行中",
+        "運転再開",
+        "営業中"
+      ],
+      "closed": [
+        "運休",
+        "運転見合わせ",
+        "本日営業終了",
+        "営業終了",
+        "クローズ"
+      ]
+    },
+    "pistes": {
+      "rows": "table.tbl_course tr:has(td.kahi)",
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.kahi",
+        "text"
+      ],
+      "kind": [],
+      "open": [
+        "滑走可"
+      ],
+      "closed": [
+        "滑走不可",
+        "閉鎖",
+        "クローズ"
+      ],
+      "skip": "^\\s*$"
+    }
+  },
+  "license": "Zao Onsen Ski Resort / Zao Ropeway Association daily slope report",
+  "notes": "One server-rendered page carries everything: table.tbl_ropeway lists the ropeway and lift lines (26 rows, status in td.jyoko), and the first table.tbl_course is the course list (24 rows, status in td.kahi). The page holds a second table.tbl_course with the same class for the six area weather rows, whose cells are td.weather/td.temperature/td.sekisetsu and carry no status — that is why the piste row selector requires :has(td.kahi) and not bare table.tbl_course (works with soupsieve 2.0 and newer, which the pinned beautifulsoup4 already installs). Lift vocabulary seen on the page: 平常運転 and 運行中 mean running, 運転見合わせ、運休中 and 本日営業終了 mean stopped; a bare \"-\" is pre-season and stays unknown. 運転中 is deliberately not listed as open because it would also match 運転中止. Piste vocabulary: 滑走可 / 滑走不可 / 閉鎖中. No JSON API: the WordPress REST API exposes the custom post types /wp-json/wp/v2/area and /wp-json/wp/v2/course-gelande, but their acf field is empty and the status columns are rendered server-side only; the Pods endpoints (/wp-json/pods/v1/*) answer 401. The zaoropeway.co.jp operation banner covers only the two ropeway lines and is not used, so the lifts are not split across two sources. 0 open lifts is the honest result in early season: with snow shortage every line reads 運休中 and every course 閉鎖中."
+}

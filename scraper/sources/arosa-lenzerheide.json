@@ -1,0 +1,35 @@
+{
+  "id": "arosa-lenzerheide",
+  "name": "Arosa Lenzerheide",
+  "scope": "Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/7119568"],
+  "url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergbahnen/Wintersportbericht",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#collapse-lifts div.facilities-arrange",
+      "name": ["span.facilities__name", "text"],
+      "status": ["span.anlagen-status i", "@aria-label"],
+      "kind": ["span.anlagen-cat i", "@aria-label"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"],
+      "skip": "^(Anlagen|Arosa|Lenzerheide)$"
+    },
+    "pistes": {
+      "rows": "#slopes div.arrange.arrange--middle",
+      "name": ["div.arrange-sizeFill", "text"],
+      "status": ["span.anlagen-status i", "@aria-label"],
+      "kind": ["span.anlagen-cat--difficulty__circle", "@aria-label"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"],
+      "skip": "^(Pisten|Arosa|Lenzerheide)$"
+    }
+  },
+  "license": "Arosa Lenzerheide Wintersportbericht",
+  "notes": "Single server-rendered page for both lift and piste status (Bergbahnen Arosa Lenzerheide AG). Status sits only in the aria-label of the check/cross icon ('geöffnet'/'geschlossen'; the legend also has 'in Vorbereitung', which falls through to unknown). Lift type and piste difficulty are read from the cat icon aria-labels. The per-lift accordions repeat a subset of the slopes; the piste rule reads only the '#slopes' card so nothing is counted twice. The operator's 'Letzte Aktualisierung' line is visible on the page but the html kind has no field for it."
+}

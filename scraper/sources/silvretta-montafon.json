@@ -1,0 +1,41 @@
+{
+  "id": "silvretta-montafon",
+  "name": "Silvretta Montafon",
+  "scope": "Montafon, Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539421257"
+  ],
+  "url": "https://www.silvretta-montafon.at/de/info-service/lift-info",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#facilities table.table--facilities tbody tr",
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:nth-of-type(2) div.d-flex.align-items-center", "text"],
+      "open": ["geöffnet", "offen"],
+      "closed": ["geschlossen", "außer Betrieb"],
+      "kind": [],
+      "skip": "^Einrichtung$"
+    },
+    "pistes": {
+      "rows": "#slopes table.table--facilities tbody tr",
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:nth-of-type(3) div.d-flex.align-items-center", "text"],
+      "open": ["geöffnet", "offen"],
+      "closed": ["geschlossen", "außer Betrieb"],
+      "kind": ["td:nth-of-type(2) div.d-flex.align-items-center", "text"],
+      "skip": "^Piste$"
+    }
+  },
+  "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)",
+  "engine_needs": [
+    "Lifts are split into four village sections (Schruns, Silbertal, St. Gallenkirch, Gaschurn) inside the same tab pane. The HTML rule has no way to carry the section heading into a per-lift field, so all 36 lifts come out with region=null even though the page states the sub-area for each one.",
+    "Each table header carries the operator timestamp ('13.12.2026 | 19:05 Uhr', identical for all tables). 'updated' only exists for kind=json, so operatorUpdatedAt stays null for this HTML source."
+  ],
+  "notes": "The lift and piste tables are server-rendered and sit in two Bootstrap tab panes: #facilities (4 tables, one per village) and #slopes (Hochjoch + Nova). Both tab panes also contain the same table class in other tabs (Rodeln, Wanderwege, Gastronomie, Verleih), so the pane id is what keeps the selector from swallowing hiking trails and restaurants. Row text reads 'Status geöffnet' / 'Status geschlossen' / 'Status in Vorbereitung'; the 'Status' prefix is harmless because the resort words match by substring, and 'in Vorbereitung' deliberately falls through to unknown. The piste list reuses one slope number for different difficulty grades (e.g. '21' and '30' appear twice, '20a' as leicht and as schwer with different statuses); the operator publishes them as separate rows and the engine cannot merge them, so 93 piste rows is the correct count even though there are fewer distinct slope numbers. Vermuntbahn and Schlepplift Silvrettasee (Silvretta-Bielerhöhe) are not operated by Silvretta Montafon and do not appear here."
+}

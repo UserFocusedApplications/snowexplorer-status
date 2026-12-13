@@ -1,0 +1,31 @@
+{
+  "id": "quatre-vallees",
+  "name": "4 Vallées",
+  "scope": "Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/660203241"],
+  "url": "https://thyon4vallees.ch/en/live",
+  "kind": "html",
+  "headers": { "Accept-Language": "en,de;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".thy_openingSectorBlock_container[id^=thy_collapse-lifts-] .thy_openingItem",
+      "name": [".thy_openingItem_name", "text"],
+      "status": ["i.thy_openingIcon", "@class"],
+      "open": ["thy_openingIcon-open"],
+      "closed": ["thy_openingIcon-close"],
+      "unknown": ["pending"]
+    },
+    "pistes": {
+      "rows": ".thy_openingSectorBlock_container[id^=thy_collapse-slops-] .thy_openingItem",
+      "name": [".thy_openingItem_name", "text"],
+      "status": ["i.thy_openingIcon", "@class"],
+      "open": ["thy_openingIcon-open"],
+      "closed": ["thy_openingIcon-close"],
+      "unknown": ["pending"]
+    }
+  },
+  "license": "Thyon 4 Vallées live bulletin",
+  "notes": "One document covers all seven sectors (Verbier, Nendaz, Mont Fort, Thyon, Bruson, Savoleyres, Veysonnaz). The status is a class name; 'pending' must be listed under unknown because 'thy_openingIcon-pending' would otherwise match 'open' inside the word 'opening'. Piste blocks use the same item class and are told apart only by the container id prefix."
+}
