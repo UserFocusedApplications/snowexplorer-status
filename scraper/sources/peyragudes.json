@@ -1,0 +1,38 @@
+{
+  "id": "peyragudes",
+  "name": "Peyragudes",
+  "scope": "Peyresourde (Hautes-Pyrénées) & Les Agudes (Haute-Garonne), Pyrénées, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/2881648"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=peyragudes&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine, Peyragudes (Lumiplan)",
+  "notes": "Peyragudes' own snow-and-opening board — the Lumiplan bulletin the station publishes (title 'Bulletin Neige Peyragudes', logo image/logo/peyragudes/logo.jpg). Server-rendered: curl returns the whole report, no JavaScript, no cookie, no XHR token, so no browser is needed. The station's own page peyragudes.com/infos-neige prints an empty <section class=\"mod_infos_neige\"> and fills it from infos_neige.js, which calls api.n-py.com/resorts/fce721dc-118a-4e96-992c-482dcb1faa07 — that answer (no auth, marked 'deprecated' v1) carries exactly these 19 lifts and 46 downhill trails, the same names including the operator's trailing dots ('Cap de Pales.', 'Serias.', 'Carrousel.', 'Blanche Neige.'), every row OUT_OF_PERIOD and liftsOverall opened 0, so the board and the page the station shows its guests agree row for row. Layout: one div.meteo_card per area (Agudes Bas, Cimes, Nouvelles Glisses, Peyresourde Bas, Serre Doumenge, plus the summer 'Bikepark' and 'Vallee Blanche' cards), each starting with a div.POI_title heading ('Remontées Mécaniques' or 'Pistes et activités') immediately followed by a div.liaisons of div.POI_info rows, the name in span.nom. The state exists ONLY in the filename of img[alt='statut ouverture'] (image/etats/lp_runway_trail_*.svg); the row text is the name plus opening hours ('09:00 - 16:00', '10:00 - 17:30'), so reading text would read hours instead of a status. The board's own legend: lp_runway_trail_opened = Ouvert; lp_runway_trail_closed = Fermé, lp_runway_trail_out_period = Hors période and lp_runway_trail_on_hold = Arrêt, all three closed (the lift is not running); lp_runway_trail_scheduled = Prévision and lp_runway_trail_delayed = Retardé stay unknown, because a planned opening is not an open lift — the stance FINDINGS.md records for the French boards. Lift type and piste colour come from the same img.img_type icon (DETACHABLE_CHAIRLIFT, CHAIRLIFT, SURFACE_LIFT, MAGIC_CARPET, GONDOLA / GREEN, BLUE, RED, BLACK). The board lists the operator's complete catalogue: 19 lifts — 4 télésièges débrayables (Cap de Pales, Privilege, Serias, Serre Doumenge), 5 télésièges (Flamme, Lac, Cimes, Cabanou, Carrousel), 6 téléskis (Barbioules Ad 1, Soulas, Teleski Snowpark des Aigles, Plateau, Boum, des 1000), 3 tapis (Barbioules Enf 1, Aladin, Blanche Neige), 1 télécabine (Skyvall) — the exact 4/5/6/3/1 breakdown N'PY's liftsOverall prints against total 19. Pistes: the DOWNHILL_SKIING rows are 46 — 6 green, 21 blue, 13 red, 6 black — N'PY's detailsByTrailType DOWNHILL total 46 and the same 6/21/13/6 by difficulty. The queue's 23 lifts are the OSM count of relation/2881648 (16 named aerialway ways in today's OSM data) and its 93 pistes are OSM segments, not this report. The other 35 rows on the page are the 19 lifts plus 16 non-piste activities — 11 bike-park lines (DOWNHILL_MOUNTAIN_BIKING_*, MTB_ENDURO_*), 1 snowpark line, 2 fun zones, 2 sledging hills — excluded by requiring DOWNHILL_SKIING in the icon, so a summer VTT trail never lands in the piste list. The board's 'État du domaine' piste counter reads 0/45 (12 red) against 46 rows, the usual Lumiplan counter-vs-row difference; the build follows the rows. Timing: written on 13/12/2026 with the season not yet open (the station had postponed its opening), the board renders every lift and piste as 'Hors période' — 0 open, 19 closed, 46 closed — which is the resort's real state and matches N'PY's openingStatus false and liftsOverall opened 0. zero_open_ok is set because outside operating hours the board flips every row back to Hors période or Fermé, so every evening run legitimately reports 0 open. Caveat: on this all-out-of-period page the lift counter prints 19/19 at 100 % while each of its own rows says Hors période (on Praz de Lys the same counter counts only the rows inside the current period), so that counter is Lumiplan bookkeeping, not state; the rows — confirmed by N'PY's opened 0 — are what this file publishes. The operator stamp 'Mis à jour le 13/12/2026 à 23:33' sits in span.intro_maj and is selected, but it is French prose and normalise_timestamp accepts only ISO 8601, so operatorUpdatedAt comes out null (N'PY's JSON carries the same instant as an epoch-millisecond updatedAt, which a dotted-path 'updated' could not turn into ISO either).",
+  "engine_needs": [
+    "A format option for `updated`: the board stamps itself in prose ('Mis à jour le 13/12/2026 à 23:33', day-first, local time) and normalise_timestamp accepts only ISO 8601, so operatorUpdatedAt stays null although the page carries an operator timestamp. An `updated` object with a strptime format (selector, pattern, format '%d/%m/%Y à %H:%M', timezone) would let every Lumiplan-HTML source keep the stamp."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "flumserberg",
+  "name": "Flumserberg",
+  "scope": "Heidiland, St. Gallen, Schweiz — Unterterzen, Tannenheim, Tannenboden, Maschgenkamm",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9053173"
+  ],
+  "url": "https://www.flumserberg.ch/de/informationen/Geoeffnete-Anlagen/Winter",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#facilities-lifts table.facility-table tbody tr",
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4) .status",
+        "@class"
+      ],
+      "open": [
+        "status--success"
+      ],
+      "closed": [
+        "status--error"
+      ],
+      "unknown": [
+        "status--info"
+      ],
+      "kind": [
+        "td:nth-of-type(2) span",
+        "@title"
+      ]
+    },
+    "pistes": {
+      "rows": "#facilities-slopes table.facility-table tbody tr",
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4) .status",
+        "@class"
+      ],
+      "open": [
+        "status--success"
+      ],
+      "closed": [
+        "status--error"
+      ],
+      "unknown": [
+        "status--info"
+      ],
+      "kind": [
+        "td:nth-of-type(2) span",
+        "@title"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Live-Anlagenstatus der Bergbahnen Flumserberg AG",
+  "notes": "Operator's own live status page (server-rendered HTML, no JS needed). The page carries one div.facility-item per category, each with a table.facility-table; the lift table is #facilities-lifts ('Anlagen', 17 installations) and the piste table is #facilities-slopes ('Pisten', 57 rows). State exists only as the class of the status div in the fourth cell: status--success = geöffnet, status--error = geschlossen, status--info = in Vorbereitung (mapped to unknown, never open). The type cell (second column) has a German 'title' attribute — 8er-Gondel, 4er-Sessellift, Skilift, Förderband for lifts and rot/blau/schwarz for pistes — read as kind. Each table ends with an aria-hidden legend row (colspan=4) listing the three states; it has no third cell, so the engine drops it through its empty name. The page's own counter 'offene Anlagen 13/17' and '42/65 km' match the extracted rows. No operator timestamp: the report only prints the prose date 'Winterbericht vom Sonntag, 13. Dezember 2026', which is not an ISO time, so operatorUpdatedAt stays null instead of inventing one. zero_open_ok is set because the domain closes every lift at night (last lift up 17:50) and the status page then reports 0/17 open. Counts differ from the queue on purpose: OSM maps 24 aerialways (counting e.g. both SeeJet sections and carpets the operator folds into 'Übungsland') and 192 piste ways, while the operator's own report lists 17 installations and 57 pistes (including the two Übungsland entries); the operator's list is kept verbatim."
+}

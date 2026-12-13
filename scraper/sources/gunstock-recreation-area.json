@@ -1,0 +1,34 @@
+{
+  "id": "gunstock-recreation-area",
+  "name": "Gunstock Mountain Resort",
+  "scope": "New Hampshire, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/47798396"],
+  "url": "https://gunstock.com/winter/snow-report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "article.SnowReport-Lift",
+      "name": ["h3.SnowReport-feature-title", "text"],
+      "status": [".SnowReport-item-status .SnowReport-sr-label", "text"],
+      "kind": [".SnowReport-item-type .SnowReport-sr-label", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on delay", "delay opening", "delay"]
+    },
+    "pistes": {
+      "rows": "article.SnowReport-Trail",
+      "name": ["h3.SnowReport-feature-title", "text"],
+      "status": [".SnowReport-item-status .SnowReport-sr-label", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on delay", "delay opening", "delay"],
+      "skip": "^Route \\d"
+    }
+  },
+  "license": "Gunstock Mountain Resort's own snow report",
+  "notes": "Operator's own snow report, fully server-rendered (static HTML, no JS needed). Lifts are <article class=\"SnowReport-Lift\"> with h3.SnowReport-feature-title and two icon/label spans: the status span .SnowReport-item-status .SnowReport-sr-label says Open / Closed / On Delay, and .SnowReport-item-type .SnowReport-sr-label names the lift type (Quad, Triple, Surface Lift), so liftType comes from a pure status/type selector. Trails use the same shape as article.SnowReport-Trail, but the operator groups them into separate sections by difficulty (Easier 7, Moderate 25, Advanced 15, Expert Only 6, Terrain Park 2, Uphill Routes 3 = 58 rows). Difficulty lives only in the section heading, never in the row, so piste kind is not available to the engine. The 3 uphill routes carry the same SnowReport-Trail class and are dropped with skip ^Route \\d; the 2 terrain-park rows (Blundersmoke, Sidearm) are real named trails and are kept. The operator's 'Trails Open 0 of 44' counter counts unique trails while the list splits Upper/Middle/Lower segments, so 55 listed piste rows against a 44 counter is expected. Lift roster is the resort's 8 (E.Z. Carpet, Panorama, Penny Pitou Silver Medal, Pistol, Ramrod, Tiger, Tubing Carpet, Wonder Carpet); OSM maps 23, surface/tubing carpets included, but the operator publishes 8. zero_open_ok is set: the area closes every lift at the end of the operating day, so the evening report is legitimately all-closed. The 'Updated' stamp (dl.date-info dd, e.g. 12/10/2026 08:06am) is US prose and the engine's normalise_timestamp cannot turn it into ISO, so no updated rule is declared rather than emitting a null operatorUpdatedAt claim."
+}

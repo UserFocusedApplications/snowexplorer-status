@@ -61,6 +61,30 @@ Die japanischen Statusseiten taggen jede Zeile mit ihrem Teilgebiet
 (`li.liftArea_node`), aber HTML-Regeln können kein `region` setzen. Als `kind` gelesen würde
 es den Lifttyp überschreiben, also bleibt die Information draußen.
 
+## 7. Ein Gebiet ohne Tabelle ist nicht dasselbe wie ein Gebiet ohne Lifte
+
+Aramón (Formigal, Candanchú-Nachbar) veröffentlicht bei geschlossener Station eine Seite ohne
+Lift- und Pistentabelle — nur „Estación cerrada" und ein Datum. Die Tabelle erscheint erst,
+wenn geöffnet ist. Die einzige Tabelle mit Zeilen ist der Reiter „Previsión de fin de semana",
+und der ist eine veraltete Planung: Er hätte 12 von 22 Liften als offen gemeldet, während der
+Betreiber die Station geschlossen hat.
+
+Die Engine kennt nur „keine Zeilen gelesen" und behandelt das je nach `allow_no_lifts` als
+Fehler oder als leeren Bericht. Was fehlt, ist eine Regel für eine Gebietsebene: Wenn ein
+Element mit einem Schließwort vorhanden ist und die Tabellen fehlen, sind alle bekannten
+Anlagen zu. Das ist kein Sonderfall von Formigal — es ist das Muster jeder Station zwischen
+Saisons.
+
+## 8. Schwierigkeit aus einer Abschnittsüberschrift
+
+Gunstock listet die Pisten in Abschnitten (Easier / More Difficult / Most Difficult / Expert
+Only / Terrain Park), und die Schwierigkeit steht nur in der Überschrift, nie in der Zeile.
+HTML-Regeln können keine Überschrift in ein Feld der folgenden Zeilen erben, also bleibt
+`kind` bei allen Pisten leer.
+
+Dasselbe Muster haben andere Betreiber mit Tabellen pro Kategorie. Eine Regel „Feld aus der
+nächstgelegenen vorherigen Überschrift" würde es für alle lösen.
+
 ## Ausfälle ohne Engine-Bedarf
 
 Diese fünf Gebiete haben keine Statusseite, die man lesen könnte — daran ändert keine
@@ -73,3 +97,6 @@ Engine-Fähigkeit etwas:
 | Plai (Ukraine) | Betreiber veröffentlicht nur Schneehöhe und eine Karte ohne Statusfeld |
 | Espace Liberté | DigiSnow/MQTT (siehe Punkt 1) |
 | Ax 3 Domaines | DigiSnow/MQTT (siehe Punkt 1) |
+| Chamrousse | DigiSnow/MQTT (siehe Punkt 1) — fünfte Station dieser Art |
+| Formigal | Station geschlossen, Betreiber veröffentlicht dann keine Tabelle (siehe Punkt 7) |
+| Skilift Kapellenberg | Ein einzelner Schlepplift in Sankt Englmar, Bayern — keine Statusseite, nur eine Schneetelefon-Nummer. Die Koordinaten in der Ziel-Liste (Tirol) waren falsch, der Eintrag stammt aus dem Bundle |

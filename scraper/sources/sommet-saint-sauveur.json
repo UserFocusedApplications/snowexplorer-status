@@ -1,0 +1,32 @@
+{
+  "id": "sommet-saint-sauveur",
+  "name": "Sommet Saint-Sauveur",
+  "scope": "Laurentides, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["way/397901813"],
+  "url": "https://www.sommets.com/fr/quoi-faire/ski-et-planche/conditions-des-pistes/?isNight=false",
+  "kind": "browser",
+  "wait_for": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"]",
+  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"][data-summary*=\"Sommet Saint-Sauveur\"] div[data-lift-content] div.group.grid",
+      "name": ["div.font-semibold", "text"],
+      "status": ["span.material-symbols-outlined", "text"],
+      "open": ["check_circle"],
+      "closed": ["do_not_disturb_on"]
+    },
+    "pistes": {
+      "rows": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"][data-summary*=\"Sommet Saint-Sauveur\"] div[data-trail-content] div.group.grid",
+      "name": ["div.font-semibold", "text"],
+      "status": ["span.material-symbols-outlined", "text"],
+      "kind": ["img", "@alt"],
+      "open": ["check_circle"],
+      "closed": ["do_not_disturb_on"]
+    }
+  },
+  "license": "Sommet Saint-Sauveur — conditions des pistes et remontées, Les Sommets",
+  "notes": "Operator is Les Sommets (sommets.com); Sommet Saint-Sauveur is one of six mountains on the shared /conditions-des-pistes page. The tables are Vue-rendered: the served HTML only carries the rows as escaped JSON in data-lift-items / data-trail-items attributes, so kind is browser. The page duplicates every mountain block for desktop and mobile (same data-element-udi, mobile copy inside div[id^='mobile-'] display:none), so the row selector is pinned to the div[id^='desktop-'] copy or every lift arrives twice. Each rendered row carries its state as a Material Symbols ligature in span.material-symbols-outlined: check_circle = open, do_not_disturb_on = closed. Lift names come from div.font-semibold; piste difficulty from the alt of the row's difficulty icon (Facile / Difficile / Très difficile). The report has a day/night switch whose own toggle writes ?isNight= into the URL; the URL here pins isNight=false so the report is the day table that the mountain pages quote (3/9 lifts, 4/41 pistes on 2026-12-13). Without the parameter the block mounts with the server's data-is-night-prop (true in the evening) and reports night-only statuses (2/9 lifts, 0/28 pistes), which understates the mountain. zero_open_ok is set because outside operating hours the day table empties. The operator publishes 9 lifts and 41 pistes; the queue's 24 lifts / 60 pistes are OSM counts that include segments and installations the resort does not list. The browser path cannot carry 'updated', so operatorUpdatedAt stays null."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cimone",
+  "name": "Cimone",
+  "scope": "Comprensorio del Cimone — Cimoncino, Lago della Ninfa, Le Polle, Passo del Lupo, Montecreto, Sestola — Emilia-Romagna, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/4005633"],
+  "url": "https://www.cimonesci.it/impianti-aperti/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "#impianti_risalita table.single-contenitore tr.standard-row",
+      "name": ["td.text-start", "text", "^\\s*\\d+\\.\\s*(.+?)(?:\\s+-\\s+(?:Seggiovia|Tappeto|Pista Bob|BUS|Orari)\\b|\\s+(?:BUS|Orari|pausa)\\b|$)"],
+      "status": ["td.text-end", "text"],
+      "kind": ["td.text-start", "text", "\\s-\\s(Seggiovia[^-]*|Tappeto di risalita[^-]*|Pista Bob|BUS)"],
+      "open": ["aperto"],
+      "closed": ["chiuso"]
+    },
+    "pistes": {
+      "rows": "#piste table.single-contenitore tr.standard-row",
+      "name": ["td.piste-text div.text", "text", "^\\s*\\d+\\.\\s*[“\"]?(.+?)[”\"]?\\s*$"],
+      "status": ["td.text-end", "text"],
+      "kind": ["td.piste-text div[class^=\"pallino\"]", "@class", "pallino_(\\w+)"],
+      "skip": "PISTA DA BOB",
+      "open": ["aperto"],
+      "closed": ["chiuso"]
+    },
+    "updated": {
+      "selector": "div.aggiornato-il-content .etichetta:nth-of-type(2)",
+      "pattern": "\\d{2}/\\d{2}/\\d{4}.*"
+    }
+  },
+  "license": "Resort's own report — Consorzio del Cimone (cimonesci.it), pagina «Impianti aperti»",
+  "engine_needs": [
+    "prose date rewrite: the operator stamp is '13/12/2026 ore 8,10' (also '… ORE 15,00' and '… ore 8.30'), read by the rule but nulled by normalise_timestamp, so operatorUpdatedAt/reportedAt stay null as in the other dd.mm.yyyy sources.",
+    "region (area name) for kind=html: the lift and piste tables group their rows under tr.table-title headers (CIMONCINO, LAGO DELLA NINFA, LE POLLE, MONTECRETO, PASSO DEL LUPO, SESTOLA) and extract_html has no counterpart to the JSON rule's region field, so all rows carry region=null."
+  ],
+  "notes": "Offizielle Statusseite des Consorzio del Cimone (cimonesci.it, Menuepunkt 'Impianti aperti'), serverseitig gerendert (WordPress + Plugin piste-impianti/pei). Die fuenf Tabellen liegen alle im selben HTML in Bootstrap-Tabs: #impianti_risalita (Lifte), #piste, #collegamenti, #snowpark, #bob — die Tab-Panes werden nur per CSS-Klasse fade gezeigt, also muss jeder Selektor auf seine Pane eingegrenzt werden; 'table.single-contenitore tr.standard-row' allein mischt alle fuenf Tabellen. Die Bereichsueberschriften (CIMONCINO, LAGO DELLA NINFA, LE POLLE, MONTECRETO, PASSO DEL LUPO, SESTOLA) sind tr.table-title und fallen durch tr.standard-row heraus. Status steht als Betreiber-Wort (APERTO/CHIUSO) in der zweiten Zelle td.text-end; offene Zeilen faerben sie zusaetzlich inline gruen ein, geschlossene nicht — der Text genuegt, es wird bewusst nicht die Farbe gelesen. Lifte: die Namenszelle enthaelt auch Typ und Oeffnungszeiten ('4. La Capanna 2 - Tappeto di risalita COPERTO - Orari : Feriali 9.00/16.00 - Festivi 8.30/16.30'), deshalb schneidet ein Dritt-Element-Regex Nummer und alles ab dem Typ/Orari ab; 'Polle - Valcava' und 'Cervarola - Grotti' behalten ihren Bindestrich, weil nur die bekannten Typwoerter (Seggiovia, Tappeto, Pista Bob, BUS, Orari) den Schnitt beginnen — '22. Seggiovia Stellaro' behaelt 'Seggiovia', weil der Betreiber den Typ dort ohne Bindestrich in den Namen schreibt, und 'Tappeto Lago della Ninfa' bleibt vom Sessel 'Lago della Ninfa' unterscheidbar. Pisten: Namen in div.text, Nummer abgeschnitten, Anfuehrungszeichen von '19. “Razzo”' entfernt. Schwierigkeit steckt nur in zwei div.pallino_*-Punkten pro Zeile (pei.min.css: 15px-Kreise schwarz/rot/blau); wo beide abweichen (Delle Aquile, Razzo, Del Lago: nera+rossa) wird der erste, also der schwierigere, genommen. '14. Colombaccio PISTA DA BOB' wird per skip verworfen (Bobbahn, steht im Pistentab nur mit). Nicht gelesen: #collegamenti (7 Verbindungspisten zwischen den vier Stationen), #snowpark und #bob — eigene Tabs, der Pistentab ist die Pistenliste des Betreibers. Stand 13 Dec 2026 21:00: 12/18 Lifte offen (6 zu: Stellaro, Cervarola-Grotti, Colombaccio, Esperia, Pian del Falco-Passo del lupo, Sestola Pian del Falco) und 11/26 Pisten offen; die Betreiber-Seite ist mit 'Aggiornato il 13/12/2026 ore 8,10' gestempelt, und firenzemeteo.net meldet fuer den 12. Dezember dieselben 12 Impianti und 11 Piste — unabhaengige Bestaetigung. Die 25 Lifte / 88 Pisten aus der Queue sind Katalogwerte (OSM-Wege, inkl. Montecreto/Tapis und Pistenvarianten); der Betreiber fuehrt live 18 Lifte und 26 Pisten, mehr Zeilen mit Status gibt es auf der Seite nicht. zero_open_ok wird NICHT gesetzt: der Bericht ist ein Tagesplan, der morgens aktualisiert wird, und Wayback-Schnappschuesse mitten in der Nacht (15.01.2026 23:09 UTC, Stempel '15/01/2026 ore 8.30', 42x APERTO; 06.12.2025 19:23 UTC, Stempel '06/12/2025 ORE 15,00', 22x APERTO) zeigen, dass die Liftstatus ueber Nacht nicht auf CHIUSO zurueckgesetzt werden — ein Abendlauf kollabiert also nicht auf null offene Lifte."
+}

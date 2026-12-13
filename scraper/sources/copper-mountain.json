@@ -1,0 +1,32 @@
+{
+  "id": "copper-mountain",
+  "name": "Copper Mountain",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/531005986"],
+  "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
+  "lifts_urls": ["https://api.coppercolorado.com/api/v1/dor/agent-friendly/lifts"],
+  "pistes_url": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/trails",
+  "kind": "text",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "scheduled", "opening soon", "hold", "tbd"]
+    },
+    "pistes": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!\\s*Summer Hike Park\\b)(?!\\s*Rocky Mountain Coaster\\b)(?![^|\\n]*\\|\\s*(?:Mountain Biking|Hiking|Cross Country Skiing|Uphill Trails)\\s*\\|)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "scheduled", "opening soon", "hold", "tbd"]
+    }
+  },
+  "license": "Copper Mountain's own lift and trail report",
+  "notes": "The operator's status page https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/ is a client-rendered Gatsby app (no lift names in the HTML), but the page itself advertises two agent-friendly endpoints on the operator's own domain that answer Markdown tables: api.coppercolorado.com/api/v1/dor/agent-friendly/lifts (23 lifts) and .../trails (202 rows). Same Dor platform as Snowbird, same table shape: column 1 name, column 2 sector, column 3 status, column 4 lift type / trail difficulty. The header row is excluded by the negative lookahead on 'Name' and the Markdown separator row fails the letter requirement on the status group. 'expected' (Sierra, and three trails) is a planned opening, so it is listed as unknown; the operator's published words are open/closed/expected. The trails feed is year-round and mixes in summer terrain: 6 Cross Country Skiing, 8 Uphill Trails, 13 Mountain Biking and 3 Hiking rows, plus 'Summer Hike Park' and the 'Rocky Mountain Coaster' attraction, are excluded by the negative lookaheads so only alpine pistes and Woodward terrain parks (170 rows) are reported; keep that exclusion if the pattern is edited. Neither endpoint publishes an update stamp, so operatorUpdatedAt stays empty. zero_open_ok is set because Copper runs no night skiing and every lift stops by 17:00, so an all-closed evening report is legitimate rather than a broken extraction (the 05:00 MT snapshot still carried 12 open lifts from the previous operating day, so the report is manually maintained rather than automatically zeroed). In summer the feed switches to three summer lifts and the piste count collapses, which the lift-count guard would reject in favour of the previous winter file."
+}

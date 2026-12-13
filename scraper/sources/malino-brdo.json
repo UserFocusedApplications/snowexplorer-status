@@ -1,0 +1,30 @@
+{
+  "id": "malino-brdo",
+  "name": "Malinô Brdo",
+  "scope": "Liptov, Slovensko",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": ["relation/14610303"],
+  "url": "https://skipark.sk/stredisko/skipark/zjazdovky/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sk,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.widget_lanovky table.table-bordered tbody tr, div.widget_vleky table.table-bordered tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:last-child i", "@class"],
+      "open": ["check-circle"],
+      "closed": ["times-circle"]
+    },
+    "pistes": {
+      "rows": "div.widget_zjazdovky table.table-bordered tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:last-child i", "@class"],
+      "open": ["check-circle"],
+      "closed": ["times-circle"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Malinô Brdo ski & bike park (Skipark RK, s.r.o.) – Prevádzka strediska",
+  "notes": "The operator's own status page is skipark.sk/stredisko/skipark/zjazdovky ('Prevádzka strediska', linked in the site's main menu); skipark.sk/stredisko/skipark/lanovky does not exist and silently serves the homepage. The page is a server-rendered WordPress/SiteOrigin layout: curl gets the full tables, no JavaScript and no XHR endpoint involved. Lifts are split over two tables with identical markup — 'Lanové dráhy' (A cable car, B chair) in div.widget_lanovky and 'Vleky' (C–H) in div.widget_vleky — so one comma selector reads both, giving the operator's 8 lifts. The state exists only as a Font Awesome icon in the last cell (desktop column): fa-check-circle-o = open, fa-times-circle-o = closed; the mobile status column cannot be used because rows with missing values insert an extra empty cell (Malinová in the piste table has 12 cells instead of 11). Pistes are in div.widget_zjazdovky, restricted to table.table-bordered because the same panel ends with a difficulty legend table (class 'table' only) whose rows would otherwise arrive as pistes. Header rows sit in tbody as all-th rows, so td:nth-child(3) finds no name and they drop out. The piste difficulty is not read: it lives in the same icon-class form (lahk/stred, hard has no word) in Slovak, and the engine cannot map it to the app's vocabulary. No operator timestamp is published (the header only says 'live'), so 'updated' is omitted. On 2026-12-13 23:35 the page read 3/8 lifts open (A, B, LV P1) and 2/9 pistes (1a Hlavná, 7 Malinová), matching the site's own header counters 1/1 + 1/1 + 3/7 and openlifts.com's '3 z 8 lanoviek / 2 z 10 km' for the day. zero_open_ok is set because the resort is a day area (8:30–15:30, per the page's own Prevádzkové hodiny) that runs no lifts at night and closes entirely between operating days — the page itself announces 'V termíne 14. – 18. decembra je stredisko mimo prevádzky'. The queue's 23 lifts / 41 pistes are OSM way counts, not the operator's inventory (8 lifts, 9 pistes); the operator's own site describes 1 cabin car, 1 chair and 5 surface lifts on ~10 km of pistes, so the extra OSM rows are piste segments and lift segments, not missing lifts."
+}

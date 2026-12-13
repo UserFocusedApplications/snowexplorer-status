@@ -1,0 +1,32 @@
+{
+  "id": "ski-gastein-schlossalm-angertal-stubnerkogel",
+  "name": "Ski Gastein - Schlossalm/Angertal/Stubnerkogel",
+  "scope": "Schlossalm, Angertal, Stubnerkogel — Bad Hofgastein / Bad Gastein, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/14367673"],
+  "url": "https://www.skigastein.com/lifte-pisten-winter/",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.liftresortwrap.resort-SAS table.lifttable tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(1) div", "@title"],
+      "kind": ["td:nth-child(2) img", "@src", "liftimg/([^/]+)\\.svg"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "div.sloperesortwrap.resort-SAS table.lifttable tr",
+      "name": ["td:nth-child(4)", "text", "^([^|]*?)(?:\\s*\\|.*)?$"],
+      "status": ["td:nth-child(1) div", "@title"],
+      "kind": ["td:nth-child(2) div.slopecat", "@class", "slopecat([A-Za-z-]+)"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Lift- und Pistenstatus der Gasteiner Bergbahnen AG (skigastein.com)",
+  "notes": "Die offizielle Statusseite der Gasteiner Bergbahnen, /lifte-pisten-winter/, ist serverseitig gerendert (Fluid-CMS, kein JavaScript nötig, ~1,6 MB HTML) und enthält alle vier Teilgebiete als eigene Blöcke: div.resortwrap.resort-SAS (Schlossalm-Angertal-Stubnerkogel), -SG (Sportgastein), -GK (Graukogel), -DG (Dorfgastein/Großarltal), jeweils getrennt für Lifte (liftresortwrap) und Pisten (sloperesortwrap). Gelesen wird nur resort-SAS; das ist wichtig, weil die Dorfgastein-Tabellen auf der Seite doppelt vorkommen (zweimal 17 Lift- und zweimal 37 Pistenzeilen) — die SAS-Tabellen stehen je einmal da. Der Status existiert auf der Seite nur als Icon-Div, nicht als Text: div.openlifts mit title=\"geöffnet\" bzw. div.closedlifts mit title=\"geschlossen\"; auf der ganzen Seite gibt es keinen dritten Zustand (13.12.2026: 77 openlifts, 94 closedlifts). Der Lifttyp steht im Icon-Dateinamen unter /fileadmin/templates/ext/webx_xml2fluid/liftimg/<Typ>.svg (Gondelbahn, 4erSessellift, 6erSessellift, 2erSessellift, Schlepplift, Zauberteppich; Übungslift Judau hat die Datei bungslift.svg), die Pistenschwierigkeit in der Klasse slopecatRote/Blaue/Schwarze Piste bzw. slopecatSkiroute/slopecatPistentouren-Route. Abgeglichen mit dem eigenen intermaps-Feed, den dieselbe Seite einbettet (winter.intermaps.com/ski_gastein/data, 13.12.2026 17:05): Liftstatus stimmen Status für Status überein (11 von 17 offen, Stand 17:05); zwischen 17:05 und 23:37 stieg die Zahl der offenen SAS-Lifte auf der Seite von 11 auf 13 — die Tabelle wird also auch nach Betriebsschluss gepflegt und fällt nachts nicht auf 0; zero_open_ok deckt die Tage ab, an denen wirklich keine Anlage läuft (Saisonstart, Unwetter). Der Feed führt 18 SAS-Anlagen und nennt zusätzlich '18 Übungslift Wolfstalllift' (offen) und 'Bellevue Alm' (geschlossen), die die HTML-Tabelle gar nicht listet — gelesen wird die veröffentlichte Tabelle, deshalb 17 Zeilen. Die Pisten stehen zur Prüfzeit alle auf geschlossen, im Feed genauso; die Betreiber-PDF sagt 'Pisten täglich ab 17 Uhr geschlossen', die Pistenzeile ist also nach Betriebsschluss legitim leer. 'Schlossalm-Aeroplan | Bad Hofgastein' ist eine Pistentouren-Route, deren Zelle den Ort mit Pipe anhängt; der Name-Regex schneidet nur diesen Suffix ab, alle anderen Namen bleiben unverändert. Die Seite druckt keinen Zeitstempel — operatorUpdatedAt bleibt deshalb null (der intermaps-Feed hätte lastUpdate, wird hier aber nicht gelesen). zero_open_ok, weil alle Anlagen spätestens um 16:00 schließen und die Seite danach bzw. vor Saisonbeginn ehrlich 0 offene Lifte zeigt. Liftnamen enthalten die Anlagennummer der Betreiberliste ('1 Schlossalmbahn I'), Pisten Namen ohne Nummer, weil die Nummer in einer eigenen Zelle steht."
+}

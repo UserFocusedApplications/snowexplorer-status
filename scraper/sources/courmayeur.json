@@ -1,0 +1,36 @@
+{
+  "id": "courmayeur",
+  "name": "Courmayeur",
+  "scope": "Valle d'Aosta, Italia — Courmayeur Mont Blanc (Checrouit, Val Veny, Dolonne, Skyway)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/447819146"],
+  "url": "https://public.lumiplay.link/bulletin/v1/bulletin/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT",
+  "kind": "json",
+  "headers": { "Accept": "application/json", "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "root": "sections[*].resorts[*].sectors[*].pois[*].items[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "liftType",
+      "filter": { "type": ["SKI_LIFT"] },
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["SCHEDULED", "UNKNOWN"]
+    },
+    "pistes": {
+      "root": "sections[*].resorts[*].sectors[*].pois[*].items[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "trailLevel",
+      "filter": { "type": ["TRAIL"], "trailType": ["DOWNHILL_SKIING"] },
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["SCHEDULED", "UNKNOWN"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Courmayeur Mont Blanc Funivie — Bollettino invernale «Piste e impianti di risalita» (Lumiplay/PublicSoft bulletin)",
+  "notes": "Human page: https://www.courmayeur-montblanc.com/meteo-cam/ (Courmayeur Mont Blanc Funivie), whose 'Piste e impianti' link opens https://lumiplay.link/report/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT — the operator's own live bulletin. That page is an Angular shell (<app-root>, main-KIRFPIGB.js) that fills from the public bulletin service; /report/assets/config/config.json names https://public.lumiplay.link as publicServerUrl and the bundle's bulletin service builds '/bulletin/v1' + '/bulletin/{id}?locale=…', which is the JSON read here (HTTP 200, ~10 KB). Sections[] holds WEATHER, TOTALS and POI; the POI section is 'Piste e impianti di risalita' with resorts[0].sectors[] = Val Veny, Checrouit, Skyway Monte Bianco, each sector carrying pois[] with one items[] array per kind. The root wildcard chain reaches every item in every sector; 'filter' then keeps type SKI_LIFT for lifts and type TRAIL + trailType DOWNHILL_SKIING for pistes, which drops the '26 - Snow Park' row (trailType SNOWPARK) and gives exactly the 38 downhill pistes the bulletin's own totals card prints. 'kind' reads liftType (TRAM/GONDOLA/CHAIRLIFT/SURFACE_LIFT/MAGIC_CARPET) and trailLevel (BLUE/RED/BLACK) — the same vocabulary the Lumiplan/Lumiplay boards carry in their icon filenames. Status is openingStatus, only OPEN/CLOSED in this feed; SCHEDULED/UNKNOWN are mapped to unknown rather than guessed. The report also covers the two Skyway Monte Bianco trams (Entrèves–Pavillon, Pavillon–Punta Helbronner), a different operator whose lifts the bulletin lists in their own sector; they are kept because the operator's own TOTALS card counts them (22 lifts, of which 19 open), and dropping them would disagree with the published total — without them the ski domain is 20 lifts, exactly the '20 Impianti' of Scheda-tecnica-2026-2027.pdf (4 funivie, 3 telecabine, 7 seggiovie, 3 sciovie, 3 tappeti). No operator timestamp is exposed by the bulletin endpoint (no updatedAt/lastUpdate field in the payload), so extract.updated is omitted. zero_open_ok is set because the whole domain closes outside operating hours — the last lift, the Courmayeur cable car, runs to 23:59 and everything is closed until the first 08:25 departure, so a night run legitimately reports zero open."
+}

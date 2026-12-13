@@ -1,0 +1,38 @@
+{
+  "id": "sestriere",
+  "name": "Sestriere",
+  "scope": "Piemont, Italien — Via Lattea, Sestriere (Colle, Borgata, Banchetta, Alpette)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/45438174"],
+  "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.ws-digisnow-last-update",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} \\d{2}h\\d{2})"
+    },
+    "lifts": {
+      "rows": "li.lift-infos",
+      "name": ["div.lift-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période"],
+      "context": { "within": "details.sector-details", "contains": "SESTRIERE" }
+    },
+    "pistes": {
+      "rows": "li.slopes-infos",
+      "name": ["div.slope-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période"],
+      "context": { "within": "details.sector-details", "contains": "SESTRIERE" }
+    }
+  },
+  "license": "Sestrieres S.p.A. a s.u. — Bollettino apertura impianti-piste (Vialattea), published as the Via Lattea DigiSnow board on montgenevre.com",
+  "notes": "Operator of Sestriere is Sestrieres S.p.A. (vialattea.it, footer 'Copyright 2026 by Sestrieres S.p.A.'). Its own report page https://www.vialattea.it/piste-e-impianti/ carries no table: the bollettino is generated on demand as a PDF by /pdf-generator/?loc_set=31894&pdf_request=1 ('BOLLETTINO APERTURA IMPIANTI-PISTE', filename bollettino-comprensorio_<date>.pdf), which this engine cannot parse (kinds html/json/text only), and the whole host answers Akamai 'Access Denied' (HTTP 403, errors.edgesuite.net) to every request from this German network — curl, a real Chromium and robots.txt alike — while the same URL answers 200 to an external reader service (r.jina.ai), so it is an IP/geo block, not a broken page. This file therefore reads the same Via Lattea report in its server-rendered HTML form: the DigiSnow board on montgenevre.com, whose details.sector-details block SESTRIERE holds Sestriere's own winter rows (19 lifts, 83 pistes). That is the board montgenevre.json already uses for Montgenèvre, and the counts agree with the operator's bollettino summary (SESTRIERE 0/19) and with third-party mirrors (19 lifts / 82 pistes). Markup: li.lift-infos with div.lift-name and a div.status whose text after the inline SVG is the state ('fermé', 'devrait ouvrir', 'ouvert', 'hors période'); pistes are li.slopes-infos with div.slope-name and the same div.status. The block also carries four rows the season depliant files under Sauze d'Oulx (FV PATTEMOUCHE, TP. ANFITEATRO, SC ORSIERA, TP CLUB MED) and its piste list is Sestriere's own numbering (1-10, 31/32, 61-68, 87, Kandahar); the rows are kept as the operator groups them rather than second-guessed with a name regex. The two empty SESTRIERE blocks further down the page (Nordique/activités) hold no rows and produce nothing. Status vocabulary is French because the board is served by the Montgenèvre site: ouvert / fermé / devrait ouvrir / hors période, with the planned opening and the out-of-period lift kept unknown (they are checked before 'ouvert', and 'devrait ouvrir' must never read as an open lift). Outside operating hours the operator resets the board: at 23h32 the block showed 0 open (10 fermé, 9 devrait ouvrir) while the bollettino for the next day announced 13/21, so zero_open_ok is set. No operator timestamp in the future-dated PDF is needed: the board prints 'Dernière mise à jour : dd/mm/yy hhhmm' in div.ws-digisnow-last-update. No engine_needs for this file."
+}

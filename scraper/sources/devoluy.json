@@ -1,0 +1,35 @@
+{
+  "id": "devoluy",
+  "name": "Dévoluy",
+  "scope": "Hautes-Alpes, Frankreich — SuperDévoluy, La Joue du Loup und Sommarel",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/601136336"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=super-devoluy&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine du Dévoluy (SuperDévoluy / La Joue du Loup), Lumiplan",
+  "notes": "Official Dévoluy snow and opening bulletin, served by Lumiplan for the whole linked ski area. The resort's own live page ledevoluy.com/hiver/en-live/info-live (\"Ouverture des pistes et remontées\") does not carry a table of its own: it iframes exactly this URL (station=super-devoluy&lang=fr&isSoir=false, height 1000), so this is the operator's report, not a third-party one. Server-rendered HTML, one div.meteo_card per village sector — JOUE DU LOUP (7 lifts), SOMMAREL (6) and SUPERDEVOLUY (6) — and each card repeats the same two headings, 'Remontées Mécaniques' and 'Pistes et activités', each followed by div.liaisons with one div.POI_info per row; the :-soup-contains() pseudo-class on the heading keeps lifts and pistes apart, and the three cards are concatenated (reading one card would report a third of the area). The state exists only as an icon filename, so status reads @src of img[alt='statut ouverture'] (lp_runway_trail_opened.svg / _closed / _scheduled / _out_period / _on_hold / _delayed); the companion img with alt='statut damage' is ignored. 'Prévision' (_scheduled) and 'Retardé' (_delayed) are mapped to unknown, never to open — a planned opening is not an open lift; 'Hors période', 'Arrêt' and 'Fermé' count as closed, as in la-norma, foret-blanche and praz-de-lys. The lift rule keeps LIFT/GONDOLA/MAGIC_CARPET types so the 'Liaisons' rows (LINK.svg) and anything non-mechanical cannot leak in. Pistes keep DOWNHILL_SKIING_* only, which drops the two sledging hills (SLEDDING_HILL_GREEN: 'Luge Joue du Loup' in the Joue card, 'Dévoluge 4 Saisons' in the SuperDévoluy card); that leaves the 45 downhill runs the bulletin prints (14 + 13 + 18). liftType and piste kind come from the icon filename via the third-element regex (GONDOLA, DETACHABLE_CHAIRLIFT, CHAIRLIFT, SURFACE_LIFT, MAGIC_CARPET; GREEN/BLUE/RED). The bulletin currently prints 19 lift rows, but 'Tapis D-Izzy Land' appears in both the JOUE DU LOUP and the SUPERDEVOLUY cards and 'D-Izzy Land' (the green run) likewise in both piste lists, so 18 distinct lifts and 44 distinct runs — the duplication is the operator's own layout, the rows are kept verbatim. The queue's 24 lifts / 160 pistes are OSM element counts of every aerialway and piste way, not the operated domain. zero_open_ok is set because outside operating hours this daytime bulletin carries no '_opened' row at all — the 13/12/2026 23:34 snapshot, the day after the 12/12/2026 season opening, reads 10 Hors période and 9 Prévision, 0 open — so a night-time run is legitimately 0/X open. The operator's iframe asks for isSoir=false as well; the evening edition (isSoir=true) is not used because at 23:36 it already marks the nine lifts of the next day as opened, which would claim a lift is running at midnight. span.intro_maj carries the stamp as French prose ('Mis à jour le 13/12/2026 à 23:34'), which is not ISO8601, so operatorUpdatedAt/reportedAt stay null."
+}

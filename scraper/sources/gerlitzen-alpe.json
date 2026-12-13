@@ -1,0 +1,36 @@
+{
+  "id": "gerlitzen-alpe",
+  "name": "Gerlitzen Alpe",
+  "scope": "Gerlitzen – Annenheim – Kanzelhöhe – Klösterle – Arriach – Bodensdorf, Kärnten, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/340484713"],
+  "url": "https://www.gerlitzen.com/api/intermaps",
+  "kind": "json",
+  "headers": { "Accept": "application/json", "Accept-Language": "de,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "items.0.lastUpdate",
+    "lifts": {
+      "root": "items[*].lifts.items",
+      "name": "name.de",
+      "status": "liveData.status.name.de",
+      "open": ["offen"],
+      "closed": ["geschlossen"],
+      "unknown": ["teilweise offen", "keine Meldung", "unbekannt"],
+      "kind": "tags.objectType.0.name.de"
+    },
+    "pistes": {
+      "root": "items[*].slopes.items",
+      "name": "name.de",
+      "status": "liveData.status.name.de",
+      "open": ["offen"],
+      "closed": ["geschlossen"],
+      "unknown": ["teilweise offen", "keine Meldung", "unbekannt"],
+      "kind": "tags.objectType.1.name.de",
+      "skip_filter": { "tags.objectType.0.name.de": ["Skirouten"] }
+    }
+  },
+  "license": "Gerlitzen-Kanzelbahn-Touristik GmbH & Co. KG — Live-Status (Betreibermeldung)",
+  "notes": "Betreiberseite: https://www.gerlitzen.com/de/anlagen-pisten ('Geöffnete Liftanlagen und Pisten'). Sie ist eine Next.js-App und liefert die Tabellen erst im Browser ('Liftdaten werden geladen…', 'Pistendaten werden geladen…'); curl sieht nur den Spinner. Die Seite holt die Daten selbst von ihrer eigenen Route /api/intermaps auf derselben Domain — daher kind=json auf diesen Endpunkt statt auf das DOM. Payload: {items:[{lastUpdate, hoursOfOperation, lifts:{open,total,items[]}, slopes:{open,total,items[]}, crosscountrySkiing, …}]}. Ein Item (resortId 20167); lifts.items und slopes.items werden über items[*] gelesen, damit ein zweites Item den Lauf nicht halbiert. Name in name.de (name.en ist identisch), Status in liveData.status.name.de: 'offen' (id 169) / 'geschlossen' (id 94); die Legende der Seite kennt zusätzlich 'teilweise offen', das als unknown geführt wird (kein voller Betrieb). kind: Lifte = tags.objectType[0] (Einseilumlaufbahn, 4er Sesselbahn, Skilift, Tellerlift, Seillift, Zauberteppich, …), Pisten = tags.objectType[1] = Schwierigkeit (leicht/mittel/schwer/sehr leicht). WICHTIG Pisten: slopes.items enthält 39 Zeilen, der Betreiber zählt aber slopes.total=34, weil die fünf Skirouten (29 Talabfahrt Bodensdorf, 30 Rock`n`Roll, 31 Stifterboden Skiroute, 32 Skiweg Pöllingerbahn–Pacheinerlift, 33 Verbindungsweg Wörthersee 6er–Mittelstation) in derselben Liste stehen und auf der Seite eine eigene Tabelle 'Skirouten' haben. Sie tragen als einziges objectType 'Skirouten' und fliegen per skip_filter raus; die 34 echten Pisten tragen objectType[0]='Pisten'. Ohne den Filter meldet die Datei 39 Pisten gegen 34 des Betreibers. Lifte: der Betreiber führt 21 Anlagen (18 offen), die OSM-Zuordnung way/340484713 zählt 24 Lifte — die drei Differenz-Anlagen sind nicht im Betreiber-Feed; nicht korrigiert, es ist die Betreiberliste. Zusätzlich führt der Feed Langlaufloipen (crosscountrySkiing.items, 2) und Winterwanderwege, die hier bewusst nicht gelesen werden. zero_open_ok: die Betriebszeiten im Feed (hoursOfOperation, 08:10–16:30) schließen alle Anlagen über Nacht, der Abendlauf ist also legitim bei 0 offenen Liften. Betreiber-Zeitstempel: items.0.lastUpdate = '2026-12-13T17:18:30' (Ortszeit ohne Zone; die Engine normalisiert zonelose Stempel als UTC, der Report ist damit rund eine Stunde zu frisch datiert — kosmetisch, validUntil bleibt 7 Tage). Kontrolle gegen die Seite: der News-Ticker nennt '18 Liftanlagen in Betrieb' und der Feed liefert 18 von 21 offen; die Pistentabelle der Seite führt 34 Pisten, 19 offen."
+}

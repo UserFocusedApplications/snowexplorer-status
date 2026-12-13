@@ -1,0 +1,35 @@
+{
+  "id": "donovaly",
+  "name": "Donovaly",
+  "scope": "Nová hoľa – Záhradište, Nízke Tatry, Slovensko",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": ["way/190875417"],
+  "url": "https://www.parksnow.sk/files/getCables.php",
+  "pistes_url": "https://www.parksnow.sk/files/getSlopes.php",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "sk,en;q=0.8",
+    "Accept": "application/json"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "devices[*]",
+      "name": "name",
+      "status": "status",
+      "open": ["1"],
+      "closed": ["0"]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "PARK SNOW Donovaly (GOIMPEX BRATISLAVA, a.s.) – aktuálna prevádzka",
+  "notes": "The operator's status page is https://www.parksnow.sk/sk/aktualna-prevadzka/ (English twin /en/current-operation/). Its raw HTML is a CMS template with literal {cableway_name;N} / {cableway_status;N} placeholders; /js/js.min.js:1797201294 fills them client-side from /files/getCables.php and /files/getSlopes.php (plus /files/getTemp.php for the temperature). Both endpoints answer plain JSON with CORS *, no key, no Referer and no cookies. The rows are not arrays: getCables.php is {total, open, closed, devices:{\"1\":{id,name,status},…}} and getSlopes.php is {total, open, closed, slopes:{…}} keyed by numeric id, so the rule uses root 'devices[*]' / 'slopes[*]' to flatten the object's values. status is an integer: 1 = v prevádzke (open), 0 = mimo prevádzky (closed); there is no third value, and the feed's own open/closed/total summary matches the row counts (4/16 lifts, 2/18 pistes on 2026-12-13 23:35 CET). Pistes carry name, difficulty (easy/medium/hard) and length; difficulty is read as the piste kind. Lift names are the operator's own, without the A/B/G letter codes that only exist on the static 'Lanovky a vleky' page; the feed carries no lift type and no locality per row, so liftType and region are omitted rather than guessed from the id ranges. zero_open_ok is set: the flag is 1 only while the lift is actually turning, so outside operating hours (daily 08:30–15:30, night skiing Fri/Sat 16:00–20:00) the whole report is legitimately 0 open and would otherwise be rejected every evening. No operator timestamp is published, so 'updated' is omitted. Counts differ from the queue because the queue counts OSM objects: the operator runs 16 lifts (the queue's 23 aerialways include dismantled/unnamed ones — lanovky.sk likewise lists 2 cable cars + 14 lifts) and publishes 18 pistes in the live feed (its static page says '19 slopes' in the heading but lists 18, and the queue's 98 is an OSM piste-segment count). Piste names are the operator's numbers only ('1', '2', '2a', …). On 2026-12-13 the report read 4/16 lifts and 2/18 pistes open, matching the page's own summary and LiftRadar's 4/16."
+}

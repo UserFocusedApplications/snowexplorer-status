@@ -1,0 +1,36 @@
+{
+  "id": "hintertuxer-gletscher",
+  "name": "Hintertuxer Gletscher",
+  "scope": "Hintertux, Tux — Zillertal, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539199305"
+  ],
+  "url": "https://www.hintertuxergletscher.at/de/informationen/aktuelles/geoeffnete-anlagen/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5",
+    "Cookie": "bh_cookies_accepted=true"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.anlage.lift[data-gebiet=\"hintertux\"]",
+      "name": [".anlage-name", "text"],
+      "status": [".anlage-status", "@data-state"],
+      "open": ["1", "5"],
+      "closed": ["0", "2"],
+      "unknown": ["7"]
+    },
+    "pistes": {
+      "rows": "div.anlage.piste[data-gebiet=\"hintertux\"]",
+      "name": ["", "@data-name"],
+      "status": [".anlage-status", "@data-state"],
+      "open": ["1", "5"],
+      "closed": ["0", "2"],
+      "unknown": ["7"]
+    }
+  },
+  "license": "Hintertuxer Gletscherbahn GmbH & Co KG — eigene Statusseite „Geöffnete Anlagen“",
+  "notes": "Quelle ist die Betreiber-Seite „Geöffnete Anlagen“ (Live-Info) unter hintertuxergletscher.at, nicht ein Drittanbieter. Sie ist serverseitig gerendert (TYPO3/bakehouse-Anlagenmodul), kein JavaScript nötig. Cookie-Hürde: ohne Zustimmungs-Cookie liefert bakehouse nur eine 2-KB-Cookie-Seite; der Header \"Cookie: bh_cookies_accepted=true\" holt das echte HTML (kein Login, nur das Consent-Flag). Dieselbe Seite enthält alle vier Gebiete der Ski- & Gletscherwelt Zillertal 3000 — Hintertuxer Gletscher, Eggalm, Rastkogel und Finkenberg — getrennt über data-gebiet; die rows-Selektoren filtern auf data-gebiet=\"hintertux\", sonst kämen 49 statt 20 Lifte. Der Status steht nicht im Text: die Zeile trägt nur data-state am div.anlage-status (Legende und CSS der Seite: 1 = offen, 5 = offen/grün, 0 = geschlossen/gesperrt, 2 = geschlossen/rot, 7 = in Vorbereitung, blinkend). aria-label ist nur bei offenen Zeilen gefüllt (\"Offen\"), bei geschlossenen leer, deshalb wird das Attribut data-state gelesen. Vereinzelt kommt data-state=\"6\" vor (am 13.12.2026 bei „6er Lärmstange 1“): dafür gibt es weder Icon noch aria-label in der Seite, die Zeile fällt bewusst auf unknown. Die Liftliste des Betreibers umfasst 20 Anlagen (inkl. Babylift Gletscherboden/Hintertux); die 24 Lifte im Queue-Eintrag sind die OSM-Zählung. Das intermaps-Feed nennt zusätzlich „2er Gefrorene Wand 3b“, das die Statusseite nicht führt, und „Flohpark Hintertux“ steht hier unter Funparks, nicht bei den Liften. Unter „Abfahrten“ veröffentlicht die Seite für Hintertux nur drei Pisten (Talabfahrt Schwarze Pfanne 1, Waldabfahrt 1a, Spannagelabfahrt 2) — der Rest des Pistenetzes steht nicht in dieser Liste, daher pisteCounts 3. Kein Betreiber-Zeitstempel auf der Seite (kein updated). zero_open_ok bewusst nicht gesetzt: der Gletscher läuft ganzjährig (08:15–16:30), die Seite zeigt aktuell 16/20 Lifte offen — ein Bericht mit null offenen Liften wäre ein Ausnahmefall (Sturm) und soll die Plausibilitätsprüfung auslösen. Hinweis: Das von derselben Seite verlinkte intermaps-Feed (zillertal.intermaps.com/hintertuxer_gletscher/data) meldete zeitgleich abweichende Status (z. B. 8er Sommerberg dort geschlossen, hier offen); maßgeblich ist für diese Quelle die Betreiber-Seite."
+}

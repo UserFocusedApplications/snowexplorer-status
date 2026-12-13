@@ -1,0 +1,75 @@
+{
+  "id": "anzere",
+  "name": "Anzère",
+  "scope": "Valais, Schweiz — Anzère, Ayent, Pas de Maimbré",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1027139922"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?id=212&tab=web-wi&lang=fr",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "#headerBox",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Installations"
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif"
+      ]
+    },
+    "pistes": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Pistes"
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin d'ouverture officiel de Télé Anzère / Anzère Tourisme (feed infosnow.ch / APG Montagne)",
+  "engine_needs": [
+    "prose date rewrite: the bulletin prints 'Mise à jour: 13.12.2026 08:16' and normalise_timestamp only accepts ISO 8601, so the operator stamp is read by the rule but arrives as null in operatorUpdatedAt/reportedAt (same as the other sources whose stamps are dd.mm.yyyy)."
+  ],
+  "notes": "Official winter bulletin of Télé Anzère, published through the Valais APG/infosnow feed and embedded unchanged on anzere.ch (page 'Info Snow - ouvertures en direct', https://www.anzere.ch/fr/remontees-mecaniques/info-snow--ouvertures-en-direct-342, is a plain iframe of https://www.infosnow.ch/~apgmontagne/?id=212&tab=web-wi&lang=fr, so the bulletin itself is the only readable document; teleanzere.ch answers 503 with a certificate for another host and publishes no status page of its own). Server-rendered HTML in French, no JS, no JSON endpoint; tab=web-wi is the winter bulletin table, tab=map-wi only the map. Every item is a div.objBox holding iconBox(img status gif), iconBox(type svg), keyBox(number), txtKeyBox(name). State is only the first icon filename: data/status/8/1.gif = open, /3.gif = closed, /2.gif = neither (kept unknown; not present on 13.12.2026). Sections are separated by h1 only, and the page repeats every heading level under a wrapper div.block, so rows are kept by the nearest preceding h1 ('Installations (6 sur 12 Installations en service)' / 'Pistes (12 sur 35 Pistes ouvertes)'); Funparks, Luges, Ski de fond, Randonnées, Gastronomie and Divers reuse div.objBox but use div.txtBox instead of div.txtKeyBox, so the name selector drops them without a second filter. On 13.12.2026 the source reproduces the counters exactly: 6/12 lifts open (Anzère-Tsalan, Les Luys, Les Grillesses-Le Bâté 'Malo Express', Turin, Tapis Pas de Maimbré, Tapis Magic La Cuvette Red) and 12/35 pistes. The report lists 12 installations (2 cable cars, 3 chairs, 4 drag lifts, 3 magic carpets) and 35 pistes, while the queue's OSM extract holds 24 lift ways and 231 piste segments — the app matches by name, so the operator's own names are kept verbatim, duplicates included ('La Kunz' is both piste 9 and 54, 'Les Grillesses bleu'/'Les Grillesse rouge' are the operator's spellings). zero_open_ok: the bulletin's own remarks say '16h00-8h45 PISTES FERMEES - ACCES AU DOMAINE SKIABLE INTERDIT' and the header gives 08:45-16:00, so a nightly all-closed bulletin is expected."
+}

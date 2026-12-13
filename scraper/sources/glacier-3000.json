@@ -1,0 +1,38 @@
+{
+  "id": "glacier-3000",
+  "name": "Glacier 3000",
+  "scope": "Col du Pillon, Les Diablerets — Waadt/Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/1252352411"],
+  "url": "https://www.glacier3000.ch/fr/ouvertures",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.m_HeaderSection_subtitle",
+      "pattern": "\\d{2}/\\d{2}/\\d{4}\\s+\\d{1,2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.o_BlockOpening_item:first-of-type div.o_BlockOpening_details > div.m_BlockOpeningList:nth-of-type(2) div.m_BlockOpeningPoint_inner",
+      "name": ["div.m_BlockOpeningPoint_title", "text"],
+      "status": ["span.m_StatusLabel", "@class"],
+      "open": ["m_StatusLabel-green"],
+      "closed": ["m_StatusLabel-red"],
+      "unknown": ["m_StatusLabel-orange"]
+    },
+    "pistes": {
+      "rows": "div.o_BlockOpening_item:first-of-type div.o_BlockOpening_details > div.m_BlockOpeningList:nth-of-type(1) div.m_BlockOpeningPoint_inner",
+      "name": ["div.m_BlockOpeningPoint_title", "text"],
+      "status": ["span.m_StatusLabel", "@class"],
+      "kind": ["i.a_IconSlope", "@class", "a_IconSlope-([a-z]+)"],
+      "open": ["m_StatusLabel-green"],
+      "closed": ["m_StatusLabel-red"],
+      "unknown": ["m_StatusLabel-orange"]
+    }
+  },
+  "license": "Gstaad 3000 AG — Glacier 3000, ouvertures en direct",
+  "notes": "The operator's own live board, published on its site at /fr/ouvertures (the same server-rendered page as /en/openings and /de/live-offnungen; the eliberty widget is rendered into the HTML, so no JavaScript or XHR endpoint is needed). The board is two o_BlockOpening_item blocks: the first holds the 'Pistes' list (8 rows) and the 'Installations' list (10 lifts), the second holds 'Activités' (10), a repeated 3-lift 'Installations' list and 'Restaurants' (4). Both rules are therefore scoped to the first block and to the 1st (pistes) / 2nd (lifts) m_BlockOpeningList inside its o_BlockOpening_details — without that scope the duplicated valley block doubles Col du Pillon - Cabane, Cabane - Scex Rouge and Glacier - Scex Rouge (same data-ids 1750/1751/1754) and the Activités rows would arrive as pistes. Status is only the class of span.m_StatusLabel: green = open, red = closed, orange = 'En préparation' (mapped to unknown, matching the page's own three-part legend). The name is read from div.m_BlockOpeningPoint_title; the remark div beside 'Col du Pillon - Cabane' ('Prévisions d'ouverture pour lundi 14 décembre…') is never read, so a forecast cannot be mistaken for a status. Piste difficulty comes from the slope icon class i.a_IconSlope-blue/-red/-black ('Espace débutant' and 'Snowpark Glacier 3000' carry no icon and no difficulty). The HTML carries no lift type. Last update is prose ('Dernière actualisation : 13/12/2026 15:24'), which the engine cannot normalise to ISO 8601, so operatorUpdatedAt is null. The board reports 10 installations; the queue's 23 lifts are OSM ways and include surface lifts the operator does not publish. zero_open_ok is deliberately not set: Glacier 3000 is a year-round glacier area and the board is refreshed each morning after the mountain inspection rather than switched off at night."
+}

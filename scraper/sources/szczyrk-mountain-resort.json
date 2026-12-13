@@ -1,0 +1,74 @@
+{
+  "id": "szczyrk-mountain-resort",
+  "name": "Szczyrk Mountain Resort",
+  "scope": "Szczyrk, Beskid Śląski, Poland",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/329356369"
+  ],
+  "url": "https://laravel.szczyrkowski.pl/api/szczyrkowski/lanovky?lang=pl",
+  "pistes_url": "https://laravel.szczyrkowski.pl/api/szczyrkowski/snehove-zjazdovky?lang=pl",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "pl,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "tr[id^=\"item_\"]",
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@src",
+        "lanovky/(prev\\d+)\\.png"
+      ],
+      "open": [
+        "prev1"
+      ],
+      "closed": [
+        "prev3"
+      ],
+      "unknown": [
+        "prev2"
+      ],
+      "kind": [
+        "td.typ img",
+        "@alt",
+        "^(\\S+)"
+      ]
+    },
+    "pistes": {
+      "rows": "tr[id^=\"item_\"]",
+      "name": [
+        "td.cislo + td",
+        "text"
+      ],
+      "status": [
+        "td.stav",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-2"
+      ],
+      "kind": [
+        "td.typ img",
+        "@alt"
+      ]
+    },
+    "updated": {
+      "selector": "tfoot small",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+    }
+  },
+  "license": "Resort's own report — Szczyrk Mountain Resort (Tatry mountain resorts)",
+  "notes": "The operator's status board is the table pair on https://www.szczyrkowski.pl/resort/mapa-trasy-i-koleje ('Zobacz czynne trasy i koleje'). That TYPO3 page does not contain the rows: it loads two HTML fragments from the resort's own Laravel app with jQuery .load(), site_domain+'/api/szczyrkowski/lanovky?lang=pl' (lifts) and .../snehove-zjazdovky?lang=pl (pistes), so those two endpoints are the source. Both answer a server-rendered <table class=\"contenttable table_api\"> with one <tr id=\"item_NNN\"> per row, a <tfoot> carrying 'aktualizacja: DD.MM.YYYY HH:MM' and no pagination or cookie. Lifts: 9 rows (A1 gondola, B1/B2/B5 chairs, C3 and M tows, plus COS Skrzyczne B3/B4/B6, which the operator publishes on the same joint GoPass board). Pistes: 21 rows, exactly the 21 the resort is queued with; 15 are SMR trails and 6 carry the COS suffix (21, 22a, 22b, 23, 25, 26), published on the same board. Status is only an icon: do NOT use the alt text as the status word list, because Polish 'Nieczynne' (closed) contains 'Czynne' (open) and the open list is matched first. The lift icons are .../lanovky/prev1.png for open and prev3.png for closed, so the rule extracts prevN from the filename; the piste rows instead carry the state as td.stav class status-1 (open) / status-2 (closed), used directly (a future status-3 falls through to unknown). The lift type and piste difficulty are in the alt text of the td.typ icon (Gondola/Kanapa/Orczyk; Łatwa/Umiarkowana/Trudna). The operator's own count is 9 lifts and 21 pistes; the queue's 25 lifts is the OSM count of every lift way inside way/329356369, not the operator's list. On 13.12.2026 23:34 CET the board showed 7/9 lifts and 8/21 pistes open — the report does not zero out overnight, so zero_open_ok is not set. The captured board also carries a piste snow-depth and conditions column which is not read.",
+  "engine_needs": [
+    "prose date rewrite: the operator stamps both tables 'aktualizacja: 13.12.2026 23:34' (day-first, local time) and normalise_timestamp accepts only ISO 8601, so operatorUpdatedAt/reportedAt stay null although the source reads the stamp."
+  ]
+}

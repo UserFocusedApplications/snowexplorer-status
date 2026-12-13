@@ -1,0 +1,30 @@
+{
+  "id": "idre-fjall",
+  "name": "Idre Fjäll",
+  "scope": "Idre, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1241932808"],
+  "url": "https://www.idrefjall.se/om-oss/information/vader/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "tr.skiLift-info",
+      "name": ["td.icon", "text", "^([^🕘]*)"],
+      "status": ["td:nth-child(2)", "@class"],
+      "open": ["slope-open"],
+      "closed": ["slope-closed"]
+    },
+    "pistes": {
+      "rows": "tr.slope-info",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2)", "@class"],
+      "open": ["slope-open"],
+      "closed": ["slope-closed"]
+    }
+  },
+  "license": "Idre Fjäll AB – driftrapport (liftar, backar och spår)",
+  "notes": "The operator's own page is /om-oss/information/vader/ ('Väder, öppna liftar, backar och spår'), server-rendered: three tables (Längdspår, Liftar, Pister), each Namn | Status | Kommentar. Lift rows are tr.skiLift-info (24), piste rows tr.slope-info (41) — the lift count matches the queue's 24 mapped lifts exactly, and the Driftrapport block on the same page prints the same totals (Öppna liftar 7/24, Öppna pister 11/41). Status is only in the second cell's class, td.slope-open / td.slope-closed; the visible word (Öppen/Stängd) sits in a bare span and the class is used so the rule does not depend on the language. A lift's name cell (td.icon) also holds the day's opening hours in a child div.opening-hours ('🕘 09.00-17.00'), so the name is cut at the clock emoji with the engine's third-element regex; the one row without any hours (V - Chockentransporten) keeps its whole text. Names are kept exactly as published, including the operator's map letter/number prefix ('A - Nord 6:an', '1 - Västbacken'). The Kommentar column is never read: it carries qualifiers like 'Endast öppen till mellanstation' or 'Öppnar 19 december' — the latter on Nordtransporten, which is correctly Stängd until then. zero_open_ok is set: this is a live operating report, every lift goes to Stängd outside opening hours (09.00-17.00/18.00), so the evening state is real and not a collapse. The queue's 149 pistes is a catalogue/OSM figure; the operator counts 41 pistes. No operator timestamp is published, so 'updated' is omitted."
+}

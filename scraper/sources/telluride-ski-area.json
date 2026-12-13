@@ -1,0 +1,33 @@
+{
+  "id": "telluride-ski-area",
+  "name": "Telluride Ski Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/528965906"],
+  "url": "https://tellurideskiresort.com/mountain/snow-report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": "#tsr-report-app-lift-table tbody tr",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(1) span", "@class"],
+      "open": ["tsr-report-app-icon-open"],
+      "closed": ["tsr-report-app-icon-closed"],
+      "unknown": ["tsr-report-app-icon-hold"]
+    },
+    "pistes": {
+      "rows": "p.tsr-report-app-trail-list-trail",
+      "name": ["span.tsr-report-app-level + span", "text"],
+      "status": ["span[class^='tsr-report-app-icon-']", "@class"],
+      "kind": ["span.tsr-report-app-level", "@data-level"],
+      "open": ["tsr-report-app-icon-open"],
+      "closed": ["tsr-report-app-icon-closed"],
+      "unknown": ["tsr-report-app-icon-hold"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Telluride Ski Resort's own snow report (tellurideskiresort.com/mountain/snow-report)",
+  "notes": "The operator's snow report is a WordPress page whose lift and trail tables are server-rendered by their own 'telluride-snow-report' plugin, so plain HTML is enough — no JavaScript, no API. Lifts are the rows of table#tsr-report-app-lift-table: status is the class of the icon span in the first cell (tsr-report-app-icon-open / -closed / -hold, the legend's three states; 'On hold' becomes unknown, as does a missing icon). Trails are p.tsr-report-app-trail-list-trail, grouped in the page by lift; the name is the span that follows the difficulty span (span.tsr-report-app-level + span) and the icon span in the third cell carries the state. The same rows also carry data-closed/data-hold/data-groomed booleans on the p element, but the icon class is used so an unrecognised state surfaces as unknown instead of being read as open. Piste difficulty comes from the row's data-level (novice, advanced_novice, intermediate, advanced_intermediate, expert, extreme). The report counts 17 lifts here and 149 trails in its own counter, while the table carries 157 rows: the difference is the terrain parks (Hoot Brown, Beginner Park, UTE Park), the Hoot Brown Hike Park and the NASTAR race course, which the resort lists in the trail table but does not count as trails; they are kept so nothing real is dropped. The queue's 23 lifts / 321 pistes are the OSM counts for the whole mapped area. The page prints its stamp as prose ('Last Updated: December 13, 2026 at 3:34pm'), which the engine cannot normalise to ISO, so no operatorUpdatedAt is claimed. zero_open_ok is set because the mountain closes every lift overnight (the Free Gondola runs to midnight, the chairs end around 4pm), so a night run legitimately reports 0/17 open. The sibling page /snow-report-scrape of the same plugin has the lift status commented out and is not used."
+}

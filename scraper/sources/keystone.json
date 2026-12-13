@@ -1,0 +1,35 @@
+{
+  "id": "keystone",
+  "name": "Keystone Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/531000583"],
+  "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Keystone Resort terrain and lift status",
+  "notes": "Keystone is Vail Resorts and runs on the same platform as Breckenridge, Vail, Beaver Creek and Afton Alps: the official site is www.keystoneresort.com — www.keystone.com is now an unrelated consulting firm (Webflow, last published Dec 2026) and answers 404 for every resort path, so do not follow the bare name. Akamai answers every plain HTTP request (page, /api/*, cache.snow.com) with the 1 867-byte 'system cannot process your request' block, so kind is browser; wait_for the first lift row instead of networkidle because analytics/queue-it beacons keep the network busy, and scroll because the trail table is long. Lifts: 21 rows in .liftStatus__lifts__row. The state is a class on the leading icon — icon-status-open / -closed / -scheduled — and 'scheduled' (a lift due to open later, four of them on a December afternoon) is neither open nor closed, hence the unknown list; 'scheduled' is not in the engine's fallback vocabulary. The second icon names the lift type (icon-lift-6personlift, icon-lift-gondola, …) and is ignored by the [class*='icon-status-'] prefix. The name must come from the first .liftStatus__lifts__row__title span: a second span with the identical class plus liftStatus__lifts__row__time holds the hours ('9:15 AM - 3:15 PM') and would otherwise fold into the name. Lift type comes from the row's first .sr-only ('six', 'quad', 'gondola', 'conveyor', …); the second .sr-only is the bare status word. Pistes: 144 rows in .trailStatus__trails__row, unique names, split over six GroomingAreas (All Summer Terrain — empty in winter, Bergman 26, Dercum Mountain 67, North Peak 16, Outback 30, Terrain Park 5). A trail row leads with its status icon and follows it with a difficulty icon that also carries an icon-status-* class (icon-status-beginner/-intermediate/-mostdifficult/-expert/-terrainpark) and, on groomed runs, a right-hand icon-status-snowcat; the engine reads only the first match, which is the state. Piste difficulty is read from the second icon with a regex so the report carries the operator's own five grades. The queue's 24 lifts / 206 pistes are the OSM counts; the resort itself publishes 21 lifts (conveyors and the tubing hill included) and 144 named runs, so this file reports those. zero_open_ok is set because Keystone closes every lift outside operating hours (last close 16:00), which would otherwise trip the open-fell-to-zero guard every evening. Vail's shared status API: cache.snow.com/api/TerrainApi/GetTerrainStatus is the one endpoint every Vail Resorts site calls, and it does take the resort as a form field (a POST of resortId=8 is echoed back as ResortId 8 — Keystone is resort 8, Breckenridge 4 per its own inline feed), but both the page's own XHR and a direct call now answer IsSuccessful:false / 'There was a problem getting the terrain status report' with empty Lifts, so it is dead as a source; it is unreachable for a plain HTTP client in any case, since Akamai answers every non-browser request with the 1 867-byte block. What each Vail page does publish is the same server-rendered payload inline as FR.TerrainStatusFeed ({Date, ResortId, GroomingAreas[].Lifts/Trails, lift Status 0=closed 1=open 3=scheduled}), so if an engine need ever allows reading a JSON blob out of an HTML page, one rule could cover all of them; for now the DOM selectors are identical across the platform and every Vail source reuses them."
+}
