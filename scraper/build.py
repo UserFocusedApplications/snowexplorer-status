@@ -488,7 +488,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
             wait_for=source.get("wait_for"),
             scroll=bool(source.get("scroll")),
         )
-        if source.get("decode_escaped_html"):
+        if kind in ("html", "text", "join") and source.get("decode_escaped_html"):
             html = decode_escaped_html(html)
         return (
             extract_html(html, rule["lifts"]) if rule.get("lifts") else [],
@@ -527,6 +527,10 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     def rows_for(body: str, spec) -> list[dict]:
         if not spec:
             return []
+        # A page may ship its list as an escaped HTML string inside a script; decoding has to
+        # happen here so every kind that parses markup gets the same body, not just the browser.
+        if source.get("decode_escaped_html"):
+            body = decode_escaped_html(body)
         if kind == "json":
             return extract_json(json.loads(body), spec)
         if kind == "json_html":
