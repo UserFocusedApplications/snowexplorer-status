@@ -8,21 +8,53 @@
   "url": "https://nozawaski.com/winter/lift_price/lift_time/",
   "pistes_url": "https://nozawaski.com/winter/course/",
   "kind": "html",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "extract": {
     "lifts": {
-      "rows": "table tbody tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:last-of-type", "text"],
-      "open": ["○", "運行"],
-      "closed": ["×", "運休", "閉鎖"]
+      "rows": "table.table-default tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "〇",
+        "○",
+        "運行中"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "運休"
+      ],
+      "unknown": [
+        "-",
+        "－"
+      ]
     },
     "pistes": {
       "rows": "#now_course tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td:nth-of-type(3)", "text"],
-      "open": ["○", "滑走可"],
-      "closed": ["×", "滑走不可"],
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "○",
+        "滑走可"
+      ],
+      "closed": [
+        "×",
+        "滑走不可"
+      ],
       "skip": "^\\s*$"
     }
   },

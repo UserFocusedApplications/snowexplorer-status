@@ -4,28 +4,62 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/1422098961"],
+  "osmIDs": [
+    "way/1422098961"
+  ],
   "url": "https://www.lesgets.com/live/",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "@class"],
-      "open": ["status open"],
-      "closed": ["status closed"],
-      "unknown": ["prepare", "status open"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Remont"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "open": [
+        "status open"
+      ],
+      "closed": [
+        "status closed"
+      ],
+      "unknown": [
+        "prepare"
+      ]
     },
     "pistes": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "@class"],
-      "open": ["status open"],
-      "closed": ["status closed"],
-      "unknown": ["prepare"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Pistes"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "open": [
+        "status open"
+      ],
+      "closed": [
+        "status closed"
+      ],
+      "unknown": [
+        "prepare"
+      ]
     }
   },
   "license": "Les Gets live snow report",

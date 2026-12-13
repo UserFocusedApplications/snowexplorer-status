@@ -7,21 +7,47 @@
   "osmIDs": [],
   "url": "https://www.grand-hirafu.jp/snow/status/",
   "kind": "html",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".p-status__panel[data-content=hirafu] li.p-status__lift",
-      "name": [".p-status__lift-name", "text"],
-      "status": [".p-status__lift-status", "text"],
-      "open": ["運行中", "営業中"],
-      "closed": ["本日営業終了", "運休", "閉鎖", "クローズ"]
+      "name": [
+        ".p-status__lift-name",
+        "text"
+      ],
+      "status": [
+        ".p-status__lift-status",
+        "text"
+      ],
+      "open": [
+        "運行中",
+        "営業中"
+      ],
+      "closed": [
+        "本日営業終了",
+        "運休",
+        "閉鎖",
+        "クローズ"
+      ]
     },
     "pistes": {
       "rows": ".p-status__panel[data-content=hirafu] li.p-status__course-item",
-      "name": [".p-status__course-name", "text"],
-      "status": [".p-status__course-status", "text"],
-      "open": ["滑走可", "オープン"],
-      "closed": ["滑走不可", "クローズ", "閉鎖"]
+      "name": [
+        ".p-status__course-name",
+        "text"
+      ],
+      "status": [
+        ".p-status__course-state",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-close"
+      ]
     }
   },
   "license": "Niseko Grand Hirafu snow status page",

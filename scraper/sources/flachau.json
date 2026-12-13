@@ -18,19 +18,45 @@
   "extract": {
     "lifts": {
       "rows": "table.live-infos-table tbody tr",
-      "name": ["td.live-infos-table__name", "text"],
-      "status": [".live-infos-table__state use", "@xlink:href"],
-      "open": ["state-opened"],
-      "closed": ["state-closed"],
-      "unknown": ["state-preparation"]
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
+      "open": [
+        "state-opened"
+      ],
+      "closed": [
+        "state-closed"
+      ],
+      "unknown": [
+        "state-preparation"
+      ],
+      "skip": "Lucky Flitzer|Zeitmessstrecke|Rodelbahn"
     },
     "pistes": {
       "rows": "table.live-infos-table tbody tr",
-      "name": ["td.live-infos-table__name", "text"],
-      "status": [".live-infos-table__state use", "@xlink:href"],
-      "open": ["state-opened"],
-      "closed": ["state-closed"],
-      "unknown": ["state-preparation"]
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
+      "open": [
+        "state-opened"
+      ],
+      "closed": [
+        "state-closed"
+      ],
+      "unknown": [
+        "state-preparation"
+      ],
+      "skip": "Lucky Flitzer|Zeitmessstrecke|Rodelbahn"
     }
   },
   "license": "Ski amadé / Snow Space Salzburg Betriebsstatus (skiamade.com)",
