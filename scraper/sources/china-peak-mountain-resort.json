@@ -1,0 +1,37 @@
+{
+  "id": "china-peak-mountain-resort",
+  "name": "China Peak Mountain Resort",
+  "scope": "Kalifornien, USA — Lakeshore, Sierra National Forest (Fresno County)",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/15717134"],
+  "url": "https://www.skichinapeak.com/conditions",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.row.chair-bar",
+      "name": ["", "text", "^(.*?):"],
+      "status": ["span", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled"],
+      "skip": "Tubing Hill|^\\*"
+    },
+    "pistes": {
+      "rows": "div.run-status",
+      "name": ["td:nth-child(2)", "text", "^(.*?)\\s+[OCS]$"],
+      "status": ["span", "text"],
+      "kind": ["table img", "@src", "level_([a-z]+)\\.jpg"],
+      "open": ["o"],
+      "closed": ["c"],
+      "unknown": ["scheduled"]
+    }
+  },
+  "engine_needs": [
+    "A per-field value map (regex capture → label) would let the piste difficulty be published in the app's own words. The only place China Peak prints it is the icon filename /Content/images/level_mod.jpg, level_diff.jpg, level_dd.jpg, so `kind` can carry the operator's own icon word (mod / diff / dd) but nothing can turn it into Easy / More Difficult / Most Difficult."
+  ],
+  "license": "China Peak Mountain Resort's own Conditions & Lift Status board",
+  "notes": "The operator's own board, https://www.skichinapeak.com/conditions ('Conditions & Lift Status'), fetched over plain HTTP with no JavaScript: server-rendered ASP.NET, 97 kB, every lift and run is in the HTML. Structure is one flat list: each lift is a div.row.chair-bar whose text reads 'Chair 1: <span class=\"OPEN|CLOSED\">OPEN|CLOSED</span>', and each run is a div.run-status — a one-cell table whose img carries the difficulty and whose second cell reads 'Academy - Upper <span class=\"O|C\">O|C</span>'. The board prints its own legend above the list ('O = OPEN  C = CLOSED  S = SCHEDULED'), so the run marks are single letters by contract; the lift rows spell the words out. The name is therefore cut out of the row text with the third-element regex (the status sits in a sibling span, so no CSS selector can address the name alone), and the run name drops the trailing mark. Run status is read from the span TEXT, not the class, and needs single-letter word lists — the engine's matcher is a substring test, so 'o' also occurs in 'CLOSED'; that is safe only because every run mark is exactly one letter. If the operator ever prints full words on the run rows, the piste open/closed lists have to become ['open'] / ['closed'] in the same edit. Two rows of the lift list are not lifts and are skipped by name: 'Tubing Hill Not Available This Season' (the tubing hill, terrain rather than an aerial lift, and switched off for the whole season) and the bare '*' bar, which is a heading for the two Firebowl runs (Firebowl East/West) that the resort marks with a footnote, not a lift. That leaves 9 lifts — Chairs 1, 2, 4, 5, 6, 7 (the resort no longer runs a Chair 3) and the Kids, Boulder and Juniper carpets — and 54 pistes, which is exactly the run count the operator keeps on the board. The queue's 18 'lifts' are OSM aerialway ways on relation/15717134, not the operated inventory; third-party aggregators print 8 to 10 for the same mountain. Difficulty exists only as the icon filename, so liftType-less piste `kind` is mod/diff/dd (see engine_needs). No update stamp is published anywhere on the page, so operatorUpdatedAt/reportedAt stay null and the report is dated by the fetch. zero_open_ok is set because China Peak runs no night skiing: the last chair is 16:00 (the board sells a Half Day '12:30pm - 4pm'), so an evening or pre-season run can legitimately be 0 lifts open — the 9 Dec 2026 crawl of this same URL showed every chair CLOSED with the resort 'Temporarily Closed', which without the flag would be rejected as the collapse the plausibility check guards against. The page is manually maintained by resort staff, so outside operating hours it usually keeps the day it just had rather than zeroing."
+}

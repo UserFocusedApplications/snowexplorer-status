@@ -1,0 +1,32 @@
+{
+  "id": "tauplitz-bad-mitterndorf",
+  "name": "Die Tauplitz – Tauplitzalm / Bad Mitterndorf",
+  "scope": "Tauplitz – Tauplitzalm – Bad Mitterndorf, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/321520268"],
+  "url": "https://www.dietauplitz.com/de/ski/geoeffnete-pisten-und-lifte.php",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.iSkiLifts tbody tr",
+      "name": ["td.name", "text"],
+      "status": ["td.status span", "@class"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "kind": ["td.typname span", "@class"]
+    },
+    "pistes": {
+      "rows": "table.iSkiSlopes tbody tr",
+      "name": ["td.name", "text"],
+      "status": ["td.status span", "@class"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "kind": ["td.typname span", "@class"]
+    }
+  },
+  "license": "Die Tauplitz Bergbahnen GmbH – Live-Status der Anlagen und Pisten (dietauplitz.com)",
+  "notes": "Betreiberseite 'Geöffnete Pisten und Lifte' (Weblication-CMS, serverseitig gerendert, kein JS nötig). Drei Tabellen in Akkordeons: table.iSkiLifts (Anlagen, Kopfzeile '13 von 17 Anlagen'), table.iSkiSlopes (Pisten, '28 von 37 Pisten') und table.iSkiWinterHiking (2 Winterwanderwege, hier bewusst nicht gelesen). Der Status steckt nur in der Klasse des Spans in der Statuszelle: <td class=\"status\"><span class=\"status open\"> bzw. <span class=\"status closed\">; die Zelle selbst enthält keinen Text. Deshalb status = [\"td.status span\", \"@class\"]. Es gibt nur diese zwei Zustände (kein 'in Vorbereitung'). Name in td.name; Typ in der Klasse des ersten Spans in td.typname: Lifte t-bar / quad_chairlift / sixpack_chairlift / rope_tow / cable_car / magic_carpet, Pisten easy / intermediate / difficult. Achtung: nur tbody lesen, der thead enthält ein <th class=\"status\"> und ein <th class=\"name\"> ('Betrieb', 'Lift'/'Piste'), das sonst als Zeile erschiene. Die Betreiberzählung im Akkordeon-Titel ist die Kontrolle: 17 Anlagen / 37 Pisten, nicht die 18 Lifte des OSM-Polygons way/321520268 — massgeblich ist die Betreiberliste. Ein Update-Zeitstempel steht nicht auf der Seite (das einzige Datum, 10.12.2026, ist 'letzter Schneefall' im Header), daher kein 'updated'. zero_open_ok: Betriebszeiten Winter 2026/27 täglich 9.00–16.00 Uhr (Tauplitz I ab 8.45), ausserhalb der Betriebszeiten meldet die Seite '0 von 17 Anlagen' — der Abendlauf ist also legitim bei 0 offenen Liften."
+}

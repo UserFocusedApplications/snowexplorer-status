@@ -1,0 +1,77 @@
+{
+  "id": "sugarbush-resort",
+  "name": "Sugarbush Resort",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1094579154"
+  ],
+  "url": "https://www.mtnpowder.com/feed?resortId=70",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "delayed",
+        "on hold",
+        "hold",
+        "pending",
+        "opening soon",
+        "opening"
+      ]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": {
+        "MountainAreaName": [
+          "Lincoln Peak",
+          "Gadd Peak",
+          "Castlerock Peak",
+          "North Lynx Peak",
+          "Mt. Ellen",
+          "Inverness Peak"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "delayed",
+        "on hold",
+        "hold",
+        "pending",
+        "opening soon",
+        "opening"
+      ]
+    },
+    "updated": "LastUpdate"
+  },
+  "license": "Sugarbush Resort's own Mountain Report (mtnpowder/mtnfeed widget feed)",
+  "zero_open_ok": true,
+  "engine_needs": [
+    "json: no exclusion list for root arrays — the feed's Trails arrays mix the operator's counted trails with the 28 'Wooded Areas' glades and the 3 'Uphill Travel' routes, which carry statuses but sit outside SnowReport.TotalTrails 111. The source whitelists the six counted areas by MountainAreaName; a new area would need a file edit.",
+    "json: 'scheduled' lifts are counted in the operator's TotalOpenLifts but are not yet running, so they are listed under unknown; the engine has no separate 'scheduled' state."
+  ],
+  "notes": "The official page https://www.sugarbush.com/mountain/conditions is a Sitecore shell whose lift/trail board is a div#root filled client-side by the mtnfeed widget; a plain curl contains no lift names. The page's inline liftsAndTrailsConfig names https://v4.mtnfeed.com/ as the builder and resortPath sugarbush, whose config https://v4.mtnfeed.com/resorts/sugarbush.json pins resortIds [70] and a public widget bearer token (not a credential). The same report is readable tokenless at https://www.mtnpowder.com/feed?resortId=70, which this source uses. The feed splits the resort into MountainAreas (Uphill Travel, Lincoln Peak, Gadd Peak, Castlerock Peak, North Lynx Peak, Mt. Ellen, Inverness Peak, Wooded Areas) — the [*] wildcard on MountainAreas[*].Lifts and MountainAreas[*].Trails is what makes every area readable, and one empty duplicate 'Lincoln Peak' area (Id 449, no lifts or trails) contributes nothing. Counts at capture: 16 lifts = SnowReport.TotalLifts 16 (operator TotalOpenLifts 2 counts the two lifts marked 'scheduled' for the coming operating day; they are not running at capture, so they land under unknown: 0 open / 14 closed / 2 unknown). Trails after the six-area whitelist: 111 = SnowReport.TotalTrails 111 exactly; the 28 'Wooded Areas' glade trails and the 3 'Uphill Travel' routes are outside the operator's count. Statuses 'open_ski_school_only' and 'upper_open' contain 'open' and are counted as open, matching SnowReport.TotalOpenTrails 7. The lift/trail board closes every lift outside operating hours (9:00 AM–3:00 PM), so zero_open_ok is set. The queue's 18 lifts are the OSM way's lift count; the operator reports 16. StatusEnglish ('open'/'closed'/'scheduled') is read rather than the display field Status. Lift type comes from LiftType (Quad Chair, Triple Chair, Double, Magic Carpet); piste difficulty from Difficulty (Easy, Intermediate, Difficult, Expert)."
+}

@@ -259,6 +259,33 @@ def decode_escaped_html(page: str) -> str:
     return page.replace("\\/", "/")
 
 
+def from_ancestor(node, spec):
+    """Read a value off the nearest ancestor that matches a selector.
+
+    Some boards state the status only in a container: Abetone puts it in the tab heading
+    (div.jwts_tabbertab[title="Aperti"] / [title="Chiusi"]) and the rows underneath carry no
+    status cell at all. That forced a 44-part source with one fetch per tab; one ancestor rule
+    reads the same two pages in four parts. Gunstock has the same shape for piste difficulty,
+    where the section heading names it and the row never does.
+    """
+    if not spec:
+        return ""
+    selector = spec.get("selector")
+    attribute = spec.get("attr", "title")
+    if not selector:
+        return ""
+    # bs4 4.15 has no Tag.matches; soupsieve.match is the engine .select() runs on.
+    import soupsieve
+
+    for parent in node.parents:
+        try:
+            if soupsieve.match(selector, parent):
+                return parent.get(attribute, "") or ""
+        except Exception:
+            continue
+    return ""
+
+
 def extract_html(html: str, rule: dict) -> list[dict]:
     if BeautifulSoup is None:
         raise RuntimeError("beautifulsoup4 is not installed")
@@ -275,15 +302,24 @@ def extract_html(html: str, rule: dict) -> list[dict]:
             continue
         if not in_section(node, rule.get("context")):
             continue
-        raw_status = pick(node, rule.get("status"))
+        # pick(node, None) falls back to the whole node text, so a rule without a status
+        # selector would read the name as its status.
+        raw_status = pick(node, rule["status"]) if rule.get("status") else ""
         if rule.get("status_attr"):
             raw_status = node.get(rule["status_attr"], "") or raw_status
+        if rule.get("status_from_ancestor"):
+            raw_status = from_ancestor(node, rule["status_from_ancestor"]) or raw_status
+        kind = None
+        if rule.get("kind"):
+            kind = pick(node, rule["kind"]) or None
+        if not kind and rule.get("kind_from_ancestor"):
+            kind = from_ancestor(node, rule["kind_from_ancestor"]) or None
         rows.append(
             {
                 "name": re.sub(r"\s+", " ", name).strip(),
                 "rawStatus": raw_status,
                 "status": interpret(raw_status, rule.get("open") or [], rule.get("closed") or [], rule.get("unknown")),
-                "kind": (pick(node, rule["kind"]) or None) if rule.get("kind") else None,
+                "kind": kind,
             }
         )
     return rows

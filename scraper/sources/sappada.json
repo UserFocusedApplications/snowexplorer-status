@@ -1,0 +1,32 @@
+{
+  "id": "sappada",
+  "name": "Sappada",
+  "scope": "Sappada, Belluno, Veneto, Italia — polo sciistico Sappada / Forni Avoltri",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/9458840"],
+  "url": "https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4",
+  "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=1",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*='tablerowname'] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"]
+    },
+    "pistes": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*='tablerowname'] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"],
+      "kind": ["span.o-difficulty", "@title"]
+    }
+  },
+  "license": "Infoneve — PromoTurismoFVG (turismofvg.it)",
+  "notes": "Sappada's lifts are run by PromoTurismoFVG, the regional tourism agency that owns and operates the polo (the resort has no lift company of its own since the region took over); its Infoneve board is the operator's own report and is server-rendered — curl gets every row, no JavaScript, no XHR. The board is one document with a hub switcher: the detail box div.c-snowreportdetail[data-hub='sappada'] carries the selected hub's rows, so both the lift page (type=4, 'Impianti / Tappeti') and the piste page (type=1, 'Piste') use the same markup and the same rule. Each row div.c-snowreportdetail__tablerow exists twice in content (a portrait and a landscape variant of the same lift), but both live inside the one row element, so one row = one lift; the two spans carry the same class. The state is an icon only: the first child of the row content is an empty span.o-status whose class is 'o-status o-status--open' or 'o-status o-status--close' — there is no status text at all, hence the ['span.o-status','@class'] read. piste difficulty is the empty span.o-difficulty whose title attribute reads 'medium', 'high' or 'expert' (the board never emits the easy level at the moment). The class names contain '@' (c-snowreportdetail__tablerowname@portrait) which would need escaping in a class selector, so the name is read through div[class*='tablerowname'] instead. Names are kept verbatim as the operator prints them: lifts carry their board number and type ('105 Seggiovia Pian dei Nidi - 2 posti', '107 Sciovia Campetto 1'), pistes their trail number ('7 Pian dei Nidi', '2a Skiweg Turistica - M. Siera'). The board publishes 6 lifts (Monte Siera, Creta Forata, Pian dei Nidi, Eiben Col dei Mughi, Campetto 1, Campetto 2) and 13 pistes, matching its own header counters ('impianti aperti 3/6', 'piste aperte 36 %', 'tappeti 0/0'); the queue's 18 lifts are OSM aerialways and include Miravalle, Hochbolt and the Taisa conveyor, which the operator does not run this season (the polo page says new slopes and lifts are under construction and lists 6 lifts / 9 km). Opening hours are '9- 16.15 ultima risalita' — the lifts shut at 16:15 and nothing runs at night, so an evening read is legitimately all-closed and zero_open_ok is set. There is no last-update stamp on the page (only the meteo, snow depth and hours), so no 'updated' rule."
+}

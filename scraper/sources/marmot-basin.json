@@ -1,0 +1,55 @@
+{
+  "id": "marmot-basin",
+  "name": "Marmot Basin",
+  "scope": "Alberta, Kanada",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/1518302265"
+  ],
+  "url": "https://skimarmot.com/mountain/trail-map-lift-status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lf-status-group div.uk-grid > div",
+      "name": ".lf-status-heading",
+      "status": ".lf-status-status",
+      "context": {
+        "within": "div.lf-status-group",
+        "contains": "lift status"
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.lf-status-group div.uk-grid > div",
+      "name": ".lf-status-heading",
+      "status": ".lf-status-status",
+      "kind": [
+        ".lf-status-level use",
+        "@xlink:href",
+        "icon-([a-z]+)"
+      ],
+      "context": {
+        "within": "div.lf-status-group",
+        "contains": "trail status"
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "Marmot Basin — Lifts, Trails & Grooming (skimarmot.com)",
+  "notes": "Marmot Basin's own 'Lifts, Trails & Grooming' board at skimarmot.com/mountain/trail-map-lift-status, server-rendered (the status text is in the HTML; no XHR endpoint needed). The page stacks five div.lf-status-group blocks — one 'Lift Status' and four trail areas ('Lower Mountain Trail Status', 'Upper Mountain Trail Status', 'Eagle Ridge Area Trail Status', 'Knob Area Trail Status') — all using the same row markup (a div holding h3.lf-status-heading and div.lf-status-status), so both rules share the rows selector and are separated by the group's own heading via extract.*.context. A lift row has one status word; a piste row usually has two (the operational state, then 'Groomed' when it is groomed) and .lf-status-status reads the first, which is always the open/closed word. Piste difficulty is only in the level icon's SVG reference (#icon-green, #icon-blue, #icon-black, #icon-doubleblack, #icon-orange), read through the xlink:href regex as green/blue/black/doubleblack/orange. The board carries no update stamp (the 'Updated Dec. 13, 2026 7:21 a.m.' line lives on the separate weather-conditions page), so 'updated' is omitted and operatorUpdatedAt stays null. zero_open_ok is set because every lift closes between 3:45 and 4:30 PM — after the close the whole board reads closed, which is the operator's truth and not a collapse. The report lists the 7 lifts Marmot Basin operates today (the queue's 18 is the OSM count of all mapped lift lines, including retired/upper segments) and about 94 named trails split across the four areas; the operator's own trail-map page counts 7 lifts, and its snow report speaks of 91 runs."
+}
