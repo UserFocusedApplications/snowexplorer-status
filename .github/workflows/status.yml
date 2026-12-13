@@ -1,0 +1,55 @@
+name: Status
+
+# Three runs a day, matching the times the resorts publish: about 07:20, 08:40 and 12:40 UTC
+# (08:20, 09:40 and 13:40 CET in winter). GitHub's scheduler can lag a few minutes behind.
+on:
+  schedule:
+    - cron: "20 7 * * *"
+    - cron: "40 8 * * *"
+    - cron: "40 12 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "One source id (empty for all)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install parser
+        run: pip install --quiet beautifulsoup4 lxml
+
+      - name: Read the sources
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            python scraper/build.py --out v1 --only "${{ inputs.only }}"
+          else
+            python scraper/build.py --out v1
+          fi
+
+      - name: Commit what changed
+        run: |
+          git config user.name "snowexplorer-status"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1
+          if git diff --staged --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

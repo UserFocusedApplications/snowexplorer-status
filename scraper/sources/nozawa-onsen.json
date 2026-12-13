@@ -1,0 +1,31 @@
+{
+  "id": "nozawa-onsen",
+  "name": "Nozawa Onsen",
+  "scope": "Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [],
+  "url": "https://nozawaski.com/winter/lift_price/lift_time/",
+  "pistes_url": "https://nozawaski.com/winter/course/",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:last-of-type", "text"],
+      "open": ["○", "運行"],
+      "closed": ["×", "運休", "閉鎖"]
+    },
+    "pistes": {
+      "rows": "#now_course tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "open": ["○", "滑走可"],
+      "closed": ["×", "滑走不可"],
+      "skip": "^\\s*$"
+    }
+  },
+  "license": "Nozawa Onsen lift and course pages",
+  "notes": "The course page carries lift state only in image filenames (_on.gif / _off.gif), so lifts are read from the timetable page instead, which lists them with a 運行状況 column. Pistes come from #now_course: name in the second cell, 〇/×/△ in the third. The two pages are combined through pistes_url."
+}

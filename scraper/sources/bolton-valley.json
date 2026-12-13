@@ -1,0 +1,62 @@
+{
+  "id": "bolton-valley",
+  "name": "Bolton Valley",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [],
+  "url": "https://snow.boltonvalley.com/snow-report/snow/printable-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "article.SnowReport-Lift",
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        "span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "kind": [
+        "span.SnowReport-item-type .SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open",
+        "operating"
+      ],
+      "closed": [
+        "closed",
+        "on hold",
+        "not operating"
+      ],
+      "skip": "^(lifts?|status)$"
+    },
+    "pistes": {
+      "rows": "article.SnowReport-Trail",
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        ":scope > span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open",
+        "operating"
+      ],
+      "closed": [
+        "closed",
+        "on hold",
+        "not operating"
+      ],
+      "skip": "^(trails?|status)$",
+      "kind": []
+    }
+  }
+}

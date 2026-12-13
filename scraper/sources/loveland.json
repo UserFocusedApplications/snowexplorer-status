@@ -1,0 +1,30 @@
+{
+  "id": "loveland",
+  "name": "Loveland Ski Area",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [],
+  "url": "https://skiloveland.com/trail-lift-report/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en" },
+  "extract": {
+    "lifts": {
+      "rows": "h2.tablepress-table-name",
+      "name": [],
+      "status": [],
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "tr",
+      "name": [".column-1", "text"],
+      "status": ["img[src*='icon_']", "@src"],
+      "open": ["icon_open"],
+      "closed": ["icon_closed"],
+      "skip": "^\\s*$"
+    }
+  },
+  "license": "Loveland trail and lift report",
+  "notes": "Geo-blocked outside the US: from a German connection every path answers 403, including robots.txt. The GitHub runner sits in the US and reaches it; the rules were derived from a US proxy and are unverified from this machine. The lift heading reads 'Lift 2 - OPEN', so the status is part of the name — the name keeps that suffix rather than guessing where it ends. Pistes carry their state only as the src of icon_open.png / icon_closed.png."
+}

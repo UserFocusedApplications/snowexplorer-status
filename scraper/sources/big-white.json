@@ -1,0 +1,23 @@
+{
+  "id": "big-white",
+  "name": "Big White",
+  "scope": "British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": [],
+  "url": "https://www.bigwhite.com/mountain-info/mountain-reports/lift-status",
+  "kind": "html",
+  "headers": { "Accept-Language": "en" },
+  "extract": {
+    "lifts": {
+      "rows": "div.row.panel",
+      "name": ["strong", "text"],
+      "status": ["[class*='_icon']", "@class"],
+      "open": ["open_icon"],
+      "closed": ["closed_icon"],
+      "skip": "^Open \\(|^Standby|^Closed \\("
+    }
+  },
+  "license": "Big White lift status page",
+  "notes": "The grooming report is a single image (Grooming-2000x800px.jpg), so there are no pistes to read. The first row of the panel list is the legend 'Open (6) Closed (8) Standby (0)' and is skipped."
+}

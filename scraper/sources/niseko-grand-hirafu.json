@@ -1,0 +1,29 @@
+{
+  "id": "niseko-grand-hirafu",
+  "name": "Niseko Grand Hirafu",
+  "scope": "Hokkaido, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [],
+  "url": "https://www.grand-hirafu.jp/snow/status/",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".p-status__panel[data-content=hirafu] li.p-status__lift",
+      "name": [".p-status__lift-name", "text"],
+      "status": [".p-status__lift-status", "text"],
+      "open": ["運行中", "営業中"],
+      "closed": ["本日営業終了", "運休", "閉鎖", "クローズ"]
+    },
+    "pistes": {
+      "rows": ".p-status__panel[data-content=hirafu] li.p-status__course-item",
+      "name": [".p-status__course-name", "text"],
+      "status": [".p-status__course-status", "text"],
+      "open": ["滑走可", "オープン"],
+      "closed": ["滑走不可", "クローズ", "閉鎖"]
+    }
+  },
+  "license": "Niseko Grand Hirafu snow status page",
+  "notes": "Only the panel with data-content=hirafu is read, so the other three Niseko areas are not counted twice. The status span carries the bare word; the note naming a planned opening (12/15 運行開始予定) sits in p-status__lift-body and is deliberately not read — a planned opening is not an open lift."
+}
