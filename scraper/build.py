@@ -307,8 +307,14 @@ def extract_json(payload, rule: dict) -> list[dict]:
         name = "" if name is None else str(name).strip()
         if not name:
             continue
+        skip = rule.get("skip")
+        if skip and re.search(skip, name, re.I):
+            continue
         keep = rule.get("filter")
-        if keep and not any(
+        # Every named field has to match; one field's value list is an OR. An OR across fields
+        # could not say "type is lift AND season is winter", which a feed repeating each lift
+        # per season needs.
+        if keep and not all(
             dig_one(item, field) in values for field, values in keep.items()
         ):
             continue
@@ -326,6 +332,7 @@ def extract_json(payload, rule: dict) -> list[dict]:
                     rule.get("unknown"),
                 ),
                 "kind": (str(dig_one(item, rule["kind"])) if rule.get("kind") else None),
+                "region": (dig_one(item, rule["region"]) if rule.get("region") else None),
             }
         )
     return rows
@@ -548,7 +555,7 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
             "name": row["name"],
             "status": row["status"],
             "reportedAt": stamp,
-            "region": None,
+            "region": row.get("region"),
             "liftType": row.get("kind"),
         }
         for index, row in enumerate(lifts)

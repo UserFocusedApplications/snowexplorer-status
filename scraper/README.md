@@ -96,7 +96,11 @@ the type values to keep (`["LIFT"]`, `["TRAIL"]`).
 
 A plain JSON rule can filter too: `"filter": {"trailType": ["DOWNHILL_SKIING"]}` keeps only rows
 whose field holds one of the listed values. Feeds habitually mix pistes, ski routes, snowparks and
-attractions into one array, and without a filter they all arrive as pistes.
+attractions into one array, and without a filter they all arrive as pistes. With two fields both
+have to match — `{"type": ["lift"], "timeofyear": ["winter"]}` for a feed that repeats every lift
+once per season. To drop rows instead of keeping them, use `"skip": "Mid-Way Station|Cirque Sled"`,
+a case-insensitive regex on the row name; some feeds list mid stations, sleds and uphill routes
+beside real lifts. `"region": "MountainAreaName"` copies a field into the lift's area name.
 
 `"pistes_urls": ["…", "…"]` is the piste counterpart of `lifts_urls`, for a table paginated across
 several pages.
