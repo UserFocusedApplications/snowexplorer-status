@@ -1,37 +1,32 @@
 {
   "id": "schoneben-belpiano",
   "name": "Schöneben - Belpiano",
-  "scope": "Schöneben-Haideralm / Belpiano - Malga San Valentino und Bergkastel-Nauders am Reschenpass — Südtirol, Italien / Tirol, Österreich",
+  "scope": "Schöneben-Haideralm / Belpiano - Malga San Valentino — Südtirol, Italien (Reschenpass)",
   "country": "it",
   "timezone": "Europe/Rome",
   "osmIDs": ["relation/9063556"],
-  "url": "https://winter.intermaps.com/reschenpass/data?lang=de",
-  "kind": "json",
-  "headers": {
-    "Accept-Language": "de-IT,de;q=0.9,en;q=0.5",
-    "Accept": "application/json"
-  },
+  "url": "https://winter.intermaps.com/reschenpass/snow-report/21240",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-IT,de;q=0.9,en;q=0.5" },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "popup.title",
-      "status": "popup.status",
-      "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet", "in Betrieb"],
-      "closed": ["closed", "geschlossen", "außer Betrieb"]
+      "rows": "div.resort-detail--lift",
+      "name": null,
+      "status": ["img", "@alt"],
+      "open": ["offen", "geöffnet", "in Betrieb"],
+      "closed": ["geschlossen", "außer Betrieb"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "popup.title",
-      "status": "popup.status",
-      "kind": "popup.difficulty",
-      "filter": { "popup.difficulty": ["easy", "medium", "difficult"] },
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen"]
-    },
-    "updated": "lastUpdate"
+      "rows": "div.resort-detail--slope",
+      "name": null,
+      "status": ["img", "@alt"],
+      "kind": ["img:nth-of-type(2)", "@src", "slope/([a-z]+)\\.png"],
+      "skip": "^(Rodelbahn|St\\. Valentin)$",
+      "open": ["offen", "geöffnet"],
+      "closed": ["geschlossen"]
+    }
   },
-  "license": "Schöneben AG — Live-Status von Liften und Pisten (intermaps-Karte, eingebettet auf schoeneben.it)",
-  "notes": "Die Betreiberseite https://www.schoeneben.it/winter/pisten-bahnen/ liefert an einen normalen HTTP-Client nur die Bakehouse-Cookie-Hülle (2 230 Bytes, <title>Cookie-Information</title>); erst mit dem Cookie bh_cookies_accepted=true kommt das TYPO3-Dokument. Die Statusliste steht dort nicht im HTML, sondern in einem iframe: https://winter.intermaps.com/reschenpass. Dieses Quellfile liest das JSON-Backend der Karte, das der iframe selbst lädt: https://winter.intermaps.com/reschenpass/data (mit ?lang=de identisch, 22 Lifte + 47 Abfahrten, lastUpdate ISO ohne Zone). Gelesen werden popup.title als Name, popup.status als Status (Werte 'open'/'closed', identisch mit dem Top-Level-status) und popup.subtitle als Lifttyp ('Einseilumlaufbahn', '6er Sesselbahn', 'Skilift', …). Die 22 Lifte sind die 10 Anlagen von Schöneben-Haideralm (A Piz-Schöneben, B 6-Jochbahn, C 6-Fraitensesselbahn, D Rojensesselbahn, E Zwölferkopfsessel, F Pofellift II, St. Valentin - Schöneben Bahn, Umlaufbahn Haideralm, Höllentalbahn, Valatschlift) plus die 12 Anlagen der Bergkastel-Seite in Nauders (A Bergkastelseilbahn, B Zirmbahn, D Tscheyeckbahn, D Gaislochbahn, E/F Lärchenhanglift, G Almlift, Goldseebahn, I Ganderbildlift, J Panoramalift, L Tallift, Mutzkopf) — das ist die gemeinsame Skiarena Reschenpass, die die Karte abdeckt und die zur OSM-Relation 9063556 'Schöneben - Belpiano' gehört (Südtirol/Tiroler Grenzkamm). Die slopes-Liste enthält 47 Zeilen, davon 5 Skirouten (Typ 2617, ohne Schwierigkeit: Gueser Kopf, G 3000, Down Under Route, Südwest Route, Grenz Route); der Filter auf popup.difficulty behält die 42 echten Abfahrten (15 leicht / 18 mittel / 9 schwer) und wirft die Routen raus. popup.difficulty liefert die englischen Wörter easy/medium/difficult; die deutschen Entsprechungen (leicht/mittel/schwer) stehen in popup.additional-info.difficulty. Die separate routes-Liste (Loipen, Rodelbahnen, Funparks) wird nicht gelesen. zero_open_ok ist gesetzt, weil die Bahnen laut Betreiber täglich nur 08:30–16:30 fahren und die Karte ausserhalb der Betriebszeit alle Lifte als geschlossen führen kann; ohne das Flag würde der Abendlauf als Kollaps verworfen. lastUpdate ist lokale Wandzeit ohne Zone (heute 17:21 nach Betriebsschluss), die der Motor als UTC stempelt."
+  "license": "Schöneben AG — Live-Status von Liften und Pisten (intermaps-Schneebericht der Betreiberkarte auf schoeneben.it)",
+  "notes": "Die Betreiberpage https://www.schoeneben.it/winter/pisten-bahnen/ liefert einem normalen HTTP-Client nur die Bakehouse-Cookie-Hülle (2 230 Bytes, <title>Cookie-Information</title>); mit dem Cookie bh_cookies_accepted=true kommt das TYPO3-Dokument, die Statusliste steht dort aber nicht im HTML, sondern in einem iframe auf https://winter.intermaps.com/reschenpass. Diese Karte deckt die ganze Skiarena Reschenpass ab, also Schöneben-Haideralm UND Nauders Bergkastel (22 Lifte, 47 Abfahrten); Nauders ist in der App ein eigener Resort (at-nauders). Deshalb wird hier nicht der Arena-Feed gelesen, sondern die resortspezifische Schneebericht-Ansicht derselben Karte: https://winter.intermaps.com/reschenpass/snow-report/21240. Die 21240 ist die resort-id, die der Feed /reschenpass/data unter pois[].resort-id für Schöneben führt (die andere, 20185, ist Nauders); die Seite nennt sich selbst im <h2> 'Schöneben - Haideralm' und ist serverseitig gerendert (kein JavaScript, kein XHR). Sie zeigt genau die 10 Anlagen des Gebiets (A Piz-Schöneben, B 6-Jochbahn, C 6-Fraitensesselbahn, D Rojensesselbahn, E Zwölferkopfsessellift, F Pofellift II, Höllentalbahn, St. Valentin - Schöneben Bahn, Umlaufbahn Haideralm, Valatschlift) und 15 Abfahrten; Kopfzeile am 13.12.2026 23:50: 'Lifte 9/10', 'Pisten 14/17'. Der Pistenblock enthält zusätzlich zwei Rodelrouten (Rodelbahn, St. Valentin) mit dem Icon 386.svg; die fliegen per skip raus, weil sie keine Pisten sind — daher 15 statt 17 Pisten. Eine Zeile ist div.resort-detail--lift bzw. div.resort-detail--slope; der Name ist der Textknoten der Zeile (die beiden <img> tragen keinen Text), der Status steht im alt/title des ERSTEN img ('offen' / 'geschlossen'), die Pistenschwierigkeit im Dateinamen des zweiten img (snow_report/slope/easy|intermediate|difficult.png). Lifttyp wird nicht gelesen: das zweite img nennt ihn nur als Icon-Datei (cable_car.png, sixpack_chairlift.png, t-bar.png, für die 3er-Sesselbahn ein SVG), und das sind keine Typnamen, die die App versteht; der Typ kommt aus OSM. Die Seite trägt keinen Aktualisierungsstempel, operatorUpdatedAt bleibt also null und die App fällt auf fetchedAt zurück. zero_open_ok ist gesetzt, weil die Bahnen laut Betreiber nur 08:30-16:30 fahren und der Schneebericht ausserhalb der Betriebszeit alle Lifte als geschlossen führen kann. Einschränkung beim Namensabgleich der App: die Kartenlabels tragen Anlagenbuchstaben und weichen von den OSM-Namen im App-Bundle ab (z. B. 'A Piz-Schöneben' gegen 'Bergbahn Schöneben - Cabinovia Belpiano'); nach der Normalisierung treffen nur Valatschlift und Höllentalbahn/Höllental, die Summen (9/10 Lifte, 14/15 Pisten) sind aber die des Betreibers. Status für Status stimmt mit dem JSON-Feed /reschenpass/data überein (geprüft am 13.12.2026)."
 }
