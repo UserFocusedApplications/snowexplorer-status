@@ -57,18 +57,26 @@ jobs:
             echo "nothing changed"
           else
             git commit -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
-            # Someone else pushes to main while this runs — a source file, a fix, a parallel
-            # refresh. A bare push then dies with "! [rejected] main -> main (fetch first)" and
-            # the whole run fails after the work is done, so the reports never reach the app.
+            # Two things can go wrong here and both already did.
+            #
+            # A bare push dies with "! [rejected] main -> main (fetch first)" when anyone else
+            # pushed during the ten-minute build — a source file, a fix, another agent — and the
+            # whole run fails after the work is done.
+            #
+            # A rebase is the wrong repair: the freshly built v1/*.json always conflict with
+            # whatever shipped in the meantime, and the apply stops on the first one. Merging
+            # with -X ours keeps the files this run just produced, which is the whole point.
             for attempt in 1 2 3; do
-              if git pull --rebase --autostash origin main && git push; then
+              if git fetch origin main \
+                 && git merge -X ours --no-edit origin/main \
+                 && git push; then
                 echo "pushed on attempt $attempt"
-                break
+                exit 0
               fi
-              # A rebase conflict would leave the tree mid-rebase and poison every later attempt.
-              git rebase --abort 2>/dev/null || true
+              git merge --abort 2>/dev/null || true
               echo "push attempt $attempt failed, retrying"
               sleep 10
             done
-            git diff --quiet origin/main || { echo "push did not land"; exit 1; }
+            echo "push did not land"
+            exit 1
           fi
