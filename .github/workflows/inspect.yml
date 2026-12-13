@@ -1,0 +1,75 @@
+name: Inspect
+
+# Fetches one page from a US runner and prints its structure. Some operator sites answer 403 to
+# every German connection (Loveland), so their markup can only be read from here.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Page to inspect"
+        required: true
+      needles:
+        description: "Comma-separated strings to look for (default: table, lift, status)"
+        required: false
+        default: "table,lift,status"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install parser
+        run: pip install --quiet beautifulsoup4 lxml
+
+      - name: Inspect
+        env:
+          TARGET: ${{ inputs.url }}
+          NEEDLES: ${{ inputs.needles }}
+        run: |
+          python - <<'PY'
+          import os, re, urllib.request
+          from bs4 import BeautifulSoup
+
+          url = os.environ["TARGET"]
+          needles = [n.strip().lower() for n in os.environ.get("NEEDLES", "").split(",") if n.strip()]
+          user_agent = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+          request = urllib.request.Request(url, headers={"User-Agent": user_agent, "Accept-Language": "en-US,en;q=0.9"})
+          with urllib.request.urlopen(request, timeout=45) as response:
+              raw = response.read()
+              print(f"HTTP {response.status} | {len(raw)} bytes | {response.headers.get('content-type')}")
+          body = raw.decode("utf-8", "replace")
+          soup = BeautifulSoup(body, "lxml")
+
+          print("\n== tables:", len(soup.find_all("table")))
+          for index, table in enumerate(soup.find_all("table")[:5]):
+              classes = " ".join(table.get("class") or [])
+              rows = len(table.find_all("tr"))
+              head = [re.sub(r"\s+", " ", c.get_text(" ", strip=True))[:28] for c in table.find_all("th")[:6]]
+              print(f"  table[{index}] class='{classes}' rows={rows} head={head}")
+
+          print("\n== classes containing a needle:")
+          seen = {}
+          for tag in soup.find_all(True):
+              joined = " ".join(tag.get("class") or [])
+              if not joined:
+                  continue
+              lowered = joined.lower()
+              if any(n in lowered for n in needles):
+                  seen[joined] = seen.get(joined, 0) + 1
+          for name, count in sorted(seen.items(), key=lambda item: -item[1])[:25]:
+              print(f"  {count:4}  {name[:80]}")
+
+          print("\n== text sample:")
+          for line in [l.strip() for l in soup.get_text("\n", strip=True).splitlines() if l.strip()][:40]:
+              print("  ", line[:110])
+          PY

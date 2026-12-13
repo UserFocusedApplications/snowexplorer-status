@@ -55,5 +55,8 @@
     }
   ],
   "license": "Lift- und Pistenstatus der Seilbahnen Damüls-Mellau Ski (Micado Web API) und der Seilbahnen Faschina",
+  "engine_needs": [
+    "kind=parts drops the operator timestamp: read_source() returns None for parts, so Micado's meta.lastUpdate (or any per-part 'updated') never reaches operatorUpdatedAt"
+  ],
   "notes": "Das Skigebiet gehört zwei Betreibern, das Skigebiet hat deshalb zwei Quellen (kind=parts). Damüls-Mellau: Micado-FacilityApi auf damuels-mellau.at, Region 'damuels-mellau' (die Seiten liftstatus.html/pistenstatus.html rendern clientseitig; die API liefert genau die Listen der Seiten). status 1 = offen, 2 = geschlossen. Achtung: der Pisten-Endpunkt liefert mit '&season=winter' eine leere Liste und braucht den Parameter nicht. Die 51 Pistenzeilen enthalten Skirouten; count.length = 97100 m. Faschina: die eigenen Seiten seilbahnen-faschina.at/de/winter/liftstatus.html und pistenstatus.html rendern serverseitig; data-status 0 = offen (Icon state1, Haken), 1 = geschlossen (state2, Kreuz) — gegen die Icons und gegen Micado/Mellau geprüft. Zusammen 27 Lifte und 63 Pisten; 97,1 km + 12 km = 109 km, die vom Skigebiet beworbene Größe. Die OSM-Relation zählt 31 Seilbahn-Ways, davon sind 4 unbenannte Förderbänder in der Kinderwelt, die kein Betreiber einzeln meldet; die 27 gemeldeten Anlagen decken alle benannten Lifte ab. Der Engine fehlt bei kind=parts ein durchgereichter Betreiber-Zeitstempel — Micados meta.lastUpdate und Faschinas Seite werden deshalb nicht gesetzt."
 }
