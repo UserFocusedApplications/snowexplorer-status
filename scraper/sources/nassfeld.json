@@ -1,0 +1,32 @@
+{
+  "id": "nassfeld",
+  "name": "Nassfeld",
+  "scope": "Nassfeld-Pressegger See, Kärnten, Österreich — Hermagor, Tröpolach, Sonnleitn, Nassfeld",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/29463355"],
+  "url": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Anlagen",
+  "pistes_url": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Pisten",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9,it;q=0.7,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "#allLift tr:has(span.table-facilities__lift-icon)",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(5) span.status", "@class"],
+      "open": ["status-open"],
+      "closed": ["status-closed"],
+      "skip": "^Weissensee"
+    },
+    "pistes": {
+      "rows": "#allSlopes tr:has(td:nth-child(6))",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(5) span.status", "@class"],
+      "kind": ["td:nth-child(1) span.status", "@aria-label"],
+      "open": ["status-open"],
+      "closed": ["status-closed"]
+    }
+  },
+  "license": "Resort's own report — Nassfeld Bergbahnen GmbH (nassfeld.at)",
+  "notes": "Statusseite des Betreibers: nassfeld.at, Bereich 'Skigebiet Nassfeld' (Liftanlagen und Pisten nebeneinander in der Navigation). Beide Tabellen sind serverseitig gerendert, kein JavaScript und keine XHR nötig, obwohl die Seite die Live-Daten von Intermaps bezieht (snow-online.de nennt als Quelle INTERMAPS). Jede Seite hat zwei Tabs: 'Geöffnete Anlagen/Pisten' und 'Alle Anlagen/Pisten' — gelesen wird nur der Alle-Tab (#allLift bzw. #allSlopes), sonst würden die offenen Zeilen doppelt zählen. Der Zustand steckt allein in der Klasse des Icons in der Status-Spalte: 'status status-open' = offen, 'status status-closed' = geschlossen, gelesen mit @class. Achtung: auf der Pistenseite benutzt die Schwierigkeits-Spalte (1. td) dieselbe Klasse 'status' mit status-easy/moderate/difficult, deshalb die Status-Spalte explizit über td:nth-child(5) geholt; die Schwierigkeit wird als kind aus dem aria-label gelesen (leicht/mittel/schwer). Zeilen werden über ihre Spaltenzahl unterschieden: Liftzeilen tragen das Icon span.table-facilities__lift-icon, Pistenzeilen die sechste Spalte (Webcam) — die zweite Tabelle je Tab (Infrastruktur: Funpark, Skimovie, Loipen, Rodelbahnen) fällt damit automatisch heraus. Stand 13.12.2026: 20 von 28 Liften offen (Betreiber listet 29 Anlagen, davon 1 = 'Weissensee Bergbahn', ein 40 km entferntes Partnergebiet ohne Lifttyp — per skip entfernt) und 22 von 41 Pisten offen; liftradar zeigt am selben Tag 20/31 Lifte und 22/42 Pisten, snow-online 23/35 — die Betreiberzahlen liegen also im Rahmen der Aggregatoren, die Katalogzahlen aus queue (35 Lifte, 190 Pisten) sind OSM/Skiresort-Zählungen und werden vom Betreiber nicht erreicht. Kein Betreiber-Zeitstempel auf der Seite (kein 'Stand'-Vermerk), daher kein updated-Feld. Der Lifttyp existiert nur als Icon-Klasse (icon-cabin = Kabinenbahn, icon-cable-car = Sesselbahn, icon-draglift = Schlepplift, icon-conveyor = Förderband); der Wert 'icon icon-cable-car table-facilities__lift-icon' ist als liftType unbrauchbar, deshalb kein kind für Lifte."
+}

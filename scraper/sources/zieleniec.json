@@ -1,0 +1,38 @@
+{
+  "id": "zieleniec",
+  "name": "Zieleniec Sport Arena",
+  "scope": "Duszniki-Zdrój, Dolny Śląsk, Polen",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/1274872971"
+  ],
+  "url": "https://api.zieleniec.pl/v1/conditions",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "pl,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "resorts.[*].lifts",
+      "name": "name",
+      "status": "status",
+      "open": ["otwarty", "otwarta", "otwarte", "open"],
+      "closed": ["zamknięty", "zamknięta", "zamknięte", "closed"],
+      "unknown": ["w przygotowaniu", "planowane", "planowany"]
+    },
+    "pistes": {
+      "root": "resorts.[*].lifts.[*].slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["otwarty", "otwarta", "otwarte", "open"],
+      "closed": ["zamknięty", "zamknięta", "zamknięte", "closed"],
+      "unknown": ["w przygotowaniu", "planowane", "planowany"]
+    },
+    "updated": "updated_at"
+  },
+  "license": "Resort's own report — public API, docs at https://zieleniec.pl/en/api-documentation",
+  "notes": "The conditions page https://zieleniec.pl/zima/aktualne-warunki is client-rendered from this JSON API; use the API directly. The resort is one operator group of nine sub-areas (Winterpol, Nartorama, Mieszko, MCM, Gryglówka, Diament, Cezbud, Bartuś, Antki), each with its own lift list, so the root uses the `[*]` wildcard over the `resorts` object — reading one area would report a fraction of the resort. Pistes hang under their lift (`lifts[*].slopes`), no race is shared between two lifts. Status words are English `open`/`closed` in the feed; the Polish terms (otwarty/zamknięty) are listed for the page wording and in case the API is localised. Do NOT use `czynny`/`nieczynny` as status words: `nieczynny` contains `czynny` and the open list is checked first. The feed's global block reports 31 lifts / 47 slopes, while the queue lists 109 pistes — the operator counts pistes per its own trail list, not the queue."
+}

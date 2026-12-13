@@ -1,0 +1,31 @@
+{
+  "id": "tandadalen",
+  "name": "Tandådalen",
+  "scope": "Sälen, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/17961544"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/tandadalen/SimpleView/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar Sälen – lift- och piststatus",
+  "notes": "Tandådalen is one of the four SkiStar Sälen areas (see salen.json, which joins all four with 'parts'). Its own area tab on the Sälen weather page carries a data-url .../vader-och-backar/tandadalen/SimpleView/ that returns a finished HTML fragment holding both lists — the lift block (div.lpvliftlistblock) and the piste block (div.lpvslopelistblock) — so one URL feeds both rules and no 'parts' wrapper is needed. Status is only in the class of div.c-lpv-list__item-status (--is-open / --is-closed); the visible text mixes in opening hours ('Öppen 9:00 – 15:30'), so the class is read instead of the text. The deviation-group guard (:not(:has(.c-lpv-list__group-toggle--deviation))) is kept for symmetry with the sibling area files even though this fragment carried no 'Avvikelser' group on 2026-12-13. Fragment on 2026-12-13: 26 lift rows (12 open / 14 closed) grouped Stolliftar (1/2), Bygelliftar (2/8), Knappliftar (6/12), Rullband (3/4), header '12 av 26 liftar öppna för säsongen' — confirming the 12. Pistes: 31 rows (4 open / 27 closed) in Mycket lätt, Lätt, Medelsvår, Svår and Övriga groups; header '4 av 27 pister' leaves out the 4 'Övriga' rows (Valles Skidland ×2, Big Air Arena, Snow Park Red/Blue). The queue's catalog figures (29 lifts, 162 pistes) are the resort catalogue, not this page's area list: the operator itself reports 26 lifts for Tandådalen. No operator timestamp is published in the fragment, so 'updated' is omitted."
+}

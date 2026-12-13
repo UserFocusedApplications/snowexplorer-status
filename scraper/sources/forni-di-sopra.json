@@ -1,0 +1,32 @@
+{
+  "id": "forni-di-sopra",
+  "name": "Forni di Sopra",
+  "scope": "Friuli-Venezia Giulia, Italia — Ski Area Forni di Sopra (Varmost, Davost), PromoTurismoFVG",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/9458645"],
+  "url": "https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=4",
+  "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=1",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "div.c-snowreportdetail__tablebody > div.c-snowreportdetail__tablerow",
+      "name": ["div[class~='c-snowreportdetail__tablerowname@portrait'] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"],
+      "unknown": ["o-status--opening", "o-status--soon", "o-status--planned"]
+    },
+    "pistes": {
+      "rows": "div.c-snowreportdetail__tablebody > div.c-snowreportdetail__tablerow",
+      "name": ["div[class~='c-snowreportdetail__tablerowname@portrait'] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"],
+      "unknown": ["o-status--opening", "o-status--soon", "o-status--planned"]
+    }
+  },
+  "license": "PromoTurismoFVG — Infoneve, stato impianti e piste in tempo reale",
+  "notes": "Betreiber ist PromoTurismoFVG (der regionale Skipass-Verbund FVG); die offizielle Statusseite ist die Infoneve-Detailseite turismofvg.it/montagna/infoneve?hub=forni. Die Seite ist serverseitig gerendert (kein JavaScript, keine XHR/JSON-API noetig), eine einfache GET genuegt. Die Tabs sind ueber den Query-Parameter type getrennt: type=4 = 'Impianti / Tappeti' (Lifte und Foerderbaender), type=1 = 'Piste', type=2 = 'Fondo' (Langlauf, nicht Teil des alpinen Berichts), type=3 = 'Strutture'. Deshalb url = type=4 fuer die Lifte und pistes_url = type=1 fuer die Pisten, day=today explizit (ohne day antwortet die Seite mit demselben Heute-Bericht, aber day=today macht es eindeutig). Jede Zeile ist ein div.c-snowreportdetail__tablerow mit Kindern fuer Portrait- und Landscape-Layout; der Zeilen-Selektor nimmt die Zeile nur einmal, sonst kaeme jeder Eintrag doppelt. Der Name steht im div mit der Klasse 'c-snowreportdetail__tablerowname@portrait' (das @ muss in CSS escaped werden, darum der Attribut-Selektor [class~=...]). Der Status ist KEIN Text, sondern nur die Klasse des leeren span.o-status ('o-status o-status--open' / 'o-status o-status--close'), gelesen mit @class; 'o-status--open' ist bewusst das erste offene Wort, weil 'open' nicht in 'close' steckt, und 'o-status--close' deckt auch ein etwaiges '--closed' ab. Kein Betreiber-Zeitstempel auf der Seite. Stand 13.12.2026: 4/8 Lifte offen (Varmost 1-3 offen, Cimacuta und die beiden Davost-Anlagen zu) und 2/14 Pisten offen — deckt sich mit der Meldung von PromoTurismoFVG vom 12.12., dass in der Area Davost die Tappeti und die Sciovia Davost laufen und in der Area Varmost die Sessellifte Varmost 1-3 nur am Wochenende 12./13.12. offen sind (ab 18.12. durchgehend). ACHTUNG Zaehlung: der Betreiber fuehrt live 8 Lifte (5 Impianti + 3 Tappeti) und 14 Pisten, nicht die 38/76 aus dem Queue-Katalog — die Katalogzahlen zaehlen OSM-Segmente und Anlagen der ganzen OSW-Relation (u. a. Sauris, das als eigener Hub hub=sauris gefuehrt wird); mehr Zeilen mit Status gibt es auf der offiziellen Seite nicht, daher keine Erfindung weiterer Lifte. Der Hub 'forni' umfasst nur Forni di Sopra (Varmost/Davost); Sauris di Sopra ist ein separater Hub."
+}
