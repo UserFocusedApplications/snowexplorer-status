@@ -1,6 +1,5 @@
 {
- "schemaVersion": 1,
- "generatedAt": "2026-12-13T21:16:39.268586+00:00",
+ "generatedAt": "2026-12-13T22:42:34+00:00",
  "resorts": [
   {
    "id": "afton-alps",
@@ -98,6 +97,25 @@
    "file": "andermatt-disentis-sedrun.json"
   },
   {
+   "id": "anzere",
+   "name": "Anzère",
+   "status": "open",
+   "lifts": {
+    "open": 6,
+    "closed": 6,
+    "unknown": 0,
+    "total": 12
+   },
+   "pistes": {
+    "open": 12,
+    "closed": 23,
+    "unknown": 0,
+    "total": 35
+   },
+   "updatedAt": "2026-12-13T08:16:00Z",
+   "file": "anzere.json"
+  },
+  {
    "id": "are",
    "name": "Åre",
    "status": "open",
@@ -189,7 +207,7 @@
     "unknown": 0,
     "total": 39
    },
-   "updatedAt": "2026-12-13T20:54:03+00:00",
+   "updatedAt": "2026-12-13T22:43:05+00:00",
    "file": "bakuriani.json"
   },
   {
@@ -216,9 +234,9 @@
    "name": "Beaver Creek Resort",
    "status": "open",
    "lifts": {
-    "open": 9,
+    "open": 3,
     "closed": 16,
-    "unknown": 0,
+    "unknown": 6,
     "total": 25
    },
    "pistes": {
@@ -235,8 +253,8 @@
    "name": "Big Bear Mountain Resort",
    "status": "open",
    "lifts": {
-    "open": 14,
-    "closed": 14,
+    "open": 13,
+    "closed": 15,
     "unknown": 0,
     "total": 28
    },
@@ -246,7 +264,7 @@
     "unknown": 2,
     "total": 91
    },
-   "updatedAt": "2026-12-13T13:51:40-07:00",
+   "updatedAt": "2026-12-13T15:42:45-07:00",
    "file": "big-bear-mountain-resort.json"
   },
   {
@@ -254,18 +272,18 @@
    "name": "Big Sky Resort",
    "status": "open",
    "lifts": {
-    "open": 31,
-    "closed": 9,
+    "open": 26,
+    "closed": 14,
     "unknown": 0,
     "total": 40
    },
    "pistes": {
-    "open": 177,
-    "closed": 139,
+    "open": 197,
+    "closed": 119,
     "unknown": 2,
     "total": 318
    },
-   "updatedAt": "2026-12-13T18:34:35Z",
+   "updatedAt": "2026-12-13T22:30:01Z",
    "file": "big-sky-resort.json"
   },
   {
@@ -303,7 +321,7 @@
     "unknown": 0,
     "total": 49
    },
-   "updatedAt": "2026-12-13T15:48:41-05:00",
+   "updatedAt": "2026-12-13T17:39:37-05:00",
    "file": "blue-mountain-ski-resort.json"
   },
   {
@@ -368,9 +386,9 @@
    "name": "Breckenridge Resort",
    "status": "open",
    "lifts": {
-    "open": 22,
+    "open": 20,
     "closed": 13,
-    "unknown": 0,
+    "unknown": 2,
     "total": 35
    },
    "pistes": {
@@ -383,18 +401,37 @@
    "file": "breckenridge.json"
   },
   {
+   "id": "bukovel",
+   "name": "Bukovel",
+   "status": "open",
+   "lifts": {
+    "open": 14,
+    "closed": 5,
+    "unknown": 0,
+    "total": 19
+   },
+   "pistes": {
+    "open": 33,
+    "closed": 38,
+    "unknown": 0,
+    "total": 71
+   },
+   "updatedAt": null,
+   "file": "bukovel.json"
+  },
+  {
    "id": "campiglio-dolomiti-di-brenta",
    "name": "Campiglio Dolomiti di Brenta",
    "status": "open",
    "lifts": {
-    "open": 20,
-    "closed": 1,
+    "open": 19,
+    "closed": 2,
     "unknown": 0,
     "total": 21
    },
    "pistes": {
-    "open": 34,
-    "closed": 10,
+    "open": 33,
+    "closed": 11,
     "unknown": 0,
     "total": 44
    },
@@ -419,6 +456,25 @@
    },
    "updatedAt": null,
    "file": "campo-felice.json"
+  },
+  {
+   "id": "candanchu",
+   "name": "Candanchú",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 22,
+    "unknown": 0,
+    "total": 22
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 57,
+    "unknown": 0,
+    "total": 57
+   },
+   "updatedAt": null,
+   "file": "candanchu.json"
   },
   {
    "id": "centar-nordijskog-skijanja-dvorista-jahorina",
@@ -497,13 +553,51 @@
    "file": "charlotte-pass.json"
   },
   {
+   "id": "cimone",
+   "name": "Cimone",
+   "status": "open",
+   "lifts": {
+    "open": 12,
+    "closed": 6,
+    "unknown": 0,
+    "total": 18
+   },
+   "pistes": {
+    "open": 11,
+    "closed": 15,
+    "unknown": 0,
+    "total": 26
+   },
+   "updatedAt": null,
+   "file": "cimone.json"
+  },
+  {
+   "id": "copper-mountain",
+   "name": "Copper Mountain",
+   "status": "open",
+   "lifts": {
+    "open": 12,
+    "closed": 10,
+    "unknown": 1,
+    "total": 23
+   },
+   "pistes": {
+    "open": 29,
+    "closed": 138,
+    "unknown": 3,
+    "total": 170
+   },
+   "updatedAt": null,
+   "file": "copper-mountain.json"
+  },
+  {
    "id": "corviglia",
    "name": "Corviglia",
    "status": "open",
    "lifts": {
-    "open": 19,
+    "open": 18,
     "closed": 4,
-    "unknown": 0,
+    "unknown": 1,
     "total": 23
    },
    "pistes": {
@@ -518,11 +612,11 @@
   {
    "id": "courchevel",
    "name": "Courchevel",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 2,
+    "open": 0,
     "closed": 16,
-    "unknown": 39,
+    "unknown": 41,
     "total": 57
    },
    "pistes": {
@@ -533,6 +627,25 @@
    },
    "updatedAt": null,
    "file": "courchevel.json"
+  },
+  {
+   "id": "courmayeur",
+   "name": "Courmayeur",
+   "status": "open",
+   "lifts": {
+    "open": 19,
+    "closed": 3,
+    "unknown": 0,
+    "total": 22
+   },
+   "pistes": {
+    "open": 25,
+    "closed": 13,
+    "unknown": 0,
+    "total": 38
+   },
+   "updatedAt": null,
+   "file": "courmayeur.json"
   },
   {
    "id": "crans-montana",
@@ -596,9 +709,9 @@
    "name": "Deer Valley Resort",
    "status": "open",
    "lifts": {
-    "open": 12,
+    "open": 13,
     "closed": 20,
-    "unknown": 1,
+    "unknown": 0,
     "total": 33
    },
    "pistes": {
@@ -607,8 +720,27 @@
     "unknown": 0,
     "total": 234
    },
-   "updatedAt": "2026-12-13T13:54:44-07:00",
+   "updatedAt": "2026-12-13T15:42:45-07:00",
    "file": "deer-valley-resort.json"
+  },
+  {
+   "id": "devoluy",
+   "name": "Dévoluy",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 10,
+    "unknown": 9,
+    "total": 19
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 22,
+    "unknown": 23,
+    "total": 45
+   },
+   "updatedAt": "2026-12-13T23:44:00Z",
+   "file": "devoluy.json"
   },
   {
    "id": "dolomiti-superski",
@@ -647,6 +779,25 @@
    },
    "updatedAt": null,
    "file": "domaine-skiable-valberg.json"
+  },
+  {
+   "id": "donovaly",
+   "name": "Donovaly",
+   "status": "open",
+   "lifts": {
+    "open": 4,
+    "closed": 12,
+    "unknown": 0,
+    "total": 16
+   },
+   "pistes": {
+    "open": 2,
+    "closed": 16,
+    "unknown": 0,
+    "total": 18
+   },
+   "updatedAt": null,
+   "file": "donovaly.json"
   },
   {
    "id": "drei-zinnen-tre-cime",
@@ -706,6 +857,25 @@
    "file": "espace-diamant.json"
   },
   {
+   "id": "espace-lumiere",
+   "name": "Espace Lumière",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 0,
+    "unknown": 11,
+    "total": 11
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 0,
+    "unknown": 16,
+    "total": 16
+   },
+   "updatedAt": "2026-12-13T23:44:00Z",
+   "file": "espace-lumiere.json"
+  },
+  {
    "id": "estacio-d-esqui-baqueira-beret",
    "name": "Estació d'Esquí Baqueira-Beret",
    "status": "closed",
@@ -742,6 +912,25 @@
    },
    "updatedAt": null,
    "file": "flachau.json"
+  },
+  {
+   "id": "flumserberg",
+   "name": "Flumserberg",
+   "status": "open",
+   "lifts": {
+    "open": 13,
+    "closed": 4,
+    "unknown": 0,
+    "total": 17
+   },
+   "pistes": {
+    "open": 31,
+    "closed": 25,
+    "unknown": 1,
+    "total": 57
+   },
+   "updatedAt": null,
+   "file": "flumserberg.json"
   },
   {
    "id": "folgaria",
@@ -797,8 +986,27 @@
     "unknown": 25,
     "total": 84
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T17:45:00Z",
    "file": "font-romeu-pyrenees-2000.json"
+  },
+  {
+   "id": "foret-blanche-vars-risoul",
+   "name": "Forêt Blanche (Vars/Risoul)",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 6,
+    "unknown": 28,
+    "total": 34
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 49,
+    "unknown": 59,
+    "total": 108
+   },
+   "updatedAt": "2026-12-13T23:44:00Z",
+   "file": "foret-blanche-vars-risoul.json"
   },
   {
    "id": "forni-di-sopra",
@@ -835,8 +1043,46 @@
     "unknown": 0,
     "total": 86
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:44:00Z",
    "file": "galibier-thabor.json"
+  },
+  {
+   "id": "gerlitzen-alpe",
+   "name": "Gerlitzen Alpe",
+   "status": "open",
+   "lifts": {
+    "open": 18,
+    "closed": 3,
+    "unknown": 0,
+    "total": 21
+   },
+   "pistes": {
+    "open": 19,
+    "closed": 15,
+    "unknown": 0,
+    "total": 34
+   },
+   "updatedAt": "2026-12-13T17:18:30Z",
+   "file": "gerlitzen-alpe.json"
+  },
+  {
+   "id": "glacier-3000",
+   "name": "Glacier 3000",
+   "status": "open",
+   "lifts": {
+    "open": 8,
+    "closed": 2,
+    "unknown": 0,
+    "total": 10
+   },
+   "pistes": {
+    "open": 6,
+    "closed": 2,
+    "unknown": 0,
+    "total": 8
+   },
+   "updatedAt": "2026-12-13T15:24:00Z",
+   "file": "glacier-3000.json"
   },
   {
    "id": "grand-tourmalet",
@@ -892,17 +1138,36 @@
     "unknown": 0,
     "total": 45
    },
-   "updatedAt": "2026-12-13T19:30:45Z",
+   "updatedAt": "2026-12-13T23:30:47Z",
    "file": "groarltal-dorfgastein.json"
+  },
+  {
+   "id": "gunstock-recreation-area",
+   "name": "Gunstock Mountain Resort",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 8,
+    "unknown": 0,
+    "total": 8
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 55,
+    "unknown": 0,
+    "total": 55
+   },
+   "updatedAt": null,
+   "file": "gunstock-recreation-area.json"
   },
   {
    "id": "heavenly-mountain-resort",
    "name": "Heavenly Mountain Resort",
    "status": "open",
    "lifts": {
-    "open": 15,
+    "open": 16,
     "closed": 11,
-    "unknown": 1,
+    "unknown": 0,
     "total": 27
    },
    "pistes": {
@@ -932,6 +1197,25 @@
    },
    "updatedAt": null,
    "file": "hemsedal-skisenter.json"
+  },
+  {
+   "id": "hintertuxer-gletscher",
+   "name": "Hintertuxer Gletscher",
+   "status": "open",
+   "lifts": {
+    "open": 16,
+    "closed": 3,
+    "unknown": 1,
+    "total": 20
+   },
+   "pistes": {
+    "open": 1,
+    "closed": 1,
+    "unknown": 1,
+    "total": 3
+   },
+   "updatedAt": null,
+   "file": "hintertuxer-gletscher.json"
   },
   {
    "id": "hochkonig",
@@ -972,18 +1256,37 @@
    "file": "hochzillertal-hochfugen.json"
   },
   {
+   "id": "idre-fjall",
+   "name": "Idre Fjäll",
+   "status": "open",
+   "lifts": {
+    "open": 7,
+    "closed": 17,
+    "unknown": 0,
+    "total": 24
+   },
+   "pistes": {
+    "open": 11,
+    "closed": 30,
+    "unknown": 0,
+    "total": 41
+   },
+   "updatedAt": null,
+   "file": "idre-fjall.json"
+  },
+  {
    "id": "jackson-hole-mountain-resort",
    "name": "Jackson Hole Mountain Resort",
    "status": "open",
    "lifts": {
-    "open": 10,
-    "closed": 3,
-    "unknown": 0,
+    "open": 7,
+    "closed": 5,
+    "unknown": 1,
     "total": 13
    },
    "pistes": {
-    "open": 64,
-    "closed": 90,
+    "open": 62,
+    "closed": 92,
     "unknown": 1,
     "total": 155
    },
@@ -1012,16 +1315,16 @@
   {
    "id": "jay-peak",
    "name": "Jay Peak",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 2,
-    "closed": 7,
+    "open": 0,
+    "closed": 9,
     "unknown": 0,
     "total": 9
    },
    "pistes": {
-    "open": 7,
-    "closed": 88,
+    "open": 8,
+    "closed": 87,
     "unknown": 0,
     "total": 95
    },
@@ -1048,13 +1351,32 @@
    "file": "kagura.json"
   },
   {
-   "id": "killington-resort",
-   "name": "Killington Resort",
+   "id": "keystone",
+   "name": "Keystone Resort",
    "status": "open",
    "lifts": {
-    "open": 6,
-    "closed": 13,
+    "open": 9,
+    "closed": 8,
+    "unknown": 4,
+    "total": 21
+   },
+   "pistes": {
+    "open": 33,
+    "closed": 111,
     "unknown": 0,
+    "total": 144
+   },
+   "updatedAt": null,
+   "file": "keystone.json"
+  },
+  {
+   "id": "killington-resort",
+   "name": "Killington Resort",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 13,
+    "unknown": 6,
     "total": 19
    },
    "pistes": {
@@ -1082,7 +1404,7 @@
     "unknown": 0,
     "total": 105
    },
-   "updatedAt": "2026-12-13T21:50:54Z",
+   "updatedAt": "2026-12-13T23:40:55Z",
    "file": "kitzski.json"
   },
   {
@@ -1158,7 +1480,7 @@
     "unknown": 0,
     "total": 47
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:45:00Z",
    "file": "la-clusaz.json"
   },
   {
@@ -1177,7 +1499,7 @@
     "unknown": 0,
     "total": 30
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:43:00Z",
    "file": "la-norma.json"
   },
   {
@@ -1185,8 +1507,8 @@
    "name": "La Plagne",
    "status": "open",
    "lifts": {
-    "open": 3,
-    "closed": 74,
+    "open": 1,
+    "closed": 76,
     "unknown": 0,
     "total": 77
    },
@@ -1217,6 +1539,25 @@
    },
    "updatedAt": null,
    "file": "la-rosiere.json"
+  },
+  {
+   "id": "laax",
+   "name": "LAAX",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 16,
+    "unknown": 15,
+    "total": 31
+   },
+   "pistes": {
+    "open": 25,
+    "closed": 122,
+    "unknown": 0,
+    "total": 147
+   },
+   "updatedAt": null,
+   "file": "laax.json"
   },
   {
    "id": "lake-louise-ski-area",
@@ -1329,7 +1670,7 @@
     "unknown": 1,
     "total": 53
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:45:00Z",
    "file": "les-7-laux.json"
   },
   {
@@ -1354,11 +1695,11 @@
   {
    "id": "les-arcs-peisey-vallandry",
    "name": "Les Arcs / Peisey-Vallandry",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 2,
+    "open": 0,
     "closed": 12,
-    "unknown": 38,
+    "unknown": 40,
     "total": 52
    },
    "pistes": {
@@ -1405,7 +1746,7 @@
     "unknown": 0,
     "total": 78
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:44:00Z",
    "file": "les-deux-alpes.json"
   },
   {
@@ -1481,7 +1822,7 @@
     "unknown": 0,
     "total": 65
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:45:00Z",
    "file": "les-portes-du-mont-blanc.json"
   },
   {
@@ -1618,6 +1959,25 @@
    "file": "loveland.json"
   },
   {
+   "id": "malino-brdo",
+   "name": "Malinô Brdo",
+   "status": "open",
+   "lifts": {
+    "open": 3,
+    "closed": 5,
+    "unknown": 0,
+    "total": 8
+   },
+   "pistes": {
+    "open": 2,
+    "closed": 7,
+    "unknown": 0,
+    "total": 9
+   },
+   "updatedAt": null,
+   "file": "malino-brdo.json"
+  },
+  {
    "id": "mammoth-mountain",
    "name": "Mammoth Mountain",
    "status": "open",
@@ -1633,7 +1993,7 @@
     "unknown": 0,
     "total": 180
    },
-   "updatedAt": "2026-12-13T12:54:41-08:00",
+   "updatedAt": "2026-12-13T14:42:45-08:00",
    "file": "mammoth-mountain.json"
   },
   {
@@ -1677,11 +2037,11 @@
   {
    "id": "meribel",
    "name": "Méribel",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 1,
+    "open": 0,
     "closed": 26,
-    "unknown": 14,
+    "unknown": 15,
     "total": 41
    },
    "pistes": {
@@ -1696,11 +2056,11 @@
   {
    "id": "mont-tremblant-resort",
    "name": "Mont Tremblant Resort",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 1,
+    "open": 0,
     "closed": 8,
-    "unknown": 6,
+    "unknown": 7,
     "total": 15
    },
    "pistes": {
@@ -1747,17 +2107,17 @@
     "unknown": 38,
     "total": 49
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:43:00Z",
    "file": "montgenevre.json"
   },
   {
    "id": "mount-snow",
    "name": "Mount Snow",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 2,
+    "open": 0,
     "closed": 14,
-    "unknown": 2,
+    "unknown": 4,
     "total": 18
    },
    "pistes": {
@@ -1827,13 +2187,32 @@
    "file": "nassfeld.json"
   },
   {
+   "id": "neko-mata",
+   "name": "Nekoma Mountain",
+   "status": "open",
+   "lifts": {
+    "open": 4,
+    "closed": 11,
+    "unknown": 0,
+    "total": 15
+   },
+   "pistes": {
+    "open": 6,
+    "closed": 31,
+    "unknown": 0,
+    "total": 37
+   },
+   "updatedAt": null,
+   "file": "neko-mata.json"
+  },
+  {
    "id": "niseko-grand-hirafu",
    "name": "Niseko Grand Hirafu",
    "status": "closed",
    "lifts": {
     "open": 0,
-    "closed": 9,
-    "unknown": 0,
+    "closed": 3,
+    "unknown": 6,
     "total": 9
    },
    "pistes": {
@@ -1844,6 +2223,25 @@
    },
    "updatedAt": null,
    "file": "niseko-grand-hirafu.json"
+  },
+  {
+   "id": "niseko-united",
+   "name": "Niseko United",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 8,
+    "unknown": 19,
+    "total": 27
+   },
+   "pistes": {
+    "open": 1,
+    "closed": 81,
+    "unknown": 0,
+    "total": 82
+   },
+   "updatedAt": null,
+   "file": "niseko-united.json"
   },
   {
    "id": "northstar-at-tahoe-resort",
@@ -1899,7 +2297,7 @@
     "unknown": 0,
     "total": 50
    },
-   "updatedAt": "2026-12-13T21:55:10Z",
+   "updatedAt": "2026-12-13T23:45:27Z",
    "file": "obergurgl-hochgurgl.json"
   },
   {
@@ -1918,7 +2316,7 @@
     "unknown": 0,
     "total": 86
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T15:56:00Z",
    "file": "obertauern.json"
   },
   {
@@ -2021,9 +2419,9 @@
    "name": "Paradiski",
    "status": "open",
    "lifts": {
-    "open": 5,
-    "closed": 86,
-    "unknown": 38,
+    "open": 1,
+    "closed": 88,
+    "unknown": 40,
     "total": 129
    },
    "pistes": {
@@ -2046,8 +2444,8 @@
     "total": 43
    },
    "pistes": {
-    "open": 84,
-    "closed": 265,
+    "open": 85,
+    "closed": 264,
     "unknown": 0,
     "total": 349
    },
@@ -2072,6 +2470,25 @@
    },
    "updatedAt": null,
    "file": "pec-pod-snezkou.json"
+  },
+  {
+   "id": "peyragudes",
+   "name": "Peyragudes",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 19,
+    "unknown": 0,
+    "total": 19
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 46,
+    "unknown": 0,
+    "total": 46
+   },
+   "updatedAt": "2026-12-13T23:46:00Z",
+   "file": "peyragudes.json"
   },
   {
    "id": "piancavallo",
@@ -2127,7 +2544,7 @@
     "unknown": 16,
     "total": 56
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:46:00Z",
    "file": "praz-de-lys-sommand.json"
   },
   {
@@ -2165,7 +2582,7 @@
     "unknown": 11,
     "total": 68
    },
-   "updatedAt": "2026-12-13T21:56:05+01:00",
+   "updatedAt": "2026-12-13T23:47:48+01:00",
    "file": "roccaraso-rivisondoli.json"
   },
   {
@@ -2179,8 +2596,8 @@
     "total": 23
    },
    "pistes": {
-    "open": 16,
-    "closed": 25,
+    "open": 15,
+    "closed": 26,
     "unknown": 0,
     "total": 41
    },
@@ -2302,13 +2719,32 @@
    "file": "serre-chevalier.json"
   },
   {
+   "id": "sestriere",
+   "name": "Sestriere",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 10,
+    "unknown": 9,
+    "total": 19
+   },
+   "pistes": {
+    "open": 40,
+    "closed": 43,
+    "unknown": 0,
+    "total": 83
+   },
+   "updatedAt": "2026-12-13T23:48:00Z",
+   "file": "sestriere.json"
+  },
+  {
    "id": "shiga-kogen",
    "name": "Shiga Kogen",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 1,
+    "open": 0,
     "closed": 45,
-    "unknown": 2,
+    "unknown": 3,
     "total": 48
    },
    "pistes": {
@@ -2319,6 +2755,25 @@
    },
    "updatedAt": null,
    "file": "shiga-kogen.json"
+  },
+  {
+   "id": "shiga-kogen-chuo",
+   "name": "志賀高原 中央エリア",
+   "status": "closed",
+   "lifts": {
+    "open": 0,
+    "closed": 23,
+    "unknown": 1,
+    "total": 24
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 0,
+    "unknown": 0,
+    "total": 0
+   },
+   "updatedAt": null,
+   "file": "shiga-kogen-chuo.json"
   },
   {
    "id": "silvretta-arena-ischgl-samnaun",
@@ -2336,7 +2791,7 @@
     "unknown": 0,
     "total": 89
    },
-   "updatedAt": "2026-12-13T21:51:50Z",
+   "updatedAt": "2026-12-13T23:40:46Z",
    "file": "silvretta-arena-ischgl-samnaun.json"
   },
   {
@@ -2433,6 +2888,44 @@
    },
    "updatedAt": null,
    "file": "ski-civetta.json"
+  },
+  {
+   "id": "ski-gastein-schlossalm-angertal-stubnerkogel",
+   "name": "Ski Gastein - Schlossalm/Angertal/Stubnerkogel",
+   "status": "open",
+   "lifts": {
+    "open": 13,
+    "closed": 4,
+    "unknown": 0,
+    "total": 17
+   },
+   "pistes": {
+    "open": 0,
+    "closed": 31,
+    "unknown": 0,
+    "total": 31
+   },
+   "updatedAt": null,
+   "file": "ski-gastein-schlossalm-angertal-stubnerkogel.json"
+  },
+  {
+   "id": "ski-juwel-alpbachtal-wildschonau",
+   "name": "Ski Juwel Alpbachtal-Wildschönau",
+   "status": "open",
+   "lifts": {
+    "open": 21,
+    "closed": 24,
+    "unknown": 0,
+    "total": 45
+   },
+   "pistes": {
+    "open": 33,
+    "closed": 47,
+    "unknown": 0,
+    "total": 80
+   },
+   "updatedAt": null,
+   "file": "ski-juwel-alpbachtal-wildschonau.json"
   },
   {
    "id": "skicircus-saalbach-hinterglemm-leogang-fieberbru",
@@ -2564,7 +3057,7 @@
     "unknown": 0,
     "total": 233
    },
-   "updatedAt": "2026-12-13T21:50:43Z",
+   "updatedAt": "2026-12-13T23:40:44Z",
    "file": "skiwelt.json"
   },
   {
@@ -2591,14 +3084,14 @@
    "name": "Snowbird",
    "status": "open",
    "lifts": {
-    "open": 7,
+    "open": 6,
     "closed": 7,
-    "unknown": 0,
+    "unknown": 1,
     "total": 14
    },
    "pistes": {
-    "open": 111,
-    "closed": 88,
+    "open": 122,
+    "closed": 77,
     "unknown": 0,
     "total": 199
    },
@@ -2623,6 +3116,25 @@
    },
    "updatedAt": null,
    "file": "solden.json"
+  },
+  {
+   "id": "sommet-saint-sauveur",
+   "name": "Sommet Saint-Sauveur",
+   "status": "open",
+   "lifts": {
+    "open": 3,
+    "closed": 6,
+    "unknown": 0,
+    "total": 9
+   },
+   "pistes": {
+    "open": 4,
+    "closed": 37,
+    "unknown": 0,
+    "total": 41
+   },
+   "updatedAt": null,
+   "file": "sommet-saint-sauveur.json"
   },
   {
    "id": "sonnenkopf",
@@ -2741,10 +3253,10 @@
   {
    "id": "stratton-mountain-resort",
    "name": "Stratton Mountain Resort",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 1,
-    "closed": 13,
+    "open": 0,
+    "closed": 14,
     "unknown": 0,
     "total": 14
    },
@@ -2754,7 +3266,7 @@
     "unknown": 0,
     "total": 116
    },
-   "updatedAt": "2026-12-13T15:54:45-05:00",
+   "updatedAt": "2026-12-13T17:42:45-05:00",
    "file": "stratton-mountain-resort.json"
   },
   {
@@ -2815,6 +3327,25 @@
    "file": "sunday-river.json"
   },
   {
+   "id": "szczyrk-mountain-resort",
+   "name": "Szczyrk Mountain Resort",
+   "status": "open",
+   "lifts": {
+    "open": 7,
+    "closed": 2,
+    "unknown": 0,
+    "total": 9
+   },
+   "pistes": {
+    "open": 8,
+    "closed": 13,
+    "unknown": 0,
+    "total": 21
+   },
+   "updatedAt": "2026-12-13T23:45:00Z",
+   "file": "szczyrk-mountain-resort.json"
+  },
+  {
    "id": "tandadalen",
    "name": "Tandådalen",
    "status": "open",
@@ -2851,6 +3382,25 @@
    },
    "updatedAt": null,
    "file": "tarvisio.json"
+  },
+  {
+   "id": "telluride-ski-area",
+   "name": "Telluride Ski Resort",
+   "status": "open",
+   "lifts": {
+    "open": 4,
+    "closed": 13,
+    "unknown": 0,
+    "total": 17
+   },
+   "pistes": {
+    "open": 15,
+    "closed": 142,
+    "unknown": 0,
+    "total": 157
+   },
+   "updatedAt": null,
+   "file": "telluride-ski-area.json"
   },
   {
    "id": "the-summit-at-snoqualmie",
@@ -2912,11 +3462,11 @@
   {
    "id": "vail",
    "name": "Vail Mountain",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 12,
+    "open": 0,
     "closed": 22,
-    "unknown": 0,
+    "unknown": 12,
     "total": 34
    },
    "pistes": {
@@ -3039,7 +3589,7 @@
     "unknown": 0,
     "total": 41
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:50:00Z",
    "file": "villard-de-lans-correncon.json"
   },
   {
@@ -3058,7 +3608,7 @@
     "unknown": 0,
     "total": 50
    },
-   "updatedAt": null,
+   "updatedAt": "2026-12-13T23:45:00Z",
    "file": "villars-gryon-les-diablerets.json"
   },
   {
@@ -3104,9 +3654,9 @@
    "name": "Whistler Blackcomb",
    "status": "open",
    "lifts": {
-    "open": 16,
-    "closed": 0,
-    "unknown": 1,
+    "open": 1,
+    "closed": 16,
+    "unknown": 0,
     "total": 17
    },
    "pistes": {
@@ -3181,8 +3731,8 @@
    "status": "closed",
    "lifts": {
     "open": 0,
-    "closed": 26,
-    "unknown": 0,
+    "closed": 23,
+    "unknown": 3,
     "total": 26
    },
    "pistes": {
@@ -3197,10 +3747,10 @@
   {
    "id": "zermatt",
    "name": "Zermatt - Breuil-Cervinia",
-   "status": "open",
+   "status": "closed",
    "lifts": {
-    "open": 1,
-    "closed": 33,
+    "open": 0,
+    "closed": 34,
     "unknown": 0,
     "total": 34
    },
@@ -3229,7 +3779,7 @@
     "unknown": 0,
     "total": 47
    },
-   "updatedAt": "2026-12-13T20:50:42Z",
+   "updatedAt": "2026-12-13T22:40:42Z",
    "file": "zieleniec.json"
   },
   {

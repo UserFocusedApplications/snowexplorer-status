@@ -1,0 +1,45 @@
+{
+  "id": "wildkogel",
+  "name": "Wildkogel-Arena",
+  "scope": "Neukirchen am Großvenediger & Bramberg am Wildkogel, Salzburger Land, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/15023775"
+  ],
+  "url": "https://wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "(\\{\\x5c\"id\\x5c\":\\d+,\\x5c\"identifier\\x5c\":\\x5c\"[^\\\\]*\\x5c\",\\x5c\"operatingTimePeriod\\x5c\":\\x5c\"[^\\\\]*\\x5c\",(?:\\x5c\"pos\\x5c\":\\d+,)?\\x5c\"status\\x5c\":\\d+,\\x5c\"title\\x5c\":\\x5c\"(?P<name>[^\\\\]*)\\x5c\",\\x5c\"type\\x5c\":\\x5c\"(?P<kind>babylift2|chairlift4|chairlift6|conveyor|draglift|ropeway)\\x5c\",\\x5c\"state\\x5c\":\\x5c\"(?P<state>[a-z]+)\\x5c\",\\x5c\"stateString\\x5c\":\\x5c\"(?P<status>[^\\\\]*)\\x5c\",\\x5c\"typeNameString\\x5c\":\\x5c\"[^\\\\]*\\x5c\"\\})(?![\\s\\S]*?\\1)",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
+    },
+    "pistes": {
+      "pattern": "<div class=\"[^\"]*FacilityState[^\"]*\" data-state=\"(?:open|closed)\"><div class=\"[^\"]*FacilityState[^\"]*wrapper[^\"]*\"><i class=\"[^\"]*icon-ski-(?:open|close)\"[^>]*></i><p class=\"[^\"]*FacilityState[^\"]*label[^\"]*\">(?P<status>[^<]+)</p></div></div><div class=\"[^\"]*FacilityTitle[^\"]*\"><span>(?P<name>[^<]+)</span></div>(?:<div class=\"[^\"]*FacilityText[^\"]*\"><p class=\"[^\"]*FacilityText[^\"]*type[^\"]*\">(?P<kind>[^<]*)</p></div>)?",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
+    },
+    "updated": {
+      "selector": "p[class*=\"lastUpdatedDateString\"]",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4},?\\s*\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Wildkogelbahnen (Bergbahnen Wildkogel GmbH) — eigener Lift- und Pistenstatus, wildkogel-arena.at",
+  "notes": "Betreiberseite: https://wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html ('Liftstatus' und 'Pistenstatus', Next.js/mco). Zwei Fallen: (1) Der Liftstatus ist serverseitig auf 'Geöffnete Anlagen' vorgefiltert (RSC-Props filter:'open'), im DOM stehen nur die 12 offenen Lifte; die 8 geschlossenen existieren ausschliesslich im eingebetteten JSON 'allFacilities'. Der Pistenstatus steht auf 'all' und ist vollstaendig im DOM (34 Zeilen, 17 offen/17 geschlossen). (2) Next.js liefert das allFacilities-Array byte-identisch zweimal; ohne Entdopplung waeren alle Zeilen doppelt. Darum kind=text ueber die ganze Seite: Lifte aus dem JSON (Feldfolge id/identifier/operatingTimePeriod/[pos]/status/title/type/state/stateString/typeNameString; der Negative-Lookahead am Item-Ende behaelt pro Item nur das letzte Vorkommen — bei nur einer Kopie matcht weiterhin jede Zeile), Pisten aus den gerenderten Zeilen (Status im FacilityState-Div, Name im FacilityTitle-Div; Pisten-Zeilen haben dort direkt <span>, Lift-Zeilen ein Typ-Icon davor). Im HTML sind die JSON-Anfuehrungszeichen als Backslash+Quote escaped; die Muster schreiben dafuer \\x5c\". Liftnamen enthalten keine Backslashes (ein Name mit escaped quote wuerde ausfallen); der einzige solche Pistenname ('Skimovie' Rennstrecke) kommt aus dem DOM und ist sauber. Statuswoerter 'Geöffnet'/'Geschlossen' (state: open/closed). Zaehlung 13.12.2026 23:00: 20 Lifte (12 offen, 8 geschlossen), 34 Pisten (17/17); der Einleitungstext des Betreibers nennt 5 Kabinenbahnen + 4 Sesselbahnen + 11 Schlepp-/Anfaengerlifte = 20 Anlagen, das deckt sich. Die Queue zaehlt 22 Lifte / 284 Pisten (OSM-Segmente von relation/15023775), massgeblich ist die Betreiberliste. Zeitstempel 'Zuletzt aktualisiert am 13.12.2026, 23:00 Uhr' in p[class*=lastUpdatedDateString]; das Komma nach dem Datum kann normalise_timestamp nicht parsen, operatorUpdatedAt bleibt null. Der Status ist der Tagesstatus, nicht live: um 23:00 fuehrt das Board die 12 Lifte weiter als geoeffnet, deshalb kein zero_open_ok. Der Pistenplan im Seitenkopf ist ein intermaps-iframe und wird nicht gelesen.",
+  "engine_needs": [
+    "normalise_timestamp: Format '%d.%m.%Y, %H:%M' (Komma nach dem Datum, z.B. '13.12.2026, 23:00') fehlt in DATE_FORMATS — der Betreiberstempel bleibt sonst null.",
+    "text-Regel: Next.js/mco-Boards liefern ihr allFacilities-Array zweimal im RSC-Payload; hier entdoppelt ein Negative-Lookahead auf das letzte Vorkommen. Ein 'json_embedded'-Kind (Regex auf ein Array wie \"allFacilities\":[...], danach normale JSON-Feldpfade) waere lesbarer und unabhaengig von der Escape-Ebene; betrifft alle Betreiber auf diesem Stack."
+  ]
+}

@@ -4,40 +4,39 @@
   "scope": "Hautes-Alpes, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/3160540"],
-  "url": "https://api.websenso.com/api/snowreport/onecall/serre-chevalier.com",
+  "osmIDs": ["way/599436073", "relation/3160540"],
+  "url": "https://serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs",
   "kind": "parts",
-  "method": "POST",
   "headers": {
     "Accept": "application/json",
+    "Accept-Language": "fr,en;q=0.8",
     "Origin": "https://www.serre-chevalier.com",
     "Referer": "https://www.serre-chevalier.com/"
   },
-  "body": {
-    "data": {
-      "clusters": {
-        "c1": {
-          "clusterType": "poi-type",
-          "filterBy": "{\"category\":\"lifts\"}",
-          "sortBy": "{\"name\":\"ASC\"}"
-        },
-        "c2": {
-          "clusterType": "poi-difficulty",
-          "filterBy": "{\"category\":\"slopes\",\"type\":\"alpine\"}",
-          "sortBy": "{\"name\":\"ASC\"}"
-        }
-      }
-    }
-  },
+  "zero_open_ok": true,
   "parts": [
     {
       "kind": "json_html",
+      "url": "https://api.websenso.com/api/snowreport/onecall/serre-chevalier.com",
+      "method": "POST",
       "html_root": "content.c1",
+      "body": {
+        "data": {
+          "clusters": {
+            "c1": {
+              "clusterType": "poi-type",
+              "filterBy": "{\"category\":\"lifts\"}",
+              "sortBy": "{\"name\":\"ASC\"}"
+            }
+          }
+        }
+      },
       "extract": {
         "lifts": {
           "rows": "div.ws-snowreport--block",
           "name": ["dl.ws-snowreport--name dd.value", "text"],
           "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
+          "kind": ["dl.ws-snowreport--poi-type dd.value span.description", "text"],
           "open": ["open"],
           "closed": ["closed"],
           "unknown": ["should-open", "out-of-period"]
@@ -46,12 +45,26 @@
     },
     {
       "kind": "json_html",
-      "html_root": "content.c2",
+      "url": "https://api.websenso.com/api/snowreport/onecall/serre-chevalier.com",
+      "method": "POST",
+      "html_root": "content.c1",
+      "body": {
+        "data": {
+          "clusters": {
+            "c1": {
+              "clusterType": "poi-difficulty",
+              "filterBy": "{\"category\":\"slopes\",\"type\":\"alpine\"}",
+              "sortBy": "{\"name\":\"ASC\"}"
+            }
+          }
+        }
+      },
       "extract": {
         "pistes": {
           "rows": "div.ws-snowreport--block",
           "name": ["dl.ws-snowreport--name dd.value", "text"],
           "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
+          "kind": ["dl.ws-snowreport--difficulty dd.value span.description", "text"],
           "open": ["open"],
           "closed": ["closed"],
           "unknown": ["should-open", "out-of-period"]
@@ -59,6 +72,6 @@
       }
     }
   ],
-  "license": "Serre-Chevalier snow report via the Websenso widget",
-  "notes": "The official piste map renders entirely client-side from custom elements; the data comes from a POST to the Websenso onecall endpoint whose body names two clusters (c1 lifts, c2 alpine slopes). filterBy is a JSON string inside the JSON, not an object. The answer maps each cluster key to an HTML fragment, so both parts unwrap their own content.c1 / content.c2. The status is an attribute, data-opening-status: open / closed / should-open / out-of-period. 'Prévision ouverture' (should-open) is a planned opening and stays unknown."
+  "license": "Serre-Chevalier's own snow report (Websenso widget on serre-chevalier.com)",
+  "notes": "The official piste map (serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs) renders client-side from the Websenso widget (api.websenso.com/dist/domains/serre-chevalier.com/main.js); the data comes from a POST to api.websenso.com/api/snowreport/onecall/serre-chevalier.com. The body names a cluster and filterBy is a JSON string inside the JSON, not an object; the answer maps each cluster key to an HTML fragment, so each part posts its own single cluster and unwraps content.c1. The state is the data-opening-status attribute of dl.ws-snowreport--opening-status: open / closed / should-open (Prévision ouverture) / out-of-period (Hors exploitation). The operator states on its own page that outside the 9:00-16:15 operating window every lift and piste reads 'prévision d'ouverture', so the evening report is legitimately 0 open — hence zero_open_ok. should-open and out-of-period stay unknown: a planned opening is neither open nor closed, and 'hors exploitation' is not the operator's Fermé either. Rows: 57 lifts, checked against the union of the page's nine sector clusters (BRIANCON-PRA-LONG/SOMMET, CHANTEMERLE-GRAND-ALPE/PROREL/RATIER, MONETIER-BACHAS/SOMMET, VILLENEUVE-ARAVET/FREJUS), which returns exactly the same 57 names — the single cluster loses nothing. The queue's 20 lifts are the OSM mapping of way/599436073, not a shorter operator list. 82 alpine pistes, the operator's own alpine count. Lift type and piste colour sit in the block's description spans and are published as liftType / kind. osmIDs: the queue's way/599436073 (landuse=winter_sports, the 20-lift resort record) plus relation/3160540 (the site=piste relation, the 71-lift record); the app's bundled LiftRadar report fr-serre-chevalier.json lists both ids, and one document can serve both because the app matches lifts by name and leaves the rest unknown."
 }

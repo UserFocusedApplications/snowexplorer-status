@@ -1,0 +1,75 @@
+{
+  "id": "les-rousses",
+  "name": "Les Rousses",
+  "scope": "Jura, Frankreich — Les Rousses, Lamoura, Prémanon, Bois-d'Amont (Jura sur Léman)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/3161169"],
+  "url": "https://www.lesrousses.com/sejourner/informations-pratique/infos-pistes-station-des-rousses/infos-pistes-ski-alpin",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "join",
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/staticPoiData?lang=fr",
+      "join": {
+        "left": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/staticPoiData?lang=fr",
+          "root": "items",
+          "id": "data.id",
+          "name": "data.name",
+          "kind": "data.type"
+        },
+        "right": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/dynamicPoiData?lang=fr",
+          "root": "items",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "kind": ["LIFT"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED", "OUT_OF_PERIOD"],
+          "unknown": ["FORECAST", "DELAYED", "STOPPED", "ON_HOLD", "UNDEF"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/staticPoiData?lang=fr",
+      "join": {
+        "left": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/staticPoiData?lang=fr",
+          "root": "items",
+          "id": "data.id",
+          "name": "data.name",
+          "kind": "data.trailType"
+        },
+        "right": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/db867d03-591c-43e4-ab47-e3584312e642/dynamicPoiData?lang=fr",
+          "root": "items",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "pistes": {
+          "kind": ["DOWNHILL_SKIING"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED", "OUT_OF_PERIOD"],
+          "unknown": ["FORECAST", "DELAYED", "STOPPED", "ON_HOLD", "UNDEF"]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Carte interactive et bulletin d'ouverture Jura sur Léman / Station des Rousses (Lumiplan)",
+  "notes": "The operator's alpine page (lesrousses.com/…/infos-pistes-ski-alpin) prints live counters only — 'Remontées 0/16, Pistes 0/31' — and the two per-POI cards 'Dôle / Tuffes' and 'Serra' were empty on 2026-12-13, so the aggregates alone are not a status board. The bulletinv3.lumiplan.pro page for station=les-rousses ('Bulletin de Jura sur Léman') is server-rendered but its 'État du domaine' and 'Pistes et remontées' blocks carry no rows at all (0 POI_info, day and evening edition alike; station=les-rousses-nordique is the same, and station=lesrousses answers 'Bulletin indisponible'). The rows behind the counters live in the Lumiplay map widget the same page embeds (iframe lumiplay.link/application/interactive_map/db867d03-591c-43e4-ab47-e3584312e642, map name 'Les-Rousses-Alpin'): staticPoiData holds 116 POIs with name and type, dynamicPoiData holds openingStatus per id, and the two lists are not in the same order, so they are joined on the id. Two parts are needed because the join rule reads ONE path for both the filter and the output kind: the lift part filters data.type=LIFT (18 rows: 9 surface lifts, 3 detachable chairlifts, 3 chairlifts, 2 rope tows, 1 magic carpet) and the piste part filters data.trailType=DOWNHILL_SKIING (31 rows, matching the operator's own 'Pistes 0/31'). Without the trailType filter the 116 POIs also include 22 snowshoe routes, 17 cross-country loops, 6 sledging hills, 4 multi-use trails, 1 fun zone and 17 LINK pistes, none of which are alpine pistes. Nothing here is invented: the row set is exactly the map's POI list. The operator's bulletin counts 16 lifts, not 18 — the two rope tows (Marmousets, Marmots) are left out of its counter; the map publishes them, so they are kept. OUT_OF_PERIOD ('Hors période') is mapped to closed: the alpine season runs 05/12/2026–21/03/2027 and the page itself showed 0/16 open all day, so a lift outside its period is not running; on 2026-12-13 every one of the 116 POIs read OUT_OF_PERIOD because the snow has not arrived. FORECAST ('Prévision d'ouverture') stays unknown, as in espace-diamant.json and the La Plagne half of paradiski.json, which read the same Lumiplan feed: a planned opening is not an open lift. zero_open_ok is set because lifts run 09:00–16:45 and the whole board is legitimately closed outside those hours. The source covers the alpine domain only — the station also runs a 150 km nordic network (its own bulletin, station=les-rousses-nordique, currently publishes no rows either), so the 17 cross-country and 22 snowshoe POIs are deliberately not reported as pistes here.",
+  "engine_needs": [
+    "A join rule can filter and emit only ONE kind path, so the lift type and the piste difficulty cannot both be read: liftType comes out as the POI class 'LIFT' (as in espace-diamant) and piste difficulty (staticPoiData data.trailLevel = GREEN/BLUE/RED/BLACK) is lost entirely. A second dotted `kind` path for output, or a per-rule field transform, would expose both.",
+    "A per-part `region` from the feed's own sectors (staticPoiData resorts[0].sectors[].itemIds groups the same ids into 'Dôle / Tuffes', 'Serra', 'Bois d'Amont / Orbe', 'Darbella / Frasse / Massacre') — the join rule has no way to map an item id back to its sector name.",
+    "The feed carries no document-level timestamp (dynamicPoiData items hold only id, openingStatus and operating), so this source publishes no operatorUpdatedAt; a `updated` path over the rows would need to reach a field that does not exist here."
+  ]
+}

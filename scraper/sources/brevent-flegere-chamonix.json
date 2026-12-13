@@ -1,0 +1,38 @@
+{
+  "id": "brevent-flegere-chamonix",
+  "name": "Brévent / Flégère (Chamonix)",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/642247840"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"BREVENT\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info, div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"FLEGERE\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"BREVENT\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']), div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"FLEGERE\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouvertures du domaine de Chamonix-Mont-Blanc (Lumiplan), publié par la Compagnie du Mont-Blanc",
+  "notes": "Bulletin Lumiplan officiel de la Compagnie du Mont-Blanc, le document que chamonix.com reprend pour ses « informations remontées mécaniques en temps réel ». Un seul bulletin couvre tout le système de forfaits partagé de la vallée : les cartes « AIGUILLE DU MIDI », « SITE DU MONTENVERS », « BREVENT », « FLEGERE », « DOMAINE DE BALME » (Le Tour / Vallorcine), « LES HOUCHES », « GRANDS MONTETS », plus les petites zones « LA VORMAINE », « PLANARDS » et « POYA ». Cette source ne lit que les deux cartes du domaine Brévent/Flégère, repérées par le titre de carte en majuscules (« BREVENT », « FLEGERE ») ; les cartes météo accentuées « Brévent »/« Flégère » ne portent aucun bloc POI et ne peuvent donc pas être capturées. La structure est celle des autres bulletins Lumiplan du dépôt (Megève, Praz de Lys Sommand, Les Sybelles, Espace Lumière) : le bloc « Remontées Mécaniques » est suivi de son div.liaisons, dont les enfants div.POI_info sont les lignes ; le nom est dans span.nom, l'état uniquement dans le nom du fichier de l'icône img[alt='statut ouverture'] @src, tandis que l'icône sœur alt='statut damage' est ignorée. 17 remontées : 11 côté Brévent (FUNI 2000, TPH BREVENT, TC PLANPRAZ, TSD COL CORNU, TS CHARLANON, TS PARSA, TS SOURCES, TK ALTITUDE 2000, TK SAMARAN, TK SAVOY, TAPIS SAVOY) et 6 côté Flégère (TC FLEGERE, TSD INDEX, TS CHAVANNE, TS EVETTES, TS TRAPPE, TK FLORIA), soit exactement les compteurs du bulletin (0/11 et 0/6) ; le bloc « Liaisons » voisin contient le même lien Brévent–Flégère imprimé une fois par carte, ce n'est pas une remontée et il n'est pas lu. Le type (FUNICULAR, TRAM, GONDOLA, DETACHABLE_CHAIRLIFT, CHAIRLIFT, SURFACE_LIFT, MAGIC_CARPET) et la couleur des pistes n'existent que dans image/type/…, d'où la regex d'attribut. Les blocs « Pistes et activités » mêlent pistes alpines, boardercross, itinéraires ski de rando, raquettes, zones ludiques et restaurants : le filtre :has(img.img_type[src*='DOWNHILL_SKIING']) ne garde que les 34 pistes alpines (19 Brévent, 15 Flégère) et laisse kind = VERT/BLEU/ROUGE/NOIR. Vocabulaire, aligné sur Praz de Lys Sommand : lp_runway_trail_opened = ouvert ; _closed, _out_period et _on_hold = fermé (l'exploitant annonce que l'appareil ne tourne pas) ; _scheduled (« ouverture prévue ») et _delayed = inconnu, une ouverture annoncée n'est pas une remontée ouverte, et le bulletin bascule en prévisions dès la fermeture. D'où zero_open_ok : le domaine ferme toutes ses remontées le soir (dernier départ 16:45, 17:15 en février), le bulletin du soir n'affiche plus que des « Prévision » et le rapport de nuit est légitimement à 0 ouverte — sans le drapeau il serait rejeté comme un effondrement. Hors saison, toutes les lignes passent en _closed/_out_period, même conséquence. La page est rendue côté serveur (aucun JavaScript, aucun cookie) et horodate son contenu : « Mis à jour le 13/12/2026 à 23:43 », lu par span.intro_maj. Cette heure est celle du bulletin en heure locale de Paris ; normalise_timestamp la range en UTC (comportement du moteur, identique pour Megève et Praz de Lys), donc reportedAt peut avancer d'une heure sur l'heure légale — la date reste la bonne."
+}

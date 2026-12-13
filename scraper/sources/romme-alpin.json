@@ -1,0 +1,33 @@
+{
+  "id": "romme-alpin",
+  "name": "Romme Alpin",
+  "scope": "Borlänge, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1228623236"],
+  "url": "https://www.rommealpin.se/sv/romme-idag/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#liftlist li",
+      "name": ["div.name", "text"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["pt-3"],
+      "kind": ["img.icon", "@src", "Icons/Lifts/([A-Za-z]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "#pistelist li",
+      "name": ["div.name", "text"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["pt-3"],
+      "kind": ["div.difficulty", "@class", "difficulty ([A-Za-z]+)"]
+    }
+  },
+  "engine_needs": "A one-way status marker. Romme marks an open row only by adding the class 'open' to the <li>; a closed row carries no state class at all (class is literally ' pt-3 pb-3'). The engine can only say 'this word means closed', so the rule has to name the utility class every row carries ('pt-3') as the closed word and rely on the open words being tested first. A 'default_status': 'closed' (or 'closed_when_absent': true) switch would express this page exactly and would not depend on a Bootstrap spacing class.",
+  "license": "Romme Alpin AB – 'Romme idag' driftstatus (liftar och nedfarter)",
+  "notes": "The operator's own board is https://www.rommealpin.se/sv/romme-idag/ ('Romme idag'), server-rendered by Episerver: the curl body already holds every row, no JavaScript and no XHR endpoint. Two lists inside div#part_pisteandliftstatus: div#liftlist (12 <li>) and div#pistelist (43 <li>), each row <li><div class='d-flex'><div class='col-3 text-center'><img class='icon' src='/Images/Icons/Lifts/…'></div><div class='col-1'>C</div><div class='col-8 name'>Solklinten Express</div></div></li>; the piste rows swap the icon cell for <div class='col-2 text-center difficulty Hard'> and a number cell. State is ONLY the class on the <li>: '/bundles/main-css' styles .part_pisteandliftstatus .lift-list ul li.open{background-color:rgba(2,175,75,.25)} and nothing else — an open row is <li class='open pt-3 pb-3'>, a closed one <li class=' pt-3 pb-3'>. Verified against the Wayback snapshot 20260309214650 (all 12 lifts and 43 pistes 'open', summary 'Öppna liftar: 14 av 14'), while the live page on 2026-12-13 15:06 (after the 15:00 close) has no row with the class and prints 'Öppna liftar: 0 av 14', 'Öppna nedfarter: 0 av 34' — so the same rule reads both states. The closed word is 'pt-3' only because the engine has no 'absence means closed'; open is tested first, so an 'open pt-3 pb-3' row is open. Read the class, never the row text: the note under Juniorparken/Calles Kurvor says 'Nedre delen är öppen med mindre hopp och rails' while the row itself is closed, so a text read would call a closed piste open. The Komentar/info div is not read. 12 lift rows against the operator's '14 av 14': the M row is 'Skidband - 3st. 30m och 90m' (three conveyor bands counted as three) — 11 row lifts + 3 bands = 14. 43 piste rows against '34 av 34': the board also lists the park/feature rows (Juniorparken Calles, Calles Kurvor, Utsikten/Rommilandet, Gläntan, Mattas gröna, Se på mig!), like SkiStar's 'Övriga' group; all are kept, as on the board. The queue's 19 mapped lifts is the OSM catalogue; the operator runs 14. zero_open_ok is set: the resort shuts every lift outside opening hours (09.00-15.00 in December-January, 09.00-16.00 from 21 January), and tonight's real state is 0 open, not a collapse. The operator's stamp is 'Uppdaterad 13 December kl. 15:06' (label.label-updated) — Swedish month name and no year, which normalise_timestamp cannot turn into an ISO date, so 'updated' is omitted rather than shipped as null."
+}
