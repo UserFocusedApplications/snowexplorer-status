@@ -1,0 +1,36 @@
+{
+  "id": "estacio-d-esqui-baqueira-beret",
+  "name": "Estació d'Esquí Baqueira-Beret",
+  "scope": "Val d'Aran i Valls d'Àneu, Pyrenäen (Lleida), Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["relation/2924735"],
+  "url": "https://www.baqueira.es/es/estado-de-la-estacion",
+  "kind": "parts",
+  "zero_open_ok": true,
+  "headers": { "Accept": "application/json", "Accept-Language": "ca,es;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "root": "groups.remontes.items",
+      "name": "name",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["close"]
+    },
+    "pistes": {
+      "root": "groups.pistas.items",
+      "name": "name",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["close"]
+    }
+  },
+  "parts": [
+    { "kind": "json", "url": "https://www.baqueira.es/bb-content/headless/spotlio/baqueira" },
+    { "kind": "json", "url": "https://www.baqueira.es/bb-content/headless/spotlio/beret" },
+    { "kind": "json", "url": "https://www.baqueira.es/bb-content/headless/spotlio/baciver" },
+    { "kind": "json", "url": "https://www.baqueira.es/bb-content/headless/spotlio/bonaigua" }
+  ],
+  "license": "Baqueira Beret — Part de neu / Estado de la estación (baqueira.es)",
+  "notes": "Official status page https://www.baqueira.es/es/estado-de-la-estacion (Spanish; the Catalan route /ca/estat-de-l-estacio is a 404, the site only ships es/en/fr). The page is an Astro shell that fills client-side, but its data comes from a public Drupal endpoint under the same host: /bb-content/headless/spotlio/summary returns the totals (remontes 0/36, pistas 0/133, kilometres, accesses, parkings) and /bb-content/headless/spotlio/<zone> returns one zone's full report as {zone, groups:{pistas, remontes, accesos, parkings}}, each group holding items[] with name, status ('open'/'close'), subtype and tread. Zones are Baqueira, Beret, Baciver and Bonaigua (the page's four cards, data-zone attribute); lowercase slugs answer 200, the page sends Accept: application/json. All four are read as parts so the counts match the page's own totals: 36 lifts (12 Baqueira, 12 Beret, 2 Baciver, 10 Bonaigua) and 133 pistes (39/49/14/31). The 36 lifts include the eight conveyor carpets ('CT …', subtype carpet) and the two children's carpets the operator counts in its own 36 — the queue's 26 is the OSM count of real lifts only. Pistes include the seven itinerarios (ungroomed freeride routes, subtype Itinerario) because the operator counts them in its 133. The item subtype field is deliberately not mapped to kind: Spotlio labels the TQ drag lifts 'cable_car'/'cable_car_2' and only the names' prefixes (CT, TQ, TS, TSD, TCD, TC) carry the real type. No operator timestamp is published in this endpoint, so 'updated' is empty. On 13 Dec 2026 the season had not started (opening postponed for lack of snow), so every lift is legitimately 'close'; zero_open_ok is set because the endpoint keeps answering 0/36 after the lifts stop for the day, and the evening report would otherwise look like a collapse."
+}

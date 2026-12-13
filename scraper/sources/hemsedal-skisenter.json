@@ -1,0 +1,31 @@
+{
+  "id": "hemsedal-skisenter",
+  "name": "Hemsedal skisenter",
+  "scope": "Buskerud, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/2150871"],
+  "url": "https://www.skistar.com/no/vare-skisteder/hemsedal/vinter-i-hemsedal/var-og-bakker/",
+  "kind": "html",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": ".lpvliftlistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    },
+    "pistes": {
+      "rows": ".lpvslopelistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    }
+  },
+  "license": "SkiStar Hemsedal live status (skistar.com)",
+  "notes": "SkiStar publishes Hemsedal's lifts and pistes on the single 'Vær og bakker' page (unlike Trysil/Åre, no per-area SimpleView tabs), both blocks server-rendered as .lpvliftlistblock / .lpvslopelistblock. Each block starts with an 'Avvik' (deviation) group that repeats lifts/pistes already listed in their type group (Tindenheisen, Fjellheisen 2, Turistløypa, SkiStar Snow Park Blue), hence the :not(:has(.c-lpv-list__group-toggle--deviation)) guard; without it those rows count twice. Pistes are limited to the coloured difficulty groups; 'Andre' holds the snowparks (Fun Ride, Snow Park Blue, Ski Cross Arena), which have -park icons and are not pistes. Norwegian status words: Åpen / Delvis åpen (partially open, counts as open) / Åpen 9:00 – 15:30 = open; Stengt / Stengt pga preparering / Stengt pga konkurranse/trening = closed. The header counters ('11 av 22 heiser åpne for sesongen', '15 av 47 løyper åpne for sesongen') overstate the live state: the per-group counters sum to 9/22 lifts (3/5 + 0/2 + 5/10 + 1/5) and 14/44 graded pistes (10/21 + 4/10 + 0/9 + 0/4), which is what the rows say; the header's 15 open of 47 counts the 'Andre' park rows, and Snow Park Blue there is 'Delvis åpen'. The queue's nominal 28 lifts / 209 pistes are OSM counts; the operator's report carries 22 lifts and 47 piste rows (44 graded + 3 park rows)."
+}

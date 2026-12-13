@@ -1,0 +1,36 @@
+{
+  "id": "the-summit-at-snoqualmie",
+  "name": "The Summit at Snoqualmie",
+  "scope": "Washington, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["overview/us/the-summit-at-snoqualmie-wa"],
+  "url": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "liftsUpdated",
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending", "opening", "delayed", "coming soon"]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "skip": "^(Alpental Ski Area|Hidden Valley Route|Pacific Crest Route|Silver Fir Route|Summit East Route|Wildside Route)$",
+      "open": ["open", "event"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending", "opening", "delayed", "coming soon"]
+    }
+  },
+  "license": "The Summit at Snoqualmie mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "Boyne Resorts property, so the mountain report uses the same /api/reportpal endpoint as Big Sky and Sunday River; the Next.js config in the homepage HTML names resortName 'ss' (resortCode 'ss', useReportPal true) and the endpoint answers 71 KB of plain JSON with no token. The report is split into seven areas (Alpental, Summit West, Summit Central, Summit East, Uphill Travel, Nordic, Terrain Parks), so the [*] wildcard is required — Alpental alone has 6 lifts and the four alpine areas together 25, matching the queue's 25 and the feed's own numLiftsTotal 25. There is no lift table in the served HTML (the page fills it client-side), so the feed is the only source. Read lift status is 'Open' / 'Closed' (statusIcon open/closed; On Hold and scheduled values exist on other Boyne feeds and are listed under unknown so a planned opening is never read as open). Lift type (chairlift, detachable chairlift, magic carpet) goes into kind. Pistes: 100 alpine trails (Alpental 22, West 19, Central 32, East 27) plus 26 Nordic Center trails = 126, exactly the feed's numTrailsTotal 126. The six Uphill Travel rows (Alpental Ski Area, Hidden Valley Route, Pacific Crest Route, Silver Fir Route, Summit East Route, Wildside Route) are uphill routes, not pistes, and are skipped by name; including them would give 132 and overstate the operator's own trail count. Nordic trails stay in because the operator counts them in numTrailsTotal. Terrain Parks has its parks in freestyleTerrain.park, not trails.trail, so its two parks are not counted as pistes (numTrailsTotal does not count them either). 'Event' is listed under open for trails, matching how Boyne counts event runs on the sibling Sunday River feed. At capture (13 Dec 2026, 15:44Z / 07:44 local, before the season's opening) operations.resortStatus was 'Closed' and all 25 lifts and 126 trails read Closed; zero_open_ok is set because a lift report outside operating hours legitimately shows every lift closed, which would otherwise trip the open-fell-to-zero guard on an evening run. Stock is 25 lifts / 126 pistes; the queue's 245 pistes are OSM piste ways, not the operator's trail list."
+}

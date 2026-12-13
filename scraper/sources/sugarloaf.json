@@ -1,0 +1,34 @@
+{
+  "id": "sugarloaf",
+  "name": "Sugarloaf",
+  "scope": "Maine, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["relation/18484946"],
+  "url": "https://www.sugarloaf.com/api/reportpal?resortName=sl&useReportPal=true",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["open", "event"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    },
+    "updated": "liftsUpdated"
+  },
+  "license": "Sugarloaf mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "Sugarloaf is a Boyne Resorts mountain and runs the same ReportPal feed as Sunday River and Big Sky. The snow-report page (https://www.sugarloaf.com/snow-report, /current-conditions) fills its lift and trail tables client-side, so the HTML is a shell; the page's own XHR is /api/reportpal?resortName=sl&useReportPal=true, which answers plain JSON with no token. resortName=sugarloaf returns the identical payload; the short code sl is used here. Lifts sit in facilities.areas.area[*].lifts.lift and trails in facilities.areas.area[*].trails.trail, split over 12 mountain areas (Base Area, Double Runner, SuperQuad, Skyline, Whiffletree, King Pine, Snowfields Summit, Timberline, West Mountain, Brackett Basin, Activities, Terrain Parks) — the [*] wildcard is required or a single peak is reported. The resort's own totals in currentConditions.resortwide match what this rule reads exactly: numLiftsTotal 15 and numTrailsTotal 176. The queue's 28 lifts is not the fleet the resort reports (Sugarloaf's fleet is 15: SuperQuad, Skyline, Whiffletree SuperQuad, Bucksaw Express, King Pine, Timberline, Skidway, Snubber, Sawduster, Double Runner East/West, West Mountain, Moose-calator plus the CVA/Colby and #3/Bateau T-bars); 28 is an OSM overcount and is not reproducible from this source. The queue's 178 pistes is close: the feed counts 176 named runs, including Brackett Basin glades and the Snowfields. Statuses are Open / Closed; two Brackett/West Mountain glade entries carry an empty status and come out unknown. 'event' is listed under open for race days, matching how Boyne counts event trails elsewhere. kind reads lift type (Chairlift, Detachable Chairlift, Magic Carpet, T-Bar) and trail difficulty (Novice, Intermediate, Advanced, Expert). As with Sunday River, the proxy occasionally answers 500 {\"error\":\"This operation was aborted\"} when its upstream fetch times out; the next attempt returns the full ~72 KB payload, so a single failed run is normally transient and the engine keeps the previous file."
+}

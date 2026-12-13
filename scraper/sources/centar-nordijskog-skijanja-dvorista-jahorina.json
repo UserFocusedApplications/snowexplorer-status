@@ -1,0 +1,64 @@
+{
+  "id": "centar-nordijskog-skijanja-dvorista-jahorina",
+  "name": "Centar nordijskog skijanja Dvorišta-Jahorina",
+  "scope": "Jahorina bei Pale, Bosnien und Herzegowina",
+  "country": "ba",
+  "timezone": "Europe/Sarajevo",
+  "osmIDs": [
+    "way/750224573"
+  ],
+  "url": "https://www.oc-jahorina.com/en/ski-info/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en,bs;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": ".oc-dsi-card--zicare .oc-dsi-item",
+      "name": [
+        ".oc-dsi-item-name",
+        "text"
+      ],
+      "status": [
+        ".oc-dsi-status-pill",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opening soon",
+        "In preparation",
+        "Announced"
+      ]
+    },
+    "pistes": {
+      "rows": ".oc-dsi-card--staze .oc-dsi-item",
+      "name": [
+        ".oc-dsi-item-name",
+        "text"
+      ],
+      "status": [
+        ".oc-dsi-status-pill",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opening soon",
+        "In preparation",
+        "Announced"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Olimpijski centar Jahorina – ski info page (own report)",
+  "notes": "The OSM object is the cross-country centre run by SK Romanija at Dvorišta, but the resort record the app builds from it (48 lifts / 262 pistes) aggregates the whole Jahorina mountain: the Jahorina express and Poljice gondolas, the Ogorjelica, Skočine, Rajska dolina and Trnovo chairs, the Poljice/Javor/Spust/Olimpik/Prača/Oštra glava lifts — plus Ravna planina, Trebević and even the Zetra hall, which no single operator publishes. So the rule reads the report of Olimpijski centar Jahorina, the operator of the lifts that dominate the record: 14 lifts and 25 slopes, named as the resort names them. The lift and slope cards are the only parts read; the kindergarten, snowboard park, ski bike and sledding cards are separate lists and would otherwise arrive as lifts and pistes. Status is the pill text only (Open/Closed, English page), never the row class. zero_open_ok is set because the widget prints every item as closed once the 09:00–16:00 operating day is over — at 20:30 the page showed 0/14 lifts and 1/25 slopes while the same report carried three open lifts at midday. The Dvorišta nordic trails themselves publish no status; Ravna planina and Trebević lifts stay without a status rather than borrowing Jahorina's."
+}

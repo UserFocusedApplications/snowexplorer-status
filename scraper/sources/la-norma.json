@@ -1,0 +1,35 @@
+{
+  "id": "la-norma",
+  "name": "La Norma",
+  "scope": "Maurienne, Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/4675075"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-norma&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"],
+      "unknown": ["trail_scheduled"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"],
+      "unknown": ["trail_scheduled"]
+    },
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, La Norma (Lumiplan)",
+  "engine_needs": [
+    "attr_regex: the lift type (GONDOLA, CHAIRLIFT, DETACHABLE_CHAIRLIFT, SURFACE_LIFT, MAGIC_CARPET) and the piste colour exist only in the img_type filename (image/type/DOWNHILL_SKIING_RED.svg); a regex transform on an attribute read would expose them as kind, otherwise kind stays null"
+  ],
+  "notes": "Live official La Norma bulletin served by Lumiplan (the header reads 'Bulletin de la station de LA NORMA' and a fresh 'Mis à jour le ...' stamp; the logo is image/logo/la-norma/logo.jpg). The resort's own site la-norma.fr answers 403 to non-browser clients and www.la-norma.ski embeds DigiSnow widgets whose ski-area data is only published over MQTT (wss.mqtt.digibox.app, topics DigiSnow/la-norma/...), which the engine cannot read — this Lumiplan bulletin is the server-rendered report behind the same resort and updates during the day. Layout is the same as La Clusaz: each area (Mélezet, Pra Pied de pistes, Repose) is a div.meteo_card with a div.POI_title 'Remontées Mécaniques' and a 'Pistes et activités' block, each followed by div.liaisons holding one div.POI_info per row. Rows are separated by the img.img_type filename, so the lift rule keeps LIFT/GONDOLA/MAGIC_CARPET types and the piste rule keeps DOWNHILL_SKIING_* only; the 'Pietons - Raquettes' card (SNOWSHOE/PEDESTRIAN, all 'Hors période'), the Espace Luge sledging hill (SLEDDING_HILL_GREEN), the Snowpark (SNOWPARK) and the fun zone 'Les Amis de Timo' (FUN_ZONE_GREEN) are therefore not counted as pistes. The state is an icon only: img[alt='statut ouverture'] @src gives lp_runway_trail_closed / _opened / _scheduled / _out_period / _on_hold / _delayed; the companion img with alt='statut damage' is ignored. 'Prévision' (_scheduled) is a planned opening and is mapped to unknown, never to open; 'Hors période', 'Arrêt' and 'Retardé' count as closed. The report currently lists 13 lifts (Mélezet 4, Pra 2, Repose 7), exactly the operator's own '13 remontées mécaniques', and 30 downhill pistes (7 green, 8 blue, 13 red, 2 black) against the 27 marketed pistes (7/7/11/2) — the bulletin also labels two stadium runs and Norma 1 as pistes, so the bulletin's rows are kept verbatim. The queue's 25 lifts / 157 pistes are OSM counts of every aerialway and piste way, well above the operated domain. Before the 19/12 opening every lift is 'Fermé', which is the real state rather than a broken extraction."
+}

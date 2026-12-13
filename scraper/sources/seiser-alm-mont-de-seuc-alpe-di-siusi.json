@@ -1,0 +1,32 @@
+{
+  "id": "seiser-alm-mont-de-seuc-alpe-di-siusi",
+  "name": "Seiser Alm - Mont de Sëuc - Alpe di Siusi",
+  "scope": "Dolomiten, Italien — Südtirol, Schlerngebiet (Seis am Schlern, Kastelruth, St. Ulrich)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/540659516"],
+  "url": "https://www.seiseralm.it/de/aktiv/winter/aufstiegsanlagen-im-winter.html",
+  "pistes_url": "https://www.seiseralm.it/de/aktiv/winter/skifahren/skipisten.html",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "table[data-season=\"winter\"] tr[data-item-lid]",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["svg", "@class"],
+      "open": ["icon--open"],
+      "closed": ["icon--close"],
+      "kind": ["td:last-child", "text"]
+    },
+    "pistes": {
+      "rows": "table[data-region-skicircuits=\"seiseralm\"] tr[data-item-lid]",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["svg", "@class"],
+      "open": ["icon--open"],
+      "closed": ["icon--close"],
+      "kind": ["td:nth-child(4)", "text"]
+    }
+  },
+  "license": "Resort's own report — Dolomitenregion Seiser Alm (seiseralm.it), lift data from Dolomiti Superski / DSS",
+  "notes": "Status page: https://www.seiseralm.it/de/aktiv/winter/aufstiegsanlagen-im-winter.html, pistes on .../de/aktiv/winter/skifahren/skipisten.html. Server-rendered Consisto CMS, no JavaScript and no login: curl gets the full tables. The lift page carries a summer and a winter table with the same row markup (9 summer rows 0/9, 24 winter rows 20/24), so the row selector is scoped to table[data-season=\"winter\"] and takes tr[data-item-lid] (the header row has no lid). The page is served by several nodes with slightly different templates — one prints 7 columns (with Betriebszeiten, Saisonszeiten) and tags rows data-lifts-region, another prints 4 columns (Status, Nr., Name, Typ) and tags them data-region-lifts — so both the name (td:nth-child(3)) and the type (td:last-child) are read by position-independent selectors that work on either variant; checked against both captures. The piste page is winter-only and its Seiser Alm table is the one with data-region-skicircuits=\"seiseralm\" (65 rows, 51/65 open on 13 Dec 2026 19:50). Both pages also print the neighbouring Gröden tables (57 lifts, 179 pistes) — those belong to Val Gardena and are excluded by the selectors. The status exists only as an SVG use icon in the first cell: class 'icon icon--open' or 'icon icon--close', no status text anywhere in the row, hence status ['svg','@class'] with those class names as the words; only these two classes occur on the page. Closed lifts whose season starts later (Steger/Dellai 17.12., Hexe 17.12., Marinzen 24.12., Dorflift Kastelruth 19.12.) are already listed and come out closed, which matches Dolomiti Superski. Cross-check against the Open Data Hub dss feed (source dolomiti-superski.json): skiarea 4b holds 22 lifts with exactly these IsOpen values; the two access lifts in this table, 'St. Ulrich - Seiser Alm' (Nr. 1) and 'Tiers' (Nr. 400), are filed in the DSS feed under other areas, so 4b + those two = the 24 rows here. The queue's 28 lifts / 317 pistes are larger than the operator's own inventory (24 lifts, 65 pistes); the larger piste count is almost certainly OSM piste segments, and this source reports only what the operator publishes. Shows 20/24 lifts and 51/65 pistes on 13 Dec 2026 19:50; no operator timestamp is printed anywhere on the page, so reportedAt stays null."
+}

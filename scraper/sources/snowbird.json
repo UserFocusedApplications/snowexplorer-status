@@ -1,0 +1,30 @@
+{
+  "id": "snowbird",
+  "name": "Snowbird",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1023308078"],
+  "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
+  "pistes_url": "https://api.snowbird.com/api/v1/dor/agent-friendly/trails",
+  "kind": "text",
+  "headers": { "Accept-Language": "en" },
+  "extract": {
+    "lifts": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+    },
+    "pistes": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!.*cross_country_trail)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+    }
+  },
+  "license": "Resort's own lift and trail report",
+  "notes": "snowbird.com/the-mountain/mountain-report/lift-trail-report is client-rendered (no table in the HTML), but the page itself advertises two agent-friendly endpoints that answer a Markdown table: api.snowbird.com/api/v1/dor/agent-friendly/lifts and .../trails. Column 3 is the status; column 2 (Sector) is ignored. The header row (\"Name | Sector | Status\") is excluded by the negative lookahead, and the markdown separator row fails the letter requirement on the status group. The trails feed also carries summer/uphill routes tagged cross_country_trail (Big MTN Trail, Little MTN Trail); they are excluded from the piste count. Neither endpoint publishes an update stamp, so operatorUpdatedAt stays empty."
+}

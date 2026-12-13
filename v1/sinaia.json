@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "sinaia",
+    "name": "Sinaia",
+    "scope": "Domeniul Schiabil Sinaia, Munții Bucegi, Prahova, România",
+    "osmIDs": [
+      "way/1254864727"
+    ]
+  },
+  "timezone": "Europe/Bucharest",
+  "operatingDay": "2026-12-13",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-13T19:43:06+00:00",
+  "validUntil": "2026-12-20T19:43:06+00:00",
+  "source": {
+    "name": "Sinaia",
+    "url": "https://omgwmwhnmmxevhxhjtfc.supabase.co/rest/v1/instalatii?select=nume,status&statiune=eq.1&order=id",
+    "provider": "snowexplorer-status",
+    "license": "Transport Urban Sinaia — live status of the lifts and slopes (operator feed behind sinaiago.ro)"
+  },
+  "counts": {
+    "open": 4,
+    "closed": 8,
+    "unknown": 0,
+    "total": 12
+  },
+  "lifts": [
+    {
+      "id": "sinaia-0",
+      "name": "Telecabina 2000",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-1",
+      "name": "Telescaun 1400",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-2",
+      "name": "Telegondola 1400",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-3",
+      "name": "Telecabina 1400",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-4",
+      "name": "Teleschi Gondola",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-5",
+      "name": "Telescaun Valea Dorului",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-6",
+      "name": "Telescaun Valea Soarelui",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-7",
+      "name": "Teleschi Valea Soarelui",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-8",
+      "name": "Teleschi Calugarul",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-9",
+      "name": "Banda incepatori Furnica",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-10",
+      "name": "Telescaun Dorului",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sinaia-11",
+      "name": "Telegondola Carp 2000",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    }
+  ],
+  "pisteCounts": {
+    "open": 1,
+    "closed": 21,
+    "unknown": 0,
+    "total": 22
+  },
+  "pistes": [
+    {
+      "id": "sinaia-p0",
+      "name": "Tarle",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p1",
+      "name": "Varianta",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p2",
+      "name": "Valea Dorului 1",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p3",
+      "name": "Valea Dorului 2",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p4",
+      "name": "Floare de Colt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p5",
+      "name": "Panoramic",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p6",
+      "name": "Valea Soarelui 1",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p7",
+      "name": "Valea Soarelui 2",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p8",
+      "name": "Calugarul 1",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p9",
+      "name": "Calugarul 2",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p10",
+      "name": "Calugarul 3",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p11",
+      "name": "Lacului",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p12",
+      "name": "Cocora",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p13",
+      "name": "Genune",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p14",
+      "name": "Partia Noua",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p15",
+      "name": "Valcel",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p16",
+      "name": "Laptici 2",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p17",
+      "name": "Laptici 1",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p18",
+      "name": "Drumul de Vara",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p19",
+      "name": "Furnica",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p20",
+      "name": "Papagal",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "sinaia-p21",
+      "name": "Carp",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
+}

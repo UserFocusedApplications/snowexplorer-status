@@ -1,0 +1,33 @@
+{
+  "id": "beaver-creek-resort",
+  "name": "Beaver Creek Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/531009608"],
+  "url": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    }
+  },
+  "license": "Beaver Creek Resort lift and terrain status",
+  "notes": "Vail Resorts, same platform as Breckenridge, Vail and Mount Snow: Akamai answers every plain HTTP request, with or without browser headers, with the 1 867-byte 'cannot process your request' block, and the tables only exist after the page's JavaScript has run — kind is browser with scroll. Lifts: exactly 25 rows in .liftStatus__lifts__row, which matches the queue's 25; the state is a class on the leading icon (icon-status-open / icon-status-closed) and the second icon names the lift type (icon-lift-4personlift, icon-lift-gondola, …), so the [class*='icon-status-'] prefix never catches it. The name must come from the first .liftStatus__lifts__row__title span: a second span with the same class holds the opening hours ('8:30 AM - 3:30 PM'), and reading the row whole would fold the hours into the name. Lift type comes from the row's first .sr-only ('quad', 'gondola', …); the second .sr-only holds the bare status word. The 50 trail-type elements are 25 status icons plus 25 type icons, not more rows. Pistes: 182 rows in .trailStatus__trails__row spread over fourteen .trailStatus__statusPanel blocks — All Summer Terrain (empty in winter: 0 rows), Arrowhead 13, Bachelor Gulch 12, Beaver Creek Landing 1, Beaver Creek Lower 34, Beaver Creek Upper 17, Birds of Prey 14, Elkhorn 5, Grouse Mountain 10, Larkspur 12, McCoy Park 17, Resort Skiways 28, Rose Bowl 9, Strawberry Park 10; one rule reads all of them, the summer panel simply contributes nothing. A trail row leads with its status icon and follows it with a difficulty icon that also carries an icon-status-* class (icon-status-beginner/-intermediate/-mostdifficult/-expert/-terrainpark) and, on groomed runs, a right-hand icon-status-snowcat; the engine reads only the first match, which is the state. 'Roughlock' is listed twice (two distinct segments, one in Arrowhead and one in Beaver Creek Lower), so the 182 rows are 181 unique names. The filter legend names five states — Closed, Open, On-Hold, Scheduled, Unknown — and no row on this day carried hold or scheduled, but both are declared unknown so a planned or held lift never reads as open; the same legend's words are why the general vocabulary would suffice, yet the explicit list keeps the intent visible. The page exposes no last-update stamp, and the engine drops 'updated' on the browser path anyway, so operatorUpdatedAt stays null. Winter report is 25 lifts and 182 named runs versus the queue's 25 lifts and 313 pistes: the queue counts OSM piste ways, which split a run into far more segments than the resort's named runs."
+}

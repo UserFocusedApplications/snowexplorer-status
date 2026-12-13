@@ -1,0 +1,31 @@
+{
+  "id": "stoten-i-salen",
+  "name": "Stöten i Sälen",
+  "scope": "Sälen, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1243554890"],
+  "url": "https://www.stoten.se/wp-json/wp/v3/slopesinfo",
+  "kind": "json",
+  "headers": { "Accept-Language": "sv-SE,sv;q=0.9", "Accept": "application/json" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "Lifts",
+      "name": "Name",
+      "status": "IsOpen",
+      "open": ["1"],
+      "closed": ["0"],
+      "skip": "^(Trippelliften|Dubbelliften)$"
+    },
+    "pistes": {
+      "root": "Slopes",
+      "name": "Name",
+      "status": "IsOpen",
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "Stöten i Sälen AB – lift- och piststatus",
+  "notes": "Stöten is NOT one of SkiStar's Sälen areas: skistar.com/sv/vara-skidorter/salen/…/SimpleView/ covers only Lindvallen, Högfjället, Tandådalen and Hundfjället, and every /stoten/ path there answers 404. Stöten i Sälen AB runs its own site (stoten.se), whose page https://www.stoten.se/backar-vader/ renders its four tabs (Skidbackar, Längdspår, Liftar, Adventures) server-side from this endpoint, /wp-json/wp/v3/slopesinfo — a plain GET, no key, no JS. It answers four arrays of {Id, Name, IsOpen}: Slopes (70), Lifts (28), Adventures (9), Tracks (7); lifts and pistes are read from Lifts and Slopes, one URL feeding both rules, and the cross-country Tracks and the snow-park Adventures are deliberately left out. IsOpen is a real JSON boolean, so the engine turns it into \"1\"/\"0\" and the word lists are exactly those two values — no substring trap here, unlike the HTML page, where the only status mark is an <i class=\"icon-check-square\"> inside div.open_cell and its absence (a closed lift) is indistinguishable from a missing cell. Lifts lists 28 rows because the operator also emits the two group parents N Trippelliften and S Dubbelliften (always IsOpen:false, each with its own 1/2 child rows); skipping those two names leaves the 26 real lifts the queue gives, which also matches the page's own lift tab (24 top-level rows + 4 children). zero_open_ok is set: ski lifts are flagged open only while running, so at 20:36 on 2026-12-13 the feed had 0/26 lifts but 14 open piste rows — the evening state is real, not a collapse, and without the flag every night would be rejected against the previous day. No operator timestamp is published in the feed, so 'updated' is omitted. The queue's 99 pistes is a catalogue/OSM figure: the feed lists 70 slope rows, and the page's own piste tab counts 9/51 because it only counts the numbered pistes (the rest are the övre/mitten/nedre sub-runs)."
+}

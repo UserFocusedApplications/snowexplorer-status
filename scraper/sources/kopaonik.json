@@ -1,0 +1,32 @@
+{
+  "id": "kopaonik",
+  "name": "Kopaonik",
+  "scope": "Kopaonik, Serbien",
+  "country": "rs",
+  "timezone": "Europe/Belgrade",
+  "osmIDs": ["way/1245646562"],
+  "url": "https://www.skijalistasrbije.rs/sr/prohodnost-staza-i-rad-zicara-kopaonik",
+  "kind": "html",
+  "headers": { "Accept-Language": "sr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.view-display-id-rad_zicara_admin tbody tr",
+      "name": ["td.views-field-title", "text"],
+      "status": ["td.views-field-field-u-funkciji", "text"],
+      "kind": ["td.views-field-field-tip-icare", "text"],
+      "open": ["Da"],
+      "closed": ["Ne"],
+      "skip": "Snow park|Bob na šinama|Zipline|Tjubing|Dečji park|Avantura park"
+    },
+    "pistes": {
+      "rows": "div.view-display-id-letnje_staze_pregled tbody tr",
+      "name": ["td.views-field-field-oznaka", "text"],
+      "status": ["td.views-field-field-prohodna", "text"],
+      "kind": ["td.views-field-field-tezina", "text"],
+      "open": ["Da"],
+      "closed": ["Ne"]
+    }
+  },
+  "license": "Resort's own report — JP „Skijališta Srbije“",
+  "notes": "JP Skijališta Srbije publishes the daily report server-rendered (Drupal views), no JavaScript and no API needed. Two tables on one page: 'Instalacije' (view display rad_zicara_admin) and 'Ski staze' (view display letnje_staze_pregled); the same page also holds 'Ski putevi' (30 connecting ski paths) and 'Biciklističke staze', which are deliberately not read. Status cells say 'Da'/'Ne' only, in their own dedicated column (views-field-field-u-funkciji for lifts, views-field-field-prohodna for pistes). The installations table has 30 rows, of which 24 are lifts: 22 chairlifts/platter lifts/gondola plus two moving carpets (Pokretna traka Jaram, Ski vrtić); the last six rows are attractions (Snow park, Bob na šinama, Zipline, Tjubing, Dečji park, Avantura park) and are skipped by name — those are not lifts and would otherwise show a 'zipline open' as a ski lift. The queue's 28 lifts = these 24 plus Bela reka I, Bela reka II, Ledenica and Vučak 1, which are still listed on /sr/zicare-kopaonik-kopaonik but have no row in the daily status table any more (Bela reka pistes 15/15a still exist). Pistes: the table splits the area name ('Ski staza:') from the piste mark ('Oznaka'), and the engine can only read one cell as name, so the mark ('1', '7b', '13f f.ride') is used — it is unique and is what the signage and the infokop report use. The 49 alpine pistes carry a mark; 'Staza za nordijsko skijanje' and 'Snow park' have none and drop out because their name comes back empty. Difficulty (Laka/Srednja/Teška) is carried as the piste kind. Cross-check on 13 Dec 2026: the page's own counters read 10/24 lifts and 15/49 pistes in function, which matches what this rule extracts. There is no single 'last update' stamp — only a per-row 'Posl. izmena' without a year — so no 'updated' rule is set."
+}

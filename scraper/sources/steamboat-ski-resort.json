@@ -1,0 +1,38 @@
+{
+  "id": "steamboat-ski-resort",
+  "name": "Steamboat Ski Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/530998526"],
+  "url": "https://www.mtnpowder.com/feed?resortId=6",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "filter": { "MountainAreaName": ["Steamboat"] },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening", "scheduled", "pending"]
+    },
+    "updated": "SnowReport.LastUpdate"
+  },
+  "license": "Steamboat Ski Resort mountain report (mtnfeed/mtnpowder widget feed)",
+  "engine_needs": [
+    "json: a way to merge two rows that are one lift — the feed lists 'Wild Blue Gondola Lower' and 'Wild Blue Gondola Upper' separately (one gondola, mid-station at Bashor), so the row count is 24 while the operator's TotalLifts is 23 and the open rows are 12 while TotalOpenLifts is 11. Neither row can be dropped without losing the state of one half of the gondola."
+  ],
+  "notes": "Alterra resort (Ikon Pass). The official page steamboat.com/the-mountain/mountain-report is a client-side mtnfeed widget; its config resolves to v4.mtnfeed.com/resorts/steamboat.json, which pins resortIds [6] and the widget's public bearer token. This source reads the same document through the tokenless https://www.mtnpowder.com/feed?resortId=6 — a plain GET returns the whole report, no browser, no credential. The feed splits the mountain into five MountainAreas: 'Steamboat' carries every real lift and run, plus 'Terrain Parks' (3 park rows, counted by the operator as TotalParks 3, not as trails), 'Boundary Access Gates' (9 sidecountry gates) and 'Snowshoe Trails' (2). The [*] in the root is mandatory — reading only the first area would be wrong for lifts and the piste filter is what keeps the 14 non-piste rows out. StatusEnglish is read rather than Status ('Open'/'Closed') so the widget's language toggle cannot change the parse; 'lower_open' on one run resolves through 'open' and is exactly how the operator reaches TotalOpenTrails 20 (19 open + 1 lower_open). Feed rows against the operator's own SnowReport totals at capture: 24 lift rows vs TotalLifts 23 (the Wild Blue split, see engine_needs) and 12 open rows vs TotalOpenLifts 11; 184 trail rows after the filter against TotalTrails 184, 20 open against TotalOpenTrails 20. The queue's 25 lifts and 222 pistes are the OSM counts, not the operator's winter list."
+}

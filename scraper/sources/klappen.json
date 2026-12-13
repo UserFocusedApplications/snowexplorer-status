@@ -1,0 +1,31 @@
+{
+  "id": "klappen",
+  "name": "Kläppen",
+  "scope": "Sälen, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1486141433"],
+  "url": "https://www.klappen.se/klappen-idag/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "#lift-section div.facility-row",
+      "name": "div.facility-text p",
+      "status": ["img.facility-status", "@alt"],
+      "open": ["Öppna", "Öppen"],
+      "closed": ["Stängd"],
+      "unknown": ["Prognos"]
+    },
+    "pistes": {
+      "rows": "#piste-section div.facility-row",
+      "name": "div.facility-text p",
+      "status": ["img.facility-status", "@alt"],
+      "open": ["Öppna", "Öppen"],
+      "closed": ["Stängd"],
+      "unknown": ["Prognos"]
+    }
+  },
+  "license": "Kläppen – lift- och piststatus (klappen.se/klappen-idag)",
+  "notes": "Kläppen (Sälen, Dalarna) publishes its live report server-side on /klappen-idag/ — no JavaScript needed, curl returns the finished lists. Both lists are flat: every entry is a div.facility-row inside its own section, the lifts in #lift-section and the pistes in #piste-section, so the sections double as the row scopes and no 'context' rule is needed. The state is carried by img.facility-status: alt='Öppna' with /images/icons/check-green.svg, alt='Stängda' with /images/icons/cross-red.svg. The alt text is read rather than the icon filename (both are unambiguous); 'Prognos' is listed under 'unknown' because the page marks a planned opening with the same red cross and only says so in a hidden div.facility-preview inside the row — Harlyckan currently reads 'Prognos: öppnar 11 december' and is closed. The name must be read as div.facility-text p, not div.facility-text: the latter also swallows that forecast note (it produced 'Harlyckan Prognos: öppnar 11 december'). Do NOT widen the row selector to div.facility-row: the same page lists three more categories in sibling sections that are not pistes — #offpist-section (2 skiroutes, Vargtjutet/Varglyan), #ski-tracks-section (16 ski-in/out skidvägar) and #cross-country-section (6 längdspår). Together with the 41 pistes and 22 lifts they make the 87 entries the page's filter bar announces ('Alla 87'), which is a good sanity check. Report on 2026-12-13: 13/22 lifts open (9 closed), 19/41 pistes open (22 closed) — matching the page's own 'Öppna liftar 13/22' and 'Öppna backar 19/41', and the filter counts 'Öppna 33 Stängda 54' over all 87 entries. The queue's catalogue figures (28 lifts, 188 pistes) do not match what the operator reports: Kläppen itself says '41 nedfarter, 22 liftar' on /skidakning/ and the status page lists exactly those 22 lifts — the page's own 87-entry total corroborates that nothing was truncated, so the 28/188 come from the catalogue (queue/klappen.json), not from this page. No usable operator timestamp: the only 'Uppdaterat: 2026-12-12 07:59' on the page belongs to the intro text block (div.read-more-container), not to the facility lists, and it already lagged a day behind the live statuses, so 'updated' is omitted rather than publishing a stale stamp. The homepage's cached 'Öppna liftar 0/22' counter is not this page and must not be used."
+}

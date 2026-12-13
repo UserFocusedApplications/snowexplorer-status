@@ -1,0 +1,35 @@
+{
+  "id": "blue-mountain-ski-resort",
+  "name": "Blue Mountain Ski Resort",
+  "scope": "Ontario, Canada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["way/1040649718"],
+  "url": "https://www.mtnpowder.com/feed?resortId=3",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "extract": {
+    "updated": "LastUpdate",
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "region": "MountainAreaName",
+      "open": ["open"],
+      "closed": ["closed", "hold"],
+      "unknown": ["opening", "scheduled", "pending", "projected"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": ["open"],
+      "closed": ["closed", "hold"],
+      "unknown": ["opening", "scheduled", "pending", "projected"]
+    }
+  },
+  "license": "Blue Mountain Resort's own Mountain Report (mtnpowder/mtnfeed widget feed)",
+  "notes": "The status page is https://www.bluemountain.ca/mountain/mountain-report (Alterra's Mountain Report). A plain curl returns a shell: the lift and trail lists are filled client-side by the v4.mtnfeed.com React widget, whose config https://v4.mtnfeed.com/resorts/blue-mountain.json pins resortIds [3] and a public bearer token. This source reads the same report through the tokenless feed https://www.mtnpowder.com/feed?resortId=3, which answers the resort object directly (no credential, no browser). The mountain is split into five MountainAreas (Orchard, South, Village, Valley, North); without the [*] in the root the engine would read only Orchard's single lift. StatusEnglish is read rather than Status, because Status is the display text of the page; 'closed_for_season' resolves through 'closed', 'opening'/'scheduled' stay unknown ahead of the open list (the unknown words are matched first), and 'hold' counts as closed. Against the operator's SnowReport, the feed's 11 lift rows equal TotalLifts 11 (all 11 were 'closed for season' at capture, before the winter opening); the queue's 26 is the OSM way count, which also covers lift segments and carpets. The Trails tab lists 64 rows in five areas while the operator's TotalTrails says 43: it mixes named runs, seven glade runs, four terrain parks and four snowshoe/cross-country routes, all of which the page itself shows with a status, so they are kept as pistes rather than filtered out. Region is copied into each lift from MountainAreaName."
+}

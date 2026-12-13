@@ -1,0 +1,36 @@
+{
+  "id": "praz-de-lys-sommand",
+  "name": "Praz de Lys Sommand",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5757942"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=praz-lys-sommand&lang=fr&isSoir=false",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Praz de Lys Sommand (Lumiplan)",
+  "notes": "Bulletin Lumiplan du domaine, celui que la régie des remontées de l'Espace des Lys affiche dans une iframe sur espacedeslys.com/fr/meteo-ouvertures et que l'office de tourisme reprend : c'est le rapport de l'exploitant, pas un agrégateur. HTML rendu côté serveur, aucun JavaScript, aucun cookie. La page découpe le domaine en six blocs « Pistes et activités » et quatre blocs « Remontées Mécaniques » (PRAZ DE LYS 9 remontées + 27 lignes, PRAZ DE LYS DEBUTANT 4 + 4, SOMMAND 8 + 26, SOMMAND DEBUTANT 2 + 5), plus deux blocs sans remontées pour les itinéraires piétons/raquettes/luge et le nordique. Les sélecteurs reprennent la méthode des autres sources Lumiplan du dépôt (les-sybelles) : le titre de bloc est repéré par :-soup-contains(\"Remontées Mécaniques\") / \"Pistes et activités\" et ses lignes sont les div.POI_info du div.liaisons suivant, ce qui garde les remontées et les pistes dans deux listes distinctes et évite les en-têtes. L'état n'existe que dans le nom de fichier de l'icône, d'où la lecture d'un attribut : img[alt='statut ouverture'] @src vaut …_trail_opened.svg (ouvert), …_trail_closed.svg (fermé), …_trail_out_period.svg (hors période), …_trail_scheduled.svg (ouverture prévue), …_trail_delayed.svg (ouverture retardée), …_trail_on_hold.svg (ouverture suspendue). Il y a deux icônes par ligne (damage + ouverture) : le sélecteur ne prend que celle dont l'alt est « statut ouverture ». Choix de vocabulaire : opened = open ; closed = closed, out_period et on_hold (l'exploitant annonce que l'appareil ou la piste ne tourne pas, hors période ou suspendu — c'est fermé, pas inconnu) ; scheduled et delayed = unknown (ouverture annoncée puis reportée, ni ouverte ni fermée). Les pistes sont filtrées sur img.img_type[src*='DOWNHILL_SKIING'] : sans ce filtre les blocs « Pistes et activités » ramènent aussi le nordique (CROSS_COUNTRY_SKIING), les itinéraires piétons/raquettes (PEDESTRIAN), les pistes de luge (SLEDDING_HILL), les boardercross, le snowpark de Sommand et les deux itinéraires de ski de rando (SKI_TOURING, Lac de Roy et Pertuiset). Avec le filtre : 23 remontées (9 + 4 + 8 + 2), exactement le total annoncé par la station, et 56 pistes alpines — l'office de tourisme en annonce 52 (7 vertes, 27 bleues, 12 rouges, 6 noires) sur 72 km, le bulletin en publie 56, dont les courtes liaisons « Accès Planey », « Accès Fleury », « Accès Mouflons », « Retour Hôtel » et « Chemin des Moniteurs » ; la file d'attente compte 110, un décompte OSM. Le type de remontée et la difficulté de piste n'existent aussi que dans le nom de l'icône (CHAIRLIFT.svg, DOWNHILL_SKIING_BLUE.svg) : le moteur ne sait pas transformer un attribut, donc kind reste null (même manque que la-clusaz et les-sybelles). Le 13/12/2026 au soir le bulletin ne donnait aucune remontée alpine ouverte (14 hors période, 9 en ouverture prévue) : la saison de l'Espace des Lys démarre le 19/12/2026, un 0 ouvert est donc normal et non une extraction cassée — à ne pas confondre avec l'ouverture festive du week-end des 12-13/12. Horodatage de l'exploitant dans span.intro_maj (« Mis à jour le 13/12/2026 à 20:37 »). zero_open_ok est posé parce que le bulletin de 20h37 ne publie plus aucune remontée ouverte une fois la journée finie (tout repasse en hors période / ouverture prévue) : sans ce drapeau le rapport du soir ressemblerait à l'effondrement que le contrôle de plausibilité rejette."
+}

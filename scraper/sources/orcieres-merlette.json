@@ -1,0 +1,39 @@
+{
+  "id": "orcieres-merlette",
+  "name": "Orcières Merlette 1850",
+  "scope": "Hautes-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/1137686002"],
+  "url": "https://pass.orcieres.com/fr/ouverture",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".m_ListLift .m_InfoLiveList_line",
+      "name": [".a_ContentDigisnowAsset_name", "text"],
+      "status": [".a_OpeningStatusIcon", "@class"],
+      "open": ["openingstatusicon-open"],
+      "closed": ["openingstatusicon-close"],
+      "unknown": ["openingstatusicon-pending"],
+      "context": { "within": ".o_DomainInfoLive", "contains": "ORCIERES MERLETTE" }
+    },
+    "pistes": {
+      "rows": ".m_ListSlope .m_InfoLiveList_line",
+      "name": [".a_ContentDigisnowAsset_name", "text"],
+      "status": [".a_OpeningStatusIcon", "@class"],
+      "kind": [".a_DifficultyIcon", "@title"],
+      "open": ["openingstatusicon-open"],
+      "closed": ["openingstatusicon-close"],
+      "unknown": ["openingstatusicon-pending"],
+      "skip": "^(LUGE .*|JARDIN|PIOUPIOU|SNOW PARK XS|ZONE BLEUE S MOYEN|ZONE ROUGE M DIFFICILE|BOARDERCROSS XS)$",
+      "context": { "within": ".o_DomainInfoLive", "contains": "ORCIERES MERLETTE" }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Remontées Mécaniques d'Orcières — rapport d'ouvertures en direct (pass.orcieres.com)",
+  "notes": "The lift company's own live report. pass.orcieres.com/fr/ouverture is a server-rendered Next.js page: one .o_DomainInfoLive block per area, lifts in .m_ListLift, pistes in .m_ListSlope, one .m_InfoLiveList_line per row with the name in .a_ContentDigisnowAsset_name. curl returns the full report with statuses, so no browser is needed (the orcieres.com 'ouvertures-station' page only mounts the same data through the DigiSnow widget at orcieres.digisnow.app, which is not reachable as a plain endpoint). The state is ONLY in the icon class a_OpeningStatusIcon-open/-close/-pending ('Ouvert' / 'Fermé' / 'Prévision d'ouverture' in the page's own legend); the row text is the name plus opening hours, so reading the text or the row would either read hours or nothing. The words are the full class suffix on purpose: the bare class name a_OpeningStatusIcon contains 'open' inside 'opening', so 'open' or even 'openingstatusicon' would mark every closed row open. pending stays unknown — a planned opening is not an open lift. The context filter keeps the Orcières Merlette blocks only: the same page also lists Serre-Eyraud (a separate linked area, 3 lifts and 9 pistes in its own .o_DomainInfoLive), the O2 Area services and the Orcières Arena pool/ice rink, all of which would otherwise arrive as Orcières lifts or pistes. Lifts: 26 in six areas (Jardin des neiges 3, Snow Park 2, Lauzières 3, Estaris/Gnourou 3, Drouvet 8, Rocherousse/Bergerie 7), the operator's complete list including the out-of-period TK JARDIN; the queue's 27 is an OSM count of the area, not the operator's lift table, so the file publishes the 26 the resort itself reports. Pistes: the Pistes lists carry 58 rows, but only 52 are pistes — the embedded DigiSnow payload types the other six as snow-park (JARDIN, PIOUPIOU, SNOW PARK XS, ZONE BLEUE S MOYEN, ZONE ROUGE M DIFFICILE) or boardercross (BOARDERCROSS XS), and exactly those six carry an a_DifficultyIcon title ending in -snow-park/-boardercross. They are skipped by name (an HTML rule cannot filter on the kind value; see engine_needs), which leaves exactly the feed's alpine-typed rows: 10 vertes (V), 17 bleues (B), 18 rouges (R), 7 noires (N) — the '52 pistes, dont 10 vertes, 17 bleues, 18 rouges et 7 noires' the resort publishes. BOARDERCROSS ALIZÉE BARON is a red alpine run and stays. The LUGE area's two runs also sit in .m_ListSlope and are dropped by the same skip (`^LUGE `); the feed types them slides, not pistes. The ski de fond, pedestrian, ski touring and VTT routes use .m_ListRoute/.m_ListBike and never enter. The kind field is the difficulty title, so the app gets the piste colour. zero_open_ok is required: the lifts stop at 16:30-17:00 and the page then publishes every lift as closed (openingStatusLastUpdate is stamped at closing time), so the evening run legitimately reads 0 open. No operator timestamp in the DOM — each area has a lastUpdated only inside the embedded Next.js payload, which a CSS selector cannot reach, so this source publishes none.",
+  "engine_needs": [
+    "An HTML rule can read a `kind` but cannot filter on it — `filter` exists only for JSON sources. Here the six snowpark/boardercross rows are dropped by a name regex (`skip`) because their a_DifficultyIcon title ends in -snow-park/-boardercross; a `filter` (or a `skip_kind`) on extract.pistes.kind would keep the operator's 52 real pistes without a list of zone names that has to be maintained by hand."
+  ]
+}

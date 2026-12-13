@@ -1,0 +1,34 @@
+{
+  "id": "lake-louise-ski-area",
+  "name": "Lake Louise Ski Area",
+  "scope": "Alberta, Kanada",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/1388611703"
+  ],
+  "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
+  "kind": "html",
+  "extract": {
+    "lifts": {
+      "rows": "areas lift",
+      "name": ["", "@name"],
+      "status": ["", "@status"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    },
+    "pistes": {
+      "rows": "areas trail",
+      "name": ["", "@name"],
+      "status": ["", "@status"],
+      "kind": ["", "@difficulty"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    }
+  },
+  "engine_needs": [
+    "extract.updated should be able to read an attribute of the document root (report/@updated holds the operator's timestamp) instead of element text only"
+  ],
+  "license": "Resort's own report",
+  "notes": "Resorts of the Canadian Rockies, Alberta. skilouise.com/snow-conditions/ embeds the run-status app at ski-louise-status-page.vercel.app/status, whose XHR /api/ski-data answers an RCR XML report (the same document lamp10.skilouise.com feeds the PDF run report from): <facilities><areas><area name=...><lifts><lift id name status realtime type .../> and <trails><trail id name status groomed realtime difficulty/>. The engine has no XML kind, so it is read as kind html with empty selectors and @attr reads: XML attribute order is irrelevant and entities are decoded (\"Steep & Flat\"). BeautifulSoup prints an XMLParsedAsHTMLWarning for this source on every run — expected, the extraction is unaffected. status is the reported state the resort's own app displays; realtime is a second, hardware feed that reads \"Closed\" for everything and is ignored. The feed lists the 13 lifts the resort operates (5 carpets/chairs on the front side, plus Paradise, Ptarmigan, Larch and Richardson's Ridge) and 171 trails; the queue's 26 lifts / 181 pistes are OSM counts (mapped lines incl. former/upper-and-lower segments) and are NOT what the report publishes, so do not expect the lift count to reach 26."
+}

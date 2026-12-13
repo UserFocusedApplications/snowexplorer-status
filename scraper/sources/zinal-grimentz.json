@@ -1,0 +1,182 @@
+{
+  "id": "zinal-grimentz",
+  "name": "Grimentz-Zinal",
+  "scope": "Valais, Schweiz — Grimentz, Zinal, Sorebois, Bendolla",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1138703077"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=56",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif"
+          ],
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Bulletin d'ouverture officiel de Grimentz-Zinal (Remontées Mécaniques Grimentz-Zinal SA, feed infosnow.ch/APG)",
+  "engine_needs": [
+    "grid_rows / sibling read: the official report packs three lifts (and three pistes) into one flat <tr> as td[status icon] + td[type icon] + td[name], repeated; there is no per-item wrapper and the engine cannot read a previous sibling, so this file is a 'parts' source that fetches the same page three times with nth-of-type offsets. A 'cells per item' rule (or reading the sibling to the left) would cover the whole table in one fetch.",
+    "parts keep no timestamp: each part of a 'parts' source loses its operator stamp (read_source returns None), so the report's own 'Mise à jour: 13.12.2026 20:30' cannot become operatorUpdatedAt even though the page prints it."
+  ],
+  "notes": "Official winter opening report of Remontées Mécaniques Grimentz-Zinal SA, published through the infosnow.ch / APG feed. grimentz-zinal.ch redirects to valdanniviers.ch and every 'info live'/'plan' link there points at infosnow.ch with an id (the Val d'Anniviers map blocks use id=169 = Vercorin, so the resort has to be read by its own feed id: ?lang=fr&saison=1&tab=web&xid=56 -> 'Grimentz - Zinal: Hiver'). That page is plain server-rendered HTML in French (no JS, no JSON API behind it), with its own counters 'Installations (9 sur 21 Installations en service)' and 'Pistes (10 sur 47 Pistes ouvertes)' and a stamp 'Mise à jour: 13.12.2026 20:30'. State exists only as an icon filename: data/status/8/1.gif = open, /3.gif = closed, /2.gif = neither (the seven pistes marked 2 — Ecole, Panorama, Tsarva, Visivi, Lacs, Pachio, Tsayèt — are not counted by the operator's own open total, so they stay unknown). On 13.12.2026 the source reproduces the header exactly: 9/21 lifts, 10/47 pistes. Layout is a flat table of <tr> with THREE items per row (td status icon, td type/difficulty icon, td.txtBox name, repeated), which is why the file is a 'parts' source read three times with nth-of-type offsets; the type icon is black/N.svg for lifts and data/pisten/1/N.gif for pistes, and the section is told apart by the nearest preceding <h1> ('Installations' vs 'Pistes'). The winter report lists 21 installations (6 cable cars / gondolas, 5 chairs, 9 drag lifts, 3 magic carpets) and 47 pistes including the freeride routes 'Freeride Zinal', 'Lona', 'Pylone 6', 'Tsigere' — the operator's own list, kept as printed; the queue's 28 lifts / 200 pistes are summer+regional totals the report never shows. Minigliss carpets are real lifts and stay in. Restaurants, funparks, sledges, cross-country, hikes and parking sit in later blocks and are excluded by the heading context."
+}

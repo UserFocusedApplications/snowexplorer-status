@@ -1,0 +1,30 @@
+{
+  "id": "piancavallo",
+  "name": "Piancavallo",
+  "scope": "Piancavallo, Friaul-Julisch Venetien, Italien — Campi Scuola Daini/Genzianella, Casere, Sauc, Busa Grande, Sole, Tremol, Nazionale, Salomon, Caprioli",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/1272728413"],
+  "url": "https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=4",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9" },
+  "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=1",
+  "extract": {
+    "lifts": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*=\"tablerowname\"] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"]
+    },
+    "pistes": {
+      "rows": "div.c-snowreportdetail__tablerow",
+      "name": ["div[class*=\"tablerowname\"] span", "text"],
+      "status": ["span.o-status", "@class"],
+      "open": ["o-status--open"],
+      "closed": ["o-status--close"]
+    }
+  },
+  "license": "Resort's own report — PromoTurismoFVG Infoneve (turismofvg.it)",
+  "notes": "Betreiber ist PromoTurismoFVG; das Infoneve-Widget liefert unter turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=N die Tabellen serverseitig als vollstaendiges HTML (kein JavaScript, kein XHR-Header noetig). type=4 ist der Tab 'Impianti' (Lifte und Foerderbaender), type=1 der Tab 'Piste'. Der Zustand steht nur in der Klasse des Icon-Spans ('o-status o-status--open' / 'o-status o-status--close'), gelesen mit @class auf span.o-status; die Zelle selbst ist leer. Die Zeile enthaelt den Namen zweimal (Portrait- und Landscape-Layout), div[class*=\"tablerowname\"] span greift bewusst das erste Vorkommen, also das Portrait-Layout. Kein Betreiber-Zeitstempel auf der Seite. Stand 13 Dec 2026: 4/12 Lifte offen (101 Tappeto Daini, 102 Tappeto Genzianella, 108 Seggiovia Tremol 1, 111 Tappeto Busa) und 3/22 Pisten offen (1 Campo Scuola Daini, 2 Genzianella, a Skiweg Sauc); der Rest geschlossen, unknown 0. Die 28 Lifte und 67 Pisten aus der Queue sind Katalogzahlen (OSM zaehlt auch Anlagen und Varianten ausserhalb des aktuellen Berichts); der Betreiber fuehrt live 12 Liftzeilen und 22 Pistenzeilen, mehr Statuszeilen gibt es auf der Seite nicht. Kein engine_needs."
+}

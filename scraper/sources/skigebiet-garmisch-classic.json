@@ -1,0 +1,29 @@
+{
+  "id": "skigebiet-garmisch-classic",
+  "name": "Skigebiet Garmisch-Classic",
+  "scope": "Garmisch-Classic (Hausberg – Kreuzeck – Alpspitze), Garmisch-Partenkirchen, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": ["relation/18842423"],
+  "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-DE,de;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "section[aria-labelledby$=\"garmisch-classic-lifts\"] li.status-list__row",
+      "name": ["div.status-list__name", "text"],
+      "status": ["span.status-list__dot", "@class"],
+      "open": ["dot--open", "dot--limited"],
+      "closed": ["dot--closed"]
+    },
+    "pistes": {
+      "rows": "section[aria-labelledby$=\"garmisch-classic-slopes\"] li.status-list__row",
+      "name": ["div.status-list__name", "text"],
+      "status": ["span.status-list__dot", "@class"],
+      "open": ["dot--open", "dot--limited"],
+      "closed": ["dot--closed"]
+    }
+  },
+  "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)",
+  "notes": "Die Seite 'Service-Informationen > Anlagen' der Bayerischen Zugspitzbahn ist serverseitig gerendert und fuehrt drei Gebiete in getrennten Abschnitten: Zugspitze, Garmisch-Classic und Wank. Jeder Abschnitt ist eine <section class=\"status-group\"> mit aria-labelledby=\"facilities-<gebiet> <gebiet>-lifts|slopes|infrastructure\" und eigenem Zaehler im Kopf ('6 von 17 geoeffnet'). Die Zeilen-Selektoren greifen deshalb per aria-labelledby-Suffix nur den Garmisch-Classic-Block heraus; ohne diese Bindung wuerden Zugspitze, Wank und die Angebote (Skidepot, Rodelbahn usw.) mitgelesen. Der Status steckt ausschliesslich in der Klasse des Punktes (span.status-list__dot--open|--closed|--limited|--unknown); der sichtbare Text ist entweder 'geschlossen' oder eine Betriebszeit ('08:45 - 16:00 Uhr') mit verstecktem 'geoeffnet, ' davor, deshalb wird bewusst die Klasse gelesen statt der Statusspalte. --limited (eingeschraenkter Betrieb) zaehlt als offen, --unknown bleibt unbekannt. Am 13.12.2026: 6/17 Anlagen und 5/24 Pisten offen; der Zaehler im Abschnittskopf ('6 von 17 geoeffnet', '5 von 24 geoeffnet') deckt sich mit der Extraktion. Die Lifttabelle fuehrt auch Adamswiesenlift, Uebungslift, Kinderland-Zauberteppich und Kreuzeckzubringer, also alles, was der Betreiber als Anlage zaehlt. Die 27 Lifte / 213 Pisten aus scraper/queue/skigebiet-garmisch-classic.json sind eine OSM-Zaehlung und stimmen nicht mit der Betreiberliste ueberein; massgeblich ist, was die Bergbahn veroeffentlicht. Kein Betreiber-Zeitstempel auf der Seite; der intermaps-Pistenplan winter.intermaps.com/zugspitzbahn_garmisch/data liefert dieselben Zustaende plus lastUpdate, deckt aber auch Wank und die Zahnradbahn ab und wurde daher nicht als Quelle verwendet."
+}

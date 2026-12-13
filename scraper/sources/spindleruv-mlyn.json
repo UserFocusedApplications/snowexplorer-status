@@ -1,0 +1,35 @@
+{
+  "id": "spindleruv-mlyn",
+  "name": "Špindlerův Mlýn",
+  "scope": "Krkonoše, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["overview/cz-spindleruv-mlyn"],
+  "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
+  "pistes_url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/snehove-zjazdovky?lang=cs",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8",
+    "Referer": "https://www.skiareal.cz/resort/zima/sjezdovky-lanovky"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table#lanovky_table tbody tr",
+      "name": ["td.name", "text"],
+      "status": ["td.stav img", "@alt"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "unknown": ["Příprava", "V přípravě"]
+    },
+    "pistes": {
+      "rows": "table#zjazdovky_table tbody tr",
+      "name": ["td:nth-child(4)", "text"],
+      "status": ["td.stav img", "@alt"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "unknown": ["Příprava", "V přípravě"]
+    }
+  },
+  "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek",
+  "notes": "The status page is https://www.skiareal.cz/resort/zima/sjezdovky-lanovky (Czech; English twin /en/ski-resort/winter/ski-slopes-chairlifts). Its raw HTML contains only the heading 'Aktuální informace o provozu lanových drah a sjezdovek' and two empty divs; jQuery fills them from laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs and .../snehove-zjazdovky?lang=cs. Those endpoints answer a plain HTML table (not JSON), so kind stays 'html' and the URLs are read directly, with the resort page as Referer. Both tables mark the state only as an image in td.stav: alt/title 'V provozu' = open, 'Mimo provoz' = closed (pistes additionally carry status-1 = open, status-2 = closed on the td). Lift names come from td.name and carry the operator's code only in the separate td.cislo (A, B, C, ...); the piste name is the fourth td, with its code (1, 2, 6c, ...) again in td.cislo — the engine cannot join two cells, so codes are dropped rather than mixing them into the whole-row text with snow depths and lengths. Operator stamps ('aktualizace') sit in each table's tfoot: lifts 1.12.2026 10:45, pistes 13.12.2026 20:30 on 2026-12-13; 'updated' is omitted because the engine reads the stamp only from the lift body (the stale one) and the Czech d.m.yyyy format is not ISO. The operator's live cube lists 14 lifts and 24 pistes (7/14 lifts and 11/24 pistes open on 2026-12-13), while the queue asks for 27 lifts / 65 pistes. The queue id is an app overview id, not an OSM object, so it cannot be re-counted from OSM, and 27/65 matches neither the cube nor the resort's own inventory: the tourist office and spindleruv-mlyn.com describe the area as 6 chairlifts + 11 drag lifts (17) on 27 km of pistes, and the cube's 14 are the 6 chairlifts plus 8 of those drag lifts (Horal, Slovan and H.M.-parkoviště are absent from the live table). The cube is still the only per-lift status the operator publishes. skiresort.cz is no alternative here: that site belongs to SkiResort ČERNÁ HORA – PEC and only covers Černá Hora, Černý Důl, Pec pod Sněžkou, Svoboda nad Úpou and Velká Úpa, with no Špindlerův Mlýn page at all."
+}

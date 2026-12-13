@@ -1,0 +1,39 @@
+{
+  "id": "levin-hiihtokeskus",
+  "name": "Levin hiihtokeskus",
+  "scope": "Kittilä, Lappi, Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": ["way/1107815765"],
+  "url": "https://levi-cloudprod-agent.frendsapp.com/api/amenities/v1/lifts",
+  "pistes_url": "https://levi-cloudprod-agent.frendsapp.com/api/activities/v1/slopes",
+  "kind": "json",
+  "headers": {
+    "Authorization": "ApiKey 1932b9cf-4a1a-4f0a-a7d9-a4f68ed14b82",
+    "Accept": "application/json",
+    "Accept-Language": "fi,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "data",
+      "name": "name.fi",
+      "status": "open.operating",
+      "open": ["avoin", "avoinna"],
+      "closed": ["kiinni", "suljettu"]
+    },
+    "pistes": {
+      "root": "data",
+      "name": "name.fi",
+      "status": "open.operating",
+      "kind": "difficulty",
+      "filter": { "dontCount": [0] },
+      "open": ["avoin", "avoinna"],
+      "closed": ["kiinni", "suljettu"]
+    }
+  },
+  "license": "Levin Hiihtokeskus Oy – hissi- ja rinnetilanne (levi.fi)",
+  "engine_needs": [
+    "json: a status built from more than one field — each lift/slope carries open.operating (scheduled to run today), open.now (running at this minute) and open.temporarilyClosed (exception). The engine reads a single dotted path, so a row that is operating but temporarily closed would still read open; today no such row exists (both temporary closures have operating=false)."
+  ],
+  "notes": "Levi publishes its live report on https://www.levi.fi/laskettelu-ja-hiihto/hiihtokeskus-tanaan/ ('Hiihtokeskus tänään'). That page is Gatsby + a client-side widget: the HTML carries no names, only the legend (Avoinna / Tilapäisesti kiinni / Suljettu). The widget fetches https://levi-cloudprod-agent.frendsapp.com/api/amenities/v1/lifts and .../api/activities/v1/slopes with an ApiKey header that is public in the site's app-*.js bundle (Authorization: 'ApiKey <uuid>'); both endpoints answer plain JSON with a data array. A call without the header returns 401. Status is the boolean open.operating, i.e. the lift is scheduled to run today — the same field behind the page's own counters (statistics/v1/today reports lifts Open 12/Total 28 and slopes Open 9/Total 44, and these match count(operating)=12 and count(operating && dontCount=0)=9 exactly). open.now is 'running at this minute' and is false for every row outside the 09:30-18:00/19:00 hours, so it reads all-closed every evening and before opening; open.operating is the operator's own 'avoinna tänään'. The slopes feed lists 49 rows, of which five carry dontCount=1 (Early Season Park, Leevilandia Family Park, Mini Park and the two Siirtymäreitti connecting routes); the operator's own total is 44, so the piste rule filters dontCount to 0. The lifts feed lists exactly 28 rows, matching the queue's 28; one of them is Gondolin mattohissi, a summer-only carpet lift (seasonalAvailability winter=false) that is closed, so the total still matches the operator's 28. No operator timestamp is published anywhere in the payloads, so 'updated' is omitted. Names are read from name.fi (E.1, North tuolihissi, Leevilandia – Family Park mattohissi 1 …), piste kind from difficulty (Helppo / Keskivaikea / Vaikea)."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "jasna-low-tatras",
+  "name": "Jasná – Nízke Tatry",
+  "scope": "Nízke Tatry, Slovensko",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": ["way/1134776178"],
+  "url": "https://gopass.travel/api/shop/resort/homepage-data?resortSlug=jasna&language=sk",
+  "kind": "json",
+  "headers": { "Accept-Language": "sk,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["OPEN", "v prevádzke", "otvorené"],
+      "closed": ["CLOSED", "mimo prevádzky", "zatvorené"],
+      "unknown": ["UNKNOWN", "príprava", "priprava", "v príprave"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["OPEN", "v prevádzke", "otvorené"],
+      "closed": ["CLOSED", "mimo prevádzky", "zatvorené"],
+      "unknown": ["UNKNOWN", "príprava", "priprava", "v príprave"]
+    }
+  },
+  "license": "TMR / GOPASS – live resort info pre Jasnú",
+  "notes": "Jasna's own site (jasna.sk) publishes only static counts on 'Lanovky a zjazdovky'; the per-lift live status is the GOPASS platform's (jasna.sk's 'Jasná live' page and GOPASS app both point there). This endpoint is the same JSON that server-renders https://gopass.travel/SK/resort/jasna (window.__INITIAL_DATA -> resortHomepageData). No resortId is needed, only resortSlug=jasna; language=sk gives Slovak lift and piste names but the status values are the English OPEN/CLOSED enum. The feed carries 21 lifts: 5 gondolas, 8 chairs, 1 twinliner and 11 'SKI' surface lifts; ten of the T-bars carry status CLOSED with cause 'Koniec sezóny' (end of season) all winter, including dismantled ones (Krupová - Srdiečko, Kosodrevina - Lúčka), and the operator counts them in its own skiStats.lifts.total = 21, so they are kept rather than skipped. 'cause' is Slovak prose ('Koniec sezóny', 'Údržba', 'Iné') and is not read as status. slopes[] holds 40 pistes in three difficulties, matching the operator's own count of 40; the tourist routes (Turistická …) are part of that 40 and stay in. No operator timestamp is exposed in the payload, so 'updated' is omitted. On 2026-12-13 the endpoint read 10/21 lifts and 17/40 pistes open, matching gopass.travel's own skiStats. The queue's 387 pistes is an OSM piste-segment count, not the operator's 40-slope list."
+}

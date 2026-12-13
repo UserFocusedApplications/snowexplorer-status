@@ -1,0 +1,59 @@
+{
+  "id": "le-grand-bornand",
+  "name": "Le Grand-Bornand",
+  "scope": "Aravis, Haute-Savoie, Frankreich — Le Village, Le Chinaillon, Mont-Lachat",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/5994252"
+  ],
+  "url": "https://www.legrandbornand.com/ouvertures-des-pistes-et-remontees-mecaniques/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.piste-wrapper:-soup-contains('Remontées mécaniques') li.item",
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "Ouverte",
+        "En préparation"
+      ],
+      "closed": [
+        "Fermée"
+      ]
+    },
+    "pistes": {
+      "rows": "div.snowflake-sector-single:has(div.piste-wrapper:-soup-contains('Remontées mécaniques')) div.piste-wrapper:-soup-contains('Pistes') li.item",
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "Ouverte",
+        "En préparation"
+      ],
+      "closed": [
+        "Fermée"
+      ]
+    },
+    "updated": {
+      "selector": "div.snowflake-last-modified",
+      "pattern": "Mise à jour\\s*:\\s*(.+)$"
+    }
+  },
+  "license": "Office de tourisme du Grand-Bornand — Ouvertures des pistes et remontées mécaniques",
+  "notes": "Le Grand-Bornand's own opening report (legrandbornand.com, Woody/Cloudly CMS with the 'snowflake' addon), reachable from the site's menu as 'Ouvertures des pistes et remontées mécaniques'. Server-rendered HTML, no JS and no XHR needed: every row already carries its state as text. One card per sector; each card holds one 'div.piste-wrapper' whose 'div.sector-sub-header' announces 'Pistes 1/13' or 'Remontées mécaniques 0/6', followed by 'li.item' rows made of span.title (name), a horaires block (opening hours, never read), sometimes a '.message' note ('Partie basse uniquement') and span.status. Lifts and pistes share the cards and are told apart only by that sub-header, so both rules key on it: the lift rule reads the wrapper that announces 'Remontées mécaniques'; the piste rule additionally requires the sector card to contain a lift wrapper, which keeps the alpin domain's four sectors (ROSAY/LACHAT, JOYERE, CHINAILLON, MAROLY) and drops the extra snowpark cards (MOMPARK, DEFI-MOM, ALPINA EXPERIENCE) that are attached to the same sector names but are not pistes. The page also renders tabs for ski de randonnée, raquettes, piétons, luges and équipements (cinemas, Maison du Patrimoine); those cards carry no lift wrapper, so they stay out of both lists. Statuses are Ouverte, Fermée and 'En préparation'. 'En préparation' is mapped to OPEN on purpose: it is exactly what the operator's own public counters count as open — 13 Dec 2026, 17:33, the page shows 9/24 lifts and 19/47 pistes, the 9 lifts and 19 pistes 'En préparation' being precisely the only non-'Fermée' rows — so a skier reading the site sees 9 open lifts while the app would otherwise show 0. Result of the run: 9/24 lifts, 19 open of 49 piste rows. The operator's 'Pistes' headers add up to 47 while 49 rows are rendered (its counters omit two rows that still print as pistes, e.g. the stades); the list is kept complete rather than trimmed to the header total, which is the whole alpin domain (the resort advertises 47-48 pistes, 90 km, 24-25 lifts), not an early-season subset. The queue's 26 lifts / 177 pistes are OSM objects and count every lift and trail segment of both villages. Lift type and piste difficulty exist only as icon class names (wicon-016-telesiege, wicon-009-station-ski-alpin red) and the screen-reader line 'Piste verte', so kind is left null; a regex read of an attribute or of the 'show-for-sr' span would be needed to publish them."
+}

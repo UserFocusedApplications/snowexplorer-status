@@ -1,0 +1,36 @@
+{
+  "id": "killington-resort",
+  "name": "Killington Resort",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/1228774360"],
+  "url": "https://killington.com/lifts-and-trails-status",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".lift-row:not([data-filter-count-exclude])",
+      "name": [".lift-name", "text"],
+      "status": [".status-pill", "@class"],
+      "status_attr": "data-lift-status",
+      "kind": ["", "@data-lift-type"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "on hold", "hold", "scheduled", "projected", "opening"]
+    },
+    "pistes": {
+      "rows": ".trail-row[data-type=\"alpine_trail\"]:not([data-filter-count-exclude])",
+      "name": [".trail-name", "text"],
+      "status": [".status-pill", "@class"],
+      "status_attr": "data-trail-status",
+      "kind": ["", "@data-difficulty"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "on hold", "hold", "scheduled", "projected", "opening"]
+    }
+  },
+  "license": "Killington Resort's own Lifts & Trails Status report",
+  "notes": "killington.com/lifts-and-trails-status is the operator's live dashboard (Drupal 'Mountain Status' / dorDashboard). It is server-rendered: a plain curl returns the whole report, no JavaScript and no API call. Every lift is a div.lift-row carrying data-lift-status (open/closed/on hold/expected), data-lift-type and a .lift-name; the 'All Lifts' summary at the top repeats the same lifts with data-filter-count-exclude=\"1\" on each row, so the rows selector drops those and reads only the per-area cards (North Ridge, Snowshed, Ramshead, Killington Peak, Canyon, Bear Mountain, Skye Peak, Sunrise, South Ridge, Snowdon), which is 19 lifts — exactly the operator's own 'Open Lifts n/19'. State is read from the row attribute, not the pill, so a lift whose hours cell says 'opens 12/15' cannot be read as open. Trails are div.trail-row with data-trail-status and data-type; the dashboard puts alpine trails, terrain parks (7) and uphill routes (5) in one list, and the alpine-only selector yields the operator's 155 counted trails ('Open Trails n/155'). Twelve further named trails sit in the area columns marked data-filter-count-exclude=\"1\" (all closed, not in the 155 total: Bear Trax - Lower, Downdraft - Middle, Grizzly, Ledgewood Yurt Trail, Northbrook Trail - Lower, Skye Hawk - Upper, Jug Handle, Mouse Run - Lower, Edgemont / Whiffletree, Fall Line, Highridge, Trail Creek) and are omitted to match the operator's count; drop the :not() from the piste rows selector to include them (167). Checked against the page at capture: 7/19 lifts open, 20/155 trails open, matching the dashboard's own summary exactly. The queue's 26 lifts / 216 pistes are OSM counts; Killington names trail segments separately, so the report's 155 alpine trails are fewer. The dashboard switches to bike and hiking trails in summer (data-type becomes bike_trail/hiking_trail), when this source would publish the three summer lifts and no pistes; the mtnpowder feed is not an alternative — resortId 69 in https://www.mtnpowder.com/feed answers with Name/LastUpdate/Forecast only, no MountainAreas, Lifts or Trails for Killington. zero_open_ok is set because the dashboard shows every lift closed after operating hours, which would otherwise trip the open-fell-to-zero guard; the piste/trail count drop would still reject a broken layout."
+}

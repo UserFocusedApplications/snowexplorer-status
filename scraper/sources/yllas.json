@@ -1,0 +1,55 @@
+{
+  "id": "yllas",
+  "name": "Ylläs",
+  "scope": "Lappland, Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": ["overview/fi-yllas-ski-resort"],
+  "url": "https://ski.yllas.fi/rinteet-ja-hissit/rinnekartta/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fi,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "text",
+      "url": "https://www.panoraama.com/yllas/huolto/isoyllas_scripti.php?vmu=16",
+      "extract": {
+        "lifts": {
+          "pattern": "var iy_(?P<num>\\d+)_hi_nimi='(?P<name>[^'\\s][^']*)';.{0,4000}?var iy_\\1_hi_avoinna='(?P<status>[^']*)';",
+          "flags": "s",
+          "open": ["Avoinna", "Avoin", "auki"],
+          "closed": ["Suljettu", "Seis", "kiinni", "ei käytössä"]
+        },
+        "pistes": {
+          "pattern": "var iy_(?P<num>\\d+)_nimi='(?P<name>[^']+)';\\s*var iy_\\1_pituus='(?P<len>(?!siirtymä)[^']+)';.{0,4000}?var iy_\\1_avoinna='(?P<status>[^']*)';",
+          "flags": "s",
+          "open": ["Avoinna", "Avoin", "auki"],
+          "closed": ["Suljettu", "Seis", "kiinni", "ei käytössä"]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "url": "https://www.panoraama.com/yllas/huolto/yllasski_scripti.php?vmu=16",
+      "extract": {
+        "lifts": {
+          "pattern": "var ys_(?P<num>\\d+)_hi_nimi='(?P<name>[^'\\s][^']*)';.{0,4000}?var ys_\\1_hi_avoinna='(?P<status>[^']*)';",
+          "flags": "s",
+          "open": ["Avoinna", "Avoin", "auki"],
+          "closed": ["Suljettu", "Seis", "kiinni", "ei käytössä"]
+        },
+        "pistes": {
+          "pattern": "var ys_(?P<num>\\d+)_nimi='(?P<name>[^']+)';\\s*var ys_\\1_pituus='(?P<len>(?!siirtymä)[^']+)';.{0,4000}?var ys_\\1_avoinna='(?P<status>[^']*)';",
+          "flags": "s",
+          "open": ["Avoinna", "Avoin", "auki"],
+          "closed": ["Suljettu", "Seis", "kiinni", "ei käytössä"]
+        }
+      }
+    }
+  ],
+  "license": "Ylläs Ski Resort's own slope map data (panoraama.com)",
+  "engine_needs": [
+    "A 'text' source cannot carry the operator's update timestamp: `updated` is only read as a JSON dotted path or as an HTML selector, but Ylläs writes `var paivitysaika='13.12.2026 00:12';` inside the same JavaScript file the rows come from.",
+    "A 'text' rule cannot attach a region/area to its rows. Ylläs publishes two area files (Ylläsjärvi, Äkäslompolo) and both contain a lift called 'Perhe', so the two rows are indistinguishable in the output without a per-part region."
+  ],
+  "notes": "Ylläs has no HTML table: the real-time report is the operator's slope map (ski.yllas.fi/rinteet-ja-hissit/rinnekartta embeds panoraama.com/yllas/rinnekartta/), and the map's list pane is fed by two generated JavaScript files, one per area — isoyllas_scripti.php (Ylläsjärvi) and yllasski_scripti.php (Äkäslompolo). Each lift/piste is a block of `var <area>_<n>_hi_nimi='…'` … `var <area>_<n>_hi_avoinna='Avoinna|Suljettu|Seis'` (pistes drop the `_hi_`), so the rule is kind 'text' with a backreference on the row number: without it the lazy window can pair a name with the next block's state. The two prefixes (iy/ys) are separate parts because they are separate documents. Piste rows are kept only when the operator gives them a length: the same list also carries summer bike trails (Flow/Tech), parks, skinning routes and lift-less transfer tracks with no length, and 'siirtymä' marks the connector slopes — unfiltered that is 107 rows against the 62 slopes the resort advertises. 61 rows remain (Ylläsjärvi 26, Äkäslompolo 35). Lifts: 25 rows (11 + 15), one of them ('Ylläs 1 ja 2') covering two lifts, which matches the front page's '26 hissiä'; the queue's 27 is the OSM count. 'Vekkuli-vanha' is the retired old Vekkuli and the operator hides it from the rendered list, but the data file still carries it with a status, so it is reported. Status words: Avoinna = open, Suljettu = closed, Seis = temporarily closed. Names are kept as published, including the operator's grooming notes in brackets. Verified against the rendered list pane: 24 visible lifts, 8 open, same eight as this extraction."
+}

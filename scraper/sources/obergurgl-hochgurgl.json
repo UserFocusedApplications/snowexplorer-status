@@ -1,0 +1,55 @@
+{
+  "id": "obergurgl-hochgurgl",
+  "name": "Obergurgl-Hochgurgl",
+  "scope": "Obergurgl, Hochgurgl — Ötztal, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/508236935"
+  ],
+  "url": "https://winter.intermaps.com/obergurgl_hochgurgl/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "updated": "lastUpdate"
+  },
+  "license": "Bergbahnen Obergurgl-Hochgurgl (Liftgesellschaft Gurgl) / intermaps live map data (Pistenplan auf gurgl.com)",
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die gurgl.com auf der Seite Skigebietsplan/Lifte & Pisten als iframe einbettet (winter.intermaps.com/obergurgl_hochgurgl). Ein Request liefert lifts[] (26), slopes[] (50) und routes[] (34 Loipen/Winterwanderwege, nicht gelesen) mit popup.title, popup.status und popup.subtitle sowie lastUpdate (ISO, Europe/Vienna, ohne Zeitzonen-Suffix). Die offizielle Seite nennt 'Insgesamt 25 Lifte'; das Feed führt 26 Zeilen, weil Kinderland Obergurgl (Zauberteppich) zusätzlich drin ist — die Zahl der offenen Lifte stimmt mit der Betreiberangabe überein (17 von 25 = 17 offene Feed-Zeilen). slopes[] enthält auch vier Skirouten (subtitle 'Skirouten': Piste 9 Dorfmitte, Piste 14 Ferwall, Piste 1a Hohe Mut Skiweg, Piste 2 Hohe Mut); sie bleiben drin, weil der Betreiber sie in seiner Pistenliste führt und die Pisten-km-Angabe (112,2 km, '33 von 51') sie einschließt. Die 27 Lifte / 196 Pisten im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl. Stand 13.12.2026: 17/26 Lifte offen, 33/50 Pistenzeilen offen."
+}

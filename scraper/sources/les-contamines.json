@@ -1,0 +1,32 @@
+{
+  "id": "les-contamines",
+  "name": "Les Contamines",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5993391"],
+  "url": "https://lescontamines.net/ouverture.html",
+  "kind": "text",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "pattern": "<img[^>]*src='//cdn2\\.lescontamines\\.net/images/icons/(?P<status>[OPF]\\.png)'[^>]*rm=\"<h1><img[^>]*icons/(?:TC|TSD|TS|TK|TLC)\\.png'[^>]*/>\\s*(?P<name>[^<]+)</h1>\"",
+      "open": ["O.png"],
+      "closed": ["F.png"],
+      "unknown": ["P.png"]
+    },
+    "pistes": {
+      "pattern": "<img[^>]*src='//cdn2\\.lescontamines\\.net/images/icons/(?P<status>[OPF]\\.png)'[^>]*rm=\"<h1><img[^>]*icons/(?:V|B|R|N|S)\\.png'[^>]*/>\\s*(?P<name>[^<]+)</h1>\"",
+      "open": ["O.png"],
+      "closed": ["F.png"],
+      "unknown": ["P.png"]
+    }
+  },
+  "license": "Resort's own report (SECMH live map, Les Contamines-Montjoie / Hauteluce)",
+  "engine_needs": [
+    "json name from object key: the operator's own live feed (https://lescontamines.net/json/ouvertures.json, the document the page's live.js polls every 60 s) is a map, not a list — {\"VILLAGE\": {\"TELEBABY\": {\"Etat\": \"F\", \"Type\": \"TK\", ...}}, \"MONTJOIE\": {...}} — so the name is the object key and no field carries it. The json kind only reads lists of objects with a name path, so this feed cannot be used; a rule such as \"name_from_key\": true with root \"[*].[*]\" would read all 75 rows in one request and also expose DATE.DATEJSON ('2026-12-13 20:32:47') as the operator timestamp, which the HTML page does not print.",
+    "html: read an element's own text nodes without its child elements (same need as banff-sunshine-village). The page's visible lift/piste list is <li class='ouverture'><img .../>NAME<sup class='horairesRM'>09:00→16:30</sup></li>: a CSS read of the li returns 'TELEBABY 09:00→16:30' for a lift and 'Verte DAHU' for a piste (the difficulty is a loose text node before the name), so the names had to be taken from the map tooltip instead."
+  ],
+  "notes": "Official live status page of the Les Contamines / Hauteluce ski area — the exact page lescontamines.com links to as its opening report ('https://www.lescontamines.net/ouverture.html'). One server-rendered document holds the piste-plan map and a per-sector list (VILLAGE, MONTJOIE, ROSELETTE, TIERCES, HAUTELUCE); the state lives only in an icon filename (icons/O.png, F.png, P.png) and the clean name only in the map icon's rm tooltip (<h1><img .../> NAME</h1>), because in the list the name is a loose text node followed by the opening hours in <sup> (lifts) or preceded by the difficulty word (pistes). Hence kind text with a whole-tag regex, as banff-sunshine-village does for the same reason: it reads 25 lift icons and 49 piste icons, 49 because the piste LES FOYERES (closed today) is in the list but not drawn on the 2021 plan image; every status agrees between map and list where both carry the same row. Operator vocabulary: O = Ouvert, F = Fermé, P = Prévision — 'Prévision / Forecast' is a planned opening, neither open nor closed, so it is mapped to unknown; on the evening of 13 Dec 2026 that is 0 open, 13 closed and 12 forecast lifts, the resort's partial opening week (12–18 Dec) before the full season on 19 Dec; `zero_open_ok` is set because the map flips every lift to Fermé or Prévision after closing (16:00–17:00), so the evening run is legitimately 0 open. The queue's 27 lifts is the OSM relation count; the operator itself publishes 25 mechanical lifts (4 télécabines, 8 télésièges, 12 téléskis, 1 télécorde) and all 25 are on the map, TELEBABY included. The 50 list rows vs 49 map rows are the piste count difference described above, and the list files the LUDOPARK (blue) and TOBOGAN (black) rows as pistes, so they count as the operator counts them; the queue's 199 pistes are OSM piste segments, not this report. The page prints no last-update stamp (only a client-side clock), so operatorUpdatedAt stays null; the feed behind the page carries DATE.DATEJSON, which the text kind cannot reach (see engine_needs). The unicode arrow in the hours and the piste difficulty icons are never read as state. The regex pins the icon's src before its rm tooltip inside the same <img> tag (no '>' can occur between them), so a reorder of those attributes would need the pattern adjusted — the names and counts above are the check."
+}

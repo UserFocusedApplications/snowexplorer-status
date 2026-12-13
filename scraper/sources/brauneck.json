@@ -1,0 +1,57 @@
+{
+  "id": "brauneck",
+  "name": "Brauneck",
+  "scope": "Brauneck, Lenggries, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1282431162"
+  ],
+  "url": "https://www.brauneck-bergbahn.de/de/lift-pistenstatus.html",
+  "pistes_url": "https://www.brauneck-bergbahn.de/de/pistenstatus.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p>.{0,400}?<span>(?P<name>[A-Z] [^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "In Vorbereitung",
+        "geplant",
+        "in Kürze"
+      ]
+    },
+    "pistes": {
+      "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p>.{0,400}?<span>(?P<name>\\d+ [^<]+)</span></div><div class=\"[^\"]*Type_type[^\"]*\"><p class=\"[^\"]*\">(?P<kind>Schwer|Mittel|Leicht)</p>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "In Vorbereitung",
+        "geplant",
+        "in Kürze"
+      ]
+    },
+    "updated": {
+      "selector": "div[class*=\"Footer_footer\"] p",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4},\\s*\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Lift- und Pistenstatus der Brauneck- und Wallbergbahnen GmbH (brauneck-bergbahn.de)",
+  "notes": "Quelle ist die offizielle Statusseite der Brauneck- und Wallbergbahnen (Next.js/Micado, serverseitig gerendert; kein eigenes JSON/API nötig). Die Anlagenliste ist ein CSS-Grid ohne Zeilen-Wrapper: Status-Div und Titel-Div sind Geschwister, deshalb liest eine Ganzseiten-Regex (kind text) das Status-Label <p> und den unmittelbar folgenden Titel-<span>. Lifte A-L: 12 Anlagen (Kabinenbahn, 4 Sesselbahnen, Milchhäusl-6er-Express, 6 Schlepplifte; 'I+II' werden vom Betreiber als eine Zeile geführt). Pistenliste: 19 Zeilen, Schwierigkeit (Schwer/Mittel/Leicht) wird als kind mitgenommen; die Nummern sind lückenhaft (8, 14, 19, 21 fehlen), weil der Betreiber nur die aktuell geführten Pisten listet. Kein Saison- oder Nachtfilter: die Seite zeigt immer alle Anlagen, der Radio-Filter ('Geöffnete Anlagen'/'Alle Anlagen') ist rein clientseitig und serverseitig steht die vollständige Liste. Timestamp steht im Footer ('Zuletzt aktualisiert am 13.12.2026, 19:00 Uhr'). Die Queue nennt 25 Lifte/192 Pisten; das ist die OSM-Zählung des Polygons way/1282431162 (viele kurze Pistenstücke und Teil-Anlagen), nicht die Anlagenliste des Betreibers — maßgeblich ist der Betreiberbericht mit 12 Liften/19 Pisten. Am 13.12.2026: 3 von 12 Liften und 7 von 19 Pisten offen.",
+  "engine_needs": [
+    "html-Regeln: Zellen ohne gemeinsamen Zeilen-Wrapper paaren können — Status und Name stehen in zwei aufeinanderfolgenden Geschwister-divs eines CSS-Grids; 'rows' kann nur einen Knoten wählen, der beide Felder enthält, und CSS erreicht keine Folgeschwister. Deshalb Ganzseiten-Regex (kind text). Ein Modus 'row': 'status-selector', 'name': 'next-sibling-selector' würde das sauber lösen."
+  ]
+}

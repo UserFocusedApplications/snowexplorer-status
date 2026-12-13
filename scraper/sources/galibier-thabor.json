@@ -1,0 +1,31 @@
+{
+  "id": "galibier-thabor",
+  "name": "Galibier-Thabor",
+  "scope": "Maurienne, Savoie, Frankreich — Valloire und Valmeinier",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5731035"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']):not(:has(img.img_type[src*='YELLOW']))",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+    },
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine Galibier-Thabor (Valloire / Valmeinier), Lumiplan",
+  "notes": "Official snow and opening bulletin of the Galibier-Thabor ski area (Valloire + Valmeinier, Maurienne), the Lumiplan page the resort's own valloire.com / valloire.net live pages point at. Server-rendered HTML, one block per sector: CREY DU QUART - VALLOIRE, SETAZ - VALLOIRE, CREY DU QUART - VALMEINIER, GROS CREY - VALMEINIER, so both selectors pick every 'Remontées Mécaniques' / 'Pistes et activités' card and concatenate the sectors; reading one card would report a quarter of the area. The state exists only as an icon filename (image/etats/lp_runway_trail_opened.svg etc.), hence status reads @src of img[alt='statut ouverture']. The legend's six words are Ouvert (opened), Fermé (closed), Prévision (scheduled), Retardé (delayed), Arrêt (on hold), Hors période (out of period). Prévision is mapped to open, like the other Lumiplan HTML sources in this repo (la-clusaz, megeve): it is the operator's planned opening for the day, and without it the early-morning bulletin, where every row is still Prévision, would read all-unknown and be rejected. The other three non-running states count as closed. `zero_open_ok` is set because valloire.com states the report is only live from 09:15 to 16:00 and shows everything closed or in preparation outside those hours, so an evening run is legitimately 0/X open. The lift rule reads exactly the 30 rows the four cards announce (Valloire 15 — Crey du Quart 8, Setaz 7 — and Valmeinier 15), matching the operator's own '30 remontées mécaniques'. The 26 in the queue file is lower than what the operator lists; the bulletin is the authoritative report, so all 30 rows are read. Piste rows are kept only when the type icon is a DOWNHILL_SKIING_* one (86 runs today: 8 black, 32 red, 29 blue, 17 green) and the three DOWNHILL_SKIING_YELLOW rows — BOARDERCROSS THIMEL, SNOW BOLIDE, SNOW ROCKET in the 'ZONES LUDIQUES' cards — are dropped as fun-zone features, not pistes. Nordic loops, snowshoe and pedestrian paths, snowparks and ski-touring routes live in the same 'Pistes et activités' cards but carry other type icons and are ignored. The four 'Liaisons' cards (LIAISON CREY DU QUART - SETAZ, LIAISON SETAZ - CREY DU QUART, LIAISON VALLOIRE - VALMEINIER, VALMEINIER/VALLOIRE) are ski links with type LINK and are not read as pistes either, so the count is 5 below the 91 pistes the resort advertises, which includes the liaison runs. Lift and piste type are left null on purpose: the only source is the icon filename ('image/type/DETACHABLE_CHAIRLIFT.svg') and the engine has no transform to turn it into a lift type or difficulty. Timestamp comes from span.intro_maj ('Mis à jour le 13/12/2026 à 20:31'). The page also needs no displayBloc parameter; station=galibier-thabor returns the complete bulletin."
+}

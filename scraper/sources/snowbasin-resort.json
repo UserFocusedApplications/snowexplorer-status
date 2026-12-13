@@ -1,0 +1,37 @@
+{
+  "id": "snowbasin-resort",
+  "name": "Snowbasin Resort",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1201185853"],
+  "url": "https://www.snowbasin.com/The-Mountain/Mountain-Report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": {
+      "selector": "p.mc__timestamp",
+      "pattern": "Last Updated:?\\s*(.+)"
+    },
+    "lifts": {
+      "rows": "table.mc-lifts__table tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(3)", "text"],
+      "kind": ["td:nth-child(2)", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "delayed", "expected"]
+    },
+    "pistes": {
+      "rows": "table.mc-trails__table tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "delayed", "scheduled"],
+      "skip": "Gate$"
+    }
+  },
+  "license": "Snowbasin Resort's own Mountain Report",
+  "notes": "snowbasin.com/The-Mountain/Mountain-Report is server-rendered HTML on an ASP.NET CMS: one table.mc-lifts__table (13 lifts) and six table.mc-trails__table blocks (Access Gates, John Paul, Needles, Porcupine, Strawberry, Terrain Parks). Each status is an icon plus an sr-only label ('Lift Open'/'Lift Closed', 'Trail Open'/'Trail Closed'); the cell text is read and the words matched. The third trail cell is a flag column (Groomed / snowmaking / terrain park), not a status, so only td 2 is read. Access gates end in 'Gate' and are skipped as not being pistes; the remaining 'The Wallow' gate row duplicates the Needles trail of the same name. The resort counts 13 lifts and about 115 trails, while the queue's 27/186 are OSM lift ways and piste segments. The report lists 'Expected', 'Delayed', 'On Hold' and 'Scheduled' states in its key; they map to unknown. The page's timestamps are editorial prose ('Last Updated: Dec 13 5:01 AM MT'); the snow-report stamp is used."
+}

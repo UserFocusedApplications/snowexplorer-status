@@ -1,0 +1,35 @@
+{
+  "id": "jackson-hole-mountain-resort",
+  "name": "Jackson Hole Mountain Resort",
+  "scope": "Wyoming, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1074335726"],
+  "url": "https://jacksonhole-prod.zaneray.com/api/all.json",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": "lastModified",
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "liftType",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["HOLD", "SCHEDULED", "EXPECTED"]
+    },
+    "pistes": {
+      "root": "trails[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "trailLevel",
+      "filter": { "trailType": ["DOWNHILL_SKIING"] },
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["HOLD", "SCHEDULED", "EXPECTED"]
+    }
+  },
+  "license": "Jackson Hole Mountain Resort's own mountain report (Zaneray feed)",
+  "notes": "jacksonhole.com/mountain-report renders the Lift Status Report client-side from this Zaneray endpoint (jacksonhole-prod.zaneray.com/api/all.json), which answers plain JSON without login or special headers. `lifts` and `trails` are objects keyed by slug, so the rules use lifts[*] and trails[*] to flatten the values into one list per type; status is openingStatus (OPEN/CLOSED), lift type is liftType, trail difficulty is trailLevel. The report lists 13 winter lifts (10 open) and 155 named downhill trails, while the queue's 26 lifts / 200 pistes are the OSM counts of all aerialway ways and piste segments in the area. trailStatus.totalTrails is 140; the trails object carries 15 extra rows (including four terrain parks and one with an empty status, which surfaces as unknown) that the resort does not count in its open/total summary. The live page summary says 10/13 lifts and 62/140 trails, matching this feed. lastModified is the operator's update stamp (US/Mountain)."
+}

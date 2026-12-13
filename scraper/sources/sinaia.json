@@ -1,0 +1,43 @@
+{
+  "id": "sinaia",
+  "name": "Sinaia",
+  "scope": "Domeniul Schiabil Sinaia, Munții Bucegi, Prahova, România",
+  "country": "ro",
+  "timezone": "Europe/Bucharest",
+  "osmIDs": [
+    "way/1254864727"
+  ],
+  "url": "https://omgwmwhnmmxevhxhjtfc.supabase.co/rest/v1/instalatii?select=nume,status&statiune=eq.1&order=id",
+  "pistes_url": "https://omgwmwhnmmxevhxhjtfc.supabase.co/rest/v1/partii?select=nume,status&statiune=eq.1&order=id",
+  "kind": "json",
+  "zero_open_ok": true,
+  "headers": {
+    "apikey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9tZ3dtd2hubW14ZXZoeGhqdGZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE2Nzc5MjY1MTMsImV4cCI6MTk5MzUwMjUxM30.lFST-nl_APO85HOPi-2dfIGHlt5ZJuZeRMyPfn94gMY",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9tZ3dtd2hubW14ZXZoeGhqdGZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE2Nzc5MjY1MTMsImV4cCI6MTk5MzUwMjUxM30.lFST-nl_APO85HOPi-2dfIGHlt5ZJuZeRMyPfn94gMY",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "name": "nume",
+      "status": "status",
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ]
+    },
+    "pistes": {
+      "name": "nume",
+      "status": "status",
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ]
+    }
+  },
+  "license": "Transport Urban Sinaia — live status of the lifts and slopes (operator feed behind sinaiago.ro)",
+  "notes": "Operator: Transport Urban Sinaia (TUS), which runs the town's cable cars and the Domeniul Schiabil. Human page: https://sinaiago.ro/partiile-de-schi/ (piste table) and https://sinaiago.ro/ (the daily 'UPDATE' announcement in prose). The structured report is this Supabase/PostgREST feed (project omgwmwhnmmxevhxhjtfc): table 'instalatii' (id, nume, statiune, status boolean, id_harta) and 'partii' (id, nume, status boolean, id_harta, observatii, statiune). statiune=1 is Sinaia; other ids belong to other resorts in the same project, so every query filters on it. sinaiago.ro fills the Stare column of its piste table from this same 'partii' table at runtime (inline Ninja Tables custom JS), but the anon key in that page's script is truncated to 'eyJhbG...', so the public table shows an eternal spinner — the working key was taken from infoalpin.ro/starea-partiilor/sinaia/, which renders the same project server-side (its statuses matched the operator's own 10.30 update on 13 Dec 2026, and both mark exactly one piste open: Lăptici 1). The anon key is the public, read-only key Supabase clients ship in the page; it is not a service key. Status is a boolean → the engine reads '1'/'0'. Neither table has an updated_at column, so 'updated' is omitted; the operator's only stamp is the prose 'Actualizat' line on undeschiem.ro, which is a third-party board (it shows 5 lifts / 25 pistes for Sinaia and had Lăptici 2 as the open slope, i.e. it lags the operator feed). The queue's 28 lifts / 39 pistes are OSM catalogue counts (retired lifts, separate tronsoane and small drags); TUS operates 12 installations and 22 pistes, and those are what the feed reports — names are the operator's own, without diacritics ('Telegondola Carp 2000', 'Teleschi Calugarul', 'Banda incepatori Furnica'). 'Banda incepatori Furnica' is the beginners' conveyor at Cota 1400 and is kept as a lift, as the operator lists it. The feed keeps the last operating state after closing time (4 lifts and 1 piste still flagged true at 20:40 local on 13 Dec 2026), but a night-time reset to all-false is possible, hence zero_open_ok."
+}

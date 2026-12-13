@@ -1,0 +1,38 @@
+{
+  "id": "montgenevre",
+  "name": "Montgenèvre",
+  "scope": "Hautes-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/45438172"],
+  "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.ws-digisnow-last-update",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} \\d{2}h\\d{2})"
+    },
+    "lifts": {
+      "rows": "li.lift-infos",
+      "name": ["div.lift-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
+      "context": { "within": "details.sector-details", "contains": "MONTGENEVRE" }
+    },
+    "pistes": {
+      "rows": "li.slopes-infos",
+      "name": ["div.slope-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
+      "context": { "within": "details.sector-details", "contains": "MONTGENEVRE" }
+    }
+  },
+  "license": "Régie autonome des remontées mécaniques de Montgenèvre — page « Infos Neige » (montgenevre.com), données DigiSnow",
+  "notes": "The official page is server-rendered (no JavaScript, no XHR needed). Lifts and pistes are li.lift-infos / li.slopes-infos, each row with div.lift-name / div.slope-name and a div.status whose visible text is the state after an inline SVG; the whole daily report sits in details.sector-details blocks, one per sector, whose summary names the sector. The page covers the entire Voie Lactée, not just Montgenèvre: the blocks MONTGENEVRE, CLAVIERE, SAUZE D'OULX, SESTRIERE and SANSICARIO each carry their own lifts and pistes, and the second half of the page (Nordique, Activités ludiques, Liaisons) repeats sector names without lift rows. The context rule therefore keeps only rows whose details block announces MONTGENEVRE, so the Italian resorts (separate OSM resorts) do not land in this file. The Montgenèvre block lists 22 lifts and 49 pistes; the queue's 28 lifts / 324 pistes are the OSM ways of way/45438172, not the operator's count (the operator publishes 22–24 lifts including the two new Chalvet gondolas, which are present here as TC10 CHALVET and TC10 FOURNEOUS, currently hors période). Status vocabulary is ouvert / fermé / devrait ouvrir / hors période: a planned opening and an out-of-period lift are neither open nor closed and stay unknown, so they are listed under unknown; 'devrait ouvrir' must not be read as open, and 'ouverture prévue' would otherwise match 'ouvert' as a substring, which is why it is listed too. Outside operating hours the operator resets every open lift to 'devrait ouvrir' (the 20h30 report showed 0 open), so zero_open_ok is set — an evening run is a real all-closed report, not a selector collapse. Operator's stamp: 'Dernière mise à jour : dd/mm/yy hhhmm' in div.ws-digisnow-last-update."
+}

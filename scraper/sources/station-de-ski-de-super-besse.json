@@ -1,0 +1,72 @@
+{
+  "id": "station-de-ski-de-super-besse",
+  "name": "Station de ski de Super-Besse",
+  "scope": "Auvergne, Frankreich — Puy-de-Dôme, Massif du Sancy",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/21162871"],
+  "url": "https://lumiplay.link/interactive-map/Super-Besse/fr",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "join",
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/staticPoiData?lang=fr",
+      "join": {
+        "left": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/staticPoiData?lang=fr",
+          "root": "items",
+          "id": "data.id",
+          "name": "data.name",
+          "kind": "data.type"
+        },
+        "right": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/dynamicPoiData?lang=fr",
+          "root": "items",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "kind": ["LIFT"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED", "ON_HOLD", "DELAYED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/staticPoiData?lang=fr",
+      "join": {
+        "left": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/staticPoiData?lang=fr",
+          "root": "items",
+          "id": "data.id",
+          "name": "data.name",
+          "kind": "data.trailType"
+        },
+        "right": {
+          "url": "https://public.lumiplay.link/interactive-map/v1/map/917ab92c-a95d-405d-bceb-6f3ffb699af2/dynamicPoiData?lang=fr",
+          "root": "items",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "pistes": {
+          "kind": ["DOWNHILL_SKIING"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED", "ON_HOLD", "DELAYED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        }
+      }
+    }
+  ],
+  "license": "Super-Besse interactive piste map (Lumiplan / Lumiplay), embedded in the Sancy tourist office's snow report",
+  "engine_needs": [
+    "join: a joined row can be filtered on one `kind` path only. The feed's TRAIL array mixes alpine pistes (trailType DOWNHILL_SKIING) with summer bike trails, sledding hills, fun zones, boardercross and a freeride itinerary, so this source needs two parts — one joined on data.type for lifts, one on data.trailType for pistes — instead of a single join with a trailType filter."
+  ],
+  "notes": "Super-Besse has no per-lift table of its own: superbesse.com is a WordPress brochure, and the official Lumiplan bulletin (bulletinv3.lumiplan.pro/bulletin.php?station=super-besse) renders an empty 'Pistes et remontées' block for this station, while Mont-Dore's bulletin on the same service is populated. The Sancy tourist office's snow-report page for the resort embeds the operator's live interactive map (lumiplay.link/interactive-map/Super-Besse/fr), whose Angular app reads two JSON documents from public.lumiplay.link: staticPoiData holds the 94 POIs with name and type (21 LIFT, 53 TRAIL, 11 ACTIVITY, 9 OTHER) and dynamicPoiData holds the openingStatus per id; they are joined on the id because the two lists are not in the same order. The winter statuses seen are OPEN / CLOSED / FORECAST / OUT_OF_PERIOD (the bulletin legend also names Retardé and Arrêt, ON_HOLD / DELAYED here, which count as closed); FORECAST and OUT_OF_PERIOD stay unknown, as planned openings are neither open nor closed. Only trailType DOWNHILL_SKIING is counted as a piste: the same TRAIL array also carries 12 downhill-mountain-biking trails, 2 sledging hills, 2 fun zones, a boardercross and the freeride itinerary, all of which must not appear as alpine pistes. The map lists 21 lifts (1 téléphérique, 4 télésièges, 12 téléskis, 4 tapis — the resort's own '19 remontées' counts only 2 of the carpets) and 34 downhill pistes by level 7 green / 12 blue / 9 red / 6 black, against the 32 (6/12/9/5) in the brochure; the extra green is the two Bois Joli sections and the extra black the Stade des Dames race hill. Pre-season (13 Dec 2026) every row is FORECAST or OUT_OF_PERIOD — the resort opens on 19 December — so an all-unknown report is the operator's real state, not a lost status column. The queue's 28 lifts and 278 pistes are the OSM relation's individual ways, not the operator's counts."
+}

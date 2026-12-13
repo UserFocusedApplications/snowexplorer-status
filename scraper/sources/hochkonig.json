@@ -1,0 +1,41 @@
+{
+  "id": "hochkonig",
+  "name": "Hochkönig",
+  "scope": "Maria Alm, Dienten, Mühlbach am Hochkönig — Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/342008514"
+  ],
+  "url": "https://www.hochkoenig.at/de/winter/skigebiet/lift-und-pistenstatus.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\\{\"title\":\\s*\"(?P<name>[^\"]+)\"\\s*,\\s*\"type\":\\s*\"[^\"]*\"\\s*,\\s*\"typeName\":\\s*\"(?P<kind>[^\"]*)\"\\s*,\\s*\"state\":\\s*\"(?P<status>[0-9])\"\\s*,\\s*\"facilitieLength\":\\s*\"[^\"]*\"\\s*,\\s*\"facilitieHeight\":\\s*\"[^\"]*\"\\s*,\\s*\"openinghours\":",
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ]
+    },
+    "pistes": {
+      "pattern": "\\{\"title\":\\s*\"(?P<name>[^\"]+)\"\\s*,\\s*\"type\":\\s*\"[^\"]*piste[^\"]*\"\\s*,\\s*\"typeName\":\\s*\"(?P<kind>Piste [^\"]*)\"\\s*,\\s*\"state\":\\s*\"(?P<status>[0-9])\"\\s*,\\s*\"facilitieLength\":\\s*\"[^\"]*\"\\s*,\\s*\"facilitieHeight\":\\s*\"[^\"]*\"\\}",
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ]
+    },
+    "updated": {
+      "selector": "div.tab-content.liftstate p.footer.small-text",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}[^<]*"
+    }
+  },
+  "license": "Hochkönig Tourismus / Bergbahnen Hochkönig — Lift- & Pistenstatus (eigener Live-Bericht auf hochkoenig.at)",
+  "notes": "Die Statusseite hochkoenig.at/de/winter/skigebiet/lift-und-pistenstatus.html ist server-gerendert, aber die Tabellen sind Web-Components (mski-core-liftstate / mski-core-piststate), deren Daten als JSON in <template is=\"component-data\"><script type=\"application/json\"> stehen — kein Tabellen-Markup und kein XHR-Endpunkt. Deshalb kind \"text\": zwei Regexe lesen die JSON-Objekte direkt aus dem HTML. Lift-Objekte tragen als einzige das Feld \"openinghours\" (36 Zeilen); liftType kommt aus dem Menschen-Label typeName (\"10er Kabinenbahn\", \"Schlepplift\", \"Förderband\"), der type-Code (ropeway, draglift, conveyor) wird nicht gebraucht, Pisten-Objekte enden nach \"facilitieHeight\" und haben typeName \"Piste leicht/mittel/schwer\" (53 Zeilen). Der Betreiber zerlegt den Bericht in fünf Blöcke (Maria Alm, Maria Alm - Hinterthal, Dienten, Mühlbach, Mühlbach - Hochkeil); ein Request enthält alle, die Zahlen oben sind die Summe. status ist der Operator-Code des Components: \"1\" = Geöffnet, \"2\" = Geschlossen (mski-core-liftstate.js: state === \"1\" ? STATEOPEN : STATECLOSED); open/closed sind deshalb [\"1\"]/[\"2\"]. Die vier Einträge mit typeName \"Skiroute\" (\"Aufstiegsspur ...\", Aufstiegs-/Tourenspuren) sind keine Pisten und werden nicht übernommen; die Betreiber-Kachel \"Geöffnete Pisten\" zählt eine offene Aufstiegsspur mit, darum 35 statt 36 offene Pisten. Die 28 Lifte im Queue-Eintrag sind die OSM-Zählung; der Betreiber listet 36 Anlagen, weil Übungslifte, Babylifte und Förderbänder einzeln geführt werden. 364 Pisten im Queue-Eintrag sind OSM-Wege, keine benannten Abfahrten. \"Zuletzt aktualisiert am TT.MM.JJJJ HH:MM:SS\" steht als p.footer.small-text unter jedem Block; gelesen wird der erste im Lifte-Tab (operatorUpdatedAt, ohne Zeitzone, Europe/Vienna)."
+}

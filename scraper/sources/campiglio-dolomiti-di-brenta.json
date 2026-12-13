@@ -1,0 +1,34 @@
+{
+  "id": "campiglio-dolomiti-di-brenta",
+  "name": "Campiglio Dolomiti di Brenta",
+  "scope": "Madonna di Campiglio, Val Rendena, Trentino, Italien — SkiArea Campiglio Dolomiti di Brenta (zusammen mit Pinzolo und Folgarida-Marilleva)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/540714397"],
+  "url": "https://www.ski.it/it/live/impianti-aperti",
+  "pistes_url": "https://www.ski.it/it/live/piste",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div[data-locality=\"R_MC\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"]
+    },
+    "pistes": {
+      "rows": "div[data-locality=\"R_MC\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"]
+    }
+  },
+  "license": "Resort's own report — Funivie Madonna di Campiglio S.p.A. / SkiArea Campiglio Dolomiti di Brenta (ski.it)",
+  "notes": "ski.it ist die Live-Seite des Betreibers (Funivie Madonna di Campiglio S.p.A., Website der OSM-Flaeche way/540714397 ist funiviecampiglio.it) und serverseitig gerendert: curl bekommt alle Zeilen, kein JavaScript noetig. Die Seite /it/live/impianti-aperti enthaelt drei Tabellen, eine je Gebiet — Madonna di Campiglio (data-locality R_MC), Pinzolo (R_PI) und Folgarida Marilleva (R_FM). way/540714397 heisst 'Campiglio Dolomiti di Brenta' mit alt_name 'Madonna di Campiglio', deshalb wird nur die Tabelle R_MC gelesen; Pinzolo und Folgarida-Marilleva haben eigene Quellen. Die Tabellen-IDs (tb-lifts-6b1ef2fbb84f3-1) enthalten einen Deploy-Hash und taugen nicht als Selektor, der stabile Anker ist div[data-locality=\"R_MC\"] (das Attribut sitzt auch auf den Filter-Buttons, aber tr.tr-data gibt es nur in der Tabelle). Spalten: Nummer, Typ, Name, td.td-state mit Text 'Aperto'/'Chiuso' (das img dort hat nur alt-Text), Orari, Periode, Pisten, Wartezeit, Fahrzeit, Hoehe. Pisten stehen auf /it/live/piste mit demselben Markup und derselben data-locality; deshalb pistes_url und dieselbe Regel. Stand 13 Dec 2026 20:20: 20/21 Lifte offen (geschlossen nur Fevri) und 34/44 Pisten offen. Die Queue-Zahlen 27 Lifte / 100 Pisten sind OSM-Katalogwerte; der Betreiber fuehrt in der Tabelle Madonna di Campiglio 21 Lifte (inkl. der Verbindung Pinzolo Campiglio express III Colarin-Patascoss) und 44 Pisten mit Status. Open Data Hub geprueft und verworfen: der Tourism-API-Bestand hat keine Campiglio-Anlagen — source dss sind die 439 Lifte der zwoelf Dolomiti-Superski-Gebiete (Campiglio gehoert nicht dazu), source lts 424 Suedtiroler Lifte; die Suche nach 'Campiglio'/'Spinale'/'Grostè' liefert nur Ladestationen. Kein Betreiber-Zeitstempel auf der Seite."
+}

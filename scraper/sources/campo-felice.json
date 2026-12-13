@@ -1,0 +1,35 @@
+{
+  "id": "campo-felice",
+  "name": "Campo Felice",
+  "scope": "Abruzzo, Italien — Campo Felice / Rocca di Cambio (AQ), Altopiano delle Rocche",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/1577880839"],
+  "url": "https://campofelice.it/ita/impianti.php",
+  "pistes_url": "https://campofelice.it/ita/piste.php",
+  "kind": "html",
+  "headers": { "Accept-Language": "it,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "table#table tbody tr",
+      "name": ["td.impianto", "text"],
+      "status": ["td.stato .button", "text"],
+      "open": ["aperta", "aperto", "in funzione", "funzionante"],
+      "closed": ["chiusa", "chiuso"],
+      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+    },
+    "pistes": {
+      "rows": "table.w-auto tbody tr",
+      "name": ["td.pista", "text"],
+      "status": ["td.stato .button", "text"],
+      "open": ["aperta", "aperto", "in funzione", "funzionante"],
+      "closed": ["chiusa", "chiuso"],
+      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+    }
+  },
+  "engine_needs": [
+    "A source cannot map a value to a label: the lift type and the piste difficulty exist only as image file names (td.simb img/@src 'tip_A.png', td.difficolta img/@src 'b_01.png', 'r_02.png', 'n_01.png'). A per-field 'map' (regex capture → value) would let the report carry liftType and piste colour; today they are dropped."
+  ],
+  "license": "Resort's own report — Campo Felice Srl (campofelice.it)",
+  "notes": "Official operator site. Two pages, same table markup: /ita/impianti.php holds the lift table (id=\"table\", 14 rows: 9 seggiovie, 3 skilift/sciovie, 2 tappeti, plus manovia and snow-tubing carpet), /ita/piste.php holds the piste table (class \"table w-auto\", 24 rows). Each row: name in td.impianto / td.pista, state in td.stato as a coloured button div — 'button-red' + CHIUSA/CHIUSO, 'button-green' + APERTA/APERTO when running; all rows read CHIUSA on 13 Dec 2026 (season start 12 Dec, ticket office still closed). The page's own Bollettino neve block repeats the aggregate ('Stato: Chiuso', 'Impianti aperti: 0/14', 'Piste aperte: 0/24', 'Neve 0/0 cm') and is not used — the rows are. No operator timestamp anywhere on the page, so operatorUpdatedAt stays null. Piste names are not unique ('Aquile' appears twice as b_04a/b_04b), which is why the engine's index-suffixed ids matter here. Counts differ from the queue on purpose: the operator publishes 14 lifts and 24 pistes (campofelice.it also advertises '15 impianti, 24 piste'), while the OSM queue counts 27 lift ways and 84 piste ways over the whole plateau, including the Lucoli side and each piste split into segments. skiinfo.it on the same day reports 15 lifts / 30.9 km, consistent with the operator. Without snow, every lift is closed — zero open is the normal state here from April to December."
+}

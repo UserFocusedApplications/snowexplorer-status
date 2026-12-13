@@ -1,0 +1,37 @@
+{
+  "id": "rukatunturi",
+  "name": "Ruka",
+  "scope": "Kuusamo, Nordösterbotten, Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": ["way/1236288758"],
+  "url": "https://www.ruka.fi/fi/api/slopes_and_lifts?routes=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43&lifts=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23&season=winter",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "fi,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "opening_hours.0.opens",
+      "kind": "type",
+      "open": [":", "avoin", "avoinna", "auki"],
+      "closed": ["suljettu", "kiinni"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "opening_hours.0.opens",
+      "kind": "difficulty.name",
+      "open": [":", "avoin", "avoinna", "auki"],
+      "closed": ["suljettu", "kiinni"]
+    }
+  },
+  "license": "Ruka Ski Resort (Ruka-Kuusamo Matkailu Oy) — eigener Lift- und Pistenstatus",
+  "engine_needs": [
+    "json: the displayed lift status is `info ?? open_today` in Lifts.js — a non-empty `info` replaces the status line (Village-2-Valley B shows 'suljettu teknisen vian vuoksi' although `open_today` is 9:30-23:00 and the operator's own 14/23 counter lists it open). The engine reads exactly one dotted path, so an override/coalesce field cannot be expressed; the file follows `opening_hours.0.opens`, i.e. the counter."
+  ],
+  "notes": "Menschliche Seite: https://www.ruka.fi/fi/hiihtokeskus/rinteet (EN: /en/skiresort/slopes). Die Tabelle ist ein React-Widget (SlopesAndLifts.bundle.js), das diesen Endpoint abfragt; die ids in routes/lifts stammen aus drupalSettings.slopes_and_lifts_selected_routes bzw. _selected_lifts und werden hier fest nachgebildet — fügt der Betreiber einen Lift hinzu, muss die Liste im File ergänzt werden. Ohne die id-Parameter liefert der Endpoint 57 Zeilen inklusive Sommerattraktionen (Zipline, PumpTrack, Kelkkarata); mit der Seitenauswahl sind es die 41 Rinnen, die auch die Seite anzeigt. opening_hours[0] ist der heutige Tag: der Feed liefert heute + 7 Folgetage, erstes und letztes weekday sind beide der aktuelle Wochentag. Der Wert ist entweder eine Uhrzeitspanne ('Avoinna 9:30-19:00' in der UI) oder 'Suljettu'; deshalb steht ':' in der open-Liste (die finnischen Wörter avoin/auki sind zusätzlich drin, kommen im Feed aber nicht vor), 'suljettu'/'kiinni' in der closed-Liste. 23 Liftzeilen = 22 Lifte + Ruka Coaster (Attraktion ohne Lifttyp, vom Betreiber aber in der Hisstabelle und in der Zählung 'Open lifts: 14/23' mitgeführt), 41 Pisten. Abgleich 13.12.2026: 14/23 Lifte und 16/41 Rinnen offen, identisch mit der Betreiberzählung auf /fi/tanaan bzw. /en/today und dem gerenderten Widget. Sonderfall: Village-2-Valley Maisemagondoli (B) trägt info 'suljettu teknisen vian vuoksi' (die UI zeigt bei Liften info statt Status, Lifts.js: info ?? open_today) und erscheint im Hissstab als geschlossen, während open_today 9:30-23:00 lautet und die Betreiberzählung '14/23' sie als offen führt; das File folgt open_today/der Zählung. Rinnen mit info 'Avaustavoite 23.12.' sind heute geschlossen (die UI zeigt 'Closed' plus den Hinweis getrennt) und werden als closed gemeldet. Kein Betreiber-Zeitstempel im Feed, daher kein 'updated'. Die 25 Lifte / 249 Pisten aus der Queue sind OSM-Zählungen; der Betreiber selbst nennt 22 Lifte und 41 Rinnen."
+}
