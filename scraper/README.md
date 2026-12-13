@@ -94,6 +94,16 @@ Four more kinds cover operators that hide their report behind their own plumbing
 A `join` rule filters the merged rows with `extract.lifts.kind` / `extract.pistes.kind`, a list of
 the type values to keep (`["LIFT"]`, `["TRAIL"]`).
 
+A plain JSON rule can filter too: `"filter": {"trailType": ["DOWNHILL_SKIING"]}` keeps only rows
+whose field holds one of the listed values. Feeds habitually mix pistes, ski routes, snowparks and
+attractions into one array, and without a filter they all arrive as pistes.
+
+`"pistes_urls": ["…", "…"]` is the piste counterpart of `lifts_urls`, for a table paginated across
+several pages.
+
+A source that closes every lift outside operating hours may set `"zero_open_ok": true`; otherwise
+the evening report looks like the collapse the plausibility check rejects.
+
 Two smaller switches:
 
 - `"method": "POST"` with `"body": { … }` sends a JSON body — Serre-Chevalier's widget answers only a

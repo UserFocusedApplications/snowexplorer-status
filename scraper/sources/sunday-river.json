@@ -1,0 +1,34 @@
+{
+  "id": "sunday-river",
+  "name": "Sunday River",
+  "scope": "Maine, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["relation/14637842"],
+  "url": "https://www.sundayriver.com/api/reportpal?resortName=sr&useReportPal=true",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "opening soon", "scheduled"]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["open", "event"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "opening soon", "scheduled"]
+    },
+    "updated": "liftsUpdated"
+  },
+  "license": "Sunday River mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "The mountain-report page (https://www.sundayriver.com/mountain-report) renders its Lift Status and Trail Status sections client-side from /api/reportpal?resortName=sr, which the browser loads directly; the endpoint needs no token and answers JSON. The report is split into 11 mountain areas (White Cap, Locke, Barker, South Ridge, Merrill Hill, Spruce Peak, North Peak, Aurora, Oz, Jordan Bowl, Uphill Routes), each with its own lifts.lift and trails.trail arrays, so the [*] wildcard in the root is required — a single-area rule would report one peak. The resort's own totals in the same payload (numLiftsTotal 19, numTrailsTotal 144, numLiftsOpen 7, numTrailsOpen 28) match what this rule reads exactly: 19 lifts and 144 trails including the four uphill routes. The queue's 38 lifts / 152 pistes is not the fleet the resort reports and was not reproduced from this source. Status values are Open / Closed / On Hold for lifts and Open / Closed / Event / On Hold for trails. Event trails carry comments like 'Race Training Athletes Only', yet the resort counts them in numTrailsOpen (26 open + 2 event = 28), so 'event' is listed under open. kind reads lift type (Chairlift, Detachable Chairlift, Magic carpet, T-Bar, Chondola) and trail difficulty (novice/intermediate/advanced/expert); the four uphill routes have no difficulty and come through as the string 'None'. Boyne runs the same /api/reportpal pattern for its other mountains (Big Sky answers identically at resortName=bs); each needs its own resortName, here sr. The proxy occasionally answers 500 {\"error\":\"This operation was aborted\"} when its own upstream fetch times out — roughly one in three requests during testing, the next attempt returns the full 59 KB payload, so a failed run is normally a transient proxy abort and not a layout change; the engine keeps the previous file in that case."
+}

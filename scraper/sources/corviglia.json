@@ -1,0 +1,38 @@
+{
+  "id": "corviglia",
+  "name": "Corviglia",
+  "scope": "St. Moritz, Engadin, Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/9061197"],
+  "url": "https://www.mountains.ch/api/infosnow/facilities",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "41.lifts.items",
+      "name": "name",
+      "status": "state",
+      "open": ["1", "offen", "geöffnet", "in betrieb", "betrieb gemäss fahrplan", "aperto", "in funzione", "avert"],
+      "closed": ["7", "ausser betrieb", "geschlossen", "chiuso", "fuori servizio", "serrà"],
+      "unknown": ["0", "keine meldung", "senza info"]
+    },
+    "pistes": {
+      "root": "41.slopes.items",
+      "name": "name",
+      "status": "state",
+      "open": ["1", "offen", "geöffnet", "in betrieb", "aperto", "in funzione", "avert"],
+      "closed": ["7", "ausser betrieb", "geschlossen", "chiuso", "fuori servizio", "serrà"],
+      "unknown": ["0", "keine meldung", "senza info"]
+    }
+  },
+  "engine_needs": [
+    "json: concatenate a separate field onto the name (the feed keeps the piste number in 'initial' — '01', '13a' — and the lift letter in 'initial' — 'A', 'B'; the app's matching keys on the number, so the engine should be able to read name as e.g. 'initial • name')",
+    "json: map a numeric code to a label (lift type is a number: 8 funicular, 10 cable car, 12/13 gondola, 14 chairlift, 15 drag lift, ...; only string paths are readable today)"
+  ],
+  "license": "Engadin St. Moritz Mountains AG — Live-Status (infosnow.ch feed behind mountains.ch/de/anlagen)",
+  "notes": "Human page: https://www.mountains.ch/de/anlagen ('Live-Status unserer Anlagen und Angebote', Corviglia & Muottas Muragl). It is a Next.js app whose facility tabs fill client-side from its own endpoint /api/infosnow/facilities, so the rule reads that JSON instead of the DOM. The payload is keyed by infosnow resort id: 41 = Corviglia (23 lifts, 34 pistes — exactly the 19/23 and 19/34 the page prints on the Corviglia card), 44 = Muottas Muragl (1 funicular, no pistes). Only 41 is read; Muottas Muragl is the separate mountain above Punt Muragl, not part of Corviglia. The queue file says 63 lifts / 184 pistes, but that is a wider Engadin figure — the operator itself advertises 24 lifts / 35 pistes for Corviglia, and the bundled LiftRadar snapshot for relation/9061197 has the same 23/34 this rule extracts. Status is the infosnow 'state' code, not 'condition.translation': 19 of the 34 open pistes and 2 of the 19 open lifts carry no condition object at all, so a text path would leave them unknown, while the operator's own counter is built from state. infosnow state values: 1 open, 7 out of service, 0 no info; 2/3/5/6/15 fall through to unknown rather than being called open. The German words (Offen / Ausser Betrieb / Geschlossen) are what the rendered page shows; the Italian and Romansh ones (aperto / in funzione / chiuso / fuori servizio, avert / serrà) are the same operator group's vocabulary in the other Engadin languages and are listed for robustness if the status path is ever switched to text. Piste numbers and lift letters live in a separate 'initial' field that the json kind cannot prepend (see engine_needs), so the two Runzöl pistes 13a/13b share the name 'Runzöl'; the generated ids stay unique."
+}

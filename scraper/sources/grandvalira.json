@@ -1,0 +1,37 @@
+{
+  "id": "grandvalira",
+  "name": "GrandValira",
+  "scope": "Andorra",
+  "country": "ad",
+  "timezone": "Europe/Andorra",
+  "osmIDs": ["relation/3445954"],
+  "url": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
+  "kind": "html",
+  "headers": { "Accept-Language": "ca,es;q=0.8,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Instal·lacions" }
+    },
+    "pistes": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Pistes" }
+    },
+    "updated": {
+      "selector": ".board-panel__subtitle",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "GrandValira — Estat de pistes i remuntadors (grandvalira.com)",
+  "notes": "The Catalan status page is server-rendered (Drupal/nevasa board components); no JS or XHR needed. Each sector (Encamp, Canillo, El Tarter, Soldeu, Peretol, Grau Roig, El Pas de la Casa) is a <details> whose panes list installations and pistes as div.badge rows: the label is the name, and the state is in the aria-label of span.badge__icon as 'Tipus - Estat' (e.g. 'Telecadira - Tancat', 'Pista Blava - Obert'), so it never picks up numbers or opening hours. Both lifts and pistes share the row selector and are separated by the pane the row sits in: the installation pane announces 'Instal·lacions', the piste pane 'Pistes' (context). The sector headers live in <summary> and are therefore not rows. Page totals at the time of writing: 73 installations and 140 pistes (the app's bundled 65/306 are older OSM counts). 'Parcialment obert' (partially open, yellow badge) is counted as open, which reproduces the page's own 22/140; 'Previsió d'obertura' is a forecast, so it is listed under unknown before 'obert' can match inside 'obertura'. Legend badges (Habilitat, Obert, Tancat, En manteniment) are descriptions, not rows."
+}

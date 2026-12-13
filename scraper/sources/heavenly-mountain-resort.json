@@ -1,0 +1,31 @@
+{
+  "id": "heavenly-mountain-resort",
+  "name": "Heavenly Mountain Resort",
+  "scope": "Kalifornien/Nevada, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/12152028"],
+  "url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Heavenly Mountain Resort terrain and lift status",
+  "notes": "Vail Resorts, same platform as Breckenridge and Northstar: Akamai answers every plain HTTP request (with or without browser headers) with a 1 867-byte 'cannot process your request' block, so kind is browser and Chromium renders the page first. Each lift row carries the state as a class on its leading icon (icon-status-open / -closed; -hold and -scheduled mean neither and map to unknown), the second icon names the lift type (icon-lift-*). The lift name is taken from the first .liftStatus__lifts__row__title span because a second span with the same class holds the opening hours. Trails sit on the same rendered document in per-area blocks (California, Nevada, Tamarack, ...), each row's first icon-status-* is the state and the following one is the difficulty. The resort's own list is smaller than the queue's 36 lifts, which counts OSM aerialways including surface lifts."
+}

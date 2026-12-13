@@ -1,0 +1,42 @@
+{
+  "id": "monterosa-ski",
+  "name": "Monterosa Ski",
+  "scope": "Val d'Ayas, Valle di Gressoney, Valsesia — Champoluc-Frachey, Gressoney-La-Trinité, Alagna (Piemont/Aostatal, Italien)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/12402754"],
+  "url": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc",
+  "lifts_urls": [
+    "https://monterosaski.eu/bollettino-neve-e-piste/champoluc",
+    "https://monterosaski.eu/snow-report/gressoney-lt",
+    "https://monterosaski.eu/bollettino-neve-e-piste/alagna-valsesia"
+  ],
+  "pistes_url": "https://monterosaski.eu/in-tempo-reale/skirama/monterosa-ski-3-valli",
+  "kind": "html",
+  "headers": { "Accept-Language": "it,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "tr.accordion__item__title",
+      "name": ["td.responsive-table__col-1", "text"],
+      "status": ["td.responsive-table__col-2", "text"],
+      "kind": ["td.responsive-table__col-3 img", "@title"],
+      "open": ["aperto"],
+      "closed": ["chiuso"],
+      "unknown": ["evaluating", "in apertura"]
+    },
+    "pistes": {
+      "rows": "div.skirama-icon[data-type='slope']",
+      "name_attr": "title",
+      "status_attr": "data-status",
+      "open": ["open"],
+      "closed": ["closed", "out_of_order"],
+      "unknown": ["evaluating"]
+    },
+    "updated": {
+      "selector": "p.text-right.xsmall-font",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Resort's own report — Monterosa S.p.A. (monterosaski.eu)",
+  "notes": "Lifts come from the operator's three detailed locality reports, 'Situazione impianti, piste e condizioni meteo in dettaglio' (monterosaski.eu/situazione-impianti-dettaglio-30700 links Champoluc-Frachey, Gressoney-La-Trinité and Alagna Valsesia). Each is server-rendered: one table row per lift (tr.accordion__item__title), name and code in the first cell ('1 - CHAMPOLUC-CREST'), the Italian status in the second ('Aperto' / 'Chiuso', occasionally the English 'Evaluating' which is neither and is declared unknown), the lift type as the img title of the third cell (gondola / chairlift / cablecar / funicular / skilift / tapis). The following accordion body row carries the technical data and is skipped automatically because it has no name cell. Reading all three pages is required: 10 lifts in Champoluc-Frachey, 11 in Gressoney-La-Trinité (including the two Sant'Anna magic carpets 22/23), 7 in Alagna — 28 in total, which is the operator's own count (the 'Impianti aperti x / y' summary boxes agree: 10/10, 8/11, 3/7). The valley-connection table on the same pages (Colle Sarezza, Colle Bettaforca, Passo dei Salati) uses plain rows without the accordion class and is not read as lifts. Pistes are not listed per piste on these pages (only summary counters: 11/19, 8/26, 5/18), so the piste status comes from the operator's live map on the 'In tempo reale' page: every piste is a div.skirama-icon with data-type='slope', data-status (open / closed / evaluating) and the name in the title attribute; the map's lift icons (data-type='lift') and connections (data-type='link') are ignored because the lift list above is the fuller one. The operator timestamp 'Ultimo aggiornamento: Dom, 13/12/2026 - 17:00' sits in p.text-right.xsmall-font on the locality pages and is read from the first of the three. The skirama page itself has no timestamp — js-realtime-skirama is a client-side clock. Plain HTTP 200 with a browser UA, no Cloudflare challenge. Scale note: 28 lifts / 38 pistes is what the operator publishes; the 42 lifts / 171 pistes in the queue are the whole-company census including the separate satellite areas (Antagnod, Brusson-Estoul, Champorcher, Gressoney-Saint-Jean/Weissmatten, Alpe di Mera), which have their own skirama pages and are separate resorts in the app."
+}

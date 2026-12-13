@@ -1,0 +1,29 @@
+{
+  "id": "megeve",
+  "name": "Megève",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5993424"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"Megève\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info, div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"PRINCESSE\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period"]
+    },
+    "pistes": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"Megève\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']), div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"PRINCESSE\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period"]
+    }
+  },
+  "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève",
+  "notes": "Bulletin neige et ouvertures officiel des remontées mécaniques de Megève (Lumiplan), intégré sur forfait.megeve.com et megeve-tourisme.fr. La page couvre tout l'ensemble Évasion Mont-Blanc dans un seul document : les lignes sont donc restreintes par le titre de leur carte — « Megève - ROCHEBRUNE », « Megève - MONT D'ARBOIS » et « PRINCESSE » (Lumiplan classe ce secteur sous « Saint Gervais », mais ses quatre appareils font partie du domaine de Megève et figurent dans le fr-megeve.json embarqué dans l'app). Cela donne 31 remontées ; les 52 de la file d'attente sont le décompte OSM de tout le secteur, Jaillet/Portes du Mont-Blanc et Saint-Gervais compris, qui ont leurs propres fichiers. L'état n'existe que dans le nom du fichier de l'icône img[alt='statut ouverture'] : trail_opened = ouvert, trail_scheduled = ouverture prévue pour la journée d'exploitation (le bulletin bascule sur le lendemain après la fermeture, d'où le comptage comme ouvert), trail_out_period = hors période donc fermé, trail_delayed/on_hold restent inconnus. Pour les pistes, ':has(img.img_type[src*=DOWNHILL_SKIING])' écarte les lignes piétons, luge, snowpark, zone ludique et ski de randonnée (78 lignes dans les blocs, dont 68 pistes alpines). Pas d'horodatage sur la page, donc pas de champ « updated ». Le type de remontée et la difficulté des pistes n'existent que sous forme de nom d'icône et restent nuls."
+}

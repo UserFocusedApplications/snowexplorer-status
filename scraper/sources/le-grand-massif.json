@@ -1,0 +1,127 @@
+{
+  "id": "le-grand-massif",
+  "name": "Le Grand Massif",
+  "scope": "Haute-Savoie, Frankreich — Flaine, Les Carroz, Morillon, Samoëns, Sixt",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5994258"],
+  "url": "https://www.grand-massif.com/infos-ouverture-pistes/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.grand-massif.com/cms/wp-admin/admin-ajax.php?action=altimax-infos-live-tracks-infos&lang=fr&wp_lang=fr&station=flaine&display=slider",
+      "extract": {
+        "lifts": {
+          "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        },
+        "pistes": {
+          "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.lescarroz.com/cms/wp-admin/admin-ajax.php?action=load_pistes_lumiplan&lang=fr&wp_lang=fr",
+      "method": "POST",
+      "extract": {
+        "lifts": {
+          "rows": "li.TracksInfosSectors-skiLifts--item",
+          "name": [".TracksInfosSectors-skiLifts--label", "text"],
+          "status": [".TracksInfosSectors-skiLifts--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        },
+        "pistes": {
+          "rows": "li.TracksInfosSectors-tracks--item",
+          "context": { "within": "ul.TracksInfosSectors-tracks", "selector": "h4.TracksInfosSectors-type", "equals": "pistes" },
+          "name": [".TracksInfosSectors-tracks--color", "text"],
+          "status": [".TracksInfosSectors-tracks--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.grand-massif.com/cms/wp-admin/admin-ajax.php?action=altimax-infos-live-tracks-infos&lang=fr&wp_lang=fr&station=morillon&display=slider",
+      "extract": {
+        "lifts": {
+          "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        },
+        "pistes": {
+          "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.grand-massif.com/cms/wp-admin/admin-ajax.php?action=altimax-infos-live-tracks-infos&lang=fr&wp_lang=fr&station=samoens&display=slider",
+      "extract": {
+        "lifts": {
+          "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        },
+        "pistes": {
+          "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.grand-massif.com/cms/wp-admin/admin-ajax.php?action=altimax-infos-live-tracks-infos&lang=fr&wp_lang=fr&station=sixt&display=slider",
+      "extract": {
+        "lifts": {
+          "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        },
+        "pistes": {
+          "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
+          "name": [".TracksInfos-item--name", "text"],
+          "status": [".TracksInfos-item--status", "text"],
+          "open": ["Ouvert"],
+          "closed": ["Fermé"],
+          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+        }
+      }
+    }
+  ],
+  "license": "Grand Massif / Les Carroz live snow report",
+  "notes": "The domain has no single report: grand-massif.com prints one live widget per station and the page itself is a JS shell, so each station's fragment is fetched from its admin-ajax endpoint (action=altimax-infos-live-tracks-infos, station=flaine|morillon|samoens|sixt). That proxy answers station=les-carroz with a server error, so Les Carroz comes from lescarroz.com's own endpoint (POST, action=load_pistes_lumiplan), which uses different markup (TracksInfosSectors-*) and prints the piste colours as the row label; its 'Zones ludiques' list sits under a second heading and is excluded by the context rule, otherwise snowparks and the toboggan run would count as pistes. Status words are the resort's own: Ouvert / Fermé / Prévision, with 'Prévision' (a forecast for the next operating day, shown after closing) kept unknown. Flaine, Morillon, Samoëns and Sixt list their lifts and pistes in lowercase, Les Carroz in capitals — that is the operator's spelling, left as printed."
+}

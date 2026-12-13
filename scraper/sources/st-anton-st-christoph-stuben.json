@@ -1,0 +1,117 @@
+{
+  "id": "st-anton-st-christoph-stuben",
+  "name": "St. Anton/St. Christoph/Stuben",
+  "scope": "St. Anton, St. Christoph, Stuben — Tirol, Österreich (Ski Arlberg)",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/3505029"
+  ],
+  "url": "https://www.skiarlberg.at/de/st-anton/live-infos/anlagen",
+  "kind": "parts",
+  "method": "POST",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "X-Requested-With": "XMLHttpRequest"
+  },
+  "html_root": "html",
+  "parts": [
+    {
+      "url": "https://www.skiarlberg.at/de/live-info/table/lifts?regionId=164&loadMore=1&orderState=DESC",
+      "pistes_url": "https://www.skiarlberg.at/de/live-info/table/slopes?regionId=164&loadMore=1&orderState=ASC&orderDifficulty=ASC",
+      "kind": "json_html",
+      "extract": {
+        "lifts": {
+          "rows": "tbody tr:not(.d-md-none)",
+          "name": [
+            "td[headers=\"liveInfoTable-name\"] b",
+            "text"
+          ],
+          "status": [
+            "td[headers=\"liveInfoTable-state\"]",
+            "text"
+          ],
+          "kind": [
+            "td[headers=\"liveInfoTable-type\"] span.ms-1",
+            "text"
+          ],
+          "open": [
+            "offen",
+            "geöffnet",
+            "in Betrieb",
+            "open"
+          ],
+          "closed": [
+            "geschlossen",
+            "außer Betrieb",
+            "closed"
+          ]
+        },
+        "pistes": {
+          "rows": "tbody tr:not(.d-md-none)",
+          "name": [
+            "td[headers=\"liveInfoTable-name\"] b",
+            "text"
+          ],
+          "status": [
+            "td[headers=\"liveInfoTable-state\"]",
+            "text"
+          ],
+          "kind": [
+            "td[headers=\"liveInfoTable-difficulty\"]",
+            "text"
+          ],
+          "open": [
+            "offen",
+            "geöffnet",
+            "in Betrieb",
+            "open"
+          ],
+          "closed": [
+            "geschlossen",
+            "außer Betrieb",
+            "closed"
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://www.skiarlberg.at/de/live-info/table/lifts?regionId=4&loadMore=1&orderState=DESC",
+      "kind": "json_html",
+      "extract": {
+        "lifts": {
+          "rows": "tbody tr:not(.d-md-none)",
+          "name": [
+            "td[headers=\"liveInfoTable-name\"] b",
+            "text"
+          ],
+          "status": [
+            "td[headers=\"liveInfoTable-state\"]",
+            "text"
+          ],
+          "kind": [
+            "td[headers=\"liveInfoTable-type\"] span.ms-1",
+            "text"
+          ],
+          "open": [
+            "offen",
+            "geöffnet",
+            "in Betrieb",
+            "open"
+          ],
+          "closed": [
+            "geschlossen",
+            "außer Betrieb",
+            "closed"
+          ],
+          "skip": "^(?!(Flexenbahn|Zugerbergbahn)$).+"
+        }
+      }
+    }
+  ],
+  "engine_needs": [
+    "name_allowlist: Flexenbahn and Zugerbergbahn serve Stuben but the operator publishes them in the Lech region table (regionId=4, 32 lifts); the part keeps exactly those two with a negative-lookahead `skip` regex. A `keep`/`names` field on a source would express 'take only these rows' directly instead of inverting skip."
+  ],
+  "license": "Ski Arlberg live-info (skiarlberg.at region tables, fed by the intermaps data feed)",
+  "notes": "The ski-arlberg.json intermaps rule cannot be reused for this OSM id: the feed carries all 85 lifts of St. Anton, Lech/Zürs and Warth in one list and has no sub-area field (`clients-sub-id` is the lift-type group — Funitel, 6er-Sesselbahn, Skilift — not the area), so that rule would report 85 lifts for a 40-lift resort. This file instead reads the operator's own region table for regionId=164 ('St. Anton – St. Christoph – Stuben'): https://www.skiarlberg.at/de/st-anton/live-infos/anlagen server-renders 10 rows and expands through /de/live-info/table/lifts, which answers GET with 405 and POST with JSON {success, html}; loadMore=1 returns the full region (38 lifts, 81 pistes). The JSON-in-HTML shape is handled by kind json_html with html_root 'html'. Rows come in pairs — a desktop row plus a d-md-none mobile duplicate — so the rows selector excludes .d-md-none. The state cell holds only the status word ('offen'/'geschlossen', 'geöffnet'/'geschlossen' for pistes), the parent span only an icon class; the type column gives liftType and the difficulty column the piste difficulty. Two Stuben lifts, Flexenbahn and Zugerbergbahn, are published by the operator in the Lech region table (regionId=4) although they belong to this area — the queue's 40 lifts are these 38 plus those 2 — so a second part reads region 4 and keeps exactly those two names. Pistes: the operator names 81 pistes and ski routes here; the queue's 274 is the app/OSM catalog of piste segments, not rows this page publishes."
+}

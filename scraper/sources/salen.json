@@ -1,0 +1,37 @@
+{
+  "id": "salen",
+  "name": "Sälen",
+  "scope": "Sälen, Dalarna, Sverige — Lindvallen, Högfjället, Tandådalen, Hundfjället",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/16923474"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "parts": [
+    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/lindvallen/SimpleView/", "kind": "html" },
+    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hogfjallet/SimpleView/", "kind": "html" },
+    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/tandadalen/SimpleView/", "kind": "html" },
+    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hundfjallet/SimpleView/", "kind": "html" }
+  ],
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar Sälen – lift- och piststatus",
+  "notes": "Sälen is SkiStar's four ski areas in Dalarna. The weather page renders client-side and its four area tabs each carry a data-url .../vader-och-backar/<area>/SimpleView/ that returns a finished HTML fragment with both the lift block (div.lpvliftlistblock) and the piste block (div.lpvslopelistblock), so the source joins the four areas with 'parts' — one URL feeds both rules. Status sits only in the class of div.c-lpv-list__item-status (--is-open / --is-closed); the visible text mixes in opening hours ('Öppen 9:00–15:30'), so the class is read instead. Each list repeats an 'Avvikelser' (deviations) group at the top — Örnen 1/2 for Lindvallen lifts, Lasse and SkiStar Snow Park Blue for its pistes, Branten/Långbacken 2–4 for Hundfjället pistes — which would duplicate rows, so groups whose toggle has c-lpv-list__group-toggle--deviation are excluded with :not(:has(...)). On 2026-12-13 the area fragments held 104 lifts (Lindvallen 43, Högfjället 14, Tandådalen 26, Hundfjället 21), matching the page's own '43 / 104 Öppna liftar just nu', and 110 piste rows (Lindvallen 43, Högfjället 9, Tandådalen 31, Hundfjället 27 incl. four 'Delvis öppen'). The operator's own piste header totals 101: its counter leaves out most 'Övriga' rows (snow parks, Valletorget, transport routes) and the 'Delvis öppen' runs, but counts a few Lindvallen 'Övriga' rows, so the listed rows cannot be reduced to 101 by a selector. No operator timestamp is published in the fragments, so 'updated' is omitted."
+}

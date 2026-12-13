@@ -1,0 +1,112 @@
+{
+  "id": "le-grand-domaine",
+  "name": "Le Grand Domaine",
+  "scope": "Savoie, Frankreich — Valmorel, Saint-François-Longchamp, Doucy, Celliers",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5993118"],
+  "url": "https://stfrancois.labellemontagne.com/fr/hiver/infos-station/ouverture-des-pistes",
+  "kind": "parts",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=893",
+      "extract": {
+        "lifts": {
+          "root": "[*].lifts",
+          "name": "name",
+          "status": "openingStatus",
+          "kind": "liftType",
+          "open": ["open", "forecast"],
+          "closed": ["closed", "out_of_period"],
+          "unknown": ["delayed", "stopped"]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
+      "extract": {
+        "lifts": {
+          "root": "[*].lifts",
+          "name": "name",
+          "status": "openingStatus",
+          "kind": "liftType",
+          "open": ["open", "forecast"],
+          "closed": ["closed", "out_of_period"],
+          "unknown": ["delayed", "stopped"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=893",
+      "join": {
+        "left": {
+          "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=893",
+          "root": "[*].trails",
+          "id": "id",
+          "name": "name",
+          "kind": "trailType"
+        },
+        "right": {
+          "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=893",
+          "root": "[*].trails",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "kind": ["SKI_LIFT"]
+        },
+        "pistes": {
+          "kind": ["DOWNHILL_SKIING"],
+          "open": ["open", "forecast"],
+          "closed": ["closed", "out_of_period"],
+          "unknown": ["delayed", "stopped"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
+      "join": {
+        "left": {
+          "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
+          "root": "[*].trails",
+          "id": "id",
+          "name": "name",
+          "kind": "trailType"
+        },
+        "right": {
+          "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
+          "root": "[*].trails",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "kind": ["SKI_LIFT"]
+        },
+        "pistes": {
+          "kind": ["DOWNHILL_SKIING"],
+          "open": ["open", "forecast"],
+          "closed": ["closed", "out_of_period"],
+          "unknown": ["delayed", "stopped"]
+        }
+      }
+    }
+  ],
+  "license": "Le Grand Domaine / Labellemontagne et Domaine Skiable de Valmorel, données Lumiplan",
+  "notes": "Le Grand Domaine is one lift-linked area with two operators, so the file is a `parts` source: Saint-François-Longchamp (Labellemontagne) and Valmorel/Doucy/Celliers (Domaine Skiable de Valmorel). The joined status page is stfrancois.labellemontagne.com/fr/hiver/infos-station/ouverture-des-pistes, whose resort selector offers exactly these two ('St François Longchamp' 893, 'Valmorel' 884); its rows are filled client-side from the Lumiplan API that the page's own pistes component calls (/pois?resort=<id>), so the API is read directly. `root` is '[*].lifts' / '[*].trails' because the answer is one array per sector (Cote 2305, Lauziere, Roc Noir … / BEAUDIN, DOUCY/LANCHETTES, MADELEINE, PIERRAFORT MOTTET …) and reading one sector would report a fifth of the resort. Statuses: OPEN 'Ouvert', CLOSED 'Fermé', OUT_OF_PERIOD 'Fermé / Hors exploitation' (Valmorel before its 18 Dec opening), FORECAST 'Prévision d'ouverture', DELAYED 'Retardé', STOPPED 'Arrêté'. FORECAST is mapped to open on purpose: it is the operator's 'prévu ouvert' for the day and its own public counters (/lifts?resort=893 answers {open:6,total:15} while all six rows read FORECAST) count it as open, so mapping it to unknown would report 0 open every evening and trip the engine's 'open fell to 0' guard. DELAYED and STOPPED stay unknown: the lift is neither running nor shut for the season. The JSON reader cannot filter rows by field value, so each piste part reads the same feed through the `join` reader (left: id/name/trailType, right: id/openingStatus) purely to keep DOWNHILL_SKIING trails — without it the pedestrian loops, snowparks, boardercross, sledging hills, fun zones and ski-touring routes of the 'Piétons', 'Ski de randonnée' and 'Espaces Ludiques' sectors would be counted as pistes (SFL 46 rows instead of its own 37). For the same reason the lift rule inside those parts keeps SKI_LIFT, a type no trail carries, so it contributes nothing and the lifts come from the two json parts. Counts today: 15 lifts at Saint-François-Longchamp (6 forecast-open, 9 closed) and 31 at Valmorel/Doucy/Celliers (all out of period); 37 + 57 downhill pistes — the feeds' own totals, the queue's 59 lifts / 352 pistes are OSM counts. Lift type and piste difficulty are available in the feed (liftType / trailLevel) but the join reader only carries one kind field, so pistes stay null; liftType is filled on the lifts.",
+  "engine_needs": [
+    "A row filter for the JSON reader: keep only rows whose field equals one of a list of values (here obstacles: trailType = DOWNHILL_SKIING), so the same document does not have to be fetched twice through the join reader.",
+    "A second kind field per row: the join reader carries only one (used for trailType), so a piste's difficulty (trailLevel) and its type cannot both be published."
+  ]
+}

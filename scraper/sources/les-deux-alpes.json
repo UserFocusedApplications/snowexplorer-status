@@ -1,0 +1,36 @@
+{
+  "id": "les-deux-alpes",
+  "name": "Les Deux Alpes",
+  "scope": "Isère, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/45146739"],
+  "url": "https://live.aten-altitude.com/2alpes/index.php?lang=fr",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": ".divUpdateAfter",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.zoneRemontee div.secteurDetail",
+      "name": ["span.secteurDetailTitle", "text"],
+      "status": ["div.secteurDetail3 img", "@src"],
+      "open": ["statuts/o.png"],
+      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/p.png"],
+      "skip": "Grotte de glace"
+    },
+    "pistes": {
+      "rows": "div.zonePiste div.secteurDetail",
+      "name": ["span.secteurDetailTitle", "text"],
+      "status": ["div.secteurDetail3 img", "@src"],
+      "open": ["statuts/o.png"],
+      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/p.png"]
+    }
+  },
+  "license": "SATA Les 2 Alpes — report « Informations neige » ATEN (live.aten-altitude.com), embedded as an iframe on les2alpes.com/hiver/live/etat-des-pistes-en-live/",
+  "notes": "The official page on les2alpes.com only iframes the ATEN 'Informations neige' report; the iframe is server-rendered HTML and lists every sector at once (Bas des pistes, Vallée Blanche, Belle Etoile, Diable, Fée, Jandri 2600, Toura, Jandri 3200-3600, Ludique, Piéton/Ski de rando), so no JavaScript is needed. Rows are div.secteurDetail inside div.zoneRemontee (lifts) and div.zonePiste (pistes); the first div.secteurDetail3 img carries the state only as an image filename — statuts/o.png ouvert, p.png ouverture décalée, f.png fermé, m.png fermeture momentanée, n.png fermée pour la nuit. Everything but o.png counts as closed: a delayed opening is not an open lift (same choice as the Alpe d'Huez source), and an unrecognised image comes out unknown rather than wrong. 'Grotte de glace' sits in the lift table of Jandri 3200-3600 with the 'Divers' pictogram but is an ice cave, not a lift, so it is skipped by name. The ATEN report lists 37 lifts and 78 pistes; the operator's own skipass-2alpes.com widget counts 39 lifts in the same feed, while OSM carries 46 lift ways — the difference is historical/removed lifts, not a selector gap. skipass-2alpes.com itself embeds the same live data as an escaped JSON blob inside the Next.js flight payload, which the html engine cannot read, so the ATEN page is used instead. The page prints 'Mise à jour : dd/mm/yyyy hh:mm' in .divUpdateAfter."
+}

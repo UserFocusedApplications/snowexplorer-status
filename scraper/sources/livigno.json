@@ -1,0 +1,22 @@
+{
+  "id": "livigno",
+  "name": "Livigno",
+  "scope": "Lombardia, Italia — Alta Valtellina (Livigno, Mottolino, Carosello 3000)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/540676705"],
+  "url": "https://www.skipasslivigno.com/it/impianti-e-piste/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it,it-IT;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "div.one-col-title-text-resorts-table__resort",
+      "name": [".one-col-title-text-resorts-table__resort-name", "text"],
+      "status": [".one-col-title-text-resorts-table__resort-state", "@class"],
+      "open": ["resort-state--opened"],
+      "closed": ["resort-state--closed"]
+    }
+  },
+  "license": "Skipass Livigno — stato impianti in tempo reale",
+  "notes": "Pagina ufficiale del consorzio Skipass Livigno (Livigno, Mottolino, Carosello 3000): la tabella è già renderizzata nel HTML statico (WordPress/Elementor), la pagina non carica gli stati via JavaScript né da un endpoint XHR, quindi una GET semplice basta. Ogni impianto è un div.one-col-title-text-resorts-table__resort con numero, nome, icona del tipo e stato; lo stato non è testo ma solo la classe del div di stato (…--opened / …--closed, con icona icon-check / icon-chiudi), per questo si legge con [\"…resort-state\", \"@class\"]. Al 13/12/2026 la tabella dava 23/32 impianti aperti e 9 chiusi; la lista corrispondente su livigno.eu dava 22/31 (lo stesso elenco senza la Seggiovia Olympic Park), quindi i due riportano concordi. Attenzione: il sottotitolo H4 della pagina dice \"29/32 impianti aperti\", ma è un testo stagionale statico e non va usato come conteggio. La pagina elenca 32 impianti, non i 39 del bundle OSM: l'OSM conta anche tapis roulant e tratti separati (Carosello 3000 I e II, San Rocco 17a e 17b, Valandrea 29a e 29b), mentre l'operatore ne pubblica 32. Le piste compaiono solo in una tabella statica di 82 tracciati (con impianto di riferimento e difficoltà) senza alcuno stato di apertura: nessuna fonte pubblica lo stato per singola pista, quindi extract.pistes è omesso invece di inventare stati."
+}

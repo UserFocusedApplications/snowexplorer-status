@@ -1,0 +1,83 @@
+{
+  "id": "alta-badia",
+  "name": "Alta Badia",
+  "scope": "Dolomiten, Italien — Südtirol (Corvara, Colfosco, La Villa, San Cassiano, Badia)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/12342024"],
+  "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia",
+  "kind": "parts",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "pistes": {
+      "rows": "tr.f_entity-element",
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(1) svg", "@class"],
+      "open": ["icon-checked-circle"],
+      "closed": ["icon-not-checked-circle"]
+    }
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=1",
+      "lifts_urls": [
+        "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=1",
+        "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=2",
+        "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=3",
+        "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=4",
+        "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1524&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=5"
+      ],
+      "extract": {
+        "lifts": {
+          "rows": "tr.f_entity-element",
+          "name": ["td:nth-child(2)", "text"],
+          "status": ["td:nth-child(1) svg", "@class"],
+          "open": ["icon-checked-circle"],
+          "closed": ["icon-not-checked-circle"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=1"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=2"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=3"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=4"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=5"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=6"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=7"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=8"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia?tx_zeppelinlistdetailplugin_listdetailplugin%5Baction%5D=ajaxlist&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontroller%5D=ListDetailPlugin&tx_zeppelinlistdetailplugin_listdetailplugin%5Bcontent_uid%5D=1525&tx_zeppelinlistdetailplugin_listdetailplugin%5Bp%5D=9"
+    }
+  ],
+  "engine_needs": [
+    "pistes_urls: a list of pages read with the same piste rule, the way lifts_urls already works for lifts. The piste table holds 101 rows and paginates 12 at a time, so this file needs nine piste parts to read all of it."
+  ],
+  "license": "Resort's own report",
+  "notes": "Official status page https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia (also /en/open-lifts-snow-report-dolomites). The table is server-rendered with only the first 12 rows; the rest comes from the TYPO3 list-detail plugin's ajaxlist action, addressed by content_uid=1524 for lifts and 1525 for pistes plus [p]=page. The cHash is not enforced (the same request answers 200 without it), so the URLs are stable across deploys. Each row's state is an SVG icon in the first cell, not text: class 'icon-checked-circle' = Aperto, 'icon-not-checked-circle' = Chiuso; the class is read with @class and matched as a whole token so 'not-checked' cannot be mistaken for 'checked'. The full inventory is 54 lifts (45 open / 9 closed on 13 Dec 2026) and 101 pistes (75 / 26), exactly the 45/54 and 75/101 the page header totals; it includes the two Sponata/Piculin skibus rows and Falzarego-Lagazuoi, which the operator counts as lifts. Dolomiti Superski area; the Open Data Hub feed (source=dss, rawfilter=eq(Mapping.dss.regionId,\"3\")) carries only 47 of these lifts and 109 pistes and lags the website by a few statuses, so the resort's own page is used. Alta Badia is not readable from dolomitisuperski.com directly: that host answers 403 behind Cloudflare to a plain client."
+}

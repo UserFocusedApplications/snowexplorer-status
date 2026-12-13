@@ -1,0 +1,83 @@
+{
+  "id": "la-plagne",
+  "name": "La Plagne",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5994157"],
+  "url": "https://ouvertures.la-plagne.com/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "join",
+      "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+      "join": {
+        "left": {
+          "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+          "root": "poi[*].lifts",
+          "id": "id",
+          "name": "name",
+          "kind": "liftType"
+        },
+        "right": {
+          "url": "https://ouvertures.la-plagne.com/datas_dynamics.json",
+          "root": "poi[*].lifts",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        },
+        "pistes": {
+          "kind": ["TRAIL"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        }
+      }
+    },
+    {
+      "kind": "join",
+      "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+      "join": {
+        "left": {
+          "url": "https://ouvertures.la-plagne.com/datas_statics.json",
+          "root": "poi[*].trails",
+          "id": "id",
+          "name": "name",
+          "kind": "trailType"
+        },
+        "right": {
+          "url": "https://ouvertures.la-plagne.com/datas_dynamics.json",
+          "root": "poi[*].trails",
+          "id": "id",
+          "status": "openingStatus"
+        }
+      },
+      "extract": {
+        "lifts": {
+          "kind": ["SKI_LIFT"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        },
+        "pistes": {
+          "kind": ["DOWNHILL_SKIING"],
+          "open": ["OPEN"],
+          "closed": ["CLOSED"],
+          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+        }
+      }
+    }
+  ],
+  "license": "La Plagne official openings report (ouvertures.la-plagne.com)",
+  "engine_needs": [
+    "join: in a `parts` entry with only one of extract.lifts / extract.pistes, the missing list is filled with every joined row — select_rows() with no kind filter keeps all. Here each join part therefore carries a cross-type filter (TRAIL / SKI_LIFT) that matches nothing in its own document."
+  ],
+  "notes": "The official status page is a client-side widget (openingsApp.js) fed by two JSON documents on the same host: datas_statics.json carries names and types per sector (poi[*].lifts / poi[*].trails), datas_dynamics.json carries openingStatus per id. They are joined on the id, as for the La Plagne half of Paradiski. Only trailType DOWNHILL_SKIING is counted as a piste — the feed also lists nordic trails, pedestrian paths, snowshoe routes, ski touring and fun zones in the same trails array; the widget's own counter does the same. Status values seen: OPEN, CLOSED, FORECAST, OUT_OF_PERIOD; a planned opening or an out-of-period piste stays unknown. The feed lists 77 lifts across 12 sectors and 139 alpine pistes, which matches La Plagne's published domain figures; the 127/573 of the queue are the OSM relation's individual ways, not the operator's count."
+}

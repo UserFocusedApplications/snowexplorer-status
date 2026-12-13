@@ -1,0 +1,34 @@
+{
+  "id": "big-sky-resort",
+  "name": "Big Sky Resort",
+  "scope": "Montana, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1254863688"],
+  "url": "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": "liftsUpdated",
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    }
+  },
+  "license": "Big Sky Resort's own snow report (ReportPal feed)",
+  "notes": "Boyne Resorts runs Big Sky on its shared Next.js site; /snow-report redirects to /current-conditions, but the lift and trail list is filled client-side behind a spinner. The page's own XHR is this ReportPal feed (?resortName=bs&useReportPal=true), which answers plain JSON without login or special headers. Lifts sit in facilities.areas.area[*].lifts.lift (one list per mountain area, flattened by the [*]), trails in facilities.areas.area[*].trails.trail; status is the word Open/Closed and lift type is in `type`. numLiftsTotal is 40, matching the queue. Trails are the resort's own count (318, i.e. named runs, not OSM piste segments); a couple carry an empty status and come out unknown."
+}

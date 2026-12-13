@@ -1,0 +1,31 @@
+{
+  "id": "meribel",
+  "name": "Méribel",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/21355704"],
+  "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/meribel",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".prl__state-table-body > .prl__state-table-item:nth-child(1) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme"],
+      "unknown": ["prevision"]
+    },
+    "pistes": {
+      "rows": ".prl__state-table-body > .prl__state-table-item:nth-child(2) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme"],
+      "unknown": ["prevision"]
+    }
+  },
+  "license": "Les 3 Vallées live opening page",
+  "notes": "Méribel's own page on the shared Les 3 Vallées live report. The one table body holds five accordion items: 1 = Remontées (41 lifts), 2 = Pistes ski alpins (92 pistes), then pistes de luges, sentiers piétons and zones ludiques, which are sled runs and play areas and are deliberately not counted as ski pistes. Status words are the page's own four tags: Ouvert / Fermé / Prévision / Fermé (hors saison); 'ferme' covers both closed variants, and 'prevision' is listed under unknown because a forecast for later today is not an open lift (after closing time nearly the whole report reads Prévision). The page prints 41 lifts while the queue lists 50 — 41 is what the operator publishes for Méribel itself (the index page also says Remontées 15/41), so the missing nine are not on this page rather than lost by the selector. No operator timestamp is printed on the page. Some names carry a trailing dot ('Aigle.', 'Doron..') in the site's markup itself — a new-lift marker, left as-is."
+}

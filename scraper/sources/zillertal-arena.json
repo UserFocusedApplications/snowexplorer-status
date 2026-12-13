@@ -1,0 +1,55 @@
+{
+  "id": "zillertal-arena",
+  "name": "Zillertal Arena",
+  "scope": "Zell am Ziller, Gerlos, Königsleiten, Hochkrimml, Gerlosstein — Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539189765"
+  ],
+  "url": "https://zillertal.intermaps.com/zillertalarena/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "updated": "lastUpdate"
+  },
+  "license": "Zillertal Arena / intermaps live map data (interaktiver Pistenplan auf zillertalarena.com)",
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die zillertalarena.com unter /info-service/livecams-wetter/interaktiver-pistenplan/ einbettet (zillertal.intermaps.com/zillertalarena). Das Feed enthält alle fünf Teilgebiete (Zell am Ziller, Gerlos, Königsleiten, Hochkrimml, Gerlosstein) in einem Dokument: lifts[] (52) und slopes[] (85), jeweils mit popup.title, popup.status und popup.subtitle. Der json-Modus des Engines kann die verschachtelten popup-Pfade direkt lesen, deshalb kein Regex nötig. Abgleich mit der offiziellen Schneebericht-Seite am 13.12.2026: 36/52 Anlagen geöffnet — identisch mit dem Feed. Die 64 Lifte im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl. slopes[] enthält auch zwei Einträge mit subtitle 'Skirouten' (Skiwege), sie zählen als Pisten; lastUpdate (ISO, Europe/Vienna) wird als updated gelesen."
+}

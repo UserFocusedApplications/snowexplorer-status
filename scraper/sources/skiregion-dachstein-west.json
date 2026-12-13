@@ -1,0 +1,62 @@
+{
+  "id": "skiregion-dachstein-west",
+  "name": "Skiregion Dachstein West",
+  "scope": "Gosau, Russbach, Annaberg — Oberösterreich & Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/81685627"
+  ],
+  "url": "https://winter.intermaps.com/dachstein_west/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "Referer": "https://winter.intermaps.com/dachstein_west?lang=de"
+  },
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "unbekannt",
+        "in Vorbereitung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "unbekannt"
+      ]
+    }
+  },
+  "license": "Skiregion Dachstein West live status (intermaps data feed behind dachstein.at)",
+  "notes": "Der offizielle Lift- und Pistenstatus auf dachstein.at/de/winter/pistenplan-geoeffnete-anlagen wird clientseitig aus dem intermaps-Projekt dachstein_west gerendert; die Seite selbst enthält die Tabelle als server-gerendertes HTML, aber der Status steckt dort nur in SVG-Icons ohne Text. Der Feed https://winter.intermaps.com/dachstein_west/data?lang=de liefert Lifte (root 'lifts', 21 Anlagen) und Pisten (root 'slopes', 54 Einträge) mit popup.title, popup.status ('open'/'closed'/'unknown') und popup.subtitle (Lifttyp) bzw. popup.difficulty; lastUpdate steht top-level. Die 21 Lifte sind der tatsächliche Betriebsstand der Skiregion (Gosau/Russbach/Annaberg, A/E/G/R/Z-Anlagen) und decken sich mit der Tabelle auf dachstein.at; die in Portalen genannten 44 Lifte zählen zusätzliche Förderbänder, Übungslifte und Anlagen mit, die im Live-Status nicht einzeln geführt werden. 'routes' (Skitouren/Schneeschuhtrails) sind keine Pisten und bleiben außen vor. Lifte mit Sammelnamen wie 'G5-G7 Fredy-Land - 3 Förderbänder' entsprechen einer Zeile des Betreibers."
+}

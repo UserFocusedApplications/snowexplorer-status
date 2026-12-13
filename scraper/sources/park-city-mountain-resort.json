@@ -1,0 +1,31 @@
+{
+  "id": "park-city-mountain-resort",
+  "name": "Park City Mountain Resort",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/918681867"],
+  "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Park City Mountain terrain and lift status",
+  "notes": "Vail Resorts like Breckenridge: Akamai answers every plain HTTP request with a 1 867-byte block and the page is empty until its JavaScript runs, so kind browser renders it in Chromium. Lifts and trails both live in the same rendered document — the 'Pisten' tab is not a separate URL, the trailStatus widget is already in the DOM. Each row carries its state as the first icon class (icon-status-open / -closed on lifts, plus -hold for 'on hold' and -scheduled for a lift due to open later; both are neither open nor closed and map to unknown). A second icon in the same row names the lift type (icon-lift-*) or the trail difficulty (icon-status-beginner/-intermediate/…), always after the state, which is why the selector is pinned to the icon-status- prefix and only the first match is read. The lift name must be read from __title because the name cell also holds a hidden opening-hours span that renders as 'Invalid date - 4:00 PM'."
+}

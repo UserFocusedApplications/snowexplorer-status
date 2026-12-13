@@ -1,0 +1,61 @@
+{
+  "id": "folgaria",
+  "name": "Folgaria",
+  "scope": "Alpe Cimbra, Trentino, Italien — Folgaria-Fiorentini und Ski Center Lavarone",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/336229660"],
+  "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/impianti-ski-area-folgaria-fiorentini/120-0.html",
+  "kind": "parts",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/impianti-ski-area-folgaria-fiorentini/120-0.html",
+      "pistes_url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-skiarea-folgaria-fiorentini/48-0.html",
+      "extract": {
+        "lifts": {
+          "rows": "#SkiLiftContainer .tr.small",
+          "name": [".td.name .text", "text"],
+          "status": [".td.openclose .text span", "@class"],
+          "kind": ".td.type .text",
+          "open": ["opened"],
+          "closed": ["closed"]
+        },
+        "pistes": {
+          "rows": "#SkiSlopeContainer .tr.small",
+          "name": [".td.name .text", "text"],
+          "status": [".td.openclose .text span", "@class"],
+          "kind": ".td.type .text",
+          "open": ["opened"],
+          "closed": ["closed"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/impianti-ski-center-lavarone/159-0.html",
+      "pistes_url": "https://www.alpecimbra.it/it/ski-area-alpe-cimbra/ski-area-alpe-cimbra/piste-ski-center-lavarone/157-0.html",
+      "extract": {
+        "lifts": {
+          "rows": "#SkiLiftContainer .tr.small",
+          "name": [".td.name .text", "text"],
+          "status": [".td.openclose .text span", "@class"],
+          "kind": ".td.type .text",
+          "open": ["opened"],
+          "closed": ["closed"]
+        },
+        "pistes": {
+          "rows": "#SkiSlopeContainer .tr.small",
+          "name": [".td.name .text", "text"],
+          "status": [".td.openclose .text span", "@class"],
+          "kind": ".td.type .text",
+          "open": ["opened"],
+          "closed": ["closed"]
+        }
+      }
+    }
+  ],
+  "license": "Resort's own report — APT Alpe Cimbra (alpecimbra.it) SkiLift/Skislope tables",
+  "notes": "Die Statusseite des Betreibers ist alpecimbra.it (APT Alpe Cimbra, die Folgaria, Lavarone und Luserna vermarktet; folgariaski.com leitet dorthin um). Die Tabellen sind serverseitig gerendert (Destination.Data-Module SkiLift/Skislope: Codice, Tipo, Nome, Stato, Area), also kein JavaScript und kein API noetig. Vier Seiten: 'Impianti Ski Area Folgaria-Fiorentini' (120-0) und 'Impianti Ski Center Lavarone' (159-0) fuer Lifte, 'Piste Skiarea Folgaria-Fiorentini' (48-0) und 'Piste Ski Center Lavarone' (157-0) fuer Pisten; deshalb zwei parts, je eine Liftseite mit ihrer Pistenseite. Der Zustand steht nur in der Klasse des Icons in der Stato-Zelle ('statusicon opened' / 'statusicon closed'), gelesen mit @class; die Klasse steht ganz vorn, damit 'closed' nicht als 'open' gelesen wird. Stand 13 Dec 2026 19:56: 30/40 Lifte offen (23/26 Folgaria, 7/14 Lavarone) und 50/86 Pisten offen (42/64 + 8/22) — genau die 30/40 und 50/86, die skirama.it auf seiner Live-Karte fuer die Localita Alpe Cimbra Folgaria-Lavarone zeigt, also eine unabhaengige Bestaetigung. Die 42 Lifte / 149 Pisten aus der Queue sind Katalogzahlen (OSM/Skiresort); der Betreiber fuehrt live 40 Lifte und 86 Pisten, mehr Zeilen mit Status gibt es auf den Seiten nicht. dolomiti.it nennt die Liftnamen, aber keinen Status; dolomitisuperski.com und der Open-Data-Hub-Feed (source=dss) fuehren Folgaria nicht, weil die Skiarea zum Skirama Dolomiti Adamello Brenta gehoert und nicht zu Dolomiti Superski. Kein Betreiber-Zeitstempel auf der Seite."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mont-tremblant-resort",
+  "name": "Mont Tremblant Resort",
+  "scope": "Laurentides, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["way/671144531"],
+  "url": "https://www.mtnpowder.com/feed?resortId=4",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en,fr;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": ["open", "ouvert"],
+      "closed": ["closed", "hold", "fermé"],
+      "unknown": ["opening", "scheduled", "pending", "prévision", "prevision"]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": ["open", "ouvert"],
+      "closed": ["closed", "hold", "fermé"],
+      "unknown": ["opening", "scheduled", "pending", "prévision", "prevision"]
+    },
+    "updated": "SnowReport.LastUpdate"
+  },
+  "license": "Mountain report of Tremblant (mtnpowder widget feed)",
+  "notes": "Die offizielle Statusseite tremblant.ca/mountain-village/mountain-report steht hinter Incapsula und füllt sich erst im Browser; die Daten liefert der mtnpowder-Widget-Feed (resortId=4), den Tremblant selbst bewirtschaftet ('TELUS Mountain Info Report'). Er teilt den Berg in sechs MountainAreas (South Side, North Side, The Edge, Versant Soleil, Pedestrian Village, Alpine Touring & Snowshoeing) — ohne das [*] im root liest das Engine nur eine davon. Gelesen wird StatusEnglish ('open', 'closed', 'hold', 'closed_race_in_progress'), nicht Status: das ist der Anzeigetext der Seite und wechselt mit der Sprache. 'hold' gilt als geschlossen (der Berg hält die Piste zurück, gefahren werden kann sie nicht), 'closed_race_in_progress' trifft über 'closed'. open/opening stehen bewusst in unknown vor der open-Liste, damit ein 'opening_soon' nicht als offen durchgeht. Lifte: 15 im Feed (7 South Side, 3 North Side, 1 Edge, 2 Soleil, 2 Pedestrian Village inkl. Télécabine Casino Express und Cabriolet) — genau die TotalLifts des Betreibers; die 39 im Queue sind die OSM-Zählung. Pisten: 130 Zeilen, davon 15 aus 'Alpine Touring & Snowshoeing' (Touring: Yes, Aufstiegs- und Schneeschuhrouten), die der Betreiber nicht zu seinen 103 Pisten zählt; der JSON-Leser kann Zeilen nicht nach Feldwerten filtern, daher stehen sie mit im Dokument (siehe engine_needs). Auch sonst ist die Summe der Area-Listen höher als die 103 (South Side 47 statt 41, North Side 45 statt 40, Edge 8 statt 7): der Feed führt zusätzlich nicht gezählte Trails und Terrain Parks."
+}

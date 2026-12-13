@@ -1,0 +1,33 @@
+{
+  "id": "la-clusaz",
+  "name": "La Clusaz",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5994241"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["trail_opened", "trail_scheduled"],
+      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+    },
+    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, La Clusaz (Lumiplan)",
+  "engine_needs": [
+    "attr_regex: piste difficulty and lift type exist only as an icon filename (image/type/DOWNHILL_SKIING_BLUE.svg, image/type/GONDOLA.svg); a regex transform on an attribute read would expose them, otherwise kind stays null"
+  ],
+  "notes": "Official La Clusaz snow/opening bulletin served by Lumiplan; the link is the one laclusaz.com/ski/plan-des-pistes/ publishes as its 'plan en direct'. Server-rendered HTML: each row's state lives only in an icon filename, hence status reads @src of img[alt='statut ouverture']. The day bulletin (isSoir=false) shows the day's planned openings as 'Prévision' (lp_runway_trail_scheduled) and the evening bulletin the same rows as 'Ouvert' (lp_runway_trail_opened) with identical totals, so both are mapped to open — this reproduces the operator's own 'État du domaine' counters (22/24 lifts, 22/41 pistes today). 'Hors période' (out of season), 'Arrêt' (on hold) and 'Retardé' (delayed) mean the lift is not running and count as closed. The alpin massifs (Aiguille, Balme, Beauregard) carry their lifts and pistes in the same card: the lift rows are the ones whose img_type is a lift type, the piste rows the DOWNHILL_SKIING_* ones, so nordic trails, pedestrian loops, sledging hills and touring routes in the 'Pistes et activités' cards are not counted as pistes. La Clusaz has five massifs; Étale only appears once its sector opens (19/12), and Manigod publishes its own bulletin, so a full-season run lists more rows than the 25 lifts / 47 pistes in plan today. 'Riffroids.' keeps the operator's trailing dot; there is no regex to strip it. Lift type / piste difficulty are left null (see engine_needs)."
+}

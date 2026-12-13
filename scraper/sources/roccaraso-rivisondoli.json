@@ -1,0 +1,37 @@
+{
+  "id": "roccaraso-rivisondoli",
+  "name": "Roccaraso - Rivisondoli",
+  "scope": "Abruzzo, Italien — Alto Sangro: Aremogna, Pizzalto, Monte Pratello (Rivisondoli)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/1282432449"],
+  "url": "https://skipass.onsitesupport.it/api/stato.php",
+  "kind": "json",
+  "headers": { "Accept": "application/json" },
+  "extract": {
+    "lifts": {
+      "root": "data.impianti",
+      "name": "nome",
+      "status": "stato",
+      "kind": "tipo_nome",
+      "open": ["aperto", "aperta", "gara in corso", "gara_in_corso", "allenamento"],
+      "closed": ["chiuso", "chiusa"],
+      "unknown": ["in preparazione", "in_preparazione", "in manutenzione", "in_manutenzione", "disattivato"]
+    },
+    "pistes": {
+      "root": "data.piste",
+      "name": "nome",
+      "status": "stato",
+      "kind": "tipo_nome",
+      "open": ["aperto", "aperta", "gara in corso", "gara_in_corso", "allenamento"],
+      "closed": ["chiuso", "chiusa"],
+      "unknown": ["in preparazione", "in_preparazione", "in manutenzione", "in_manutenzione", "disattivato"]
+    },
+    "updated": "meta.last_update"
+  },
+  "engine_needs": [
+    "plausible(): every lift on this report is 'chiuso' outside opening hours (08:30-17:00 Europe/Rome), so any run after closing follows a daytime report of several open lifts and is rejected as 'open lifts fell from N to 0'. A source has no way to say that zero open is the expected night state — either skip the fall-to-zero check when the operator's stamp is outside the lift day, or allow a per-source flag such as \"zero_open_ok\": true."
+  ],
+  "license": "Resort's own report — Alto Sangro Skipass (roccaraso.net), data served by skipass.onsitesupport.it",
+  "notes": "roccaraso.net links its live status page to https://roccaraso.net/impianti-e-piste/index.html ('Stato Piste e Impianti'), a JavaScript shell that renders from https://skipass.onsitesupport.it/api/stato.php — that endpoint is the report used here. It answers one JSON document with data.impianti (23 lifts), data.piste (68 pistes) and data.strutture (29 facilities), each row carrying a 'stato' slug and a numeric 'num' plus 'zona' (Aremogna, Pizzalto, Montepratello). meta.last_update is the operator's stamp; the API caches for about 5 minutes (meta.source='cache', meta.cache_age_seconds) so the stamp can lag a few minutes behind the live board. 'stato' values seen: aperto, chiuso, in_preparazione, in_manutenzione, disattivato, gara_in_corso, allenamento — the planned/neutral ones are listed as unknown so a piste 'in preparazione' is neither open nor closed (the operator says every piste switches to in_preparazione after closing time for the groomers, which is why a night run shows 0 open lifts and mostly in_preparazione pistes). The row's 'attivo' 0/1 flag is a different thing (whether the lift/piste is enabled for the season) and is deliberately not used as the status. 'kind' is tipo_nome — the lift type (Seggiovia, Cabinovia, Skilift, Tapis roulant) and the piste difficulty (Azzurra, Rossa, Nera, Verde). Two lift names carry stray quote characters from the operator ('Paradiso1  e Paradiso 2\"', 'T2  \"Pizzalto-Gravare\"') and are passed through as written. Scope: the operator publishes the three connected areas only — 23 lifts and 68 pistes — while the OSM queue figure (50 lifts, 146 pistes) counts the whole mapped Alto Sangro including unconnected/abandoned lines and counted each piste twice in places; skiinfo.it on the same day reported 24 lifts / 67 pistes, matching this feed. Piste names are not unique ('Azzurra', 'Rossa', 'Direttissima' each appear twice in different zones); the engine's index-suffixed ids stay unique. Two operator notices sit in data.messaggi (technical snow warning, pedestrian-only gondola notice) and are not extracted — the engine has no field for them. The site answers HTTP/2 with a PROTOCOL_ERROR to some clients; the engine's urllib client uses HTTP/1.1 and reads it fine."
+}

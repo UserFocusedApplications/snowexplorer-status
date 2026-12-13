@@ -1,0 +1,57 @@
+{
+  "id": "silvretta-arena-ischgl-samnaun",
+  "name": "Silvretta Arena Ischgl/Samnaun",
+  "scope": "Ischgl, Galtür, Kappl, See (Paznaun, Tirol) und Samnaun (Graubünden) — Österreich/Schweiz",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/3508010"
+  ],
+  "url": "https://winter.intermaps.com/silvretta_arena/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5",
+    "Accept": "application/json"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.additional-info.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ]
+    },
+    "updated": "lastUpdate"
+  },
+  "license": "Silvrettaseilbahn AG / intermaps live map data (Pistenplan auf ischgl.com)",
+  "engine_needs": [
+    "A missing value on a dotted path becomes the literal string 'None' (extract_json does str(dig_one(...))). Three ski-route entries in the slopes array carry no 'additional-info.difficulty', so piste kind reads 'None' instead of null for them.",
+    "The slopes array mixes pistes and ski routes (11 rows have a 'Skirouten' subtitle); a filter on a popup field like 'subtitle' would be needed to report pistes only, which the json rule cannot express. All rows are kept because the operator's own 'Geöffnete Anlagen' slope tab lists them together."
+  ],
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die ischgl.com unter /de/winter/silvretta-arena/geoeffnete-anlagen als iframe einbettet (winter.intermaps.com/silvretta_arena). Die ischgl.com-Seite selbst ist server-gerendert (46 Lift-Zeilen ohne type-Parameter, 88 Pisten-Zeilen mit ?type=slope, Status nur als Icon-Klasse facilities-accordion-item__status-icon--open/--closed), aber sie liefert Lifte und Pisten nur auf zwei Requests und ohne Uhrzeit; der Feed liefert beides plus lastUpdate in einem Aufruf. Abgeglichen: 46 Lifte 34 offen / 12 zu und 88 Pisten 56 offen / 32 zu auf der Seite stimmen Status für Status mit dem Feed überein (0 Abweichungen). Der Feed enthält 89 Pisten-Zeilen, weil '34 Höllspitz - Bodenalpbahn Bergstation' doppelt publiziert ist (einmal mittel, einmal schwer) — der Operator selbst zählt sie getrennt, darum bleiben beide. Die 46 Lifte statt der 45 im App-Bundle ergeben sich aus L1 Twinliner und L2 Luftseilbahn (Samnaun), die der Betreiber in seiner Live-Liste mitzählt; gondle/bergfex nennen ebenfalls 46. Namen kommen aus popup.title (Pisten mit Nummer, Lifte mit Anlagenkürzel), der Lifttyp aus popup.subtitle, die Pistenschwierigkeit aus popup.additional-info.difficulty (leicht/mittel/schwer). lastUpdate (ISO, Europe/Vienna) landet als operatorUpdatedAt."
+}

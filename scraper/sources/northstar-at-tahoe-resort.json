@@ -1,0 +1,30 @@
+{
+  "id": "northstar-at-tahoe-resort",
+  "name": "Northstar at Tahoe Resort",
+  "scope": "Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/7095958"],
+  "url": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"]
+    }
+  },
+  "license": "Northstar California lift and terrain status",
+  "notes": "Vail Resorts, same platform as Breckenridge: Akamai answers every plain HTTP request with a 1 867-byte 'system cannot process your request' block, and the lift table only exists after the page's JavaScript has called cache.snow.com/api/TerrainApi/GetTerrainStatus (that endpoint rejects direct requests), so kind is browser. Rows carry the state as a class on the leading icon (icon-status-open / icon-status-closed); the second icon names the lift type (icon-lift-*) and is ignored. The name must come from the first .liftStatus__lifts__row__title span, because the opening hours sit in a second span with the identical class. The trails sit on the same page in seven area blocks (Lookout Mountain, Mt. Pluto, Northwest Territory, Terrain Parks, The Backside, Village at Northstar, plus an empty 'All Summer Terrain' panel), each trail row leading with its status icon and following it with the difficulty icon — both carry icon-status-*, so the selector takes the first match, which is the status. 19 lifts and 108 trails are the resort's own winter list; the queue's 41/149 come from OSM and include surface/other aerialways."
+}

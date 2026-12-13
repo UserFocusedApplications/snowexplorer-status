@@ -1,0 +1,31 @@
+{
+  "id": "lindvallen",
+  "name": "Lindvallen",
+  "scope": "Sälen, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/17961542"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/lindvallen/SimpleView/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "Skistar Sälen – lift- och piststatus",
+  "notes": "Sälen's weather page (/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/) renders client-side: each area tab carries a data-url like .../vader-och-backar/lindvallen/SimpleView/ that returns the finished HTML fragment. That fragment holds both lists — the lift block (div.lpvliftlistblock) and the piste block (div.lpvslopelistblock) — so one URL feeds both rules. Status is only in the class of div.c-lpv-list__item-status (--is-open / --is-closed); the visible text mixes in opening hours ('Öppen 9:00 – 15:30'), so the class is read instead of the text. Both lists repeat 'Avvikelser' (deviations) rows at the top — Örnen 1/2 for lifts, Lasse and SkiStar Snow Park Blue for pistes — which would duplicate those entries, so the group whose toggle has c-lpv-list__group-toggle--deviation is excluded with :not(:has(...)); the same lifts/pistes then appear once, in their type/difficulty group. Page header on 2026-12-13 reads '23 av 43 liftar' and '17 av 42 pister öppna för säsongen'. The lift header counts lifts open for the season, not today: 21 lifts carry --is-open right now, plus Örnen 1/2, which are 'Stängd pga tävling/träning' today but season-open — hence 23. On the piste side the 43 listed rows include Valletorget (the village square, listed under 'Övriga'), which the operator does not count in its 42. No operator timestamp is published, so 'updated' is omitted. The page uses the operator's own Swedish words (Öppen/Stängd), but the class is the language-independent state."
+}

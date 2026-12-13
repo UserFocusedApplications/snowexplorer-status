@@ -1,0 +1,38 @@
+{
+  "id": "wagrain",
+  "name": "Wagrain – Snow Space Salzburg",
+  "scope": "Salzburger Sportwelt / Ski amadé, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341994407"
+  ],
+  "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+  "pistes_url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+  "kind": "json_html",
+  "html_root": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8",
+    "X-Requested-With": "XMLHttpRequest"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.live-infos-table tbody tr",
+      "name": ["td.live-infos-table__name", "text"],
+      "status": [".live-infos-table__state use", "@xlink:href"],
+      "open": ["state-opened"],
+      "closed": ["state-closed"],
+      "unknown": ["state-preparation"]
+    },
+    "pistes": {
+      "rows": "table.live-infos-table tbody tr",
+      "name": ["td.live-infos-table__name", "text"],
+      "status": [".live-infos-table__state use", "@xlink:href"],
+      "open": ["state-opened"],
+      "closed": ["state-closed"],
+      "unknown": ["state-preparation"]
+    }
+  },
+  "license": "Ski amadé / Snow Space Salzburg Betriebsstatus (skiamade.com)",
+  "notes": "Quelle ist die Wagrain-Seite des Ski-amadé-Portals (Micado-gestützt, serverseitig gerendert). Der Lifte/Pisten-Umschalter ist ein AJAX-Formular: mit dem Header X-Requested-With: XMLHttpRequest und ajax=1 antwortet die Seite mit JSON {\"success\":true,\"html\":\"<Fragment>\"} (kind json_html, html_root html); ohne den Header kommt die komplette HTML-Seite zurück. Die Area ist auf der Wagrain-URL bereits 791, area muss nicht mitgeschickt werden. Der Status steckt nur im Sprite-Icon der Zeile (#state-opened / #state-closed / #state-preparation); die Zeilen sind für Desktop und Mobil doppelt vorhanden, deshalb liest name die Desktop-Zelle td.live-infos-table__name, wodurch die Mobil-Zeilen ohne Namen automatisch wegfallen. Ergebnis 21 Lifte und 37 Pisten (darunter die drei Attraktions-Zeilen SOKO Funslope Wagrain, Skimovie Wagrain und Wagrainis Winterwelt, die der Betreiber in derselben Pistenzabelle führt). Ein operator-Update-Zeitstempel steht nicht im Fragment. Hinweis zum OSM-Polygon way/341994407: es reicht westlich bis Alpendorf/St. Johann und enthält dortige Lifte (Gernkogelbahn, Hirschkogelbahn, Buchaubahn …); die haben ihre eigene Seite unter /de/skigebiete/12-gipfel-skiregion/stjohann/anlagen (area 808) und sind hier bewusst nicht enthalten, weil diese Datei die Wagrainer Anlagen abbildet."
+}

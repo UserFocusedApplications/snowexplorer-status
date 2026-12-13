@@ -1,0 +1,31 @@
+{
+  "id": "skiresort-cerna-hora-pec",
+  "name": "SkiResort Černá Hora – Pec",
+  "scope": "Krkonoše, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["relation/17566471"],
+  "url": "https://skiresort.cz/informace/lanovky-a-vleky",
+  "kind": "html",
+  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "table.sitour-table tbody tr",
+      "context": { "within": "table.sitour-table", "contains": "lanovky a vleky" },
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["span[class^='status-']", "@class"],
+      "open": ["status-1"],
+      "closed": ["status-2", "status-3"]
+    },
+    "pistes": {
+      "rows": "table.sitour-table tbody tr",
+      "context": { "within": "table.sitour-table", "contains": "sjezdovky" },
+      "name": null,
+      "status": ["span[class^='status-']", "@class"],
+      "open": ["status-2", "status-6"],
+      "closed": ["status-1", "status-3", "status-4", "status-5"]
+    }
+  },
+  "license": "SkiResort ČERNÁ HORA – PEC, provozní přehled",
+  "notes": "One page covers all six areas of the resort (Černá hora, Pec pod Sněžkou, Černý Důl, Velká Úpa, Svoboda nad Úpou, Malá Úpa); they are concatenated in the order the page prints them. Every block is a table.sitour-table and lifts and pistes are the same table class, so no selector separates them: the table's own thead word decides ('Lanovky a vleky' vs 'Sjezdovky') and the 'Další služby' tables fall through both rules. The state is only a coloured dot, a <span class=\"status-N\"> without text, so the status is read from the class list. The scale is not the same for the two table kinds, as the site's own CSS states (.sitour-table span.status-1 green; .sitour-table.sitour-lanovky span.status-2/6 green, status-1/3/4/5 red): lift status-1 = v provozu, status-2/3 = mimo provoz; piste status-2/6 = v provozu, status-1/3/4/5 = mimo provoz. Cross-checked against the resort's own news ('8.9 km of pistes open on Černá hora and in Pec pod Sněžkou'): the status-2 piste lengths of those two areas sum to 8.8 km, while summing any other status gives a number the resort never reports. Piste names are the whole row ('1a1 Ford Černohorská 1600m') because the code and the piste name sit in two separate cells and every row stays unique that way; a bare name cell repeats ('Ford Černohorská' appears twice). The page carries no operator timestamp. The page lists 50 lifts, matching the resort's own total."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "avoriaz",
+  "name": "Avoriaz",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/20949263"],
+  "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    },
+    "pistes": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    }
+  },
+  "license": "Portes du Soleil / SERMA live openings",
+  "notes": "The Portes du Soleil association publishes one server-rendered page per member station (same Woody/snowflake CMS as the Les Gets page). avoriaz1800/ is the whole Avoriaz domain: five sector cards (Chavanette/cubore, Lindarets/mossette, Super morzine, Plateau/station, Arare/hauts-forts), each with its own 'Pistes', 'Remontées mécaniques' and 'Liaisons' blocks, so rows are kept by the heading of the block they sit in. 'Liaisons' are cross-resort links and are deliberately not read as pistes. Status words: 'Ouverte' (open), 'Fermée' (closed), 'En préparation'. Preparation stays unknown: the same CMS prints 'Ouverte' on its open rows (Champery shows three such lifts right now), so 'En préparation' is the pre-opening state, not a synonym; the sector counters do count prepared rows in their numerator (they read 4/6 while four rows say 'En préparation'), which is why the totals should not be read as an open count. 35 lifts in total incl. Tph prodains 3s and the tapis, matching avoriaz.com's '35 ski lifts'; the queue's 48 and 393 look like OSM/association figures. avoriaz.com itself only embeds an iframe to avoriaz.digisnow.app (SvelteKit, no readable REST endpoint), so the association page is the source."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "are",
+  "name": "Åre",
+  "scope": "Jämtland, Schweden",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/17228758"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/are-by/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/hogzon/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/bjornen/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/duved-tegefjall/SimpleView/"
+    }
+  ],
+  "extract": {
+    "lifts": {
+      "rows": ".lpvliftlistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    },
+    "pistes": {
+      "rows": ".lpvslopelistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    }
+  },
+  "license": "Skistar's own lift and slope report",
+  "notes": "Skistar renders the lift/piste bulletin server-side per area; the tab container on /vader-och-backar/ carries only the four SimpleView fragment URLs, so the file is 'parts' — one part per area — because the engine reads pistes only from the last body of 'lifts_urls'. Status is read from the class of .c-lpv-list__item-status (--is-open / --is-closed), never from its text: that text is 'Öppen 9:30–16:30' for several lifts, and hours in the cell are exactly how a planned opening gets mistaken for an open lift. Every list starts with an 'Avvikelser' (disruptions) group that repeats lifts already listed in their type group; the :not(:has(...--deviation)) guard drops it, otherwise Bräckeliften is counted twice. The area headers ('9 av 16 liftar öppna för säsongen') are season-opening totals, not today's state — they even disagree with the per-type counters in the same block (3/5 + 1/6 + 1/3 + 1/1 + 1/1 = 7); the per-lift classes are the live status. Checked against the operator's own live counter on the overview page: 8/48 lifts and 14/92 pistes open, reproduced here as 8/48 and 14/93. The one extra piste row is '48,46,34 Valles Ski Adventure', a combined route listed under 'Övriga' that the counter does not count separately; 'Övriga' is kept because it also holds Garden, a lit park slope the counter does count. Åre by 16 lifts / 41 piste rows, Högzon 7/15, Björnen 13/18, Duved/Tegefjäll 12/19 — 48 lifts in total. The 59 in the queue is the OSM lift count, which includes non-Skistar and summer lifts."
+}

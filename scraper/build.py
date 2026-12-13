@@ -307,6 +307,11 @@ def extract_json(payload, rule: dict) -> list[dict]:
         name = "" if name is None else str(name).strip()
         if not name:
             continue
+        keep = rule.get("filter")
+        if keep and not any(
+            dig_one(item, field) in values for field, values in keep.items()
+        ):
+            continue
         raw = dig_one(item, rule.get("status", "status"))
         if isinstance(raw, bool):
             raw = "1" if raw else "0"
@@ -403,6 +408,10 @@ def extract_join(source: dict) -> list[dict]:
 
 def select_rows(rows: list[dict], spec: dict) -> list[dict]:
     """Apply a kind filter and the status words to joined rows."""
+    if not spec:
+        # A part that declares no lifts (or no pistes) contributes none. Without this the same
+        # joined rows landed in both lists, because an empty rule means "keep everything".
+        return []
     wanted = spec.get("kind")
     selected = []
     for row in rows:
@@ -470,9 +479,11 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     lift_urls = source.get("lifts_urls") or [source["url"]]
     call = {"headers": source.get("headers"), "method": source.get("method", "GET"), "body": source.get("body")}
     bodies = [fetch(url, **call) for url in lift_urls]
-    piste_body = bodies[-1]
-    if source.get("pistes_url"):
-        piste_body = fetch(source["pistes_url"], **call)
+    piste_bodies = [bodies[-1]]
+    if source.get("pistes_urls"):
+        piste_bodies = [fetch(url, **call) for url in source["pistes_urls"]]
+    elif source.get("pistes_url"):
+        piste_bodies = [fetch(source["pistes_url"], **call)]
 
     def rows_for(body: str, spec) -> list[dict]:
         if not spec:
@@ -493,7 +504,9 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
     lifts: list[dict] = []
     for body in bodies:
         lifts.extend(rows_for(body, rule.get("lifts")))
-    pistes = rows_for(piste_body, rule.get("pistes"))
+    pistes: list[dict] = []
+    for body in piste_bodies:
+        pistes.extend(rows_for(body, rule.get("pistes")))
 
     stamp = None
     updated = rule.get("updated")
@@ -507,7 +520,12 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
             if node is not None:
                 text = node.get_text(" ", strip=True)
                 match = re.search(updated.get("pattern", "(.+)"), text)
-                stamp = (match.group(1) if match else text).strip()
+                if match:
+                    # group(1) blows up when the pattern has no group — the README's own example
+                    # was one. Take the whole match in that case.
+                    stamp = (match.group(1) if match.re.groups else match.group(0)).strip()
+                else:
+                    stamp = text
         if not isinstance(stamp, str):
             stamp = None
 
@@ -571,7 +589,7 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
     }
 
 
-def plausible(document: dict, previous: dict | None) -> tuple[bool, str]:
+def plausible(document: dict, previous: dict | None, source: dict | None = None) -> tuple[bool, str]:
     """Reject extractions that look like a layout change rather than a report."""
     lifts = document["lifts"]
     if not lifts:
@@ -589,7 +607,9 @@ def plausible(document: dict, previous: dict | None) -> tuple[bool, str]:
     if previous and previous.get("lifts"):
         before = sum(1 for lift in previous["lifts"] if lift.get("status") == "open")
         after = document["counts"]["open"]
-        if before >= 3 and after == 0:
+        if before >= 3 and after == 0 and not (source or {}).get("zero_open_ok"):
+            # Some resorts close every lift outside operating hours, so the evening report is
+            # legitimately all-closed. They set zero_open_ok rather than have every night rejected.
             return False, f"open lifts fell from {before} to 0"
         if len(lifts) < len(previous["lifts"]) * 0.5:
             return False, f"lifts fell from {len(previous['lifts'])} to {len(lifts)}"
@@ -631,7 +651,7 @@ def main() -> int:
             except ValueError:
                 previous = None
 
-        ok, reason = plausible(document, previous)
+        ok, reason = plausible(document, previous, source)
         if not ok:
             failed += 1
             print(f"REJECT {source['id']}: {reason} — keeping the previous file", file=sys.stderr)

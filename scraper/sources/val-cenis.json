@@ -1,0 +1,33 @@
+{
+  "id": "val-cenis",
+  "name": "Val Cenis",
+  "scope": "Haute-Maurienne Vanoise, Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/332881926"],
+  "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "pistes_url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/150",
+  "extract": {
+    "lifts": {
+      "root": "data.feedContentElements",
+      "name": "props.name",
+      "status": "props.state",
+      "open": ["ouverture", "open"],
+      "closed": ["fermeture", "close"]
+    },
+    "pistes": {
+      "root": "data.feedContentElements",
+      "name": "props.name",
+      "status": "props.state",
+      "open": ["ouverture", "open"],
+      "closed": ["fermeture", "close"]
+    }
+  },
+  "license": "Bulletin d'ouverture officiel Val Cenis (SkiOnLive)",
+  "notes": "Le site valcenis.com renvoie vers SkiOnLive : skionlive.com/displayPage/151 (plan des remontées mécaniques) et /displayPage/150 (plan des pistes). Ces pages sont des applications React qui ne contiennent aucun statut dans le HTML ; elles chargent tout depuis l'API JSON api.skionlive.com/api/v1/external-skolbox/feed-content-preview/<page>. Le document est un plan interactif : chaque remontée ou piste y est un élément 'VariableElt' dont props.name porte le nom et props.state vaut 'open' ou 'close'. Les autres éléments du plan (MediaElt, ShapeElt, TextElt) n'ont pas de props.name et sont donc ignorés par la règle. Deux pages distinctes, d'où pistes_url : 151 = 28 remontées, 150 = 65 pistes, ce qui correspond exactement aux totaux du bulletin de la station (6 remontées à Termignon, 13 à Lanslevillard, 9 à Lanslebourg). Aucun horodatage d'exploitation n'est exposé par ces deux points d'accès : 'updated' est volontairement absent. Le fichier de la file d'attente annonce 44 remontées et 162 pistes (décompte OSM, plus large que le domaine exploité) ; le bulletin officiel n'en publie que 28 et 65."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "aletsch-arena",
+  "name": "Aletsch Arena",
+  "scope": "Riederalp, Bettmeralp, Fiesch — Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/1226018440"],
+  "url": "https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.report-connector__last-update",
+      "pattern": "Letzte Aktualisierung:\\s*(.+)"
+    },
+    "lifts": {
+      "rows": "div.report-connector__tile[data-element-type='lifts']",
+      "name": ["div.report-connector__tile-title-text", "@data-title"],
+      "status": ["div.report-connector__tile-status-text", "text"],
+      "kind": ["div.report-connector__tile-title-icon", "@title"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"],
+      "unknown": ["in Vorbereitung", "Vorbereitung"]
+    },
+    "pistes": {
+      "rows": "div.report-connector__tile[data-element-type='slopes']",
+      "name": ["div.report-connector__tile-title-text", "text"],
+      "status": ["div.report-connector__tile-status-text", "text"],
+      "kind": ["div.report-connector__tile-meta-info-difficulty", "text"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"],
+      "unknown": ["in Vorbereitung", "Vorbereitung"]
+    }
+  },
+  "license": "Aletsch Arena — Statusbericht Winter (Bergbahnen Aletsch Arena AG)",
+  "notes": "Single server-rendered page for the whole resort (Riederalp, Bettmeralp, Fiescheralp/Eggishorn), no JS or API needed. Every facility is a div.report-connector__tile; its data-element-type separates lifts from slopes, snowparks, hikes, crosscountry, tobogganings and pois, so the two rules select exactly their own type and nothing is counted twice. The status text is read from div.report-connector__tile-status-text only — the same tile also carries opening hours in div.report-connector__tile-meta-info ('9.00 – 16.30'), and reading the tile text would risk turning an hours note into a state. Operator vocabulary: 'offen' = open, 'geschlossen' = closed, 'ausser Betrieb' = out of operation (also counted as closed, the piste/lift is not skiable). The operator's own header counts say 'Anlagen 21 von 35 offen', 'Skipisten 0 von 121 offen'; the page publishes 35 lift tiles and 118 slope tiles (the 3-piste gap to the header is in the operator's count, not in the extraction — no additional slope tiles exist in the document). The queue's 46 lifts come from OSM and include installations the operator does not report. Lift names use data-title (unique, without the 'A1 -' line code); piste names use the visible text because the number ('83b Die Abfahrt', '3a Riederfurka') is what makes them unique. Lift type is the icon title ('Gondelbahn', 'Sesselbahn 4er', 'Skilift'), piste kind the difficulty text ('einfach', 'mittelschwer', 'schwer', 'Gelbe Piste (Skiroute)'). Last update stamp 'Letzte Aktualisierung: 13. Dezember 2026, 19.48 Uhr' is read into operatorUpdatedAt."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "les-arcs",
+  "name": "Les Arcs",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5994162"],
+  "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.LiveSkiLiftItem[data-item-type=lift]",
+      "name": [".LiveSkiLiftItem-name", "text"],
+      "status": [".LiveSkiLiftItem-status", "@data-status"],
+      "open": ["open", "forecast"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "li.LiveSkiLiftItem[data-item-type=trail][data-trail-type=DOWNHILL_SKIING]",
+      "name": [".LiveSkiLiftItem-name", "text"],
+      "status": [".LiveSkiLiftItem-status", "@data-status"],
+      "kind": ["", "@data-trail-color"],
+      "open": ["open", "forecast"],
+      "closed": ["closed"]
+    },
+    "updated": {
+      "selector": ".BlockHeaderLiveData-dates span",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} à [^<]*)"
+    }
+  },
+  "license": "Les Arcs live domain report (lesarcs.com)",
+  "notes": "Les Arcs' own report, the same server-rendered lesarcs.com page the Les Arcs part of paradiski.json reads: one li.LiveSkiLiftItem per lift and per trail. The state is data-status on the child span .LiveSkiLiftItem-status — the li itself only carries data-is-open, so a rule that reads the row's own data-status returns empty and every lift comes out unknown. 'forecast' is the operator's prediction for today outside operating hours and is counted as open, as in paradiski.json; a real future opening is published as data-status=closed with 'Ouverture prévue le …' in .LiveSkiLiftItem-message, so those lifts read closed until their date. The trail list also carries luge runs, snowparks, boardercross, the slalom stadium and fun-zone activities (museum, zipline, Snake Run); the rule keeps data-trail-type=DOWNHILL_SKIING only, whose 115 rows are all real pistes, and takes the piste colour as their kind. The lift list has 52 rows against 51 in the queue: the extra one is 'Snowpark', a surface lift the operator publishes among the lifts, and it is kept."
+}

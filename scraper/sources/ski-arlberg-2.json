@@ -1,0 +1,47 @@
+{
+  "id": "ski-arlberg-2",
+  "name": "Ski Arlberg",
+  "scope": "St. Anton, St. Christoph, Stuben, Zürs, Lech, Schröcken, Warth — Tirol & Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539407909"
+  ],
+  "url": "https://skiarlberg.intermaps.com/skiarlberg/data?lang=de",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\"lynx-type\":\"lift\",\"title\":\"(?P<name>[^\"]+)\".{0,400}?\"status\":\"(?P<status>[a-z_]+)\",\"id\":\"[^\"]*\",\"subtitle\":\"(?P<kind>[^\"]+)\"",
+      "flags": "s",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "pattern": "\"lynx-type\":\"slope\".{0,120}?\"title\":\"(?P<name>[^\"]+)\".{0,400}?\"status\":\"(?P<status>[a-z_]+)\"",
+      "flags": "s",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Ski Arlberg live status (intermaps data feed behind the official skiarlberg.at live pages)",
+  "notes": "Second Ski Arlberg source: way/539407909 is the second OSM object of the area, while relation/9062040 is read by ski-arlberg.json. Both objects sit on the same intermaps feed, so the rule is the one from ski-arlberg.json verbatim — only id and osmIDs differ. The feed covers all six sub-areas (St. Anton, St. Christoph/Stuben, Zürs, Lech/Oberlech, Warth-Schröcken) in one document: 85 lifts and 199 pistes, matching the 85/204 the operator quotes; the queue's 81 lifts / 488 pistes count OSM members, not the operator's published list. The official page https://www.skiarlberg.at/de/live-infos/anlagen only server-renders 10 table rows per region and paginates the rest through a POST-only endpoint (/de/live-info/table/lifts, GET answers 405), which the engine cannot call, so the rule reads the intermaps data feed that page's map and table are built from. kind is text because the JSON is deeply nested (popup.title / popup.status) and the engine's json reader only looks at flat keys; the regex keys off the stable popup serialisation order (lynx-type, title, …, status, id, subtitle). The feed's lastUpdate string is boilerplate that can read 'Skigebiet derzeit geschlossen … nächstes Update 08:00' outside operating hours while the individual lift statuses still carry the day's final state, so do not read it as a closed resort. Keep both files in step when the feed changes."
+}

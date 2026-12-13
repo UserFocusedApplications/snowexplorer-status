@@ -1,0 +1,31 @@
+{
+  "id": "les-trois-vallees",
+  "name": "Les Trois Vallées",
+  "scope": "Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/3545276"],
+  "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": ".prl__accordion-body--padding-less .prl__state-table-body > .prl__state-table-item:nth-child(1) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme", "hors saison"],
+      "unknown": ["prevision"]
+    },
+    "pistes": {
+      "rows": ".prl__accordion-body--padding-less .prl__state-table-body > .prl__state-table-item:nth-child(2) .prl__state-track-item",
+      "name": [".prl__state-track-label-container span", "text"],
+      "status": [".prl__state-track-tag .tag", "text"],
+      "open": ["ouvert"],
+      "closed": ["ferme", "hors saison"],
+      "unknown": ["prevision"]
+    }
+  },
+  "license": "Les 3 Vallées live opening page",
+  "notes": "One page carries the whole domaine: four massif tables (Courchevel, Méribel, Les Menuires/Saint-Martin, Val Thorens/Orelle), each with a 'Remontées' and a 'Pistes ski alpins' accordion. The live tables are the only ones under .prl__accordion-body--padding-less; the six 'Départ …' access tables above them use .prl__accordion-column and hold routes, not lifts. Within each table the items always run Remontées, Pistes ski alpins, Pistes de luges, Sentiers piétons, Zones ludiques, so nth-child(1)/(2) picks the two alpine lists; a section reorder would need a new selector. 'Prévision' is the forecast for the next operating day (checked at 19:52 local: every lift still Prévision while the counters count them as open) and stays unknown, as in val-thorens.json; 'Fermé (hors saison)' is closed; 'Ouverture partielle' matches 'ouvert' and is counted open. Operator reports 158 lifts and 383 alpine pistes (57+41+31+29); the queue's 231 lifts / 2022 pistes are OSM way counts and larger than the operator's totals."
+}

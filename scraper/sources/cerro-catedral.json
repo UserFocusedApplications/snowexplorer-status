@@ -1,0 +1,56 @@
+{
+  "id": "cerro-catedral",
+  "name": "Cerro Catedral",
+  "scope": "Río Negro, Argentinien (Patagonien)",
+  "country": "ar",
+  "timezone": "America/Argentina/Salta",
+  "osmIDs": [
+    "way/28707473"
+  ],
+  "url": "https://ws.busplus.com.ar/centrosesqui/partediario/estados?Centro=CA",
+  "kind": "json",
+  "headers": {
+    "PUBLIC-KEY": "ij877HGyh74U&mmwsYH",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "es-AR,es;q=0.9",
+    "Origin": "https://catedralaltapatagonia.com",
+    "Referer": "https://catedralaltapatagonia.com/"
+  },
+  "extract": {
+    "lifts": {
+      "root": "[*].Medios",
+      "name": "Nombre",
+      "status": "EstadoEsquiadores",
+      "open": [
+        "normal",
+        "condicional",
+        "cond. sólo expertos",
+        "cond. restringido menores",
+        "habilitado",
+        "abierto"
+      ],
+      "closed": [
+        "cerrado"
+      ]
+    },
+    "pistes": {
+      "root": "[*].Pistas",
+      "name": "Nombre",
+      "status": "EstadoEsquiadores",
+      "open": [
+        "abierta",
+        "regulares"
+      ],
+      "closed": [
+        "cerrada"
+      ]
+    }
+  },
+  "license": "Cerro Catedral / Catedral Alta Patagonia – parte diario (ws.busplus.com.ar)",
+  "engine_needs": [
+    "A field spec that reads the first non-empty of two paths — a lift here has EstadoEsquiadores (skiers) and EstadoPeatones (summer sightseeing), and in the off-season only the pedestrian column carries a state.",
+    "`updated` is only read from the first body of `lifts_urls`; this operator stamps the report in a separate 65-byte endpoint (…/partediario/versiones/estado?Centro=CA, UltimaActualizacion), which cannot be read without adding a URL the lift rule has to tolerate.",
+    "The lift count is seasonal (~25 off-season, more in winter), so the 'lifts fell by half' plausibility check can reject the first spring run against a winter file."
+  ],
+  "notes": "The public page https://catedralaltapatagonia.com/parte-de-nieve/ is a Vite/React single-page app that loads this JSON feed; there is no static HTML with lift names. The feed is a list of four sectors (BASE/Nubes/Séxtuple/Amancay), each with Medios, Pistas, Areas, Paradores; the [*] wildcard flattens them. Status vocabulary comes from .../partediario/referencias?Centro=CA: lifts are Cerrado/Normal/Condicional/Cond. sólo expertos/Cond. restringido menores, pistes Cerrada/Abierta/Regulares — the conditional states are operating with restrictions and count as open. Only EstadoEsquiadores is read; the separate EstadoPeatones column is the summer sightseeing state. The endpoint answers 403 without the PUBLIC-KEY header and a browser-like Origin/Referer (a bare curl UA is enough to be refused). Counts are seasonal: the off-season report of 2026-11-13 carries 25 lifts and 60 pistes (the resort is advertised with 49 lifts, but maestros?Centro=CA lists 27 medios of which two are inactive, so the report is the resort's own current inventory) and closed everywhere, which is the real state, not a broken extraction. Cable Carril stays unknown on purpose: a pedestrian-only gondola with no EstadoEsquiadores."
+}

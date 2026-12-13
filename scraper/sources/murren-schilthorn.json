@@ -1,0 +1,31 @@
+{
+  "id": "murren-schilthorn",
+  "name": "Mürren/Schilthorn",
+  "scope": "Berner Oberland, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/599438589"],
+  "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
+  "kind": "text",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\"id\":\"muerren_schilthorn_lift_[^\"]*\",\"name\":\"(?P<name>[^\"]+)\",\"liftType\":\"(?P<kind>(?!AVALANCHE_INFO\")[A-Z_0-9]+)\",\"status\":\"(?P<status>[A-Z]+)\"",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["UNAVAILABLE"]
+    },
+    "pistes": {
+      "pattern": "\"id\":\"muerren_schilthorn_track_[^\"]*\",\"name\":\"(?P<name>[^\"]+)\",\"(?:difficulty\":\"[^\"]*\",)?\"trackType\":\"(?P<kind>PISTE_EASY|PISTE_MEDIUM|PISTE_HARD|PISTE_VARIANT|VALLEY_RUN)\",\"lengthInMeter\":[^,]*,(?:\"info\":\"(?:[^\"\\\\]|\\\\.)*\",)?\"status\":\"(?P<status>[A-Z]+)\"",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["UNAVAILABLE"]
+    },
+    "updated": "lastUpdated"
+  },
+  "license": "Jungfraubahnen / Schilthornbahn live report (jungfrau.ch)",
+  "notes": "The status page is https://www.jungfrau.ch/de-ch/live/pistendaten/?resort=muerren_schilthorn; it is a Nuxt app whose whole content comes from /api/live-data/resort?locale=de. That feed carries all three Jungfrau ski areas in one document (Grindelwald-Wengen, Grindelwald-First, Mürren-Schilthorn) and the resort query parameter is ignored server-side — the page filters client-side. The engine cannot select an array element by a field value, so this file reads the raw JSON as text and anchors both patterns on the Mürren lift/track id prefix (muerren_schilthorn_lift_ / _track_), which cannot pick up another area's rows even if the resort order changes. The avalanche scale rows travel as lifts of type AVALANCHE_INFO (gering/mässig/erheblich/gross/sehr gross) and are excluded by a negative lookahead. Lifts include the Lauterbrunnen valley transport (funiculars and tramways) that the operator reports as lifts; showInReport hides them from its own 13-lift count but they carry status. Pistes are the PISTE_* and VALLEY_RUN tracks only — the same feed also holds 15 hiking trails, 6 fun slopes and 3 toboggan runs, which are not pistes."
+}

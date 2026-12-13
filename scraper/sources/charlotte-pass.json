@@ -1,0 +1,125 @@
+{
+  "id": "charlotte-pass",
+  "name": "Charlotte Pass",
+  "scope": "New South Wales, Australien",
+  "country": "au",
+  "timezone": "Australia/Sydney",
+  "osmIDs": [
+    "way/1360038350"
+  ],
+  "url": "https://charlottepass.com.au/on-mountain/",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "en"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "pistes": {
+          "rows": "div.dvmd_tm_tblock",
+          "name": [
+            "div.dvmd_tm_rhead h6",
+            "text"
+          ],
+          "status": [
+            "div.dvmd_tm_tdata.dvmd_tm_col_4",
+            "text"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "<li class=\"et_pb_tab_0[^\"]*\"><a href=\"#\">(?P<name>[^<]+)</a></li>.*?<div class=\"et_pb_tab et_pb_tab_0[^\"]*\">.*?Lift Status:\\s*(?P<status>[A-Za-z]+)",
+          "flags": "s",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "CLOSE"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "<li class=\"et_pb_tab_1[^\"]*\"><a href=\"#\">(?P<name>[^<]+)</a></li>.*?<div class=\"et_pb_tab et_pb_tab_1[^\"]*\">.*?Lift Status:\\s*(?P<status>[A-Za-z]+)",
+          "flags": "s",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "CLOSE"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "<li class=\"et_pb_tab_2[^\"]*\"><a href=\"#\">(?P<name>[^<]+)</a></li>.*?<div class=\"et_pb_tab et_pb_tab_2[^\"]*\">.*?Lift Status:\\s*(?P<status>[A-Za-z]+)",
+          "flags": "s",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "CLOSE"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "<li class=\"et_pb_tab_3[^\"]*\"><a href=\"#\">(?P<name>[^<]+)</a></li>.*?<div class=\"et_pb_tab et_pb_tab_3[^\"]*\">.*?Lift Status:\\s*(?P<status>[A-Za-z]+)",
+          "flags": "s",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "CLOSE"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "<li class=\"et_pb_tab_4[^\"]*\"><a href=\"#\">(?P<name>[^<]+)</a></li>.*?<div class=\"et_pb_tab et_pb_tab_4[^\"]*\">.*?Lift Status:\\s*(?P<status>[A-Za-z]+)",
+          "flags": "s",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "CLOSE"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Charlotte Pass snow report (/on-mountain/)",
+  "notes": "The lift report is a Divi tab widget: the five lift names sit in ul.et_pb_tabs_controls and each pane carries only 'Lift Status: CLOSED', with no lift name inside it, so CSS cannot pair a control with its pane. One text part per tab, anchored on the tab index (et_pb_tab_0 ... et_pb_tab_4): the name is read from control N and the status from pane N, so reordering the tabs is harmless, but a sixth lift would not be read and a change of the Divi class names breaks all five. The tab-4 pane also holds a stray '<p>OPEN</p>' above the heading; the pattern matches 'Lift Status:' first and ignores it. Pistes: one table per lift (Run Name / Rating / Groomed / Run Condition / Run Status). The first row block of each table also carries the header cells, so status is read from div.dvmd_tm_tdata.dvmd_tm_col_4 (header cells are dvmd_tm_chead), otherwise the first run of every lift would read the word 'Run Status'; header-only blocks have no name and are dropped. December 2026 is off-season: 'Lifts open 0', every row CLOSED, the page says 'Closed for the Winter 2026 season', last updated 27 October 2026.",
+  "engine_needs": [
+    "A 'tabs' shape: rows = pane selector plus name from the matching tab-control label, so a Divi tab widget (lift status per tab, lift name only in the tab nav) does not need one hard-coded text pattern per tab index.",
+    "kind 'parts' drops the operator timestamp: 'updated' is only read in the single-url branch, so the page's 'Last updated: 27 October 2026' cannot be carried through a multi-part source."
+  ]
+}

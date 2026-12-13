@@ -1,0 +1,30 @@
+{
+  "id": "ponte-di-legno-passo-tonale",
+  "name": "Ponte di Legno - Passo Tonale",
+  "scope": "Ponte di Legno, Temù, Passo Tonale e Ghiacciaio Presena — Lombardia/Trentino, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/542235880"],
+  "url": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/impianti/",
+  "pistes_url": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "tr.pagina-live-overview__row",
+      "name": ["td[data-label='Nome']", "text"],
+      "status": ["", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    },
+    "pistes": {
+      "rows": "tr.pagina-live-overview__row",
+      "name": ["td[data-label='Nome']", "text"],
+      "status": ["", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"]
+    }
+  },
+  "license": "Pontedilegno-Tonale — stato impianti e piste (pontedilegnotonale.com)",
+  "notes": "Pagina ufficiale, renderizzata lato server: il curl riceve già tutte le righe, nessun JavaScript necessario. Lo stato non è testo ma un'icona SVG dentro td[data-label='Stato']: l'unica informazione leggibile è la classe della riga (tr.pagina-live-overview__row) che vale 'is-open' oppure 'is-closed'. Per questo lo stato si legge con [\"\", \"@class\"] sulla riga: status_attr 'class' farebbe crashare il motore, perché node.get('class') restituisce una lista e folded() chiama .strip() su di essa. Le tabelle sono quattro per pagina (Temù, Ponte di Legno, Passo Tonale, Ghiacciaio Presena) e tutte usano lo stesso markup, quindi un solo selettore le prende tutte: 29 impianti e 46 piste pubblicati dall'operatore, coerenti con i contatori in cima alla pagina (25/29 impianti, 25/46 piste il 13/12/2026). I numeri della coda (42 impianti, 127 piste) sono conteggi OSM, che includono singoli tratti/segmenti e impianti non elencati nel report; il report dell'operatore è l'unica fonte di stato, quindi l'app vedrà 29 impianti nominati e non 42. La pagina non espone un timestamp di aggiornamento. Nessun nome duplicato tra gli impianti; tra le piste alcuni nomi si ripetono tra aree (es. 'La Croce', 'Variante Paradiso'), ma gli id generati sono per indice e restano unici."
+}

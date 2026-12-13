@@ -1,0 +1,49 @@
+{
+  "id": "trysil",
+  "name": "Trysil",
+  "scope": "Innlandet, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["way/1210019615"],
+  "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/",
+  "kind": "parts",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/turistsentret/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/skihytta/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/hoyfjellssentretfagerasen/SimpleView/"
+    },
+    {
+      "kind": "html",
+      "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/hogegga/SimpleView/"
+    }
+  ],
+  "extract": {
+    "lifts": {
+      "rows": ".lpvliftlistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    },
+    "pistes": {
+      "rows": ".lpvslopelistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
+      "name": [".c-lpv-list__item-name", "text"],
+      "status": [".c-lpv-list__item-status", "text"],
+      "open": ["åpen", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    }
+  },
+  "license": "SkiStar Trysil live status (skistar.com)",
+  "notes": "SkiStar publishes Trysil as four area tabs (Turistsenteret, Skihytta, Høyfjellsenteret/Fageråsen, Høgegga), each an HTML fragment under .../var-og-bakker/<area>/SimpleView/; the engine's single pistes_url cannot reach all four, so the source is kind=parts and each part inherits the same extract rule. The overview page (url) is only the human entry point. Each area repeats 'Avvik' (deviation) groups that duplicate lifts/pistes already listed in their type group, hence the :not(:has(.c-lpv-list__group-toggle--deviation)); without it Høgegga's Høgegga lift appears twice. Pistes are limited to the coloured difficulty groups; the 'Andre' group holds the snowparks (Fun Ride, Snowpark), which are not pistes. Norwegian status words: Åpen / Delvis åpen / Nedre del er åpen / Åpen fra Topp Gondol = open, Stengt (also Stengt pga konkurranse/trening) = closed. The status cell may carry opening hours after the word (Åpen 9:00 – 15:30), so a planned opening is covered by the unknown words. The page currently lists 40 lifts in total (5 open) while the queue's nominal 42 includes two lifts the report does not carry; piste rows are 79 vs the page's own 72 header count because a few unnumbered/extra runs are listed in the difficulty groups."
+}
