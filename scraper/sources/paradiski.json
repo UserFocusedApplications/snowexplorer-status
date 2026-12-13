@@ -4,10 +4,14 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5994227"],
+  "osmIDs": [
+    "relation/5994227"
+  ],
   "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
   "kind": "parts",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "html",
@@ -15,17 +19,43 @@
       "extract": {
         "lifts": {
           "rows": "li.LiveSkiLiftItem[data-item-type=lift]",
-          "name": [".LiveSkiLiftItem-name", "text"],
-          "status": ["", "@data-status"],
-          "open": ["open", "forecast"],
-          "closed": ["closed"]
+          "name": [
+            ".LiveSkiLiftItem-name",
+            "text"
+          ],
+          "status": [
+            ".LiveSkiLiftItem-status",
+            "@data-status"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "forecast"
+          ]
         },
         "pistes": {
           "rows": "li.LiveSkiLiftItem[data-item-type=trail]",
-          "name": [".LiveSkiLiftItem-name", "text"],
-          "status": ["", "@data-status"],
-          "open": ["open", "forecast"],
-          "closed": ["closed"]
+          "name": [
+            ".LiveSkiLiftItem-name",
+            "text"
+          ],
+          "status": [
+            ".LiveSkiLiftItem-status",
+            "@data-status"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "forecast"
+          ]
         }
       }
     },
@@ -49,9 +79,15 @@
       },
       "extract": {
         "lifts": {
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST"]
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST"
+          ]
         }
       }
     },
@@ -75,13 +111,20 @@
       },
       "extract": {
         "pistes": {
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST"]
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST"
+          ]
         }
       }
     }
   ],
   "license": "Les Arcs live domain page and La Plagne opening data",
-  "notes": "Paradiski has no shared status bulletin: paradiski.com is a tourism site and the Lumiplan bulletin answers 'indisponible' for it. Les Arcs publishes its half as server-rendered HTML, La Plagne as two JSON documents joined on the lift id. 'forecast' on Les Arcs is today's prediction outside operating hours, verified against lifts open late — it is counted as open; a real future opening carries data-status=closed with 'Ouverture prévue le …'. La Plagne's FORECAST stays unknown."
+  "notes": "Paradiski has no shared status bulletin: paradiski.com is a tourism site and the Lumiplan bulletin answers 'indisponible' for it. Les Arcs publishes its half as server-rendered HTML, La Plagne as two JSON documents joined on the lift id. 'forecast' on Les Arcs is today's prediction outside operating hours and stays unknown, because the operator's own counters (3/52 lifts open) do not count it as open either — the status sits on span.LiveSkiLiftItem-status, not on the row, and reading the row left all 185 badges empty. La Plagne's FORECAST stays unknown.",
+  "zero_open_ok": true
 }
