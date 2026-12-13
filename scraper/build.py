@@ -154,17 +154,29 @@ def pick(node, spec) -> str:
         if found is None:
             return ""
         mode = rest[0] if rest else "text"
-        if mode == "text":
-            return found.get_text(" ", strip=True)
-        if mode.startswith("@"):
+        # A third element turns the read into a regex extraction. Lumiplan boards carry the lift
+        # type and the piste colour only in the icon filename (image/type/CHAIRLIFT.svg,
+        # image/type/DOWNHILL_SKIING_RED.svg), so the value has to be cut out of an attribute.
+        extract = rest[1] if len(rest) > 1 else None
+        if mode == "html":
+            value = str(found)
+        elif mode == "text":
+            value = found.get_text(" ", strip=True)
+        elif mode.startswith("@"):
             value = found.get(mode[1:], "")
             # BeautifulSoup hands back `class` as a list; the rule compares words, so join it.
             if isinstance(value, list):
-                return " ".join(value)
-            return value or ""
-        if mode == "html":
-            return str(found)
-        return found.get_text(" ", strip=True)
+                value = " ".join(value)
+            value = value or ""
+        else:
+            value = found.get_text(" ", strip=True)
+        if extract:
+            match = re.search(extract, value)
+            if not match:
+                return ""
+            # group(1) blows up when the pattern has no group, so fall back to the whole match.
+            return (match.group(1) if match.re.groups else match.group(0)).strip()
+        return value
     return ""
 
 

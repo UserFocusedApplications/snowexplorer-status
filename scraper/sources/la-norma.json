@@ -4,28 +4,75 @@
   "scope": "Maurienne, Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/4675075"],
+  "osmIDs": [
+    "relation/4675075"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-norma&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"],
-      "unknown": ["trail_scheduled"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "unknown": [
+        "trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ]
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"],
-      "unknown": ["trail_scheduled"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "unknown": [
+        "trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ]
     },
-    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
   },
   "license": "Bulletin météo & d'ouverture du domaine, La Norma (Lumiplan)",
   "engine_needs": [

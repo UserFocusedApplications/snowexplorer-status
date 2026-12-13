@@ -111,6 +111,12 @@ the evening report looks like the collapse the plausibility check rejects.
 A resort that publishes pistes without lifts — Loveland's trail report has no lift table at all —
 sets `"allow_no_lifts": true` and ships a piste-only report.
 
+A third element in a field spec is a regex extraction: `["img.img_type", "@src",
+"image/type/([A-Z_]+)\\.svg"]` reads the attribute and keeps group 1. Lumiplan and Lumiplay boards
+carry the lift type and the piste colour only in the icon filename — `image/type/CHAIRLIFT.svg`,
+`image/type/DOWNHILL_SKIING_RED.svg` — and without this the report has no lift type and no piste
+difficulty at all.
+
 Two smaller switches:
 
 - `"method": "POST"` with `"body": { … }` sends a JSON body — Serre-Chevalier's widget answers only a
