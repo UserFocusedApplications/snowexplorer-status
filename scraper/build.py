@@ -716,15 +716,23 @@ def main() -> int:
     index_entries = []
     for path in files:
         source = json.loads(path.read_text(encoding="utf-8"))
+        target = out_dir / f"{source['id']}.json"
         try:
             lifts, pistes, stamp = read_source(source)
         except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError) as error:
             failed += 1
             print(f"FAIL {source['id']}: {error}", file=sys.stderr)
+            # A failed fetch must not drop the resort from the index and the bundle. The previous
+            # report is still on disk and still true as of its own timestamp; leaving it out made
+            # the app show two resorts as having no data at all.
+            if target.exists():
+                try:
+                    index_entries.append(summarise(json.loads(target.read_text(encoding="utf-8"))))
+                except ValueError:
+                    pass
             continue
 
         document = build_document(source, lifts, pistes, stamp, now)
-        target = out_dir / f"{source['id']}.json"
         previous = None
         if target.exists():
             try:
