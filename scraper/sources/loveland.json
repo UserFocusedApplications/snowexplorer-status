@@ -4,21 +4,36 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": [],
+  "osmIDs": [
+    "way/184326673",
+    "way/184326663"
+  ],
   "url": "https://skiloveland.com/trail-lift-report/",
   "kind": "html",
   "allow_no_lifts": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "pistes": {
-      "rows": "table.tablepress tbody tr",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(2) img", "@src"],
-      "open": ["icon_open"],
-      "closed": ["icon_closed"],
+      "rows": "table.tablepress:has(th:-soup-contains('DIFFICULTY')) tbody tr",
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2) img",
+        "@src"
+      ],
+      "open": [
+        "icon_open"
+      ],
+      "closed": [
+        "icon_closed"
+      ],
       "skip": "^\\s*$"
     }
   },
   "license": "Loveland trail and lift report",
-  "notes": "Geo-blocked outside the US: from a German connection every path answers 403, including robots.txt, so this rule is only testable in the GitHub runner. The page carries its pistes in thirteen TablePress tables with the columns DIFFICULTY, STATUS, NAME, GROOMING, LOCATION; the STATUS cell holds no text at all, only an icon image, so the state is read from the image filename. There is no per-lift table on this page, hence allow_no_lifts and a piste-only report. The difficulty column is empty in the delivered HTML too, filled by script, and is not read. osmIDs stay empty until an OSM object for Loveland is picked deliberately."
+  "notes": "Geo-blocked outside the US: from a German connection every path answers 403, including robots.txt, so this rule is only testable in the GitHub runner. Thirteen TablePress tables sit on the page; only those whose header carries DIFFICULTY hold pistes, which is what the row selector pins down — without it the snow-height table (Time, 24hr, 48hr, 72hr, Total) came through with '2.5\"' as a piste name. The STATUS cell has no text at all, only an icon image, so the state is read from its filename. There is no per-lift table on this page, hence allow_no_lifts and a piste-only report. Two OSM objects cover the resort: Loveland Basin and Loveland Valley."
 }
