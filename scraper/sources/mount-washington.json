@@ -4,25 +4,49 @@
   "scope": "British Columbia, Kanada",
   "country": "ca",
   "timezone": "America/Vancouver",
-  "osmIDs": [],
+  "osmIDs": [
+    "relation/10664978"
+  ],
   "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
   "pistes_url": "https://www.mountwashington.ca/the-mountain/alpine-grooming/",
   "kind": "html",
-  "headers": { "Accept-Language": "en" },
+  "headers": {
+    "Accept-Language": "en"
+  },
   "extract": {
     "lifts": {
       "rows": ".pgri-clist--lifts .pgri-clist__row",
-      "name": [".pgri-clist__name", "text"],
-      "status": ["[class*='pill--']", "@class"],
-      "open": ["pill--open"],
-      "closed": ["pill--closed"]
+      "name": [
+        ".pgri-clist__name",
+        "text"
+      ],
+      "status": [
+        "[class*='pill--']",
+        "@class"
+      ],
+      "open": [
+        "pill--open"
+      ],
+      "closed": [
+        "pill--closed"
+      ]
     },
     "pistes": {
       "rows": ".pgri-groom__run",
-      "name": [".pgri-groom__name", "text"],
-      "status": ["[class*='__status--']", "@class"],
-      "open": ["status--open"],
-      "closed": ["status--closed"]
+      "name": [
+        ".pgri-groom__name",
+        "text"
+      ],
+      "status": [
+        "[class*='__status--']",
+        "@class"
+      ],
+      "open": [
+        "status--open"
+      ],
+      "closed": [
+        "status--closed"
+      ]
     }
   },
   "license": "Mount Washington daily dispatch and grooming report",

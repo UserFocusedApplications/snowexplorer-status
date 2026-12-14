@@ -4,17 +4,31 @@
   "scope": "British Columbia, Kanada",
   "country": "ca",
   "timezone": "America/Vancouver",
-  "osmIDs": [],
+  "osmIDs": [
+    "way/476836855"
+  ],
   "url": "https://www.bigwhite.com/mountain-info/mountain-reports/lift-status",
   "kind": "html",
-  "headers": { "Accept-Language": "en" },
+  "headers": {
+    "Accept-Language": "en"
+  },
   "extract": {
     "lifts": {
       "rows": "div.row.panel",
-      "name": ["strong", "text"],
-      "status": ["[class*='_icon']", "@class"],
-      "open": ["open_icon"],
-      "closed": ["closed_icon"],
+      "name": [
+        "strong",
+        "text"
+      ],
+      "status": [
+        "[class*='_icon']",
+        "@class"
+      ],
+      "open": [
+        "open_icon"
+      ],
+      "closed": [
+        "closed_icon"
+      ],
       "skip": "^Open \\(|^Standby|^Closed \\("
     }
   },

@@ -4,10 +4,14 @@
   "scope": "Winterberg – Neuastenberg – Altastenberg – Sahnehang – Ruhrquelle, Sauerland, Nordrhein-Westfalen, Deutschland",
   "country": "de",
   "timezone": "Europe/Berlin",
-  "osmIDs": ["relation/5639010"],
+  "osmIDs": [
+    "way/1059016836"
+  ],
   "url": "https://www.skiliftkarussell.de/ski/live-info/lift-und-pisteninfo",
   "kind": "parts",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "html",
@@ -19,11 +23,24 @@
         },
         "lifts": {
           "rows": "tr.npt3intermaps-lift-table__lift",
-          "name": ["td:nth-child(2) .npt3intermaps-lift-table__name strong", "text"],
-          "status": ["td:nth-child(6) .lift-icon", "text"],
-          "open": ["Lift in Betrieb"],
-          "closed": ["Lift nicht in Betrieb"],
-          "kind": ["td:nth-child(3) .lift-icon", "text"],
+          "name": [
+            "td:nth-child(2) .npt3intermaps-lift-table__name strong",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(6) .lift-icon",
+            "text"
+          ],
+          "open": [
+            "Lift in Betrieb"
+          ],
+          "closed": [
+            "Lift nicht in Betrieb"
+          ],
+          "kind": [
+            "td:nth-child(3) .lift-icon",
+            "text"
+          ],
           "skip": "^Shuttlebus"
         }
       }
@@ -36,8 +53,12 @@
           "root": "slopes",
           "name": "popup.title",
           "status": "status",
-          "open": ["open"],
-          "closed": ["closed"],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
           "kind": "popup.difficulty"
         }
       }

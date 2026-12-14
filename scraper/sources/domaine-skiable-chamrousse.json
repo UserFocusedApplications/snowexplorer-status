@@ -4,7 +4,9 @@
   "scope": "Chamrousse 1650/1750, Belledonne, Isère, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/121493889"],
+  "osmIDs": [
+    "relation/8763133"
+  ],
   "kind": "mqtt",
   "host": "wss.mqtt.digibox.app",
   "port": 443,
@@ -20,18 +22,36 @@
       "name": "name",
       "status": "openingStatus",
       "kind": "type",
-      "open": ["should-open", "open"],
-      "closed": ["closed"],
-      "unknown": ["should-close", "unknown", "maintenance"]
+      "open": [
+        "should-open",
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
     },
     "pistes": {
       "root": "slopes[*]",
       "name": "name",
       "status": "openingStatus",
       "kind": "difficulty",
-      "open": ["should-open", "open"],
-      "closed": ["closed"],
-      "unknown": ["should-close", "unknown", "maintenance"]
+      "open": [
+        "should-open",
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
     }
   },
   "zero_open_ok": true,

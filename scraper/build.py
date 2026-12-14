@@ -961,11 +961,68 @@ def main() -> int:
         help="Write the reports but not index.json/bundle.json. Two jobs sharing the refresh "
         "would otherwise overwrite each other's index with a half-filled one.",
     )
+    parser.add_argument(
+        "--rebuild",
+        action="store_true",
+        help="Rebuild index.json and bundle.json from the reports already on disk, without "
+        "fetching anything. For a bundle that fell behind its own reports.",
+    )
     parser.add_argument("--pause", type=float, default=0.5)
     args = parser.parse_args()
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.rebuild:
+        # Write index and bundle from what is already on disk. A source file that vanished leaves
+        # its report behind, and the bundle otherwise keeps a resort whose source is gone.
+        known = {}
+        for source_path in sorted(SOURCES.glob("*.json")):
+            try:
+                known[source_path.stem] = json.loads(source_path.read_text(encoding="utf-8"))
+            except ValueError:
+                continue
+        entries, reports, seen = [], [], set()
+        for path in sorted(out_dir.glob("*.json")):
+            if path.name in ("index.json", "bundle.json"):
+                continue
+            try:
+                document = json.loads(path.read_text(encoding="utf-8"))
+            except ValueError:
+                continue
+            resort_id = (document.get("resort") or {}).get("id")
+            if not resort_id or resort_id in seen:
+                continue
+            if resort_id not in known:
+                # No source file for this report. Keeping it would publish a resort the refresh
+                # can never update again — it would look current and go stale forever.
+                print(f"skip {resort_id}: no source file", file=sys.stderr)
+                continue
+            seen.add(resort_id)
+            entries.append(summarise(document))
+            reports.append(document)
+        stamp = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+        (out_dir / "index.json").write_text(
+            json.dumps(
+                {"generatedAt": stamp, "resorts": sorted(entries, key=lambda entry: entry["id"])},
+                ensure_ascii=False,
+                indent=1,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+        (out_dir / "bundle.json").write_text(
+            json.dumps(
+                {"schemaVersion": 1, "generatedAt": stamp, "reports": reports},
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+        print(f"rebuilt {len(reports)} reports into index.json and bundle.json", file=sys.stderr)
+        return 0
+
     files = sorted(SOURCES.glob("*.json"))
     if args.only:
         files = [path for path in files if path.stem == args.only]

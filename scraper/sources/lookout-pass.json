@@ -4,7 +4,9 @@
   "scope": "Idaho und Montana, USA",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": [],
+  "osmIDs": [
+    "way/1225427361"
+  ],
   "url": "https://skilookout.com/snow-report/",
   "kind": "html",
   "headers": {
@@ -13,19 +15,40 @@
   "extract": {
     "lifts": {
       "rows": "div.powderwatch-lift",
-      "name": ["h4", "text"],
-      "status": [".lift-status", "text"],
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        ".lift-status",
+        "text"
+      ],
       "kind": [],
-      "open": ["open", "running"],
-      "closed": ["closed"]
+      "open": [
+        "open",
+        "running"
+      ],
+      "closed": [
+        "closed"
+      ]
     },
     "pistes": {
       "rows": "tr.slope-row",
-      "name": [".trail-name", "text"],
-      "status": [".status-badge", "text"],
+      "name": [
+        ".trail-name",
+        "text"
+      ],
+      "status": [
+        ".status-badge",
+        "text"
+      ],
       "kind": [],
-      "open": ["open"],
-      "closed": ["closed"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
     }
   }
 }

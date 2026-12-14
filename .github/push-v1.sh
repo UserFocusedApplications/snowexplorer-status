@@ -38,7 +38,12 @@ for attempt in 1 2 3 4 5; do
       [ -e "$path" ] || continue
       grep -qxF "$path" /tmp/upstream-v1.txt || rm -f "$path"
     done
+    # The deletions have to be committed before the merge, not just staged: merge refuses to run
+    # with local modifications and reports "Your local changes would be overwritten".
     git add -A v1
+    if ! git diff --staged --quiet; then
+      git commit -m "Drop reports whose source is gone" || true
+    fi
   fi
   if git fetch origin main \
      && git merge -X ours --no-edit origin/main \

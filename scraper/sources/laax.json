@@ -4,7 +4,9 @@
   "scope": "Graubünden, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/3578610"],
+  "osmIDs": [
+    "way/599441663"
+  ],
   "url": "https://www.laax.com/de/map",
   "kind": "join",
   "zero_open_ok": true,
@@ -29,16 +31,42 @@
   },
   "extract": {
     "lifts": {
-      "kind": ["lift"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["soon", "hold", "scheduled", "not-in-operation", "unknown", "unavailable"]
+      "kind": [
+        "lift"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "soon",
+        "hold",
+        "scheduled",
+        "not-in-operation",
+        "unknown",
+        "unavailable"
+      ]
     },
     "pistes": {
-      "kind": ["slope"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["soon", "hold", "scheduled", "not-in-operation", "unknown", "unavailable"]
+      "kind": [
+        "slope"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "soon",
+        "hold",
+        "scheduled",
+        "not-in-operation",
+        "unknown",
+        "unavailable"
+      ]
     }
   },
   "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)",
