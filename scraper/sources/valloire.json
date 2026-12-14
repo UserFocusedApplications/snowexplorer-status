@@ -1,0 +1,38 @@
+{
+  "id": "valloire",
+  "name": "Valloire - Galibier Thabor",
+  "scope": "Valloire (Crey du Quart, Setaz), Savoie, Auvergne-Rhône-Alpes, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/601130263"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valloire&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.4" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} à \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin neige & ouverture, Valloire (Lumiplan) — rapport officiel de l'exploitant",
+  "notes": "Lumiplan-v3-Bulletin station=valloire (isSoir=false, Tagesausgabe) — server-rendered, gleiche Markup-Familie wie les-angles.json. Das Bulletin führt zwei Sektoren (CREY DU QUART - VALLOIRE: 8 Anlagen, SETAZ - VALLOIRE: 7 Anlagen inkl. TAPIS DEBUTANT THIMEL) und 45 alpine Pisten (DOWNHILL_SKIING-*); die Liaison-Zeilen (LINK.svg) stehen im Block 'Liaisons' und werden dadurch nicht als Lifte gelesen. Status nur in img[alt='statut ouverture']/@src (opened/closed/out_period; scheduled und delayed → unknown). Am 14/12/2026: 13 von 15 Liften, 26 von 45 Pisten offen. Das Bulletin deckt nur die Valloire-Seite des Domaine Galibier-Thabor (Valmeinier hat ein eigenes Bulletin); die Queue zählt 11 OSM-Lifte für way/601130263. Nordische Loipen, Snowpark, Schneeschuh- und Ski-Touren-Routen stehen in eigenen Blöcken mit anderer img_type und werden daher nicht als Pisten gelesen. zero_open_ok für die Sommerpause."
+}
