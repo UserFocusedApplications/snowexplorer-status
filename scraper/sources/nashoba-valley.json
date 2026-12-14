@@ -1,0 +1,34 @@
+{
+  "id": "nashoba-valley",
+  "name": "Nashoba Valley Ski Area",
+  "scope": "Westford, Massachusetts, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/215697985"],
+  "url": "https://skinashoba.com/snow_report/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:has(td:-soup-contains(\"Lift Name\")) tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(3)", "text"],
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "TBD", "N/A"],
+      "skip": "^(Lift Name|Type|Status)$"
+    },
+    "pistes": {
+      "rows": "table:has(td:-soup-contains(\"Trail Name\")) tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(3)", "text"],
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "TBD", "N/A"],
+      "skip": "^(Trail Name|Skill Level|Status)$"
+    }
+  },
+  "license": "Nashoba Valley Ski Area — Snow Report (skinashoba.com)",
+  "notes": "Server-rendered WordPress-Seite skinashoba.com/snow_report/ (curl, kein JS). Vier Tabellen im Dokument: die ersten beiden sind Summen (Snow Conditions, Hours of Operation), die dritte ist der Trail-Block (Header 'Trail Name | Skill Level | Status', 17 Zeilen), die vierte der Lift-Block ('Lift Name | Type | Status', 10 Zeilen). Unterschieden per :has(td:-soup-contains(...)) auf den Header-Zellen; die Kopfzeile selbst wird per skip entfernt. Status ist das Wort in td:nth-child(3) ('OPEN'/'CLOSED'), eingebettet in verschachtelte <strong>/<mark>-Ketten — get_text liefert es einmal. Am 14.12.2026 meldete die Seite 'CLOSED FOR SEASON', alle 10 Lifte und 17 Pisten CLOSED (Vorsaison), daher zero_open_ok. Queue zaehlt 10 OSM-Objekte (way/215697985, Westford MA), deckt sich mit dem Betreiber."
+}
