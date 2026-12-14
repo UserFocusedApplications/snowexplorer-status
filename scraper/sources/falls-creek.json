@@ -1,0 +1,25 @@
+{
+  "id": "falls-creek",
+  "name": "Falls Creek",
+  "scope": "Falls Creek, Victoria, Australien",
+  "country": "au",
+  "timezone": "Australia/Melbourne",
+  "osmIDs": ["way/1210011762"],
+  "url": "https://www.fallscreek.com.au/wp-content/uploads/FCSnowReport_2021.json",
+  "kind": "json",
+  "headers": { "Accept": "application/json" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "Lifts.Lift",
+      "name": "LiftName",
+      "status": "LiftStatusMorning",
+      "kind": "LiftDetail",
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Standby", "On Hold", "Scheduled", "Hold"]
+    }
+  },
+  "license": "Falls Creek Alpine Resort – offizieller Snow Report (fallscreek.com.au, FCSnowReport_2021.json)",
+  "notes": "Operator's own snow report JSON: the snowreport page (https://www.fallscreek.com.au/snowreport/) loads https://www.fallscreek.com.au/wp-content/uploads/FCSnowReport_2021.json, which answers plain GET with 16 KB {LastUpdate, Overview, Activities, Lifts, RunStatus, …}. Lifts.Lift holds 15 rows with LiftName, LiftDetail (type | hours), LiftStatusMorning and LiftStatusAfternoon; the operator publishes 15 lifts and the queue's 15 OSM objects match. The status column read is LiftStatusMorning (the day state; Afternoon is the second half of the operating day and is only ever different when a lift opens late). No piste rows exist in the feed: RunStatus.Runs carries only RunName + RunGroomed/RunSnowmaking booleans, no opening state at all, and the flat groomed/snowmaking lists repeat the same names — shipping them would invent a piste status, so the source reports lifts only. Written on 14 Dec (Australian summer): every lift reads Closed because the winter season ended in September; zero_open_ok is set because the area is legitimately all-closed for most of the year. Updated stamp LastUpdate is '2026-12-15 02:00 UTC' prose, left unparsed."
+}
