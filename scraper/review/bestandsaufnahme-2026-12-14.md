@@ -187,13 +187,46 @@ kein finanzielles Risiko, sondern ein Wartungsrisiko, und es wächst linear mit 
 
 ## 7. Was in der App wirklich passiert — und was nicht geprüft ist
 
-**Geprüft:** Das veröffentlichte Bundle, dekodiert mit dem echten App-Dekoder und den echten
+**Geprüft, und zwar zweistufig:**
+
+*Stufe 1 — der Dekoder.* Das veröffentlichte Bundle, gelesen mit dem echten App-Dekoder und den echten
 App-Modellen. Ergebnis: 317 von 319 Berichten kommen an, 7.815 Lifte, davon 6.819 mit einem echten
 Status (87 %). Die Hash-Zuordnung zu Resort-IDs funktioniert.
 
-**Nicht geprüft:** Ein Build der App auf dem Simulator oder dem Gerät. Die Aussage „die Daten kommen
-im Modell an" ist belegt, die Aussage „das Blatt zeigt sie an" ist es nicht. Für Letzteres fehlt ein
-Build und ein Blick auf einen Screenshot — beides steht noch aus.
+*Stufe 2 — der Build.* `xcodebuild` gegen ein iPhone 17 Pro: **BUILD SUCCEEDED**. Das gebaute
+`SkiExplorer.app` enthält 760 Statusdateien mit 5,3 MB: **759 LiftRadar-Berichte** mit Länderpräfix
+(`at-skicircus-saalbach`, `ad-grandvalira`, `ch-laax` …) und **eine eigene** (`damuels-mellau.json`,
+aus Welle zehn).
+
+Das ist die eigentlich relevante Zahl für die Abdeckung: Die App trägt bereits 759 gebündelte
+LiftRadar-Berichte. Die 372 aus dem Status-Repo kommen zur Laufzeit dazu und ersetzen einen
+LiftRadar-Bericht nur, wenn sie mehr Lifte und Pisten kennen.
+
+**Die Überschneidung, gemessen über die OSM-ID:**
+
+| | |
+| --- | --- |
+| LiftRadar im App-Bundle | 972 OSM-IDs aus 760 Dateien |
+| eigenes Repo | 366 OSM-IDs aus 372 Dateien |
+| Überschneidung | 179 |
+| **nur eigene, also neu für die App** | **187** |
+| Bei Überschneidung: eigene Daten besser | 83 |
+| Bei Überschneidung: LiftRadar besser | 38 |
+| Gleichstand | 58 |
+
+Von 372 Berichten sind also **187 wirklich neu** und bei den 179 Überschneidungen gewinnen die eigenen
+in 83 Fällen. Ein Beispiel für den Unterschied: `relation/5731035` hat im eigenen Bericht 30 Lifte und
+86 Pisten, bei LiftRadar 15 Lifte und 47. Umgekehrt hat `way/341994404` bei LiftRadar 49 Lifte und 66
+Pisten gegen 15 und 11 im eigenen Bericht — dort bleibt LiftRadar zu Recht stehen.
+
+Der Netto-Gewinn ist damit etwa 270 Gebiete, nicht 372. Das ist immer noch mehr als eine Verdopplung
+der Detailtiefe, aber es ist die ehrliche Zahl.
+
+
+**Nicht geprüft:** Ein Blick auf den Simulator oder das Gerät. Die Aussage „die Daten kommen im Modell
+an" ist belegt, die Aussage „das Blatt zeigt sie an und der Filter reagiert" ist es nicht. Dafür fehlt
+ein Screenshot nach dem Start.
+
 
 ---
 
