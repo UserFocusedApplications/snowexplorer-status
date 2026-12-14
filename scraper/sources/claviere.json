@@ -1,0 +1,76 @@
+{
+  "id": "claviere",
+  "name": "Claviere",
+  "scope": "Claviere, Piemont, Italien (Via Lattea)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/49393402"
+  ],
+  "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.ws-digisnow-last-update",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} \\d{2}h\\d{2})"
+    },
+    "lifts": {
+      "rows": "li.lift-infos",
+      "name": [
+        "div.lift-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "CLAVIERE"
+      }
+    },
+    "pistes": {
+      "rows": "li.slopes-infos",
+      "name": [
+        "div.slope-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "CLAVIERE"
+      }
+    }
+  },
+  "license": "Régie autonome des remontées mécaniques de Montgenèvre — page « Infos Neige » (montgenevre.com), données DigiSnow",
+  "notes": "Claviere (Via Lattea, Italy) is served by the server-rendered DigiSnow board on montgenevre.com/hiver/en-direct/infos-neige, the same page as the Montgenèvre source. The page holds one details.sector-details block per Via Lattea sector; the CLAVIERE block carries its own rows (8 lifts, 55 pistes on 14/12/2026) and the context rule keeps only rows whose block announces CLAVIERE. The later 'Liaisons' blocks repeat the sector names but use li.link-infos, which the row selectors skip. Status vocabulary ouvert / fermé / devrait ouvrir / hors période / ouverture prévue; planned or out-of-period stays unknown. zero_open_ok because outside operating hours every open row flips to 'devrait ouvrir'. The queue's 14 is the OSM object count, the operator publishes 8 lifts in this sector."
+}
