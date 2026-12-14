@@ -1,0 +1,64 @@
+{
+  "id": "almenwelt-lofer",
+  "name": "Almenwelt Lofer",
+  "scope": "Lofer, Salzburger Land (Pinzgau), Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/1368064632",
+    "relation/13758285"
+  ],
+  "url": "https://www.skialm-lofer.com/en/the-ski-area/lifts",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9,de;q=0.6"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.uk-table-divider tr.el-item",
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "^\\s*([A-Z] .+?)\\s*//"
+      ],
+      "status": [
+        "td:first-child img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-of-type(2) img",
+        "@src",
+        "symbole/([a-z]+)"
+      ],
+      "open": [
+        "wettersymbole/Geoeffnet"
+      ],
+      "closed": [
+        "wettersymbole/Gesperrt"
+      ],
+      "unknown": []
+    },
+    "pistes": {
+      "rows": "table.uk-table:not(.uk-table-divider) tr.el-item",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:first-child img",
+        "@src"
+      ],
+      "open": [
+        "wettersymbole/Geoeffnet"
+      ],
+      "closed": [
+        "wettersymbole/Gesperrt"
+      ],
+      "unknown": [],
+      "skip": "Funline|Höhenloipe"
+    }
+  },
+  "license": "Almenwelt Lofer — Lifts & Pistes Status (skialm-lofer.com)",
+  "notes": "Betreiberseite 'Lifts & Pistes' (TYPO3 / skialm-lofer.com), serverseitig gerendert. Zwei Tabellen mit gleicher Klasse uk-table: die Lift-Tabelle traegt zusaetzlich uk-table-divider (11 Lifte A-M, Kopfzeile nennt '0 of 10 lifts opened' — die Tabelle fuehrt zusaetzlich den Zauberteppich/Kinderland-Lift, der im Kopfzaehler nicht mitzaehlt), die Pisten-Tabelle 18 Zeilen (15 Pisten + Rodel-/Uebungshang-Zeilen, '20 Hoehenloipe' und die beiden Funline-Zeilen per skip entfernt). Status nur als Bild: images/stories/wettersymbole/Geoeffnet.jpg = offen, Gesperrt.jpg = zu (beide Dateien auf dem Server vorhanden, Geoeffnet 200). Liftttyp aus dem Symbol-GIF in der Namensspalte (gondel/sessellift/schlepplift). Zwei offene Queue-Polygone (way/1368064632 und relation/13758285 'Skigebiet Almenwelt Lofer') bezeichnen dasselbe Gebiet und stehen gemeinsam in osmIDs. Stand 14.12.2026: Saisonstart 18.12., daher alle Zeilen Gesperrt."
+}
