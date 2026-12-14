@@ -1,0 +1,54 @@
+{
+  "id": "erciyes",
+  "name": "Erciyes Kayak Merkezi",
+  "scope": "Kayseri, Türkei",
+  "country": "tr",
+  "timezone": "Europe/Istanbul",
+  "osmIDs": [
+    "way/815651521"
+  ],
+  "url": "https://www.kayserierciyes.com.tr/pist-ve-teleferik-bilgisi",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "tr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.table-striped tbody tr:has(td:nth-child(3)):has(td:first-child:-soup-contains('Teleferikler'))",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "Açık"
+      ],
+      "closed": [
+        "Kapalı"
+      ]
+    },
+    "pistes": {
+      "rows": "table.table-striped tbody tr:has(td:nth-child(3)):has(td:first-child:-soup-contains('Pistler'))",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "Açık"
+      ],
+      "closed": [
+        "Kapalı"
+      ]
+    }
+  },
+  "license": "Kayseri Erciyes A.Ş. own report",
+  "notes": "Server-rendered table; one thead per gate (Develi/Tekir/Hisarcık/Hacılar Kapı). Type column td:first-child splits Teleferikler (lifts) from Pistler (pistes); Bağlantı Pisti (6 connector pistes) and Kızak Alanı (3 sled areas) are dropped. Status text is '-Açık'/'-Kapalı' beside a red/green icon. 19 lifts published."
+}
