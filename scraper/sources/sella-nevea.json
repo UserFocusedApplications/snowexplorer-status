@@ -1,0 +1,67 @@
+{
+  "id": "sella-nevea",
+  "name": "Sella Nevea - Kanin",
+  "scope": "Sella Nevea, Friaul-Julisch Venetien, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/32150269"
+  ],
+  "url": "https://winter.intermaps.com/sella_nevea/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Promotur Turismo di Montagna / Sella Nevea – intermaps Panorama",
+  "notes": "Feed der intermaps-Karte (winter.intermaps.com/sella_nevea) mit dem italienischen Sektor Sella Nevea: 4 Anlagen und 12 Pisten (Gilberti, Prevala, Telecabina Canin, Tappeto Campo Scuola). Die slowenische Kanin-Seite liegt nicht in diesem Feed; gemeldet wird, was der Betreiber für Sella Nevea publiziert. status kann 'in_preparation' sein -> unknown. lastUpdate 11.12.2026 ist der Betreiberstempel. zero_open_ok, weil außerhalb der Betriebszeiten 0 offene Anlagen möglich sind."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "pitztaler-gletscher",
+  "name": "Pitztaler Gletscher",
+  "scope": "Pitztal, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/5682591"
+  ],
+  "url": "https://winter.intermaps.com/pitztaler_gletscher/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip_filter": {
+        "subtitle": [
+          "Skirouten"
+        ]
+      }
+    }
+  },
+  "license": "Pitztaler Gletscherbahnen GmbH – intermaps Panorama",
+  "notes": "intermaps-Feed der Betreiberkarte (winter.intermaps.com/pitztaler_gletscher): 13 Anlagen und 31 Pisten für das gemeinsame Gebiet Pitztaler Gletscher & Rifflsee (Subtitle nennt jeweils 'Pitztaler Gletscher' oder 'Rifflsee'; ein Betreiber). Die 4 Skirouten-Einträge (subtitle 'Skirouten') werden per skip_filter entfernt; routes[] (Rodelbahnen, Wanderwege) bleiben außen vor. lastUpdate ist der Betreiberstempel. zero_open_ok, weil außerhalb der Betriebszeiten legitim 0 offene Anlagen möglich sind."
+}

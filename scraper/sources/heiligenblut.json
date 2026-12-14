@@ -1,0 +1,72 @@
+{
+  "id": "heiligenblut",
+  "name": "Großglockner Heiligenblut",
+  "scope": "Heiligenblut, Kärnten, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341908909"
+  ],
+  "url": "https://winter.intermaps.com/heiligenblut/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip_filter": {
+        "subtitle": [
+          "Skirouten"
+        ]
+      }
+    }
+  },
+  "license": "Großglockner Bergbahnen Heiligenblut – intermaps Panorama",
+  "notes": "Feed der intermaps-Karte (winter.intermaps.com/heiligenblut). lifts: 12 Anlagen, slopes: 13 Pisten; die 5 Skirouten-Einträge (subtitle 'Skirouten') werden per skip_filter entfernt. routes[] (Rodelbahnen, Loipen) bleiben außen vor. Names tragen das Anlagenkürzel der Karte ('A Rossbach'). lastUpdate ist der Betreiberstempel. zero_open_ok, weil außerhalb der Betriebszeiten legitim 0 offene Anlagen möglich sind."
+}
