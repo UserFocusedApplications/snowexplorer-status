@@ -1,0 +1,33 @@
+{
+  "id": "mount-st-louis-moonstone",
+  "name": "Mount St. Louis Moonstone",
+  "scope": "Oro-Medonte, Ontario, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["sector/2231/-3984"],
+  "url": "https://www.mountstlouis.com/status/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table[aria-label='Mount St. Louis lifts — day skiing'] tr:has(td.title), table[aria-label='Moonstone lifts — day skiing'] tr:has(td.title)",
+      "name": ["td.title", "text"],
+      "status": ["td.status", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "Hold", "Opening Soon", "Delayed"]
+    },
+    "pistes": {
+      "rows": "table[aria-label='Mount St. Louis slopes — day skiing'] tr:has(td.title), table[aria-label='Moonstone slopes — day skiing'] tr:has(td.title)",
+      "name": ["td.title", "text"],
+      "status": ["td.status", "text"],
+      "kind": ["td.difficulty span.sr-only", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "Hold", "Opening Soon", "Delayed"]
+    }
+  },
+  "license": "Mount St. Louis Moonstone – offizieller Mountain Status (mountstlouis.com/status)",
+  "notes": "Operator's own server-rendered board https://www.mountstlouis.com/status/ (WordPress page, no JS needed). The page prints the operator's counters '0/12 Open Lifts' and '0/37 Open Slopes'; the two day-skiing lift tables hold 7 (Mount St. Louis) + 5 (Moonstone) rows = 12 and the two day-skiing slope tables 18 + 19 = 37, exactly the published totals. The same lifts and slopes repeat in night-skiing tables, so the rule pins the two day-skiing tables by aria-label (lifts) and the two day-skiing slope tables (pistes); terrain-park tables are class park_list and never match. Every row is <tr class=\"closed|open\"><td class=\"title\">Name</td><td class=\"status\">Open|Closed</td>. Piste difficulty is the sr-only span inside td.difficulty (Easy / More Difficult / Most Difficult). zero_open_ok is set because the hill closes overnight and outside operating hours every row reads Closed. Read on 14 Dec 2026: all closed, pre-season. Queue entry sector/2231/-3984 is the resort's own OSM sector id; coords 44.6217/-79.6697 are Moonstone, Oro-Medonte, Ontario, matching mountstlouis.com."
+}
