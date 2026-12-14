@@ -700,6 +700,9 @@ DATE_FORMATS = (
     "%d.%m.%Y %H:%M",
     "%d.%m.%Y %H:%M Uhr",
     "%d.%m.%Y",
+    "%d-%m-%Y %H:%M:%S",
+    "%d-%m-%Y %H:%M",
+    "%d-%m-%Y",
     "%d/%m/%Y %H:%M",
     "%d/%m/%Y à %H:%M",
     "%d/%m/%Y",
@@ -723,7 +726,8 @@ DATE_FORMATS = (
     "%m/%d/%Y %I:%M %p",
     "%m/%d/%Y %H:%M",
     "%m/%d/%Y",
-    "%m/%d/%y %I:%M%p",
+    "%m/%d/%y %I%p",
+    "%m/%d/%Y %I:%M%p",
     "%m/%d/%Y %I:%M%p",
 )
 
