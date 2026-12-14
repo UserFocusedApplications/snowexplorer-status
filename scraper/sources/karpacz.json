@@ -7,47 +7,62 @@
   "osmIDs": [
     "way/365811680"
   ],
-  "url": "https://liftradar.eu/json/pl/karpacz.details.json",
-  "kind": "json",
+  "url": "https://karpaczskiarena.pl/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "pl,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "div.table-responsive tbody tr",
+      "context": {
+        "within": "div.table-responsive",
+        "contains": "WYCIĄG"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:last-child div",
+        "html",
+        "^(<div[^>]*>)"
+      ],
       "open": [
-        "open"
+        "<div class=\"czynny\">"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "<div class=\"nieczynny\">"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "div.table-responsive tbody tr",
+      "context": {
+        "within": "div.table-responsive",
+        "contains": "TRASY"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:last-child div",
+        "html",
+        "^(<div[^>]*>)"
+      ],
       "open": [
-        "open"
+        "<div class=\"czynny\">"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "<div class=\"nieczynny\">"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei pl/karpacz.details.json (Lift-fuer-Lift-Endpoint mit 9 Liften und 7 Pisten). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel). Aufruf 14.12.2026."
+  "license": "Resort's own report (karpaczskiarena.pl)",
+  "notes": "Betreiber-Board: the homepage https://karpaczskiarena.pl/ renders both tables server-side (WordPress + WPBakery). Two tables share the classes table.leap-table / div.table-responsive and are told apart only by their header word, so each rule uses context within div.table-responsive (WYCIĄG for lifts, TRASY for pistes). Lifts: 9 rows (ZBYSZEK, JAN, LICZYKRUPA, EURO, GROSIK, ZŁÓTÓWKA, KUBUŚ, LENIUCH, LENIUCH II), type column passed as lift kind (kanapa/poma/orczyk/taśma). Pistes: 7 rows N1-N7 (Z KOPY ... KUBUŚ), no difficulty column. Status is a div whose class and text are the operator's word (czynny/czynny vs nieczynny/Nieczynny; pistes czynny/Otwarta vs nieczynny/Zamknięta). The status is read as HTML and matched with its opening tag ('<div class=\"czynny\">' / '<div class=\"nieczynny\">') because 'nieczynny' contains 'czynny' and the engine checks open first — bare words would report every stopped lift as running. The separate CPT archives (/wyciag/, /nartostrada/) are static factsheets without status, the homepage table is the live board. Queue counts 10 OSM objects; the operator publishes 9 lifts and 7 pistes. zero_open_ok: daytime operation only."
 }
