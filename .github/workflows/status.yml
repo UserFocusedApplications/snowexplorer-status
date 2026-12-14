@@ -20,6 +20,19 @@ concurrency:
   group: status
   cancel-in-progress: false
 
+env:
+  PYTHON_VERSION: "3.12"
+  PACKAGES: "beautifulsoup4 lxml playwright paho-mqtt websocket-client"
+
+# Two jobs instead of one because the refresh stopped fitting in a single timeout. 357 sources
+# took over 45 minutes, and not because of the browser renders — 16 of those now share one
+# Chromium. The clock goes to 32 parts sources that fetch a page per part (Abetone alone reads
+# 44) and six Friaul boards that sit in a 30-second timeout twice before giving up. Running the
+# slow kinds beside the rest instead of behind them buys more than another extension.
+#
+# The halves write disjoint report files, so each can commit on its own. Only `refresh` writes
+# index.json and bundle.json; the build assembles the bundle from every report in v1/, so it
+# picks up the browser half as soon as that half has landed.
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -29,13 +42,13 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Install parser
         # paho-mqtt and websocket-client carry the DigiSnow sources: those operators publish
         # their whole board only over MQTT-over-WebSocket. Without them the run dies with
         # ModuleNotFoundError in the middle of the source list, long before the commit step.
-        run: pip install --quiet beautifulsoup4 lxml playwright paho-mqtt websocket-client
+        run: pip install --quiet $PACKAGES
 
       - name: Install the browser the firewalled sources need
         run: playwright install --with-deps chromium
@@ -45,38 +58,33 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then
             python scraper/build.py --out v1 --only "${{ inputs.only }}"
           else
-            python scraper/build.py --out v1 --pause 0.15
+            python scraper/build.py --out v1 --pause 0.15 --kind '!browser'
           fi
 
       - name: Commit what changed
-        run: |
-          git config user.name "snowexplorer-status"
-          git config user.email "actions@users.noreply.github.com"
-          git add v1
-          if git diff --staged --quiet; then
-            echo "nothing changed"
-          else
-            git commit -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
-            # Two things can go wrong here and both already did.
-            #
-            # A bare push dies with "! [rejected] main -> main (fetch first)" when anyone else
-            # pushed during the ten-minute build — a source file, a fix, another agent — and the
-            # whole run fails after the work is done.
-            #
-            # A rebase is the wrong repair: the freshly built v1/*.json always conflict with
-            # whatever shipped in the meantime, and the apply stops on the first one. Merging
-            # with -X ours keeps the files this run just produced, which is the whole point.
-            for attempt in 1 2 3; do
-              if git fetch origin main \
-                 && git merge -X ours --no-edit origin/main \
-                 && git push; then
-                echo "pushed on attempt $attempt"
-                exit 0
-              fi
-              git merge --abort 2>/dev/null || true
-              echo "push attempt $attempt failed, retrying"
-              sleep 10
-            done
-            echo "push did not land"
-            exit 1
-          fi
+        run: bash .github/push-v1.sh
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install parser
+        run: pip install --quiet $PACKAGES
+
+      - name: Install the browser the firewalled sources need
+        run: playwright install --with-deps chromium
+
+      - name: Read the rendered sources
+        # --no-index: this job must not write index.json or bundle.json. Both are built from the
+        # whole of v1/, and a half-written pair from this job would drop the 341 reports the
+        # other job just produced.
+        run: python scraper/build.py --out v1 --pause 0.15 --kind 'browser' --no-index
+
+      - name: Commit what changed
+        run: bash .github/push-v1.sh

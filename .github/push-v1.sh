@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Commit and push whatever this job built in v1/.
+#
+# Shared by both refresh jobs, because the push is the step that already failed twice for
+# reasons that had nothing to do with the sources.
+set -u
+
+git config user.name "snowexplorer-status"
+git config user.email "actions@users.noreply.github.com"
+git add v1
+
+if git diff --staged --quiet; then
+  echo "nothing changed"
+  exit 0
+fi
+
+git commit -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
+
+# Two things can go wrong here and both already did.
+#
+# A bare push dies with "! [rejected] main -> main (fetch first)" when anyone else pushed during
+# the build — a source file, a fix, another agent — and the whole run fails after the work is
+# done. With two jobs this is now the normal case, not the exception: whichever finishes second
+# is guaranteed to be behind.
+#
+# A rebase is the wrong repair: the freshly built v1/*.json always conflict with whatever shipped
+# in the meantime, and the apply stops on the first one. Merging with -X ours keeps the files this
+# job just produced. The two jobs write disjoint report files, so "ours" here takes this job's
+# half and leaves the other job's files untouched — they are not in conflict.
+for attempt in 1 2 3 4 5; do
+  if git fetch origin main \
+     && git merge -X ours --no-edit origin/main \
+     && git push; then
+    echo "pushed on attempt $attempt"
+    exit 0
+  fi
+  git merge --abort 2>/dev/null || true
+  echo "push attempt $attempt failed, retrying"
+  sleep 15
+done
+
+echo "push did not land"
+exit 1
