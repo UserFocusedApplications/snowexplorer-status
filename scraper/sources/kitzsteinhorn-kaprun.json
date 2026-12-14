@@ -1,0 +1,31 @@
+{
+  "id": "kitzsteinhorn-kaprun",
+  "name": "Kitzsteinhorn / Kaprun",
+  "scope": "Salzburg, Österreich — Gletscherbahnen Kaprun AG",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/14346576"],
+  "url": "https://www.kitzsteinhorn.at/de/winter/informationen/pistenplan-oeffnungszeiten",
+  "kind": "browser",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#collapse-kitzsteinhorn-lift div.live-status__table-body div.live-status__table-row",
+      "name": ["div:nth-child(2)", "text"],
+      "status": ["span.status", "@class"],
+      "open": ["status-1"],
+      "closed": ["status-0"],
+      "unknown": ["status-3"]
+    },
+    "pistes": {
+      "rows": "#collapse-kitzsteinhorn-pisten div.live-status__table-body div.live-status__table-row",
+      "name": ["div:nth-child(2)", "text"],
+      "status": ["span.status", "@class"],
+      "open": ["status-1"],
+      "closed": ["status-0"],
+      "unknown": ["status-3"]
+    }
+  },
+  "license": "Gletscherbahnen Kaprun AG — Pistenplan und geöffnete Anlagen",
+  "notes": "Der Status steht nur in der Klasse des Punktes: span.status status-1 = geöffnet, status-0 = geschlossen, status-3 = in Vorbereitung (die Legende oben auf der Seite nennt genau diese drei). Zwei getrennte Tabellen: #collapse-kitzsteinhorn-lift und #collapse-kitzsteinhorn-pisten; die Kopfzeile sitzt in live-status__table-head und nicht im table-body, sonst wuerde sie als leerer Name mitlaufen. Die Zeilen haben sechs Spalten, der Name ist die zweite. Seite laedt per JavaScript, also kind browser."
+}
