@@ -1,0 +1,35 @@
+{
+  "id": "bogus-basin",
+  "name": "Bogus Basin",
+  "scope": "Idaho, USA",
+  "country": "us",
+  "timezone": "America/Boise",
+  "osmIDs": [
+    "way/1470441271"
+  ],
+  "url": "https://bogusbasin.org/your-mountain/trails-grooming/",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "decode_escaped_html": true,
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "&quot;title&quot;:&quot;(?P<name>(?!Terrain Parks|Uphill Access Routes)[^&]+)&quot;,&quot;openingStatus&quot;:&quot;(?P<status>[A-Z_]+)&quot;,&quot;liftType&quot;:&quot;(?P<kind>[A-Z_]+)&quot;",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNDEF",
+        "SCHEDULED",
+        "HOLD"
+      ]
+    }
+  },
+  "license": "Bogus Basin, eigener Trail Report",
+  "notes": "Betreiberbericht bogusbasin.org/your-mountain/trails-grooming (WordPress, Seite 'Trails Report'). Der Status steht in einem eingebetteten Custom-Element <x-filterable-lift-trail-status data-data='...'> als HTML-escaptes JSON (lifts[] mit id/title/openingStatus/liftType und verschachtelten trails[]); gelesen per kind text (die Entities &quot; stehen im Rohtext, decode_escaped_html aendert daran nichts), das Muster bindet an das liftType-Feld, damit nur Lifte und keine Pistenzeilen greifen. Die zwei Nicht-Lifte im selben Array ('Terrain Parks', 'Uphill Access Routes', openingStatus UNDEF) werden per Lookahead im Namensmuster entfernt. 10 Lifte, deckt sich mit den Kopfzahlen der Seite ('Today's Lifts 6/10'), Queue zaehlt 16 OSM-Objekte. Pisten bewusst NICHT aufgenommen: die trails[]-Listen haengen je Lift und wiederholen dieselben Pisten (92 eindeutige Downhill-Namen in 100 Zeilen, z.B. Sunset/Shaker Ridge), die Kopfzahl der Seite lautet 27/93 offen - ohne Dedupe waere der Bericht 35/100 und damit falsch. Liftstatus 14.12.2026: 6/10 offen (Deer Point Express, Morning Star Express, Coach Chairlift, drei Foerderbaender). zero_open_ok, weil das Gebiet ausserhalb der Betriebszeiten alles auf geschlossen setzt."
+}
