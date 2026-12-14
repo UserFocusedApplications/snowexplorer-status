@@ -1,0 +1,80 @@
+{
+  "id": "orelle",
+  "name": "Orelle",
+  "scope": "Orelle, Savoie, Auvergne-Rhône-Alpes, Frankreich (accès Val Thorens / 3 Vallées)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/19751525"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=orelle&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='COMBINED_CHAIR_GONDOLA_LIFT'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station d'Orelle",
+  "notes": "Eigener Lumiplan-Bulletin (station=orelle, isSoir=false, serverseitig gerendert). Die Seite führt die Blöcke 'Pistes et activités', 'Remontées Mécaniques' und 'Liaisons' in einer card-content; die Selektion erfolgt daher über den img.img_type (GONDOLA, DETACHABLE_CHAIRLIFT, CHAIRLIFT, MAGIC_CARPET bzw. DOWNHILL_SKIING_*), nicht über den Container. LINK-Zeilen (OROLLE => Val Thorens) und BOARDERCROSS/SNOWPARK werden dadurch nicht als Lift oder Piste gezählt. Board am 14/12/2026 14:35: 6 Lifte (Orelles eigene Anlagen: Orelle Caron, Télécabine d'Orelle, Peyron., Rosaël, Bouchet., Tapis des Marmottons) und 9 Alpinpisten; die Queue zählt 15 OSM-Objekte, der Betreiber veröffentlicht 6 Lifte. Status aus img[alt='statut ouverture']/@src: opened offen; closed/out_period/on_hold geschlossen; scheduled/delayed unbekannt. zero_open_ok wegen Betriebsschluss."
+}
