@@ -1,0 +1,37 @@
+{
+  "id": "brian-head",
+  "name": "Brian Head Resort",
+  "scope": "Brian Head, Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "way/1230308747"
+  ],
+  "url": "https://www.brianhead.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.m-lifts-list > li",
+      "name": ["h3.m-lift-header", "text"],
+      "status": ["div.m-status", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Open as needed", "Scheduled", "Hold", "Delayed", "Opening Soon", "Pending"]
+    },
+    "pistes": {
+      "rows": "li.m-filter-target",
+      "name": ["h4", "text"],
+      "status": ["div.m-status", "text"],
+      "kind": ["", "@class", "m-filter-value-(green|blue|black|double-black)"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Open as needed", "Scheduled", "Hold", "Delayed", "Opening Soon", "Pending"]
+    }
+  },
+  "license": "Brian Head Resort Snow Report (brianhead.com/snow-report)",
+  "notes": "Betreiber eigene Statusseite, serverseitig gerendert (WordPress-Theme mcp), kein JavaScript noetig. Lifte: ul.m-lifts-list li, 8 Zeilen (Wildflower, Giant Steps Express, Blackfoot, Navajo Express, Roulette, Pioneer, The Dunes, Alpen Glow), Status im Text von div.m-status ('Open'/'Closed'); die Seite druckt dieselben Liftnamen ein zweites Mal als Akkordeon-Kopfzeilen der Pistenlisten ('Access via Wildflower'), deshalb rows auf ul.m-lifts-list beschraenkt. Pisten: li.m-filter-target (73 Zeilen inkl. 'Overtime/Giant Steps Terrain Park' und 'Blackfoot Access'), Status wieder div.m-status, Schwierigkeit aus der Zeilenklasse m-filter-value-(green|blue|black|double-black). Die Queue zaehlt 14 OSM-Liftobjekte (Stationen/Doppelwege), der Betreiber fuehrt 8 Lifte. Aufruf 14.12.2026."
+}
