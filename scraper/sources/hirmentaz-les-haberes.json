@@ -1,0 +1,68 @@
+{
+  "id": "hirmentaz-les-haberes",
+  "name": "Hirmentaz - Les Habères",
+  "scope": "Bellevaux / Hirmentaz und Les Habères, Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/5757153"
+  ],
+  "url": "https://www.alpesduleman.com/bulletin-neige-hirmentaz.html",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.date",
+      "pattern": "(Mis à jour le [^<]+)"
+    },
+    "lifts": {
+      "rows": "div.secteur.Z1R2 li.piste, div.secteur.Z2R1 li.piste",
+      "name": [
+        "div.pistes li.piste span:first-of-type",
+        "text"
+      ],
+      "status": [
+        "span[class^='ouverture_']",
+        "text"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "Non communiqué",
+        "En attente",
+        "Prévision"
+      ]
+    },
+    "pistes": {
+      "rows": "div.secteur.Z1D2 li.piste, div.secteur.Z2D1 li.piste",
+      "name": [
+        "div.pistes li.piste span:first-of-type",
+        "text"
+      ],
+      "status": [
+        "span[class^='ouverture_']",
+        "text"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "Non communiqué",
+        "En attente",
+        "Prévision"
+      ]
+    }
+  },
+  "license": "SESAT-SAEML / Alpes du Léman — Bulletin neige Hirmentaz (Skiplan/Ingenie), eingebettet auf hirmentaz-bellevaux.com",
+  "notes": "Official bulletin: hirmentaz-bellevaux.com/ouverture-pistes-et-remontees-mecaniques/contenu_5164.html iframes https://www.alpesduleman.com/bulletin-neige-hirmentaz.html (Skiplan/Ingenie HTML, server-rendered, ISO-8859-1). The page splits into div.secteur blocks: Z1D2 Pistes d'Hirmentaz (27), Z1R2 Remontées Mécaniques (14), Z2D1 Pistes des Habères (17), Z2R1 Remontées Mécaniques (8); the two RM blocks together are the 22 lifts of the combined Hirmentaz-Les Habères area (queue target relation/5757153), the two piste blocks the 44 alpine pistes. Luge and Itinéraire libre have their own later secteurs and are excluded by the selector. Status is the text of span.ouverture_* (Fermé/Ouvert), never the row class (ouverture contains OUVERT). On 14/12/2026 the page carries 'Mis à jour le mardi 31 mars 2026 à 08:44' with all 68 rows Fermé; the station's own info box announces 'Ouverture du domaine skiable le 19 Décembre 2026', so all-closed is the true current state and zero_open_ok is set. Re-check once the season opens."
+}
