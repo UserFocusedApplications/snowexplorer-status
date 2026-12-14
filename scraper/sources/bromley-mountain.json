@@ -1,0 +1,41 @@
+{
+  "id": "bromley-mountain",
+  "name": "Bromley Mountain",
+  "scope": "Peru, Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1096045891"
+  ],
+  "url": "https://www.bromley.com/snow-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.8"
+  },
+  "license": "Snow Report, Bromley Mountain (Betreiberbericht)",
+  "notes": "Betreiberbericht bromley.com/snow-report, serverseitig gerenderte Liftzeilen (div.flex.flex-wrap > div.flex.gap-8): Name ist der Zeilentext, Status ist die Fuellfarbe des ersten Status-Icons (#6A9769 offen, #A6002D geschlossen, #FDD100 On-Hold, #374348 Scheduled; Legende der Seite). Der Bericht steht zusaetzlich als __NEXT_DATA__-JSON vor (8 Lifte, 48 Pisten); die Pistenliste wird im DOM nicht gerendert und der JSON-Block kommt doppelt (Script + Flight-Payload), weshalb die Pisten hier bewusst nicht gelesen werden. Betreiber nennt 8 Lifte, die Queue zaehlt 13 OSM-Objekte. Vorsaison 14.12.2026: 0/8 Lifte offen, Seite 'Trails Open: 0 / 48', 'Lifts Open: 0 / 8', daher zero_open_ok.",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.flex.flex-wrap > div.flex.gap-8",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.flex.gap-3 svg:first-of-type path",
+        "@fill"
+      ],
+      "open": [
+        "#6A9769"
+      ],
+      "closed": [
+        "#A6002D"
+      ],
+      "unknown": [
+        "#FDD100",
+        "#374348"
+      ]
+    }
+  }
+}
