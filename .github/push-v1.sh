@@ -45,6 +45,13 @@ for attempt in 1 2 3 4 5; do
       git commit -m "Drop reports whose source is gone" || true
     fi
   fi
+  # A fetch that failed above skips the cleanup, and a commit that failed leaves the v1 tree
+  # dirty. The merge then dies with "Your local changes to v1/lac-blanc.json would be overwritten
+  # by merge" on every attempt, even though the next fetch succeeds. Commit what is left.
+  git add -A v1
+  if ! git diff --staged --quiet; then
+    git commit -q -m "Prepare v1 for merge" || true
+  fi
   if git fetch origin main \
      && git merge -X ours --no-edit origin/main \
      && git push; then
