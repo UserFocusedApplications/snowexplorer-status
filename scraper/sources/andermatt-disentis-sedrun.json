@@ -5,7 +5,8 @@
   "country": "ch",
   "timezone": "Europe/Zurich",
   "osmIDs": [
-    "relation/7922347"
+    "relation/7922347",
+    "way/601136048"
   ],
   "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/gemsstock",
   "kind": "parts",
@@ -15,19 +16,45 @@
   "extract": {
     "lifts": {
       "rows": "article.anlagen-overview-row",
-      "name": [".anlagen-overview-title strong", "text"],
-      "status": [".anlagen-overview-status .status-label", "text"],
-      "kind": [".anlagen-overview-title span", "text"],
-      "open": ["Offen"],
-      "closed": ["Geschlossen"]
+      "name": [
+        ".anlagen-overview-title strong",
+        "text"
+      ],
+      "status": [
+        ".anlagen-overview-status .status-label",
+        "text"
+      ],
+      "kind": [
+        ".anlagen-overview-title span",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
     },
     "pistes": {
       "rows": "article.anlagen-overview-row",
-      "name": [".anlagen-overview-title strong", "text"],
-      "status": [".anlagen-overview-status .status-label", "text"],
-      "kind": [".anlagen-overview-time strong", "text"],
-      "open": ["Offen"],
-      "closed": ["Geschlossen"]
+      "name": [
+        ".anlagen-overview-title strong",
+        "text"
+      ],
+      "status": [
+        ".anlagen-overview-status .status-label",
+        "text"
+      ],
+      "kind": [
+        ".anlagen-overview-time strong",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
     }
   },
   "parts": [
@@ -62,5 +89,5 @@
     "`pistes_url` takes one page only, but ASD publishes lifts and pistes per Teilgebiet: five area pages for the lifts and five separate piste pages. The source is expressed as kind=parts with one part per area so both lists stay complete; a `pistes_urls` list (like `lifts_urls`) would express this without splitting one operator into five parts.",
     "The dashboard states the Teilgebiet for every lift and piste (Gemsstock, Andermatt-Oberalppass, Oberalppass-Dieni, Sedrun, Disentis), but region has no field in any extract rule, so all rows carry region=null."
   ],
-  "notes": "Official live dashboard of the SkiArena, server-rendered HTML (no JavaScript needed) at live.andermatt-sedrun-disentis.ch, embedded in the andermatt-sedrun-disentis.ch site. There is no aggregate page: /anlagen and /pisten always show one Teilgebiet (an unknown ?teilgebiet= falls back to Gemsstock), so the five area pages are read separately — Gemsstock 4 lifts, Andermatt-Oberalppass 6, Oberalppass-Dieni 6, Sedrun 7, Disentis 8 = 31 lifts, which is exactly the 'x | 31' total the dashboard prints on its start page. The 41 lifts in the queue are the OSM/OpenSkiMap count; the operator does not publish the other ten (they are not part of the live report). Pistes: 17 + 30 + 14 + 2 + 19 = 82 rows (43 open), matching the dashboard's own per-area totals. Status is the plain text of .status-label: 'Offen' or 'Geschlossen'; the row class (status-1/status-2) carries the same state if the label ever moves. The lift type ('Pendelbahn', 'Sesselbahn 6er', …) sits in a span next to the name inside .anlagen-overview-title; on piste rows the first .anlagen-overview-time block holds the difficulty ('Rote Piste'). The dashboard publishes no update timestamp."
+  "notes": "Official live dashboard of the SkiArena, server-rendered HTML (no JavaScript needed) at live.andermatt-sedrun-disentis.ch, embedded in the andermatt-sedrun-disentis.ch site. There is no aggregate page: /anlagen and /pisten always show one Teilgebiet (an unknown ?teilgebiet= falls back to Gemsstock), so the five area pages are read separately — Gemsstock 4 lifts, Andermatt-Oberalppass 6, Oberalppass-Dieni 6, Sedrun 7, Disentis 8 = 31 lifts, which is exactly the 'x | 31' total the dashboard prints on its start page. The 41 lifts in the queue are the OSM/OpenSkiMap count; the operator does not publish the other ten (they are not part of the live report). Pistes: 17 + 30 + 14 + 2 + 19 = 82 rows (43 open), matching the dashboard's own per-area totals. Status is the plain text of .status-label: 'Offen' or 'Geschlossen'; the row class (status-1/status-2) carries the same state if the label ever moves. The lift type ('Pendelbahn', 'Sesselbahn 6er', …) sits in a span next to the name inside .anlagen-overview-title; on piste rows the first .anlagen-overview-time block holds the difficulty ('Rote Piste'). The dashboard publishes no update timestamp. Zweite OSM-ID way/601136048 (Skiarena Andermatt-Sedrun) ergaenzt. Name-Dublette der Queue."
 }
