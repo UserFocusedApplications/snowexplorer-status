@@ -1,0 +1,74 @@
+{
+  "id": "chikusa-kogen",
+  "name": "Chikusa Kogen Ski Resort",
+  "scope": "Shiso, Hyogo, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1458631222"
+  ],
+  "url": "https://www.chikusakogen.com/condition/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.p-condition__table[class*='-scroll'] tr:has(td)",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td[class*='-status']",
+        "text"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "◯",
+        "◎"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "不可"
+      ],
+      "unknown": [
+        "△",
+        "－",
+        "--"
+      ]
+    },
+    "pistes": {
+      "rows": "table.p-condition__table[class*='-navy'] tr:has(td)",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td[class*='-status']",
+        "text"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "◯",
+        "◎"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "不可"
+      ],
+      "unknown": [
+        "△",
+        "－",
+        "--"
+      ]
+    }
+  },
+  "license": "ちくさ高原スキー場 (chikusakogen.com) — 最新ゲレンデ情報",
+  "notes": "chikusakogen.com/condition/ (statisches HTML, kein JSON): sechs table.c-table.p-condition__table. Davon tragen die Lifttabelle die Klasse -scroll (3 Zeilen: 第１/第２/第３リフト, Spalten リフト名 / 運行時間 / 運行可否 / お知らせ) und die drei Pistentabellen die Klasse -navy (zusammen 7 Kurse: パノラマ, メルヘン, ダイナミック, クィーン, クリスタル, ダイナミック上部, パノラマ上部). Die beiden Snowpark-Tabellen (CHIKUSA PARK, ちぐみんパーク) haben keine der beiden Klassen und bleiben draussen. Name in der Kopfzelle th je Zeile, Status in td.-status (○/×, Spalte 3 お知らせ wird nicht gelesen). Am 14.12.2026 alle 3 Lifte und 7 Pisten '×' (Vorsaison) -> zero_open_ok. Queue zaehlt 11 OSM-Objekte, Betreiber 3 Lifte."
+}
