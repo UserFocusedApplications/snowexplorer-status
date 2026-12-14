@@ -1,0 +1,33 @@
+{
+  "id": "shizukuishi",
+  "name": "Shizukuishi Ski Resort",
+  "scope": "Shizukuishi, Iwate, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/1201572090"],
+  "url": "https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lift-tab-cont a.open-popup div.body",
+      "name": ["p.name", "text", "^[A-Z]\\d*\\s+(.+)$"],
+      "status": ["p.status img", "@src", "ski_status_([a-z]+)"],
+      "open": ["open"],
+      "closed": ["close"],
+      "unknown": ["part"]
+    },
+    "pistes": {
+      "rows": "div.course-tab-cont a.open-popup div.body",
+      "name": ["p.name", "text", "^[A-Z]\\d*\\s+(.+)$"],
+      "status": ["p.status img", "@src", "ski_status_([a-z]+)"],
+      "kind": ["p.diff span", "@class"],
+      "open": ["open"],
+      "closed": ["close"],
+      "unknown": ["part"]
+    }
+  },
+  "license": "雫石スキー場 (princehotels.co.jp) — コースオープン・リフト運行状況",
+  "notes": "Prince-Hotel-Seite, serverseitig gerendert (kein JSON, kein Render noetig): div.lift-tab-cont (Lifte) und div.course-tab-cont (Pisten) tragen je a.open-popup > div.body mit p.name (Nummer als span.num, per Regex entfernt) und p.status img. Status nur im Bildnamen ski_status_open.png / ski_status_part.png / ski_status_close.png (die Vorsaison-Fassung heisst ski_status_close_02.png, Regex liefert 'close'); Legende der Seite: 運行/準備/運休 bzw. 滑走可/一部滑走可/不可 -> part = unknown. Pisten-Schwierigkeit in p.diff span class (beginner/intermediate/advanced). 6 Lifte (Ropeway, E, A-D) und 20 Pisten am 14.12.2026 alle 'close' (Vorsaison) -> zero_open_ok. Kopfzaehler der Seite 0/20 Kurse deckt sich mit den 20 Zeilen. Queue zaehlt 17 OSM-Objekte."
+}
