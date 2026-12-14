@@ -1,0 +1,37 @@
+{
+  "id": "chapelco",
+  "name": "Cerro Chapelco",
+  "scope": "San Martín de los Andes, Neuquén, Argentinien",
+  "country": "ar",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "osmIDs": ["way/934098320"],
+  "url": "https://ws.busplus.com.ar/centrosesqui/partediario/estados?Centro=CH",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "PUBLIC-KEY": "ij877HGyh74U&mmwsYH"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "[*].Medios",
+      "name": "Nombre",
+      "status": "EstadoEsquiadores",
+      "region": "SectorNombre",
+      "open": ["Abierto"],
+      "closed": ["Cerrado"],
+      "unknown": ["Condicional"]
+    },
+    "pistes": {
+      "root": "[*].Pistas",
+      "name": "Nombre",
+      "status": "EstadoEsquiadores",
+      "region": "SectorNombre",
+      "open": ["Abierta"],
+      "closed": ["Cerrada"],
+      "unknown": ["Condicional"]
+    }
+  },
+  "license": "Estado de medios y pistas, Cerro Chapelco (ws.busplus.com.ar / cerrochapelco.com.ar) — Betreiberbericht",
+  "notes": "Die Seite cerrochapelco.com.ar/parte-diario/ lädt ein React-Widget von serviciosca.skipasscatedral.com/_partenieve/chapelco.js; dessen Konfiguration nennt den Feed ws.busplus.com.ar/centrosesqui/partediario/ mit Centro=CH und dem Header PUBLIC-KEY. Der Endpunkt /estados?Centro=CH liefert vier Sektoren (BASE, ...) mit je Medios[] und Pistas[]; Name = Nombre, Status = EstadoEsquiadores ('Abierto'/'Cerrado', 'Abierta'/'Cerrada'), Sektor = SectorNombre. Gelesen am 14.12.2026 (Südsommer, Vorsaison): alle Mittel und Pisten 'Cerrado/Cerrada' → zero_open_ok. Die Queue zählt 16 OSM-Objekte, der Feed führt die Betreiberliste."
+}
