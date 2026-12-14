@@ -1,0 +1,49 @@
+{
+ "id": "timberline",
+ "name": "Timberline Lodge Ski Area",
+ "scope": "Oregon, USA",
+ "country": "us",
+ "timezone": "America/Los_Angeles",
+ "osmIDs": [
+  "way/679189584"
+ ],
+ "url": "https://timberlinelodge.com/conditions/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "#group_8889_0 tbody tr",
+   "name": [
+    "td:nth-of-type(1) div",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(2) div",
+    "text"
+   ],
+   "kind": [
+    "td:nth-of-type(3) div",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "waiting for snow"
+   ],
+   "unknown": [
+    "scheduled",
+    "on hold",
+    "hold",
+    "pending",
+    "opening soon"
+   ]
+  }
+ },
+ "license": "Timberline Lodge's own operations status board",
+ "notes": "timberlinelodge.com/conditions/ is server-rendered HTML (90 KB, plain curl returns the whole page, no JavaScript needed). The Operations Status tabs carry separate tables: #group_8889_0 is the Lifts table (11 rows: Bruno's, Pucci, Summit Pass, Molly's, Timber Tiger, Jeff Flood, Stormin' Norman, Magic Mile, Palmer, Palmer Snowcat, Heidi's), #group_8889_2 the Terrain Parks, #group_8889_3 Parking/Shuttle, and #group_8889_4 a Grooming Report that lists only the runs groomed that day (13 rows with a Grooming Status and Comments column, no open/closed state). Only the lift table carries a real status, so pistes are omitted rather than treating the partial grooming list as a trail board. Lift status text is 'Scheduled to Operate' (the page colours it yellow; mapped to unknown via the 'scheduled' token, which is checked before the open token so it can never read as open), 'Closed' and 'Waiting for Snow' (both closed). No status text contains 'open' other than the real open state. On this December pre-season day all 11 lifts are either Scheduled to Operate or Closed/Waiting for Snow, hence zero_open_ok. The queue's 11 lifts matches the 11 rows exactly."
+}
