@@ -1,0 +1,70 @@
+{
+  "id": "alpe-cermis",
+  "name": "Alpe Cermis",
+  "scope": "Alpe Cermis, Cavalese, Val di Fiemme, Trentino, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/542238137"
+  ],
+  "kind": "parts",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,it;q=0.8,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "lifts": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "39"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "pistes": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "39"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Alpe Cermis",
+  "notes": "Alpe Cermis über die Dolomiti-Superski-Open-Data-API (gleicher Endpunkt wie carezza.json und gitschberg-jochtal.json), gefiltert auf Mapping.dss.skiresort_rid=39. rid 39 führt 8 Anlagen (Cavalese–Fondovalle, Fondovalle–Doss dei Laresi, Doss dei Laresi–Cermis, Costabella, Lagorai, Prà Fiorì, zwei Campo-Scuola) und 22 Pisten. Die OSM-Zählung von 16 Objekten entspricht dem Queue-Wert und umfasst Stationen/Verbindungen, die DSS nicht als eigene Anlage führt. IsOpen ist ein Boolean, daher open [\"1\"], closed [\"0\"]. zero_open_ok für die Sommerpause."
+}

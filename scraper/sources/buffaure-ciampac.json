@@ -1,0 +1,72 @@
+{
+  "id": "buffaure-ciampac",
+  "name": "Buffaure - Ciampac",
+  "scope": "Buffaure und Ciampac, Pozza di Fassa / Alba di Canazei, Val di Fassa, Trentino, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/13830110"
+  ],
+  "kind": "parts",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,it;q=0.8,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "lifts": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "25",
+              "28"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "pistes": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "25",
+              "28"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Buffaure / Ciampac",
+  "notes": "Buffaure-Ciampac über die Dolomiti-Superski-Open-Data-API (gleicher Endpunkt wie carezza.json), gefiltert auf Mapping.dss.skiresort_rid in [25, 28]: rid 25 = Ciampac/Alba (6 Anlagen, 12 Pisten), rid 28 = Buffaure/Pozza (8 Anlagen, 10 Pisten), zusammen 14 Lifte / 22 Pisten. Die OSM-Relation 13830110 umfasst beide Teilgebiete. IsOpen ist ein Boolean, daher open [\"1\"], closed [\"0\"]. zero_open_ok für die Sommerpause."
+}
