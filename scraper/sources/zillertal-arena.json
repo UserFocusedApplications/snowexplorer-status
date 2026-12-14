@@ -5,7 +5,8 @@
   "country": "at",
   "timezone": "Europe/Vienna",
   "osmIDs": [
-    "way/539189765"
+    "way/539189765",
+    "way/641650599"
   ],
   "url": "https://zillertal.intermaps.com/zillertalarena/data?lang=de",
   "kind": "json",
@@ -51,5 +52,5 @@
     "updated": "lastUpdate"
   },
   "license": "Zillertal Arena / intermaps live map data (interaktiver Pistenplan auf zillertalarena.com)",
-  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die zillertalarena.com unter /info-service/livecams-wetter/interaktiver-pistenplan/ einbettet (zillertal.intermaps.com/zillertalarena). Das Feed enthält alle fünf Teilgebiete (Zell am Ziller, Gerlos, Königsleiten, Hochkrimml, Gerlosstein) in einem Dokument: lifts[] (52) und slopes[] (85), jeweils mit popup.title, popup.status und popup.subtitle. Der json-Modus des Engines kann die verschachtelten popup-Pfade direkt lesen, deshalb kein Regex nötig. Abgleich mit der offiziellen Schneebericht-Seite am 13.12.2026: 36/52 Anlagen geöffnet — identisch mit dem Feed. Die 64 Lifte im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl. slopes[] enthält auch zwei Einträge mit subtitle 'Skirouten' (Skiwege), sie zählen als Pisten; lastUpdate (ISO, Europe/Vienna) wird als updated gelesen."
+  "notes": "Quelle ist das JSON-Backend der intermaps-Karte, die zillertalarena.com unter /info-service/livecams-wetter/interaktiver-pistenplan/ einbettet (zillertal.intermaps.com/zillertalarena). Das Feed enthält alle fünf Teilgebiete (Zell am Ziller, Gerlos, Königsleiten, Hochkrimml, Gerlosstein) in einem Dokument: lifts[] (52) und slopes[] (85), jeweils mit popup.title, popup.status und popup.subtitle. Der json-Modus des Engines kann die verschachtelten popup-Pfade direkt lesen, deshalb kein Regex nötig. Abgleich mit der offiziellen Schneebericht-Seite am 13.12.2026: 36/52 Anlagen geöffnet — identisch mit dem Feed. Die 64 Lifte im Queue-Eintrag sind die OSM-Zählung, nicht die Betreiberzahl. slopes[] enthält auch zwei Einträge mit subtitle 'Skirouten' (Skiwege), sie zählen als Pisten; lastUpdate (ISO, Europe/Vienna) wird als updated gelesen. way/641650599 (Gerlosstein / Hainzenberg) steht mit in dieser Quelle, weil die Arena-Seite Gerlossteinbahn, Babylift Gerlosstein und Kinderland Gerlos mitfuehrt."
 }
