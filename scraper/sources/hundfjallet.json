@@ -1,0 +1,31 @@
+{
+  "id": "hundfjallet",
+  "name": "Hundfjället",
+  "scope": "Sälen, Dalarna — SkiStar",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/17961543"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hundfjallet/SimpleView/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.c-lpv-list__item:not(:has([class*='c-lpv__slope-icon']))",
+      "name": ["div.c-lpv-list__item-name", "text"],
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "li.c-lpv-list__item:has([class*='c-lpv__slope-icon'])",
+      "name": ["div.c-lpv-list__item-name", "text"],
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar — Hundfjället liftar och backar (SimpleView)",
+  "notes": "Die interaktive Eltern-Seite rendert clientseitig, der SimpleView-Pfad .../vader-och-backar/hundfjallet/SimpleView/ liefert dieselben Zeilen server-gerendert (51 Zeilen: 21 Lifte, 30 Pisten). Pisten erkennt man am Slope-Icon (class enthaelt c-lpv__slope-icon), deshalb :has(...) fuer Pisten und :not(:has(...)) fuer Lifte - sonst kommen Terrainpark-Zeilen als Pisten durch. Status ist die Klasse div.c-lpv-list__item-status--is-open / --is-closed / --is-unknown. Die Kopfzeile (5 av 13 liftar oppna for sasongen) ist Saisonstatistik, nicht der Tagesstatus, und wird nicht gelesen."
+}
