@@ -1,0 +1,36 @@
+{
+  "id": "pamporovo",
+  "name": "Pamporovo",
+  "scope": "Pamporovo und Mechi Chal (Chepelare), Rhodopen, Bulgarien",
+  "country": "bg",
+  "timezone": "Europe/Sofia",
+  "osmIDs": ["way/98508528"],
+  "url": "https://pamporovo.me/en/winter/show/lifts",
+  "pistes_url": "https://pamporovo.me/en/winter/show/slopes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en,de;q=0.8",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.liftsContainer div.row.opensans-medium",
+      "name": ["div.col-md-6.pl-2", "text"],
+      "status": [".liftStatus", "@class"],
+      "kind": ["div.col-4 img", "@src", "/([^/]+)\\.svg$"],
+      "open": ["opened"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "div.slopesContainer div.row.opensans-medium",
+      "name": ["div.col-md-5.pl-md-0 + div.col-md-5", "text"],
+      "status": [".liftStatus", "@class"],
+      "kind": ["div.slope_type", "@class", "slope_([a-z]+)"],
+      "open": ["opened"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Pamporovo.me — Open lifts / Open slopes (Betreiberbericht)",
+  "notes": "Betreiberseite pamporovo.me ist eine Angular-SSR-App; die Tabellen stehen vollstaendig im serverseitigen HTML (curl, kein Render). Lifte: div.liftsContainer div.row.opensans-medium (18 Zeilen, inkl. 4 Foerderbaender 'transport trail' und 2 Lifte am Mechi Chal), Name in div.col-md-6.pl-2, Status in der Klasse von div.liftStatus (opened/closed), Typ im Icon src. Pisten: div.slopesContainer div.row.opensans-medium (27 Zeilen), Name im zweiten div.col-md-5 (Schwierigkeit steht im ersten), Farbe aus class slope_red/blue/black/green. Kopfzaehler der Seite am 14.12.2026: 9 Open lifts, 11 Open slopes; Zeilen liefern dieselben Zahlen (9 offen / 9 zu, 11 offen / 16 zu). Die Seite fuehrt auch Mechi Chal mit; way/98508528 ist das Pamporovo-Polygon der Queue, das Mechi-Chal-Gebiet liegt in derselben Gemeinde und wird vom selben Betreiber gemeldet. zero_open_ok, da ausserhalb der Betriebszeiten alle Lifte zu sind."
+}
