@@ -1,0 +1,62 @@
+{
+  "id": "hakuba47",
+  "name": "Hakuba47",
+  "scope": "HAKUBA VALLEY Hakuba47 マウンテンリゾート, Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/771665619"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/252",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/252"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=252",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=252",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 252 (HAKUBA VALLEY Hakuba47 マウンテンリゾート). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 5 Lifte / 23 Pistenzeilen; der Betreiber teilt Kurse in Ober-/Unterteile und fuehrt zusaetzlich mit * markierte Varianten sowie Tree-Riding-Zonen als eigene Pistenzeilen, daher mehr Zeilen als die 8 Kurse der Yukiyama-Uebersicht (6 Lifte); OSM 15 Objekte. Stand 14/12/2026."
+}
