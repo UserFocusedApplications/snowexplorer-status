@@ -1,0 +1,66 @@
+{
+  "id": "solitude-mountain-resort",
+  "name": "Solitude Mountain Resort",
+  "scope": "Utah, USA — Solitude (Big Cottonwood Canyon)",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "way/682230006"
+  ],
+  "url": "https://www.mtnpowder.com/feed?resortId=65",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "SnowReport.LastUpdate",
+    "lifts": {
+      "root": "MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "skip": "^Link$",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "hold"
+      ]
+    },
+    "pistes": {
+      "root": "MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "skip_filter": {
+        "Nordic": [
+          "Yes"
+        ],
+        "Difficulty": [
+          "Snowshoe"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "hold"
+      ]
+    }
+  },
+  "license": "Solitude Mountain Resort mountain report (Alterra mtnfeed/mtnpowder widget feed)",
+  "notes": "Solitude ist ein Alterra-Resort; die offizielle Mountain-Report-Seite nutzt das mtnfeed-Widget. Die öffentliche Konfiguration https://v4.mtnfeed.com/resorts/solitude.json nennt resortIds [65] und einen öffentlichen Bearer-Token; das Feed https://www.mtnpowder.com/feed?resortId=65 antwortet ohne Token mit JSON. MountainAreas: Moonbeam Area, Eagle Ridge, Solitude Canyon, Honeycomb Canyon, Evergreen Peak, Highway to Heaven, Fantasy Ridge, Nordic, Terrain Areas, Terrain Parks. Lifte: 10 Zeilen, davon 'Link' (Verbindungsstück, Status scheduled, nicht in SnowReport.TotalLifts=9) per skip entfernt → 9 Lifte. Pisten: 107 Zeilen inkl. 12 Nordic-Trails und 5 Snowshoe-Trails; skip_filter entfernt Nordic=Yes und Difficulty=Snowshoe → 90 alpine Pistenzeilen (SnowReport.TotalTrails=82 zählt anders). zero_open_ok, weil das Resort außerhalb der Betriebszeiten alle Lifte auf scheduled/closed setzt. Hinweis: im Feed vom 14.12.2026 07:08 stehen SnowReport.TotalOpenLifts=6, die Zeilen selbst aber alle auf scheduled/closed (0/9 offen) — gemeldet wird, was die Zeilen sagen."
+}
