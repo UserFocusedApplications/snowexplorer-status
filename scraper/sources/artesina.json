@@ -7,47 +7,64 @@
   "osmIDs": [
     "way/45147731"
   ],
-  "url": "https://liftradar.eu/json/it/artesina.details.json",
-  "kind": "json",
+  "url": "https://www.artesina.it/page.asp?pg=mondoleski",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Artesina SpA — stato impianti e piste (artesina.it, pagina 'Impianti e Piste')",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "tr:has(img[src$=\".png\"])",
+      "context": {
+        "within": "div.col-md-6",
+        "contains": "IMPIANTI APERTI"
+      },
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
       "open": [
-        "open"
+        "/checked.png"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "unchecked.png"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "tr:has(img[src$=\".png\"])",
+      "context": {
+        "within": "div.col-md-6",
+        "contains": "PISTE APERTE"
+      },
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
       "open": [
-        "open"
+        "/checked.png"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "unchecked.png"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei it/artesina.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 16 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiber-Board Artesina SpA: artesina.it/page.asp?pg=mondoleski, serverseitig gerendert (ASP, kein JavaScript, keine XHR). Zwei Tabellen in div.col-md-6, getrennt nur durch ihre Kopfzeile (h6 'IMPIANTI APERTI: 4' bzw. 'PISTE APERTE: 3 - km 2'); die Zeilen werden darum ueber context.within + contains dem jeweiligen Block zugeordnet. Die Seite traegt darunter eine zweite Sektion 'Impianti e Piste MondoleSki' mit den Gruppenbrettern fuer Prato Nevoso/Frabosa Soprana — die wird durch den Block-Filter ausgeschlossen (fremde Gebiete, andere Spaltenfolge). Status ist ein Icon: images_artesina/checked.png (offen) bzw. unchecked.png (zu). Das offene Wort ist bewusst '/checked.png' mit Schraegstrich, weil 'checked' als Substring auch in 'unchecked.png' steckt. Spalte 1 ist das Typ-/Schwierigkeits-Icon, Spalte 2 der Text (Tapis/SG 2P/SGA 6P bzw. Facile/Media/Esperti), Spalte 3 der Name, Spalte 4 das Status-Icon. Abgleich 14.12.2026: 11 Lifte (4 offen) und 28 Pisten (3 offen), identisch mit den Kopfzahlen des Betreibers (IMPIANTI APERTI: 4, PISTE APERTE: 3) und mit dem alten LiftRadar-Bericht (11/28) — die Quelle ersetzt LiftRadar ohne Zahlenverlust. Queue zaehlt 16 OSM-Objekte."
 }

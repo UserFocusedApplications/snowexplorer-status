@@ -7,47 +7,49 @@
   "osmIDs": [
     "relation/4594932"
   ],
-  "url": "https://liftradar.eu/json/si/mariborsko-pohorje.details.json",
-  "kind": "json",
+  "url": "https://www.visitpohorje.si/obratovalni-casi/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "sl-SI,sl;q=0.9,en;q=0.5"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Javno podjetje Marprom d.o.o. — Smučišče Mariborsko Pohorje z Arehom, obratovalni časi (visitpohorje.si)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "div[data-panel=\"naprave\"] article.vp-item",
+      "name": [
+        "span.vp-main strong",
+        "text"
+      ],
+      "status": [
+        "span.vp-state",
+        "@class"
+      ],
       "open": [
-        "open"
+        "vp-state on"
       ],
       "closed": [
-        "closed"
+        "vp-state off"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "skip": "Bike park$"
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "div[data-panel=\"proge\"] article.vp-item",
+      "name": [
+        "span.vp-main strong",
+        "text"
+      ],
+      "status": [
+        "span.vp-state",
+        "text"
+      ],
       "open": [
-        "open"
+        "ODPRTA"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "ZAPRTA"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/si/mariborsko-pohorje.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.visitpohorje.si/. 16 Lifte mit Status; die Queue zählt 14 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiber-Board: visitpohorje.si/obratovalni-casi/ (Javno podjetje Marprom d.o.o., Betreiber von Mariborsko Pohorje z Arehom), serverseitig gerendert (WordPress-Plugin visit-pohorje-obratovanje, kein JavaScript/XHR noetig). Vier Panels (data-panel naprave/proge/aktivnosti/bike); gelesen werden nur 'naprave' (Lifte) und 'proge' (Pisten). Jede Zeile ist ein article.vp-item mit strong-Namen, span.vp-time und span.vp-state (Klasse on/off, Text OBRATUJE/NE OBRATUJE bzw. ODPRTA/ZAPRTA); der Status gilt laut Seite fuer 'DANES · <Datum>' (Tagesdatum 14.12.2026). Bei den Liften wird der Klassenwert gelesen, weil 'OBRATUJE' als Substring in 'NE OBRATUJE' steckt. Der Bike-Park-Zwilling der Gondel ('101 - KKŽ Pohorska vzpenjača Bike park') wird per skip entfernt; die Kopfzahlen 8/17 Naprave und 6/25 Proge enthalten ihn, die Quelle meldet daher 8/16 Lifte und 6/25 Pisten — dieselben Zahlen wie der alte LiftRadar-Bericht (16 Lifte, 8 offen; 25 Pisten, 6 offen). Pisten haben auf dem Board keine Schwierigkeitsangabe."
 }
