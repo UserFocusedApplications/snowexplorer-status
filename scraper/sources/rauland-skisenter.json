@@ -1,0 +1,51 @@
+{
+  "id": "rauland-skisenter",
+  "name": "Rauland skisenter",
+  "scope": "Telemark — Rauland",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": [
+    "relation/8098722"
+  ],
+  "url": "https://www.fnugg.no/rauland/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-modal li",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "#slope-modal li",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "fnugg.no — Hafjell heiser og løyper",
+  "notes": "fnugg.no/rauland/ liefert die Zeilen server-gerendert: #lift-modal li und #slope-modal li, Status in der Klasse des li (open/closed). Names tragen den fnugg-Praefix."
+}

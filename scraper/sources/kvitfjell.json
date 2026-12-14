@@ -1,0 +1,51 @@
+{
+  "id": "kvitfjell",
+  "name": "Kvitfjell",
+  "scope": "Innlandet — Kvitfjell Alpinsenter",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": [
+    "way/1466199986"
+  ],
+  "url": "https://www.fnugg.no/kvitfjell/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-modal li",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "#slope-modal li",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "fnugg.no — Hafjell heiser og løyper",
+  "notes": "fnugg.no/kvitfjell/ liefert die Zeilen server-gerendert: #lift-modal li und #slope-modal li, Status in der Klasse des li (open/closed). Names tragen den fnugg-Praefix."
+}
