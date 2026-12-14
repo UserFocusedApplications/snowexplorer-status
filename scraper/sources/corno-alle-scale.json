@@ -7,47 +7,28 @@
   "osmIDs": [
     "way/259264549"
   ],
-  "url": "https://liftradar.eu/json/it/corno-alle-scale.details.json",
-  "kind": "json",
-  "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
-  },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "url": "https://cornoallescale.org/stato/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it,en;q=0.8" },
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "div.elemento",
+      "context": { "within": "div.piste_e_impianti", "selector": "h4", "contains": "Impianti" },
+      "name": ["div.nome_pista", "text", "^(.+?)(?:\\s*Data Apertura:.*)?$"],
+      "status": ["div.stato", "text"],
+      "open": ["APERTO"],
+      "closed": ["CHIUSO"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "div.elemento",
+      "context": { "within": "div.piste_e_impianti", "selector": "h4", "contains": "Piste" },
+      "name": ["div.nome_pista", "text"],
+      "status": ["div.stato", "text"],
+      "open": ["APERTO"],
+      "closed": ["CHIUSO"]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei it/corno-alle-scale.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 14 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "zero_open_ok": true,
+  "license": "Corno alle Scale, stato piste e impianti",
+  "notes": "Betreiber-Board (WordPress, server-rendered): two blocks share div.piste_e_impianti, split by the preceding h4 heading ('Piste' vs 'Impianti'); each row is div.elemento with div.nome_pista and div.stato (APERTO/CHIUSO, verified against a 2025 in-season archive snapshot). Lift names drop the trailing 'Data Apertura:' label via the regex; piste difficulty colour (inline background-color in div.difficolta) is not reported. 6 lifts and 15 pistes as the page prints them; DIRETTISSIMA appears twice because two separate runs carry that name. Queue counts 14 OSM objects. Replaces the LiftRadar aggregate fallback; the operator report wins."
 }

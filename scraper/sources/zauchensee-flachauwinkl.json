@@ -7,47 +7,57 @@
   "osmIDs": [
     "way/461926159"
   ],
-  "url": "https://liftradar.eu/json/at/zauchensee-flachauwinkl.details.json",
-  "kind": "json",
+  "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+  "pistes_url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/zauchensee-flachauwinkl/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+  "kind": "json_html",
+  "html_root": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "de,en;q=0.8",
+    "X-Requested-With": "XMLHttpRequest"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table.live-infos-table tbody tr",
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
       "open": [
-        "open"
+        "state-opened"
       ],
       "closed": [
-        "closed"
+        "state-closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "state-preparation"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table.live-infos-table tbody tr",
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
       "open": [
-        "open"
+        "state-opened"
       ],
       "closed": [
-        "closed"
+        "state-closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "state-preparation"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/at/zauchensee-flachauwinkl.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.skiamade.com/ (Ski amadé). 16 Lifte mit Status open/closed/preparation/unknown; die Queue zählt 17 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Ski amadé / Zauchensee-Flachauwinkl Betriebsstatus (skiamade.com)",
+  "notes": "Quelle ist die Seite des Ski-amadé-Gebiets Zauchensee-Flachauwinkl (skiamade.com, Micado-gestuetzt, serverseitig gerendert), gleiche Technik wie scraper/sources/flachau.json und wagrain.json. Der Lifte/Pisten-Umschalter ist ein AJAX-Formular: mit X-Requested-With: XMLHttpRequest und ajax=1 antwortet die Seite mit JSON {\"success\":true,\"html\":\"<Fragment>\"} (kind json_html, html_root html); ohne Header kommt die volle Seite. Der Status steckt nur im Sprite-Icon (#state-opened / #state-closed / #state-preparation); die Zeilen liegen fuer Desktop und Mobil doppelt vor, deshalb liest name die Desktop-Zelle td.live-infos-table__name, wodurch die Mobilzeilen ohne Namen wegfallen. Ergebnis 16 Lifte und 26 Pistenzeilen, darunter vier Skirouten (Skiroute Flachauwinkl, Skiroute Rosskopf, Skiroute Gamskogel Ost, Skiroute Panoramahang), die der Betreiber in derselben Pistenschaltung fuehrt und die wie bei wagrain/snow-space-salzburg drin bleiben. Kein skip noetig (keine Rodelbahn-/Zeitmess-/Attraktionszeile in dieser Tabelle). Die Queue zaehlt 17 OSM-Objekte fuer way/461926159; die Betreiberseite fuehrt 16 Anlagen. Ein operator-Update-Zeitstempel steht nicht im Fragment. Abgrenzung: flachau.json ist der Talort Flachau, flachauwinkl-kleinarl (Shuttleberg) ist ein eigenes Gebiet."
 }

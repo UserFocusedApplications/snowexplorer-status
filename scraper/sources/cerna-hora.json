@@ -7,47 +7,28 @@
   "osmIDs": [
     "relation/17566465"
   ],
-  "url": "https://liftradar.eu/json/cz/cerna-hora.details.json",
-  "kind": "json",
-  "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
-  },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "url": "https://www.skiresort.cz/skiarealy/cerna-hora/ch-lanovky-a-vleky",
+  "kind": "html",
+  "headers": { "Accept-Language": "cs,en;q=0.8" },
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "table.sitour-table tbody tr",
+      "context": { "within": "table.sitour-table", "contains": "lanovky a vleky" },
+      "name": ["td:nth-child(2)", "text"],
+      "status": ["span[class^='status-']", "@class"],
+      "open": ["status-1"],
+      "closed": ["status-2", "status-3"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "table.sitour-table tbody tr",
+      "context": { "within": "table.sitour-table", "contains": "sjezdovky" },
+      "name": null,
+      "status": ["span[class^='status-']", "@class"],
+      "open": ["status-2", "status-6"],
+      "closed": ["status-1", "status-3", "status-4", "status-5"]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei cz/cerna-hora.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 16 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "zero_open_ok": true,
+  "license": "SkiResort ČERNÁ HORA – PEC, provozní přehled",
+  "notes": "Betreiber-Board: area page of the operator's own site, one of the six SkiResort ČERNÁ HORA – PEC areas; it carries exactly the Černá hora part of the shared /informace/lanovky-a-vleky page (13 lifts, 18 pistes; the whole complex reports 50 lifts). Do not select tables by class: the piste table is the one with class 'sitour-table sitour-lanovky' and the lift table is a plain 'sitour-table', so the table's own thead word decides ('Lanovky a vleky' vs 'Sjezdovky'); the empty 'Další služby' table falls through both rules. The state is only a coloured dot, a <span class=\\\"status-N\\\"> without text, so the status is read from the class list, and the scale differs between the two table kinds (the site's CSS: .sitour-table span.status-1 is green, but inside .sitour-table.sitour-lanovky status-2/6 are green and status-1/3/4/5 red): lift status-1 = v provozu, status-2/3 = mimo provoz; piste status-2/6 = v provozu, status-1/3/4/5 = mimo provoz. Piste names are the whole row ('1a1 Ford Černohorská 1600m') because code and name sit in separate cells. Replaces the LiftRadar aggregate fallback; the operator report wins."
 }

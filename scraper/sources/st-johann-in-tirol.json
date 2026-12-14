@@ -1,53 +1,46 @@
 {
   "id": "st-johann-in-tirol",
   "name": "St. Johann in Tirol",
-  "scope": "Tirol, AT",
+  "scope": "St. Johann in Tirol / Oberndorf / Kirchdorf / Erpfendorf, Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
   "osmIDs": [
     "way/539015308"
   ],
-  "url": "https://liftradar.eu/json/at/st-johann-in-tirol.details.json",
+  "url": "https://sgm.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&region=stjohann&location=stjohann&client=https://sgm.bergbahnen-stjohann.at&type=lift",
+  "pistes_url": "https://sgm.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&region=stjohann&location=stjohann&client=https://sgm.bergbahnen-stjohann.at&type=piste",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
+      "root": "facilities",
+      "name": "title",
       "status": "status",
-      "kind": "type",
+      "kind": "typename",
       "open": [
-        "open"
+        "1"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "2"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
+      "root": "facilities",
+      "name": "title",
       "status": "status",
-      "kind": "difficulty",
+      "kind": "typename",
       "open": [
-        "open"
+        "1"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "2"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei at/st-johann-in-tirol.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 17 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Resort's own report",
+  "notes": "Betreiber-Board: offizielle Micado-SkigebieteManager-FacilityApi der Bergbahnen St. Johann in Tirol, die auch das Schneebericht-/Liftstatus-Widget auf bergbahnen-stjohann.at speist (valClient https://sgm.bergbahnen-stjohann.at, Region/Location stjohann). Endpunkte ListFacilities.api mit type=lift bzw. type=piste, Antwort JSON {count, facilities[]} mit title, status und typename. status: 1 = offen, 2 = geschlossen (die Antwort enthält nur diese beiden Werte; Gegenzähler count.open/total = 6/9 Lifte und 9/20 Pisten deckt sich mit der Statusmeldung der Betreiberseite: geöffnet Eichenhof 10 EUB, Eichenhof 6 SB, Jodlalm 10 EUB plus die ab 11.12. in Betrieb genommenen Harschbichl I/II und Pisten 1,1a,1b,2,3,4,4a,5,5a). Kein Zeitstempel in der API. Die Queue zählt 17 OSM-Objekte; der Betreiber veröffentlicht 9 Lifte und 20 Pisten. LiftRadar-Aggregatquelle durch Betreiberquelle ersetzt (Aufruf 14.12.2026)."
 }

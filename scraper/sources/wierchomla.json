@@ -7,47 +7,53 @@
   "osmIDs": [
     "relation/4718160"
   ],
-  "url": "https://liftradar.eu/json/pl/wierchomla.details.json",
-  "kind": "json",
+  "url": "https://www.wierchomla.com.pl/stacja-narciarska-zima/wyciagi-i-trasy",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": ".station-info-hld--left table.station-info tr:has(td)",
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        ".availability-type",
+        "@class"
+      ],
       "open": [
-        "open"
+        "availability-type--tak"
       ],
       "closed": [
-        "closed"
+        "availability-type--nie"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
+      "kind": [
+        ".seat-type",
+        "@class",
+        "seat-type--([a-z]+)"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": ".station-info-hld--right table.station-info tr:has(td)",
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        ".availability-type",
+        "@class"
+      ],
       "open": [
-        "open"
+        "availability-type--tak"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "availability-type--nie"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei pl/wierchomla.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Betreiberbericht Stacja Narciarska Wierchomla (wierchomla.com.pl)",
+  "notes": "Quelle ist die Betreiberseite 'Wyciągi i trasy' der Stacja Narciarska Wierchomla (wierchomla.com.pl, Hotel Wierchomla / Stacja Narciarska), serverseitig gerendert. Der Status steht nur in der CSS-Klasse des Punkts span.availability-type: availability-type--tak (gruen, offen) / availability-type--nie (rot, zu), belegt in /dist/css/styles.css. Die Tabelle steht zweimal im Dokument (Modal im Header und Seiteninhalt); der Scope auf .station-info-hld--left (Lifte) bzw. .station-info-hld--right (Trasy) waehlt die Modal-Fassung, und nur diese traegt die Klassen, wodurch keine Zeile doppelt kommt. Die Seite fuehrt als Betreiberzaehler 0/4 Lifte und 0/5 Trasy; die Tabellen haben 4 Liftzeilen (Wierchomla 1, Toczek, Polanki, Stonoga) und 5 Routenzeilen (Tor Playcross, Wierchomla 1, Toczek, Polanki, Stonoga). Tor Playcross ist eine der fuenf vom Betreiber gezaehlten Routenzeilen und bleibt deshalb drin. Der Betreiber nennt fuer die Saison 2025/26 nur diese vier Anlagen auf der Wierchomla-Seite; die Szczawnik-Lifte in der OSM-Relation relation/4718160 (Queue zaehlt 10 OSM-Objekte) fuehrt er nicht mehr. Kein Update-Zeitstempel auf der Seite. zero_open_ok, weil der Betreiber ausserhalb der Betriebszeiten alle Punkte rot zeigt."
 }
