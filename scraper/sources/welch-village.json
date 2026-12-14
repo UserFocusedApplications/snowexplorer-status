@@ -1,0 +1,42 @@
+{
+  "id": "welch-village",
+  "name": "Welch Village",
+  "scope": "Welch, Minnesota, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": [
+    "way/1227143650"
+  ],
+  "url": "https://www.welchvillage.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "div[style*=\"align-items: center\"]:has(> span.status)",
+      "name": [
+        "span[style*='min-width: 0px'] span",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "kind": [
+        "span[title]",
+        "@title"
+      ],
+      "open": [
+        "status open"
+      ],
+      "closed": [
+        "status closed"
+      ]
+    }
+  },
+  "license": "Snow Report, Welch Village (Betreiberbericht)",
+  "notes": "WordPress/Elementor-Seite welchvillage.com/snow-report/, serverseitig per Shortcode gerendert (curl, inline-Styles). Pisten: 53 Zeilen in drei Karten (West Slopes 22, East Slopes 18, Back Bowl 13), jeweils div mit direktem span.status (class 'status open'/'status closed'); Name im inneren span von span[style*='min-width: 0px'], Schwierigkeit im @title des Level-Spans. Kopfzeile '5 runs open today' = 5 offene status-open-Zeilen, exakt. Lifte: kein Liftblock im HTML (Betreiber veroeffentlicht auf der Snow-Report-Seite nur Runs) — daher allow_no_lifts, Pistenbericht ohne Liftstatus. Queue zaehlt 10 OSM-Liftobjekte."
+}
