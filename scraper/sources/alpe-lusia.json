@@ -1,0 +1,70 @@
+{
+  "id": "alpe-lusia",
+  "name": "Ski Area Alpe Lusia",
+  "scope": "Alpe Lusia – Bellamonte, Predazzo / Moena, Val di Fiemme, Trentino, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/542227215"
+  ],
+  "kind": "parts",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,it;q=0.8,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "lifts": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "67"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "pistes": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "67"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Alpe Lusia",
+  "notes": "Alpe Lusia über die Dolomiti-Superski-Open-Data-API (gleicher Endpunkt wie carezza.json), gefiltert auf Mapping.dss.skiresort_rid=67. Achtung: rid 67 trägt nur die Lifte von Alpe Lusia/Bellamonte (Campo–Lastè, Campo–Le Cune, Campo Scuola Valbona, Piavac, Ronchi–Valbona, Valbona–Le Cune) und 18 Pisten; das benachbarte Passo San Pellegrino/Falcade steht unter rid 62 und ist NICHT Teil dieser Quelle. Der rid-0-Eintrag 'Free Ski Shuttle Alpe Lusia-San Pellegrino' ist ein Shuttle, kein Lift, und wird durch den Filter ausgeschlossen. Die Queue zählt 10 OSM-Objekte für way/542227215, DSS führt 6 Anlagen. IsOpen ist ein Boolean, daher open [\"1\"], closed [\"0\"]. zero_open_ok für die Sommerpause."
+}
