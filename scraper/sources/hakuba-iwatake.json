@@ -1,0 +1,62 @@
+{
+  "id": "hakuba-iwatake",
+  "name": "Hakuba Iwatake",
+  "scope": "HAKUBA VALLEY 白馬岩岳スノーフィールド, Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/773558921"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/228",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/228"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=228",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=228",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 228 (HAKUBA VALLEY 白馬岩岳スノーフィールド). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 10 Lifte / 31 Pisten (alle SUSPENDED bzw. CLOSED, Vorsaison), Yukiyama-Uebersicht 8/26, OSM 16 Objekte. Stand 14/12/2026."
+}
