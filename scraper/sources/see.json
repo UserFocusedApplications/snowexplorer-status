@@ -1,0 +1,35 @@
+{
+  "id": "see",
+  "name": "See (Skischaukel Kappl & See)",
+  "scope": "See, Paznaun, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/4017822"],
+  "url": "https://www.kappl-see.com/de/winter/skigebiet/geoeffnete-anlagen?type=lift",
+  "pistes_url": "https://www.kappl-see.com/de/winter/skigebiet/geoeffnete-anlagen?type=slope",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".accordion-item.facilities-accordion-item:has(.facilities-accordion-grid__ort:-soup-contains(\"See\"))",
+      "name": [".facilities-accordion-grid__name h5", "text"],
+      "status": [".facilities-accordion-item__status-icon", "@class"],
+      "open": ["status-icon--open"],
+      "closed": ["status-icon--closed"],
+      "kind": [".facilities-accordion-grid__typ .icon", "@class", "icon-infr-([a-z0-9]+)"]
+    },
+    "pistes": {
+      "rows": ".accordion-item.facilities-accordion-item:has(.facilities-accordion-grid__ort:-soup-contains(\"See\"))",
+      "name": [".facilities-accordion-grid__name h5", "text"],
+      "status": [".facilities-accordion-item__status-icon", "@class"],
+      "open": ["status-icon--open"],
+      "closed": ["status-icon--closed"],
+      "kind": [".facilities-accordion-grid__typ .status", "@class", "status--([a-z-]+)"]
+    }
+  },
+  "license": "Bergbahnen Kappl AG — Live-Status auf kappl-see.com",
+  "notes": "Gebietsblatt See ist der zweite Sektor der Skischaukel Kappl & See; dieselbe Pimcore-Boardseite wie die Quelle kappl, aber über das Ort-Feld (facilities-accordion-grid__ort 'See') gescoped — die Kappl-Quelle filtert auf 'Kappl'. Zeilen mit Ort 'See' enthalten 10 Lifte und die zugehörigen Pisten; ein Board ohne Filter würde beide Gebiete mischen."
+}
