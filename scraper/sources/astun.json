@@ -1,0 +1,54 @@
+{
+  "id": "astun",
+  "name": "Astun",
+  "scope": "Astún, Pirineo aragonés (Huesca), Aragón, Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": [
+    "relation/4631874"
+  ],
+  "url": "https://xmlpartes.astun.com/astun/xmlparte_tv_new.aspx?login=AS45TR98&type=json",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "es,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "parte.resumen.fecha.parte",
+    "lifts": {
+      "root": "parte.remontes.remonte",
+      "name": "nombre",
+      "status": "estadodesc",
+      "kind": "tiporemonte",
+      "open": [
+        "Abierto"
+      ],
+      "closed": [
+        "Cerrado"
+      ],
+      "unknown": [
+        "Previsión",
+        "En preparación",
+        "Cerrado temporalmente"
+      ]
+    },
+    "pistes": {
+      "root": "parte.pistas[*].pista",
+      "name": "nombre",
+      "status": "estadodesc",
+      "open": [
+        "Abierta"
+      ],
+      "closed": [
+        "Cerrada"
+      ],
+      "unknown": [
+        "Previsión",
+        "En preparación",
+        "Cerrada temporalmente"
+      ]
+    }
+  },
+  "license": "Astún — Parte de nieve oficial (xmlpartes.astun.com)",
+  "notes": "Official Astún snow report JSON: the snow-report page astuncandanchu.com/partenieve/partenieve loads its data from xmlpartes.astun.com; the detailed endpoint xmlparte_tv_new.aspx?login=AS45TR98&type=json (same login literal as the public widget) returns parte.remontes.remonte (15 lifts) and the four colour buckets under parte.pistas (59 pistes: 4 green + 19 blue + 19 red + 17 black). Root 'parte.pistas[*].pista' uses the engine's dict wildcard to gather all four colour lists; itinerarios and instalaciones (Snowpark, Zona de Trineos) are separate keys and are not counted, matching the operator's own totales=59. Status is estadodesc (Abierto/Abierta vs Cerrado/Cerrada); estado numeric 0/1 is ignored. On 14/12/2026 the detailed feed still carries the last day of season 25/26 (fecha.parte 13/04/2026, all closed, observaciones announces the season ended 12/04), while the public summary widget xmlparte_tv_new_agrupado_widget.aspx reports 'ESTACIÓN CERRADA' with fechaparte 11/12/2026 — the area is genuinely closed before the 26/27 opening, so the report is accurate; revisit when the season starts. zero_open_ok because the whole area is closed outside operating dates. Queue lists 16 OSM lift objects, the operator publishes 15."
+}
