@@ -1,0 +1,48 @@
+{
+  "id": "gerardmer",
+  "name": "Gérardmer",
+  "scope": "Gérardmer, Vosges, Grand Est, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/225815861"
+  ],
+  "url": "https://www.gerardmer-ski.com/fr/meteo-enneigement/enneigement-et-skiabilite",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"logo\"><img src=\"/images/picto/(?P<kind>teles(?:ki|iege))[a-z]+\\.png\" /></div><div class=\"nom\"><strong>(?P<name>[^<]+)</strong></div><div class=\"etat [a-z]+\">(?P<status>[^<]+)</div>",
+      "flags": "s",
+      "open": [
+        "Ouverte"
+      ],
+      "closed": [
+        "Fermée"
+      ],
+      "unknown": [
+        "préparation",
+        "prévue"
+      ]
+    },
+    "pistes": {
+      "pattern": "<div class=\"logo\"><img src=\"/images/picto/piste(?P<kind>vert|bleu|rouge|noir)\\.png\" /></div><div class=\"nom\"><strong>(?P<name>[^<]+)</strong></div><div class=\"etat [a-z]+\">(?P<status>[^<]+)</div>",
+      "flags": "s",
+      "open": [
+        "Ouverte"
+      ],
+      "closed": [
+        "Fermée"
+      ],
+      "unknown": [
+        "préparation",
+        "prévue"
+      ]
+    }
+  },
+  "license": "Enneigement et skiabilité, Domaine skiable de Gérardmer (Betreiberbericht)",
+  "notes": "Betreiberseite gerardmer-ski.com/fr/meteo-enneigement/enneigement-et-skiabilite ist serverseitig gerendert (curl, kein JS). Die Statusliste ist ein CSS-Grid ohne Zeilen-Wrapper: div.logo (Piktogramm) + div.nom>strong + div.etat (Text Fermée/Ouverte) stehen als Geschwister hintereinander, deshalb Ganzseiten-Regex (kind text). Lifte = Piktogramme teleskiteleski/telesiegetelesiege, Pisten = pistevert/bleu/rouge/noir (Farbe als kind). Nicht gelesen werden die vier Zusatzzeilen Espace Luge (2x), Jardin d'enfant und Espace Loustic. Seitenzähler 14.12.2026: Remontées mécaniques ouvertes 0/18 (Télésièges 0/2, Téléskis 0/16), Pistes ouvertes 0/22 (vert 0/10, bleu 0/2, rouge 0/8, noir 0/2) — die 18 Lift- und 22 Pistenzeilen der Liste entsprechen den Betreiberzählern exakt. Vorsaison: Seite meldet 'PREVISION D'OUVERTURE DU DOMAINE SKIABLE A PARTIR DU SAMEDI 19 DECEMBRE 2026', daher alles Fermée und zero_open_ok. Lumiplan-Bulletin (station=gerardmer) traegt nur Wetter und Routes, keine Anlagen."
+}
