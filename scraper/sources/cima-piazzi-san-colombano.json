@@ -1,0 +1,73 @@
+{
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "url": "https://www.bormioski.eu/info-impianti-e-piste/",
+  "id": "cima-piazzi-san-colombano",
+  "name": "Cima Piazzi – San Colombano",
+  "scope": "Lombardia, Italien — Valdidentro / Valdisotto, Cima Piazzi-San Colombano (1 420–2 630 m)",
+  "osmIDs": [
+    "way/540675138"
+  ],
+  "extract": {
+    "lifts": {
+      "rows": "div[data-gp-impianti-panel=\"Cima Piazzi-San Colombano\"] tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) .gp-impianti__badge",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "previsto",
+        "programmato",
+        "chiuso per manutenzione"
+      ]
+    },
+    "pistes": {
+      "rows": "table.gp-ski-table tbody tr:has(td:nth-of-type(4):-soup-contains(\"S. Colombano\"))",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "previsto",
+        "programmato"
+      ]
+    }
+  },
+  "license": "Bormioski (Bormio Ski S.p.A.) – stato impianti e piste",
+  "notes": "Dasselbe serverseitig gerenderte Dokument https://www.bormioski.eu/info-impianti-e-piste/ wie bormio-ski, aber Panel data-gp-impianti-panel=\"Cima Piazzi-San Colombano\" (10 Lifte: 1 Le Motte - Dossaccio … 10 Masucco) und Pistenzeilen mit Comprensorio \"S. Colombano\" (17 Pisten) über :has(td:nth-of-type(4):-soup-contains(\"S. Colombano\")). Die Queue-Zahl 10 Lifte stimmt exakt mit dem Panel überein. Status Aperto/Chiuso, zero_open_ok wegen Betriebsschluss."
+}

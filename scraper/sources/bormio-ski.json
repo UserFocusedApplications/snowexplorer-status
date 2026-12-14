@@ -1,0 +1,73 @@
+{
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "url": "https://www.bormioski.eu/info-impianti-e-piste/",
+  "id": "bormio-ski",
+  "name": "Bormio Ski",
+  "scope": "Lombardia, Italien — Bormio (Bormio 2000/3000, Valdidentro/Sondalo), ca. 1 200–3 017 m",
+  "osmIDs": [
+    "way/621268191"
+  ],
+  "extract": {
+    "lifts": {
+      "rows": "div[data-gp-impianti-panel=\"Bormio\"] tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) .gp-impianti__badge",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "previsto",
+        "programmato",
+        "chiuso per manutenzione"
+      ]
+    },
+    "pistes": {
+      "rows": "table.gp-ski-table tbody tr:has(td:nth-of-type(4):-soup-contains(\"Bormio\"))",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "previsto",
+        "programmato"
+      ]
+    }
+  },
+  "license": "Bormioski (Bormio Ski S.p.A.) – stato impianti e piste",
+  "notes": "Die Seite https://www.bormioski.eu/info-impianti-e-piste/ ist serverseitig gerendert und enthält drei Tabellen: zwei Tab-Panels (data-gp-impianti-panel=\"Bormio\" mit 12 Liften und \"Cima Piazzi-San Colombano\" mit 10 Liften) sowie eine Pistentabelle gp-ski-table mit Spalte Comprensorio (Bormio 30, S. Colombano 17 Zeilen). Dieses Quellblatt liest nur das Panel \"Bormio\" über den Panel-Attributselektor und die Pistenzeilen mit Comprensorio \"Bormio\" über :has(td:nth-of-type(4):-soup-contains(\"Bormio\")). Status Badge-Text Aperto/Chiuso. 12 Lifte (1 Bormio - Bormio 2000 … 12 Valbella - 3000), 30 Pisten. Die Queue zählt 14 OSM-Lifte (Stationsgebäude/Tapis), der Betreiber führt 12 Anlagen. zero_open_ok wegen Nacht-/Betriebsschluss. Schwesterquelle cima-piazzi-san-colombano liest dasselbe Dokument, anderes Panel."
+}
