@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T02:41:49+00:00",
-  "validUntil": "2026-12-21T02:41:49+00:00",
+  "fetchedAt": "2026-12-14T10:39:13+00:00",
+  "validUntil": "2026-12-21T10:39:13+00:00",
   "source": {
     "name": "Saas-Fee",
     "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
@@ -20,8 +20,8 @@
     "license": "Saastal Bergbahnen AG — Offene Anlagen (saas-fee.ch)"
   },
   "counts": {
-    "open": 7,
-    "closed": 16,
+    "open": 9,
+    "closed": 14,
     "unknown": 0,
     "total": 23
   },
@@ -29,7 +29,7 @@
     {
       "id": "saas-fee-0",
       "name": "Metro Alpin",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "saas-fee-2",
       "name": "Alpin Express II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "saas-fee-3",
       "name": "Felskinn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "saas-fee-9",
       "name": "Längfluh Sessel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -212,9 +212,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 18,
-    "closed": 17,
-    "unknown": 0,
+    "open": 15,
+    "closed": 18,
+    "unknown": 2,
     "total": 35
   },
   "pistes": [
@@ -271,7 +271,7 @@
       "id": "saas-fee-p7",
       "name": "04 Egginer (2)",
       "kind": "Skipiste / slope",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -355,7 +355,7 @@
       "id": "saas-fee-p19",
       "name": "09 Egginerjoch",
       "kind": "Skipiste / slope",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -439,7 +439,7 @@
       "id": "saas-fee-p31",
       "name": "19 Allalin",
       "kind": "Skipiste / slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
