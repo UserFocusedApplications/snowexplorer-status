@@ -1,0 +1,29 @@
+{
+  "id": "ofterschwang-gunzesried",
+  "name": "Ofterschwang/Gunzesried",
+  "scope": "Allgäu, Bayern — Skilifte Ofterschwang (Hörnerbahn)",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": ["way/1227383401"],
+  "url": "https://www.go-ofterschwang.de/home.html",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#xliftestatus_status table tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td img", "@src"],
+      "open": ["/1.png"],
+      "closed": ["/0.png"]
+    },
+    "pistes": {
+      "rows": "#xpistenstatus_status table tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td img", "@src"],
+      "open": ["/1.png"],
+      "closed": ["/0.png"]
+    }
+  },
+  "license": "Skilifte Ofterschwang — Pistenstatus (xofterschwangmodul)",
+  "notes": "Der Status steckt im Dateinamen des Statusbildes: system/modules/xofterschwangmodul/html/0.png = geschlossen, 1.png = geöffnet. Die Legende der Seite fuehrt beide Bilder mit alt=\"geschlossen\", der alt-Text ist also wertlos - die Reihenfolge (0.png geschlossen, 1.png geöffnet) zaehlt. Drei Bloecke: #xliftestatus_status, #xpistenstatus_status und #xhuettenstatus_status (Huetten, nicht gebraucht). Lifte haben in Spalte 2 einen Buchstaben, Pisten eine Nummer, der Name steht in Spalte 3 bei beiden."
+}
