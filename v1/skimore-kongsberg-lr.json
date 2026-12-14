@@ -11,8 +11,8 @@
   "timezone": "Europe/Oslo",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T15:04:24+00:00",
-  "validUntil": "2026-12-21T15:04:24+00:00",
+  "fetchedAt": "2026-12-14T15:05:10+00:00",
+  "validUntil": "2026-12-21T15:05:10+00:00",
   "source": {
     "name": "Hannibalbakken",
     "url": "https://liftradar.eu/json/no/skimore-kongsberg.details.json",
@@ -68,10 +68,74 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 6,
+    "closed": 3,
     "unknown": 0,
-    "total": 0
+    "total": 9
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "skimore-kongsberg-lr-p0",
+      "name": "Eksperten",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p1",
+      "name": "Familie Området",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p2",
+      "name": "Kongsberg Parken",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p3",
+      "name": "Nedre Konningen",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p4",
+      "name": "Nedre Ormen Lange",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p5",
+      "name": "Slalomen",
+      "kind": "difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p6",
+      "name": "Turisten",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p7",
+      "name": "Øvre Konningen",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skimore-kongsberg-lr-p8",
+      "name": "Øvre Ormen Lange",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    }
+  ]
 }

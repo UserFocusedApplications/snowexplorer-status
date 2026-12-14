@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T15:03:11+00:00",
-  "validUntil": "2026-12-21T15:03:11+00:00",
+  "fetchedAt": "2026-12-14T15:05:03+00:00",
+  "validUntil": "2026-12-21T15:05:03+00:00",
   "source": {
     "name": "La Thuile",
     "url": "https://liftradar.eu/json/it/la-thuile.details.json",
@@ -164,10 +164,368 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 15,
+    "closed": 36,
     "unknown": 0,
-    "total": 0
+    "total": 51
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "la-thuile-p0",
+      "name": "13 - Edelweiss",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p1",
+      "name": "36 - Golette",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p2",
+      "name": "4 - La Tour",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p3",
+      "name": "4a - Combemar",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p4",
+      "name": "6 - La Nouva",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p5",
+      "name": "6 - La Nouva Bassa",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p6",
+      "name": "36a - Variante San Carlo",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p7",
+      "name": "2 - Diretta",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p8",
+      "name": "3 - Franco Berthod",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p9",
+      "name": "3 - Tre Media",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p10",
+      "name": "3 - Tre Bassa",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p11",
+      "name": "5 - Muret",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p12",
+      "name": "35 - Le Teste",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p13",
+      "name": "37 - Maison Blanche",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p14",
+      "name": "11 - Boulevard",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p15",
+      "name": "12 - Piloni",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p16",
+      "name": "14 - Terres Noires",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p17",
+      "name": "15 - Chalet",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p18",
+      "name": "16 - Standard",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p19",
+      "name": "20 - Promenade Alta",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p20",
+      "name": "20 - Promenade Bassa",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p21",
+      "name": "9 - Chaz Dura",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p22",
+      "name": "10 - Gran Testa",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p23",
+      "name": "9a - Chaz Dura Alta",
+      "kind": "difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p24",
+      "name": "9b - Petit Lac",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p25",
+      "name": "19 - Fourclaz",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p26",
+      "name": "19b - Variante Belvedere",
+      "kind": "easy",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p27",
+      "name": "26 - Liaison Alta",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p28",
+      "name": "26 - Liaison Bassa",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p29",
+      "name": "7 - San Bernardo Alta",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p30",
+      "name": "7 - San Bernardo Bassa",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p31",
+      "name": "7a - Pont Serrand",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p32",
+      "name": "7b - Eaux Rousses",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p33",
+      "name": "8 - Primavera",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p34",
+      "name": "18 - Ponteilles Alta",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p35",
+      "name": "19a - Fourclaz Bassa",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p36",
+      "name": "22 - Longet",
+      "kind": "intermediate",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p37",
+      "name": "23 - Touriasse Alta",
+      "kind": "difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p38",
+      "name": "23 - Touriasse Bassa",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p39",
+      "name": "25 - Belvedere Alta",
+      "kind": "difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p40",
+      "name": "25 - Belvedere Bassa",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p41",
+      "name": "24 - Canalino",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p42",
+      "name": "17 - Cerellaz",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p43",
+      "name": "18 -Ponteilles Bassa",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p44",
+      "name": "24a - Collet",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p45",
+      "name": "28 - Raccordo",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p46",
+      "name": "30 - Leysé",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p47",
+      "name": "31 - Torrent",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p48",
+      "name": "32 - Pousaz",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p49",
+      "name": "34 - Argillien",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "la-thuile-p50",
+      "name": "33 - Maisonnettes",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
 }
