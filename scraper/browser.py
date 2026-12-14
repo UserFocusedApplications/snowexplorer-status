@@ -7,6 +7,10 @@ For those, `kind: "browser"` in a source renders the page here first.
 
 Playwright is optional: without it the source fails with a clear message instead of silently
 producing nothing, and every HTML/JSON source keeps working.
+
+The browser is reused across calls on purpose. Sixteen sources render through it, and a fresh
+Chromium per source cost four to eight seconds each — nearly two minutes of the refresh spent
+starting browsers that were closed again immediately.
 """
 
 from __future__ import annotations
@@ -16,6 +20,31 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
+_PLAYWRIGHT = None
+_BROWSER = None
+
+
+def _browser():
+    """Start Chromium once and keep it for the rest of the run."""
+    global _PLAYWRIGHT, _BROWSER
+    if _BROWSER is not None:
+        try:
+            if _BROWSER.is_connected():
+                return _BROWSER
+        except Exception:
+            pass
+        _BROWSER = None
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as error:
+        raise RuntimeError(
+            "playwright is not installed — run `pip install playwright && playwright install chromium`"
+        ) from error
+    if _PLAYWRIGHT is None:
+        _PLAYWRIGHT = sync_playwright().start()
+    _BROWSER = _PLAYWRIGHT.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+    return _BROWSER
+
 
 def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scroll: bool = False) -> str:
     """Return the fully rendered HTML of `url`.
@@ -23,21 +52,16 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
     `wait_for` is a CSS selector to wait for before reading; without it the network idle state is the
     signal. `scroll` walks to the bottom so lazily loaded rows exist before the DOM is read.
     """
-    try:
-        from playwright.sync_api import TimeoutError as PlaywrightTimeout
-        from playwright.sync_api import sync_playwright
-    except ImportError as error:
-        raise RuntimeError(
-            "playwright is not installed — run `pip install playwright && playwright install chromium`"
-        ) from error
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
 
-    with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
-        context = browser.new_context(
-            user_agent=USER_AGENT,
-            locale="en-US",
-            viewport={"width": 1440, "height": 900},
-        )
+    browser = _browser()
+    # A fresh context per page, so cookies and cache from one resort cannot leak into the next.
+    context = browser.new_context(
+        user_agent=USER_AGENT,
+        locale="en-US",
+        viewport={"width": 1440, "height": 900},
+    )
+    try:
         page = context.new_page()
         page.set_default_timeout(timeout_ms)
         page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
@@ -63,6 +87,9 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
                     window.scrollTo(0, 0);
                 }"""
             )
-        html = page.content()
-        browser.close()
-        return html
+        return page.content()
+    finally:
+        try:
+            context.close()
+        except Exception:
+            pass
