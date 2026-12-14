@@ -1,0 +1,81 @@
+{
+  "id": "oze-iwakura",
+  "name": "White World Oze Iwakura",
+  "scope": "Katashina, Gunma, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/911279403"
+  ],
+  "url": "https://www.oze-iwakura.co.jp/ski/slopeguide/today/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.status-table:has(th:-soup-contains(\"運行リフト\")) tr:has(td)",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) p.mark",
+        "text"
+      ],
+      "kind": [
+        "th",
+        "text",
+        "(ゴンドラ|ロマンスリフト|クワッドリフト|スノーエスカレーター)"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "◯",
+        "◎"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "✖",
+        "終了"
+      ],
+      "unknown": [
+        "△",
+        "－",
+        "--"
+      ]
+    },
+    "pistes": {
+      "rows": "table.status-table:has(th:-soup-contains(\"コース\")) tr:has(td)",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) p.mark",
+        "text"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "◯",
+        "◎"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "✖",
+        "終了"
+      ],
+      "unknown": [
+        "△",
+        "－",
+        "--"
+      ]
+    }
+  },
+  "license": "ホワイトワールド尾瀬岩鞍 (oze-iwakura.co.jp) — 本日のゲレンデ及びリフト運行状況",
+  "notes": "Die Startseite zeigt nur Kopfzaehler (リフト運行 0/12, コース 0/16); die Zeilen stehen auf /ski/slopeguide/today/ in drei serverseitig gerenderten table.data-table.status-table: Kurse (17 Zeilen), 運行リフト (12 Zeilen), Restaurants (4, nicht gelesen). Die Tabellen werden ueber ihre Kopfzelle getrennt (:has(th:-soup-contains(\"コース\")) bzw. \"運行リフト\"); Lift-/Kursname steht in der Kopfzelle th der Zeile, der Status in td:nth-of-type(1) p.mark (Spalte 本日; die zweite td-Spalte ist 明日 und wird nicht gelesen), Spalte 3 明日 (nur Spalte 2 gelesen). Status ○/✕, zusaetzlich '終了' in Restaurants. 14.12.2026 07:48: alle 12 Lifte und 17 Pisten '✕' (Saisonstart wegen Schneemangels auf den 16.12. verschoben), Kopfzaehler 0/12 und 0/16 (die 16 zaehlt den Kids-Park nicht mit, Tabelle fuehrt 17 Kurse) -> zero_open_ok. Queue zaehlt 16 OSM-Objekte, Betreiber 12 Lifte."
+}
