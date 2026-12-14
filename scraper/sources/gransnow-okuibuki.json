@@ -1,0 +1,40 @@
+{
+  "id": "gransnow-okuibuki",
+  "name": "Gransnow Okuibuki",
+  "scope": "グランスノー奥伊吹, Shiga, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1201643329"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/297",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/297"
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=297",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 297 (グランスノー奥伊吹, Shiga), Pisten-only. latest-facility/backward?facilityType=slope&lang=ja&skiareaId=297 liefert 13 Zeilen (ビギナーゲレンデ, ファミリーゲレンデ, …) mit status OPEN/CLOSED. Dieselbe Abfrage mit facilityType=lift liefert results: [] — der Betreiber fuehrt in der Yukiyama-Facility-Liste keine Liftzeilen, obwohl die Seite skiarea/297 lift_total 9 / piste_total 14 nennt. Deshalb allow_no_lifts: true und kein Lift-Teil (kein geratener Liftstatus). Die uebrigen facilityType-Werte (all/gondola/course/piste/...) sind ebenfalls leer; forward ist 403. osmID way/1201643329 ist das landuse=winter_sports-Polygon グランスノー奥伊吹, Koordinaten 35.51888/136.39422 decken sich mit Yukiyama (35.518878/136.394218). Stand 14/12/2026."
+}
