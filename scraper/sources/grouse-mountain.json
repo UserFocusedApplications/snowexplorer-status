@@ -1,0 +1,36 @@
+{
+  "id": "grouse-mountain",
+  "name": "Grouse Mountain",
+  "scope": "North Vancouver, British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": [
+    "relation/21277926"
+  ],
+  "url": "https://www.grousemountain.com/current_conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lifts ul.data-table li",
+      "name": ["span:first-child", "text"],
+      "status": ["span:last-child", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Coming Soon", "Standby", "Scheduled"]
+    },
+    "pistes": {
+      "rows": "#runs ul.data-table li",
+      "name": ["span:first-child", "text"],
+      "status": ["span:last-child", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Coming Soon", "Standby", "Scheduled"]
+    }
+  },
+  "license": "Current Conditions, Grouse Mountain (Betreiberbericht)",
+  "notes": "Serverseitig gerenderte Seite grousemountain.com/current_conditions: Tab #lifts (6 Lifte) und #runs (34 Pisten), jeweils ul.data-table li mit Name im ersten Span und Status Open/Closed im letzten Span (Klasse open/closed zusaetzlich). Kein Night-Skip: die Zeilen enthalten keine doppelten Eintraege. Vorsaison 14.12.2026: 0/6 Lifte und 0/34 Runs offen, daher zero_open_ok. Queue zaehlt 13 OSM-Lifte, der Betreiber fuehrt 6 (u. a. Seilbahnen/Gondel nicht in der Liftliste)."
+}
