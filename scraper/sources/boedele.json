@@ -1,0 +1,79 @@
+{
+ "id": "boedele",
+ "name": "Skilifte Bödele",
+ "scope": "Bödele, Vorarlberg (Dornbirn/Schwarzenberg), Österreich",
+ "country": "at",
+ "timezone": "Europe/Vienna",
+ "osmIDs": [
+  "way/539433674"
+ ],
+ "url": "https://content.bergfex.at/lifte/630/",
+ "kind": "parts",
+ "zero_open_ok": true,
+ "parts": [
+  {
+   "kind": "html",
+   "url": "https://content.bergfex.at/lifte/630/",
+   "extract": {
+    "lifts": {
+     "rows": "table.status-table tbody tr",
+     "name": [
+      "td.lifte-name",
+      "text"
+     ],
+     "kind": [
+      "td.lifte-typname",
+      "text"
+     ],
+     "status": [
+      "td.lifte-icon-status i",
+      "@class",
+      "icon-status([0-9])"
+     ],
+     "open": [
+      "1"
+     ],
+     "closed": [
+      "0"
+     ],
+     "unknown": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "html",
+   "url": "https://content.bergfex.at/pisten/630/",
+   "extract": {
+    "pistes": {
+     "rows": "table.status-table tbody tr:not(:has(td.pisten-typname:-soup-contains('Skiroute')))",
+     "name": [
+      "td.pisten-name",
+      "text"
+     ],
+     "kind": [
+      "td.pisten-typname",
+      "text"
+     ],
+     "status": [
+      "td.pisten-icon-status i",
+      "@class",
+      "icon-status([0-9])"
+     ],
+     "open": [
+      "1"
+     ],
+     "closed": [
+      "0"
+     ],
+     "unknown": [
+      "2"
+     ]
+    }
+   }
+  }
+ ],
+ "license": "Skilifte Bödele (boedele.info/boedele.at) — von der Betreiberseite eingebettetes bergfex-Statuswidget (content.bergfex.at/lifte/630 und /pisten/630)",
+ "notes": "Die Betreiberseite (Skilifte Bödele) bindet das bergfex-Statuswidget per <script src=\"content.bergfex.at/lifte/630/\"> und /pisten/630/ ein; der Widget-Endpunkt ist serverseitig als HTML-Tabelle abrufbar (kein Cloudflare, kein Render). 10 Lifte in tbody (Hochaelpele, Weisztanne 1+2, Seeblick, Alpenblick, Lanklift, Oberlose 1+2, Meiereilift, Schanzenblick, Haldenlift, Haglift), 17 Pisten; 2 Skirouten (Alpenblick Steilhang, Weltcupabfahrt, Typ 'Skiroute') per Zeilenselektor ausgeschlossen. Status nur als Icon-Klasse: icon-status1 = gruen/offen, icon-status0 = rot/geschlossen, icon-status2 = orange/unbekannt (Farben aus .../icons/status/*.svg). Queue zaehlt 13 OSM-Objekte. Board am 14.12.2026: 0 von 10 Liften offen (Montag, Vorsaison)."
+}
