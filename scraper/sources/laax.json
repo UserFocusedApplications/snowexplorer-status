@@ -5,7 +5,8 @@
   "country": "ch",
   "timezone": "Europe/Zurich",
   "osmIDs": [
-    "way/599441663"
+    "way/599441663",
+    "relation/3578610"
   ],
   "url": "https://www.laax.com/de/map",
   "kind": "join",
@@ -74,5 +75,5 @@
     "join: select_rows can only filter joined rows by kind; LAAX's map marks 8 of its 147 slopes with slopeCategory='snowpark' (the operator counts snowparks separately), and the join kind has no skip_filter/filter/skip to drop them.",
     "join: no way to read the operator's timestamp; the operations document carries networkMetrics.observedAt next to operatingStates."
   ],
-  "notes": "laax.com's live map (live.laax.com) has no server-rendered lift table: the page is a JS app fed by two public JSON documents on the operator's own domain. The map publication under /api/public/maps/<mapId> lists every object with publicId, type and multilingual name; /operations carries one row per object keyed by resortObjectPublicId with effective.status (open/closed/soon/hold/scheduled/not-in-operation/unknown/unavailable). The join is on publicId, the type field selects lifts vs slopes (31 lifts, 147 slopes in the winter map), and the operator's 'soon' (opens tomorrow) is mapped to unknown rather than open. zero_open_ok is set because LAAX shuts every lift at the end of the operating day, so the evening build legitimately shows 0 open. The map id is the winter map; /api/public/maps/<id> always answers the latest publication, so no version hash is pinned."
+  "notes": "laax.com's live map (live.laax.com) has no server-rendered lift table: the page is a JS app fed by two public JSON documents on the operator's own domain. The map publication under /api/public/maps/<mapId> lists every object with publicId, type and multilingual name; /operations carries one row per object keyed by resortObjectPublicId with effective.status (open/closed/soon/hold/scheduled/not-in-operation/unknown/unavailable). The join is on publicId, the type field selects lifts vs slopes (31 lifts, 147 slopes in the winter map), and the operator's 'soon' (opens tomorrow) is mapped to unknown rather than open. zero_open_ok is set because LAAX shuts every lift at the end of the operating day, so the evening build legitimately shows 0 open. The map id is the winter map; /api/public/maps/<id> always answers the latest publication, so no version hash is pinned. Zweite OSM-ID relation/3578610 fuer dasselbe Gebiet ergaenzt (Dublette in der Queue, gleicher Name)."
 }

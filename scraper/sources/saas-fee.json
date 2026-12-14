@@ -4,7 +4,10 @@
   "scope": "Saas-Fee, Saastal, Wallis, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/3609152"],
+  "osmIDs": [
+    "relation/3609152",
+    "way/45408941"
+  ],
   "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
   "kind": "text",
   "headers": {
@@ -14,16 +17,34 @@
     "lifts": {
       "pattern": "<div data-type=\"lift\"[^>]*>.*?<h6 class=\"header\">\\s*(?P<name>[^<]+?)\\s*</h6>.*?<div class=\"status-text\">\\s*(?P<status>[^<]+?)\\s*</div>",
       "flags": "s",
-      "open": ["offen", "geöffnet"],
-      "closed": ["geschlossen"],
-      "unknown": ["vorbereitung", "geplant", "inbetriebnahme"]
+      "open": [
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "vorbereitung",
+        "geplant",
+        "inbetriebnahme"
+      ]
     },
     "pistes": {
       "pattern": "<div data-type=\"slope\"[^>]*>.*?<i class=\"[^\"]*\" title='(?P<kind>[^']*)'[^>]*>.*?<h6 class=\"text-b500\">\\s*(?P<name>[^<]+?)\\s*<div class=\"_operatingTimes_slopes\">.*?<div class=\"status-text\">\\s*(?P<status>[^<]+?)\\s*</div>",
       "flags": "s",
-      "open": ["offen", "geöffnet"],
-      "closed": ["geschlossen"],
-      "unknown": ["vorbereitung", "geplant", "inbetriebnahme"]
+      "open": [
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "vorbereitung",
+        "geplant",
+        "inbetriebnahme"
+      ]
     }
   },
   "engine_needs": [
@@ -32,5 +53,5 @@
     "Liftnamen-Aliase: der Betreiber nennt 'Allalin 2/3/4/5' und 'Spielboden', OSM/Bundle 'Mittelallalin 2/3/4/5' und 'Spielbodenbahn'; ohne Alias- oder imId-Matching bleiben diese Lifte beim Namen-Matching der App unknown."
   ],
   "license": "Saastal Bergbahnen AG — Offene Anlagen (saas-fee.ch)",
-  "notes": "Saastal Bergbahnen AG, Seite 'Offene Anlagen' für das Teilgebiet Saas-Fee, serverseitig gerendert (kein JS, keine API nötig). Getestet am 13.12.2026: 7 von 23 Liften offen (16 geschlossen), 18 von 35 Pisten offen (17 geschlossen); der Betreiberzähler auf derselben Seite zeigt dieselben 7/23 Anlagen. Gelesen wird die Seite als Ganzseiten-Regex (kind text), weil an jedem Pisten-H6 ein Kind-div mit 'Länge: … km' hängt: ein CSS-Selektor würde daraus '01 Plattjen Länge: 2 km' machen. Die Liftregel braucht das nicht, sie liest h6.header; beide Regeln lesen den Status ausschließlich aus div.status-text ('Offen'/'Geschlossen'), nie aus der Karte, die zusätzlich Öffnungszeiten/Längen trägt. Nur Saas-Fee: Saas-Grund/Saas-Balen (9 Lifte) und Saas-Almagell (7 Lifte) sind eigene Seiten und eigene OSM-Objekte, nicht Teil von relation/3609152. Die 32 Lifte und 148 Pisten der Queue sind OSM-Zählungen: die 32 enthalten u. a. Metro Alpin dreimal, Tal-/Bergstationen, einen Zauberteppich, eine Zip-Line und unbenannte Lifte — der Betreiber führt 23 echte Anlagen; die 148 sind OSM-Pistenwegstücke, während die Seite 35 benannte Pisten listet (deren Längen addiert ergeben die 101 Pistenkilometer des Zählers 67/101 km). Kein 'updated': der Stand ('Stand: 13.12.2026 19:38') steht nur als deutsches Prosa-Datum im div.__footer, und der App-Decoder (JSONDecoder, .iso8601) würde an einem solchen reportedAt das ganze Dokument verwerfen; reportedAt bleibt deshalb null und die App nutzt fetchedAt. Liftnamen folgen dem Betreiber ('Allalin 2', 'Spielboden'); OSM/Bundle schreiben 'Mittelallalin 2' und 'Spielbodenbahn', diese Lifte werden vom Namen-Matching der App nicht getroffen."
+  "notes": "Saastal Bergbahnen AG, Seite 'Offene Anlagen' für das Teilgebiet Saas-Fee, serverseitig gerendert (kein JS, keine API nötig). Getestet am 13.12.2026: 7 von 23 Liften offen (16 geschlossen), 18 von 35 Pisten offen (17 geschlossen); der Betreiberzähler auf derselben Seite zeigt dieselben 7/23 Anlagen. Gelesen wird die Seite als Ganzseiten-Regex (kind text), weil an jedem Pisten-H6 ein Kind-div mit 'Länge: … km' hängt: ein CSS-Selektor würde daraus '01 Plattjen Länge: 2 km' machen. Die Liftregel braucht das nicht, sie liest h6.header; beide Regeln lesen den Status ausschließlich aus div.status-text ('Offen'/'Geschlossen'), nie aus der Karte, die zusätzlich Öffnungszeiten/Längen trägt. Nur Saas-Fee: Saas-Grund/Saas-Balen (9 Lifte) und Saas-Almagell (7 Lifte) sind eigene Seiten und eigene OSM-Objekte, nicht Teil von relation/3609152. Die 32 Lifte und 148 Pisten der Queue sind OSM-Zählungen: die 32 enthalten u. a. Metro Alpin dreimal, Tal-/Bergstationen, einen Zauberteppich, eine Zip-Line und unbenannte Lifte — der Betreiber führt 23 echte Anlagen; die 148 sind OSM-Pistenwegstücke, während die Seite 35 benannte Pisten listet (deren Längen addiert ergeben die 101 Pistenkilometer des Zählers 67/101 km). Kein 'updated': der Stand ('Stand: 13.12.2026 19:38') steht nur als deutsches Prosa-Datum im div.__footer, und der App-Decoder (JSONDecoder, .iso8601) würde an einem solchen reportedAt das ganze Dokument verwerfen; reportedAt bleibt deshalb null und die App nutzt fetchedAt. Liftnamen folgen dem Betreiber ('Allalin 2', 'Spielboden'); OSM/Bundle schreiben 'Mittelallalin 2' und 'Spielbodenbahn', diese Lifte werden vom Namen-Matching der App nicht getroffen. Zweite OSM-ID way/45408941 fuer dasselbe Gebiet ergaenzt (Dublette in der Queue, gleicher Name)."
 }
