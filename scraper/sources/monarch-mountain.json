@@ -1,0 +1,32 @@
+{
+  "id": "monarch-mountain",
+  "name": "Monarch Mountain",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/308152532"],
+  "url": "https://skimonarch.com/conditions/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.lifts-table tbody tr",
+      "name": ["td[data-label='Lift Name']", "text"],
+      "status": ["td[data-label='Status']", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "pending", "hold", "delayed", "tba"]
+    },
+    "pistes": {
+      "rows": "table.trails-table tbody tr",
+      "name": ["td[data-label='Trail']", "text"],
+      "status": ["td[data-label='Status']", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "pending", "hold", "delayed", "tba"]
+    }
+  },
+  "license": "Monarch Mountain snow report (ski-monarch.com/conditions)",
+  "notes": "Betreiberseite ist WordPress mit serverseitigen Tabellen: table.lifts-table (Kopfzeile Lift Name | Status) und sechs table.trails-table (Trail | Difficulty | Groomed | Status), die zusammen 80 Pisten ergeben wie der Kopfzähler 'Trails Open: 61 of 80'; Lifte 9 wie 'Lifts Open: 7 of 9' (Queue zählt 10 OSM-Objekte). Schwierigkeit steht nur als SVG-Farbkreis, daher kein difficulty-Feld. Groomed-Spalte ist nur ein SVG-Haken."
+}
