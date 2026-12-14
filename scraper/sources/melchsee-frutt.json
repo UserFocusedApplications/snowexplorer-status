@@ -1,0 +1,73 @@
+{
+  "id": "melchsee-frutt",
+  "name": "Melchsee-Frutt",
+  "scope": "Obwalden, Schweiz — Melchsee-Frutt, Stöckalp, Bonistock",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9202821"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?id=117&tab=web-wi&lang=de",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Anlagen"
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img.icon",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif",
+        "data/status/8/0.gif"
+      ]
+    },
+    "pistes": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Pisten ("
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img.icon",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif",
+        "data/status/8/0.gif"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Anlagen- und Pistenbericht der Sportbahnen Melchsee-Frutt, veröffentlicht über infosnow.ch / APG Montagne (id=117)",
+  "notes": "Offizielles Infosnow-Bulletin von Melchsee-Frutt (id=117), verlinkt von melchsee-frutt.ch (infosnow.ch/~apgmontagne/?id=117&tab=map-wi&lang=de). Serverseitig gerendertes HTML, kein JS: Kopfzeilen 'Anlagen (15 von 16 Anlagen in Betrieb)' und 'Pisten (10 von 17 Pisten geöffnet)', Stand 14.12.2026. Jede Zeile ist ein div.objBox mit div.iconBox (Status-Icon data/status/8/1.gif offen, /2.gif in Vorbereitung = unbekannt, /3.gif geschlossen, /0.gif keine Meldung = unbekannt) und div.txtKeyBox als Name (der Key-Buchstabe steht in div.keyBox davor und bleibt draussen). Abschnitte nur durch <h1> getrennt; Funparks, Schlittelwege, Langlauf, Schneeschuhtrails, Diverses und Parkleitsystem werden über den Kontext-Filter 'Anlagen' bzw. 'Pisten (' nicht gelesen, obwohl sie dasselbe objBox-Markup nutzen. zero_open_ok, weil die Bahnen nur tagsüber fahren und ein Abend- oder Vorlauf-Lauf legitim 0 offene Anlagen sehen kann.",
+  "engine_needs": [
+    "html: den Betreiber-Zeitstempel der Seite ('Letzte Änderung') als operatorUpdatedAt lesen — die Seite führt ihn, das Regelwerk hat kein Feld dafür."
+  ]
+}

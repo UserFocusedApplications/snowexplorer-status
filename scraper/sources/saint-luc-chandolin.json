@@ -1,0 +1,189 @@
+{
+  "id": "saint-luc-chandolin",
+  "name": "Saint-Luc - Chandolin",
+  "scope": "Val d'Anniviers, Wallis, Schweiz — Saint-Luc, Chandolin, Tignousa",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/5976698"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=176",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Bulletin hiver de la Société de développement de Saint-Luc / Téléphérique Saint-Luc–Tignousa, publié via infosnow.ch / APG Montagne (xid=176)",
+  "notes": "Infosnow-Bulletin von Saint-Luc - Chandolin (xid=176), verlinkt von saint-luc.ch selbst (infosnow.ch/~apgmontagne/?id=176&tab=map-wi&lang=fr). Die Seite 'tab=web' ist serverseitig gerendertes HTML (französisch, kein JS): Kopfzeilen 'Installations (0 sur 16 Installations en service)' und 'Pistes (0 sur 39 Pistes ouvertes)'. Status nur als Icon-Dateiname data/status/8/1.gif = offen, /3.gif = geschlossen, /2.gif = en préparation (unbekannt), /0.gif = keine Meldung (unbekannt). Die Tabelle packt DREI Anlagen pro <tr> (td.iconBox Status, td.iconBox Typ, td.txtBox Name, wiederholt), deshalb kind=parts mit drei Lesungen derselben Seite über die nth-of-type-Offsets 1/3, 4/6, 7/9; leere Zellen am Zeilenende fallen weg, weil der Name leer bleibt. Keine Pisten-Schwierigkeit im Bulletin. zero_open_ok, weil das Gebiet im Dezember vor Saisonbeginn bzw. nach Betriebsschluss legitim 0 offene Anlagen melden kann (Seite am 14.12.2026: 0/16 Lifte, 0/39 Pisten).",
+  "engine_needs": [
+    "parts: den Betreiber-Zeitstempel ('Mise à jour') durchreichen; read_source() verwirft ihn für jeden Teil.",
+    "table with several items per row: same need as zinal-grimentz / klewenalp-stockhutte (three items per <tr>)."
+  ]
+}

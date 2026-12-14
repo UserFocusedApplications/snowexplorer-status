@@ -1,0 +1,67 @@
+{
+  "id": "pila",
+  "name": "Pila",
+  "scope": "Aostatal, Italien — Pila, Gorraz, Couis, Grimod, Chamolé",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/3545279"
+  ],
+  "url": "https://pila.it/tempo-reale/apertura-piste-impianti/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it,en;q=0.7"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.cdh-lift-table.cdh-table-desktop tbody tr.accordion-header",
+      "name": [
+        "td.cdh-td-label",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto",
+        ""
+      ]
+    },
+    "pistes": {
+      "rows": "table.cdh-slope-table.cdh-table-desktop tbody tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto",
+        ""
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Apertura piste e impianti in tempo reale der Pila S.p.A. (pila.it)",
+  "notes": "Betreiber-Board 'Apertura piste e impianti' (tempo reale) von Pila, serverseitig gerendertes HTML. Zwei Tabellen: table.cdh-lift-table.cdh-table-desktop (Anlagen) und table.cdh-slope-table.cdh-table-desktop (Pisten); die Desktop-Tabelle wird gelesen, die Mobile-Variante (cdh-table-mobile) ist eine Dublette. Jede Anlagenzeile traegt die Klasse accordion-header (die eingeschobenen Info-Zeilen 'INFORMAZIONI' haben accordion-body und werden ueber den Zeilen-Selektor uebersprungen); Name in td.cdh-td-label ('1 - Aosta - Pila', Nummer wie auf der Tafel), Status in Spalte 2 ('Aperto'/'Chiuso', zusaetzlich Icon svg--checkmark--circle / svg--close--circle). Pisten: Spalte 1 Name, Spalte 3 Status. Keine Pisten-Schwierigkeit in der Tabelle (Spalten Pista, N°, Stato, Cannoni, Note). zero_open_ok, weil Pila nur tagsueber faehrt und ausserhalb der Betriebszeiten 0 offene Anlagen melden kann.",
+  "engine_needs": [
+    "html: den Betreiber-Zeitstempel der Seite ('Ultimo aggiornamento') als operatorUpdatedAt lesen."
+  ]
+}

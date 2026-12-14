@@ -1,0 +1,189 @@
+{
+  "id": "vercorin",
+  "name": "Vercorin",
+  "scope": "Val d'Anniviers, Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1225444725"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=169",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Bulletin hiver de Télé-Vercorin SA, publié via infosnow.ch / APG Montagne (xid=169)",
+  "notes": "Infosnow-Bulletin von Vercorin (xid=169), verlinkt von vercorin.ch selbst (infosnow.ch/~apgmontagne/?id=169&tab=map-wi). Serverseitig gerendertes HTML (tab=web), Kopfzeilen 'Installations (1 sur 9 Installations en service)' und 'Pistes (0 sur 14 Pistes ouvertes)', Stand 14.12.2026 1/9 Lifte, 0/14 Pisten. Status nur im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung (unbekannt), /0.gif keine Meldung (unbekannt). Drei Anlagen pro <tr>, daher parts mit Offsets 1/3, 4/6, 7/9; Fusszeilen ('Horaire d'ouverture...', 'Remarques') haben nur zwei <td> und liefern keinen Namen im Offset, bleiben also draussen. zero_open_ok: Vercorin fährt nur tagsüber und meldet ausserhalb der Betriebszeiten 0 offene Anlagen.",
+  "engine_needs": [
+    "parts: den Betreiber-Zeitstempel durchreichen; read_source() verwirft ihn für jeden Teil.",
+    "table with several items per row: three items per <tr> (same need as zinal-grimentz)."
+  ]
+}

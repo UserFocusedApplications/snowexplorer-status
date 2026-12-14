@@ -1,0 +1,61 @@
+{
+  "id": "oberwiesenthal",
+  "name": "Oberwiesenthal",
+  "scope": "Erzgebirge, Sachsen, Deutschland — Fichtelberg, Oberwiesenthal",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/53183839"
+  ],
+  "url": "https://www.oberwiesenthal.de/life-status-winter/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div[role=tabpanel][data-tab-index=\"1\"] div.fer_row",
+      "name": [
+        "span.fer_name",
+        "text"
+      ],
+      "kind": [
+        "span.fer_type",
+        "text"
+      ],
+      "status": [
+        "div.fer_anz",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    },
+    "pistes": {
+      "rows": "div[role=tabpanel][data-tab-index=\"2\"] div.fer_row",
+      "name": [
+        "span.fer_name",
+        "text"
+      ],
+      "status": [
+        "div.fer_anz",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Live-Status Winter der Kurort Oberwiesenthal Tourismus GmbH (oberwiesenthal.de)",
+  "notes": "Betreiber-Board 'Live-Status Kurort Oberwiesenthal' (Elementor-Tabs: Lifte, Pisten, Loipen, Freizeit). Jede Zeile ist ein div.fer_row mit span.fer_name (Betreiberkürzel wie 'A Seilschwebebahn' steht im Namen), span.fer_type und div.fer_anz mit Text 'geöffnet' bzw. 'geschlossen'; die Klasse derselben Zelle (status open / status closed) sagt dasselbe. Lifte und Pisten werden über das Tab-Panel (role=tabpanel, data-tab-index 1 bzw. 2) getrennt; Loipen (12) und Freizeit (Kunsteisbahn, Fly Line, Funpark, OTHAL-Coaster, Skibus) bleiben draussen. Stand 14.12.2026: 16 von 35 Zeilen offen. Der Betreiber führt 7 Anlagen (A–G plus Zauberteppich) und 11 Pisten; die OSM-Zahl von 16 im Queue-Eintrag zählt zusätzliche Lift-Ways (u. a. Kleiner Fichtelberg, Nachtskilauf, Himmelsleiterlift doppelt) und wird nicht aufgefüllt. zero_open_ok, weil das Gebiet nur tagsüber fährt.",
+  "engine_needs": [
+    "html: den Betreiber-Zeitstempel der Seite durchreichen, falls vorhanden."
+  ]
+}
