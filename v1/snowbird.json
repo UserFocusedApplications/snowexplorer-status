@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T14:35:38+00:00",
-  "validUntil": "2026-12-21T14:35:38+00:00",
+  "fetchedAt": "2026-12-14T19:36:44+00:00",
+  "validUntil": "2026-12-21T19:36:44+00:00",
   "source": {
     "name": "Snowbird",
     "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
@@ -20,16 +20,16 @@
     "license": "Resort's own lift and trail report"
   },
   "counts": {
-    "open": 0,
+    "open": 7,
     "closed": 7,
-    "unknown": 7,
+    "unknown": 0,
     "total": 14
   },
   "lifts": [
     {
       "id": "snowbird-0",
       "name": "Aerial Tram",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "snowbird-3",
       "name": "Chickadee",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "snowbird-4",
       "name": "Little Cloud",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "snowbird-5",
       "name": "Mineral Basin",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "snowbird-7",
       "name": "Chickadee Conveyor",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "snowbird-9",
       "name": "Gadzoom",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "snowbird-11",
       "name": "Wilbere",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 122,
-    "closed": 77,
+    "open": 108,
+    "closed": 91,
     "unknown": 0,
     "total": 199
   },
@@ -199,7 +199,7 @@
       "id": "snowbird-p7",
       "name": "Bass Benches",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -458,7 +458,7 @@
       "id": "snowbird-p44",
       "name": "Bonar's Pass",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -710,35 +710,35 @@
       "id": "snowbird-p80",
       "name": "Road to Provo",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p81",
       "name": "Old Ladies",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p82",
       "name": "Shireen",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p83",
       "name": "Mark Malu Fork",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p84",
       "name": "Rasta Chutes",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -752,14 +752,14 @@
       "id": "snowbird-p86",
       "name": "Hoop's",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p87",
       "name": "Come From Behind Gully",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1263,14 +1263,14 @@
       "id": "snowbird-p159",
       "name": "Path to Paradise",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbird-p160",
       "name": "Junior's Powder Paradise",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1438,7 +1438,7 @@
       "id": "snowbird-p184",
       "name": "Silver Dipper",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "snowbird-p192",
       "name": "Lower White Diamonds",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1508,7 +1508,7 @@
       "id": "snowbird-p194",
       "name": "Upper White Diamonds",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

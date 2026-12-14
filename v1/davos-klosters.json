@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T14:35:38+00:00",
-  "validUntil": "2026-12-21T14:35:38+00:00",
+  "fetchedAt": "2026-12-14T19:36:44+00:00",
+  "validUntil": "2026-12-21T19:36:44+00:00",
   "source": {
     "name": "Davos Klosters Mountains",
     "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
@@ -20,8 +20,8 @@
     "license": "Davos Klosters Mountains live info"
   },
   "counts": {
-    "open": 19,
-    "closed": 26,
+    "open": 22,
+    "closed": 23,
     "unknown": 0,
     "total": 45
   },
@@ -44,7 +44,7 @@
     },
     {
       "id": "davos-klosters-2",
-      "name": "Parsennhütte – Weissfluhjoch | Pendelbahn",
+      "name": "Weissfluhjoch – Weissfluhgipfel | Pendelbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,6 +52,14 @@
     },
     {
       "id": "davos-klosters-3",
+      "name": "Parsennhütte – Weissfluhjoch | Pendelbahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "gondola-lift-6"
+    },
+    {
+      "id": "davos-klosters-4",
       "name": "Rapid (Dorftäli) | 6er Sesselbahn",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "chairlift-6"
     },
     {
-      "id": "davos-klosters-4",
+      "id": "davos-klosters-5",
       "name": "Furka-Zipper | 6er Sesselbahn",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "chairlift-6"
     },
     {
-      "id": "davos-klosters-5",
+      "id": "davos-klosters-6",
       "name": "Totalp | 4er Sesselbahn",
       "status": "open",
       "reportedAt": null,
@@ -75,15 +83,23 @@
       "liftType": "chairlift-4"
     },
     {
-      "id": "davos-klosters-6",
-      "name": "Weissfluhjoch – Weissfluhgipfel | Pendelbahn",
-      "status": "closed",
+      "id": "davos-klosters-7",
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola-lift-6"
+      "liftType": "chairlift-4"
     },
     {
-      "id": "davos-klosters-7",
+      "id": "davos-klosters-8",
+      "name": "Kreuzweg | Skilift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
+    },
+    {
+      "id": "davos-klosters-9",
       "name": "Schifer – Obersäss | 1. Sektion Schiferbahn",
       "status": "closed",
       "reportedAt": null,
@@ -91,7 +107,7 @@
       "liftType": "cable-car"
     },
     {
-      "id": "davos-klosters-8",
+      "id": "davos-klosters-10",
       "name": "Obersäss – Weissfluhjoch | 2. Sektion Schiferbahn",
       "status": "closed",
       "reportedAt": null,
@@ -99,24 +115,8 @@
       "liftType": "cable-car"
     },
     {
-      "id": "davos-klosters-9",
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift-4"
-    },
-    {
-      "id": "davos-klosters-10",
-      "name": "Hauptertäli | Skilift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
       "id": "davos-klosters-11",
-      "name": "Kreuzweg | Skilift",
+      "name": "Hauptertäli | Skilift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -388,99 +388,99 @@
     }
   ],
   "pisteCounts": {
-    "open": 21,
-    "closed": 45,
+    "open": 23,
+    "closed": 43,
     "unknown": 0,
     "total": 66
   },
   "pistes": [
     {
       "id": "davos-klosters-p0",
-      "name": "4 Standard - Höhenweg",
+      "name": "2 Gipfel Ost - Wasserscheide",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p1",
-      "name": "7 Höhenweg - Davos | Talabfahrt",
+      "name": "4 Standard - Höhenweg",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p2",
-      "name": "15 Totalp Weissfluhjoch-Parsennhütte",
+      "name": "7 Höhenweg - Davos | Talabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p3",
-      "name": "16 Gruobenalp - Wolfgang | Talabfahrt",
+      "name": "11 Meierhofertäli",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p4",
-      "name": "17 Weissfluhjoch - Kreuzweg",
+      "name": "15 Totalp Weissfluhjoch-Parsennhütte",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p5",
-      "name": "18 Furka - Kreuzweg",
+      "name": "16 Gruobenalp - Wolfgang | Talabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p6",
-      "name": "19 Furka - Rechts",
+      "name": "17 Weissfluhjoch - Kreuzweg",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p7",
-      "name": "21 Kreuzweg - Klosters | Talabfahrt",
+      "name": "18 Furka - Kreuzweg",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p8",
+      "name": "19 Furka - Rechts",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p9",
+      "name": "21 Kreuzweg - Klosters | Talabfahrt",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p10",
       "name": "1 Gipfel Nord - Kreuzweg",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p9",
-      "name": "2 Gipfel Ost - Wasserscheide",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p10",
+      "id": "davos-klosters-p11",
       "name": "3 Hauptertäli",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p11",
-      "name": "6 Skischul Run",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "davos-klosters-p12",
-      "name": "11 Meierhofertäli",
+      "name": "6 Skischul Run",
       "kind": null,
       "status": "closed",
       "reportedAt": null
