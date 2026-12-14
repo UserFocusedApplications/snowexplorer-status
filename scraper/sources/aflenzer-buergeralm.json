@@ -1,0 +1,47 @@
+{
+  "id": "aflenzer-buergeralm",
+  "name": "Aflenzer Bürgeralm",
+  "scope": "Aflenz Kurort, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/340483629"
+  ],
+  "url": "https://www.aflenzer-buergeralm.at/service/lifte/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:first-child div",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "Wartung",
+        "Vorbereitung",
+        "Reinigung"
+      ],
+      "skip": "^Familien"
+    }
+  },
+  "license": "Aflenzer Bürgeralm — Lifte & Preise (aflenzer-buergeralm.at)",
+  "notes": "Aflenzer Bürgeralm (aflenzer-buergeralm.at/service/lifte/), serverseitig gerenderte Tabelle im Divi-Textmodul: 8 Liftzeilen (Doppelsessellift, Kreuzlift, Gretlhöhlift, Almbodenlift, Eisentallift, Schönleiten I/II, Paradieslift). Status steht nur im title-Attribut des Farbpunkts in der ersten Zelle ('Dieser Lift ist geschlossen.' -> geschlossen; offen entsprechend 'geöffnet'). Die neunte Zeile 'Familien – Abfahrt' (Panoramafahrt, 8 km Talabfahrt) ist keine Liftanlage und wird per skip entfernt. Am 14.12.2026 meldet die Seite 'Der Winter-Liftbetrieb wurde vorübergehend eingestellt!' und 0/8 Lifte offen — daher zero_open_ok. Die Queue zählt 10 OSM-Objekte (way/340483629) für das Gebiet."
+}
