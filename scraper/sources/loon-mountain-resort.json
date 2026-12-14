@@ -1,0 +1,66 @@
+{
+  "id": "loon-mountain-resort",
+  "name": "Loon Mountain Resort",
+  "scope": "White Mountains (Lincoln), New Hampshire, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/334246239"
+  ],
+  "url": "https://www.loonmtn.com/api/reportpal?resortName=loon&useReportPal=true",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open",
+        "event"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ],
+      "skip_filter": {
+        "type": [
+          "cross country"
+        ]
+      },
+      "skip": "^(Loon Peak - (Octagon|Governor Adams)|South Peak Escape Route|South Peak Pemi Route)$"
+    },
+    "updated": "liftsUpdated"
+  },
+  "license": "Loon Mountain Resort mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "Boyne Resorts mountain, same ReportPal feed as sunday-river.json / sugarloaf.json. Snow-report page fills client-side from /api/reportpal?resortName=loon&useReportPal=true (no token; resortName=lm returns the identical payload). Six areas (North Peak, South Peak, West Basin, Loon Peak, Uphill Routes, Nordic) — the [*] wildcard in the root is required. The resort's own resortwide counters match the rows the rule reads exactly: numLiftsTotal 13 and numTrailsTotal 73 (North Peak 9 + South Peak 20 + West Basin 10 + Loon Peak 34 alpine runs). The feed holds 85 trail rows because it also lists 8 Nordic cross-country trails (type 'cross country') and 4 uphill routes (area 'Uphill Routes': Loon Peak - Octagon, Loon Peak - Governor Adams, South Peak Escape Route, South Peak Pemi Route); both are dropped by skip_filter on type 'cross country' and the name skip regex, which brings the count to the operator's 73. The queue counts 13 OSM lifts / 92 pistes. Statuses Open / Closed; 'event' kept as open like sunday-river. zero_open_ok because the report goes all-closed at night. On 14/12/2026: 3/13 lifts, 16/73 pistes open (liftsUpdated 2026-12-13T21:02:10Z)."
+}

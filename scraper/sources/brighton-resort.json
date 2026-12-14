@@ -1,0 +1,60 @@
+{
+  "id": "brighton-resort",
+  "name": "Brighton Resort",
+  "scope": "Big Cottonwood Canyon (Brighton), Utah, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/682230007"
+  ],
+  "url": "https://www.brightonresort.com/api/reportpal?resortName=brighton&useReportPal=true",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open",
+        "event"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "updated": "liftsUpdated"
+  },
+  "license": "Brighton Resort mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "Brighton Resort (Utah, Big Cottonwood Canyon) — not to be confused with mt-brighton.json, which is Vail's Mount Brighton in Michigan. Brighton runs the Boyne Resorts ReportPal feed like sunday-river.json / sugarloaf.json: /api/reportpal?resortName=brighton&useReportPal=true answers plain JSON (no token; resortName=br identical). Nine areas (Caterpillar, Crest 6, Explorer, Great Western Express, Majestic, Milly Express, Porcupine, Snake Creek Express, Terrain Park) — the [*] wildcard is required. Resort counters match the rows exactly: numLiftsTotal 8, numTrailsTotal 76. The queue counts 17 OSM lifts / 92 pistes; the operator's fleet is 8 (Caterpillar, Crest 6, Explorer, Great Western Express, Majestic, Milly Express, Porcupine, Snake Creek). Trail difficulty values Blue/Green/Black etc. Statuses Open / Closed / Event. On 14/12/2026 15:00 CET: 7/8 lifts and 52/76 trails open (liftsUpdated 2026-12-14T12:00:50Z). zero_open_ok because the report goes all-closed outside operating hours."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "boyne-mountain",
+  "name": "Boyne Mountain",
+  "scope": "Northern Michigan (Boyne Falls), Michigan, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1351013953"
+  ],
+  "url": "https://www.boynemountain.com/api/reportpal?resortName=bm&useReportPal=true",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open",
+        "event"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "updated": "liftsUpdated"
+  },
+  "license": "Boyne Mountain mountain report (Boyne Resorts ReportPal feed)",
+  "notes": "Boyne Resorts mountain, same ReportPal feed as sunday-river.json / sugarloaf.json / big-sky-resort.json. The snow-report page fills its lift and trail tables client-side from /api/reportpal?resortName=bm&useReportPal=true (no token; resortName=boynemountain returns the identical payload). One mountain area only (area has no [*] wildcard need, but the wildcard root is kept for parity and returns 10 lifts / 65 trails in a single 'Boyne Mountain' area). The resort's own counters in currentConditions.resortwide match exactly: numLiftsTotal 10, numTrailsTotal 65. The queue counts 13 OSM lifts (includes unnamed/abandoned ways) and 79 pistes; the operator publishes 10 lifts and 65 runs. Trails carry type 'downhill'; lifts carry type Chairlift / Detachable Chairlift / Magic Carpet. On 14/12/2026 15:00 CET the feed still showed liftsUpdated 2026-12-11T15:06:26Z with 0/10 lifts and 0/65 trails open — pre-season, the report has not yet flipped to in-season daily updates; the rule fills in by itself once the resort opens. zero_open_ok set because the live report goes all-closed outside operating hours. Statuses: Open / Closed (On Hold mapped to unknown)."
+}
