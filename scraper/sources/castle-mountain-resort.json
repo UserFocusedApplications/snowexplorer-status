@@ -1,0 +1,72 @@
+{
+  "id": "castle-mountain-resort",
+  "name": "Castle Mountain Resort",
+  "scope": "Pincher Creek, Alberta, Kanada — Castle Mountain Resort",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/766056081"
+  ],
+  "url": "https://www.skicastle.ca/snowreport/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:has(th:-soup-contains('Lift Name')) tr:has(td)",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3) img",
+        "@alt"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "On Hold",
+        "Delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "table:has(th:-soup-contains('Trail Name')) tr:has(td)",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3) img",
+        "@alt"
+      ],
+      "kind": [
+        "td:nth-of-type(1) img",
+        "@alt"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "On Hold",
+        "Delayed"
+      ]
+    },
+    "updated": {
+      "selector": "span.cml-updated",
+      "pattern": "(\\d{4}-\\d{2}-\\d{2} - \\d{2}:\\d{2} MT)"
+    }
+  },
+  "license": "Castle Mountain Resort snow report (skicastle.ca, own castle-mountain-live plugin)",
+  "notes": "Castle Mountain Resort, Alberta (Mountain Time). Operator's own WordPress plugin castle-mountain-live renders the board server-side: lift table header 'Lift Type | Lift Name | Status | Message' with 7 lifts, and six per-sector trail tables sharing the header 'Difficulty | Trail Name | Status | Grooming Status' (15+3+14+20+28+39 = 119 rows incl. terrain-park features such as 'Tumbleweed Terrain Park' and 'Meadows S/M Park', which the operator's trail tables carry and which are left in as the operator publishes them). Status is an icon: img alt 'Open'/'Closed' (legend: Expected, On Hold, Delayed, Closed, Open) under icons/Open.svg / Closed.svg; piste difficulty comes from the first cell's icon alt (green circle / blue square / black diamond); the lift type icon is a percent-encoded svg name and is not read. The queue's 10 lifts are OSM aerialway objects (stations included). Stamp: 'Last updated: 2026-12-13 - 08:32 MT' (not ISO, so the engine's normalise_timestamp leaves operatorUpdatedAt null — the raw stamp is noted here). Snapshot 2026-12-14: all 7 lifts and every trail closed, pre-season; zero_open_ok is set because the area closes outside operating hours and the pre-season board is legitimately all-closed."
+}
