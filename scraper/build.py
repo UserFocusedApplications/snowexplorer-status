@@ -949,6 +949,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--out", default=str(ROOT.parent / "v1"))
     parser.add_argument("--only", help="One source id")
+    parser.add_argument(
+        "--kind",
+        help="Only sources of this kind (browser, html, json, ...); comma separated, "
+        "prefix a kind with ! to exclude it. Lets the slow browser renders run as their own job.",
+    )
     parser.add_argument("--check", action="store_true", help="Fetch and report, write nothing")
     parser.add_argument("--pause", type=float, default=0.5)
     args = parser.parse_args()
@@ -958,6 +963,25 @@ def main() -> int:
     files = sorted(SOURCES.glob("*.json"))
     if args.only:
         files = [path for path in files if path.stem == args.only]
+    if args.kind:
+        wanted = [part.strip() for part in args.kind.split(",") if part.strip()]
+        keep = {part.lstrip("!") for part in wanted if not part.startswith("!")}
+        drop = {part.lstrip("!") for part in wanted if part.startswith("!")}
+        selected = []
+        for path in files:
+            try:
+                kind = json.loads(path.read_text(encoding="utf-8")).get("kind", "html")
+            except ValueError:
+                continue
+            if keep and kind not in keep:
+                continue
+            if kind in drop:
+                continue
+            selected.append(path)
+        files = selected
+        if not files:
+            print("no source matches --kind", file=sys.stderr)
+            return 1
 
     now = datetime.now(timezone.utc)
     written = failed = 0
