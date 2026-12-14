@@ -1,0 +1,41 @@
+{
+  "id": "kicking-horse-resort",
+  "name": "Kicking Horse Resort",
+  "scope": "Golden, British Columbia, Kanada — Kicking Horse Mountain Resort (RCR)",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/476843455"
+  ],
+  "url": "https://kickinghorseresort.com/fast/?liftreport=kickinghorse",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#tblSnowReport tr",
+      "name": [
+        "td strong",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "skip": "^LIFTS?$|^STATUS$"
+    },
+    "updated": {
+      "selector": "#snowReport span[style*='font-size:100%']"
+    }
+  },
+  "license": "Kicking Horse Mountain Resort lift report (kickinghorseresort.com, RCR)",
+  "notes": "Resorts of the Canadian Rockies, Golden BC (Mountain Time, America/Edmonton). Same RCR family as fernie-alpine-resort.json: the operator's own embed page /fast/?liftreport=kickinghorse renders table#tblSnowReport from the board, one row per lift with the name in <strong> and the state as plain text in the second cell (OPEN/CLOSED — unlike Fernie this page prints no div.btn-rcr). 5 lifts: Golden Eagle Express, Stairway to Heaven, Pioneer, Catamount, Jelly Bean Surface Lift; the queue's 10 are OSM aerialway objects incl. stations and the gondola's two sections. No piste table: /fast/?trailreport=kickinghorse answers 'Nothing to do' and the snow-report page carries only counters, so pistes are omitted rather than guessed. OSM way/476843455 confirmed as landuse=winter_sports, name 'Kicking Horse Resort', addr Golden BC. Snapshot 2026-12-14: all 5 closed, and extract.updated reads the board's own frozen stamp 'Thu Apr 23 2026 10:05:30 GMT-0600' (last season's closing), which the plausibility guard would otherwise treat as a stale all-closed board — zero_open_ok is set for the same reason as Fernie: RCR closes all lifts outside operating hours and pre-season the board is legitimately all-closed."
+}
