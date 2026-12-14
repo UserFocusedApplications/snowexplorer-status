@@ -1,0 +1,67 @@
+{
+  "id": "ancelle",
+  "name": "Ancelle",
+  "scope": "Ancelle, Dévoluy, Hautes-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/540000677"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/ancelle/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "filter": {
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ancelle, Live-Board über DigiSnow (MQTT, retained topic)",
+  "notes": "DigiSnow über MQTT (kind=mqtt): Topic poulpe/DigiSnow/ancelle/assets/all auf wss.mqtt.digibox.app, Widget <widget-digisnow> auf der offiziellen Stationsseite. Das Dokument ist nach Sektoren geteilt (CHATEAU, TAILLAS, MOISSIERES, ESPACES LUDIQUES, ...); build.py flacht alle Sektoren in lifts/slopes ab. 12 Lifte (CHATEAU 6, TAILLAS 3, MOISSIERES 3), echte Liftnamen (TSF Chatégré, TK Château 1, ...). Der Pistenfilter type=alpine hält die 20 Alpinpisten und entfernt 1 boardercross und 3 slides (Luge-Pisten in ESPACES LUDIQUES), die der Betreiber nicht als Alpinpisten zählt. Status: open/should-open offen, closed/out-of-period geschlossen, should-close/unknown/maintenance unbekannt. Queue zählt 14 OSM-Objekte, Betreiber führt 12 Lifte. zero_open_ok wegen Betriebsschluss."
+}
