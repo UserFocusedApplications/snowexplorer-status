@@ -1,0 +1,62 @@
+{
+  "id": "hakuba-norikura",
+  "name": "Hakuba Norikura Onsen",
+  "scope": "HAKUBA VALLEY 白馬乗鞍温泉スキー場, Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/546849385"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/226",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/226"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=226",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=226",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 226 = HAKUBA VALLEY 白馬乗鞍温泉スキー場 (Betreiber hakuba-alps.co.jp, 小谷村千国乙, Nagano). Die Lifte heissen アルプス第N… (Betreibermarke 白馬アルプス), nicht Goryu: die fruehere Sorge vor einer Goryu-Fremdliste ist damit widerlegt, die Yukiyama-Seite skiarea/226 fuehrt lift_total 9 / piste_total 16 und die API liefert genau 9 Lifte und 15 Pisten. latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. osmID way/546849385 ist das landuse=winter_sports-Polygon 白馬乗鞍スキー場 (name:en Hakuba Norikura Onsen Ski Resort), Zentroid 36.76887/137.86798, Yukiyama nennt 36.765364/137.87661 (gleiches Gebiet, Polygon- vs. Punktkoordinate). Stand 14/12/2026."
+}

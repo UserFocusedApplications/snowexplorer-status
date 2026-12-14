@@ -1,0 +1,62 @@
+{
+  "id": "kandatsu-snow-resort",
+  "name": "Kandatsu Snow Resort",
+  "scope": "神立スノーリゾート, Niigata, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/948360186"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/153",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/153"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=153",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=153",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 153 (神立スノーリゾート, ehemals 神立高原スキー場, Niigata). latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig, mit lang=en sind Namen ausserhalb von Niseko leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Abgleich: API 5 Lifte (Aリフト, Bリフト, Cリフト, Dリフト, Eリフト) und 21 Pistenzeilen; die Yukiyama-Seite skiarea/153 nennt 6 Lifte / 16 Pisten. osmID way/948360186 ist das landuse=winter_sports-Polygon 神立高原スキー場, Koordinaten 36.90299/138.80959 decken sich mit Yukiyama (36.902991/138.809593). Stand 14/12/2026."
+}
