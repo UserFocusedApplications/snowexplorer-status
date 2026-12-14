@@ -1,0 +1,41 @@
+{
+  "id": "taos-ski-valley",
+  "name": "Taos Ski Valley",
+  "scope": "Taos Ski Valley, New Mexico, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "relation/13573224"
+  ],
+  "url": "https://www.skitaos.com/weather",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "decode_escaped_html": true,
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"slug\\\\\":\\\\\"[^\\\\\"]+\\\\\",\\\\\"status\\\\\":\\\\\"(?P<status>[a-z]+)\\\\\"",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": []
+    },
+    "pistes": {
+      "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"slug\\\\\":\\\\\"[^\\\\\"]+\\\\\",\\\\\"open\\\\\":(?P<status>true|false),\\\\\"difficulty\\\\\":\\\\\"(?P<kind>[a-z-]+)\\\\\"",
+      "open": [
+        "true"
+      ],
+      "closed": [
+        "false"
+      ],
+      "unknown": []
+    }
+  },
+  "license": "Taos Ski Valley — Weather & Trail Status (skitaos.com, Betreiberbericht)",
+  "notes": "skitaos.com/weather ist eine Next.js-Seite; der Bericht steht in den self.__next_f-Flight-Daten und ist dort mit \\\" escaped (kind text, decode_escaped_html). areas[] traegt drei Sektoren (Front Side, Back Side, Ridges) mit slopes[] (name, slug, open, difficulty) und lifts[] (name, slug, status open/closed). 13 Lifte (Front Side 9, Back Side 4, Ridges leer), 101 Pisten (Front Side 46, Back Side 45, Ridges 10). Kopfzahlen der Seite am 14.12.2026: 6/13 Lifte offen (deckt sich mit den Zeilen), 23/120 Pisten offen — das Board listet nur 101 Pistenzeilen; die Kopfzahl 120 zaehlt mehr, gemeldet werden die Zeilen. Queue zaehlt 14 OSM-Liftobjekte (inkl. Stationen/Tapis). zero_open_ok wegen Betriebsschluss am Abend."
+}
