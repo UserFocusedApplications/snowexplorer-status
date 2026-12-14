@@ -1,0 +1,45 @@
+{
+  "id": "snow-valley",
+  "name": "Snow Valley Ski Resort",
+  "scope": "Springwater/Barrie, Ontario, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/55866908"
+  ],
+  "url": "https://skisnowvalley.com/plan/weather-webcams/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.report-col1 div.run-row, div.report-col2 div.run-row",
+      "name": ["div.run-name", "text"],
+      "status": ["img:not(.diff)", "@alt"],
+      "context": {
+        "selector": "div.lead-row",
+        "contains": "Lifts"
+      },
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Closed Night"]
+    },
+    "pistes": {
+      "rows": "div.report-col1 div.run-row, div.report-col2 div.run-row",
+      "name": ["div.run-name", "text"],
+      "status": ["img:not(.diff)", "@alt"],
+      "kind": ["img.diff", "@alt"],
+      "context": {
+        "selector": "div.lead-row",
+        "contains": "Runs"
+      },
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Closed Night"]
+    }
+  },
+  "license": "Snow Valley Ski Resort (skisnowvalley.com) — Snow Report / Weather & Webcams",
+  "notes": "Betreiberseite skisnowvalley.com/plan/weather-webcams (WordPress/Elementor). Die Tabelle ist in zwei Spalten (report-col1/report-col2) mit einem Widget je Zeile aufgeteilt; run-row mit run-name. Lift/Piste/Tubing wird ueber die letzte vorangehende Ueberschrift div.lead-row getrennt (Lifts 0/8, Runs 0/21, Tubing Zones 0/4). Status im alt des ersten img ohne Klasse diff (Open Day/Closed Day); Pisten-Schwierigkeit im alt von img.diff (Easiest/Difficult/More Difficult/Most Difficult). Tubing-Zeilen werden nicht gelesen. Die Betreiberzaehler 0/8 und 0/21 stimmen mit den Zeilenzahlen ueberein. Queue zaehlt 17 OSM-Objekte. Stand 14.12.2026 vor Saisonstart alles geschlossen. zero_open_ok."
+}
