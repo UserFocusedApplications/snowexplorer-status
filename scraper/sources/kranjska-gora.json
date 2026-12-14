@@ -1,0 +1,37 @@
+{
+  "id": "kranjska-gora",
+  "name": "Kranjska Gora",
+  "scope": "Kranjska Gora, Slowenien",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "way/477747650"
+  ],
+  "url": "https://www.ski-kranjska-gora.com/en/winter/lifts-and-slopes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en,sl;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.lifts div.lift-names .lift",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "i",
+        "@class"
+      ],
+      "open": [
+        "fa-spin"
+      ],
+      "closed": [
+        "fa-circle-notch"
+      ]
+    }
+  },
+  "license": "RTC Žičnice Kranjska Gora d.o.o. own report",
+  "notes": "Operator's site ski-kranjska-gora.com (the municipal kranjska-gora.si page only iframes it). 13 lift names in section.lifts; the icon of each name spins (fa-spin) when operating, plain fa-circle-notch when not — matches the '7/13 open lifts' header. Slopes publish only the counter '8/18 open slopes' with no per-piste names, so no piste rule. Sidebar 'Currently operating' repeats the open names with div.lift, hence the section.lifts scope."
+}
