@@ -11,13 +11,13 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:28:04+00:00",
+  "validUntil": "2026-12-21T20:28:04+00:00",
   "source": {
     "name": "Piani di Bobbio - Valtorta",
-    "url": "https://liftradar.eu/json/it/piani-di-bobbio.details.json",
+    "url": "https://pianidibobbio.com/it/ski-area/mappa/bobbio-valtorta",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Resort's own report"
   },
   "counts": {
     "open": 10,
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-1",
@@ -40,7 +40,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-2",
@@ -48,7 +48,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-3",
@@ -56,7 +56,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-4",
@@ -64,7 +64,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-5",
@@ -72,7 +72,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-6",
@@ -80,7 +80,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-7",
@@ -88,7 +88,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-8",
@@ -96,7 +96,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-9",
@@ -104,7 +104,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-10",
@@ -112,7 +112,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     },
     {
       "id": "piani-di-bobbio-11",
@@ -120,91 +120,140 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 9,
-    "closed": 2,
+    "open": 13,
+    "closed": 5,
     "unknown": 0,
-    "total": 11
+    "total": 18
   },
   "pistes": [
     {
       "id": "piani-di-bobbio-p0",
       "name": "Skiweg Fortino",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p1",
       "name": "Orscellera",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p2",
       "name": "Orscellera Centrale",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p3",
       "name": "Pesciola",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p4",
       "name": "Campelli",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p5",
       "name": "Camosci",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p6",
       "name": "Baite",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p7",
       "name": "Fortino",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p8",
       "name": "Chiesetta",
-      "kind": "other",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p9",
       "name": "Nube Bianca",
-      "kind": "other",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "piani-di-bobbio-p10",
       "name": "Tre Signori",
-      "kind": "other",
+      "kind": null,
       "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p11",
+      "name": "Piani di Bobbio-Valtorta",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p12",
+      "name": "Valtorta Piani-di Bobbio",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p13",
+      "name": "Cedrino",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p14",
+      "name": "Ceresola",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p15",
+      "name": "Variante Piero Busi",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p16",
+      "name": "Ongania",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "piani-di-bobbio-p17",
+      "name": "Area Bob e Slittino",
+      "kind": null,
+      "status": "open",
       "reportedAt": null
     }
   ]

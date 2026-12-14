@@ -1,53 +1,93 @@
 {
   "id": "szrenica-ski-arena",
   "name": "Ski Arena Szrenica",
-  "scope": "Szklarska Poręba, Niederschlesien, Polen",
+  "scope": "Szklarska Poręba, Karkonosze, Niederschlesien, Polen",
   "country": "pl",
   "timezone": "Europe/Warsaw",
   "osmIDs": [
     "way/1485439851"
   ],
-  "url": "https://liftradar.eu/json/pl/szklarska-poreba-szrenica.details.json",
-  "kind": "json",
+  "url": "https://skiarenaszrenica.pl/",
+  "kind": "parts",
   "headers": {
-    "Accept": "application/json",
+    "Accept-Language": "pl,en;q=0.8",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
-  "extract": {
-    "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://skiarenaszrenica.pl/",
+      "extract": {
+        "lifts": {
+          "rows": "div.skiarena-status__row",
+          "name": ".skiarena-status__name",
+          "status": [
+            ".skiarena-status__state",
+            "@class"
+          ],
+          "open": [
+            "is-open"
+          ],
+          "closed": [
+            "is-closed"
+          ],
+          "context": {
+            "within": "div.skiarena-status",
+            "contains": "Koleje linowe"
+          }
+        }
+      }
     },
-    "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+    {
+      "kind": "html",
+      "url": "https://skiarenaszrenica.pl/",
+      "extract": {
+        "lifts": {
+          "rows": "div.skiarena-status__row",
+          "name": ".skiarena-status__name",
+          "status": [
+            ".skiarena-status__state",
+            "@class"
+          ],
+          "open": [
+            "is-open"
+          ],
+          "closed": [
+            "is-closed"
+          ],
+          "context": {
+            "within": "div.skiarena-status",
+            "contains": "Wyciągi narciarskie"
+          }
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://skiarenaszrenica.pl/",
+      "extract": {
+        "pistes": {
+          "rows": "div.skiarena-status__row",
+          "name": ".skiarena-status__name",
+          "status": [
+            ".skiarena-status__state",
+            "@class"
+          ],
+          "open": [
+            "is-open"
+          ],
+          "closed": [
+            "is-closed"
+          ],
+          "context": {
+            "within": "div.skiarena-status",
+            "contains": "Nartostrady"
+          }
+        }
+      }
     }
-  },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei pl/szklarska-poreba-szrenica.details.json (Lift-fuer-Lift-Endpoint mit 8 Liften und 5 Pisten). Queue zaehlt 11 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel). Aufruf 14.12.2026."
+  ],
+  "license": "Resort's own report",
+  "notes": "Betreiber-Board: offizielle Startseite skiarenaszrenica.pl (Szrenica Ski Arena / Sudety Lift), serverseitig gerendert (WordPress, kein JavaScript nötig). Das Statusbrett div.skiarena-status ist in drei Blöcke geteilt (Koleje linowe = 3 Bahnen, Wyciągi narciarskie = 5 Schlepplifte, Nartostrady = 5 Pisten); die Regel liest die Blöcke per context.contains getrennt (kind parts, gleiche URL). Jede Zeile div.skiarena-status__row trägt den Namen in span.skiarena-status__name und den Status als Klasse des span.skiarena-status__state (is-open = Czynna/Czynny, is-closed = Nieczynna/Nieczynny); die Klasse wird gelesen, weil der polnische Text 'Czynna' ein Teilstring von 'Nieczynna' ist. Kein Zeitstempel, keine Schwierigkeit und kein Lifttyp im Statusbrett (nicht geraten). Queue zählt 11 OSM-Objekte; der Betreiber führt 8 Lifte und 5 Pisten. LiftRadar-Aggregatquelle durch Betreiberquelle ersetzt (Aufruf 14.12.2026)."
 }

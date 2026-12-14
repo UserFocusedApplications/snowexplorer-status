@@ -11,17 +11,17 @@
   "timezone": "Europe/Bratislava",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:27:58+00:00",
+  "validUntil": "2026-12-21T20:27:58+00:00",
   "source": {
     "name": "Bachledova dolina",
-    "url": "https://liftradar.eu/json/sk/bachledka.details.json",
+    "url": "https://bachledka.sk/zjazdovky-a-trate",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Status der Betreiber-Webseite Bachledka Ski & Sun (bachledka.sk)"
   },
   "counts": {
-    "open": 0,
-    "closed": 11,
+    "open": 1,
+    "closed": 10,
     "unknown": 0,
     "total": 11
   },
@@ -29,90 +29,90 @@
     {
       "id": "bachledka-0",
       "name": "Gondola Bachledka",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": "Kabínová lanovka"
     },
     {
       "id": "bachledka-1",
-      "name": "4-sedačka Jezersko",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift"
-    },
-    {
-      "id": "bachledka-2",
       "name": "6-sedačka Franková",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Sedačková lanovka"
+    },
+    {
+      "id": "bachledka-2",
+      "name": "4-sedačka Jezersko",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Sedačková lanovka"
     },
     {
       "id": "bachledka-3",
-      "name": "Detský dopravníkový pás",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "bachledka-4",
-      "name": "Detský dopravníkový pás",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "bachledka-5",
-      "name": "Detský dopravníkový pás",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "bachledka-6",
-      "name": "Detský dopravníkový pás",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "bachledka-7",
-      "name": "VLEK F 12 nad hotelom",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "drag_lift"
-    },
-    {
-      "id": "bachledka-8",
-      "name": "VLEK FP 12 Hrebeň",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "drag_lift"
-    },
-    {
-      "id": "bachledka-9",
       "name": "VLEK H-100 TC Krajňačka",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Vlek"
     },
     {
-      "id": "bachledka-10",
+      "id": "bachledka-4",
+      "name": "VLEK FP 12 Hrebeň",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Vlek"
+    },
+    {
+      "id": "bachledka-5",
+      "name": "VLEK F 12 nad hotelom",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Vlek"
+    },
+    {
+      "id": "bachledka-6",
       "name": "VLEK P Jezersko",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Vlek"
+    },
+    {
+      "id": "bachledka-7",
+      "name": "Detský dopravníkový pás",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Dopravníkový pás"
+    },
+    {
+      "id": "bachledka-8",
+      "name": "Detský dopravníkový pás",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Dopravníkový pás"
+    },
+    {
+      "id": "bachledka-9",
+      "name": "Detský dopravníkový pás",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Dopravníkový pás"
+    },
+    {
+      "id": "bachledka-10",
+      "name": "Detský dopravníkový pás",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Dopravníkový pás"
     }
   ],
   "pisteCounts": {
@@ -124,85 +124,85 @@
   "pistes": [
     {
       "id": "bachledka-p0",
-      "name": "Bachledka FUN SLOPE",
-      "kind": "easy",
+      "name": "Bachledka I",
+      "kind": "blue",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p1",
-      "name": "Bachledka I",
-      "kind": "easy",
+      "name": "Bachledka II",
+      "kind": "blue",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p2",
-      "name": "Bachledka II",
-      "kind": "easy",
+      "name": "Bachledka Fun Slope",
+      "kind": "blue",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p3",
-      "name": "Bachledka freeride",
-      "kind": "easy",
+      "name": "Bachledka Freeride",
+      "kind": "blue",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p4",
-      "name": "Furmanec I",
-      "kind": "intermediate",
+      "name": "Slalomák",
+      "kind": "black",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p5",
-      "name": "Furmanec II",
-      "kind": "intermediate",
+      "name": "Majstrák I",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p6",
-      "name": "Furmanec freeride",
-      "kind": "intermediate",
+      "name": "Majstrák II",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p7",
-      "name": "Hrebeň (lyžiarska škola)",
-      "kind": "easy",
+      "name": "TC Krajňačka",
+      "kind": "black",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p8",
-      "name": "Majstrák I",
-      "kind": "intermediate",
+      "name": "Hrebeň (lyžiarska škola)",
+      "kind": "blue",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p9",
-      "name": "Majstrák II",
-      "kind": "intermediate",
+      "name": "Furmanec I",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p10",
-      "name": "Slalomák",
-      "kind": "difficult",
+      "name": "Furmanec II",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bachledka-p11",
-      "name": "TC Krajňačka",
-      "kind": "difficult",
+      "name": "Furmanec Freeride",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     }

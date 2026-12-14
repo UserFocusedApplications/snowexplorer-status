@@ -11,13 +11,13 @@
   "timezone": "Europe/Bratislava",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:28:04+00:00",
+  "validUntil": "2026-12-21T20:28:04+00:00",
   "source": {
     "name": "Vysoké Tatry - Tatranská Lomnica",
-    "url": "https://liftradar.eu/json/sk/tatranska-lomnica.details.json",
+    "url": "https://laravel.vt.sk/api/vt/lanovky?lang=sk",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "TMR – Vysoké Tatry (vt.sk) live stav lanoviek a zjazdoviek"
   },
   "counts": {
     "open": 9,
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": "Kabínková lanovka"
     },
     {
       "id": "tatranska-lomnica-1",
@@ -40,7 +40,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Sedačková lanovka"
     },
     {
       "id": "tatranska-lomnica-2",
@@ -48,7 +48,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Sedačková lanovka"
     },
     {
       "id": "tatranska-lomnica-3",
@@ -56,7 +56,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": "Kabínková lanovka"
     },
     {
       "id": "tatranska-lomnica-4",
@@ -64,7 +64,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Sedačková lanovka"
     },
     {
       "id": "tatranska-lomnica-5",
@@ -72,7 +72,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Sedačková lanovka"
     },
     {
       "id": "tatranska-lomnica-6",
@@ -80,7 +80,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "cable_car"
+      "liftType": "Visutá lanová dráha"
     },
     {
       "id": "tatranska-lomnica-7",
@@ -88,7 +88,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": "Pásový prepravník"
     },
     {
       "id": "tatranska-lomnica-8",
@@ -96,7 +96,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Lyžiarsky vlek"
     },
     {
       "id": "tatranska-lomnica-9",
@@ -104,7 +104,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Lyžiarsky vlek"
     },
     {
       "id": "tatranska-lomnica-10",
@@ -112,7 +112,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Lyžiarsky vlek"
     }
   ],
   "pisteCounts": {
@@ -125,105 +125,105 @@
     {
       "id": "tatranska-lomnica-p0",
       "name": "Štart západ",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p1",
       "name": "Štart východ",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p2",
       "name": "Čučoriedky západ",
-      "kind": "intermediate",
+      "kind": "Stredná",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p3",
       "name": "Čučoriedky východ",
-      "kind": "intermediate",
+      "kind": "Stredná",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p4",
       "name": "Generál",
-      "kind": "intermediate",
+      "kind": "Stredná",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p5",
       "name": "Generál traverz",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p6",
       "name": "Esíčka",
-      "kind": "intermediate",
+      "kind": "Stredná",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p7",
       "name": "Lomnické sedlo",
-      "kind": "difficult",
+      "kind": "Ťažká",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p8",
       "name": "Grand Slnečná",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p9",
       "name": "Buková hora východ",
-      "kind": "intermediate",
+      "kind": "Stredná",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p10",
       "name": "Javorová cesta",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p11",
       "name": "Javorová cesta",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p12",
       "name": "Buková hora západ",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p13",
       "name": "Freeride Francúzska mulda",
-      "kind": "difficult",
+      "kind": "Ťažká",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p14",
       "name": "Lyžiarska cesta Buková",
-      "kind": "easy",
+      "kind": "Ľahká",
       "status": "closed",
       "reportedAt": null
     }

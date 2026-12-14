@@ -7,47 +7,73 @@
   "osmIDs": [
     "relation/17245367"
   ],
-  "url": "https://liftradar.eu/json/sk/tatranska-lomnica.details.json",
-  "kind": "json",
+  "url": "https://laravel.vt.sk/api/vt/lanovky?lang=sk",
+  "pistes_url": "https://laravel.vt.sk/api/vt/snehove-zjazdovky?lang=sk",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "sk,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "tr[id^=\"item_\"]",
+      "context": {
+        "selector": "tr.title",
+        "contains": "Tatranská Lomnica"
+      },
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "kind": [
+        "td.typ img",
+        "@alt"
+      ],
       "open": [
-        "open"
+        "V prevádzke"
       ],
       "closed": [
-        "closed"
+        "Mimo prevádzky"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "príprave",
+        "príprava"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "tr[id^=\"item_\"]",
+      "context": {
+        "selector": "tr.title",
+        "contains": "Tatranská Lomnica"
+      },
+      "name": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "kind": [
+        "td.typ img",
+        "@alt"
+      ],
       "open": [
-        "open"
+        "V prevádzke"
       ],
       "closed": [
-        "closed"
+        "Mimo prevádzky"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "príprave",
+        "príprava"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei sk/tatranska-lomnica.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "TMR – Vysoké Tatry (vt.sk) live stav lanoviek a zjazdoviek",
+  "notes": "Betreiberboard von TMR (vt.sk): die Seite vt.sk/informacie/info/prevadzka-lanoviek bzw. /stredisko/info-o-stredisku/lanovky-a-zjazdovky laedt diese beiden HTML-Fragmente von laravel.vt.sk per jQuery nach. Ein Fragment enthaelt alle drei Gebiete (Štrbské Pleso, Tatranská Lomnica, Starý Smokovec), getrennt durch tr.title-Zeilen; der Bereich wird ueber context selector tr.title 'Tatranská Lomnica' gescoped. 11 Lifte (9 offen, 2 mimo prevádzky) und 15 Pisten (9 offen, 6 mimo prevádzky); die alte LiftRadar-Quelle hatte dieselben 11/15 Zeilen. Die Uebersichtstabelle auf vt.sk/prevadzka-lanoviek fuehrt Lifte zusaetzlich getrennt nach Fussgaenger- und Skifahrer-Nutzung (dieselbe Anlage zweimal), dieses API-Fragment fuehrt jede Anlage einmal. Queue zaehlt 10 OSM-Objekte."
 }

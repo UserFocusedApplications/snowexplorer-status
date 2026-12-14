@@ -7,47 +7,69 @@
   "osmIDs": [
     "relation/14599895"
   ],
-  "url": "https://liftradar.eu/json/sk/bachledka.details.json",
-  "kind": "json",
+  "url": "https://bachledka.sk/zjazdovky-a-trate",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "sk-SK,sk;q=0.9,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Status der Betreiber-Webseite Bachledka Ski & Sun (bachledka.sk)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table.slopes-table tbody tr",
+      "context": {
+        "selector": "h3",
+        "contains": "Vleky"
+      },
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "^((?:Detský dopravníkový pás)|.+?)(?=\\s+(?:kabínová lanovka|sedačková lanovka|vlek|dopravníkový pás)\\s*$|$)"
+      ],
+      "status": [
+        "span.status-badge",
+        "text"
+      ],
+      "kind": [
+        "img.track-ico--type",
+        "@title"
+      ],
+      "skip": "Bobová dráha|Chodník korunami stromov",
       "open": [
-        "open"
+        "V prevádzke"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "Mimo prevádzky"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table.slopes-table tbody tr",
+      "context": {
+        "selector": "h3",
+        "contains": "Zjazdovky"
+      },
+      "name": [
+        "td:nth-of-type(2) > a",
+        "text"
+      ],
+      "status": [
+        "span.status-badge",
+        "text"
+      ],
+      "kind": [
+        "span.track-diff",
+        "@class",
+        "track-diff--([a-z-]+)"
+      ],
       "open": [
-        "open"
+        "V prevádzke"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "Mimo prevádzky"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei sk/bachledka.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiber-Webseite bachledka.sk/zjazdovky-a-trate, serverseitig gerenderte Tabellen (Bachledka Ski & Sun). Die Lift-Tabelle steht unter der Ueberschrift 'Vleky a lanovky' und enthaelt 13 Zeilen, davon 11 echte Anlagen (Gondola Bachledka, 2 Sessellifte, 4 Schlepplifte, 4 Foerderbaender) sowie zwei Nicht-Lifte (Bobová dráha, Chodník korunami stromov), die per skip entfernt werden; der Kopfzaehler '2 / 13 v prevádzke' zaehlt diese beiden Attraktionen mit, weshalb der Bericht 1 von 11 fahrenden Liften zeigt. Vier Foerderbaender heissen auf der Seite identisch 'Detský dopravníkový pás' (unterschiedliche Laengen 30/30/90/94 m), deshalb erscheint der Name mehrfach. Pisten: 12 Zeilen unter 'Zjazdovky', Schwierigkeit aus track-diff--Klasse. Statuswoerter slowakisch: 'V prevádzke' offen, 'Mimo prevádzky' zu. Die Seite verlangt einen Browser-User-Agent und Accept-Header, sonst 466 Access Forbidden. Alte LiftRadar-Quelle (CC-BY-Aggregat) durch Betreiberbericht ersetzt."
 }

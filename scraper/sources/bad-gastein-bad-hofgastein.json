@@ -7,47 +7,59 @@
   "osmIDs": [
     "way/1126161598"
   ],
-  "url": "https://liftradar.eu/json/at/bad-gastein-bad-hofgastein.details.json",
-  "kind": "json",
+  "url": "https://www.skigastein.com/lifte-pisten-winter/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "de,en;q=0.8"
   },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "div.liftresortwrap.resort-SAS table.lifttable tr",
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) div",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(2) img",
+        "@src",
+        "liftimg/([^/]+)\\.svg"
+      ],
       "open": [
-        "open"
+        "geöffnet"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "geschlossen"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "div.sloperesortwrap.resort-SAS table.lifttable tr",
+      "name": [
+        "td:nth-child(4)",
+        "text",
+        "^([^|]*?)(?:\\s*\\|.*)?$"
+      ],
+      "status": [
+        "td:nth-child(1) div",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(2) div.slopecat",
+        "@class",
+        "slopecat([A-Za-z-]+)"
+      ],
       "open": [
-        "open"
+        "geöffnet"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "geschlossen"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei at/bad-gastein-bad-hofgastein.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 16 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "zero_open_ok": true,
+  "license": "Lift- und Pistenstatus der Gasteiner Bergbahnen AG (skigastein.com)",
+  "notes": "Betreiber-Board der Gasteiner Bergbahnen AG, Lifte/Pisten Winter (Fluid-CMS, serverseitig gerendert). Gelesen wird nur der Block resort-SAS (Schlossalm-Angertal-Stubnerkogel); die Seite enthaelt zusaetzlich Sportgastein (-SG), Graukogel (-GK) und Dorfgastein/Grossarltal (-DG), wobei die Dorfgastein-Tabellen doppelt vorkommen. Status nur als Icon-Div mit title 'geöffnet'/'geschlossen' (kein dritter Zustand). Lifttyp aus liftimg/<Typ>.svg, Pistenschwierigkeit aus slopecat-Klasse. Identische Betreiber-Regel wie ski-gastein-schlossalm-angertal-stubnerkogel.json (andere osmID, way/1126161598 statt relation/14367673). Queue zaehlt 16 OSM-Objekte; die veroeffentlichte SAS-Tabelle fuehrt 17 Lifte, abweichend von der alten LiftRadar-Aggregatdatei (21 Lifte)."
 }
