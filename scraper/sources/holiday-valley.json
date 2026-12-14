@@ -1,0 +1,38 @@
+{
+  "id": "holiday-valley",
+  "name": "Holiday Valley",
+  "scope": "Ellicottville, New York, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/136858703"
+  ],
+  "url": "https://www.holidayvalley.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#accLift div.grid-item",
+      "name": ["", "text"],
+      "status": ["img.status-icon", "@src"],
+      "open": ["Open.png"],
+      "closed": ["Closed.png"],
+      "unknown": ["Scheduled", "Hold", "Pending"]
+    },
+    "pistes": {
+      "rows": "div.grid-item",
+      "context": {"within": "div.section-box", "contains": "OPEN TRAILS"},
+      "name": ["", "text"],
+      "status": ["img.status-icon", "@src"],
+      "open": ["Open.png"],
+      "closed": ["Closed.png"],
+      "unknown": ["Scheduled", "Hold", "Pending"],
+      "skip": "Cross Country|Walking Trail|Rail Park|Moonshadow Park|Fiddler.{0,3}s Park|Punch Bowl/Tannenbaum/Northwind|Frostline/Fiddler"
+    }
+  },
+  "license": "Holiday Valley Snow Report (holidayvalley.com)",
+  "notes": "Betreiberseite snow-report, serverseitig gerendert (Accesso/CMS). Lifte im Akkordeon #accLift: 13 grid-items, Deckungsgleich mit dem Zaehler '0 of 13 OPEN LIFTS'. Pisten im Trail-Block (context: section-box mit 'OPEN TRAILS'); die Seite fuehrt dort zusaetzlich Cross-Country-/Walking-Trails, Terrain-Parks und Uphill-Routen (eigene Akkordeons, nicht als Pisten gezaehlt) — per skip entfernt. Die Reihen ergeben 68 alpine Pisten, die Zaehler der Seite nennen 24+14+16+1+4=59; die Zeilen sind der Bericht. Status nur im Dateinamen von img.status-icon (Open.png/Closed.png). Stand 14.12.2026 Vorsaison, 0 offen, daher zero_open_ok."
+}
