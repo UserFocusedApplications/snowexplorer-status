@@ -1,0 +1,37 @@
+{
+  "id": "mariborsko-pohorje",
+  "name": "Mariborsko Pohorje",
+  "scope": "Maribor, Slowenien",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "relation/4594932"
+  ],
+  "url": "https://liftradar.eu/json/si/mariborsko-pohorje.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/si/mariborsko-pohorje.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.visitpohorje.si/. 16 Lifte mit Status; die Queue zählt 14 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+}
