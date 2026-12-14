@@ -1,0 +1,25 @@
+{
+  "id": "furano",
+  "name": "Furano Ski Resort",
+  "scope": "Furano, Hokkaido, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/598421263"],
+  "url": "https://furapuri.com/ski/data.json",
+  "kind": "json",
+  "headers": { "Accept-Language": "ja,en;q=0.8", "Referer": "https://furapuri.com/ski/" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lgrs",
+      "name": "name",
+      "status": "status",
+      "kind": "zone",
+      "open": ["0"],
+      "closed": ["1", "2", "3", "-1"],
+      "unknown": []
+    }
+  },
+  "license": "富良野スキー場 リアルタイム運行状況 (furapuri.com)",
+  "notes": "Bei princehotels.co.jp/ski/furano/informations/snowreport/ steht hinter 'リアルタイム運行状況' die Vue-App furapuri.com/ski/; sie holt ihren Stand per fetch('data.json?c='). data.json liefert JSON mit lgrs (11 Lifte, name/name_en/zone/status/operating_hours), weathers und courses. Status laut App-Template: 0 = 運行/OPEN, alles andere = 運休/CLOSE; -1 heisst 営業時間外 (Quiet hours), 2 強風のため, 3 = weitere Sperrung — alle in closed, weil die App jeden Nicht-0-Wert als 運休 darstellt. kind = zone (富良野/北の峰). courses[] traegt nur Pisten-IDs (A1-1 …) ohne Namen -> keine Pisten moeglich, nur Lifte. 14.12.2026 08:00 JST: 4 Lifte 運行, 7 運休. Queue zaehlt 13 OSM-Objekte, der Betreiber 11 Lifte."
+}
