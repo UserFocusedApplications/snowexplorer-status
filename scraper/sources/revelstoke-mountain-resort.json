@@ -1,0 +1,66 @@
+{
+  "id": "revelstoke-mountain-resort",
+  "name": "Revelstoke Mountain Resort",
+  "scope": "Revelstoke, British Columbia, Canada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": [
+    "way/475720359"
+  ],
+  "url": "https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.lifts-runs__timestamp strong",
+      "pattern": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.lifts-runs__lift",
+      "name": [
+        "div.lifts-runs__header h2",
+        "text"
+      ],
+      "status": [
+        "span.lift-status",
+        "@class"
+      ],
+      "open": [
+        "lift-status--open"
+      ],
+      "closed": [
+        "lift-status--closed"
+      ],
+      "unknown": [
+        "lift-status--standby"
+      ]
+    },
+    "pistes": {
+      "rows": "table.lifts-runs__table tr:has(td.run-name)",
+      "name": [
+        "td.run-name",
+        "text"
+      ],
+      "status": [
+        "span.run-status",
+        "@class"
+      ],
+      "kind": [
+        "td.run-difficulty",
+        "@class",
+        "run-difficulty ([a-z]+)"
+      ],
+      "open": [
+        "run-status--groomed"
+      ],
+      "closed": [
+        "run-status--closed"
+      ],
+      "unknown": [
+        "run-status--standby"
+      ]
+    }
+  },
+  "license": "Lifts & Grooming report, Revelstoke Mountain Resort (operator board)",
+  "notes": "Betreiberseite /mountain/conditions/lifts-grooming/ ist serverseitig gerendert (curl, kein JS). Die Snow-Report-Seite selbst traegt nur Zonen (Kill the Banker, Subpeak ...), die Liftliste steht hier: div.lifts-runs__lift je Anlage (h2 Name, span.lift-status mit Klasse lift-status--open|closed), Pisten als tr mit td.run-name in der Tabelle unter der Anlage, Status span.run-status--groomed|closed|standby. Die Gondola steht als zwei Segmente (Stoke Base to Revelation Lodge / Revelation Lodge to Village Base) im Board; der Betreiber fuehrt 5 Anlagen, die Queue zaehlt 13 OSM-Objekte. run-status--groomed ist die einzige positive Pistenklasse des Betreibers (Tagesstatus + Praeparierung), standby bleibt unknown. Zeitstempel div.lifts-runs__timestamp (2026-12-14 00:49:01)."
+}
