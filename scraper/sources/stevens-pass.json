@@ -1,0 +1,60 @@
+{
+  "id": "stevens-pass",
+  "name": "Stevens Pass",
+  "scope": "Washington, USA — Vail Resorts",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1564558952"
+  ],
+  "url": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ]
+    }
+  },
+  "license": "Stevens Pass (Vail Resorts) — Lift and Terrain Status",
+  "notes": "Vail-Standardseite (FR.TerrainStatusFeed), Domain stevenspass.com. Akamai antwortet einfachen Abrufen mit einem 1867-Byte-Block, deshalb kind browser mit wait_for .liftStatus__lifts__row. Lifte: .liftStatus__lifts__row, Name .liftStatus__lifts__row__title (zwei Spans, der zweite liest 'Invalid date - Invalid date' - der erste zaehlt), Status aus [class*='icon-status-'] @class. Bei Pisten folgt ein Schwierigkeits-Icon, nur der erste Treffer zaehlt. icon-status-open / -closed, -scheduled und -hold als unknown."
+}
