@@ -699,13 +699,109 @@ def counted(entries: list[dict]) -> dict:
 DATE_FORMATS = (
     "%d.%m.%Y %H:%M",
     "%d.%m.%Y %H:%M Uhr",
+    "%d.%m.%Y",
     "%d/%m/%Y %H:%M",
     "%d/%m/%Y à %H:%M",
+    "%d/%m/%Y",
     "%d/%m/%y %H:%M",
     "%d/%m/%y %Hh%M",
     "%d %B %Y %H:%M",
+    "%d. %B %Y %H:%M",
+    "%d. %B %Y %H.%M",
+    "%d. %B %Y",
+    "%d %B %Y",
     "%Y-%m-%d %H:%M",
+    "%Y-%m-%d",
+    # Month-first boards. The German and French ones above win only because they are tried
+    # first: "13/12/2026" parses both ways, and day-first is the European reading every one of
+    # those operators means.
+    "%B %d, %Y %I:%M %p",
+    "%B %d, %Y %H:%M",
+    "%B %d, %Y",
+    "%b %d, %Y %I:%M %p",
+    "%b %d, %Y",
+    "%m/%d/%Y %I:%M %p",
+    "%m/%d/%Y %H:%M",
+    "%m/%d/%Y",
+    "%m/%d/%y %I:%M%p",
+    "%m/%d/%Y %I:%M%p",
 )
+
+# Weekday names that boards prefix to a stamp. They carry no information the timestamp does not
+# already have, and strptime cannot skip them, so they go before parsing.
+WEEKDAYS = (
+    "montag", "dienstag", "mittwoch", "donnerstag", "freitag", "samstag", "sonntag",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+    "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche",
+    "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag",
+    "dg.", "dl.", "dt.", "dc.", "dj.", "dv.", "ds.", "lu.", "ma.", "me.", "je.", "ve.", "sa.",
+    "mo.", "di.", "mi.", "do.", "fr.", "so.",
+)
+
+
+# Month names strptime does not know, mapped onto the English ones it does. Keys are the stems
+# the boards actually print; the regex matches whole words, so "mai" does not eat "maison".
+MONTHS = {
+    "januar": "January", "jänner": "January", "janvier": "January", "gennaio": "January",
+    "enero": "January", "ledna": "January", "januari": "January",
+    "februar": "February", "février": "February", "febbraio": "February", "febrero": "February",
+    "února": "February", "februari": "February",
+    "märz": "March", "maerz": "March", "mars": "March", "marzo": "March", "března": "March",
+    "maart": "March",
+    "april": "April", "avril": "April", "aprile": "April", "abril": "April", "dubna": "April",
+    "mai": "May", "maggio": "May", "mayo": "May", "května": "May", "mei": "May",
+    "juni": "June", "juin": "June", "giugno": "June", "junio": "June", "června": "June",
+    "juli": "July", "juillet": "July", "luglio": "July", "julio": "July", "července": "July",
+    "august": "August", "août": "August", "agosto": "August", "srpna": "August",
+    "september": "September", "septembre": "September", "settembre": "September",
+    "septiembre": "September", "září": "September",
+    "oktober": "October", "octobre": "October", "ottobre": "October", "octubre": "October",
+    "října": "October",
+    "november": "November", "novembre": "November", "listopadu": "November",
+    "dezember": "December", "décembre": "December", "dicembre": "December", "diciembre": "December",
+    "prosince": "December", "desember": "December",
+}
+
+
+def _strip_prose(text: str) -> str:
+    """Reduce the decoration operators wrap around a timestamp.
+
+    Every one of these shapes came from a real board: "Sonntag, 13. Dezember 2026, 21.14 Uhr",
+    "Mis à jour dimanche 29 mars 2026 à 17:00", "Sunday, December 13th, 2026 at 4:01pm",
+    "dg., 13/12/2026 - 09:37". Stripping them is safe because what remains is still an
+    unambiguous date; what is *not* safe is guessing between day-first and month-first, which is
+    why DATE_FORMATS stays ordered European-first.
+    """
+    # The "last updated" lead every board writes before the date, and the weekday after it.
+    # Order matters: "Mis à jour dimanche 29 mars" carries its weekday behind the lead, not in
+    # front, so stripping the weekday first would miss it.
+    text = re.sub(
+        r"(?i)^(mis\s+à\s+jour|dernière\s+mise\s+à\s+jour|letztes\s+update|letzte\s+aktualisierung|"
+        r"zuletzt\s+aktualisiert|last\s+updated|last\s+update|oppdatert|sist\s+oppdatert|"
+        r"actualizado|actualitzat|aggiornato|aktualizováno|ostatnie\s+aktualizacje|datum|stand)\b",
+        " ", text)
+    lowered = text.casefold().lstrip()
+    for day in WEEKDAYS:
+        if lowered.startswith(day):
+            text = text.lstrip()[len(day):]
+            break
+    text = re.sub(r"(?i)\b(uhr|at|um|à|am)\b", " ", text)
+    text = re.sub(r"(?i)(\d+)(st|nd|rd|th)\b", r"\1", text)          # 13th -> 13
+    # No \b on the left: "4:01pm" has no word boundary between the digit and the p, so \b would
+    # skip it and leave the suffix glued to the time.
+    text = re.sub(r"(?i)(?<![a-z])(a\.?m\.?|p\.?m\.?)\b",
+                  lambda m: "AM" if m.group(1).lower().startswith("a") else "PM", text)
+    text = re.sub(r"(\d)\s*(AM|PM)\b", r"\1 \2", text)               # 4:01PM -> 4:01 PM
+    text = re.sub(r"\s+[-–—]\s+", " ", text)                         # 13/12/2026 - 09:37
+    text = re.sub(r"^\s*[,;:\-–—]+\s*|\s*[,;:\-–—]+\s*$", "", text)   # leading/trailing punctuation
+    # Only a comma *between a date and a time* goes: "13.12.2026, 21:14". The comma inside
+    # "December 13, 2026" is part of the format strptime expects and has to survive.
+    text = re.sub(r"(?<=\d)\s*[,;]\s*(?=\d{1,2}[:.]\d{2})", " ", text)
+    # strptime only knows English month names. French, German, Italian and Spanish boards write
+    # their own, and every one of them would otherwise land as null.
+    for month, english in MONTHS.items():
+        text = re.sub(rf"(?i)\b{month}\b", english, text)
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def normalise_timestamp(value):
@@ -730,12 +826,16 @@ def normalise_timestamp(value):
         # ("Mis à jour du 13/12/2026 à 23:25", "13.12.2026 08:16"). The source names the format
         # because guessing between day-first and month-first would silently swap dates.
         parsed = None
-        for pattern in DATE_FORMATS:
-            try:
-                parsed = datetime.strptime(text, pattern)
+        # Strip the prose first; ISO already failed above, so nothing here can damage a good stamp.
+        for candidate in (text, _strip_prose(text)):
+            for pattern in DATE_FORMATS:
+                try:
+                    parsed = datetime.strptime(candidate, pattern)
+                    break
+                except ValueError:
+                    continue
+            if parsed is not None:
                 break
-            except ValueError:
-                continue
         if parsed is None:
             return None
     # A stamp without a zone is the one shape ISO8601DateFormatter rejects outright; the source
