@@ -4,28 +4,45 @@
   "scope": "Yuzawa, Niigata, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["relation/12821614"],
+  "osmIDs": [
+    "relation/12821614",
+    "way/682257433"
+  ],
   "url": "https://www.princehotels.co.jp/ski/kagura/winter/coursemap/",
   "kind": "text",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "pattern": "<a href=\"#lift-cont\\d+\" class=[\"']?open-popup[\"']?>.*?<p class=[\"']?name[\"']?>\\s*<span class=[\"']?num[\"']?>[^<]*</span>\\s*(?P<name>[^<]+?)</p>(?:(?!<p class=[\"']?name[\"']?>).)*?<p class=[\"']?status[\"']?>\\s*<img src=\"[^\"]*/ski_status_(?P<status>open|part|close)[^\"]*\"[^>]*>\\s*</p>",
       "flags": "s",
-      "open": ["open"],
-      "closed": ["close"],
-      "unknown": ["part"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ],
+      "unknown": [
+        "part"
+      ]
     },
     "pistes": {
       "pattern": "<a href=\"#course-cont\\d+(?:-\\d+)?\" class=[\"']?open-popup[\"']?>.*?<p class=[\"']?name[\"']?>\\s*<span class=[\"']?num[\"']?>[^<]*</span>\\s*(?P<name>[^<]+?)</p>(?:(?!<p class=[\"']?name[\"']?>).)*?<p class=[\"']?status[\"']?>\\s*<img src=\"[^\"]*/ski_status_(?P<status>open|part|close)[^\"]*\"[^>]*>\\s*</p>",
       "flags": "s",
-      "open": ["open"],
-      "closed": ["close"],
-      "unknown": ["part"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ],
+      "unknown": [
+        "part"
+      ]
     }
   },
   "license": "Kagura Ski Resort (Prince Snow Resorts) — ゲレンデ・コース / lift & course status page",
-  "notes": "Official Kagura (かぐらスキー場) course-map page, server-rendered, no JavaScript or API needed: the lift tab (div.lift-tab-cont) lists 16 lifts for かぐら/みつまた/田代 including the Dragondola, the piste tab (div.course-tab-cont) lists 29 named courses; the page's own header reads リフト x/16 and コース x/29. Status is only an image: /images/ski/ski_status_open.png = 運行/滑走可, ski_status_part.png = 準備/一部滑走可, ski_status_close.png = 運休/不可 (rows use the _02.png variant); the rule reads the filename and maps part to unknown, because 準備 is a planned/preparing state, not a running lift. kind is text rather than html because every row's p.name starts with a <span class=\"num\"> code (DG, MR, A, C ... F4, F5 ...): a CSS rule on p.name would emit 'DG ドラゴンドラ' and 'F4 ジャイアントコース', and the app's liftNameWithoutPrefix only strips leading digits (4er, 31 B1), not letter codes, so no lift would match its OSM name. The whole-page regex takes only the text node after the span, so names arrive clean (ドラゴンドラ, ジャイアントコース) and the app can match them. The regex accepts both quoted and unquoted class attributes because the server serves two variants of the same page (a pretty one to curl, a minified one with class=name to urllib). The queue's 26 lifts / 53 pistes are the OSM count of relation/12821614 (which also contains nine lift 'station' ways plus three lines the operator no longer lists — かぐら第4ロマンスリフト, みつまた第2高速リフト, 田代第4ロマンスリフト); the operator roster is 16 lifts / 29 courses. Early December 2026 the resort is suspended after rain (announced 7 Dec), so every row is closed and 0 open is the true report. The page carries no update timestamp.",
+  "notes": "Official Kagura (かぐらスキー場) course-map page, server-rendered, no JavaScript or API needed: the lift tab (div.lift-tab-cont) lists 16 lifts for かぐら/みつまた/田代 including the Dragondola, the piste tab (div.course-tab-cont) lists 29 named courses; the page's own header reads リフト x/16 and コース x/29. Status is only an image: /images/ski/ski_status_open.png = 運行/滑走可, ski_status_part.png = 準備/一部滑走可, ski_status_close.png = 運休/不可 (rows use the _02.png variant); the rule reads the filename and maps part to unknown, because 準備 is a planned/preparing state, not a running lift. kind is text rather than html because every row's p.name starts with a <span class=\"num\"> code (DG, MR, A, C ... F4, F5 ...): a CSS rule on p.name would emit 'DG ドラゴンドラ' and 'F4 ジャイアントコース', and the app's liftNameWithoutPrefix only strips leading digits (4er, 31 B1), not letter codes, so no lift would match its OSM name. The whole-page regex takes only the text node after the span, so names arrive clean (ドラゴンドラ, ジャイアントコース) and the app can match them. The regex accepts both quoted and unquoted class attributes because the server serves two variants of the same page (a pretty one to curl, a minified one with class=name to urllib). The queue's 26 lifts / 53 pistes are the OSM count of relation/12821614 (which also contains nine lift 'station' ways plus three lines the operator no longer lists — かぐら第4ロマンスリフト, みつまた第2高速リフト, 田代第4ロマンスリフト); the operator roster is 16 lifts / 29 courses. Early December 2026 the resort is suspended after rain (announced 7 Dec), so every row is closed and 0 open is the true report. The page carries no update timestamp. way/682257433 (田代エリア) ergaenzt: das Queue-Ziel ist die Tashiro-Sektorflaeche desselben Betreibers, und dieses Board fuehrt die Tashiro-Lifte (田代ロープウェー, 田代第1/第2ロマンスリフト) bereits namentlich — kein zweites Quellfile, sondern die Sektor-osmID hier eingetragen, damit das Resort-Blatt 田代 den Bericht erreicht.",
   "engine_needs": [
     "html: read an element's own text nodes without its child elements (or a name strip regex). Each row's p.name contains the map code in a child <span class=\"num\">, so a CSS name rule necessarily returns 'A みつまた第1高速リフト'; the app's liftNameWithoutPrefix strips numeric prefixes but not letter codes, so the lift rows cannot be matched to OSM by name. The source therefore uses a whole-page regex (kind text), as banff-sunshine-village.json does for the same reason."
   ]
