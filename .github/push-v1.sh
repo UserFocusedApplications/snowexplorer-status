@@ -28,6 +28,18 @@ git commit -m "Status $(date -u +%Y-%m-%dT%H:%MZ)"
 # job just produced. The two jobs write disjoint report files, so "ours" here takes this job's
 # half and leaves the other job's files untouched — they are not in conflict.
 for attempt in 1 2 3 4 5; do
+  if git fetch origin main; then
+    # A report deleted upstream must go before the merge, not during it. Deleting a source
+    # leaves its old v1/ file behind in the runner's checkout, and git then refuses with
+    # "CONFLICT (modify/delete)" — a conflict type -X ours does not resolve. Three attempts
+    # died on exactly that for lac-blanc.json.
+    git ls-tree -r --name-only origin/main -- v1 | sort > /tmp/upstream-v1.txt
+    for path in v1/*.json; do
+      [ -e "$path" ] || continue
+      grep -qxF "$path" /tmp/upstream-v1.txt || rm -f "$path"
+    done
+    git add -A v1
+  fi
   if git fetch origin main \
      && git merge -X ours --no-edit origin/main \
      && git push; then
