@@ -804,7 +804,7 @@ def _strip_prose(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def normalise_timestamp(value):
+def normalise_timestamp(value, tz_name: str | None = None):
     """Return a timestamp the app can decode, or None.
 
     The app reads every date with JSONDecoder's .iso8601 strategy, which accepts only
@@ -838,21 +838,32 @@ def normalise_timestamp(value):
                 break
         if parsed is None:
             return None
-    # A stamp without a zone is the one shape ISO8601DateFormatter rejects outright; the source
-    # wrote local wall time, so treat it as UTC rather than claim an offset we do not know.
+    # A stamp without a zone is the one shape ISO8601DateFormatter rejects outright. The source
+    # names its timezone, so the wall time it printed is local to that zone; converting is the
+    # honest reading. Assuming UTC shifted every Alpine board an hour into the future.
     if parsed.tzinfo is None:
+        if tz_name:
+            try:
+                from zoneinfo import ZoneInfo
+
+                parsed = parsed.replace(tzinfo=ZoneInfo(tz_name))
+                return parsed.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except (KeyError, ValueError, ImportError):
+                pass
         text = parsed.strftime("%Y-%m-%dT%H:%M:%S") + "Z"
     return text
 
 
 def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: str | None, now: datetime) -> dict:
+    # The zone the operator printed its wall clock in. Every stamps is coerced to UTC with it.
+    zone = source.get("timezone")
     valid_until = (now + timedelta(days=STALE_AFTER_DAYS)).replace(microsecond=0)
     entries_lifts = [
         {
             "id": f"{source['id']}-{index}",
             "name": row["name"],
             "status": row["status"],
-            "reportedAt": normalise_timestamp(stamp),
+            "reportedAt": normalise_timestamp(stamp, zone),
             "region": row.get("region"),
             "liftType": row.get("kind"),
         }
@@ -864,7 +875,7 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
             "name": row["name"],
             "kind": row.get("kind"),
             "status": row["status"],
-            "reportedAt": normalise_timestamp(stamp),
+            "reportedAt": normalise_timestamp(stamp, zone),
         }
         for index, row in enumerate(pistes)
     ]
@@ -878,7 +889,7 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
         },
         "timezone": source.get("timezone", "Europe/Vienna"),
         "operatingDay": now.astimezone(timezone.utc).date().isoformat(),
-        "operatorUpdatedAt": normalise_timestamp(stamp),
+        "operatorUpdatedAt": normalise_timestamp(stamp, zone),
         "fetchedAt": now.replace(microsecond=0).isoformat(),
         "validUntil": valid_until.isoformat(),
         "source": {
