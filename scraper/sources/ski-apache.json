@@ -1,0 +1,34 @@
+{
+  "id": "ski-apache",
+  "name": "Ski Apache",
+  "scope": "Sierra Blanca, Alto, New Mexico, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["relation/4640183"],
+  "url": "https://www.skiapache.com/mountain-info/lift-trail-status/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.sa-booking__table:has(th:-soup-contains(\"Lift name\")) tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "Pending"],
+      "skip": "^(Lift name|Status|Name)$"
+    },
+    "pistes": {
+      "rows": "table.sa-booking__table:has(th:-soup-contains(\"Trail name\")) tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "Pending"],
+      "skip": "^(Trail name|Status|Name)$"
+    }
+  },
+  "license": "Ski Apache — Lift & Trail Status (skiapache.com)",
+  "notes": "Server-rendered WordPress page (342 KB, no JS needed): two tables, each class sa-booking__table, distinguished by their header cell (th 'Lift name' vs 'Trail name'). 9 lift rows (8 chairs/carpets + Gondola) and 60 trail rows (the operator counts ski runs only, no nordic/uphill rows). Status is the plain word in the second cell (Open/Closed), no classes or icons involved. The queue's 11 lifts is the OSM aerialway count (includes unnamed station/parts), the board publishes 9. The brownrice live widget iframe on the homepage carries no rows; the status page is the substance. zero_open_ok is set because Sierra Blanca closes entirely outside operating days (the resort runs on snowmaking and closes mid-week in early season). Piste names keep the operator's difficulty prefix ('Blue Square Ambush', 'Black Diamond Bucket') — published verbatim, difficulty not split out."
+}
