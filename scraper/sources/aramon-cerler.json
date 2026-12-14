@@ -1,0 +1,38 @@
+{
+  "id": "aramon-cerler",
+  "name": "Aramón Cerler",
+  "scope": "Valle de Benasque, Pirineo aragonés (Huesca), Aragón, Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["relation/2927134"],
+  "url": "https://www.aramon.com/cerler/partes/parteNieve",
+  "kind": "html",
+  "headers": { "Accept-Language": "es-ES,es;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".sectors__content [id^=\"sector-panel-\"] .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    },
+    "pistes": {
+      "rows": ".sectors__content [id^=\"sector-panel-\"] .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    }
+  },
+  "license": "Aramón — Parte de nieve diario Cerler (aramon.com)",
+  "engine_needs": [
+    "fallback_url: the daily tab is the authoritative page while the resort is open, but outside the season it renders only 'Estación cerrada' and no sector tables at all — verified on the same board on 14 Dec 2026: Aramón Javalambre and Valdelinares, both still closed, serve 'Estación cerrada' with zero .score-item in the HTML, and Panticosa reports Formigal and Cerler doing the same. Only the 'Previsión de fin de semana' tab (?prevision=3) keeps per-lift rows then, and its rows are a forecast — reading them would publish predicted states as live. A rule that reads the daily page and falls back to a second URL only when it yields no rows, or a page-level 'closed_text' that marks a supplied roster of lift names closed, would let this source survive the summer instead of being REJECTed as 'no lifts extracted'.",
+    "updated_prose: the operator's stamp 'Emitido a las 8:09 h del 14 de diciembre de 2026' sits in .intro-page__desc, but a pattern can only return one contiguous group and _strip_prose removes 'actualizado' while keeping the Spanish 'de' connectors, so '14 de diciembre de 2026' never reaches a DATE_FORMATS shape. The stamp is therefore omitted; a prose strip for '<n> de <mes> de <año>' or a pattern able to return several groups would publish it."
+  ],
+  "notes": "cerler.com and https://www.cerler.com/ both 301 to https://www.aramon.com/cerler — the resort has no site of its own, and the shared Aramón board is the only per-lift report (the same engine as panticosa.json). The page is server-rendered (665 KB, 19 lifts and 75 pistes in the HTML, no JavaScript needed); there is no JSON API in the markup and no __NEXT_DATA__/ld+json, so kind stays 'html'. Three sector panels, all part of OSM relation/2927134 and all read: Sector Cerler (id sector-panel-0, 10 lifts, 39 pistes), Sector Ampriu (sector-panel-1, 8 lifts, 32 pistes) and Sector Castanesa (sector-panel-2, 1 lift, 4 pistes) — unlike Panticosa, which shares the board with Formigal and had to pick two of six panels, nothing here belongs to another resort. Rows are .score-item inside the .score-list whose .score-list__header says 'Remontes' or 'Pistas'; the header's own value ('6 / 10') is not read, the class list on each row's div.tag-legend is: tag-legend--open = Abierta, tag-legend--close = Cerrada, tag-legend--warning = Parcialmente abierta (counted as open; the operator's summary counts it too — 8+5 open rows plus 2 warning in Ampriu equal the header's 15/75), tag-legend--process = En proceso de apertura (mapped to unknown, never open). The state legend under 'Estados' also carries these classes but sits outside the panels, as do .sectors__info (snow depth/quality) and .report-summary, so the [id^=sector-panel-] scope keeps them out. span.tag-legend__value-text holds the lift type for lifts (TSD, TS, TQ, CT) and the difficulty for pistes (Verde, Azul, Roja, Negra, Itinerario); it is read as kind, so the name stays clean ('El Molino', not 'El Molino TSD'). Counts verified against OSM relation/2927134: the relation carries 21 aerialway members, but two of them are tagged aerialway=station on station buildings (ways 574819609/574819608, building=yes), leaving 19 lift lines that match the 19 reported names one for one (including the Terrain Park drag lift, reported as 'Snowpark'/'Ampriu Park', and the five magic carpets Rabachol, Caragol, Ansils, Turberes, Infantil). The queue's 21 is the raw member count, not the lift count. Pistes: the operator totals 75 (its own 'Pistas 15 / 75' header), while the relation holds 164 piste:type=downhill way segments — do not compare the two, OSM splits runs per segment. Coordinates check out: the relation's bbox is 42.543–42.587 N / 0.532–0.607 E, i.e. the slopes directly south-east of Cerler village (OSM hamlet node 42.5927, 0.5384) up the valley to Ampriú and on to Castanesa. The 'Emitido a las 8:09 h del 14 de diciembre de 2026' stamp in .intro-page__desc is the only timestamp; see engine_needs. zero_open_ok is set because Pyrenean wind can close every lift on a winter day. IMPORTANT: outside the season the daily tab publishes no rows at all — see engine_needs; on 14 Dec 2026 (season opened 27 Nov) it reported 10/19 lifts open and 15/75 pistes, with all states present as real classes, no guesses."
+}

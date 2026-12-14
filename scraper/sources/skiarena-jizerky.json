@@ -1,0 +1,44 @@
+{
+  "id": "skiarena-jizerky",
+  "name": "Skiaréna Jizerky",
+  "scope": "Jizerské hory – Tanvaldský Špičák (Tanvald) und Severák (Hrabětice u Janova nad Nisou), Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["relation/18543248"],
+  "url": "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-tanvaldsky-spicak",
+  "kind": "html",
+  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "zero_open_ok": true,
+  "lifts_urls": [
+    "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-tanvaldsky-spicak",
+    "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-severak"
+  ],
+  "pistes_urls": [
+    "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-tanvaldsky-spicak",
+    "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-severak"
+  ],
+  "extract": {
+    "lifts": {
+      "rows": "div.tabGen table tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td.tg-stav", "text"],
+      "kind": ["td:nth-child(5)", "text"],
+      "open": ["v provozu", "Otevřena"],
+      "closed": ["mimo provoz", "Zavřena"],
+      "unknown": ["v přípravě", "připravujeme", "plánováno"],
+      "context": { "within": "div.tabGen", "contains": "Kapacita" }
+    },
+    "pistes": {
+      "rows": "div.tabGen table tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td.tg-stav", "text"],
+      "kind": ["td:nth-child(4)", "text"],
+      "open": ["Otevřena", "v provozu"],
+      "closed": ["Zavřena", "mimo provoz"],
+      "unknown": ["v přípravě", "připravujeme", "plánováno"],
+      "context": { "within": "div.tabGen", "contains": "Převýšení" }
+    }
+  },
+  "license": "SKI bižu s.r.o. – provozní přehled areálů Tanvaldský Špičák a Severák (skijizerky.cz)",
+  "notes": "Betreiber: SKI bižu s.r.o., Portal skijizerky.cz. Skiaréna Jizerky sind die zwei Areale auf einem Skipass: Tanvaldský Špičák und Severák; die Übersichtsseite /cz/zima/skiarena nennt nur diese zwei, und die Betreiberzusammenfassung lautet 2 lanové dráhy + 15 vleků + 3 pohyblivé koberce = 20 Lifte. Jede Arealseite liefert zwei serverseitig gerenderte Tabellen in div.tabGen: Lifte (Stav/Kód/Název/Délka/Typ/Kapacita/Noční provoz) und Pisten (Stav/Kód/Název/Obtížnost/Délka/Převýšení/Zasněžení/Noční lyžování). Der Status ist der Text von td.tg-stav: bei Liften 'v provozu' bzw. 'mimo provoz', bei Pisten 'Otevřena' bzw. 'Zavřena'; offene Zeilen tragen zusätzlich die Klasse tg-stav-on (geprüft an einem Archiv-Snapshot vom 04.03.2026), geschlossene nur tg-stav – deshalb wird der Text gelesen, nicht die Klasse. Beide Tabellen werden nur durch die Überschrift getrennt, daher bleiben Liftzeilen über context contains 'Kapacita' und Pistenzeilen über 'Převýšení'. Zählung: Špičák 9 Lifte + 10 Pisten, Severák 11 Lifte + 12 Pisten = 20 Lifte / 22 Pisten. Die Queue nennt 21 Lifte / 47 Pisten; die Betreiberbretter und der Betreibertext ergeben übereinstimmend 20, es wird nichts aufgefüllt. OSM relation/18543248 ('Skiarena Jizerky', type=site) hat die BBox 50.7509–50.7901 N, 15.1348–15.2851 E; die Špičák-Lifte liegen bei 50.754–50.759 N, 15.272–15.283 E, die Severák-Lifte bei 50.773–50.779 N, 15.182–15.192 E, beide Cluster liegen in der Relation. Die Relation enthält ausserdem die Bedřichov-Tows Weber/Pastviny (50.788 N, 15.136–15.139 E); Bedřichov hat eine Altseite auf dem Portal ('Zimní sezóna ukončena'), gehört laut Skiarena-Seite aber nicht dazu und wird nicht gelesen. Die Kopfzähler der Arealseiten (z.B. '8 / 9', '12/20') nicht lesen: am 14.12.2026 08:34 waren sie noch vom Öffnungswochenende 12.–13.12. stehengeblieben, während alle Tabellenzeilen und die Blesková informace 'Mimo provoz, denně od 19. 12.' meldeten. Kein Betreiber-Zeitstempel auf den Seiten, daher kein 'updated'. zero_open_ok: ausserhalb der Betriebszeit (täglich 8:30–16:00; Areal 14.–18.12.2026 geschlossen, ab 19.12. täglich) melden beide Bretter legitim alle Lifte geschlossen. Vier Fetches pro Lauf, weil lifts_urls und pistes_urls dieselben zwei Seiten nochmals holen; der Engine fehlt eine URL-Liste, die beide Regeln in einem Durchgang bedient."
+}

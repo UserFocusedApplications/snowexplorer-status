@@ -1,0 +1,43 @@
+{
+  "id": "skilift-kapellenberg",
+  "name": "Skilift Kapellenberg",
+  "scope": "Sankt Englmar, Bayerischer Wald, Bayern, Deutschland — Skilift am Kapellenweg (Wintersportregion St. Englmar)",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1347936427"
+  ],
+  "url": "https://www.skilifte-st-englmar.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.table-responsive table.table-striped tr:has(a[href*=\"skilift-kapellenberg.de\"])",
+      "name": [
+        "p.skilift-block",
+        "text"
+      ],
+      "status": [
+        "p.skilift-block i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-close"
+      ],
+      "unknown": [
+        "fa-exclamation-triangle",
+        "nicht aktuell"
+      ]
+    }
+  },
+  "license": "Wintersportregion St. Englmar / Skilift Kapellenberg — Betriebsstatus der Lifte auf dem gemeinsamen Regionsbrett skilifte-st-englmar.de",
+  "engine_needs": [
+    "Ein-Lift-Gebiet und 'Meldung nicht aktuell': Der Betreiber veröffentlicht fuer Kapellenberg nur die Zeile ohne Status-Icon und mit dem Stand-Text 'Meldung nicht aktuell!'. Damit ist jeder Lauf dieses Resorts komplett 'unknown'; sobald die vorige Datei einmal einen Status (open/closed) hatte, verwirft plausible() den naechsten Lauf mit 'every lift came out unknown, the previous report had statuses'. zero_open_ok deckt das nicht ab (es prueft nur offene Lifte). Needed: ein Schalter, der all-unknown als legitimen Zustand erklaert (wie das in balme-vallorcine.json gewuenschte pending_ok), bzw. 'unknown' als vom Betreiber explizit gemeldeten Zustand ('Meldung nicht aktuell') anzuerkennen."
+  ],
+  "notes": "Betreiber: Skilift Kapellenberg, Kapellenweg 1, 94379 Sankt Englmar, Tel. +49 173 9753097, skilift@skilift-kapellenberg.de (Kontaktseite https://www.skilift-kapellenberg.de/kontakt/). WICHTIG — das Gebiet liegt NICHT in Oesterreich, sondern in Deutschland: OSM way/1347936427 hat die Tags name=Skilift Kapellenberg, landuse=winter_sports, website=https://www.skilift-kapellenberg.de/, phone=+49 175 9895470, opening_hours=Mo-Su 09:30-16:30 und eine BBox von 49.00331-49.00449 N / 12.81637-12.81973 E (12 Knoten, ca. 130 x 240 m, Zentrum 49.00390/12.81805) — das ist Sankt Englmar im Bayerischen Wald, Landkreis Straubing-Bogen, Bayern; die Kontaktseite nennt 94379 St. Englmar. Gegenprobe: Nominatim-Reverse auf 49.0039/12.8181 liefert 'Sankt Englmar, Landkreis Straubing-Bogen, Bayern, 94379, Deutschland' (country_code de), nicht Oesterreich. Die Queue-Angabe 'Oesterreich' ist falsch, daher country=de und timezone=Europe/Berlin. Die eigene Seite des Skilifts ist eine WordPress-Seite ohne Status: nur Oeffnungszeiten (Kontaktseite Saison 2026: Sa 10:00-16:30, sonst 9:30-16:30), Preise und Werbetext; ein Status-Widget oder JSON-Endpunkt existiert nicht (wp-json fuehrt keinen Lift-Typ). Der Betreiber verweist oben auf jeder Seite per Link 'Skilifte Sankt Englmar - Oeffnungszeiten, Schneelage & Events' auf das gemeinsame Regionsbrett https://www.skilifte-st-englmar.de/ ('Aktuelle Wintersport-Informationen', Abschnitt 'Informationen zum Skigebiet in der Region'). Dieses Brett ist server-gerendert (kein JS noetig) und listet je Lift eine <tr> mit sieben <th>: Webcam, Skilift (p.skilift-block + p.skilift-info), Flutlicht heute, Flutlichttage, Schneehoehe, Schneeart, Stand. Der Status steht NICHT als Text, sondern als Font-Awesome-Icon im p.skilift-block; die Legende ueber der Tabelle lautet fa-check = geoeffnet, fa-close = geschlossen, fa-exclamation-triangle = nicht aktuell. Die Zeile wird ueber ihren Webcam-Link identifiziert (tr:has(a[href*=\"skilift-kapellenberg.de\"]), cam2.jpg), weil die Zeilen keine Klasse und keinen Text-Selektor tragen; :has() ist im Repo bereits in Gebrauch (grosseck-speiereck.json). ACHTUNG: der erste <th> jeder Zeile enthaelt ebenfalls ein <i> (fa-video-camera), deshalb darf der Status-Selektor nicht 'i' allein sein, sondern 'p.skilift-block i'. Stand 14.12.2026: die Kapellenberg-Zeile hat kein Icon, alle Zellen '---' und die Stand-Zelle 'Meldung nicht aktuell!' — der Betreiber meldet also ausdruecklich keinen aktuellen Zustand; das wird als unknown gelesen (kein geratener Status), und die Info-Zelle sagt 'Wir freuen uns auf die neue Wintersaison!'. Das Brett fuehrt 10 Lifte von fuenf Betreibern (Proeller I/II, Markbuchen I/II, Rodellift Kurpark, Hochproeller Ski-Bike-Hike, Kapellenberg, Predigtstuhl I/II, Gruen-Doppellift); nur die Kapellenberg-Zeile gehoert zu diesem Resort, die uebrigen sind andere Betriebe (Proeller-Skidreieck, Predigtstuhl-Arena) und werden bewusst nicht uebernommen. Die 23 Lifte der Queue sind der OSM-Bestand der Wintersportregion St. Englmar, nicht dieser eine Hang (der OSM-Way ist nur die rund 130 x 240 m grosse Flaeche des Kapellenberg-Hangs). Pisten: das Brett veroeffentlicht keine Pisten, deshalb keine pistes-Regel. Kein Betreiber-Zeitstempel fuer diese Zeile (Stand = 'Meldung nicht aktuell!'), daher kein 'updated'."
+}

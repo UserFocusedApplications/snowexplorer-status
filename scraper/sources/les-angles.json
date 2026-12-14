@@ -1,0 +1,41 @@
+{
+  "id": "les-angles",
+  "name": "Les Angles",
+  "scope": "Capcir, Pyrénées-Orientales, Pyrénées, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/2946722"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-angles&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.4" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} à \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin neige & ouverture, Les Angles (Lumiplan) — rapport officiel de l'exploitant",
+  "notes": "Operator's own live board. The station site https://lesangles.com/infos-pistes/ announces the report ('Infos pistes en direct') but ships an empty div.iframe-container — the widget was removed and only the two buttons remain, 'Plan intéractif' -> live.lumiplan.pro/lesangles.php and 'Bulletin neige' -> bulletin.lumiplan.pro/bulletin.php?station=les-angles&region=pyrenees&pays=france&lang=fr (the v2 board, which on 14/12/2026 renders the weather header and no lift/piste rows at all). The populated board is the v3 bulletin on the same Lumiplan service, station=les-angles: server-rendered HTML, no JavaScript, no cookies, same markup family as porte-puymorens. lesangles.com itself answers 403 to every plain HTTP client (Cloudflare in front of the WordPress/Kinsta site) and only renders in a real browser, so the board URL is read directly instead of the station page. isSoir=false is the day edition (77 rows); isSoir=true is the evening edition and carries only 32 rows. OSM check: relation/2946722 is tagged name=Les Angles, site=piste, 80 member ways — 16 with aerialway (8 drag_lift, 4 platter, 3 chair_lift, 1 gondola) and 62 with piste:type=downhill; the members' bbox centre is 42.5715069/2.05182015, matching the queue's 42.571507/2.05182, and the relation contains Balcère's Col Rouge and Péborny platters, so the BALCERE sector on the board is part of the same OSM site. Structure: one div.meteo_card per sector — BALCERE, BIGORRE, COSTA VERDE, JASSETTE, PLA DEL MIR, SNOWPARK, VILLAGE, plus two VOIES BLANCHES cross-country cards — each with a div.POI_title 'Remontées Mécaniques' or 'Pistes et activités' followed by its div.liaisons of div.POI_info rows; names are in span.nom and the row text also holds opening hours, so it must never be read as status. Status exists only in img[alt='statut ouverture']/@src; every row carries a first img_status with alt='statut damage' (grooming: not_groomed, etc.), which is not the opening state. lp_runway_trail_opened = open; closed / out_period (Hors période) / on_hold (Arrêt) = closed; scheduled (Prévision) and delayed (Retardé) = unknown. Lift type and piste colour come from img.img_type. The piste rule keeps only rows whose type icon is DOWNHILL_SKIING_*, which is what the board's own 'État du domaine' counts: 41 downhill pistes, split 14 green / 9 blue / 14 red / 4 black, exactly the rows the rule returns; the same selector drops the 4 FREERIDE_AREA_OFF_PIST rows (Costa Verde), the 2 SLEDDING_HILL 'PISTE DE LUGE', the FUN_ZONE 'LE DESMAN' and the 6 CROSS_COUNTRY rows of the two Voies Blanches cards, none of which are alpine pistes. The lift rule returns 23 rows, the operator's own lift total (the board's counter reads 6/23; the queue's 21 is the OSM aerialway count of the relation, which carries 16 mapped lift ways). Checked 14/12/2026 08:34: 6/23 lifts open (TK LA FOUNT, TK PLATEAU, TSD JASSETTE EXPRESS, TS ROC D'AUDE, TC LES PELERINS, TAPIS PETITS PRINCES) and 9/41 pistes open. zero_open_ok is set because Lumiplan turns every row to closed/out_period outside operating hours and in the pre/post season, which would otherwise look like the collapse the plausibility check rejects. The span.intro_maj stamp follows the request clock rather than a hand-entered update (08:34 when read at 08:35, 08:38 when read at 08:38), so it dates the board's generation, not the last grooming run. Sector names are not carried into the report: an HTML rule has no region field, so 'PLATEAU' arrives as a lift in the Bigorre card and as a piste in the Bigorre card without saying so — harmless here because no lift or piste name repeats within its own list.",
+  "engine_needs": [
+    "HTML rules cannot copy a sector heading into the row: this board names its sectors in h2.bloc_title_text on div.meteo_card and the rows sit two levels below, so a `region` read from an ancestor (the JSON rule's `region` has no HTML counterpart) would let the app show which sector a lift belongs to instead of repeating bare names."
+  ]
+}

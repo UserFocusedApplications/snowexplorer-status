@@ -1,0 +1,39 @@
+{
+  "id": "okemo-mountain",
+  "name": "Okemo Mountain",
+  "scope": "Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/1236284348"],
+  "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "engine_needs": [
+    "kind browser always returns stamp None, but this page's FR.TerrainStatusFeed carries the operator's own Date (2026-12-14T00:30:52-07:00 at capture), so operatorUpdatedAt/reportedAt stay null although the timestamp is on the page."
+  ],
+  "license": "Okemo Mountain lift and terrain status",
+  "notes": "Operator: Okemo Mountain Resort (okemo.com), a Vail Resorts property. The live status page is /the-mountain/mountain-conditions/lift-and-terrain-status.aspx — the other Vail spelling, terrain-and-lift-status.aspx (Mount Snow, Keystone), answers this site's own 404 page, unlike Hunter where both spellings land on the same document. Plain HTTP gets Akamai's 1 867-byte shell (the same block Hunter and Breckenridge see), and the tables exist only after the page's JavaScript has rendered the inline FR.TerrainStatusFeed, hence kind browser with wait_for on the first lift row (the row is the reliable signal; the page's analytics traffic makes networkidle an unsafe wait). The page ships two copies of the feed, both ResortId 13 (Okemo); the public shared endpoint cache.snow.com/api/TerrainApi/GetTerrainStatus is not usable (a fetch from the page itself fails, and the same API is documented dead for Hunter's resort 20 and Keystone's 8), so the DOM is the source. Lifts: 21 rows in .liftStatus__lifts__row across six winter GroomingAreas — Clock Tower 4, Jackson Gore 5, Main Face 5, Solitude 2, South Face 2, South Ridge 3 — plus a seventh panel 'All Summer Terrain' that renders empty in winter. That is exactly the queue's 21 lifts (Sachem Quad, F-10 Carpet, Skywalker Carpet, Snowstar Carpet, Coleman Brook Express Quad, Quantum Six, Orion's Belt Carpet, Stargazer, Starlight, Evergreen Summit Express, Sunburst Six, Black Ridge Triple, Glades Peak Quad, The Pull, Solitude Express Quad, Morning Star Triple, South Face Express Quad, Sunshine Quad, South Ridge Quad A, South Ridge Quad B, Ski and Ride School Carpet), no duplicates. State is a class on the leading icon (icon-status-open / icon-status-closed / icon-status-scheduled); only the first [class*='icon-status-'] match is read, because the second icon names the lift type (icon-lift-4personlift, icon-lift-magiccarpet, …) and is skipped by the icon-status- prefix. Lift type comes from the row's first .sr-only ('quad', 'six', 'triple', 't-bar', 'conveyor'); the second .sr-only is the bare status word. The name must come from the first .liftStatus__lifts__row__title span — a second span with the identical class plus liftStatus__lifts__row__time holds the hours ('9:00 AM - 4:00 PM') and would otherwise fold into the name. 'scheduled' (a lift the operator plans to open) and 'hold' are listed as unknown: 'scheduled' is not in the engine's fallback vocabulary and a planned opening is not an open lift. Pistes: 130 rows in .trailStatus__trails__row across five panels (Clock Tower 11, Jackson Gore 20, Main Face 59, Solitude 21, South Face 19) — the queue's 151 are OSM piste ways, while the resort names runs per segment (South Ridge publishes lifts only). A trail row leads with its status icon and follows it with the difficulty icon, both icon-status-*, so the status spec takes the first match; difficulty comes from the second .trailStatus__trails__row--icon via icon-status-([a-z]+) → beginner 42 / intermediate 43 / mostdifficult 30 / expert 9 / terrainpark 6 (the last are Okemo's terrain parks, which the operator counts among its trails; the separate iconRight .trailStatus__trails__row--iconRight only names grooming, icon-status-snowcat, and is not matched by the --icon class). zero_open_ok is set: at capture (14 Dec 2026, 02:35 EST, outside the 09:00–16:00 operating day) all 21 lifts read closed/scheduled (18 closed, 3 scheduled) while 13 trails still read open — the lift and trail lists are maintained separately and the trail flags had not yet been re-stated at that hour — so an evening run would otherwise trip the open-fell-to-zero guard. kind browser cannot carry the operator's timestamp, so operatorUpdatedAt stays null although the feed's Date field would have it. OSM check against the public API: way/1236284348 is tagged landuse=winter_sports, name 'Okemo Mountain', website okemo.com, wikidata Q7081931; its 74 nodes give the bbox 43.3860855–43.4275713 N, -72.7589651–-72.7086232 W, centre 43.406828, -72.733794, which OSM's reverse lookup resolves to Ludlow, Windsor County, Vermont, United States — Okemo Mountain Resort."
+}

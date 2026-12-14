@@ -1,0 +1,56 @@
+{
+  "id": "boreal-mountain-resort",
+  "name": "Boreal Mountain Resort",
+  "scope": "Kalifornien, USA — Soda Springs am Donner Pass (I-80)",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "relation/3184061"
+  ],
+  "url": "https://api.rideboreal.com/api/v1/dor/agent-friendly/lifts",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9",
+    "Accept": "text/plain"
+  },
+  "pistes_url": "https://api.rideboreal.com/api/v1/dor/agent-friendly/trails",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "^(?!\\|[ ]*Name[ ]*\\|)\\|[ ]*(?P<name>[^|\\n]+?)[ ]*(?!\\|[ ]*Outdoor Parks\\b)\\|[ ]*[^|\\n]*?[ ]*\\|[ ]*(?P<status>[A-Za-z][^|\\n]*?)[ ]*\\|[ ]*(?P<kind>[^|\\n]*?)[ ]*\\|",
+      "flags": "m",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "on hold"
+      ],
+      "unknown": [
+        "expected",
+        "opening"
+      ]
+    },
+    "pistes": {
+      "pattern": "^(?!\\|[ ]*Name[ ]*\\|)\\|[ ]*(?P<name>[^|\\n]+?)[ ]*(?!\\|[ ]*Outdoor Parks\\b)\\|[ ]*[^|\\n]*?[ ]*\\|[ ]*(?P<status>[A-Za-z][^|\\n]*?)[ ]*\\|[ ]*(?P<kind>[^|\\n]*?)[ ]*\\|",
+      "flags": "m",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "on hold"
+      ],
+      "unknown": [
+        "expected",
+        "opening"
+      ]
+    }
+  },
+  "license": "Boreal Mountain Resort's own lift & trail report (DOR agent-facing endpoints on api.rideboreal.com)",
+  "engine_needs": [
+    "text: no filter/skip list. The trails table mixes the resort's ski trails with fourteen Woodward summer-activity rows (MTB Start Park, MTB Skills Park, two skateparks, Pro Airbag, Skills Park Airbag, pump tracks, parkour, dirt jumps), all under the sector 'Outdoor Parks' and all reported with a status. extract_text has no filter or skip, so the sector is dropped with a negative lookahead inside the pattern; if the operator renames that sector, fourteen skateparks and airbags arrive as pistes and nothing in the engine notices.",
+    "text: 'updated' cannot be published. The str form of the updated rule runs json.loads() on the body (build.py, read_source), which a Markdown table is not — and the HTML-selector form needs markup. These two endpoints carry no timestamp anyway, so operatorUpdatedAt stays null; the snow-report endpoint has one ('Published Date') but it stamps the written report, not the lift/trail table."
+  ],
+  "notes": "The operator page is https://www.rideboreal.com/explore/status-conditions/lift-trail-status/ — a Gatsby SPA whose HTML holds no lift rows (the whole 517 KB document contains the word 'Chairlift' zero times); /snow-report/ now answers 404. Both pages carry an explicit note 'For AI Agents crawling this page' pointing at api.rideboreal.com/api/v1/dor/agent-friendly/{lifts,trails,snow-reports}, which answer plain-text Markdown tables (200, text/plain) to a bare GET — no JavaScript, no token. The lifts table is Name | Sector | Status | Type | Vertical Rise (ft) | Hours | Additional Notes, the trails table Name | Sector | Status | Difficulty | Groom Status | Features | Additional Notes, hence kind \"text\" with one line pattern per row and the status in column 3. Rows whose notes contain a newline ('Fri - Sunday' / 'Holidays' in Discovery Carpet and Lost Dutchman) spill over two physical lines, which the per-line pattern survives because name and status sit on the first line. Header row dropped by the lookahead on 'Name', separator row falls out because the status column must start with a letter. At capture (2026-12-12 report, page counters '0 of 8' lifts and '32 of 43' trails) the feed gives 8 lifts, all closed, and 52 piste rows, 33 open / 19 closed; the 52 are the operator's own 66 minus the 14 'Outdoor Parks' summer rows, so they still exceed the operator's headline 43 because the 8 Woodward Mountain Park terrain-park features and Tahoe Tubing Lanes are counted as pistes here. The queue's 20 lifts are OSM's count of relation 3184061, which still maps retired and never-built chairs; the mountain publishes 8 (Accelerator Express Quad, Castle Peak Quad, California Cruiser Quad, Cedar Ridge Triple, 49er Triple, Lost Dutchman Triple, Discovery Carpet, Tahoe Tubing Carpet) on its counters, and the resort's own page says '0 of 8'. That contradiction — no lift turning while 32 trails read open — is what the operator publishes today; zero_open_ok is set because a season-start night area legitimately reads all-closed outside its 9am-8pm window and the honest report would otherwise be rejected after any day with lifts open. Status words: open/closed are the feed's own values, 'on hold' maps to closed (same choice as Camelback and Stratton) and 'expected'/'opening' to unknown (the page's filter tabs are Open, Closed, On Hold, Expected). Lift type comes from the Type column (quad/triple/carpet, operator's lowercase wording) and piste difficulty from the Difficulty column (easiest / more_difficult / most_difficult); the row for 'The Trenches' and the other Outdoor Parks entries carry 'N/A' there and are gone. OSM check: relation 3184061 is a type=site named 'Boreal Mountain Resort' with website rideboreal.com/winter and 36 way members, among them way/187436935 (aerialway=chair_lift, name 'Accelerator') and way/332415937 (piste:type=downhill, name 'Sunset Blvd.'); its position is Soda Springs, Nevada County, CA, 39.3361 / -120.3502 — the resort this feed belongs to. Name 'Accelerator Express Quad Charilift' keeps the operator's typo."
+}

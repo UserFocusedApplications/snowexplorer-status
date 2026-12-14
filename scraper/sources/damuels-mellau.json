@@ -1,0 +1,33 @@
+{
+  "id": "damuels-mellau",
+  "name": "Damüls",
+  "scope": "Damüls, Bregenzerwald, Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/19789326"],
+  "url": "https://www.damuels-mellau.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://ski.damuels-mellau.at/&region=damuels-mellau&type=lift",
+  "kind": "json",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "pistes_url": "https://www.damuels-mellau.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://ski.damuels-mellau.at/&region=damuels-mellau&type=piste",
+  "extract": {
+    "updated": "meta.lastUpdate",
+    "lifts": {
+      "root": "facilities",
+      "name": "title",
+      "status": "status",
+      "open": ["1"],
+      "closed": ["2"],
+      "kind": "type"
+    },
+    "pistes": {
+      "root": "facilities",
+      "name": "title",
+      "status": "status",
+      "open": ["1"],
+      "closed": ["2"],
+      "kind": "type"
+    }
+  },
+  "license": "Seilbahnen Damüls-Mellau Ski — Lift- und Pistenstatus (Micado Facility API)",
+  "notes": "Betreiber: Seilbahnen Damüls-Mellau Ski, Statusseite https://www.damuels-mellau.at/de/liftstatus.html. Die Tabelle wird clientseitig aus der Micado-FacilityApi gefüllt; gelesen wird das Betreiber-Board region=damuels-mellau (20 Lifte, 51 Pistenzeilen), weil die App das gebündelte damuels-mellau.json mit genau dieser URL und genau diesen Zahlen unter relation/19789326 führt und ein kleineres Dokument (z. B. region=damuels mit 13 Liften/31 Pisten) den detailScore-Vergleich gegen den Bundle-Stand verlieren würde. status 1 = offen, 2 = geschlossen, kein dritter Wert. Achtung: der Pisten-Endpunkt liefert mit &season=winter eine leere Liste und braucht den Parameter nicht. meta.lastUpdate ist der Betreiber-Zeitstempel. OSM-Kontrolle: relation/19789326 ist die site=piste-Relation 'Damüls' ('Beinhaltet das Teilgebiet Damüls des Skigebiets Damüls-Mellau'), bbox 47,2686..47,3130 N / 9,8469..9,8995 E, Mittelpunkt ~47,2908/9,8732; der Queue-Punkt 47,290972/9,874141 liegt darin. Die Relation enthält 15 Lift-Ways (10 Sesselbahnen mit deckungsgleichen Namen plus 4 Zauberteppiche/Indianer 1+2 und Übungslift Sunnegg); das Betreiber-Board meldet 13 Anlagen für Damüls und 7 für Mellau, die 21 im Queue-Eintrag sind die OpenSkiMap-Zählung. Abgrenzung: skigebiet-damuls-mellau-faschina.json liest dieselbe API mit region=damuels-mellau und enthält Damüls damit inhaltlich, deklariert aber nur relation/6940815; die App hasht Berichte je osmID (LiftStatusStore.merge), deshalb erreicht jenes Dokument den Resort-Eintrag 'Damüls' (relation/19789326) nicht. Diese Datei ist für den Damüls-Eintrag die einzige Quelle; für 19792988 und 6940815 bleiben die reicheren Berichte damuels-mellau-osm.json (28 Lifte/65 Pisten) bzw. skigebiet-damuls-mellau-faschina.json (27/63) maßgeblich, weil sie den höheren detailScore haben. Die 51 Pistenzeilen enthalten Skirouten; sie bleiben wie in der bestehenden Quelle drin."
+}

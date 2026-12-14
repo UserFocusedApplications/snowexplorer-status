@@ -1,0 +1,29 @@
+{
+  "id": "fernie-alpine-resort",
+  "name": "Fernie Alpine Resort",
+  "scope": "British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": ["way/1388612283"],
+  "url": "https://skifernie.com/fast/?liftreport=fernie",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#tblSnowReport tr",
+      "name": ["td strong", "text"],
+      "status": ["td div.btn-rcr", "text"],
+      "open": ["OPEN"],
+      "closed": ["CLOSED"],
+      "skip": "^LIFTS?$|^STATUS$"
+    },
+    "updated": {
+      "selector": "#snowReport div[style*='text-align:center']"
+    }
+  },
+  "license": "Fernie Alpine Resort lift report (skifernie.com, RCR)",
+  "notes": "Resorts of the Canadian Rockies, Elk Valley, British Columbia — Fernie is on Mountain Time (America/Edmonton), not Pacific, and moved to permanent Mountain Daylight Time for 2026/27. The public page skifernie.com/conditions/snow-report/ is server-rendered WordPress (Kallyas child) but its ten lift boxes (#snowReportTimberExpressStatus and siblings) are EMPTY in the HTML: the states are written into the parent document by the sJax iframe /refresh/refresh.php ('TIMBER BOWL EXPRESS QUAD: <span ...>CLOSED</span>'), exactly like sister hill Nakiska. Rather than regex that JS, this source reads the operator's own embed page /fast/?liftreport=fernie, which is rendered from the same board (/wp-content/themes/kallyas-child/reportData/liftReport.json) and is the only view that carries display names in markup: one row per lift in table#tblSnowReport, name in <strong>, state in div.btn-rcr (class btn-rcr-green / btn-rcr-red). 10 lifts, matching the operator's own '/ 10 OPEN' header: Timber Bowl Express Quad, White Pass Quad, Polar Peak Chair, Deer Triple Chair, Great Bear Express Quad, Elk Quad Chair, Boomerang Triple Chair, Haul Back T-Bar, Mighty Moose Platter, Mini Moose. The queue's 20 'lifts' are the OSM aerialway objects in the resort polygon (stations, carpets and the odd surface lift), not the operator's count. Snapshot 2026-12-13 23:35 PST / 2026-12-14 00:35 MST: all 10 closed and NO open lift — correct, because the 2026/27 season opens Monday 14 December 2026 at 9:30 am (operator blog 'Winter Opening Day 2026'); the board therefore still carries last season's closing state and its stamp, 'APRIL 12, 2026 | 4:00 PM', which is what extract.updated reads and reports (honest, not a fabricated time). zero_open_ok is set because RCR closes every lift outside operating hours (9:30-16:30) and because a pre-opening board is legitimately all-closed; without it the plausibility guard would reject an evening run. Pistes are omitted rather than guessed: Fernie counts 145 runs and publishes an 'Open Runs Report' plus a five-bowl terrain report (OPEN/CLOSED/STAND BY legend), but neither page holds a per-run table in HTML — /conditions/open-runs-report/ has only the counters and /fast/?trailreport=fernie answers 'Nothing to do' — so there is no list of named runs with state anywhere in the public markup, and the 81 groomed / 145 total counters are not a run list. Coordinates checked against OSM: way/1388612283 is named 'Fernie Alpine Resort', landuse=winter_sports, sport=skiing, 35 nodes, Nominatim centroid 49.4555449, -115.1015652 — identical to the queue."
+}

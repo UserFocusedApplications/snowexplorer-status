@@ -1,0 +1,36 @@
+{
+  "id": "foppolo-carona",
+  "name": "Foppolo-Carona",
+  "scope": "Lombardia, Italia — Alpi di Bergamo, Valle Brembana: Foppolo e Carona",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/9442251"],
+  "url": "https://belmont-alpidibergamo.it/api/situazione",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "root": "impianti",
+      "name": "nome",
+      "status": "stato",
+      "kind": "tipo",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["preparing", "maintenance"]
+    },
+    "pistes": {
+      "root": "piste",
+      "name": "nome",
+      "status": "stato",
+      "kind": "tipo",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["preparing", "maintenance"]
+    }
+  },
+  "license": "Belmont Alpi di Bergamo — stato impianti e piste (belmont-alpidibergamo.it)",
+  "notes": "Il dominio storico foppolo.ski reindirizza (301) a https://belmont-alpidibergamo.it, il sito del nuovo gestore Belmont — Alpi di Bergamo. La pagina /mappa ha un pannello 'Stato di piste e impianti' che nel HTML server non contiene righe: l'iframe /mappa-3d/index.html carica first-view-CBrZdVH9.js, che interroga GET https://belmont-alpidibergamo.it/api/situazione (cache: no-store, polling ogni 5 minuti) e costruisce le due liste. Quell'endpoint è la fonte letta qui: risponde un solo JSON con impianti[] (8: 5 seggovie e 3 tapis roulant) e piste[] (26, tipo blu/rossa/nera), più neve e meteo. I valori di 'stato' usati dal frontend sono open=Aperto, preparing=In prep., maintenance=Manut., closed=Chiuso: preparing e maintenance sono elencati come unknown perché un impianto in preparazione o in manutenzione non è né aperto né chiuso; solo open/closed sono mappati su aperto/chiuso. Il payload non espone un timestamp unico del bollettino, solo 'aggiornato' per riga (20-29/11/2026) e 'letta' (istante di lettura del server), quindi 'updated' è omesso invece di usare un orario che non è quello del gestore. Il 14/12/2026 l'API dava 0/8 impianti aperti e 0/26 piste aperte, coerente con la pre-stagione (neve.baseCm 15, quota 40). Attenzione al conteggio della coda (20 impianti): è il conteggio OSM della relation/9442251 (type=site, site=piste, name=Foppolo-Carona, website foppolo.ski; 68 membri tra way e relation, verificata via API OSM; le coordinate 46.036817/9.776607 ricadono a Foppolo, Bergamo, secondo Nominatim). L'operatore pubblica 8 impianti e 20 piste (dichiarato anche in /skiarea: '20 piste · 8 impianti'), non 20 impianti: OSM mappa anche singoli tratti, stazioni e linee non più in servizio. robots.txt vieta /api/ ai crawler, ma è l'endpoint che il sito del gestore stesso chiama per il proprio pannello di stato. 'zero_open_ok' non è impostato: in pre-stagione non si può verificare se il bollettino passi a 'closed' su tutti gli impianti fuori dall'orario di esercizio (8.45–16.45), quindi il flag non viene aggiunto per ipotesi."
+}

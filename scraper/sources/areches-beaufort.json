@@ -1,0 +1,74 @@
+{
+  "id": "areches-beaufort",
+  "name": "Arêches-Beaufort",
+  "scope": "Beaufortain, Savoie, Frankreich — Arêches und Beaufort (Grand Mont, Planay)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/51071766"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/areches-beaufort/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "filter": {
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "SEMAB — bulletin météo & ouverture du domaine, DigiSnow (areches-beaufort.digisnow.app)",
+  "notes": "Betreiber ist die SEMAB. Die offizielle Live-Tafel ist DigiSnow (areches-beaufort.digisnow.app); ihre Daten stehen nur im MQTT-Topic poulpe/DigiSnow/areches-beaufort/assets/all, nicht im DOM. Fünf Sektoren, davon zwei mit Liften (Planay 7, Grand Mont 7 = 14 Anlagen, wie der Betreiber selbst zählt) und 32 alpine Pisten. Pisten brauchen filter type=alpine, sonst kommen Snowparks, Rodelhänge und Nordic mit. Die alte Lumiplan-Tafel existiert, hat aber leere Blöcke. Hinweis zur OSM-ID: die Queue führte way/1254312210, das ist Domaine Skiable Chamrousse; das richtige Objekt ist way/51071766 (Arêches Beaufort). out-of-period gilt als geschlossen, should-open als offen — Hauskonvention der DigiSnow-Quellen.",
+  "engine_needs": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "tukino-skifield",
+  "name": "Tukino Skifield",
+  "scope": "Mt Ruapehu, Tongariro National Park, New Zealand",
+  "country": "nz",
+  "timezone": "Pacific/Auckland",
+  "osmIDs": [
+    "way/885300054"
+  ],
+  "url": "https://tukino.frenchsta.gg/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-NZ,en;q=0.9"
+  },
+  "extract": {
+    "updated": {
+      "selector": "report",
+      "pattern": "\\d{4}-\\d{2}-\\d{2}\\s+\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "facility",
+      "name": [
+        "name",
+        "text"
+      ],
+      "status": [
+        "status label",
+        "text"
+      ],
+      "context": {
+        "within": "facilitytype",
+        "contains": "Lifts"
+      },
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "On Hold"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Tukino Mountain Club's Association — Tukino Daily Skifield Report (tukino.org)",
+  "engine_needs": [
+    "An XML kind: this feed is an XML document in the Metservice/snow.co.nz club-field format, and the engine parses it with BeautifulSoup's HTML parser, which prints XMLParsedAsHTMLWarning twice per run (once for the rows, once for the timestamp) on stderr. A kind 'xml' (BeautifulSoup features='xml') would remove the noise and the HTML-parser quirks; the CSS selectors in this file already work unchanged.",
+    "Reading the operator's own page instead is not expressible: on /snow-report each facility is written as '<h3>Name:</h3>status <img>' inside one <p>, so a row selector can reach the h3 but the status is a bare text node beside it, not a child. Pairing a heading with the text that follows it would be a new field spec; the XML feed avoids the need."
+  ],
+  "notes": "Operator: Tukino Mountain Club's Association, Tukino Access Road, Tongariro National Park — a club field on the eastern slopes of Mt Ruapehu, reached by 4WD access road. osmIDs: way/885300054 is tagged name='Tukino Skifield', leisure=sports_centre, landuse=winter_sports, sport=skiing, operator=\"Tukino Mountain Club's Association\", website=https://www.tukino.org/, phone +64 6 387 6294; 25 nodes, bbox -39.28382..-39.27402 N / 175.58507..175.61263 E, centroid -39.278713, 175.601057 — the east flank of Ruapehu at Tukino, as expected. An OSM API map extract of that bbox returns exactly 3 aerialway ways, all rope_tow: Aorangi Tow (200527824), Whangaehu Tow (200527825) and Banana Gully Tow (1180780152). The queue's '23 lifts' is not reproducible from OSM today, and the operator's own board lists the same three tows; the 23 is left unexplained rather than copied. Data: https://www.tukino.org/snow-report is a Squarespace page whose report is JavaScript-only — the markup ships empty spans and loadXMLDoc() fills them from https://cdn.jsdelivr.net/gh/naggyman/Ski-XML@05fca42/parse.js, which fetches https://tukino.frenchsta.gg/. That XML (Metservice/snow.co.nz club-field format, written for Tukino by the club's volunteer developer) is read directly here and the rendered page agrees with it field by field (status, snow, weather, road, facilities). Do NOT use https://tukino.org/assets/snow.txt: it looks like the same file but is a frozen 2024 copy (dated 2024-06-01). Structure: report/date + report/time, then skiarea/facilities/facilitytype (Park / Pipe, Lifts, Cafes) holding facility rows with name and status/code + status/label. The rows selector 'facility' collects every facility in the document; context.within='facilitytype' + contains='Lifts' keeps only the three tows and drops 'Cat Skiing' (a Park / Pipe facility) and 'Ticket Office - Shop' (a Cafes facility). Status is read from status/label only, so the numeric code (2=open, 1=on hold, anything else=closed, per parse.js) never leaks into the status text. Timestamp: report/date 2026-10-20 and report/time 08:25 give '2026-10-20 08:25' Pacific/Auckland; the page prints '10:25pm, Monday 19 October 2026' because parse.js pins the offset to +12:00 while October is NZDT (+13) and the browser then converts to its own zone — the feed's own wall clock is used here. State 14 Dec 2026 (southern-hemisphere summer): field status 'Closed For Season', all three tows Closed, Cat Skiing and the ticket office Closed; the club has not refreshed the feed since 20 Oct 2026, which is normal out of season — the board is only updated daily while the field is open (roughly late June to October) and stays on 'Closed For Season' through the summer. No piste or trail status is published in any form; the queue's 106 pistes exist in OSM only. zero_open_ok is set because a three-tow field legitimately goes from all open on closing day to all closed the next morning, which the plausibility guard would otherwise reject for a week."
+}

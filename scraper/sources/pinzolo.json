@@ -1,0 +1,37 @@
+{
+  "id": "pinzolo",
+  "name": "Pinzolo",
+  "scope": "Pinzolo und Doss del Sabion, Val Rendena, Trentino, Italien — Teil der SkiArea Campiglio Dolomiti di Brenta (mit Madonna di Campiglio und Folgarida-Marilleva)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/540714830"],
+  "url": "https://www.ski.it/it/live/impianti-aperti",
+  "pistes_url": "https://www.ski.it/it/live/piste",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div[data-locality=\"R_PI\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"],
+      "skip": "Forest Zip Line"
+    },
+    "pistes": {
+      "rows": "div[data-locality=\"R_PI\"] tr.tr-data",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-of-type(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Previsto"],
+      "skip": "DoloMitica"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report — Funivie Pinzolo S.p.A. / SkiArea Campiglio Dolomiti di Brenta (ski.it)",
+  "notes": "Betreiber ist Funivie Pinzolo S.p.A. (im Footer von ski.it: info@funiviepinzolo.it); die Live-Seite des Betreibers ist ski.it, dieselbe Seite wie bei den Schwester-Quellen campiglio-dolomiti-di-brenta.json und folgarida-marilleva.json. pinzolo.it ist nur das Tourismusportal und hat keinen Statusbericht. Serverseitig gerendert, curl bekommt alle Zeilen, kein JavaScript. Die Seite /it/live/impianti-aperti enthaelt drei Tabellen, eine je Gebiet (Madonna di Campiglio data-locality R_MC, Pinzolo R_PI, Folgarida Marilleva R_FM). Nur die R_PI-Tabelle ist dieses Resort; die Schwester-Quelle campiglio liest ausdruecklich nur R_MC, Pinzolo wird dort also NICHT mitgelesen. Stabiler Anker ist div[data-locality=\\\"R_PI\\\"] tr.tr-data — die Tabellen-IDs (tb-lifts-<deploy-hash>-2) taugen nicht. Spalten: Nummer, Typ, Name, td.td-state mit Text 'Aperto'/'Chiuso', Orari, Periode, Pisten, Wartezeit, Fahrzeit, Hoehe. Pisten stehen auf /it/live/piste mit demselben Markup und derselben data-locality. Stand 14 Dec 2026 08:45: 10/14 Lifte offen und 9/22 Pisten offen. Die R_PI-Tabelle fuehrt 15 Zeilen, davon 6 Cabinovie, 6 Seggiovie, 2 Tapis roulant und die 'Forest Zip Line' (kein Lift, wird per skip entfernt); die 21 Lifte der Queue sind OSM-Katalogwerte, der Betreiber fuehrt fuer Pinzolo 14 Anlagen (die ganze SkiArea hat in der Betreiber-Tabelle 59 Lifte: 21 Madonna di Campiglio, 15 Pinzolo inkl. Zip Line, 23 Folgarida-Marilleva). Die Pisten-Tabelle hat 24 Zeilen: 22 nummerierte Pisten inkl. Brenta Snowpark sowie zwei 'Percorso'-Skiwanderrouten (Dolomitica Star, DoloMitica Tour), die per skip entfernt werden. OSM way/540714830 ist die Flaeche landuse=winter_sports 'Pinzolo' (network Skirama Dolomiti Adamello-Brenta, website pinzolo.it), Zentrum 46.17138/10.79002 — die Queue-Koordinate 46.17105/10.78911 liegt 70 m davon, passt. Der Pinzolo-Campiglio-express III (Colarin-Patascoss) erscheint sowohl in der R_PI- als auch in der R_MC-Tabelle; die Madonna-Quelle zaehlt ihn ebenfalls mit, das ist eine Doppelung zwischen den beiden Quellen, keine falsche Zeile. Kein Betreiber-Zeitstempel auf der Seite. zero_open_ok, weil das Gebiet ausserhalb der Betriebszeiten (ca. 08:30-16:50) alles auf Chiuso stellt."
+}

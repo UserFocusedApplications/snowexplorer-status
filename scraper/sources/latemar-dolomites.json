@@ -1,0 +1,33 @@
+{
+  "id": "latemar-dolomites",
+  "name": "Latemar Dolomites",
+  "scope": "Obereggen (Val d'Ega, Alto Adige), Pampeago und Predazzo (Val di Fiemme, Trentino) — Dolomiti Superski",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/542223677"],
+  "url": "https://www.obereggen.com/it/funivie_impianti_risalita/inverno/impianti_piste_aperti",
+  "kind": "html",
+  "headers": { "Accept-Language": "it,it-IT;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "table.table__table:has(th:nth-child(7)) tbody tr",
+      "name": ["td:nth-child(3) strong", "text"],
+      "status": ["td:nth-child(2) i", "@class"],
+      "kind": ["td:nth-child(4) img", "@alt"],
+      "open": ["open"],
+      "closed": ["close"],
+      "unknown": ["half"]
+    },
+    "pistes": {
+      "rows": "table.table__table:has(th:nth-child(6)):not(:has(th:nth-child(7))) tbody tr",
+      "name": ["td:nth-child(3) strong", "text"],
+      "status": ["td:nth-child(2) i", "@class"],
+      "kind": ["td:nth-child(4)", "text"],
+      "open": ["open"],
+      "closed": ["close"],
+      "unknown": ["half"]
+    }
+  },
+  "license": "Resort's own report — Obereggen Latemar SpA, obereggen.com",
+  "notes": "Official live board 'Impianti e piste nel Latemar Dolomites', published by Obereggen Latemar SpA (the operator of the Obereggen lifts, which also runs the Pampeago and Predazzo lifts in this consortium area) on its own site. The page is server-rendered by Pimcore: a plain GET returns every row, the tables only sit inside a collapsed accordion div.faq-wrapper ('Vedi tutti gli impianti' / 'Vedi tutte le piste') that is already in the HTML, so no JavaScript and no XHR endpoint are needed. The language variants are https://obereggen.com/de/bergbahnen/winter/offene_lifte_pisten and https://obereggen.com/en/ropeways/winter/open_lifts_slopes; the Italian one is used. The page carries three tables with the same class table.table__table and the same block class div.pimcore_area_lifts: lifts (Nr | Stato | Nome | Tipo | Orari d'apertura | Dislivello | Info, 7 columns), pistes (Nr | Stato | Nome | Schwierigkeit | Länge | Info, 6 columns) and a third 'Piste per lo slittino' table (Stato | Nome | Info, 3 columns). They are told apart by header column count with :has(th:nth-child(7)) / :has(th:nth-child(6)):not(:has(th:nth-child(7))) — selecting table.table__table alone would feed the 2 sledding runs into one of the lists. The status is not text at all: td 2 holds <i class=\"open\"> or <i class=\"close\"> plus an inline SVG, so it is read with [\"td:nth-child(2) i\", \"@class\"]. open/close are the only two classes that occur in these tables; 'half' is a chevron in the booking widget elsewhere on the page, not a lift state, and is listed under unknown only so a partially-open marker the operator might introduce later cannot be read as open. The name cell holds the name in <strong> and the type after a <br> ('Absam - Maierl' / 'Seggiovia con paravento'), so the name is read from td:nth-child(3) strong and the type from the icon already in its own Tipo column (img alt: Seggiovia, Seggiovia con paravento, Cabinovia, Skilift, Telemix — the same wording the rest of the app uses for Italian resorts). On 14 Dec 2026 08:45 the board had 18 lifts (17 open, 1 closed: Plateau) and 41 pistes (30 open, 11 closed; difficulty rosso 23 / blu 10 / nero 8), matching the two counters the page prints above the tables ('Impianti aperti 17 von 18', 'Piste aperte 30 von 41' — the German 'von' survives in the Italian template). The queue's 21 lifts and 158 pistes are OSM counts, not the operator's list. The page publishes no update stamp, so reportedAt stays null. Note that latemar.it — the website tag on OSM way 542223677, which confirms the polygon as the Latemar Dolomites winter-sports area around 46.353 N, 11.548 E — answers a plain client on /impianti-e-piste/ with an empty body or an HTTP/2 PROTOCOL_ERROR, so the operator's own Obereggen board is read instead; zero_open_ok is not set because the board is an operator entry rather than a per-minute feed, but it has not been observed after closing time, so a nightly all-closed reading would be rejected by the plausibility guard rather than reported."
+}

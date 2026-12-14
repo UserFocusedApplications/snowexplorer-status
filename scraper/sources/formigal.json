@@ -1,0 +1,39 @@
+{
+  "id": "formigal",
+  "name": "Formigal",
+  "scope": "Valle de Tena, Pirineo aragonés (Huesca), Aragón, Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["relation/2946764"],
+  "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve?prevision=3",
+  "kind": "html",
+  "headers": { "Accept-Language": "es-ES,es;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#sector-panel-2 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-3 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-4 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-5 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    },
+    "pistes": {
+      "rows": "#sector-panel-2 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-3 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-4 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-5 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    }
+  },
+  "license": "Aramón — Parte de nieve Formigal-Panticosa (aramon.com)",
+  "engine_needs": [
+    "fallback_url: while the station is closed the daily tab (?prevision=0) renders only 'Emitido a las 12:54 h del 3 de diciembre de 2026 / Estación cerrada' and no sector table at all, so the per-lift report exists, when it exists, only on the 'Previsión de fin de semana' tab (?prevision=3) — a forecast, not the live state. A rule that reads the daily tab and falls back to a second URL only when it yields no rows, or a page-level 'closed_text' that marks a supplied roster of lift names closed, would let this source read the authoritative daily report in season and still answer 'everything closed' out of season.",
+    "forecast_flag: the engine has no field that marks a report as a forecast. This file therefore reads ?prevision=3, whose rows and count summary are the operator's planned opening for the coming weekend, and publishes them with the same open/closed vocabulary as a live report. A flag (or an 'unknown' alias for the tab) would let the app label them as planned instead of current.",
+    "updated_prose: the operator's stamp 'Emitido a las 15:08 h del 2 de diciembre de 2026' sits in .intro-page__desc, but the engine's DATE_FORMATS cannot parse the Spanish '<n> de <mes> de <año>' prose that _strip_prose leaves after removing 'actualizado', so 'updated' is omitted rather than reported wrong."
+  ],
+  "notes": "Official Aramón board shared by Formigal and Panticosa: https://formigal-panticosa.com/partes/parteNieve 301s to https://www.aramon.com/formigal-panticosa/partes/parteNieve (there is no formigal.com; the resort has no site of its own). Server-rendered HTML, no JavaScript needed and no JSON API in the markup (no __NEXT_DATA__, no ld+json, no /api XHR). The board covers both resorts as six sector panels inside .sectors__content: 0 Sabocos and 1 Petrosos are Panticosa (see panticosa.json), 2 Sextas-Tres Hombres, 3 Izas-Sarrios, 4 Anayet and 5 Portalet are Formigal and are the four read here. Each panel holds two .score-list blocks — the first 'Pistas n / m', the second 'Remontes n / m' — and each row is a .score-item with span.score-item__text (name) and div.tag-legend whose class carries the state: tag-legend--open = Abierta, tag-legend--close = Cerrada, tag-legend--warning = Parcialmente abierta (counted as open), tag-legend--process = En proceso de apertura (mapped to unknown, never open). The legend block under 'Estados' uses the same classes but sits outside the panels, and .report-summary is not read. span.tag-legend__value-text beside the state is the lift type (TSD/TS/TQ/CT, and TCU for the Peña Blanca) or the piste colour (Verde/Azul/Roja/Negra/Itinerario); it is read as kind so the name stays clean. Counts cross-check against the operator's own summary on the same page: 22 lifts (5+9+6+2) and 101 pistes (22+34+29+16). The 101 pistes equal the domain total 147 minus Panticosa's 46, and the resort's own 'Remontes 12/36' is 22 Formigal rows + 15 Panticosa ones minus Peña Blanca, whose TCU type is outside the summary's legend (TC+TQ+TS+TSD+CT = 36). The queue's 24 is the OSM-side count and does not match either side exactly: relation/2946764 carries 23 aerialway ways, three of them named Tramacastilla, i.e. 21 unique lift names, and it has no Peña Blanca while it does carry 'Cinta Sextas'/'Cinta Snowy'/'Mina' where the operator says 'Sextas'/'Snowy'/'La Mina'; infonieve also lists 21 lifts (Remontes -/21) while the operator's own table has 22 rows. Centre of the relation is 42.7751, -0.4021 (bbox 42.7503..42.8000, -0.4398..-0.3644), the Formigal domain in the Valle de Tena — Panticosa lies south-east at 42.7059, -0.2710 (its own bbox 42.6900..42.7217, -0.2819..-0.2602) and is not inside it. IMPORTANT, state of the source: Formigal never opened the 2026-27 season. The daily tab on 14 Dec 2026 still shows 'Emitido a las 12:54 h del 3 de diciembre de 2026 / Estación cerrada' with a link to the official notice 'Formigal pospone su apertura' (3 Dec), the home page's 'Remontes Abiertos' is empty and infonieve lists it CERRADA for 13 Dec; the only per-lift table left is this weekend-forecast tab, issued 15:08 on 2 Dec 2026 for the 5-8 Dec puente that was then cancelled, and it still plans 12 of the 22 lifts open. The statuses below are therefore the operator's own words but a stale plan, not the live state — see engine_needs. zero_open_ok is set because the resort legitimately reports 0 open out of season and after the lifts stop. No machine-readable operator timestamp is published."
+}

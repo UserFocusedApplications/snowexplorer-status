@@ -1,0 +1,32 @@
+{
+  "id": "vemdalsskalet",
+  "name": "Vemdalsskalet",
+  "scope": "Vemdalen, Härjedalen, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1021886212"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/vemdalsskalet/SimpleView/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": ["div.c-lpv-list__item-name", "text"],
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
+      "name": ["div.c-lpv-list__item-name", "text"],
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar Vemdalen – lift- och piststatus",
+  "notes": "Vemdalsskalet is one of the three SkiStar Vemdalen areas. The area board https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/ is only a tab host; each tab pulls a server-rendered fragment .../vader-och-backar/{bjornrike,vemdalsskalet,klovsjo}/SimpleView/. This file reads the vemdalsskalet fragment, which contains its own area and nothing else: on 2026-12-14 08:34 it held 13 lift rows in four type groups (Stolliftar 4: Skalet Express, Hovde Express, Väst Express, Pass Express; Bygelliftar 4: Mellanliften, Västliften, Granliften, Sydliften; Knappliftar 3: Mini, Barnliften, Toppliften; Rullband 2: Rullband Barnområdet 1/2) and 26 piste rows, of which 24 carry a green/blue/red/black slope icon and 2 are parks (Minipark Tunneln, Familjeparken, classes c-lpv__slope-icon--green-park / --blue-park) that the piste :has() rule deliberately drops. Status exists only in the class of div.c-lpv-list__item-status (--is-open / --is-closed / --is-unknown); the visible text mixes in opening hours ('Öppen 9:00 – 15:30') and some rows carry a second, information-only status div (Hildings: 'Ingen skidväg tillbaka till Skalspasset'), so the class is read instead of the text and only the first status div is used. Do NOT read the block header: 'N av M liftar öppna för säsongen' is a season statistic — on 2026-12-14 it read '5 av 13 liftar' / '8 av 25 pister' while all 13 lift rows said Stängd (the board tracks today's state; 08:34 is before the 09:00 opening). No deviations group existed on capture, but the :not(:has(.c-lpv-list__group-toggle--deviation)) guard is kept because the sibling tabs repeat deviation rows that way and would duplicate lifts. zero_open_ok is set: outside operating hours and in the morning before opening the board legitimately reports 0 open (observed 0/13 at 08:34), which would otherwise trip the open-fell-to-zero guard against an afternoon report. No operator timestamp is published in the fragment, so 'updated' is omitted. The queue's 21 lifts / 63 pistes are catalogue figures, not what SkiStar publishes: the fragment holds exactly 13 lift rows and one lift block, and the board has a single Vemdalsskalet tab (probed slugs 'skalspasset' and 'skalet' answer 404), so 8 catalogue lifts have no row here; its own piste count is 25, of which 24 carry a difficulty icon. Coordinates checked against OSM: way/1021886212 is landuse=winter_sports, name=Vemdalsskalet, centroid 62.4881 / 13.9561, bbox 62.4761–62.5082 / 13.9284–13.9745 (Nominatim: Vemdalsskalet hamlet, Härjedalens kommun, Jämtlands län, 62.4830 / 13.9736)."
+}

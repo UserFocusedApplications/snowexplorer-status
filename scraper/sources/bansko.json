@@ -1,0 +1,54 @@
+{
+  "id": "bansko",
+  "name": "Bansko",
+  "scope": "Bansko, Pirin, Bulgarien",
+  "country": "bg",
+  "timezone": "Europe/Sofia",
+  "osmIDs": [
+    "relation/6938879"
+  ],
+  "url": "https://www.banskoski.com/bg/page/lifts-and-ski-slopes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "bg,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.lifts-menu div.content div.col-md-8 div.row.nospace",
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status img",
+        "@src"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ]
+    },
+    "pistes": {
+      "rows": "div.lifts-menu div.content div.col-md-4 div.row.nospace",
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status img",
+        "@src"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bansko Ski (Yulen AD) – live lift and slope status",
+  "notes": "Operator: Bansko Ski / Yulen AD, banskoski.com (the site banskoski.com and www.banskoski.com both redirect to /bg; the queue's http://www.banskoski.com is the same site). Server-rendered HTML, no JavaScript and no API needed. The live status is the site-wide 'Ски лифтове и писти' overlay (div.lifts-menu) that every page carries in its markup — the page's own static table (table.lifts) lists length, vertical drop, capacity and the pistes a lift serves, but no lift state; its only 'затворена' is a note in the piste column ('14 - затворена', piste 14 closed), not a lift status, so extraction is scoped to div.lifts-menu and ignores that table. Inside the overlay the two columns are Bootstrap: div.col-md-8 holds the lift list under h3 'Ски лифтове', div.col-md-4 holds the piste list under h3 'Ски писти'; each entry is div.row.nospace with span.title (name) and span.status > img. The state exists only in the icon filename: /uploads/icons/open.png = open, /uploads/icons/close.png = closed ('close', not 'closed', is the operator's word). On 2026-12-14 09:36 EET the overlay showed 6/14 lifts open (Кабина, Моста, Коларски, Стара котва, Детска котва, Паница B) and 7/17 pistes open (Коларски, Стара писта, Юлен, Томба, Шилигарник 2, Стражите, Ски път 1) — an early-season pattern consistent with the site's own snow report (40 cm at Bansko, 45 cm at Бъндеришка поляна, 60 cm at Тодорка) and with the published hours (gondola 08:30-17:00, Бъндерица 2 and Платото last upload 16:15/16:00, all others 08:45-16:15). No operator timestamp is published anywhere on the page ('последно качване' is the last lift ride, not a report stamp), so 'updated' is omitted. zero_open_ok: after 17:00 every lift is legitimately shut, and the overlay can then read 0 open; the first run has no history, but subsequent evening runs would otherwise be rejected as a collapse. Coordinates checked against OSM: relation/6938879 is landuse=winter_sports, name='Bansko', website=http://www.banskoski.com; its member bbox centre is 41.79222/23.44577, matching the queue's 41.792423/23.445637 within about 30 m. The relation's 52 members include 12 aerialway ways (11 distinct lifts: 8 chairs, 2 drags, 1 gondola split over two ways); the queue's 21 lifts is the OSM count of the wider extract and OSM maps fewer than the operator's 14. The operator's overlay is the authoritative status list: 14 lifts (1 gondola Кабина, 9 chairs Моста/Коларски/Бъндерица 1/Бъндерица 2/Шилигарник/Чалин валог/Тодорка/Платото/Църна Могила — the last a 2-seater per the static table and OSM, and 4 drags Стара котва/Детска котва/Паница B/Влек Чалин) and 17 pistes, while the relation carries 37 piste:type ways and the queue says 56. Lift type is only encoded as undocumented icon codes (lift_cabina, lift_4, lift_6, lift_2, lift_kotva_panica) and piste difficulty only as 1.png-12.png; no kind is claimed from them. Names are kept verbatim in Bulgarian as the operator prints them (Паница B with Latin B, Чалин валог lowercase в)."
+}
