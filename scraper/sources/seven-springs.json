@@ -1,0 +1,32 @@
+{
+  "id": "seven-springs",
+  "name": "Seven Springs Mountain Resort",
+  "scope": "Pennsylvania, USA — Vail Resorts",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/256580493"],
+  "url": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Seven Springs (Vail Resorts) — Lift and Terrain Status",
+  "notes": "Vail-Standardseite (FR.TerrainStatusFeed). Akamai blockt jeden einfachen Abruf, deshalb kind browser mit wait_for .liftStatus__lifts__row - kein networkidle, die Beacons halten den Socket offen. Lifte: .liftStatus__lifts__row, Name .liftStatus__lifts__row__title (es gibt zwei Spans dieser Klasse, der zweite traegt 'Invalid date - Invalid date' - der erste ist der Name), Status aus der Klasse [class*='icon-status-'] (@class). Bei den Pisten folgt auf das Status-Icon ein Schwierigkeits-Icon (icon-status-beginner) - nur der erste Treffer zaehlt. Listen: icon-status-open / -closed, -scheduled und -hold als unknown."
+}
