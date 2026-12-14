@@ -40,14 +40,31 @@ Der Agent hat es über eine andere Query-Reihenfolge umgangen (anderer Cache-Key
 Antwort) — das ist eine Falle, kein Fix. Eine Zeile Dekompression in `fetch()` nimmt die
 Fragilität raus.
 
-## 4. `updated` mit eigenem Zeitformat
+## 4. `updated` mit eigenem Zeitformat — erledigt
 
-`normalise_timestamp()` akzeptiert nur ISO. Die Lumiplan-Bulletins stempeln
-`Mis à jour du 13/12/2026 à 23:25` — Tag/Monat/Jahr. Der Selektor stimmt, der Wert fällt
-trotzdem auf `null`.
+`normalise_timestamp()` kannte nur ISO und eine kurze Liste europäischer Formate. Die
+Lumiplan-Bulletins stempeln `Mis à jour du 13/12/2026 à 23:25`, US-Boards
+`Sunday, December 13th, 2026 at 4:01pm`, deutsche `Letztes Update: 14. Dezember 2026, 3.02 Uhr`,
+andalusische `dg., 13/12/2026 - 09:37`. Der Selektor stimmte, der Wert fiel trotzdem auf `null`.
 
-Betroffen: `foret-blanche-vars-risoul`, `espace-lumiere` und jede weitere Lumiplan-Quelle.
-Ein `strptime`-Format im `updated`-Block löst es für alle.
+Behoben in `scraper/build.py`: Wochentagsnamen in fünf Sprachen, das „Letztes Update" vor dem
+Wochentag, fremde Monatsnamen (denn `%B` kennt nur englische) und das angeklebte `pm`. Vier
+Quellen tragen seither ein echtes Datum: `kaunertaler-gletscher`, `belalp`, `ordino-arcalis`,
+`lermoos-grubigstein`.
+
+**Zwei Formate bleiben offen**, beide Einzelfälle: `mt-seymour` schreibt
+`Sun Dec 13 @ 12:58pm` (Wochentag vor dem Datum, `@`), `camelback-mountain-resort`
+`10:15am 11/05/2026` (Uhrzeit vor dem Datum). Für zwei Boards lohnt keine Sonderregel; kommt
+ein drittes mit demselben Muster, gehört sie hinein.
+
+## 4a. Ein Zeitstempel, der nicht existiert, ist besser als keiner
+
+Von 319 Berichten tragen 83 einen Betreiber-Zeitstempel. Die anderen 236 sind nicht alle ein
+Engine-Fehler: viele Betreiber veröffentlichen schlicht kein Datum. Wo eines steht und nicht
+gelesen wird, ist der Selektor meist gar nicht erst eingebaut — der Agent hat ihn dokumentiert
+und `engine_needs` gemeldet, statt eine Regel zu schreiben, die `null` liefert. Diese Selektoren
+nachzuziehen ist die nächste Fleißarbeit, keine Engine-Frage.
+
 
 ## 5. `skip_filter` für `join`-Zeilen
 
