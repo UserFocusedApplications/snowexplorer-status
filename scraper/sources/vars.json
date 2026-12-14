@@ -1,0 +1,80 @@
+{
+  "id": "vars",
+  "name": "Vars",
+  "scope": "Vars (Vars Les Claux, Vars Sainte-Marie), Hautes-Alpes, Provence-Alpes-Côte d'Azur, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/1137551497"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=vars&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.card-content:has(div.POI_title:-soup-contains('Remontées Mécaniques')) div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='COMBINED_CHAIR_GONDOLA_LIFT'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.card-content:has(img.img_type[src*='DOWNHILL_SKIING_BLUE']) div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station",
+  "notes": "Forêt Blanche – Sektor Vars, eigener Lumiplan-Bulletin (station=vars), serverseitig gerendert. Die Karte 'Remontées Mécaniques' führt 18 Anlagen (7 kuppelbare Sesselbahnen, 5 Schlepplifte, 3 Sesselbahnen, 2 Zauberteppiche, 1 Kombibahn); die Karte 'Pistes et activités' mit DOWNHILL_SKIING trägt 66 Pisten (30 blau, 20 rot, 9 grün, 7 schwarz). Snowpark-, Luge-, Boardercross-, Ski-Touring- und Fußgänger-Karten werden über die Icon-Filter nicht gelesen. Die Schwesterquelle foret-blanche-vars-risoul.json liest das Gruppenbulletin station=foretblanche für relation/17247901; diese Quelle deckt den OSM-Eintrag Vars (way/1137551497) ab. Status aus img[alt='statut ouverture'] src. Stand 14.12.2026."
+}
