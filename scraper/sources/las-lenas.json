@@ -1,0 +1,34 @@
+{
+  "id": "las-lenas",
+  "name": "Las Leñas",
+  "scope": "Los Molles, Malargüe, Mendoza, Argentinien",
+  "country": "ar",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "osmIDs": ["way/934103782"],
+  "url": "https://laslenas.com/estado-pistas/medios/",
+  "pistes_url": "https://laslenas.com/estado-pistas/",
+  "kind": "html",
+  "headers": { "Accept-Language": "es-AR,es;q=0.9,en;q=0.4" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.medios__row",
+      "name": ["div.medio__row--medio", "text"],
+      "status": ["div.medio__row--estado img", "@src"],
+      "open": ["estado_abierta"],
+      "closed": ["estado_cerrada"],
+      "unknown": ["caution"]
+    },
+    "pistes": {
+      "rows": "div.sector__row",
+      "name": ["div.sector__row--pista", "text"],
+      "status": ["div.sector__row--estado img", "@src"],
+      "kind": ["div.sector__row--pista img", "@src", "assets/images/estado_([a-z]+)\\.svg"],
+      "open": ["estado_abierta"],
+      "closed": ["estado_cerrada"],
+      "unknown": ["caution"]
+    }
+  },
+  "license": "Estado de pistas y medios, Las Leñas (laslenas.com) — Betreiberbericht",
+  "notes": "Betreiberseite mit zwei getrennten Boards: /estado-pistas/medios/ listet 16 Lifte als div.medios__row (Name in div.medio__row--medio, Status nur als Icon div.medio__row--estado img: estado_abierta.svg = HABILITADO, estado_cerrada.svg = NO HABILITADO, caution.png = CONDICIONAL → unknown), /estado-pistas/ listet 27 Pisten als div.sector__row (Name div.sector__row--pista, Schwierigkeit ebenfalls als Icon estado_facil/media/dificil.svg, Status wie bei den Liften). Gelesen am 14.12.2026: 6 von 16 Liften und 18 von 27 Pisten abiert; die Seite zeigt den Sommer-/Zwischensaisonstand, daher zero_open_ok. Queue zählt 13 OSM-aerialway-Objekte, der Betreiber nennt 16 Lifte (inkl. Magic Carpet und Sogalift de Aries)."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "cerro-bayo",
+  "name": "Cerro Bayo",
+  "scope": "Villa La Angostura, Neuquén, Argentinien",
+  "country": "ar",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "osmIDs": [
+    "way/934033486"
+  ],
+  "url": "https://www.cerrobayo.com.ar/montana/estado/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "es-AR,es;q=0.9,en;q=0.4"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:has(th:-soup-contains(\"Horarios de Actividad\")) tbody tr",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td[class^='estado']",
+        "@class"
+      ],
+      "open": [
+        "estado1",
+        "estado2"
+      ],
+      "closed": [
+        "estado3"
+      ],
+      "unknown": [
+        "estado4"
+      ]
+    },
+    "pistes": {
+      "rows": "table:not(:has(th:-soup-contains(\"Horarios de Actividad\"))) tbody tr:has(td[class^='estado'])",
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td[class^='estado']",
+        "@class"
+      ],
+      "open": [
+        "estado1",
+        "estado2"
+      ],
+      "closed": [
+        "estado3"
+      ],
+      "unknown": [
+        "estado4"
+      ],
+      "skip": "Caminata con Raquetas|Snow Tubing|Culipat|Snow Park|Zipline|Peatón Cumbre"
+    }
+  },
+  "license": "Estado de Pistas, Cerro Bayo (cerrobayo.com.ar) — Betreiberbericht",
+  "notes": "Betreiberseite /montana/estado/ ist serverseitig gerendert. Der Status steckt nur in der CSS-Klasse der td (estado1 = ABIERTO, estado2 = CONDICIONAL/REGULAR, estado3 = CERRADO, estado4 = ATENCION) — die Legende steht im Stylesheet (:after content). Lifte sind die beiden Tabellen mit Kopfzeile 'Horarios de Actividad' (10 Lifte: Magic Carpet 1-3, TC Cumbre, TC Jean Pierre, TS Bosque, TS Chaltén, TS Lagos, TS Lenga, TS Panorámico, TS Principal), Pisten die übrigen Tabellen mit den Sektoren AREA DE PRINCIPIANTES, ZONA CENTRO, AREA 1200, CAÑADÓN PROVINCIALES und AREA DEL T-BAR; die Tabellen RECREACIÓN und SERVICIOS ESPECIALES (Rodeln, Snow Park, Zipline, Peatón Cumbre) werden per skip entfernt. Gelesen am 14.12.2026 (Südsommer): TS Principal und Snow Tubing auf estado1, alle übrigen auf estado3 — zero_open_ok, weil der Winterbetrieb außerhalb der Saison komplett auf CERRADO steht. Queue zählt 13 OSM-Objekte, die Seite führt 10 Lifte."
+}
