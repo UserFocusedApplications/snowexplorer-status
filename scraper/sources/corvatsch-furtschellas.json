@@ -1,0 +1,33 @@
+{
+  "id": "corvatsch-furtschellas",
+  "name": "Corvatsch-Furtschellas",
+  "scope": "Oberengadin, Graubünden, Schweiz — Corvatsch, Furtschellas, Surlej, Silvaplana",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/9056262"],
+  "url": "https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li#accordion-facilites-42 div.offer",
+      "name": ["p.margin-bottom-none", "text", "^(.+?)\\s+(?:LSB|SSB|Skl|SL|PB)\\b"],
+      "status": ["p.status", "text"],
+      "kind": ["p.margin-bottom-none span.description", "text"],
+      "open": ["Offen"],
+      "closed": ["Ausser Betrieb", "Geschlossen"],
+      "unknown": ["Keine Meldung"]
+    },
+    "pistes": {
+      "rows": "li#accordion-slopes-42 tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td:nth-of-type(3) span.status", "text"],
+      "kind": ["td:nth-of-type(5) span.difficulty", "text"],
+      "open": ["Offen"],
+      "closed": ["Ausser Betrieb", "Geschlossen"],
+      "skip": "^Name$"
+    }
+  },
+  "license": "Corvatsch AG / Diavolezza Lagalb AG — Live-Status 'Anlagen & Pisten'",
+  "notes": "Operator page of Corvatsch AG (corvatsch.ch redirects here). It is ONE board shared by two operators — the h2 reads 'Corvatsch AG, Diavolezza Lagalb AG' and the same page prints Corvatsch, Furtschellas, Diavolezza and Lagalb lifts side by side — so the file has to filter by area. The filter is the infosnow area id baked into the accordion ids: li#accordion-facilites-42 / li#accordion-slopes-42 are Corvatsch-Furtschellas, -38 is Diavolezza Lagalb. Verified against the source of those ids: https://www.infosnow.ch/~apgmontagne/?id=42&tab=web&lang=de answers <title>Corvatsch</title> and ?id=38 answers <title>Diavolezza Lagalb</title> (both are JS shells, so the operator page is the readable copy). Without the id scope, div.offer returns 25 rows and mixes Diavolezza, Lagalb, the snowpark and the winter trails into the lift list. The four tabs are Anlagen (panel1), Pisten (panel2), Snowpark (panel3), Winterwege (panel4); Snowpark and Winterwege are attractions/trails, not lifts, and both are excluded by the same scoping. The page is server-rendered (Foundation tabs + accordions): curl gets the full report, no XHR endpoint, no JS needed. Status is the operator's own word in p.status (lifts) / td 3 (pistes) — 'Offen' / 'Ausser Betrieb' / 'Geschlossen'; do NOT read the 'Zustand' column in td 4, it is the snow condition ('Geschlossen' on every closed piste, 'Keine Meldung' on every open one) and reading it would flip the whole table. The lift row also carries the same state as a class (offer--open / offer--closed); the one place they disagree is Sils-Furtschellas, class offer--closed but status 'Keine Meldung' with 'Öffnet am 19.12.2026' in its timetable, so it is reported unknown rather than closed — the operator's own card counts 7 open there and this rule reproduces that 7. Corvatsch AG prints its own counters in the accordion titles ('Offen 7 / 8' lifts, 'Offen 10 / 26' pistes); 10/26 is exactly what this rule extracts, the 8 in the lift counter is a hand-set CMS number (there are 14 lifts), so neither counter is used. On 14.12.2026 the board gave 14 lifts (3 LSB, 6 SSB, 5 Skl) and 26 pistes (10 open, 16 closed), matching OSM relation/9056262: its 15 aerialway ways carry 14 distinct names (two 'Margun' platters) and its piste ways carry 28 names of which the board lists 26 — the two extras, 'Via Mezdi' and 'Via dals Chöds', are highway=track segments whose own name OSM also writes as piste:name 'Hahnensee' (ref 5), i.e. parts of the Hahnensee piste the board already lists, so the board's 26 is complete and nothing real is missing. OSM spells the chair 'Mandras' (ref D, 4-seat, operator 'Luftseilbahn Corvatsch'), the board 'Mandra'. The relation's bbox is 46.4095–46.4834 N / 9.7700–9.8426 E, centre 46.4464 N 9.8063 E, which is the lat/lon the queue lists for this resort. Piste numbers (01, 01a, 10b, ...) sit in td 1 and are not read; every piste name on this board is unique, so nothing collides. No global update stamp: each lift carries only a time ('Letzte Pistenkontrolle: 16:05 Uhr') without a date, so no operatorUpdatedAt is set. New-run plausibility is fine — the resort publishes a real open/closed split all winter, so no zero_open_ok."
+}

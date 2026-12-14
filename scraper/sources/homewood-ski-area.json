@@ -1,0 +1,37 @@
+{
+  "id": "homewood-ski-area",
+  "name": "Homewood Mountain Resort",
+  "scope": "Kalifornien, USA — West Shore, Lake Tahoe (Homewood, Placer County)",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/8391726"],
+  "url": "https://skihomewood.com/snowreport/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.elementor-widget-toggle div.elementor-toggle-item",
+      "name": ["a.elementor-toggle-title", "text", "^([^|]+?)\\s*\\|"],
+      "status": ["a.elementor-toggle-title", "text", "\\|\\s*(Closed|Open|On Hold|Hold|Scheduled|Forecast)\\s*\\|"],
+      "kind": ["a.elementor-toggle-title", "text", "^[^|]+\\|\\s*([^|]+?)\\s*\\|"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["forecast", "hold", "scheduled"]
+    },
+    "pistes": {
+      "rows": "div[data-status]",
+      "name": ["div > span:nth-child(2) > span:nth-child(1)", "text"],
+      "status_attr": "data-status",
+      "kind": ["", "@data-level"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "engine_needs": [
+    "normalise_timestamp cannot read Homewood's update stamp. The board prints `Updated 5:53pm · Sunday, Dec 13.` — a 12-hour clock with a weekday and no year — and DATE_FORMATS has no `%A, %b %d` + `%I:%M%p` entry and no rule for inferring the year, so `operatorUpdatedAt` stays null and every entry is dated by the fetch even though the operator does publish an update time. A format entry plus year inference from the crawl date would fix it.",
+    "The piste difficulty is published as an HTML data attribute (`data-level` = beginner / intermediate / advanced / expert) which the field spec reads with `[\"\", \"@data-level\"]`. That works, but there is no way to publish the operator's word as-is: the app's `kind` vocabulary is the engine's, so the four values arrive lowercase and unlabelled. A per-field value map (attribute value -> label) would let the source say \"beginner\" means \"Easy\"."
+  ],
+  "license": "Homewood Mountain Resort's own Snow & Conditions report",
+  "notes": "The operator's own board, https://skihomewood.com/snowreport/ ('Snow & Conditions'), fetched over plain HTTP with no JavaScript: WordPress + Elementor, ~600 kB, every lift and run is server-rendered. Two widgets carry the data. (1) Lifts: one Elementor toggle widget, one div.elementor-toggle-item per lift, and the whole header is a single text node `Name | Type | 9:00am – 4:00pm | Status | N / M runs open` — there is no separate element for the name, the type or the status, so all three are cut out of that string with the third-element regex. Name group 1 is everything before the first pipe, type is the segment after it, and status is matched as a WORD between pipes (`| Closed |`) rather than as a positional segment: the template drops the status segment entirely for a lift in the Forecast state, so on the 13 Dec 2026 read 'Homewood Gondola | Gondola | 9:00am – 4:00pm | 0 / 14 runs open' has only four segments and a positional read would have taken '0 / 14 runs open' as the status — which contains the word 'open' and would have shown a forecast lift as running. The regex therefore only fires on the operator's own status words and an absent word stays unknown, which is exactly the Forecast state (the homepage widget prints 'Forecast' for those two lifts: Homewood Gondola and Old Homewood Express; the March 2026 snapshot of this same page spells the same state 'FORECAST' in the header). (2) Pistes: every run is a div[data-status] row inside the lift's toggle content, carrying `data-status` (open / closed) and `data-level` (beginner / intermediate / advanced / expert) as attributes, with the name in the first span of the second cell and the difficulty-plus-grooming note ('Beginner · Groomed') as its sibling — hence the name selector `div > span:nth-child(2) > span:nth-child(1)` and status read from the row attribute, not from the label text. The board's own counters ('Lifts open 2 / 7' on 13 Dec 2026) are NOT lift statuses: the 12 Mar 2026 snapshot printed 'Open Lifts 4/7' while all seven lift headers read FORECAST or Closed, so the badge counts lifts with at least one open run. Reading it as a lift status would invent two open lifts; the per-lift words give 5 closed and 2 unknown (both in Forecast), and 7 of 67 runs open. 68 piste rows come out of the board against its '67 runs' counter because the learning run 'Easy Slider' is listed under both Mama Bear and Bear Cub; it is kept twice rather than deduplicated, since the operator prints it twice. 7 lifts versus 15 aerialways in the queue's OSM relation/8391726: OSM still maps the removed Madden Chair and older surface lifts, while the board lists the seven the resort operates in 2026/27 (the new Homewood Gondola replaced Madden Chair and two new carpets, Mama Bear and Bear Cub, opened in the Mid-Mountain learning area). zero_open_ok is set because the board is manually maintained and legitimately stands at 0 open lifts (all Forecast/Closed) before opening day and after the 4pm last chair. No update stamp is machine-readable (see engine_needs), so operatorUpdatedAt and reportedAt stay null and the report is dated by the fetch. The rows selector is scoped to the Elementor toggle WIDGET, not to bare div.elementor-toggle-item, so a FAQ accordion (a different Elementor widget) cannot leak into the lift list."
+}

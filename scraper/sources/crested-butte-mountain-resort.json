@@ -1,0 +1,39 @@
+{
+  "id": "crested-butte-mountain-resort",
+  "name": "Crested Butte Mountain Resort",
+  "scope": "Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/530521512"],
+  "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+    }
+  },
+  "license": "Crested Butte Mountain Resort lift and terrain status",
+  "engine_needs": [
+    "html: a way to read a JSON board assigned inline in the page (`FR.TerrainStatusFeed = {...}` in a <script>) as the document root, e.g. `json_script: \"FR.TerrainStatusFeed\"`. Vail Resorts' shared mountain report carries ResortId, Lifts[] and GroomingAreas[].Trails[] with Status and Type per row; the same board is embedded on Vail, Breckenridge, Beaver Creek, Keystone and Whistler Blackcomb, so one capability would let six sources read the operator's data instead of its rendered DOM (the browser is still needed to get past Akamai)."
+  ],
+  "notes": "Vail Resorts (Epic), same platform as Vail, Breckenridge, Beaver Creek, Keystone and Whistler Blackcomb, and the resort's own status page is the source. The page embeds Vail's shared mountain report board as an inline `FR.TerrainStatusFeed` object that carries its own `ResortId` (5 for Crested Butte) — the field that identifies which resort a board belongs to, since every Vail property serves the same board shape from its own domain. The board's numbers match this rule exactly: 15 lifts in `Lifts[]` and 168 trails across eight `GroomingAreas`. It is not readable by this engine directly: Akamai answers every plain HTTP request — the page, `/api/*`, and `cache.snow.com/api/TerrainApi/GetTerrainStatus?resortId=5` — with the 1 867-byte 'system cannot process your request' block, and the tokenless feed host `www.mtnpowder.com/feed?resortId=5` is Alterra's id space (resortId 5 there is Winter Park), while Vail's own board at `mtnpowder.com/feed/v3.json?resortId[]=5` answers 401 without a bearer token that only a browser session holds. `kind: browser` therefore, with `wait_for` the first lift row instead of networkidle because analytics beacons keep the network busy; the rows are server-rendered into the HTML, the browser is needed only to pass Akamai, and `scroll` is set because the trail table is 168 rows long. Lifts: exactly 15 rows in `.liftStatus__lifts__row`, the same 15 the OSM bundle maps (9 closed, 6 scheduled, 0 open at capture). The state is a class on the leading icon (`icon-status-open` / `-closed` / `-scheduled`); 'scheduled' — a lift the resort plans to open that day — is neither open nor closed, so it is listed under unknown and is not in the engine's fallback vocabulary. The second icon names the lift type (`icon-lift-4personlift`, `icon-lift-gondola`, …) and is ignored by the `[class*='icon-status-']` prefix. The name must come from the first `.liftStatus__lifts__row__title` span: a second span with the same class plus `liftStatus__lifts__row__time` holds the hours ('8:58 AM - 3:30 PM') and would otherwise fold into the name. Lift type comes from the row's first `.sr-only` ('quad', 'triple', 't-bar', 'conveyor'); the second `.sr-only` is the bare status word. Pistes: 168 rows in `.trailStatus__trails__row`, every name unique, spread over eight `.trailStatus__statusPanel` blocks — All Summer Terrain 0 (empty in winter), Back Side 46, Front Side 48, High Lift 24, Learning Area 6, North Face 25, Ten Peaks 19, Uphill Access 0 — and one flat rule reads all of them. A trail row leads with its status icon (`icon-status-open` / `-closed`) and follows it with the difficulty icon, which also carries an `icon-status-*` class (`icon-status-beginner` / `-intermediate` / `-mostdifficult` / `-expert`), so the status selector takes the first match, which is the state; difficulty is read from the second `.trailStatus__trails__row--icon` and a right-hand `icon-status-snowcat` marks grooming. Trails carry no 'scheduled' state: 24 open and 144 closed at capture while every lift was closed or scheduled and the page header read '0 / 15 LIFTS OPEN' — pre-season, with the lifts turning. `zero_open_ok` is set for exactly that: the resort legitimately reports zero open lifts at the start and end of the day, which would otherwise trip the open-fell-to-zero guard. Coordinates: OSM way/530521512 'Crested Butte Mountain Resort' (landuse=winter_sports, operator Vail Resorts, website skicb.com) has its node centroid at 38.898961, -106.949659, identical to the queue's lat/lon, and the way's bbox (38.8783–38.9157, -106.9676 to -106.9189) is Mount Crested Butte, not the town 12 km south."
+}

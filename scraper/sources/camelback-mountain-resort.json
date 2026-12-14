@@ -1,0 +1,41 @@
+{
+  "id": "camelback-mountain-resort",
+  "name": "Camelback Mountain Resort",
+  "scope": "Pennsylvania, USA — Poconos (Tannersville)",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/52067284"],
+  "url": "https://conditions.camelbackresort.com/conditions/snow-report/printable-report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "article.SnowReport-Lift",
+      "name": ["h3.SnowReport-feature-title", "text"],
+      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
+      "kind": ["span.SnowReport-item-type .SnowReport-sr-label", "text"],
+      "open": ["open"],
+      "closed": ["closed", "on hold"],
+      "unknown": ["scheduled", "opening later"]
+    },
+    "pistes": {
+      "rows": "article.SnowReport-Trail",
+      "name": ["h3.SnowReport-feature-title", "text"],
+      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening later", "scheduled"]
+    },
+    "updated": {
+      "selector": "dl.date-info dd",
+      "pattern": "\\d{1,2}:\\d{2}\\s*(?:am|pm)\\s+\\d{1,2}/\\d{1,2}/\\d{4}"
+    }
+  },
+  "license": "Camelback Mountain Resort's own Snow Report",
+  "notes": "The operator's snow report lives on conditions.camelbackresort.com (the resort's own conditions host, not a third party) and is server-rendered: a plain GET with browser headers returns the full table, no JavaScript. The printable variant used here carries the same SnowReport markup as the interactive /conditions/snow-report page but without the tab chrome — same 13 lift rows and 46 trail rows on both, so either URL is a valid fallback. The markup is shared with other resorts on this platform (Bolton Valley uses the identical classes). Rows: article.SnowReport-Lift with the name in h3.SnowReport-feature-title and the state as text in span.SnowReport-item-status span.SnowReport-sr-label ('Open' / 'Closed' / 'On Hold' / 'Scheduled'); the lift type sits in span.SnowReport-item-type .SnowReport-sr-label ('Double', 'Triple', 'Quad', 'High Speed Quad', 'Carpet', '6 Person Lift'). Trails are article.SnowReport-Trail split into four sections by difficulty (Easiest 18, More Difficult 17, Most Difficult 7, Expert Only 4 = 46); their rows hold only a name and a status, so the piste difficulty is not read — see engine_needs. 'On Hold' is mapped to closed (a held lift is not running; same choice as Bolton Valley and Stratton) and 'Scheduled' to unknown (a planned opening is not an open lift), 'Opening Later' on trails likewise to unknown. zero_open_ok is set because this is a night-skiing mountain that closes every lift after the evening session, and December 2026 is pre-season (the interactive page prints 'We will be closed today'; the printable one carries no prose): at capture all 13 lifts and all 46 trails read Closed and the operator's own 'Open Lifts' measure says 0, matching its 'Open Trails' 0. Counting: the operator publishes 13 lift rows — 7 chairs (Bailey, Black Bear 6, Meadows, Raceway, Stevenson Express, Sunbowl, The Glen), 4 carpets (Beginner Carpet I, 3, 4, Coolmoor Carpet) and the 2 tubing carpets (Tubing I, Tubing II). The queue's 15 lifts are OSM's aerialways in way/52067284: 9 chair_lift (the 7 above plus Cleopatra and Marc Antony, which the report does not list) and 6 magic_carpet (Coolmoor Carpet and Tubing I/II under the report's names, plus Kids Learning Center I, Kids Learning Center Carpet II and Ski & Ride Academy Carpet, which the report names as Beginner Carpet I / 3 / 4 — the two lists do not correspond one-to-one). Coordinates checked against OSM: way/52067284 is landuse=winter_sports, name 'Camelback Mountain Resort', wikidata Q5025879, bbox 41.0433-41.0545 / -75.3632 to -75.3410; the queue point 41.047918, -75.354321 lies inside the polygon (16 m from its node centroid). Cameras, weather and the mountain coaster are not read.",
+  "engine_needs": [
+    "html: a piste's difficulty cannot be read when it lives in the section heading. Camelback groups article.SnowReport-Trail rows under four h2.SnowReport-section-title headings whose difficulty is an icon class in a child (<h2>Easiest <span class=\"SnowReport-item-type\"><i class=\"pti pti-easiest\">). 'kind' reads inside the row and 'kind_from_ancestor' returns an attribute of the nearest ancestor element itself, so neither can reach the <i> inside the heading; a constant per context section (or kind_from_ancestor with a descendant selector) would carry the difficulty — 18/17/7/4 trails per class are lost today.",
+    "updated: the operator stamps the report '10:15am 11/05/2026' (12-hour clock, US month-first). normalise_timestamp's DATE_FORMATS has no %m/%d/%Y %I:%M %p form and day-first parsing would silently swap day and month, so the stamp is dropped and operatorUpdatedAt stays null instead of publishing a guessed date."
+  ]
+}

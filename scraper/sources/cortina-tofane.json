@@ -1,0 +1,50 @@
+{
+  "id": "cortina-tofane",
+  "name": "Cortina Tofane",
+  "scope": "Dolomiten, Italien — Veneto, Cortina d'Ampezzo (Tofana, Pocol)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/475486813"],
+  "url": "https://www.dolomitisuperski.com/it/live-info/impianti/cortina-d-ampezzo",
+  "kind": "parts",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "parts": [
+    {
+      "kind": "browser",
+      "url": "https://www.dolomitisuperski.com/it/live-info/impianti/cortina-d-ampezzo",
+      "extract": {
+        "lifts": {
+          "rows": "div.itemsNameContainer_winter table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.type-lift", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["Apertura prevista", "Prevista apertura", "In apertura"],
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Tofana" }
+        }
+      }
+    },
+    {
+      "kind": "browser",
+      "url": "https://www.dolomitisuperski.com/it/live-info/piste/cortina-d-ampezzo",
+      "extract": {
+        "pistes": {
+          "rows": "div.itemsNameContainer table.itemsTableList tbody tr",
+          "name": ["p.title", "text"],
+          "status": ["p.status", "text"],
+          "kind": ["p.level", "text"],
+          "open": ["Aperto"],
+          "closed": ["Chiuso"],
+          "unknown": ["Apertura prevista", "Prevista apertura", "In apertura"],
+          "context": { "within": "div.table-wrapper", "selector": "article", "contains": "Tofana" }
+        }
+      }
+    }
+  ],
+  "engine_needs": [
+    "pistes_url is ignored under kind 'browser': read_source renders source['url'] in Chromium and only then would fetch pistes_url with the plain client, which this host answers with a Cloudflare 403. Reading the piste page therefore needs a second browser render, i.e. kind 'parts' with two parts and two Chromium launches per run; a browser render of pistes_url would halve the cost."
+  ],
+  "license": "Betreibereigener Live-Bericht — Dolomiti Superski / ISTA S.p.A. (dolomitisuperski.com)",
+  "notes": "Offizielle Live-Tafel von Dolomiti Superski für Cortina d'Ampezzo: https://www.dolomitisuperski.com/it/live-info/impianti/cortina-d-ampezzo (Pisten: .../piste/cortina-d-ampezzo). Ein einfacher HTTP-Client bekommt von beiden URLs 403 hinter Cloudflare (auch mit Browser-Headern und mit der /widgets/-Einbettung), deshalb steht jede der beiden Seiten als eigener 'browser'-Teil im File; Playwright rendert sie mit 200. ABGRENZUNG: Die Cortina-Tafel enthält unter einem Markendach mehrere getrennte Orte — Falzarego (mit Lagazuoi, 5 Torri, Averau, Col Gallina und Cortina Skyline), Tofana, Faloria, Cristallo, San Vito di Cadore, Auronzo und Misurina. Dieses File liest ausschließlich den Abschnitt 'Tofana' (Tofana, Pocol, Socrepes); Falzarego/Lagazuoi, Faloria und Cristallo sind eigene Resort-Einträge und werden hier bewusst nicht mitgelesen. Aufbau: server-gerendert, pro Ort article > h3 > strong mit dem Ortsnamen, dann div.table-wrapper > table.itemsTableList; jede Zeile tr.tr-open-item bzw. tr.tr-close-item mit p.title (Name), p.status (Aperto/Chiuso) und p.type-lift (Cabinovia, Seggiovia 4/6, Funivia, ...). Die Lifttafel führt den Winterabschnitt in div.itemsNameContainer_winter und denselben Ort im Sommerabschnitt in div.itemsNameContainer_summer; rows ist auf itemsNameContainer_winter eingegrenzt, sonst kämen die Sommerzeilen doppelt. Die Pistenseite hat nur div.itemsNameContainer und sieben Orts-Tabellen; dort liefert p.level die Schwierigkeit samt Nummer ('31 Medio', '35 Difficile'). Stand 14.12.2026 02:59 CET: Tofana 8/10 Lifte offen (Olimpia und Cacciatori geschlossen), 14/34 Pisten offen. Dolomiti Superski fasst die beiden Gondelabschnitte Cortina - Colfiere und Colfiere - Col Drusciè zu einer Zeile 'Cortina - Colfiere - Col Drusciè' zusammen; die Tofana-Tafel hat 10 Liftzeilen, während die Queue 15 gemappte OSM-Lifte nennt — darunter Cortina Skyline (von DSS unter Falzarego geführt), Ra Valles - Cima Tofana (nur Sommerbetrieb) und zwei unbenannte Förderbänder, die keine eigene Statuszeile auf der Tafel haben. Die OSM-Kennung ist way/475486813 (unbenannter Außenring von relation/23068860 'Cortina Tofane', landuse=winter_sports, website=https://www.impianticortina.it/); der Queue-Punkt 46.541929,12.10279 liegt im Polygon. Die Betreibergesellschaft ISTA veröffentlicht auf imbianticortina.it nur Öffnungstermine und News, keine liftgenaue Live-Tafel; die DSS-Tafel ist der offizielle Statusbericht für das Gebiet. Kein Betreiber-Zeitstempel auf der Tafel, reportedAt bleibt null. Nachts schließt die Tafel nicht auf null — sie hält den Tagesstatus, deshalb kein zero_open_ok."
+}

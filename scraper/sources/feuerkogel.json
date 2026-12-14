@@ -1,0 +1,61 @@
+{
+  "id": "feuerkogel",
+  "name": "Feuerkogel",
+  "scope": "Feuerkogel – Ebensee am Traunsee, Oberösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341892411"
+  ],
+  "url": "https://www.feuerkogel.info/de/winter/lift-pistenstatus",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "decode_escaped_html": true,
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "script:-soup-contains(\"zuletzt_aktualisiert\")",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "pattern": "\\\\?\"name\\\\?\":\\\\?\"(?P<name>[^\"\\\\]+)\\\\?\",\\\\?\"typ\\\\?\":\\d+,\\\\?\"typkrz\\\\?\":\\\\?\"20_AN_[^\"\\\\]*\\\\?\",\\\\?\"typname\\\\?\":\\\\?\"(?P<kind>[^\"\\\\]*)\\\\?\",\\\\?\"status\\\\?\":\\\\?\"(?P<status>[^\"\\\\]+)\\\\?\"",
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "gesperrt",
+        "geschlossen"
+      ],
+      "unknown": [
+        "kein status",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "pattern": "\\\\?\"name\\\\?\":\\\\?\"(?P<name>[^\"\\\\]+)\\\\?\",\\\\?\"typ\\\\?\":\\d+,\\\\?\"typkrz\\\\?\":\\\\?\"30_PI_[^\"\\\\]*\\\\?\",\\\\?\"typname\\\\?\":\\\\?\"Piste (?P<kind>[^\"\\\\]*)\\\\?\",\\\\?\"status\\\\?\":\\\\?\"(?P<status>[^\"\\\\]+)\\\\?\"",
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "gesperrt",
+        "geschlossen"
+      ],
+      "unknown": [
+        "kein status",
+        "unknown"
+      ]
+    }
+  },
+  "license": "Feratel-Skigebietsstatus der Feuerkogel Bergbahnen (feuerkogel.info)",
+  "notes": "Die Statusseite /de/winter/lift-pistenstatus ist eine Next.js-Seite (Storyblok-CMS) und enthaelt keine Statusspalte im Tabellen-Markup: die Tabellen zeigen den Zustand nur als SVG-Icon (gruener Haken vs. roter Kreis), der Text steht ausschliesslich im RSC-Payload (self.__next_f.push) als JSON-String mit maskierten Anfuehrungszeichen. Gelesen wird deshalb der Feratel-Skigebietsstatus (resort_name 'Ebensee - Feuerkogel', copyright feratel media technologies AG, xowner FINET), der dort vollstaendig eingebettet ist: lifte.lift mit 8 Anlagen und pisten.piste mit 15 Pisten, jeweils name/typ/typkrz/typname/status, status ist englisch 'open'/'closed'. Die Regexe sind auf typkrz 20_AN_ (Lifte) bzw. 30_PI_ (Pisten) eingeschraenkt; derselbe Payload enthaelt auch Wanderwege, Skitourenrouten, Restaurants und Parkplaetze (50_IN_*), die sonst als Lifte/Pisten gelesen wuerden. Pisten-Schwierigkeit steht in typname ('Piste leicht/mittel/schwer'). Zeitstempel: zuletzt_aktualisiert 'TT.MM.JJJJ HH:MM' im selben Payload (duration@_LT ist nur der Feratel-Abruf, nicht die Betreiberzeit). Der Betreiber zaehlt 8 Anlagen (uebersicht.anzahl_lifte_gesamt=8, uebersicht.anzahl_pisten_gesamt=15); die 15 Lifte aus scraper/queue sind die OSM-Zaehlung von way/341892411 (landuse=winter_sports, name Feuerkogel, Zentrum ca. 47.8114/13.7318), nicht die Betreiberliste. zero_open_ok, weil das Live-Board ausserhalb der Betriebszeiten und bei Sturm ehrlich alle Anlagen geschlossen meldet."
+}

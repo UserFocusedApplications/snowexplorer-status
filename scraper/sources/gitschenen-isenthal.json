@@ -1,0 +1,26 @@
+{
+  "id": "gitschenen-isenthal",
+  "name": "Gitschenen – Isenthal",
+  "scope": "Isenthal, Uri, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["way/1227121146"],
+  "url": "https://skiliftgitschenen.ch/",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-CH,de;q=0.9,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.et_pb_section_0 div.et_pb_blurb",
+      "name": ["h4.et_pb_module_header span", "text"],
+      "status": ["div.et_pb_blurb_description p", "text"],
+      "open": ["Betrieb nach Fahrplan"],
+      "closed": ["kein Skibetrieb", "geschlossen"],
+      "skip": "^Schneeschuhpfad$"
+    }
+  },
+  "license": "Luftseilbahn- und Skiliftgenossenschaft Gitschenen (skiliftgitschenen.ch)",
+  "engine_needs": [
+    "status word matching is substring-based and open words are checked before closed words, so 'Skibetrieb' cannot be listed as an open word while the operator writes 'Aktuell kein Skibetrieb' for closed: 'kein Skibetrieb' contains 'Skibetrieb' and would be read open. A per-row exact/prefix match, or checking closed before open, would let the source teach both of the operator's wordings."
+  ],
+  "notes": "The operator's only status page is the homepage status band: three Elementor blurbs (div.et_pb_blurb) in the first content section (et_pb_section_0, unique on the page; header/footer use et_pb_section_0_tb_header/_tb_footer). Seilbahn: 'Betrieb nach Fahrplan' (the Luftseilbahn St. Jakob–Gitschenen runs its timetable, i.e. open). Skilift: 'Aktuell kein Skibetrieb' (the T-bar is not running, i.e. closed). Schneeschuhpfad: 'Offen' — a snowshoe trail, not a lift, so it is skipped. There is no per-lift table, no piste status and no timestamp; the sitemap lists 18 pages and none carries a report (Winter/Skilift pages only describe the area and the timetable 'Wochenende und Schulferien, 9.30–16.00'). OSM way/1227121146 is landuse=winter_sports 'Gitschenen – Isenthal' (tags name + contact:website only). The queue's 15 'lifts' is the app's OSM count, not 15 passenger installations: the polygon and its immediate surroundings hold 11 aerialway ways (1 cable_car way/137166967 'Luftseilbahn St.Jakob-Gitschenen', 1 t-bar way/102312302 'Skilift Gitschenen', 3 zip_line, 4 goods, 1 station, 1 pylon) and 30 aerialway-tagged nodes (9 stations, 21 pylons). The two rows here are the operator's two passenger installations. Coordinates 46.899437/8.501325 are the exact node centroid of way/1227121146 (11 nodes) and reverse-geocode to Gitschenen, Isenthal, Uri, 6461, Switzerland (Nominatim). No piste rule is shipped: the operator publishes no piste state and the 7 piste:type=downhill ways in OSM carry no status, so a piste count would be invented. Row selectors are scoped to the first section; if the operator rebuilds the homepage layout the rule fails loudly (REJECT: no lifts) rather than reporting a wrong row. The skip on 'Schneeschuhpfad' has to follow the label if the operator renames that trail, otherwise the trail would arrive as a third, open 'lift'."
+}

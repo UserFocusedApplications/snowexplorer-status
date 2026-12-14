@@ -1,0 +1,29 @@
+{
+  "id": "bardonecchia",
+  "name": "Bardonecchia",
+  "scope": "Bardonecchia — Colomion/Campo Smith, Melezet mit Les Arnauds, Jafferau — Val di Susa, Piemont, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/45094811"],
+  "url": "https://www.bardonecchiaski.com/it/live-info/impianti-invernali-aperti",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "table.pg-table tr",
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:nth-of-type(2) img", "@src", "icon-([a-z-]+)\\.svg"],
+      "kind": ["td.td-icon img", "@src", "icon-([a-z-]+)\\.svg"],
+      "skip": "^Nome impianto$",
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Resort's own report — Colomion S.p.A. / Bardonecchia Ski (bardonecchiaski.com), Seite «Impianti invernali aperti»",
+  "engine_needs": [
+    "region (area name) for kind=html: the table's last column names the area (Melezet, Colomion, Jafferau) and extract_html has no counterpart to the JSON rule's region field, so every row carries region=null.",
+    "closed complement: the operator's board lists only the lifts it is currently running — on 14 Dec 2026 six rows, with the whole Jafferau area (Ban, 6 Gigante, Jafferau Baby, Challier, Bardonecchia-Frejusia) simply absent, and in March 19 rows including two closed ones. A row that is not on the page today gets no entry at all, so 9 of the 15 OSM-mapped lifts carry no status. A switch that marks lifts known from a second name list (or from OSM) as closed/unknown when the board omits them would turn this into a complete report; inventing the rows here would be guessing.",
+    "map for image-derived values: the lift type arrives as the icon's Italian plural ('seggiovie', 'skilift', 'tapis-roulant', 'telecabine', 'funivia'). A per-field map would let liftType read 'Seggiovia' instead of 'seggiovie'."
+  ],
+  "notes": "Betreiber ist die Colomion S.p.A. (Marke Bardonecchia Ski); bardonecchiaski.com ist die offizielle Betreiberseite und /it/live-info/impianti-invernali-aperti ihr Live-Board. Serverseitig gerendert (Kumbe/Webbins-CMS, kein JavaScript, kein XHR noetig) — eine einzige Tabelle table.pg-table mit den Spalten Nome impianto | Aperto oggi | Previsioni apertura | Tipo | Lunghezza | Quote di partenza e arrivo | Comprensorio. Der Zustand steht ausschliesslich im Dateinamen des Icons in der zweiten Zelle (icon-open.svg / icon-closed.svg); alt und title sind die unuebersetzten Platzhalter LBL_APERTO / LBL_CHIUSO, deshalb wird @src gelesen und per Dritt-Element-Regex icon-([a-z-]+)\\.svg auf 'open'/'closed' gekuerzt. Die dritte Spalte ('Previsioni apertura: fino al 17 Dicembre') ist ein Vorschaufenster und wird bewusst NICHT gelesen — sonst wuerde eine erst fuer morgen geplante Oeffnung als heute offen gelten. Verifiziert am 14 Dec 2026: 6 Zeilen, alle offen (Sellette 4, Melezet - Chesal, Pra Reymond, Pian del Sole, Baby 1, Smith 4); die Kopfzeile traegt <th> und faellt ohne td ohnehin heraus, das skip-Regex ist nur Absicherung gegen eine Kopfzeile aus tds (in aelteren Snapshots heisst sie 'Aperto oggi:'). Das geschlossene Icon und die Wortliste sind nicht geraten, sondern am Archivstand 6 Mar 2026 belegt: 19 Zeilen, 17 offen, 2 geschlossen (Challier, Vallon Cros), jeweils icon-closed.svg / alt=LBL_CHIUSO. Pisten: die Betreiberseite veroeffentlicht keine Pistentabelle — der Sitemap kennt fuer den Winter nur diese eine live-info-Seite, die Skimap hat keine Daten und der Seitentext verspricht 'piste aperte', liefert aber keine Zeilen; extract.pistes fehlt deshalb (0 Pisten, kein erfundenes Pisten-Status). Kein Betreiber-Zeitstempel auf der Seite, operatorUpdatedAt bleibt null. Koordinaten gegen OSM geprueft: way/45094811 ist das Polygon landuse=winter_sports, name=Bardonecchia, website=https://www.bardonecchiaski.com, Schwerpunkt 45.055156/6.696952 — exakt der Wert aus der Queue. Liftnamen weichen leicht von OSM ab (OSM 'Chesal - Sellette 4' vs. Betreiber 'Sellette 4', OSM 'Bardonecchia - Fregiusia' vs. 'Bardonecchia-Frejusia', OSM 'Baby 2' vs. 'Baby 2 Scuola'), Namensabgleich muss also unscharf sein. Der Typ steht im Icon der verschachtelten Tabelle in der Tipo-Spalte, gelesen ueber td.td-icon img (italienischer Plural: seggiovie/skilift/tapis-roulant/telecabine/funivia) — bewusst nicht ueber td:nth-of-type(3), weil lxml und html.parser die verschachtelte Tabelle unterschiedlich flachklopfen und das Typ-Icon dann mal im dritten, mal im vierten td landet; td.td-icon ist in beiden Parsern eindeutig (erster Versuch las so den Prognose-Icon als liftType). Wird im Sommer keine Zeile mehr gefuehrt, meldet der Motor 'no lifts extracted' und behaelt die Vorjahresdatei — das ist gewollt und kein Extra-Flag."
+}

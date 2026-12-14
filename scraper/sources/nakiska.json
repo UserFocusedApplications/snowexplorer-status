@@ -1,0 +1,33 @@
+{
+  "id": "nakiska",
+  "name": "Nakiska Ski Area",
+  "scope": "Alberta, Kanada",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "relation/4080380"
+  ],
+  "url": "https://skinakiska.com/refresh/refresh.php",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "getElementById\\(\\\\?'snowReport[A-Za-z]+Status\\d*\\\\?'\\)\\).{0,160}?\\.innerHTML= \"(?P<name>[A-Za-z][^:<\"]*?): <span[^>]*>(?P<status>(?i:OPEN|CLOSED))</span>",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ]
+    }
+  },
+  "engine_needs": [
+    "text: extract.updated cannot read the operator's stamp out of a text source. The sJax document carries 'DECEMBER 13, 2026 | 5:23pm' inside a JS assignment (snowReportTH_SnowreportTodaySaveDate); a regex on the body would be enough, but 'updated' only accepts a CSS selector or a JSON path, and the prose form matches no DATE_FORMATS entry anyway.",
+    "html: a rule cannot give every row of a list a fixed status. skinakiska.com/conditions/open-runs-report/ publishes exactly the runs that are open (12 rows, each with number and difficulty) and no closed list at all; reading them as rows would report 12 unknown pistes, and reading them with a constant 'open' would at least be true per row, but the engine has no status literal and no way to carry the operator's own total (12 of 79 runs open) for the count. A 'status': 'open' literal plus an optional total would let this resort ship pistes without inventing the 67 names it does not publish."
+  ],
+  "license": "Nakiska Ski Area snow report (skinakiska.com)",
+  "notes": "Resorts of the Canadian Rockies, Alberta. Nakiska's own report at https://skinakiska.com/conditions/snow-report/ is server-rendered WordPress (Kallyas child theme) but the live lift states are NOT in that HTML: the page's lift table is only the 'Proposed Lift Operating Schedule' (Open Daily / Open Weekends / Coming Soon, plus opening hours), and the real states are written into the parent document by the sJax iframe /refresh/refresh.php, which answers an HTML page of JS assignments (parent.document.getElementById('snowReportGoldStatus').innerHTML = \"GOLD CHAIR: <span ...>OPEN</span> | Closes at 4:00 pm\"). This source reads that sJax document as kind text; a CSS rule cannot see inside script text. The JS strings are escaped inconsistently — \\' around the getElementById arguments, plain ' inside the style attribute — so the pattern tolerates an optional backslash. Six lifts are published: Gold Chair, Silver Chair, Bronze Chair, Olympic Chair, Ninja Magic Carpet (Status100) and Monster Magic Carpet (Status110); on 2026-12-13 17:23 local the board read Gold/Silver/Monster OPEN and Bronze/Olympic/Ninja CLOSED, matching the page header's '3 / 6 OPEN' and OpenSnow's 3 of 6. Names arrive in the operator's uppercase board style. zero_open_ok is set because RCR closes every lift outside operating hours, so the evening document is legitimately all-closed. The 15 'mapped lifts' in the queue are objects tagged aerialway in the OSM bbox: 8 are stations, plus 4 chair_lifts, 2 magic_carpets and the ski-patrol-only platter; the operator's public board has the 6 lifts above, and the OSM site relation itself holds only those 4 chairs and 2 carpets, so the report cannot reach 15. Pistes are omitted rather than guessed: the operator publishes an 'Open Runs Report' (12 open runs of 79 at the time of writing, with number and difficulty; the list grows through the season) and a grooming report (11 groomed runs) but no list of closed runs and no per-run state word anywhere. The staff-facing pages that hold the full tables (/update-lift-status-report, /update-bowl-status-report, /resort-bowl-report-updates, /resort-open-run-report-updates) are password-protected; see engine_needs. Unlike Lake Louise, which embeds a Vercel run-status app, Nakiska and the other RCR hills (Fernie, Kimberley, Kicking Horse) each run their own /refresh/refresh.php with only their own data — the board is shared code, not a shared report, so there is nothing to reuse across the four properties."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bjornrike",
+  "name": "Björnrike",
+  "scope": "Vemdalen, Härjedalen, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["way/1021886211"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/bjornrike/SimpleView/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar Vemdalen – lift- och piststatus",
+  "notes": "Björnrike is one of the three SkiStar Vemdalen areas. Vemdalen has ONE board — https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/ — and it is a tab host, not a report: its HTML carries no lift or piste rows, only per-area tabs with data-url …/vader-och-backar/{bjornrike,vemdalsskalet,klovsjo}/SimpleView/ (Klövsjö/Storhogna is the slug 'klovsjo'; 'klovsjo-storhogna' answers 404). Each SimpleView fragment is server-rendered markup for its own area only, so nothing separates the areas and nothing needs to: on 2026-12-14 the Björnrike fragment held 15 lift rows named Grizzly Express, Gråhogna, Hotelliften … while Vemdalsskalet's held 13 different ones (Skalet Express, Hovde Express, …), i.e. the fragments do not repeat each other and a filter would have nothing to filter. If the app ever wants Vemdalen as one resort, the Sälen precedent (salen.json) is a 'parts' file over the three SimpleView URLs — a separate file, not this one. Both lists sit in the same fragment: the lift block div.lpvliftlistblock and the piste block div.lpvslopelistblock. Status is only in the class of div.c-lpv-list__item-status (c-lpv-list__item-status--is-open / --is-closed); the visible text mixes in opening hours ('Öppen 9:00 – 15:30'), so the class is read instead — verified on the same widget on Trysil's fragment, where 15 rows carried --is-open at 03:00, one of them reading 'Åpen10:00 – 15:00'. The class tracks 'open today', not 'running this minute', which is why a 03:00 fetch still shows a running day's opens and why zero_open_ok is not set. Do NOT read the block header: 'N av M … öppna för säsongen' is a season statistic, not today's state — Vemdalsskalet's header read '5 av 13 liftar' on 2026-12-14 while all 13 of its rows said Stängd, and Björnrike's header read '0 av 15' with 15/15 closed rows. Lifts on 2026-12-14 03:00: 15 rows (0 open / 15 closed) in Stolliftar (0/1), Bygelliftar (0/5), Knappliftar (0/6), Rullband (0/3) — the 15 lifts the queue and OSM carry (15 aerialway ways around the area: 11 drag_lift, 1 chair_lift, 3 magic_carpet), and OSM's names (Hotelliften, Mittliften, Björnliften, Björnvallsliften, Gråhogna, Nalleliften, Grizzly Express, Panda, Solliften, Bamseliften, Snigeln) match the board's. Pistes: the block lists 20 rows, but 4 sit under 'Övriga' — Valles skogsbana, SkiStar Snowpark Gråhogna, Skicross, SkiStar Snowpark Nallesvängen — a forest run and parks/skicross laid on pistes 2, 8 and 14, which the operator does not count as pistes; the piste rule keeps only rows carrying a difficulty icon (green/blue/red/black, not green-park/blue-park) and yields the 16 graded pistes the operator counts ('0 av 16 pister'). The lift name div is aria-hidden and sits beside an sr-only span that appends the lift's letter ('Grizzly Express, K') plus an icon div with the same letter; div.c-lpv-list__item-name gives the clean operator name, and the piste numbers (1–16) are likewise only in sr-only text and icons, so piste names are kept as the visible operator names. The deviation-group guard (:not(:has(.c-lpv-list__group-toggle--deviation))) mirrors the sibling SkiStar files: no 'Avvikelser' group existed at 03:00 on 2026-12-14, but when it appears it repeats lifts already listed in their type group. No operator timestamp is published in the fragment, so 'updated' is omitted. OSM check: way/1021886211 is landuse=winter_sports name=Björnrike, centroid 62.4238,13.9717; the queue's pin 62.421344,13.958368 lies inside the lift cluster (62.411–62.429, 13.950–13.973), ~0.75 km from the polygon centroid, next to Hotelliften and the torg base area — the pin is right, the centroid simply is not where the village is. OSM maps 41 downhill pistes against the operator's 16 graded runs; the difference is the queue's catalogue counting, not a missing selector."
+}

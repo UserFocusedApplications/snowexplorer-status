@@ -1,0 +1,35 @@
+{
+  "id": "hunter-mountain",
+  "name": "Hunter Mountain",
+  "scope": "New York, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["relation/14322044"],
+  "url": "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Hunter Mountain lift and terrain status",
+  "notes": "Hunter Mountain is a Vail Resorts property (Peak Resorts before the 2019 acquisition) and runs the same site platform as Mount Snow, Stowe, Keystone and the other Vail resorts. The page reports its own identity inline: FR.TerrainStatusFeed carries ResortId 20 (the shared mountain report every Vail site publishes server-side; the public endpoint cache.snow.com/api/TerrainApi/GetTerrainStatus accepts resortId=20 but answers IsSuccessful:false / 'There was a problem getting the terrain status report' with empty Lifts, exactly as it does for Keystone's resort 8, so the shared API is dead and the page's DOM is the source). The live URL is lift-and-terrain-status.aspx; terrain-and-lift-status.aspx redirects to it, so both spellings land on the same document. Akamai answers every plain HTTP request (page, /api/*, cache.snow.com) with the 1 867-byte 'Request Rejected' page and the tables exist only after the page's JavaScript has rendered the inline FR.TerrainStatusFeed, hence kind browser with wait_for on the first lift row instead of networkidle (analytics/beacon traffic keeps the network busy). Lifts: 12 rows in .liftStatus__lifts__row across four GroomingAreas (Hunter East 6, Hunter North 1, Hunter West 1, Main Mountain 4; 'All Summer Terrain' and 'Snow Tubbing Park' render empty in winter). State is a class on the leading icon — icon-status-open / icon-status-closed — and only the first [class*='icon-status-'] match is read; the second icon names the lift type (icon-lift-4personlift, icon-lift-magiccarpet, …) and is skipped by the icon-status- prefix. The name must come from the first .liftStatus__lifts__row__title span: a second span with the identical class plus liftStatus__lifts__row__time holds the hours ('9:00 AM - 4:00 PM', 'Invalid date - Invalid date' for the tubing carpet) and would otherwise fold into the name. Lift type comes from the row's first .sr-only ('quad', 'six', 'triple', 'double', 'conveyor'); the second .sr-only is the bare status word. 'scheduled' (a lift due to open later) and 'hold' are listed as unknown — 'scheduled' is not in the engine's fallback vocabulary. Pistes: .trailStatus__trails__row, name from .trailStatus__trails__row--name, state from the row's first [class*='icon-status-'], difficulty from the second .trailStatus__trails__row--icon via the icon-status-([a-z]+) regex (icon-status-beginner/-intermediate/-mostdifficult/-expert/-terrainpark) — that markup is the platform's shared trailStatus_template and was verified against the rendered rows on Mount Snow and Stowe, which run the identical component. Hunter itself currently publishes no trail rows at all: both FR.TerrainStatusFeed copies on the page carry Trails:[] for every GroomingArea, and the five trail panels (Hunter East, Hunter North, Hunter West, Main Mountain, Snow Tubbing Park) render empty, so the piste block is in place for the season but reports 0 today. At capture (13 Dec 2026, 18:50 MST = 20:50 EST) the operator listed all 12 lifts Closed with their planned 09:00-16:00 hours, and Hunter had not opened for 2026-27 — no opening date was posted and the status page showed 0 of 12 lifts open — so zero_open_ok is set: outside operating hours and before opening day every lift is legitimately closed and would otherwise trip the open-fell-to-zero guard. kind browser cannot carry the operator's timestamp (the engine returns None on that path), so operatorUpdatedAt stays null. The queue's 15 lifts are the OSM count; relation/14322044 is tagged landuse=winter_sports and its five boundary ways give the bbox 42.1952..42.21147 / -74.24401..-74.20622 whose centre 42.203334/-74.225112 matches the queue coordinate exactly (checked against the OSM API). The resort's own winter list is 12 lifts including three conveyor carpets and the tubing carpet."
+}

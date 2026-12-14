@@ -1,0 +1,81 @@
+{
+  "id": "lermoos-grubigstein",
+  "name": "Lermoos - Grubigstein",
+  "scope": "Lermoos, Grubigstein — Tiroler Zugspitz Arena, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/540426106"
+  ],
+  "url": "https://www.bergbahnen-langes.at/winter/anlagen-pisten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "section.text table.pure-table tbody tr:nth-child(1) td:nth-child(2)",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+    },
+    "lifts": {
+      "rows": "section.ampelsystem table:nth-of-type(1) tbody tr",
+      "context": {
+        "selector": "thead th",
+        "contains": "Lermoos"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(.*?)\\s*\\("
+      ],
+      "status": [
+        "td:nth-child(3) img",
+        "@alt"
+      ],
+      "kind": [
+        "td:nth-child(1) img",
+        "@alt"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
+    },
+    "pistes": {
+      "rows": "section.ampelsystem table:nth-of-type(2) tbody tr",
+      "context": {
+        "selector": "thead th",
+        "contains": "Lermoos"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text",
+        "^(.*?)\\s*\\("
+      ],
+      "status": [
+        "td:nth-child(2) img",
+        "@alt"
+      ],
+      "kind": [
+        "td:nth-child(1) span",
+        "text",
+        "\\(Piste ([a-zä]+)\\)"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Betriebsstatus der Bergbahnen Langes Lermoos - Biberwier (bergbahnen-langes.at)",
+  "engine_needs": [
+    "date-only stamp: the operator's Schneereport prints just 'Datum 12.12.2026' and normalise_timestamp has no %d.%m.%Y format, so operatorUpdatedAt/reportedAt stay null although the page carries a date."
+  ],
+  "notes": "Operator's own status page, server-rendered HTML, no JS and no JSON endpoint. Page /winter/anlagen-pisten/ holds one ampelsystem section with three tables: Bahnen (lifts), Pisten and Infrastruktur. Both the lift and the piste table carry two theads — 'Lermoos' then 'Biberwier' — so the rule keeps only rows whose nearest preceding thead th says 'Lermoos' (context selector 'thead th'); Biberwier/Marienberg is a separate ski area of the same operator and belongs to a different OSM resort. The first table is selected with table:nth-of-type(1), the piste table with :nth-of-type(2) because all three tables are siblings. State is only the status icon in the last cell: on.svg with alt 'offen', off.svg with alt 'gesperrt / geschlossen'. Lift type comes from the icon alt (EUB (Einseil-Umlauf-Bahn), 6er Sesselbahn, Schlepplift, Förderband); piste difficulty comes from the span text '(Piste leicht|mittel|schwer)'. The Lermoos piste table also lists two ski routes (12 Wolfratshauser Hütte, 13 Brotzeitbodenroute), kept as pistes with no difficulty. The name regex strips the trailing '(type)' span from the cell text. Coordinates checked against OSM way/540426106 (name 'Lermoos - Grubigstein', website this page): bbox lat 47.3805–47.4021, lon 10.8452–10.8878, centre 47.3913/10.8665, which contains the queue point 47.392858/10.872399. On 14.12.2026 the page showed 5/9 lifts open, 7/16 pistes open, report date 12.12.2026. The Tiroler Zugspitz Arena association board lists several villages and is not used here."
+}

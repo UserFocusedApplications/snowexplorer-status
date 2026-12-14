@@ -1,0 +1,42 @@
+{
+  "id": "palisades-tahoe-alpine-meadows",
+  "name": "Palisades Tahoe Alpine Meadows",
+  "scope": "Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/6704136"],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=Y26uNVrzhDYinDaF3moN4v_IXa-H07iIlS8pWZHOVOY&resortId[]=61",
+  "kind": "json",
+  "headers": { "Accept-Language": "en" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "Resorts.0.MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "Status",
+      "kind": "LiftType",
+      "region": "MountainAreaName",
+      "filter": {
+        "MountainAreaName": ["Summit Peak", "Scott/Lakeview Peak", "Sherwood Bowl"]
+      },
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "Opening Soon", "On Hold"]
+    },
+    "pistes": {
+      "root": "Resorts.0.MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "Status",
+      "kind": "Difficulty",
+      "filter": {
+        "MountainAreaName": ["Summit Peak", "Scott/Lakeview Peak", "Sherwood Bowl"]
+      },
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Scheduled", "Opening Soon", "On Hold"]
+    },
+    "updated": "Resorts.0.LastUpdate"
+  },
+  "license": "Palisades Tahoe mountain report via mtnpowder feed",
+  "notes": "Alpine Meadows only. Palisades Tahoe and Alpine Meadows are one resort under one operator and publish ONE board, so this file takes the Alpine half of it and the sibling palisades-tahoe-olympic-valley.json takes the Olympic Valley half; palisades-tahoe.json is the unscoped overview of the whole resort. Operator page: https://www.palisadestahoe.com/mountain-information/mountain-report. Its HTML carries no lift data: a <div id=\"root\"> is filled by https://v4.mtnfeed.com/static/js/main.js, configured inline as liftsAndTrailsConfig = { liftsAndTrailsBuilderBasePath: 'https://v4.mtnfeed.com/', resortPath: 'palisades-tahoe' }. That config (https://v4.mtnfeed.com/resorts/palisades-tahoe.json) sets resortIds [61] and the bearer token, which resolves to the mtnpowder v3 feed used here — the token is the resort's own public widget token, not a credential. The feed splits the resort into 18 MountainAreas and every lift and trail carries MountainAreaName, so the filter keeps the three Alpine Meadows areas (Summit Peak, Scott/Lakeview Peak, Sherwood Bowl) and drops the six Palisades-side areas plus Terrain Parks, whose five parks (Belmont Park, Gold Coast Park, High Camp Start Park, Riviera Boardercross, SnoVentures Start Park) are all Olympic Valley. The Base to Base Gondola is listed twice, once per mountain: 'Base to Base Gondola to Palisades' sits in Summit Peak and is the row kept here. Rows: the feed publishes 13 Alpine lifts against the 15 aerialways OSM has inside relation/6704136 — OSM maps Treeline Cirque as two ways (Lower/Upper) and two children's carpets (Sun Daddy, Sun Kid) where the operator runs one 'Treeline Cirque' chair and one 'Big Carpet', and OSM's 'Summit Six' is the operator's 'Summit Express'; nothing is missing from the board. Coordinates verified against OSM: relation/6704136 is tagged landuse=winter_sports, name 'Palisades Tahoe Alpine Meadows', type=multipolygon; its 14 outer ways span lat 39.133902..39.169991, lon -120.253537..-120.221698, and the queue point 39.151946/-120.237617 is that bbox midpoint. Status words: the board writes 'Open', 'Closed' and 'Scheduled' — 'Scheduled' is a planned opening, so it is listed under unknown and is never read as open ('Scheduled' would otherwise have no meaning at all and fall to the engine's unknown fallback anyway; the list makes the intent explicit). zero_open_ok is set because the board flips every lift to 'Scheduled' after the 16:00 close (19 of the feed's 39 lifts carried 'Scheduled' at 17:54 PST on a day the mountain was shut), so an evening run would otherwise look like a collapse. updated reads Resorts.0.LastUpdate, the board's own generation stamp; the per-area LastUpdate values are days older (the areas only restamp when they change) and SnowReport.LastUpdate is the morning snow measurement, not the lift board. Pistes are the operator's 109 named runs for these three areas, statuses 'Open'/'Closed', with Difficulty (Easy/Intermediate/Very Difficult/Expert) passed through as kind; that includes the return routes the operator publishes as trails ('Return Road', 'Winter Road', 'Summer Road', 'Loop Road', 'Easy Return Road', 'South Face Access'), none of which is tagged Nordic/Touring/Glades/TerrainParkOnRun in the feed, against the 189 piste:type=downhill ways OSM maps inside the polygon — the operator names runs, OSM splits segments."
+}

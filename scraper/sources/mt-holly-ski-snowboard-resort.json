@@ -1,0 +1,73 @@
+{
+  "id": "mt-holly-ski-snowboard-resort",
+  "name": "Mt. Holly Ski & Snowboard Resort",
+  "scope": "Michigan, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/278923089"
+  ],
+  "url": "https://skimtholly.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "coming soon",
+        "scheduled"
+      ],
+      "skip": "^(lifts?|status)$"
+    },
+    "pistes": {
+      "rows": "p.trail-access-name, p.terrain-park-access-name",
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "kind": [
+        "img:not(.status-icon)",
+        "@src",
+        "images/(beginner|intermediate|expert)\\.png"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "coming soon",
+        "scheduled"
+      ],
+      "skip": "^(trails?|status)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mt. Holly Resort's own snow report",
+  "notes": "skimtholly.com/snow-report/ is the operator's status page (WordPress, plugin 'ski-area-snow-report' v1.3.0); it renders server-side, so a plain fetch is enough. Three blocks, three row classes: 'Slope Access' -> p.slope-access-name (13 lifts: 2 magic carpets, 7 chairs, 4 rope tows), 'Trail Access' -> p.trail-access-name (19 trails), 'Terrain Park Access' -> p.terrain-park-access-name (2: Slalom, Snow White). Each row is '<p class=...><img difficulty> <strong>Name:</strong> <img class=status-icon src=.../green-check-32.png|red-x-32.png> Open|Closed'; the state is read from the row text, not the icon, so a renamed image file does not break it, and the name is cut at the colon. The difficulty icon (beginner/intermediate/expert) is the first img that is not the status icon and becomes the piste kind. Terrain-park rows are kept as pistes because the operator publishes them with a status; the lift total is 13 against 15 OSM aerialways (the operator's own list is the report; OSM also maps two unnamed rope tows/carpets). Coordinates verified against OSM: way/278923089, landuse=winter_sports, name 'Mt. Holly Ski & Snowboard Resort', 13536 Dixie Hwy, Holly MI 48442, centre 42.8293,-83.5654, bbox 42.8258..42.8332 / -83.5689..-83.5600. The forecast link inside the operator's own page carries 43.0136,-83.6887, about 20 km north near Flint - that is a stale plugin setting, not the resort. zero_open_ok is set because Mt. Holly closes every lift outside operating hours (10:00-17:30), so an evening run legitimately reports 0 open."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "alpine-valley-resort",
+  "name": "Alpine Valley Resort",
+  "scope": "Wisconsin, USA — Elkhorn (Walworth County)",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": ["way/758644690"],
+  "url": "https://www.alpinevalleyresort.com/snow-report/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": ["strong", "text", "^(.*?):?$"],
+      "status": ["", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+    }
+  },
+  "license": "Alpine Valley Resort's own Snow Report",
+  "engine_needs": [
+    "A way to publish a piste list only when it can be trusted. This operator's trail table (22 rows) and terrain-park table (3 rows) currently read 'Open' for every row while all 15 lifts read 'Closed', the page's own General Info says 'We will be closed today' and the resort reports 0 open runs elsewhere — the plugin's default for a row nobody has touched. There is no rule that can drop those rows only while they are unmaintained (a row filter would also hide them in season, and mapping 'open' to unknown would hide a genuinely open trail), so the piste rule is documented in notes instead of shipped."
+  ],
+  "notes": "Operator's own Snow Report page, server-rendered WordPress (plugin 'ski-area-snow-report' 1.1.0) — the status words are in the HTML, no JavaScript and no XHR/JSON endpoint behind them, so a plain GET is enough (the plugin ships a public JS file but it only drives the percentage dials). Three lists on the page, each a flat series of <p> rows with its own class: Slope Access = lifts (p.slope-access-name, 15 rows), Trail Access = pistes (p.trail-access-name, 22 rows, difficulty only in the leading <img src> filename: beginner.png / intermediate.png / expert.png), Terrain Park Access = 3 parks (p.terrain-park-access-name). Each row is one line of the form '<strong>Name:</strong> Status', so the name is read from the <strong> and the operator's trailing colon cut by the regex, while the status is the whole row text ('Conveyor 1: Closed') — the colon means the row text can never equal a bare status word, which is why open/closed are listed explicitly rather than left to the fallback. Reading the status from the whole row is safe here because no lift name contains a status word; the lifts are Conveyor 1-6, EZ Rider, Super Glide, Valley Flyer, Fast Tracks, Ridge Rope, First Adventure, Lodge Chair, Mohawk Chair, Snowdrift — 15 names, exactly the queue's 15 mapped lifts. No lift type and no piste difficulty for lifts is published (the trail difficulty icon is the only type on the page). No update timestamp anywhere on the page, so 'updated' is omitted and operatorUpdatedAt stays null. State on 2026-12-14: 0/15 lifts open (all Closed), pre-season — the page's General Info reads 'We will be closed today', snowmaking 'No', base 9-24 in. Pistes are deliberately NOT read: all 22 trails and all 3 terrain parks are marked 'Open' in the same snapshot in which every lift is closed and the page's General Info says the area is shut (Travel Wisconsin's downhill report lists 'Open Runs: 0 of 21' for Alpine Valley, updated 12/11/26), i.e. the plugin's untouched default, and shipping them would show a skier 22 open pistes at a resort that is shut. To add them once the operator maintains the table, use rows 'p.trail-access-name', name ['strong','text','^(.*?):?$'], status ['','text'], kind ['img','@src','images/([a-z-]+)[.]png'], open ['open'], closed ['closed'], unknown as above. zero_open_ok is not set: the page is a manual daily state, not a board cleared at closing time, so an all-closed day (here the normal state before opening) is left to the plausibility check as in campo-felice. The resort is Alpine Valley Resort in Elkhorn, WI; the identically named Alpine Valley in Chesterland, Ohio is a different ski area and a different OSM object — way/758644690 spans 42.7274-42.7368 N, -88.4333--88.4204 W, which is Walworth County, Wisconsin."
+}

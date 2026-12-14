@@ -1,0 +1,32 @@
+{
+  "id": "norefjell",
+  "name": "Norefjell Skisenter",
+  "scope": "Krødsherad, Buskerud, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/15436046"],
+  "url": "https://www.norefjell.com/skibakker",
+  "kind": "html",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.row.w--lift-list > div.col-6",
+      "name": ["h4", "text"],
+      "status": ["span", "text"],
+      "open": ["åpen", "åpent", "åpne", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    },
+    "pistes": {
+      "rows": "div.row.w--slope-list > div.col-6",
+      "name": ["h4", "text"],
+      "status": ["span", "text"],
+      "open": ["åpen", "åpent", "åpne", "open"],
+      "closed": ["stengt", "closed"],
+      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+    }
+  },
+  "license": "Norefjell Skisenter – skibakker og heiser (operatørens egen status, levert av fnugg.no)",
+  "notes": "The operator's own status page is https://www.norefjell.com/skibakker ('Våre skibakker, kamera og værforhold'), the page its FAQ names beside fnugg.no/norefjell. The board is a fnugg.no widget but rendered server-side into the page (the page itself credits 'Informasjonen er hentet fra fnugg.no'), so a plain GET carries every name and state: two sibling lists, div.row.w--lift-list (15 cards) and div.row.w--slope-list (30 cards), each card a div.col-6.col-lg-4.col-xl-3 holding an h4 with the operator's label and one span with the state in plain Norwegian ('Åpen'/'Stengt'). Lifts: Norefjellheisen (A), Vinkelheisen (B), Turistheisen (C), Tilbringerheisen (D), Fjellheisen (E), Tosetern (F), Fjellekspressen (G), Ravnåsheisen (H), Storebelte (I1), Lillebelte (I2), Bøseterheisen (J), Olaheisen (K), Nedre Bøseterheis (L), Hotellheisen (M), Myggen (N) — 15 rows, the queue's 15 lifts. OSM: relation/15436046 resolved with Nominatim as Norefjell, Krødsherad, Buskerud, website https://www.norefjell.com/, centre 60.2281/9.5595, bbox 60.2134–60.2428 N / 9.5397–9.5995 E, which contains the queue's 60.228124/9.569593; Overpass holds 11 lift ways inside that area (16 in a wide bbox) and names none of them 'Norefjellheisen' or 'Myggen', so the operator's board — not OSM — is the lift list, and the two counts agree only by coincidence. Pistes are the operator's own numbered list '1. Gamleveien' … '30. Hotellbakken' (30 rows, matching their '30 bakker'); the number prefix is kept because it is the operator's label and the only piste identifier they publish in text. The counters on the same page (11/15 heiser, 15/30 bakker) agree with the rows, and fnugg's stamp for the board reads 'Sist oppdatert: 13.12.2026 - 08:37 av Norefjell'. No 'updated' rule: this page prints no operator timestamp (fnugg.no does, but fnugg.no/norefjell renders its lift and slope board client-side — its HTML carries no 'Åpen'/'Stengt' at all, only prices, opening hours and the stamp — so it is not readable without JavaScript). zero_open_ok: the area runs 09:30–15:20 and this is the same fnugg-supplied board shape as Ski Geilo, so a report read after closing may legitimately be all-Stengt. The board carries no lift type and no piste difficulty (fnugg lists every lift as 'Other'), so liftType and piste kind stay null. A card also gets class 'open' when the lift is open (no such class when closed); the class is not read because the span text is explicit, which keeps a mere styling rename from breaking the status."
+}

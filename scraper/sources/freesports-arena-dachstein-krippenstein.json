@@ -1,0 +1,68 @@
+{
+  "id": "freesports-arena-dachstein-krippenstein",
+  "name": "Freesports Arena Dachstein Krippenstein",
+  "scope": "Obertraun am Hallstättersee, Oberösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539646603"
+  ],
+  "url": "https://www.dachstein-salzkammergut.com/de/winter/lift-pistenstatus",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "script:-soup-contains(\"zuletzt_aktualisiert\")",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "table:has(td:-soup-contains(\"Liftname\")) tbody tr",
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) svg path",
+        "@fill"
+      ],
+      "open": [
+        "#00CF2E"
+      ],
+      "closed": [
+        "#FF0000"
+      ],
+      "unknown": [
+        "#0063A4"
+      ]
+    },
+    "pistes": {
+      "rows": "table:has(td:-soup-contains(\"Pistennummer\")) tbody tr",
+      "name": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) svg path",
+        "@fill"
+      ],
+      "kind": [
+        "td:nth-child(5)",
+        "text"
+      ],
+      "open": [
+        "#00CF2E"
+      ],
+      "closed": [
+        "#FF0000"
+      ],
+      "unknown": [
+        "#0063A4"
+      ]
+    }
+  },
+  "license": "Lift- und Pistenstatus der Dachstein Tourismus AG, Bergbahnen Dachstein Krippenstein (dachstein-salzkammergut.com)",
+  "notes": "Offizielle Statusseite der Bergbahnen Dachstein Krippenstein (Dachstein Tourismus AG, Winkl 34, 4831 Obertraun), verlinkt im Seitenmenue unter Winter > Lift & Pistenstatus. Next.js/Storyblok-Seite, die Tabellen sind serverseitig gerendert; im HTML steckt zusaetzlich der feratel-TIC-Datensatz mit \"resort_name\":\"Obertraun - Krippenstein\" und anzahl_lifte_gesamt 8 / anzahl_pisten_gesamt 4. Es gibt keine Textspalte fuer den Status: die zweite Zelle jeder Zeile enthaelt nur ein SVG, dessen Pfad-Fuellung den Zustand traegt — #00CF2E = offen (gruener Haken), #FF0000 = geschlossen (rotes X), #0063A4 = keine Angabe (blaues Ausrufezeichen); die Zuordnung steht im Client-Chunk (getSlopeAndLiftStatusIcon: open/closed/no-info). gelesen wird deshalb ['td:nth-child(2) svg path','@fill']. Die Tabellen werden ueber ihre Kopfzellen erkannt (Liftname bzw. Pistennummer), damit die Infrastruktur-Tabellen (Kinderland-Foerderband, Skitourenstrecke Heilbronner Runde, Schneeschuh-Trails) nicht als Pisten durchschlagen; das Kinderland-Foerderband 'G Krippi-Park' steht in einer eigenen Tabelle mit derselben Lift-Kopfzeile (Typ/Status/Liftname/Personen/Tal/Berg) und wird vom Betreiber in der Summe der 8 Anlagen mitgezaehlt, deshalb faengt die Liftregel es bewusst mit ein. Pisten: 4 Abfahrten 1a-1d, Schwierigkeit (Leicht/Mittel) wird als kind aus Spalte 5 mitgenommen. Der Betreiber-Zeitstempel 'zuletzt_aktualisiert' (am 14.12.2026: 01.11.2026 16:11) steht nur im eingebetteten RSC-Payload und wird auf der Seite nicht sichtbar angezeigt; er wird trotzdem ueber den script-Knoten gelesen, der den String enthaelt (updated.selector script:-soup-contains(\"zuletzt_aktualisiert\")), der erste TT.MM.JJJJ HH:MM darin ist der Betreiberstempel — duration@_LT im selben Payload ist nur der feratel-Abrufzeitpunkt und wird bewusst nicht verwendet. zero_open_ok, weil das Board ausserhalb der Saison und ausserhalb der Betriebszeiten (Lifte 9-16 Uhr) ehrlich alle Anlagen geschlossen meldet und ein Saisonende sonst als Ausfall REJECTed wuerde. Die Seite ist das Brett fuer Krippenstein allein (nur ein resort_name im Datensatz); die im Task erwaehnte Dachstein-Gruppe teilt sich zwar denselben feratel-Aufbau, dieser Datensatz enthaelt aber keine Zeilen anderer Skigebiete. OSM: way/539646603 ist 'Freesports Arena Dachstein Krippenstein' (landuse=winter_sports, website=dachstein-salzkammergut.com), Node-Zentrum 47.5269/13.6902, passt zur Queue-Koordinate 47.526382/13.689072. Die 15 OSM-Lifte zaehlen einzelne Teilstrecken und kurze Uebungslifte getrennt; der Betreiber fuehrt 8 Anlagen (A1-A3, C-F, G Krippi-Park). Saison 2026/27 startet am 19.12.2026, am 14.12.2026 sind daher alle 8 Lifte und 4 Pisten geschlossen."
+}

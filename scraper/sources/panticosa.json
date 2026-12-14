@@ -1,0 +1,37 @@
+{
+  "id": "panticosa",
+  "name": "Panticosa",
+  "scope": "Valle de Tena, Aragón (Huesca), Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["relation/3545063"],
+  "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve?prevision=3",
+  "kind": "html",
+  "headers": { "Accept-Language": "es-ES,es;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#sector-panel-0 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-1 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    },
+    "pistes": {
+      "rows": "#sector-panel-0 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-1 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    }
+  },
+  "license": "Aramón — Parte de nieve Formigal-Panticosa (aramon.com)",
+  "engine_needs": [
+    "fallback_url: the daily tab is the authoritative page once the resort publishes a report, but while the station is closed it renders only 'Estación cerrada' with no rows at all (Formigal-Panticosa, Cerler and Valdelinares all do this outside the season). A rule that reads the daily page and falls back to a second URL only when it yields no rows — or a page-level 'closed_text' that marks a supplied roster of lift names closed — would make .../parteNieve the source; today the only per-lift rows are on the ?prevision=3 weekend-forecast tab."
+  ],
+  "notes": "Shared Aramón board: https://formigal-panticosa.com/partes/parteNieve redirects to https://www.aramon.com/formigal-panticosa/partes/parteNieve. There is no Panticosa-only site — /panticosa, /panticosa/partes/parteNieve and /panticosa-lagos/... are 404, and panticosa.com is the spa. Panticosa is the two southern sectors of the combined Formigal-Panticosa domain: Sabocos (5 lifts, 16 pistes) and Petrosos (10 lifts, 30 pistes), rendered as #sector-panel-0 and #sector-panel-1 with the sector name in the .section-faqs__item heading; panels 2-5 are Formigal (Sextas-Tres Hombres, Izas-Sarrios, Anayet, Portalet) and are deliberately excluded. The 15 lifts match the 15 aerialway ways inside OSM relation/3545063 one for one (including the five magic carpets and the Panticosa telecabina), and the 46 pistes are the operator's own Panticosa total (the relation holds 40 downhill way segments). IMPORTANT: the daily tab (?prevision=0, 'Parte de nieve diario') publishes NO table while the station is closed — on 14 Dec 2026 it rendered only 'Emitido a las 12:54 h del 3 de diciembre de 2026 / Estación cerrada' plus a blog link; Formigal, Cerler and Valdelinares behave the same outside the season, and the resort home page shows empty Remontes/Pistas numbers. The only tab that renders the sector tables right now is 'Previsión de fin de semana' (?prevision=3), issued 15:08 on 2 Dec 2026; its Panticosa rows are all Cerrada, which agrees with the daily 'Estación cerrada' notice, but they are a forecast, not the live report — see engine_needs. Each .sectors__report holds two .score-list blocks, the first 'Pistas x / y' and the second 'Remontes x / y'; each row is a .score-item with span.score-item__text (name) and div.tag-legend carrying the state in its class: tag-legend--open (Abierta), tag-legend--close (Cerrada), tag-legend--warning (Parcialmente abierta, counted as open) and tag-legend--process (En proceso de apertura, mapped to unknown, never to open). The lift type / piste colour is the span.tag-legend__value-text beside it (TS/TSD/TQ/CT/TC and Verde/Azul/Roja/Negra/Itinerario) and is carried as kind. No machine-readable operator timestamp is published: the only stamp is Spanish prose ('Emitido a las 15:08 h del 2 de diciembre de 2026') that the engine's DATE_FORMATS cannot parse, so 'updated' is omitted rather than reported as a wrong date. zero_open_ok is set because the resort legitimately reports 0 open before the season starts and after lifts stop."
+}
