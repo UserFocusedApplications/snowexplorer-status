@@ -1,0 +1,38 @@
+{
+  "id": "gletscher-skigebiet-zugspitze",
+  "name": "Gletscher-Skigebiet Zugspitze (Zugspitzplatt)",
+  "scope": "Zugspitzplatt, Grainau/Garmisch-Partenkirchen, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": ["relation/12276184"],
+  "url": "https://winter.intermaps.com/zugspitzplatt/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen", "closed_outoforder", "außer Betrieb"],
+      "unknown": ["unknown", "nostatus", "no status", "in_preparation", "scheduled", "keine Meldung"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen", "closed_outoforder", "außer Betrieb"],
+      "unknown": ["unknown", "nostatus", "no status", "in_preparation", "scheduled", "keine Meldung"]
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Gletscher-Skigebiet Zugspitze = Zugspitzplatt; the Bayerische Zugspitzbahn embeds https://winter.intermaps.com/zugspitzplatt?show=lifts,slopes as the ski-area map on zugspitze.de/de/Unsere-Bergwelten/Winter/Skigebiet-Zugspitze, and the same intermaps feed answers as JSON (?lang=de). 7 lifts (Seilbahn Zugspitze, Gletscherbahn, Zahnradbahn, 6er Sesselbahn Sonnenkar, 6er Sesselbahn Wetterwandeck, Skilift Weißes Tal, Skilift Brunntal) and 13 pistes (Pisten leicht/mittel; Gletscherabfahrten, Sonnenkar, Wetterwandeck, Weißes Tal etc.) — all part of the glacier area around the Zugspitzplatt, nothing from Garmisch-Classic (which has its own source, skigebiet-garmisch-classic.json). Queue relation/12276184 counts 10 OSM aerialway objects (includes stations/duplicate ways); the board publishes 7. lastUpdate 2026-12-14T15:07:41. zero_open_ok because the road/rail access and wind can close the plateau completely (and outside operating hours every lift reads closed)."
+}
