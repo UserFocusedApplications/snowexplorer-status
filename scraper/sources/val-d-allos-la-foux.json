@@ -1,72 +1,80 @@
 {
   "id": "val-d-allos-la-foux",
   "name": "Val d'Allos - La Foux",
-  "scope": "La Foux d'Allos, Espace Lumière — Alpes-de-Haute-Provence, France",
+  "scope": "La Foux d'Allos, Val d'Allos, Alpes-de-Haute-Provence, Provence-Alpes-Côte d'Azur, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
   "osmIDs": [
     "relation/19325367"
   ],
-  "kind": "mqtt",
-  "host": "wss.mqtt.digibox.app",
-  "port": 443,
-  "path": "/mqtt",
-  "topic": "poulpe/DigiSnow/praloup/assets/all",
-  "auth": {
-    "user": "digiPoulpe",
-    "password": "WyumfcItTe2ZJ1HhOovJ"
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-d-allos&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
   },
+  "zero_open_ok": true,
   "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
     "lifts": {
-      "root": "lifts[*]",
-      "name": "name",
-      "status": "openingStatus",
-      "kind": "type",
-      "filter": {
-        "sector": [
-          "LA FOUX D'ALLOS"
-        ]
-      },
+      "rows": "div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='COMBINED_CHAIR_GONDOLA_LIFT'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
       "open": [
-        "open",
-        "should-open"
+        "lp_runway_trail_opened"
       ],
       "closed": [
-        "closed",
-        "out-of-period"
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
       ],
       "unknown": [
-        "should-close",
-        "unknown",
-        "maintenance"
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
       ]
     },
     "pistes": {
-      "root": "slopes[*]",
-      "name": "name",
-      "status": "openingStatus",
-      "kind": "difficulty",
-      "filter": {
-        "sector": [
-          "LA FOUX D'ALLOS"
-        ]
-      },
+      "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
       "open": [
-        "open",
-        "should-open"
+        "lp_runway_trail_opened"
       ],
       "closed": [
-        "closed",
-        "out-of-period"
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
       ],
       "unknown": [
-        "should-close",
-        "unknown",
-        "maintenance"
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
       ]
     }
   },
-  "zero_open_ok": true,
-  "license": "Val d'Allos - La Foux, Live-Board über DigiSnow",
-  "notes": "DigiSnow über MQTT (kind=mqtt): Die Lifte und Pisten von La Foux d'Allos werden vom Espace-Lumière-Betreiber nur über das retained Topic poulpe/DigiSnow/praloup/assets/all auf wss.mqtt.digibox.app veröffentlicht; das Widget ist das Element <widget-digisnow-ski-area station=\"praloup\"> auf https://www.praloup.ski/fr/ouverture-pistes (Schatten-DOM, die REST-Oberfläche liefert nur Styling und Karten-Pins). Zugangsdaten sind die des öffentlichen Widgets, dieselben wie in pra-loup-1600.json. Das Dokument ist nach Sektoren geteilt; sector_la-foux-d-allos heißt 'LA FOUX D'ALLOS' und trägt genau die 17 Lifte und 41 Pisten dieser Station, während LAC und PEGUIEOU zu Pra Loup gehören und 'ESPACES LUDIQUES LA FOUX D'ALLOS' Snowpark-, Luge- und Schneeschuhzeilen enthält. Der Filter {\"sector\": [\"LA FOUX D'ALLOS\"]} hält deshalb nur die Zeilen dieser Station. should-open/open gilt als offen, closed/out-of-period als geschlossen, should-close/unknown/maintenance als unbekannt (geplante Schliessung ist kein geschlossener Lift). Das ist das vollständige Board: die 17 Lifte decken sich namentlich mit den 18 aerialway-Ways der OSM-Relation 19325367 bis auf einen unbenannten rope_tow (way/1423966398), den der Betreiber nicht führt. Die HTML-Alternativen sind bewusst nicht verwendet: https://www.valdallos.com/piste-val-d-allos-la-foux.html iframed das Lumiplan-Bulletin, das espace-lumiere.json bereits liest, und https://www.valdallos.com/ouverture-des-pistes.html liefert dieselbe Inventur über eine Skiplan/ingenie-Oberfläche (11 Lifte, 16 Alpinpisten, identische Namen und Zustände) — eine zweite HTML-Quelle würde also eine bestehende Datei duplizieren und sechs Lifte verlieren (TS PONT DE L'ABRAU, TS POURET, TK LA TARDEE, TK PLAINES, TK SIGNAL, TK PLATEAU II). zero_open_ok, weil die Station nach Betriebsschluss alle Lifte schließt und das Board dann überall 'closed' meldet."
+  "license": "Bulletin Lumiplan – station Val d'Allos (La Foux d'Allos)",
+  "notes": "Eigener Lumiplan-Bulletin (station=val-d-allos, isSoir=false, serverseitig gerendert). Die Seite führt den Sektor La Foux d'Allos (Blöcke 'La Foux d'Allos', 'ESPACES LUDIQUES LA FOUX D'ALLOS'); der zweite Teilort Le Seignus erscheint nicht auf diesem Bulletin und ist nicht Teil dieses Ziels (relation/19325367 = Val d'Allos - La Foux). Lifte über img.img_type (DETACHABLE_CHAIRLIFT, CHAIRLIFT, SURFACE_LIFT, MAGIC_CARPET): 11 Anlagen (TSD La Chaup, TSD Marin Pascal, TS Aiguille, TS Observatoire, TS Ubaguets, TS Vescal, TK Crous I/II, TK Plateau I, Chauvet Tapis 1/2); Pisten DOWNHILL_SKIING_*: 16 (4 grün, 6 blau, 6 rot), SNOWSHOE/BOARDERCROSS/SLEDDING/ Ski-Touring nicht gezählt. Am 14/12/2026 14:38 sind Lifte und Pisten geöffnet (Saisonstart). Status opened offen; closed/out_period/on_hold geschlossen; scheduled/delayed unbekannt. Queue zählt 18 OSM-Objekte, der Betreiber 11 Lifte. zero_open_ok wegen Betriebsschluss."
 }
