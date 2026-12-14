@@ -1,0 +1,62 @@
+{
+  "id": "inawashiro",
+  "name": "Inawashiro Ski Resort",
+  "scope": "絶景・猪苗代スキー場, Fukushima, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/322310187"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/77",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/77"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=77",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=77",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 77 (猪苗代スキー場). Der Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig: mit lang=en sind die Namen ausserhalb von Niseko leer. Statuswoerter Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft); Pisten OPEN/CLOSED. Kein Sektorfilter noetig, die skiareaId ist das Gebiet. Abgleich: Yukiyama-Webseite skiarea/77 nennt 9 Lifte / 18 Pisten, die API liefert 10 Lift- und 19 Pistenzeilen (Differenz sind zusaetzliche Bahnen bzw. Kinder-/Verbindungslaeufe im Datensatz des Betreibers). Stand 14/12/2026."
+}
