@@ -1,0 +1,32 @@
+{
+  "id": "tornik",
+  "name": "Tornik",
+  "scope": "Zlatibor, Serbien",
+  "country": "rs",
+  "timezone": "Europe/Belgrade",
+  "osmIDs": ["way/1245648482"],
+  "url": "https://www.skijalistasrbije.rs/sr/prohodnost-staza-i-rad-zicara-tornik",
+  "kind": "html",
+  "headers": { "Accept-Language": "sr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.view-display-id-rad_zicara_admin tbody tr",
+      "name": ["td.views-field-title", "text"],
+      "status": ["td.views-field-field-u-funkciji", "text"],
+      "kind": ["td.views-field-field-tip-icare", "text"],
+      "open": ["Da"],
+      "closed": ["Ne"],
+      "skip": "Snow park|Bob na šinama|Zipline|Tjubing|Dečji park|Avantura park"
+    },
+    "pistes": {
+      "rows": "div.view-display-id-letnje_staze_pregled tbody tr",
+      "name": ["td.views-field-field-oznaka", "text"],
+      "status": ["td.views-field-field-prohodna", "text"],
+      "kind": ["td.views-field-field-tezina", "text"],
+      "open": ["Da"],
+      "closed": ["Ne"]
+    }
+  },
+  "license": "Resort's own report — JP „Skijališta Srbije“",
+  "notes": "Gleiche Drupal-Views-Tafel wie scraper/sources/kopaonik.json: JP Skijališta Srbije veröffentlicht den Tagesbericht serverseitig unter /sr/prohodnost-staza-i-rad-zicara-tornik (Tornik, Zlatibor). Zwei Tabellen: 'Instalacije' (view display rad_zicara_admin, Status 'Da'/'Ne' in td.views-field-field-u-funkciji) und 'Ski staze' (view display letnje_staze_pregled, Status in td.views-field-field-prohodna, Schwierigkeit in td.views-field-field-tezina). Attraktionen (Snow park, Bob na šinama, Zipline, Tjubing, Dečji park, Avantura park) werden per skip entfernt, falls sie gelistet sind. Kein Update-Zeitstempel auf der Seite."
+}
