@@ -1,0 +1,80 @@
+{
+  "id": "le-grand-sancy",
+  "name": "Le Grand Sancy",
+  "scope": "Le Grand Sancy (Mont-Dore), Puy-de-Dôme, Auvergne-Rhône-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/21164474"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=mont-dore&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='COMBINED_CHAIR_GONDOLA_LIFT'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouvertures Lumiplan – station du Mont-Dore (Le Grand Sancy)",
+  "notes": "Eigener Lumiplan-Bulletin (station=mont-dore, isSoir=false, serverseitig gerendert). Le Grand Sancy ist der Skipistenname des Mont-Dore-Massivs; die Seite 'Bulletin d'ouvertures Mont-Dore' führt 14 Anlagen (u.a. Téléphérique du Sancy, Les Longes, Tremplin, Chomet 1/2, Marmottes, Val d'Enfer, Val de Courre, La Dore, Ferrand Nord/Sud, Pas de l'Âne, Plateau, Remonté Luge Sancy Park) und 36 Abfahrten inkl. der Verbindung 'Liaison Mont-Dore / Super Besse' (DOWNHILL_SKIING ohne Farbcode, daher img_type-Selektor ohne Unterstrich). Am 14/12/2026 14:38 sind alle Zeilen 'hors période' (Vorsaison), der Betreiber öffnet später; zero_open_ok gesetzt. Die Queue zählt 15 OSM-Objekte, der Betreiber 14 Lifte. Status opened offen; closed/out_period/on_hold geschlossen; scheduled/delayed unbekannt."
+}
