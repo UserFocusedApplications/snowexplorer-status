@@ -11,13 +11,13 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:27:50+00:00",
+  "validUntil": "2026-12-21T20:27:50+00:00",
   "source": {
     "name": "Kühtai",
-    "url": "https://liftradar.eu/json/at/kuehtai.details.json",
+    "url": "https://kuehtai.info/winter/skigebiet/bahnen-lifte",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Betreiberbericht (kuehtai.info)"
   },
   "counts": {
     "open": 10,
@@ -28,27 +28,27 @@
   "lifts": [
     {
       "id": "kuehtai-0",
-      "name": "KaiserBahn",
+      "name": "StartBahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": "2er Sesselbahn"
     },
     {
       "id": "kuehtai-1",
-      "name": "HochAlterBahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift"
-    },
-    {
-      "id": "kuehtai-2",
       "name": "DreiSeenBahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
+    },
+    {
+      "id": "kuehtai-2",
+      "name": "HochAlterBahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "kuehtai-3",
@@ -56,78 +56,310 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "kuehtai-4",
-      "name": "StartBahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift"
-    },
-    {
-      "id": "kuehtai-5",
-      "name": "Sonnenlift",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "drag_lift"
-    },
-    {
-      "id": "kuehtai-6",
-      "name": "Schwarzmooslift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "drag_lift"
-    },
-    {
-      "id": "kuehtai-7",
-      "name": "GaisKogelBahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift"
-    },
-    {
-      "id": "kuehtai-8",
-      "name": "Alpenrosenlift",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "drag_lift"
-    },
-    {
-      "id": "kuehtai-9",
-      "name": "KühTeppich",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "kuehtai-10",
-      "name": "Wunderteppich",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
-    },
-    {
-      "id": "kuehtai-11",
       "name": "WiesBergBahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
+    },
+    {
+      "id": "kuehtai-5",
+      "name": "GaisKogelBahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "6er Sesselbahn"
+    },
+    {
+      "id": "kuehtai-6",
+      "name": "KaiserBahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Einseilumlaufbahn"
+    },
+    {
+      "id": "kuehtai-7",
+      "name": "Alpenrosenlift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "kuehtai-8",
+      "name": "Schwarzmooslift",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "kuehtai-9",
+      "name": "Sonnenlift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "kuehtai-10",
+      "name": "KühTeppich",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Zauberteppich"
+    },
+    {
+      "id": "kuehtai-11",
+      "name": "Wunderteppich",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Zauberteppich"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 19,
+    "closed": 14,
     "unknown": 0,
-    "total": 0
+    "total": 33
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "kuehtai-p0",
+      "name": "HochAlter",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p1",
+      "name": "HochAlter",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p2",
+      "name": "HochAlter",
+      "kind": "mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p3",
+      "name": "Gaiskogel",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p4",
+      "name": "Gaiskogel",
+      "kind": "schwer",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p5",
+      "name": "Gaiskogel",
+      "kind": "schwer",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p6",
+      "name": "Gaiskogel",
+      "kind": "schwer",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p7",
+      "name": "Wiesberg",
+      "kind": "schwer",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p8",
+      "name": "Wiesberg",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p9",
+      "name": "Gaiskogel",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p10",
+      "name": "DreiSeen",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p11",
+      "name": "Wiesberg",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p12",
+      "name": "Alpenrosen",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p13",
+      "name": "Alpenrosen",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p14",
+      "name": "HoheMut-Alpenrosen",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p15",
+      "name": "HoheMut",
+      "kind": "schwer",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p16",
+      "name": "KaiserBahn.",
+      "kind": "mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p17",
+      "name": "KaiserBahn",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p18",
+      "name": "Schwarzmoos",
+      "kind": "mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p19",
+      "name": "Schwarzmoos",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p20",
+      "name": "1 Gaiskogel",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p21",
+      "name": "2 Hohe Mut",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p22",
+      "name": "KPark",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p23",
+      "name": "KühTeppich-Übungshang",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p24",
+      "name": "Nachtskilauf",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p25",
+      "name": "Skiweg Loisl´s Schirm",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p26",
+      "name": "Sonnenlift-Skiweg",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p27",
+      "name": "Sonnenlift-Übungshang",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p28",
+      "name": "StartBahn-Skiweg",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p29",
+      "name": "StartBahn-Übungshang Ost",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p30",
+      "name": "StartBahn-Übungshang West",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p31",
+      "name": "WiesBerg-FreeStyle",
+      "kind": "schwer",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p32",
+      "name": "Wunderteppich-Übungshang",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    }
+  ]
 }

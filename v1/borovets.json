@@ -3,7 +3,7 @@
   "resort": {
     "id": "borovets",
     "name": "Borovets",
-    "scope": "Sofia, BG",
+    "scope": "Borovets, Sofia, Bulgarien",
     "osmIDs": [
       "relation/10622878"
     ]
@@ -11,13 +11,13 @@
   "timezone": "Europe/Sofia",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:27:52+00:00",
+  "validUntil": "2026-12-21T20:27:52+00:00",
   "source": {
     "name": "Borovets",
-    "url": "https://liftradar.eu/json/bg/borovets.details.json",
+    "url": "https://borovets-bg.com/en/information/lifts-status",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Lift- und Pistenstatus des Betreibers (borovets-bg.com)"
   },
   "counts": {
     "open": 0,
@@ -28,273 +28,322 @@
   "lifts": [
     {
       "id": "borovets-0",
-      "name": "Кабина \"ЯСТРЕБЕЦ\"",
+      "name": "Gondola",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": null
     },
     {
       "id": "borovets-1",
-      "name": "Четириседалкова въжена линия \"СИТНЯКОВО ЕКСПРЕС\"",
+      "name": "Sitnyakovo Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "borovets-2",
-      "name": "Шестседалкова въжена линия “МАРТИНОВИ БАРАКИ ЕКСПРЕС”",
+      "name": "Martinovi Baraki Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "borovets-3",
-      "name": "Четириседалкова въжена линия \"ЯСТРЕБЕЦ ЕКСПРЕС\"",
+      "name": "Yastrebets Express - Closed for the summer",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "borovets-4",
-      "name": "Четириседалкова въжена линия \"МАРКУДЖИК 2\"",
+      "name": "Markudjik 2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "borovets-5",
-      "name": "Ски влек “РИЛА”",
+      "name": "Drag lift \"Rila\"",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-6",
-      "name": "Ски влек “ИГЛИКА”",
+      "name": "Drag lift \"Iglika\"",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-7",
-      "name": "Ски влек “РОТАТА”",
+      "name": "Drag lift \"Rotata\"",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-8",
-      "name": "Ски влек “СИТНЯКОВО”",
+      "name": "Drag lift \"Sitnyakovo\"",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-9",
-      "name": "Ски влек “МАРКУДЖИК 0”",
+      "name": "Drag lift \"Markudjik 0\" - Closed for the summer",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-10",
-      "name": "Ски влек “МАРКУДЖИК 1”",
+      "name": "Drag lift \"Markudjik 1\" - Closed for the summer",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "borovets-11",
-      "name": "Ски влек “МАРКУДЖИК 3”",
+      "name": "Drag lift \"Markudjik 3\"",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     }
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 24,
+    "closed": 31,
     "unknown": 0,
-    "total": 24
+    "total": 31
   },
   "pistes": [
     {
       "id": "borovets-p0",
-      "name": "Рила",
-      "kind": "other",
+      "name": "1. Rila",
+      "kind": "Begginers",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p1",
-      "name": "Иглика",
-      "kind": "other",
+      "name": "2. Iglika",
+      "kind": "Easy",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p2",
-      "name": "Ротата",
-      "kind": "other",
+      "name": "3. Rotata",
+      "kind": "Begginers",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p3",
-      "name": "Червено знаме",
-      "kind": "other",
+      "name": "4. Cherveno zname",
+      "kind": "Hard",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p4",
-      "name": "Бороспорт плац",
-      "kind": "other",
+      "name": "5. Borosport school area",
+      "kind": "Begginers",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p5",
-      "name": "Мартинови бараки 1",
-      "kind": "other",
+      "name": "6. Martinovi baraki 1",
+      "kind": "Easy",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p6",
-      "name": "Мартинови бараки 2",
-      "kind": "other",
+      "name": "7. Martinovi baraki 2",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p7",
-      "name": "Мартинови бараки 3",
-      "kind": "other",
+      "name": "8. Martinovi baraki 3",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p8",
-      "name": "Мартинови бараки 4",
-      "kind": "other",
+      "name": "9. Martinovi baraki 4",
+      "kind": "Hard",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p9",
-      "name": "Ситняково 1",
-      "kind": "other",
+      "name": "10. Sitnyakovo 1",
+      "kind": "Easy",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p10",
-      "name": "Ситняково 2",
-      "kind": "other",
+      "name": "11. Sitnyakovo 2",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p11",
-      "name": "Ситняково 3",
-      "kind": "other",
+      "name": "12. Sitnyakovo 3",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p12",
-      "name": "Ситняковски път",
-      "kind": "other",
+      "name": "13. Sitnyakovo royal residence ski way",
+      "kind": "Begginers",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p13",
-      "name": "Ястребец 1 до междинна станция",
-      "kind": "other",
+      "name": "14. Yastrebets 1 to mid station",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p14",
-      "name": "Ястребец 1 долна част от междинна станция",
-      "kind": "other",
+      "name": "15. Yastrebets 1 lower part from mid station",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p15",
-      "name": "Попангелов",
-      "kind": "other",
+      "name": "16. Popangelov",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p16",
-      "name": "Ястребец 3",
-      "kind": "other",
+      "name": "17. Yastrebetz 3",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p17",
-      "name": "Фонфон",
-      "kind": "other",
+      "name": "18. Fonfon",
+      "kind": "Hard",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p18",
-      "name": "Харамия",
-      "kind": "other",
+      "name": "19. Haramia",
+      "kind": "Easy",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p19",
-      "name": "Сухар",
-      "kind": "other",
+      "name": "20. Suhar",
+      "kind": "Begginers",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p20",
-      "name": "Маркуджик 1",
-      "kind": "other",
+      "name": "21. Markudjik 1",
+      "kind": "Easy",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p21",
-      "name": "Маркуджик 2-А",
-      "kind": "other",
+      "name": "22. Markudjik 2-А",
+      "kind": "Hard",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p22",
-      "name": "Маркуджик 2-Б",
-      "kind": "other",
+      "name": "23. Markudjik 2-B",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "borovets-p23",
-      "name": "Маркуджик 3",
-      "kind": "other",
+      "name": "24. Markudjik 3",
+      "kind": "Intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p24",
+      "name": "25. Evacuation ski way - Musala pathway",
+      "kind": "Easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p25",
+      "name": "26. Borokids park",
+      "kind": "Begginers",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p26",
+      "name": "27. Sledges zone - Cherveno zname - lower part",
+      "kind": "Begginers",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p27",
+      "name": "28. Sport center \"Bistritsa\"",
+      "kind": "Begginers",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p28",
+      "name": "29. Fun Park Borovets - Popangelov",
+      "kind": "Intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p29",
+      "name": "30. Fun Park Borovets - Sitnyakovo",
+      "kind": "Intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "borovets-p30",
+      "name": "31. Fun Park Borovets - Freestyle jump zone",
+      "kind": "Intermediate",
       "status": "closed",
       "reportedAt": null
     }

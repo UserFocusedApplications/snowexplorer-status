@@ -1,53 +1,36 @@
 {
   "id": "borovets",
   "name": "Borovets",
-  "scope": "Sofia, BG",
+  "scope": "Borovets, Sofia, Bulgarien",
   "country": "bg",
   "timezone": "Europe/Sofia",
   "osmIDs": [
     "relation/10622878"
   ],
-  "url": "https://liftradar.eu/json/bg/borovets.details.json",
-  "kind": "json",
+  "url": "https://borovets-bg.com/en/information/lifts-status",
+  "pistes_url": "https://borovets-bg.com/en/information/slopes-status",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "en-GB,en;q=0.9"
   },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "section.status--lifts div.accordion__panel",
+      "name": ["span.accordion__button-title span", "text"],
+      "status_attr": "data-status",
+      "open": ["open"],
+      "closed": ["closed"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "section.status div.accordion__panel",
+      "name": ["span.accordion__button-title span", "text"],
+      "status_attr": "data-status",
+      "kind": ["div.accordion__body-content-name span", "text", "Difficulty level:\\s*(.+)"],
+      "open": ["open"],
+      "closed": ["closed"]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei bg/borovets.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 14 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "zero_open_ok": true,
+  "license": "Lift- und Pistenstatus des Betreibers (borovets-bg.com)",
+  "notes": "Offizielle Betreiberseite borovets-bg.com, serverseitig gerendert (kein JavaScript noetig). /en/information/lifts-status: 12 Zeilen div.accordion__panel in section.status--lifts, Name in span.accordion__button-title > span, Status als data-status-Attribut der Zeile (open/closed; main.js filtert mit status!=\"open\"). /en/information/slopes-status: 31 Zeilen im selben Muster (Name mit Nummer, z.B. '1. Rila'), Schwierigkeit im ersten span von div.accordion__body-content-name ('Difficulty level: ...'). Das Betreiberbrett fuehrt unter Slopes Status auch 6 Einrichtungen (Borokids park, Sledges zone, Sport center Bistritsa, 3 Fun-Park-Zonen), die als Pistenzeilen mitgezaehlt werden; sie werden unveraendert uebernommen. Wettertabelle zeigt 'Last update: 14.12.'26 / 21:49' (kein eigenes Status-Updatefeld, daher kein updated). Stand 14.12.2026: 0 von 12 Liften offen, 0 von 31 Pisten (Saisonstart noch nicht erreicht), zero_open_ok gesetzt. Queue zaehlt 14 OSM-Objekte; Betreiberbrett fuehrt 12 Anlagen."
 }

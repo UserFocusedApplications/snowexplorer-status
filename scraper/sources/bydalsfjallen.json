@@ -1,53 +1,35 @@
 {
   "id": "bydalsfjallen",
   "name": "Bydalsfjällen",
-  "scope": "Jämtland, SE",
+  "scope": "Jämtland, Schweden",
   "country": "se",
   "timezone": "Europe/Stockholm",
   "osmIDs": [
     "way/1446694205"
   ],
-  "url": "https://liftradar.eu/json/se/bydalsfjallen.details.json",
-  "kind": "json",
+  "url": "https://www.bydalsfjallen.se/liftar-pister-vader/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "sv-SE,sv;q=0.9"
   },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "div.lifts-bydalen-section-container div.lifts-item, div.lifts-graftavallen-section-container div.lifts-item",
+      "name": ["p", "text"],
+      "status": ["img", "@src", "([^/]+)\\.svg"],
+      "open": ["check"],
+      "closed": ["x-mark"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "div.pists-bydalen-section-container div.lifts-item, div.pists-graftavallen-section-container div.lifts-item",
+      "name": ["p", "text"],
+      "status": ["img", "@src", "([^/]+)\\.svg"],
+      "kind": ["img[src*=piste_]", "@src", "piste_([a-z]+)\\.svg"],
+      "open": ["check"],
+      "closed": ["x-mark"]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei se/bydalsfjallen.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "zero_open_ok": true,
+  "license": "Lift- und Pistenstatus des Betreibers (bydalsfjallen.se)",
+  "notes": "Betreiberbrett unter /liftar-pister-vader/, serverseitig gerendert (WordPress/Elementor, kein JavaScript noetig). Vier Abschnitte: lifts-bydalen-section-container (13 Lifte Bydalen), pists-bydalen-section-container (48 Pisten Bydalen), lifts-graftavallen-section-container (3 Lifte Gräftåvallen), pists-graftavallen-section-container (7 Pisten Gräftåvallen) — zusammen 16 Lifte, 55 Pisten. Jede Zeile ist div.lifts-item mit p-Namen; Status nur im ersten img-src (check.svg = Öppen, x-mark.svg = Stängd), Pisten-Schwierigkeit im zweiten img-src (piste_green/blue/red/black.svg). Stand 14.12.2026: 0 von 16 Liften offen, 0 von 55 Pisten, Saisonstart 19/12 laut Seitenhinweis, zero_open_ok gesetzt. 'Senast uppdaterad: 2026-12-04 07:48' ist der Info-Box-Stempel der Seite, kein Status-Zeitstempel, daher kein updated. Queue zaehlt 13 OSM-Objekte."
 }
