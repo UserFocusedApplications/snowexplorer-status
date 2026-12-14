@@ -1,0 +1,71 @@
+{
+  "id": "graechen",
+  "name": "Grächen",
+  "scope": "Grächen, Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9142702"
+  ],
+  "url": "https://winter.intermaps.com/graechen/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "partially_open",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "partially_open",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Bergbahnen Grächen AG – intermaps Panorama",
+  "notes": "Feed der intermaps-Karte (winter.intermaps.com/graechen) für Grächen (inkl. Hannigalp). 10 Lifte und 11 Pisten; die Queue zählt 16 OSM-Liftobjekte, der Betreiber führt 10 Bahnen/Lifte. Status im Feed: open, closed, closed_outoforder (Piste außer Betrieb) und unknown; closed_outoforder ist daher ausdrücklich in closed. routes[] (0) und pois[] bleiben außen vor. zero_open_ok wegen des typischen 0-offen-Zustands außerhalb der Betriebszeiten."
+}

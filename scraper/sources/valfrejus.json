@@ -1,0 +1,42 @@
+{
+  "id": "valfrejus",
+  "name": "Valfréjus",
+  "scope": "Valfréjus, Savoie, Auvergne-Rhône-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/4664752"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=valfrejus&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – Valfréjus",
+  "notes": "Offizielles Lumiplan-Bulletin (station=valfrejus, Tagesausgabe isSoir=false). Zwei Sektorenblöcke (Valfréjus/Plateau d'Arrondaz und Punta Bagna), beide werden gelesen: 9 Lifte (7 + 2) und 31 Downhill-Pisten. Die Queue zählt 13 OSM-Liftobjekte; der Betreiber führt 9. Status nur im Dateinamen von img[alt='statut ouverture']. Snowpark-, Fun-Zone-, Boardercross-, Rodel- und Nordic-Zeilen fallen durch den Icon-Filter heraus. Stand 14.12.2026 vor Saisonstart alle Lifte und Pisten geschlossen, daher zero_open_ok."
+}

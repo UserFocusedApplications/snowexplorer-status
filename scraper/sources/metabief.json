@@ -1,0 +1,42 @@
+{
+  "id": "metabief",
+  "name": "Metabief - Mont d'Or",
+  "scope": "Métabief, Doubs, Bourgogne-Franche-Comté, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/3161203"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=metabief&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – Métabief Mont d'Or",
+  "notes": "Offizielles Lumiplan-Bulletin (station=metabief, Tagesausgabe isSoir=false), serverseitig gerendert. Zwei Sektorenblöcke (Métabief und Super Longevilles), beide werden gelesen: 12 Lifte (Block Métabief 7, Super Longevilles 5) und 26 Pistenzellen mit Downhill-Icon. Die Queue zählt 13 OSM-Liftobjekte; der Betreiber führt 12. Status nur im Dateinamen von img[alt='statut ouverture'] (opened/closed/out_period/on_hold/scheduled/delayed). Nordic-, Snowpark-, Skitouren-, Rodel- und Snowshoe-Zeilen werden durch den Icon-Filter ausgeschlossen. Stand 14.12.2026 vor Saisonstart 0/12 Lifte, 0/26 Pisten offen, daher zero_open_ok."
+}

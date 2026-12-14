@@ -1,0 +1,71 @@
+{
+  "id": "kasberg-gruenau",
+  "name": "Kasberg Grünau - Almtal",
+  "scope": "Grünau im Almtal, Oberösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/18701245"
+  ],
+  "url": "https://winter.intermaps.com/kasberg_gruenau/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "partially_open",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "partially_open",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Kasbergbahnen Grünau GmbH – intermaps Panorama",
+  "notes": "Feed der intermaps-Karte (winter.intermaps.com/kasberg_gruenau) für das Skigebiet Kasberg in Grünau im Almtal. 11 Lifte (die Queue zählt 17 OSM-Objekte; der Betreiber führt 11 Anlagen inkl. zwei Förderbändern) und 20 Pisten. routes[] (Rodelbahnen, Winterwanderwege) und pois[] bleiben außen vor. lastUpdate ist der Betreiberstempel. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten legitim 0 offene Anlagen meldet. Stand 14.12.2026: 3 Lifte offen, 1 Piste offen, übrige in Saisonvorbereitung."
+}

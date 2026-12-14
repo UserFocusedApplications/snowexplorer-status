@@ -1,0 +1,42 @@
+{
+  "id": "abondance",
+  "name": "Abondance",
+  "scope": "Abondance, Haute-Savoie, Auvergne-Rhône-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/5763633"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=abondance&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – Abondance",
+  "notes": "Offizielles Lumiplan-Bulletin (station=abondance, Tagesausgabe isSoir=false). 9 Lifte und 14 Downhill-Pisten; die Queue zählt 10 OSM-Liftobjekte. Nur Zeilen mit Downhill-Icon werden als Pisten gelesen, Snowpark, Fun-Zone, Boardercross, Ski de rando, Nordic, Rodel- und Snowshoe-Zeilen fallen heraus. Status nur im Dateinamen von img[alt='statut ouverture']. Stand 14.12.2026 vor Saisonstart alle Zeilen out_period, daher zero_open_ok."
+}

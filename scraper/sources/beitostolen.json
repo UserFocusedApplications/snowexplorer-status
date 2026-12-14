@@ -1,0 +1,34 @@
+{
+  "id": "beitostolen",
+  "name": "Beitostølen Skisenter",
+  "scope": "Beitostølen, Øystre Slidre, Innlandet, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": [
+    "relation/4429439"
+  ],
+  "url": "https://www.fnugg.no/beitostolen/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-modal li",
+      "name": ["", "text"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "#slope-modal li",
+      "name": ["", "text"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "fnugg.no — Beitostølen heiser og løyper",
+  "notes": "Beitostølen Skisenter, Øystre Slidre (Innlandet). Die Betreiberseite iframt das fnugg-Widget; fnugg.no/beitostolen/ liefert die Zeilen server-gerendert: #lift-modal li (7 Lifte) und #slope-modal li (23 Pisten), Status in der Klasse des li selbst (open/closed). Die Queue zählt 10 OSM-Liftobjekte; der Betreiber führt 7 Anlagen inkl. Barneheisen, Bitihorn-Expressen, Ola-Expressen und Beitoheisen i Raudalen. Die Pistenliste enthält auch Fun park, Ski Cross und Interski-traseen, wie vom Betreiber veröffentlicht. Kein Lifttyp und keine Pistenfarbe im fnugg-DOM. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten legitim 0 offen meldet."
+}
