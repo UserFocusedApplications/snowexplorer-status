@@ -1,0 +1,66 @@
+{
+  "id": "lofsdalen",
+  "name": "Lofsdalen",
+  "scope": "Lofsdalen, Härjedalen, Schweden",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": [
+    "way/1238045547"
+  ],
+  "url": "https://www.lofsdalen.com/sv/webbkamera-pist",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tr:has(td:nth-child(2):-soup-contains(\"9.00\"))",
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Öppet"
+      ],
+      "closed": [
+        "Stängt"
+      ],
+      "unknown": [
+        "Snöläggning"
+      ]
+    },
+    "pistes": {
+      "rows": "table tr:has(td:nth-child(2)):not(:has(td:nth-child(3)))",
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Öppet"
+      ],
+      "closed": [
+        "Stängt"
+      ],
+      "unknown": [
+        "Snöläggning",
+        "pågår"
+      ],
+      "skip": "^Nedfart$"
+    }
+  },
+  "license": "Resort's own report — Lofsdalens Fjällanläggningar (lofsdalen.com)",
+  "notes": "Lofsdalens eigene Statusseite (/sv/webbkamera-pist, Drupal, serverseitig gerendert) führt drei Tabellen: zwei Lift-Tabellen (9 Lifte: Lången Express, Loffeliften, Snölandet, Toppen Express, Toppen 2, Bergsliften, Skogsliften, Mellanliften, Tvären — passt zur eigenen Angabe 'FAKTA 9 Liftar') und eine Pistentabelle ('Öppna / Stängda nedfarter', 12 Abfahrten). Die Lift-Tabellen haben drei Spalten (Name, Zeit, Status) — die Regel bindet sie über die Zeit-Spalte (td:nth-child(2) mit '9.00'); die Pistentabelle hat zwei Spalten und wird über :not(:has(td:nth-child(3))) gelesen (Kopfzeile 'Nedfart' per skip entfernt). Zwei weitere Matrix-Tabellen ('Öppna / Stängda …' mit x-Spalten) werden ignoriert, weil sie dieselben Namen mit x statt Klartext führen. Statuswort ist 'Öppet' (offen); 'Stängt' geschlossen. Leere Statuszellen (nur &nbsp;, z. B. Toppen Express, Toppen 2 und die meisten Pisten am 14.12.2026) werden als unknown gemeldet, nicht als offen oder geschlossen. 'Snöläggning pågår' (Beschneiung läuft, Piste 7 Parken) ist unknown. Kein Zeitstempel auf der Seite."
+}
