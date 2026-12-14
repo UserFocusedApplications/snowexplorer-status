@@ -1,0 +1,51 @@
+{
+  "id": "katschberg-aineck",
+  "name": "Katschberg-Aineck",
+  "scope": "Kärnten/Salzburg, Österreich — Katschbergbahnen",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/29188395"
+  ],
+  "url": "https://katschi.at/geoeffnete-pisten-liftanlagen.html",
+  "kind": "browser",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.liftout",
+      "name": [
+        "div.liftname span",
+        "text"
+      ],
+      "status": [
+        "div.liftstatus",
+        "@class"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    },
+    "pistes": {
+      "rows": "div.pisteout:not(.titel)",
+      "name": [
+        "div.pistenname span",
+        "text"
+      ],
+      "status": [
+        "div.pistenstatus",
+        "@class"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Katschbergbahnen — Lifte und Pisten live (feratel-Daten)",
+  "notes": "Der Status steckt nicht im Text, sondern in der Klasse: div.liftstatus 'offen a1' gegen 'gesperrt / geschlossen a2', dieselbe Bauform bei den Pisten (div.pistenstatus). Die Kopfzeile heisst div.pisteout titel und traegt kein pistenname - deshalb :not(.titel), sonst zaehlt sie als Piste mit leerem Namen. Die Seite zaehlt oben 11 von 17 Anlagen; die Listen kommen per JavaScript, also kind browser. Liftdaten kommen von feratel ('Stand 14.12.2026 08:57 Uhr'), der Zeitstempel steht im Fliesstext und wird nicht gelesen."
+}
