@@ -1,0 +1,36 @@
+{
+  "id": "saint-pierre-de-chartreuse",
+  "name": "Saint-Pierre-de-Chartreuse - Le Planolet",
+  "scope": "Le Planolet, Saint-Pierre-de-Chartreuse, Isère, Frankreich — betriebener Sektor des OSM-Winter-Sport-Polygons; die stillgelegten Anlagen am Essarts/La Scia haben keine Tafel",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/549189984"],
+  "url": "https://ski-planolet.fr/les-pistes-du-planolet/",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "#Tableau_Pistes div.UnePiste",
+      "name": ["div span:nth-child(2)", "text", "(?i)^(t[ée]l[ée].*)$"],
+      "status": ["span[class^='etat-']", "@class", "etat-([a-z]+)"],
+      "open": ["ouverte"],
+      "closed": ["fermee"],
+      "unknown": ["prevision"]
+    },
+    "pistes": {
+      "rows": "#Tableau_Pistes div.UnePiste",
+      "name": ["div span:nth-child(2)", "text"],
+      "status": ["span[class^='etat-']", "@class", "etat-([a-z]+)"],
+      "open": ["ouverte"],
+      "closed": ["fermee"],
+      "unknown": ["prevision"],
+      "skip": "^t[ée]l[ée]"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Nouvelles Traces en Chartreuse — « Les pistes du Planolet » (ski-planolet.fr)",
+  "notes": "Betreiber-eigene Tafel, serverseitig gerendert: eine Tabelle div#Tableau_Pistes mit 12 Zeilen div.UnePiste, in der Pisten und Lifte gemischt stehen. Pisten tragen einen Farbpunkt (🟢/🔵/🔴) als erstes span, Lifte das Symbol 🚡 und den Namen 'Téléski …'; getrennt wird daher über den Namensanfang 'télé' (Regex im lifts-name bzw. skip in pistes), nicht über ein eigenes Tabellen-Element. Der Status steht ausschliesslich in der Klasse des Status-Spans (etat-ouverte / etat-fermee / etat-prevision); der sichtbare Text wiederholt ihn nur (Ouvert / Fermé). Ein Zeitstempel fehlt auf der Seite. Am 14.12.2026 (Saisonstart laut Seite 19.12.2026) stehen alle 12 Zeilen auf Fermé. In der Saison 2025/26 zeigt ein Archiv-Snapshot vom 05.03.2026 alle 12 Zeilen als etat-ouverte, die Regel kann also 'offen' lesen. Bereich: Die Tafel enthält 5 Lifte und 7 Pisten; der OSM-Bereich way/549189984 (landuse=winter_sports, Name 'Saint-Pierre-de-Chartreuse', Website ski-alpin-chartreuse.com) umfasst 11 aerialway-Wege, davon 5 im Norden um Le Planolet (Cucheron, Gaz, Sauterelle, Seuillet, Écureuils — genau die Lifte der Tafel) und 6 im Süden am Essarts/La Scia (TSF4 Scia, Plattet, Timelles, Uzet, Mickey, Creux de la Neige). Die grossen Anlagen dieses Sektors (TCB des Essarts, TSD6 Combe de l'Ours, Fraisses) sind abgebaut; die TSF4 Scia steht seit März 2020 still und soll laut Gemeinderatsbrief erst ab 2027 wieder laufen. Für die 6 Südanlagen publiziert niemand einen Status, sie bleiben hier bewusst ungenannt statt geraten. zero_open_ok: Le Planolet fährt ausserhalb der Schulferien nur mittwochs, samstags und sonntags 9–17 Uhr, an den übrigen Tagen und abends ist 'alles geschlossen' der Normalfall. Kein Pisten-Schwierigkeitsgrad: er steckt nur im Emoji des Icon-Spans.",
+  "engine_needs": [
+    "Icon-zu-Wert-Abbildung: Die Pistenfarbe steht auf dieser Tafel nur als Emoji (🟢/🔵/🔴) im ersten span. Die Regex-Extraktion eines Feld-Specs kann einen Wert ausschneiden, aber nicht abbilden; ein optionales Mapping {\"🟢\": \"green\", \"🔵\": \"blue\", \"🔴\": \"red\"} würde den Pisten die Schwierigkeit geben, ohne dass jede Quelle ein eigenes Feld dafür erfindet."
+  ]
+}

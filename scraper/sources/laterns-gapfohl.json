@@ -1,0 +1,38 @@
+{
+  "id": "laterns-gapfohl",
+  "name": "Laterns-Gapfohl",
+  "scope": "Laterns-Gapfohl — Laternsertal (Laterns, Furx, Bonacker), Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/539425913"],
+  "url": "https://winter.intermaps.com/laterns/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet", "in Betrieb"],
+      "closed": ["closed", "geschlossen", "außer Betrieb"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet", "in Betrieb"],
+      "closed": ["closed", "geschlossen", "außer Betrieb"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+    }
+  },
+  "license": "Seilbahnen Laterns Ges.m.b.H. — Live-Status des eigenen Pistenplans (laterns.net, intermaps-Karte)",
+  "notes": "Betreiber: Seilbahnen Laterns Ges.m.b.H., laterns.net. Die Betreiber-Seite https://www.laterns.net/winter/angebot/skigebiet bettet den interaktiven Pistenplan als iframe ein (https://winter.intermaps.com/laterns); im HTML der Seite steht kein Status, die Karte holt ihn selbst von https://winter.intermaps.com/laterns/data?lang=de. Daher kind=json auf diesen Endpunkt. Payload: {lifts[], slopes[], routes[], pois{}, lookup{}, lastUpdate}. lifts[] hat 4 Zeilen: '4er Sesselbahn Gapfohl (A)', '6er Sesselbahn Nob (B)', 'Doppelschlepplift Fallenboden (C)', 'Übungslift Gapfohl (D)' — name=popup.title, status=popup.status ('open'/'closed'), Lifttyp=popup.subtitle ('4er Sesselbahn', '6er Sesselbahn', 'Skilift'). Die Betreiber-Seite nennt '5 Lifte'; die fünfte Anlage ist der Zauberteppich im Kinderland (OSM way/452447396 'Kinderland Falba Stuba'), der im Statusfeed nicht geführt wird. Die '11 Lifte' des Queue-Eintrags sind die OSM-Zählung: Overpass liefert innerhalb way/539425913 elf Wege mit aerialway-Tag, davon vier Stationspolygone (Bergstation/Talstation Gapfohl/Nob) und die Sommerrodelbahn (drag_lift, way/658102257); echte Liftlinien sind Sesselbahn Gapfohl, Sesselbahn Nob, Fallenbodenlift (zwei Wege, Doppelschlepplift), Übungslift und der Zauberteppich. slopes[] hat 11 Zeilen: die Pisten 1, 2, 3, 6, 7, 8, 9, 10 und die drei Skirouten 4, 4a, 5. Die Skirouten liegen im slopes[]-Array (type 2617, popup.subtitle 'Skirouten') und haben keine difficulty; deshalb kommt kind aus popup.subtitle statt aus popup.additional-info.difficulty (das bei ihnen fehlt). Der Betreiber führt sie selbst im Pistenplan, sie bleiben daher als Pisten drin. routes[] enthält nur die Naturrodelbahn und wird nicht gelesen. Betriebszeiten laut laterns.net/winter/tarife-betriebszeiten: täglich 08.45–16.15 Uhr, Saison 12.12.2026–29.03.2027; ausserhalb der Betriebszeiten meldet der Feed alles 'closed' — dafür zero_open_ok. Am 14.12.2026 stehen alle 4 Lifte und alle 11 Pisten auf 'closed', lastUpdate 2026-12-13T16:36:56; die Betreiber-Seite zeigt dazu den Hinweis 'Skigebiet derzeit geschlossen!' — der Zustand ist echt, kein Parserfehler."
+}

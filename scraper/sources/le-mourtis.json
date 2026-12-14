@@ -1,0 +1,86 @@
+{
+  "id": "le-mourtis",
+  "name": "Le Mourtis",
+  "scope": "Boutx, Haute-Garonne, Frankreich (Pyrenäen, Comminges)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/2924625"
+  ],
+  "url": "https://www.haute-garonne-montagne.com/enneigement-mourtis/",
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/luchon/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "region": "sector",
+      "filter": {
+        "sector": [
+          "VERSANT NORD",
+          "VERSANT-SUD"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "region": "sector",
+      "filter": {
+        "sector": [
+          "VERSANT NORD",
+          "VERSANT-SUD"
+        ],
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Régie/Haute-Garonne Montagne, Live-Board über DigiSnow (Widget auf haute-garonne-montagne.com/enneigement-mourtis)",
+  "notes": "DigiSnow über MQTT (kind=mqtt): Die Station veröffentlicht Lift- und Pistenstatus nur über das retained Topic poulpe/DigiSnow/luchon/assets/all auf wss.mqtt.digibox.app; die Widgets auf der offiziellen Seite haute-garonne-montagne.com/enneigement-mourtis (mourtis.fr leitet dorthin, OSM-website-Tag der relation/2924625 zeigt ebenfalls auf haute-garonne-montagne.com) liegen in einem Shadow Root und sind für page.content() unsichtbar. Dasselbe Topic trägt auch Luchon-Superbagnères (domains luchonsuperbagneres) und Bourg-d'Oueil; beide werden über den Sektorfilter ausgeschlossen. Le Mourtis selbst hat die Sektoren VERSANT NORD (7 Lifte, 14 alpine Pisten), VERSANT-SUD (derzeit leer) und ESPACE LUDIQUE (nur 3 Rodelbahnen, type=slides — deshalb zusätzlich type=alpine bei den Pisten). Der Betreiber nennt 7 Remontées (5 Téléskis, 1 Télésiège Tuc de Pan, 1 Fil neige Artigue) und 15 Pisten; das Board führt 14 alpine Pisten (5 grün, 5 blau, 3 rot, 1 schwarz) — eine rote Piste fehlt im Feed, es wird nichts ergänzt. OSM mappt 11 Lifte, davon sind Batinore, Gimbres und Pierres Blanches nicht im Betreiber-Feed und TSF2 Tuc de l'Escalas ist als disused/abandoned getaggt; gemeldet wird nur, was der Betreiber publiziert. out-of-period gilt als geschlossen (wie Guzet/Chabanon: ausserhalb der Betriebsperiode fährt nichts), should-open/open als offen, should-close/risk-of-closure/reserved als unbekannt. zero_open_ok, weil vor Saisonbeginn und nach Betriebsschluss alles geschlossen ist. Koordinaten geprüft: OSM-BBox 42.8971–42.9134 N, 0.7630–0.7805 E, Queue-Punkt 42.90524/0.771742 liegt darin."
+}

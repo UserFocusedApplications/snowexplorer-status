@@ -1,0 +1,32 @@
+{
+  "id": "muggenbrunn",
+  "name": "Skizentrum Muggenbrunn",
+  "scope": "Muggenbrunn (Todtnau), Südschwarzwald, Baden-Württemberg, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "relation/9015551"
+  ],
+  "url": "https://www.skizentrum-muggenbrunn.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "extract": {
+    "updated": {
+      "selector": ".elementor-element-c963263",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s*\\d{1,2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": ".elementor-widget-icon-box",
+      "name": [".elementor-icon-box-title", "text"],
+      "status": ["i", "@class"],
+      "open": ["fa-check"],
+      "closed": ["fa-times"],
+      "skip": "^(Flutlicht|Snowpark)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Betriebsstatus des Skizentrums Muggenbrunn (skizentrum-muggenbrunn.de)",
+  "notes": "Quelle ist die Startseite des Betreibers, serverseitig gerendert (WordPress/Elementor), kein JavaScript und keine XHR nötig. Die Statusleiste ist eine Reihe von sieben Elementor-Icon-Boxen (.elementor-widget-icon-box) mit Name (.elementor-icon-box-title) und Font-Awesome-Icon: <i class=\"fas fa-check\"> = offen, <i class=\"fas fa-times\"> = geschlossen. Kein dritter Zustand beobachtet; ein unbekanntes Icon fällt auf unknown zurück. Bestätigt über ein Archiv-Snapshot vom 15.02.2025 (Saisonbetrieb): dort Wasenlift/Snowpark/Zauberteppich = fa-check, Winkellift/Franzosenberg/Köpfle/Flutlicht = fa-times, also ist fa-check die offene und fa-times die geschlossene Kennung. Zwei der sieben Boxen sind keine Lifte: 'Flutlicht' (Flutlichtbetrieb) und 'Snowpark' — beide per skip entfernt, sonst stünden sie als Lifte im Bericht. Es bleiben fünf Anlagen: Wasenlift, Winkellift, Franzosenberg, Köpfle, Zauberteppich; das ist genau die Namenliste, die der Betreiber auch auf /skigebiet/ führt ('6 Skilifte', wobei er Wasen I/II als einen Wasenlift zählt). Die Unterseite /liftstatus/ existiert, ist aber eine leere Elementor-Seite ohne Inhalt (auch im einzigen Archiv-Snapshot vom 21.02.2026) — der Status steht ausschließlich auf der Startseite. Zeitstempel 'Stand TT.MM.YYYY H:MMUhr, ca. x°C, …' steht in einem Text-Editor-Widget (Elementor-ID c963263); die ID ist seitenweit eindeutig, ein fehlender Treffer kostet nur reportedAt, keine Zeile. zero_open_ok ist gesetzt, weil das Brett außerhalb der Saison und nach Betriebsschluss alle Lifte auf geschlossen setzt (aktuell 0/5 offen, Saisonstart laut Betreiber noch nicht erfolgt) — das ist kein Extraktionsfehler. Keine Pistenstatus auf der Seite, daher kein pistes-Block. OSM-Gegenprobe am 14.12.2026 über relation/9015551/full: site=piste, bbox 47.8565–47.8735 N / 7.9035–7.9201 E, Mittelpunkt ≈ 47.8650 N / 7.9118 E — deckt sich mit den Queue-Koordinaten 47.865023 / 7.911836. Die Relation enthält 5 Lift-Ways (Franzosenlift, Winkellift, Köpflelift, Wasenlift I, Wasenlift II) und 13 Pisten-Ways; die Queue-Zahl '11 Lifte' zählt offenbar einen größeren Umkreis mit (Overpass im Bbox 47.840–47.890/7.880–7.945 findet zusätzlich Notschrei, Haldenköpfle und Fördersysteme). Maßgeblich ist das Betreiberbrett mit 5 geführten Anlagen. Namenszuordnung Betreiber → OSM: Franzosenberg = Franzosenlift (way/33196513), Köpfle = Köpflelift (way/33196515), Wasenlift = Wasenlift I + II (way/33196519, way/467564272), Winkellift = Winkellift (way/33196514), Zauberteppich = Zauberteppich (magic_carpet)."
+}

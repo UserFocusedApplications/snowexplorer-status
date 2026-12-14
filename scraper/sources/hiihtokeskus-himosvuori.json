@@ -1,0 +1,37 @@
+{
+  "id": "hiihtokeskus-himosvuori",
+  "name": "Hiihtokeskus Himosvuori",
+  "scope": "Jämsä, Keski-Suomi, Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": ["relation/11497191"],
+  "url": "https://himos.fi/laskettelu/rinneinfo/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fi,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.SlopeData-lift",
+      "name": ["div.Width--7of12", "text"],
+      "status": ["img", "@alt"],
+      "kind": ["div.Width--7of12", "text", "^([^/]+?)\\s*/"],
+      "open": ["Auki"],
+      "closed": ["Suljettu", "Lumetuksessa"]
+    },
+    "pistes": {
+      "rows": "div.SlopeData-slope, div.SlopeData-route",
+      "name": ["div.Width--5of12, div.Width--7of12", "text"],
+      "status": ["img", "@alt"],
+      "kind": ["span.Icon-difficulty", "@class", "Icon-difficulty--(\\w+)"],
+      "open": ["Auki"],
+      "closed": ["Suljettu", "Lumetuksessa"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Himos Ski Resort – operator's own slope and lift report (himos.fi)",
+  "engine_needs": [
+    "html: the page groups lifts and pistes by area (div.SlopeData-area > h2, here Länsirinteet and Pohjoisrinteet); the HTML extractor has no `region` rule (only JSON rules can copy a field into a lift's region), so the area name is lost. A `region_from_ancestor`/`region` selector for HTML would let the app show which side of the hill a lift is on."
+  ],
+  "notes": "Operator page https://himos.fi/laskettelu/rinneinfo/ is a WordPress site (theme himos.fi-theme), no Drupal ski API and no JavaScript needed for the tables: the lift/piste lists are server-rendered, only the status icons are lazyloaded (data-src holds the real file, but the alt attribute already carries the state, so no @data-src regex is needed). Structure: two div.SlopeData-area blocks (Länsirinteet, Pohjoisrinteet); each holds div.SlopeData-slopes with div.SlopeData-slope rows and div.SlopeData-lifts with div.SlopeData-lift rows. Status is img@alt: 'Auki' (open), 'Suljettu' (closed), 'Lumetuksessa' (snowmaking, mapped to closed – a slope under snow guns is not skiable). The page's own counters on 14 Dec 2026 read 0/26 rinnettä and 0/17 hissiä, which matches the extraction exactly: 24 div.SlopeData-slope + 2 div.SlopeData-route (Siirtymärinteet 12 Länsiväylä, 13 Luoteisväylä, counted by the operator among the 26) = 26 pistes, and 17 lifts (the operator's list includes 3 chairlifts, 6 T-bars, 5 platter lifts, 1 rope lift and 2 carpets; OSM relation/11497191 maps 11 of them). Two snowparks (North Park, West Park, div.SlopeData-park) are deliberately not read as pistes. Lift names are the operator's bilingual labels ('Ankkurihissi / T-bar lift 9'); the kind regex keeps the Finnish type ('Ankkurihissi'); the trailing number is the operator's lift id. Piste difficulty comes from span.Icon-difficulty--black|red|blue|green; the two transfer routes carry no difficulty span. No operator update stamp exists on the page (operatorUpdatedAt stays null). zero_open_ok is set because Himos is genuinely fully closed before the 18 Dec 2026 season opening and after the season; today every row is Suljettu or Lumetuksessa. Coordinates checked against the OSM relation: bbox 61.8746–61.8833 N, 25.2956–25.3163 E, centroid 61.879275 N 25.306783 E vs queue point 61.878974 N 25.305932 E."
+}

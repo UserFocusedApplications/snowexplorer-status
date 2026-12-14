@@ -1,0 +1,54 @@
+{
+  "id": "mount-kato-ski-area",
+  "name": "Mount Kato Ski Area",
+  "scope": "Minnesota, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": [
+    "way/713467426"
+  ],
+  "url": "https://mk-trail-n-lift-status-default-rtdb.firebaseio.com/lifts.json",
+  "pistes_url": "https://mk-trail-n-lift-status-default-rtdb.firebaseio.com/trails.json",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "root": "[*]",
+      "name": "name",
+      "status": "status",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "hold"
+      ]
+    },
+    "pistes": {
+      "root": "[*]",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "hold"
+      ],
+      "skip": "^MK Tubing$"
+    }
+  },
+  "zero_open_ok": true,
+  "engine_needs": [
+    "operatorUpdatedAt from a per-row stamp: the feed carries lastUpdated (epoch milliseconds) on every lift and piste, and there is no document-level stamp -- 'updated' takes a single dotted path and dig_one has no wildcard, so no path reaches all rows. Currently omitted and operatorUpdatedAt stays null, which hides that the board is stale (all 10 lifts were last written between 18 Jun and 12 Aug 2026 while the read date is 14 Dec 2026). An 'updated' rule that could take, say, the newest (or oldest) lastUpdated across the extracted rows would let the app show the operator's own freshness."
+  ],
+  "license": "Mount Kato's own live lift & trail status board",
+  "notes": "The operator's snow report (https://mountkato.com/pages/public/mountain/snow-report) renders its rows as 'Loading...' in the HTML and fills them from a Firebase Realtime Database; the readable feed is the public RTDB REST path. https://www.mountkato.com/assets/custom/js/trail-status.js (v=2) reads database.ref('lifts'), ref('trails') and ref('tubingTrails') from the config in /assets/custom/js/firebase-config.js: databaseURL https://mk-trail-n-lift-status-default-rtdb.firebaseio.com, project mk-trail-n-lift-status. No key or auth header is needed; <databaseURL>/lifts.json and /trails.json both answer 200 with world-readable JSON. Both documents are OBJECTS keyed by slug -- {'lift-1': {name, status, lastUpdated}, ...} -- so root '[*]' flattens the top-level object into its values, which is what lets one rule read a map instead of a list. Rows carry name, status and (trails only) difficulty; lifts have no type field, so liftType stays empty. Status vocabulary is the feed's own: 'Open', 'Closed' and 'Hold' (trail-status.js renders Open as success, Hold as a warning, anything else as a danger badge); 'Hold' is listed under unknown so a wind hold never reads as open. zero_open_ok is set: Mount Kato keeps no weekday hours (the page's own weeklyHours leaves Monday-Thursday null, Friday/Saturday 9:30am-10pm, Sunday null) and flips every row to Closed after closing time, so an all-closed run is legitimate. Counts: 10 lifts (Lift 1-8 chairs + Ski Conveyor + Tube Conveyor) and 20 pistes. The trails document holds 21 keys; 'MK Tubing' is the tubing hill (its own tubingTrails collection carries the four lanes), not a ski run, so it is skipped, leaving the operator's 19 trails plus the Sundance Park terrain park, which the operator publishes with a status and a difficulty in the same table. The 2025-2026 page copy is '19 Trails | 8 Chairlifts | 2 Terrain Parks | 2 Conveyor Lifts', which matches the feed (: 8 chairlifts = Lift 1-8, 2 conveyors). Coordinates verified against OSM: way/713467426 is landuse=winter_sports, name 'Mount Kato Ski Area', operator 'Mount Kato LLC', centre 44.1314,-94.0366, bbox 44.1265..44.1364 N / -94.0428..-94.0304 W (queue point 44.130695,-94.035156 sits inside the polygon). The same bbox holds exactly 10 aerialway ways -- chair_lift 'Chair 1'..'Chair 8' and magic_carpet 'Little Beaver Conveyor' + 'Tubing Conveyor Lift', none tagged abandoned -- so the feed and the mapped area are the same 10 installations (the queue's 11 is one more than OSM maps under this operator: Chair 1-8 plus two carpets). State on 2026-12-14: 0/10 lifts and 0/20 pistes, all closed; the operator's own snow report page lists the same ten names (Lift One..Lift Eight, Ski Conveyor, Tubing Conveyor) and its homepage card computes '0/8 Open' from this same liftsInfo block, so all-closed is what the operator publishes today. The rows have not been rewritten since 18 Jun - 12 Aug 2026, i.e. the board predates the season; the status is therefore the operator's last published state rather than a fresh one, it errs closed, and it updates itself the first time the area writes to the database. The mapping was exercised against the engine with the feed's other two words: 'Open' -> open, 'Hold' -> unknown, 'Closed' -> closed, so the open path is not dead."
+}

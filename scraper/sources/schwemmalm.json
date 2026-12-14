@@ -1,0 +1,35 @@
+{
+  "id": "schwemmalm",
+  "name": "Schwemmalm",
+  "scope": "Südtirol, Italien — Ski- und Wandergebiet Schwemmalm, Kuppelwies/Ulten (Ultental bei Meran)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/9470551"],
+  "url": "https://www.merano-suedtirol.it/de/schwemmalm/winter/pisten-lifte.html",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#snowreportlifts .snowreport-item",
+      "name": ["a.snowreport-item__name", "text"],
+      "status": ["span.snowreport-item__icon-open", "@title"],
+      "kind": [".snowreport-item__row > div:nth-child(3) .snowreport__column", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "#snowreportslopes .snowreport-item",
+      "name": [".snowreport-item__name", "text"],
+      "status": ["span.snowreport-item__icon-open", "@title"],
+      "kind": ["div[class*='difficulty-']", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "license": "Ski- und Wandergebiet Schwemmalm, Kuppelwies/Ulten — Lift- und Pistenstatus (Betreibermeldung)",
+  "notes": "Betreiber: Ski- und Wandergebiet Schwemmalm, Kuppelwies 409, 39016 Ulten (UID IT00390210219, info@schwemmalm.com); das Impressum der Seite nennt diese Adresse. www.schwemmalm.com antwortet mit 301 auf www.merano-suedtirol.it/de/schwemmalm/... — die Betreiberseite liegt als Unterseite auf der CMS-Instanz des Tourismusverbands, die Inhalte (Öffnungszeiten, 'Letzte Änderungen', Anlagenliste) sind die des Betreibers. Statusseite ist .../winter/pisten-lifte.html ('Pisten und Lifte', Menüpunkt 'Pisten & Lifte'), verlinkt von der Startseite des Gebiets. Serverseitig gerendert (ASP.NET WebForms, keine JS-Ausführung, kein Login, kein Cookie nötig): curl liefert die komplette Tabelle. Aufbau: vier snowreport-Module mit stabilen Container-IDs — #snowreportlifts (Lifte), #snowreportslopes (Pisten), #snowreportskitracks (Langlaufen), #snowreportslides (Rodelbahnen); die Zeilen-Selektoren sind auf die ersten beiden eingegrenzt, sonst kämen Loipe und Rodelbahn als Lifte/Pisten mit. Innerhalb einer Zeile (.snowreport-item) steht der Status NICHT als Text, sondern im title-Attribut des Icon-Spans: <span title=\"geöffnet\" class=\"snowreport-item__icon-open\"> — dieselbe Klasse für beide Zustände, deshalb status=['span.snowreport-item__icon-open','@title'] und nicht die Klasse. Die Wortliste des Betreibers kennt genau zwei Zustände ('geöffnet' / 'geschlossen'; im ganzen Dokument kommen keine anderen title-Werte vor). Der Name steht bei den Liften in a.snowreport-item__name (die Klasse 'open'/'closed' am <a> ist eine zweite, nicht genutzte Statusquelle), bei den Pisten in span.snowreport-item__name; der Icon-Span darin trägt keinen Text. Typ bei den Liften: dritte Spalte der Zeile ('Sessellift', 'Kabinenbahn', 'Förderband', 'Skilift Kleinskilift'). Schwierigkeit bei den Pisten: div.difficulty-N mit dem Text leicht/mittel/schwer (die Zahl allein wäre kein sprechender kind-Wert). Zählung am 14.12.2026 08:00 CET: 8 Lifte, 8 offen; 16 Pisten, 10 offen — deckungsgleich mit den Zusammenfassungs-Boxen der Seite ('Lifte 8 / 8', 'Pisten 10 / 16'). zero_open_ok, weil das Gebiet täglich 08:30–17:00 fährt und der Abendabruf alle 8 Anlagen als geschlossen sieht (die Lifte stehen dann auf 'geschlossen', wie die Pisten nach Betriebsschluss). Das Markup ist über Jahre stabil und der Inhalt live, nicht statisch: Web-Archive-Snapshots derselben URL zeigen bei identischen Selektoren andere Zahlen (25.02.2024: 7 Lifte/7 offen, 10 Pisten/10 offen; 19.12.2025: 8 Lifte/8 offen, 15 Pisten/9 offen, mit 'Training Schwemmalm' statt der doppelten Skiweg-Zeile). Kein 'updated': die Seite stempelt JEDE Zeile einzeln ('Letzte Änderungen: 13.12.2026 08:40' im snowreport-details-Block), es gibt keinen Stand für das ganze Board; ein einzelner Zeilenstempel als operatorUpdatedAt würde eine Aktualität behaupten, die für die übrigen Zeilen nicht gilt (deshalb reportedAt null). Die Pistenliste enthält zwei Zeilen namens 'Skiweg Schwemmeregg' (eine geschlossen, eine geöffnet — der Betreiber führt sie doppelt, vermutlich zwei Abschnitte); beide bleiben drin, die IDs laufen über den Index. Die Lifttabelle führt 8 Anlagen inklusive drei Förderbändern und dem Übungslift; die OSM-Zählung der Queue nennt 11 Lifte (Teilstrecken bzw. Anlagen ohne Statuszeile). Pisten laut Betreiber 16 (bergfex 15: 'Training Schwemmalm' fehlt auf dem Board, dafür Skiweg Schwemmeregg doppelt). OSM-Gegenprobe: relation/9470551 ist type=site, site=piste, name=Schwemmalm, url www.schwemmalm.info, 37 Wege; Bounding-Box 46.528134/10.903720 bis 46.545820/10.955492, Mittelpunkt 46.536977/10.929606 — genau die Koordinaten der Queue, Lage im Ultental südlich von Kuppelwies, also korrekt.",
+  "engine_needs": [
+    "html 'updated': select_one nimmt nur den ersten Treffer. Bretter, die jede Zeile einzeln stempeln ('Letzte Änderungen: 13.12.2026 08:40' pro Anlage/Piste, kein Board-Stand — Schwemmalm, und viele andere ASP.NET-Schneemeldungen), können so keinen operatorUpdatedAt veröffentlichen: der erste Zeilenstempel ist irgendeine Zeile, nicht der jüngste. Ein Modus 'updated': {'selector': ..., 'pattern': ..., 'newest': true}, der alle Treffer liest und den jüngsten parst, würde das lösen. Nicht blockierend — Status und Zählung sind vollständig."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "porte-puymorens",
+  "name": "Porté-Puymorens",
+  "scope": "Porté-Puymorens, Pyrénées-Orientales, Pyrénées, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/2935724"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=porte-puymorens&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} à \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin neige & ouverture, Porté-Puymorens (Lumiplan) — rapport officiel de l'exploitant Trio Pyrénées",
+  "notes": "Operator's own board. Trio Pyrénées' live page https://trio-pyrenees.com/porte-puymorens/infos-live embeds this exact Lumiplan bulletin in an iframe (station=porte-puymorens, isSoir=false); server-rendered HTML, no JavaScript. OSM check: relation/2935724 is tagged name=Porté-Puymorens, site=piste, 30 ways of which 11 are aerialway; its bbox centre is 42.55213985/1.7965875, matching the queue's 42.55214/1.796588. The 11 OSM ways include 1 disused (Soldats) and 2 abandoned (col de Puymorens, Col) platters, so the operator's 10 listed lifts are consistent. The bulletin is one station in four sector cards (Fontfrede, La Mine, La Vignole, Le village), each with a 'Remontées Mécaniques' div.POI_title followed by its div.liaisons of div.POI_info rows; a separate 'Liaisons' block holds the LINK-type 'Liaison Planeil-Fontfrede' connector, which is neither a lift nor a downhill piste and is excluded by both rules. Names are in span.nom; the row text is name + opening hours and must never be read as status. Status exists only in img[alt='statut ouverture']/@src (there is also a first img_status with alt='statut damage', which is grooming, not opening): lp_runway_trail_opened = open; closed / out_period (Hors période) / on_hold (Arrêt) = closed; scheduled (Prévision) and delayed (Retardé) = unknown. Lift type and piste colour come from img.img_type. 41 rows total = 10 lifts + 30 downhill pistes + 1 connector. Checked 14/12/2026: pre-season, every row out_period; the operator page says the opening date is still to be confirmed. An archived in-season snapshot (23/01/2026) carries 33 opened rows, so the open path is proven. zero_open_ok is set because Lumiplan flips every row to out_period outside operating hours and in the pre/post season."
+}

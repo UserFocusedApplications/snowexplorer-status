@@ -1,0 +1,38 @@
+{
+  "id": "les-houches-saint-gervais",
+  "name": "Les Houches - Saint-Gervais",
+  "scope": "Vallée de Chamonix / Pays du Mont-Blanc, Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5993393"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"LES HOUCHES\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"LES HOUCHES\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouvertures du domaine Les Houches - Saint-Gervais (Lumiplan), publié par la Compagnie du Mont-Blanc",
+  "notes": "Source : le bulletin live officiel de la Compagnie du Mont-Blanc / Mont-Blanc Natural Resort, la même page Lumiplan (station=chamonix) que lisent les sources Brévent/Flégère et Balme-Vallorcine. La carte « LES HOUCHES » existe bien sur ce bulletin et porte les deux blocs POI du domaine : 14 remontées et 43 lignes « Pistes et activités ». Le site de l'exploitant leshouches.montblancnaturalresort.com publie les mêmes données sur /fr/info-live, mais n'y rend qu'une partie des remontées dans le HTML (9 sur 14, le reste est complété côté client) ; le bulletin Lumiplan est rendu côté serveur (aucun JavaScript, aucun cookie) et horodate son contenu (« Mis à jour le 14/12/2026 à 07:54 », lu par span.intro_maj, heure locale de Paris normalisée en UTC par le moteur). La carte est repérée par son titre en majuscules « LES HOUCHES » : la carte météo « Les Houches » en casse mixte ne contient aucun bloc POI et ne peut pas être capturée. Géographie : la relation OSM 5993393 « Les Houches - Saint-Gervais » (site=piste) couvre 45.8698–45.8982 N, 6.7109–6.7881 E, centre 45.884006 / 6.749525 — exactement les coordonnées de la file de queue. Remontées : le bulletin compte 14 installations (TPH Bellevue, TC Prarion, TSD Mélèzes, TS Crozat, TS École, TS Kandahar, TS Maisonneuve, TS Schuss des Dames, TS Voza-Prarion, TK Grands Bois, TK Mont-Blanc, TK Plancerts, Tapis École, TLC Col de Voza) alors que la relation OSM ne mappe que 11 lignes de remontée (Voza-Prarion, Mélèzes, Plancerts, École, Tapis École, Crozat, Coupe du Monde, Mont Blanc, Col de Voza, Schuss des Dames, Grands Bois) ; le décompte de la file (11) vient d'OSM, le bulletin de l'exploitant fait autorité pour l'état. Pistes : le bloc « Pistes et activités » mêle 34 pistes alpines à un snowpark, un boardercross, deux skicamps, trois itinéraires raquettes et trois zones ludiques (43 lignes au total) ; le filtre :has(img.img_type[src*='DOWNHILL_SKIING']) ne garde que les 34 pistes et la couleur vient de image/type/DOWNHILL_SKIING_<COULEUR>.svg. L'état n'existe que dans le nom de fichier de l'icône img[alt='statut ouverture'] : lp_runway_trail_opened = ouvert ; _closed, _out_period et _on_hold = fermé ; _scheduled (« ouverture prévue ») et _delayed = inconnu, une ouverture annoncée n'est pas une remontée ouverte. zero_open_ok est nécessaire : le domaine ferme toutes ses remontées en dehors des heures d'exploitation et le rapport du soir est légitimement à 0 ouverte. Le matin du 14/12/2026 à 07:54, quatre appareils (TC Prarion, TSD Mélèzes, TS École, Tapis École) étaient encore en « scheduled » (inconnu) et les dix autres fermés, ce que le moteur accepte. La variante isSoir=true de la même URL affiche 4 « opened » à 07:55 pour les mêmes appareils encore « scheduled » sur le bulletin du jour : c'est une projection, pas l'état du moment, ne pas l'utiliser comme source."
+}

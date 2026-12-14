@@ -1,0 +1,85 @@
+{
+  "id": "silver-star-mountain-resort",
+  "name": "Silver Star Mountain Resort",
+  "scope": "British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": [
+    "way/476840539"
+  ],
+  "url": "https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/",
+  "lifts_urls": [
+    "https://api.skisilverstar.com/api/v1/dor/lift-trail-report?alphabetical=true"
+  ],
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "region": "sector.name",
+      "filter": {
+        "season": [
+          "winter",
+          "all"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "opening",
+        "opening soon",
+        "coming soon",
+        "tbd"
+      ]
+    },
+    "pistes": {
+      "root": "trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "filter": {
+        "type": [
+          "alpine_trail"
+        ],
+        "include": [
+          true
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "opening",
+        "opening soon",
+        "coming soon",
+        "tbd"
+      ]
+    }
+  },
+  "engine_needs": [
+    "json: accept an epoch integer at extract.updated. Every lift and trail row carries `updated` (e.g. 1797205193), but read_source() nulls any stamp that is not a string, so operatorUpdatedAt stays null although the operator publishes a refresh time on every row."
+  ],
+  "license": "SilverStar Mountain Resort — Lift & Trail Status (skisilverstar.com)",
+  "notes": "The operator's status page https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/ is a client-rendered Gatsby app (no lift name appears in the served HTML). Its live board is filled from the page's own XHR https://api.skisilverstar.com/api/v1/dor/lift-trail-report?alphabetical=true — the same Dor platform Copper Mountain, Snowbird and Mt. Bachelor use, except Silver Star has no agent-friendly Markdown endpoints (both return 404). The response holds sector[] (16), lift[] (10) and trail[] (302, all seasons). Lifts: 10 published rows with status open/closed, type (quad, six_person, gondola, carpet, surface) and sector.name; the 2026-12-13 evening snapshot read 0 open / 10 closed, matching the page's own '0 of 10'. The queue's 11 OSM lifts are 11 ways because OSM maps two separate Adventure Center carpets (180' and 80') where the operator publishes one 'Adventure Centre Carpet'. Trails: the feed is year-round and mixes alpine trails with 85 mountain_bike_trail, 42 cross_country_trail, 19 snowshoe, 12 fat_bike_trail and 7 hiking_trail rows, so the rule filters to type=alpine_trail; the operator also flags four rows include=false (Bannister Terrain Park, Big Dipper - Lower, SilverStar Terrain Park - Main, START Park Terrain Park) that its own totals exclude, so the rule keeps include=true and lands on 133 alpine pistes — exactly the page's '0 of 133 Open Alpine Trails' (all closed on the same snapshot). Difficulty (easiest/more_difficult/most_difficult/extreme) goes into kind. zero_open_ok is set because this is a live operating board: every lift reads closed outside operating hours (Silver Queen alone runs night skiing to 8:30pm), so an all-closed snapshot is legitimate rather than a broken extraction. There is no top-level update stamp; each row carries an epoch `updated` that the engine currently discards, so operatorUpdatedAt is null (see engine_needs). The page also carries a CMS prose block ('5 out of 10 OPEN LIFTS' on the day it was read) that is not the live board and is deliberately not used. Coordinates checked against OSM: way/476840539 is named 'Silver Star Mountain Resort', landuse=winter_sports, and its node centroid is 50.365533, -119.051907 — identical to the queue."
+}

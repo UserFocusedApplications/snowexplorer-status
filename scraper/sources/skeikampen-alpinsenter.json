@@ -1,0 +1,33 @@
+{
+  "id": "skeikampen-alpinsenter",
+  "name": "Skeikampen Alpinsenter",
+  "scope": "Gausdal, Innlandet, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/7561888"],
+  "url": "https://fnugg.no/skeikampen/",
+  "kind": "html",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-modal .item-list li",
+      "name": ["span", "text"],
+      "status": ["", "@class"],
+      "open": ["open", "åpen", "åpent", "åpne"],
+      "closed": ["closed", "stengt"],
+      "unknown": ["on hold", "pending", "planned", "planlagt", "kommende"]
+    },
+    "pistes": {
+      "rows": "#slope-modal .item-list li",
+      "name": ["span", "text"],
+      "status": ["", "@class"],
+      "kind": ["span", "@class", "slope-difficulty-([a-z]+)"],
+      "open": ["open", "åpen", "åpent", "åpne"],
+      "closed": ["closed", "stengt"],
+      "unknown": ["on hold", "pending", "planned", "planlagt", "kommende"]
+    }
+  },
+  "license": "Skeikampen Alpinsenter – heiser og nedfarter (operatørens egen status, levert av fnugg.no)",
+  "notes": "The operator's own status page is https://skeikampen.no/aktiviteter/vinter/loypestatus/alpint-loypeservice/ ('Løypestatus alpint'). It carries no board of its own: a plain GET contains only an iframe to https://www.fnugg.no/widget/resort/?id=32&theme=light and the sentence 'For mer informasjon om løypeforhold, se Skeikampen Alpinsenter på fnugg.no/skeikampen'. That widget URL is a JavaScript shell (no lift names or states in its HTML), so this source reads https://fnugg.no/skeikampen/ — the page the operator embeds and names, which server-renders the whole board. Board shape: two modals, div#lift-modal and div#slope-modal; each holds div.item-list > ul > li, one li per lift/piste, with the state only in the li's class ('open'/'closed') and the label in a span. 11 lift rows, the operator's A–K list: A. Aidonheisen, B. Klessnora, C. Rullebånd, D. Ole Express, E. Skeiheisen, F. Rullebånd, G. Torbjørnheisen, H. Eivindheisen, I. Petterheisen, J. Vinkelheisen, K. Galtenheisen. 21 piste rows, 'Bakke 1 Bestemorbakken' … 'Bakke 21ern', the operator's own numbered list (their 'Fakta' page says 21 nedfarter); rows 9 and 10 are the operator's two Terrengpark runs and are kept because the operator counts them. Piste difficulty comes from the span's class (slope-difficulty-green/blue/red/black) via the regex on @class, the shape the README documents for Lumiplan boards. The modal counters in the same HTML (5/11 heiser, 4/21 nedfarter) agree with the row classes. Lifts run 09:30–16:00 and every lift closes outside operating hours, so zero_open_ok is set. The state sits on the li itself, and 'status_attr': 'class' crashes the engine here (BeautifulSoup hands back an AttributeValueList and interpret() calls .strip()); the row's own class is read with [\"\", \"@class\"] instead, which pick() joins like any other class list. No 'updated' rule: the page's only stamp is 'Sist oppdatert: 13.12.2026 - 09:15 av Elin' (also data-last-updated on the two weather tabs 'På toppen'/'I bunn'), i.e. the weather/conditions tabs, not the lift board, so operatorUpdatedAt stays null rather than claiming a freshness the board does not publish. OSM: relation/7561888 is named 'Skeikampen Alpinsenter' with route=piste, piste:type=downhill, contact:website=https://skeikampen.no/; its node centroid is 61.350555/10.075378, matching the queue's 61.350555/10.075378 verbatim, bbox 61.3383–61.3628 N / 10.0591–10.0917 E. The OSM map extract for that bbox holds exactly 11 aerialway ways — Ole-express (chair), Skeiheisen (chair), Klessnora, Aidonheisen, Torbjørnheisen, Eivindheisen, Petterheisen (platter), Vinkelheisen, Galtenheisen (t-bar) and two Barnebånd (magic_carpet, which the operator labels 'Rullebånd') — so the board's 11 lifts are the area's 11 mapped lifts."
+}

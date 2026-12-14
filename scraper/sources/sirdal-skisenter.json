@@ -1,0 +1,31 @@
+{
+  "id": "sirdal-skisenter",
+  "name": "Sirdal Fjellpark (Sirdal Skisenter)",
+  "scope": "Sirdal, Agder, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/12159133"],
+  "url": "https://fnugg.no/sirdal/",
+  "kind": "html",
+  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-modal li",
+      "name": ["span", "text"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "#slope-modal li",
+      "name": ["span", "text"],
+      "kind": ["span", "@class", "slope-difficulty-([a-z]+)"],
+      "status": ["", "@class"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Sirdal Fjellpark – dagens forhold (operatørens egen status, levert av fnugg.no)",
+  "notes": "Operator: Sirdal Fjellpark (the resort still appears as Sirdal Skisenter in OSM and in the queue), sirdalfjellpark.no. Their FAQ names https://sirdalfjellpark.no/webkameraogforhold/ as the page for 'dagens forhold og status på heiser og løyper', but that page carries only a client-side fnugg popup (ensign-fnugg plugin, #fnugg-popup-root) with aggregate counters and no per-row state in its HTML, so the per-lift/per-piste board is read from the same fnugg resort record's public page, https://fnugg.no/sirdal/ (fnugg resort id 57). That page is server-rendered (no JS needed): two modals hold the whole board, #lift-modal with 10 li rows and #slope-modal with 21, each li carrying ONLY the state word as its class ('open' or 'closed') and one span holding the operator's label. The status selector ['', '@class'] joins the row's class list; the engine's own vocab is not relied on. The two classes were confirmed on live boards where both states occur simultaneously (fnugg.no/trysil, fnugg.no/hemsedal), and the operator page's own all-data app maps status 1/'1'/true/'open' to open in its JS, so 'open' is the operator's own value too. fnugg's JSON endpoint https://api.fnugg.no/get/resort/57 exposes the same rows with numeric status '0'/'1' and aggregate lifts.open/count/closed; it is not used because 0/1 would have to be interpreted, while the HTML already says the word. Current names (operator's own numbering, kept verbatim): lifts 1 - Hølen, 2 - Dobbeltrekket 1, 3 - Dobbeltrekket 2, 4 - Barnebåndet i Ålsheia, 5 - Slettekvævheisen (nr 5), 6 - Dåfjellheisen, 7 - Koblingsheisen, 8 - Stolheisen, 9 - Hulderheimen, 10 - Tautrekket; pistes 1- Huldreheimen - Grønn through 21 - Utveien - Blå (the trailing Norwegian colour is the operator's own label; piste kind is also extracted from span.slope-difficulty-{green|blue|red|black}). The counters in the same page's modals agree with the rows: Åpne heiser 0/10 and Åpne nedfarter 0/21 at the time of writing (14 Dec 2026 07:58 CET, before the 26.12.2026 season opening). zero_open_ok is set because the operator closes every lift outside opening hours (09:30-16:00, 15:30 for the chair before 1 February) and outside the season, so an evening/pre-season run is legitimately all-closed. No 'updated' rule: the only stamp on the fnugg page ('Sist oppdatert: 13.12.2026 - 17:27 av yr.no') is the weather feed's, not the lift board's, so operatorUpdatedAt stays null rather than claiming a timestamp the status rows do not carry. OSM: relation/12159133 is landuse=winter_sports, name 'Sirdal Skisenter', Sinnes, Sirdal, Agder; Nominatim centre 58.9166347/6.8618416, bbox 58.9089602-58.9243047 N / 6.8126088-6.8650291 E, which contains the queue's 58.916632/6.838819. The OSM API map call for that bbox returns 11 aerialway ways (matching the queue's 11 mapped lifts) but only four carry names (Trollekspressen, Ålsheiå fjellheis, Ålsheia x2, Hulderheimen), so OSM is not the lift list; the operator's board numbers 10 lifts, and the two counts differ. The OSM website tag https://sirdal-skisenter.no/ is a parked domain, not the operator. Nothing here needs an engine change."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kope",
+  "name": "Kope",
+  "scope": "Pohorje, Slovenija — Slovenj Gradec, Mislinjska dolina",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "relation/4026597"
+  ],
+  "url": "https://www.snezni-telefon.si/kope",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sl,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "p.last-update",
+      "pattern": "\\d{1,2}\\.\\s*\\d{1,2}\\.\\s*\\d{4}\\.?\\s*\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.row.naprave-content",
+      "context": {
+        "within": "div.accordion-item",
+        "contains": "Naprave"
+      },
+      "name": [
+        "div.col-md-11",
+        "text"
+      ],
+      "kind": [
+        "div.col-md-11",
+        "text",
+        "^(Štirisedežnica|Vlečnica|otroški trak)"
+      ],
+      "status": [
+        "div.col-1 i",
+        "@class"
+      ],
+      "open": [
+        "bi-check"
+      ],
+      "closed": [
+        "bi-x"
+      ]
+    },
+    "pistes": {
+      "rows": "div.row.naprave-content",
+      "context": {
+        "within": "div.accordion-item",
+        "contains": "Proge"
+      },
+      "name": [
+        "div.col-7",
+        "text"
+      ],
+      "status": [
+        "div.col-1 i",
+        "@class"
+      ],
+      "open": [
+        "bi-check"
+      ],
+      "closed": [
+        "bi-x"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Operator's own daily snow report of Gorski center Kope (Vabo d.o.o.), published on the Slovenian Snežni telefon board",
+  "engine_needs": [
+    "prose date rewrite: the board prints 'Zadnjič posodobljeno: 14. 12. 2026. 06:58' (spaces after the dots, and a dot after the year), so the rule reads the stamp but normalise_timestamp cannot parse that shape and operatorUpdatedAt/reportedAt arrive null — same gap as the other dd.mm.yyyy sources.",
+    "value map for piste difficulty: the board shows the colour only as the circle's class (circle-blue = easy, circle-orange = the operator's red runs, circle-black = hard) and a regex capture cannot rename a token, so no difficulty is shipped rather than shipping 'orange'."
+  ],
+  "notes": "Kope (Gorski center Kope, operated by Vabo d.o.o.; 46.5142 N, 15.2208 E on the Pohorje above Slovenj Gradec). The resort's own site publishes totals only: kope.si/sl/smucanje prints '6 / 8 odprtih naprav' and '9.7 KM urejenih prog danes' from /api/resort/conditions ({liftsOpen: 6, liftsTotal: 8, slopesLengthKm: 9.7, reportDatetime: 2026-12-14 06:58:17}), while its per-lift list is a hardcoded array inside the Next.js chunk 1z0dv6yqub-vt.js (module 32499: export 'y', all closed, is the default the component renders; export 'E' is a leftover 3-open variant nothing passes), so that list can never be read as a live status — on 14.12.2026 it showed every Kope lift closed on a morning the resort itself counted 6 of 8 running. The per-lift and per-piste report is on the resort's Snežni telefon page instead: the shared Slovenian snow board, which carries the operator's own notice ('INFORMACIJE IN OBVESTILA Kope' — here 'OBVESTILO: Dnevna smuka: Sedlo, Pungart, Velika Kopa, Pahernik, Kopnik'), links to kope.si and the resort's Facebook/Instagram, and stamps the same minute as kope.si's own API. Server-rendered HTML, no JS: one div.row.naprave-content per device inside div.naprave-container, in four accordion sections (Naprave / Proge / Aktivnosti / Ostalo) whose rows share the same class — hence both rules are scoped with context on div.accordion-item. Without that scope the 14 piste rows, the activities (Tekaška proga, Sankaška proga, Krpljanje) and the Ostalo facilities (Hotel Panorama Kope, Gromovškov dom, Sport Kope rental, Restavracija Pr' Zajcu) would arrive as lifts, and those facilities carry a green check even when nothing runs. Status is the last cell only: i.bi-check = operating, i.bi-x = not; the day/night columns hold the hours and are ignored. The page's own donuts read 6/8 NAPRAVE and 6/14 PROGE and the extraction reproduces both exactly (6 open, 2 closed; 6 open, 8 closed). 8 devices = 4 chairlifts (Kaštivnik, Pungart, Kopnik, Pahernik), 3 surface lifts (Mala Kopa, Velika Kopa, Sedlo) and the Ciciban children's belt; the marketing '13 prog' counts the numbered runs without Ciciban, the board's PROGE table lists 14 incl. Ciciban (1, 1a, 2, 3, 4, 4a, 5, 5a, 5b, 6, 7, 7a, 8, 9). The piste name repeats (Kaštivnik three times, Pahernik three times), so the operator's own run number is kept in the name. OSM relation/4026597 ('Kope', site=piste, bbox 46.4963-46.5321 N, 15.1745-15.2671 E) is the right area — the queue point 46.514196/15.22077 falls inside it and its 11 aerialway members are Kope's own (Kaštivnik, Pungart, Kopnik, Mala Kopa, Velika Kopa, Sedlo and the unnamed chair between Kopnik and Velika Kopa that is Pahernik); the other four OSM drags (Orlica, Velka, Črni vrh, Ribnica 1) are not in the operator's current report and stay unmatched, and the Ciciban belt has no OSM way. zero_open_ok: the report is posted once in the morning and stands as posted, and outside the winter season (and after the night session) a legitimately all-closed board would otherwise be rejected against the previous day."
+}

@@ -1,0 +1,74 @@
+{
+  "id": "planai-hochwurzen",
+  "name": "Planai & Hochwurzen",
+  "scope": "Schladming – Rohrmoos, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341898615"
+  ],
+  "url": "https://www.planai.at/de/info-service/bergbericht/planai_resort_6324",
+  "lifts_urls": [
+    "https://www.planai.at/de/info-service/bergbericht/planai_resort_6324",
+    "https://www.planai.at/de/info-service/bergbericht/hochwurzen_resort_6325"
+  ],
+  "pistes_urls": [
+    "https://www.planai.at/de/info-service/bergbericht/planai_resort_6324",
+    "https://www.planai.at/de/info-service/bergbericht/hochwurzen_resort_6325"
+  ],
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.lift-status-area tr.table-area__table-row--facilities",
+      "name": [
+        "div.table-area__lift-item-title",
+        "text"
+      ],
+      "status": [
+        "span.table-area__status-icon",
+        "@class"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "skip": "^Skischaukel"
+    },
+    "pistes": {
+      "rows": "section.slope-status-area tr.table-area__table-row",
+      "name": [
+        "td:last-child",
+        "text"
+      ],
+      "status": [
+        "span.table-area__indicator",
+        "@class"
+      ],
+      "kind": [
+        "span.table-area__category",
+        "@class",
+        "table-area__category--([a-z]+)"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ]
+    }
+  },
+  "license": "Planai-Hochwurzen-Bahnen GmbH — Bergbericht (Betreibermeldung, planai.at)",
+  "notes": "Betreiber: Planai-Hochwurzen-Bahnen GmbH. Der Bergbericht liegt unter planai.at/de/info-service/bergbericht: die Übersicht /bergbericht zeigt nur Summenkarten, die Lift-/Pistenzellen stehen auf den Detailseiten planai_resort_6324 (Planai) und hochwurzen_resort_6325 (Hochwurzen) — ein Board des Betreibers, zwei Reiter. Beide Reiter werden gelesen (lifts_urls/pistes_urls); eine Seite allein meldet nur die halbe Anlage. OSM: way/341898615 ist landuse=winter_sports 'Planai & Hochwurzen' (Nominatim: Zentrum 47.37547/13.71335, BBox 47.3576–47.3935 / 13.6126–13.7560; der Queue-Punkt 47.377549/13.681732 liegt darin). Der Way ist eine der sechs Außenflächen von relation/8896546 'Schladming Dachstein' (mit Fageralm, Hauser Kaibling, Reiteralm, Galsterberg, Ramsau) — die Quelle schladming-dachstein.json liest für den Regions-Datensatz bereits dieselben zwei Bergseiten über das Regionsportal (schladming-dachstein.at/.../planai_resort_6324 bzw. hochwurzen_resort_6325). Es ist dasselbe feratel-Board und dieselben Zeilen; die Doppelung ist gewollt, weil pro OSM-Objekt ein Bericht gebraucht wird. Markup: feratel-Modul 'facilities-detail', serverseitig gerendert (kein JS, kein XHR nötig); Lifte in section.lift-status-area mit Zeilenklasse table-area__table-row--facilities, Pisten in section.slope-status-area mit table-area__table-row (die Sektion im rows-Selektor ist nötig, sonst kämen die 'Zusatzeinrichtungen' aus section.additional-facilities-area mit). Status steht nur in der Icon-Klasse: span.table-area__status-icon.table-area__indicator--open|--closed|--maintenance (Legende der Seite: geöffnet/geschlossen/Wartung); die Pistenzeile trägt dieselben Klassen auf span.table-area__indicator. Lifttitel: div.table-area__lift-item-title (zusätzlich table-area__table-item-title). Pistenname: letzte Tabellenzelle; die Nummer steht in einer eigenen Spalte und fällt weg — dadurch heißt '37 Rohrmooser-Plateau' und '37a Rohrmooser-Plateau' beide 'Rohrmooser-Plateau', wie schon in schladming-dachstein.json. Pistenschwierigkeit aus span.table-area__category--red|blue|black bzw. --skiroute (regex), Zeilen ohne Farbklasse (Skitour Fastenberg, Nachtskifahren Hochwurzen, Skitouren Aufstiegsspur Hochwurzen, 4-Jahreszeiten-Weg) bleiben kind=null. Gegenprobe mit den Betreiberzählern am 14.12.2026: Planai 'Anlagen (13/14)' und 'Pisten (20/24)', Hochwurzen 'Anlagen (7/8)' und 'Pisten (14/17)' — die Extraktion trifft alle vier Tabellenzahlen exakt (14+8=22 Liftzeilen, 24+17=41 Pistenzeilen). Der Seitenkopf nennt gleichzeitig '20 / 22 geöffnete Anlagen' (passt) und '35 / 42 geöffnete Pisten': die 42 liegt genau eins über den 41 Zeilen beider Tabellen; die fehlende Zeile ist auf der Seite nicht ausgewiesen (vermutlich eine resortweite Verbindungs-/Talabfahrt, die in keiner der beiden Bergtabellen steht — nicht nachgewiesen). Maßgeblich sind die Nenner der Bergtabellen, die exakt zu den Zeilen passen. Kein Betreiber-Zeitstempel auf den Seiten gefunden (kein 'Stand'/'aktualisiert' im Markup) — deshalb kein 'updated', operatorUpdatedAt bleibt null. zero_open_ok: das feratel-Liveboard schaltet nach Betriebsschluss alle Anlagen auf geschlossen (gleiches Modul wie reiteralm.json). Liftttyp liegt nur als Icon-Klasse vor (icon-cable-car, icon-chair-lift usw.) und wird bewusst nicht gelesen — der Bericht braucht nur den Status. Die Queue zählt 11 OSM-Lifte für way/341898615, der Betreiber führt auf beiden Bergen zusammen 22 Anlagen; maßgeblich ist die Betreiberliste (wie bei bad-kleinkirchheim.json vermerkt)."
+}

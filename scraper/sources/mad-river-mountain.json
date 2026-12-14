@@ -1,0 +1,41 @@
+{
+  "id": "mad-river-mountain",
+  "name": "Mad River Mountain",
+  "scope": "Ohio, USA — Zanesfield (Logan County)",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/1263732880"],
+  "url": "https://www.skimadriver.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Mad River Mountain lift and terrain status",
+  "engine_needs": [
+    "html: a way to read a JSON board assigned inline in the page (`FR.TerrainStatusFeed = {...}` in a <script>) as the document root, e.g. `json_script: \"FR.TerrainStatusFeed\"`. Vail Resorts' shared mountain report carries ResortId, Lifts[] and GroomingAreas[].Trails[] with Status and Type per row; the same board is embedded on every Vail property, so one capability would cover them all instead of scraping the rendered DOM (the browser is still needed to pass Akamai).",
+    "A resort-level status that is not a lift row. This operator currently publishes its own summary as text — '0 / 11 Lifts Open' and '0 / 20 trails Open' — while `FR.TerrainStatusFeed.Lifts` and every `GroomingAreas[].Trails` array are empty. The engine can only express that as an empty report kept alive by `allow_no_lifts`, which cannot distinguish 'the operator says nothing is open' from 'the operator published no lift table', and cannot name the 11 lifts the summary counts."
+  ],
+  "notes": "Operator's own Lift & Terrain Status page on the official site, skimadriver.com. www.madrivermountain.com is no longer the operator's domain: a plain GET answers 302 to surveymrs.com (a survey/parking host), so do not follow the bare resort name. Vail Resorts (Peak Resorts before the 2019 acquisition) runs this on its shared platform: Akamai answers every plain HTTP request (page, /dist/*.js, api/PageApi/*, cache.snow.com/api/TerrainApi/GetTerrainStatus) with the 1 867-byte 'system cannot process your request' page, and the tables exist only in the rendered DOM, so kind is browser with wait_for the first lift row instead of networkidle (Queue-it, Forter, Transcend and analytics beacons keep the network busy). The page identifies itself inline: FR.TerrainStatusFeed carries ResortId 31 and GroomingArea Id 230 'MRM'. The public GET on cache.snow.com/api/TerrainApi/GetTerrainStatus is dead — it answers IsSuccessful:false / 'There was a problem getting the terrain status report' with ResortId 0 for SiteId=99, the exact failure documented for Hunter and Keystone — so the rendered document is the only source. When the board is populated the standard Vail selectors apply: 11 lift rows in .liftStatus__lifts__row (the queue's 11 OSM lifts, and the page's own summary reads '0 / 11 Lifts Open'), state as a class on the leading icon (icon-status-open / -closed / -scheduled / -hold) with the second icon naming the lift type, and the name from the first .liftStatus__lifts__row__title span (the second span of the same class holds the hours and would fold into the name); trails in .trailStatus__trails__row with the difficulty in the second icon. State at capture, 2026-12-14 ~08:20 CET: the operator's board is EMPTY — FR.TerrainStatusFeed = {\"ResortId\":31,\"GroomingAreas\":[{\"Id\":230,\"Name\":\"MRM\",\"Trails\":[],\"Lifts\":[]}],\"Lifts\":[],\"IsSuccessful\":true}, the lift and trail panels are style='display: none' with no rows, and the hours page says 'Stay tuned for our opening annoucement 26/27' (no opening date; the mountain is pre-season, so no lift status is published at all). The only numbers on the page are the server-rendered summary '0 / 11 Lifts Open' / '0 / 20 trails Open'. allow_no_lifts is therefore set deliberately so the resort stays in the bundle with an empty, honest report instead of being dropped, and zero_open_ok is set because the operator may close every lift outside operating hours / on weekdays. The 11 lift names are NOT invented here: no per-lift names appear anywhere on the page while the board is empty. Coordinates checked against OSM: way/1263732880, landuse=winter_sports, name='Mad River Mountain', operator='Vail Resorts'; the queue's 40.31657,-83.676353 sits ~30 m from the way's node centroid (40.31632,-83.67639), same resort."
+}

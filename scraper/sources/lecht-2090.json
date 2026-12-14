@@ -1,0 +1,89 @@
+{
+  "id": "lecht-2090",
+  "name": "Lecht 2090",
+  "scope": "The Lecht 2090 — Strathdon, Aberdeenshire, Schottland",
+  "country": "gb",
+  "timezone": "Europe/London",
+  "osmIDs": [
+    "way/1578459456"
+  ],
+  "url": "https://preview.lecht.co.uk/mountain-report?season=winter",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "section.mountain-report-page > ul.lift-status-list > li.lift-guide-item",
+      "context": {
+        "selector": "h3",
+        "contains": "lifts"
+      },
+      "name": [
+        "span",
+        "text"
+      ],
+      "status": [
+        "strong.operation-status",
+        "text"
+      ],
+      "open": [
+        "open",
+        "operating"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "awaiting",
+        "on hold",
+        "to be confirmed",
+        "unreported"
+      ]
+    },
+    "pistes": {
+      "rows": "section.mountain-report-page > ul.lift-status-list > li.lift-guide-item",
+      "context": {
+        "selector": "h3",
+        "contains": "pistes"
+      },
+      "name": [
+        "span",
+        "text",
+        "^([^·]+?)\\s*·"
+      ],
+      "kind": [
+        "span",
+        "text",
+        "·\\s*(Green|Blue|Red|Black)"
+      ],
+      "status": [
+        "strong.operation-status",
+        "text"
+      ],
+      "open": [
+        "open",
+        "operating"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "awaiting",
+        "on hold",
+        "to be confirmed",
+        "unreported"
+      ]
+    },
+    "updated": {
+      "selector": "section.daily-copy small",
+      "pattern": "\\d{1,2} [A-Z][a-z]+ \\d{4}, \\d{2}:\\d{2}"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "The Lecht 2090 — Mountain report (operator's own lift/piste board, lecht.co.uk)",
+  "engine_needs": [
+    "Eine Quelle kann nur eine URL nennen. Der öffentliche Host lecht.co.uk antwortet seit dem 8.12.2026 auf jedem Pfad mit 503 (\"New Website Coming Soon!\"), während dieselbe Seite auf dem Preview-Host des Betreibers live ist. Ein geordnetes Fallback — 'nimm die erste URL, die 200 liefert' — würde den Umzug überstehen, ohne dass die Quelle in der Zwischenzeit ausfällt."
+  ],
+  "notes": "Betreiber ist The Lecht 2090, Strathdon, Aberdeenshire AB36 8YP (A939 zwischen Cockbridge und Tomintoul, östliche Cairngorms) — NICHT Vorarlberg/Österreich, wie die Queue-Zeile (region 'Europa') nahelegt. OSM: way/1578459456 ist das landuse=winter_sports-Polygon 'Lecht 2090' mit contact:website lecht.co.uk, bbox 57.1958–57.2063 N, 3.2644–3.2421 W; die Queue-Koordinate 57.201669,-3.252812 liegt darin. Im Bbox liegen genau 11 aerialway-Wege (Eagle 1, Eagle 2, Osprey, Grouse, Robin rope_tow, Wren rope_tow, Kestrel, Falcon, Harrier, Buzzard, Snowy Owl Chairlift chair_lift) — dieselben 11 Zeilen, die das Board führt (Robin/Wren heißen auf der neuen Seite 'Robin Sunkid'/'Wren Sunkid'). HOST-LAGE: lecht.co.uk liefert seit mindestens 8.12.2026 für jeden Pfad die Holding-Seite 'New Website Coming Soon!' mit HTTP 503 und retry-after 3600 (Wayback: 26.11.2026 noch 200, 8.12.2026 fehlgeschlagen); das alte Board lecht.co.uk/lifts trug als letzten Stand '08/09/2026 at 1.15pm' mit '0 of 11 available lifts' (indexierte Fassung; im Wayback-Snapshot vom 26.01.2025 stand dieselbe Tabelle mit '26/01/2025 at 3.54pm', zwei Lifte 'Opening' — Aufbau: zwei table.table-Blöcke, Status als span.open/.closed). Die neue Seite desselben Betreibers ist unter preview.lecht.co.uk erreichbar (noindex-Staging, <base href=\"https://preview.lecht.co.uk/\">, gleiche Pfade wie die künftige öffentliche Seite) — darum liest diese Quelle vorerst den Preview-Host; sobald die Domain umzieht, gehört die URL auf https://lecht.co.uk/mountain-report?season=winter. Aufbau: serverseitig gerendert, kein JavaScript nötig. Der Bericht ist section.mountain-report-page; darin zwei direkt aufeinanderfolgende ul.lift-status-list, die erste unter <h3>Lifts</h3>, die zweite unter <h3>Pistes</h3> (die Kontext-Regel hängt an der Überschrift, weil beide Listen identisches Markup haben). Dieselbe Liftliste steht zusätzlich in dialog#conditions-lift-detail; der Direktkind-Selektor 'section.mountain-report-page > ul.lift-status-list' schließt sie aus, sonst kämen die Lifte doppelt. Zeile = li.lift-guide-item, Name im span, Status in strong.operation-status. STATUS: der Betreiber hat für 2026/27 noch nichts veröffentlicht — jede Zeile lautet 'Awaiting update' (Klasse status-on-hold, CMS-Status 'onhold', Stamp 9.12.2026, Saisonstart laut snow-forecast.com 19.12.2026, Wochenöffnungszeiten alle 'Closed'). Deshalb 11 Lifte / 11 Pisten 'unknown' und keine erfundene Zahl; sobald der Betreiber Open/Closed schreibt, liest dieselbe Regel sie (open/closed stehen als Statuswörter, 'on hold'/'awaiting' als unknown davor). Pistenzeilen tragen die Schwierigkeit im Namens-Span ('Robin · Green'); die Namens-Regex schneidet sie ab, die kind-Regex liest Green/Blue/Red/Black. zero_open_ok ist gesetzt: The Lecht hängt an Schnee und Wind, ein Tag mit allen Liften zu (und der nächste wieder offen) ist hier normal, nicht der Zusammenbruch, den die Plausibilitätsprüfung sucht — Glenshee steht aus demselben Grund so da. Kein Pisten-Zähler auf der Seite (11 Zeilen = 11 Pisten)."
+}

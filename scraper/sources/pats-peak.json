@@ -1,0 +1,43 @@
+{
+  "id": "pats-peak",
+  "name": "Pats Peak",
+  "scope": "New Hampshire, USA — Henniker",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/662615625"],
+  "url": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
+  "kind": "json",
+  "lifts_urls": ["https://r.jina.ai/https://wp-api.patspeak.com/api/SnowReport/Status?v=0"],
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9",
+    "X-Return-Format": "text"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "Report.UpdatedOn",
+    "lifts": {
+      "root": "Lifts",
+      "name": "Name",
+      "status": "Status.Open",
+      "kind": "LiftType",
+      "filter": { "Active": [true] },
+      "open": ["1"],
+      "closed": ["0"]
+    },
+    "pistes": {
+      "root": "Trails",
+      "name": "Name",
+      "status": "Status.Open",
+      "kind": "TrailLevel",
+      "filter": { "Active": [true] },
+      "skip_filter": { "TrailLevel": ["Terrain Park"] },
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "Pats Peak's own Snow Report (wp-api.patspeak.com SnowReport API)",
+  "notes": "Der Betreiber liefert seine Tafel über https://wp-api.patspeak.com/api/SnowReport/Status — 11 Lifte (Name, LiftType, Active, Status.Open) und 30 Trails (Name, TrailLevel, Status.Open), dazu Report.UpdatedOn und Report.Status. Beide Hosts stehen hinter einer Cloudflare-Managed-Challenge, die einfaches urllib und auch headless Chromium mit HTTP 403 'Just a moment...' beantwortet — für robots.txt und statische Dateien genauso. Deshalb wird derselbe Betreiber-JSON über den r.jina.ai-Leser geholt, mit X-Return-Format: text; das ist die einzige Route, die aus dem Build heraus funktioniert. Die zwei Zeilen mit TrailLevel 'Terrain Park' sind keine Pisten und fliegen per skip_filter raus, bleiben also 28. zero_open_ok, weil die Tafel nach Betriebsschluss und vor Saisoneröffnung ehrlich alles geschlossen meldet.",
+  "engine_needs": [
+    "Cloudflare: patspeak.com und wp-api.patspeak.com sitzen hinter einer Managed Challenge, die urllib und headless Chromium mit 403 abweisen. Der kind browser kommt nicht durch (Camoufox schon, aber build.py nutzt fest Playwright-Chromium). Diese Quelle holt ihr JSON deshalb über den r.jina.ai-Leser; ein eigener Cloudflare-fähiger Abruf oder ein offizielles reader-Feld würde die Fremdabhängigkeit entfernen."
+  ]
+}

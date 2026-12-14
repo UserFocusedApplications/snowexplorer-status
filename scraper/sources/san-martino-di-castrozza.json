@@ -1,0 +1,34 @@
+{
+  "id": "san-martino-di-castrozza",
+  "name": "San Martino di Castrozza",
+  "scope": "Dolomiten, Italien — Trentino, San Martino di Castrozza (Carosello delle Malghe, Prà delle Nasse, Colverde - Rosetta)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/542230191"],
+  "url": "https://sanmartino.com/it/piste-impianti-live-info/impianti-aperti",
+  "pistes_url": "https://sanmartino.com/it/piste-impianti-live-info/piste-aperte",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div[data-locality^=\"L_R_SAN_MARTINO_DI_CASTROZZA_\"] table.default-table tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-child(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Prevista apertura", "Apertura prevista"]
+    },
+    "pistes": {
+      "rows": "div[data-locality^=\"L_R_SAN_MARTINO_DI_CASTROZZA_\"] table.default-table tbody tr",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td.td-state", "text"],
+      "kind": ["td:nth-child(2)", "text"],
+      "open": ["Aperto"],
+      "closed": ["Chiuso"],
+      "unknown": ["In apertura", "Prevista apertura", "Apertura prevista"]
+    }
+  },
+  "license": "Resort's own report — Ski Area San Martino di Castrozza - Passo Rolle (sanmartino.com)",
+  "notes": "Official live board of the Ski Area San Martino di Castrozza - Passo Rolle: https://sanmartino.com/it/piste-impianti-live-info/impianti-aperti (pistes: .../piste-aperte). Unlike the Dolomiti Superski area page (dolomitisuperski.com/it/live-info/impianti/san-martino-di-castrozza-passo-rolle, which answers a plain client with a Cloudflare 403), the operator's own site is server-rendered and answers HTTP 200 to the engine's urllib client — no browser render and no JS needed. ONE BOARD, SEVERAL LOCALITIES: the page carries five tables — 'TUTTI' (all 25 rows), 'San Martino di Castrozza - Carosello delle Malghe' (12 lifts), 'Passo Rolle' (7), 'San Martino di Castrozza - Prà delle Nasse' (4) and 'San Martino di Castrozza - Colverde Rosetta' (2). Each table sits in a div.container with a data-locality attribute; the rows selector is scoped to div[data-locality^=\"L_R_SAN_MARTINO_DI_CASTROZZA_\"], which keeps the three San Martino localities and drops both the Passo Rolle table and the TUTTI duplicate (TUTTI does not carry the prefix). That yields 18 lift rows and 28 piste rows, all inside the OSM winter_sports polygon way/542230191 (bounds 46.233-46.275 / 11.751-11.834); every San Martino lift way is inside it and Passo Rolle (46.30) is outside, so Passo Rolle is deliberately not read — it is a separate sector about 10 km away, not part of this resort. STRUCTURE: per locality a hidden div.container > div.scroll-table > table.default-table; every row has td[1]=number, td[2]=type (Cabinovia, Seggiovia 6 posti, Skilift, Tappeto mobile for lifts; Blu, Rossa, Nera, Percorso sci for pistes), td[3]=name and td[4].td-state with data-state 1/0 and an icon-alt Aperto/Chiuso plus the same word as text. Selectors are attribute-anchored (data-locality prefix), not table ids: the ids embed a deploy hash (tb-lifts-6b1f92ca910d0-1) and do not survive a redesign. CROSS-CHECK: the Dolomiti Superski board for the same carousel (dolomitisuperski.com/it/live-info/impianti/san-martino-di-castrozza-passo-rolle) lists the same rows with the same statuses — Tognola, Scandola, Rododendro, Cigolera, Baby Tognola, Tappeto Baby Tognola, Colbricon Express, Coston andata/ritorno, Valcigolera and Cima Tognola Aperto with Punta Ces Chiuso in the Carosello, and Rolle, Castellazzo, Paradiso, the SKIBUS and the Castellazzo transfer carpet Chiuso with Cimon and Ferrari Aperto on Rolle. That host answers this machine with a Cloudflare 403 (the /widgets/ embed too), so the operator's server-rendered board is the readable copy of the same report. The Trentino snow report (visittrentino.info) is a day or two behind: 15/24 on 12/12. OSM: way/542230191 is landuse=winter_sports, name='San Martino di Castrozza', website=https://www.sanmartino.com; its node centroid is 46.262608,11.79233, exactly the queue point. The queue's 11 mapped lifts undercounts the operator's board — OSM maps 13 aerialway ways (12 distinct lifts, Coston and Prà Nasse mapped as two ways each) while the operator publishes 18 lift rows including three conveyor carpets and the Nasse Park; all 18 are inside the polygon. Status words are the operator's own Aperto/Chiuso; the page currently has only data-state 0/1, the 'In apertura' variants are kept in unknown for the season shoulder. No operator timestamp anywhere on the page (no 'Ultimo aggiornamento'), so reportedAt stays null. Fetched 14 Dec 2026 07:56 CET, before the 08:30 opening, the board already reported 15 open — it holds the operating day's status rather than live gate state, so no zero_open_ok (the evening report does not collapse to zero)."
+}

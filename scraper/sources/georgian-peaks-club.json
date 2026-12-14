@@ -1,0 +1,74 @@
+{
+  "id": "georgian-peaks-club",
+  "name": "Georgian Peaks Club",
+  "scope": "The Blue Mountains (Clarksburg/Thornbury), Grey County, Ontario, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/496731547"
+  ],
+  "url": "https://www.georgianpeaks.com/Winter_Operations/Conditions_Hours",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section:has(h2:-soup-contains('LIFT STATUS')) div.latest-news-content",
+      "name": [
+        "h4 a.latest-news-link",
+        "text"
+      ],
+      "status": [
+        "p[id$='pWidgetBlogPostSummary']",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening day",
+        "opening",
+        "coming soon",
+        "to be announced",
+        "tbd"
+      ]
+    },
+    "pistes": {
+      "rows": "table.styled-table tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2) img",
+        "@src",
+        "/([a-z_]+?)(?:_\\d+)?\\.aspx$"
+      ],
+      "skip": "^(TRAIL:|Hiking Trail|Skinning Trail|Skating Rink)$",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening day",
+        "opening",
+        "coming soon",
+        "to be announced",
+        "tbd"
+      ]
+    }
+  },
+  "license": "Georgian Peaks Club — Conditions & Hours, operator's own report (georgianpeaks.com)",
+  "notes": "Private members-only club (OSM way/496731547, landuse=winter_sports, description 'Private ski club', wikidata Q5548043; Nominatim centre 44.532819 / -80.378018, bbox 44.5247-44.5357 / -80.3816--80.3722, The Blue Mountains, Grey County, Ontario — the queue coordinates are exact). The status board IS public: /Winter_Operations/Conditions_Hours answers 200 to a plain HTTP client with no login, and the same data is linked from the members' Winter Operations page. The site is Sitefinity (Telerik) and server-rendered — no JavaScript, no JSON endpoint, no bot wall; staff hand-edit the page. Two hand-maintained boards on one page: the lift list is a Sitefinity blog-aggregator widget whose heading is 'LIFT STATUS', one div.latest-news-content per lift, name in h4 > a.latest-news-link and the state in the summary paragraph p[id$='pWidgetBlogPostSummary'] ('OPEN', 'CLOSED', or a planned 'OPENING DAY DECEMBER 19'); the trail table is the two side-by-side table.styled-table blocks (they are columns of one list, not day/night copies), 4 cells per row: name, difficulty icon, STATUS, comment. Both widgets live in a page that also carries lodge-hours and facilities widgets of the same classes, so the lift rule is pinned by the 'LIFT STATUS' heading — an unscoped div.latest-news-content would also collect Main Lodge, Guest Services, Marche Cafeteria, West Lodge, Skating Rink, Pool and Courts. 'OPENING DAY …' is a planned opening, so unknown lists 'opening day'/'opening' and is checked before open, or the word 'open' inside 'opening' would make a not-yet-running lift look open. Piste difficulty comes from the difficulty cell's icon filename via getmedia — easy.aspx, difficult.aspx, more_difficult.aspx, extreme_difficulty.aspx, freestyle_1.aspx — hence the regex that also strips the _1 suffix; Gammell's (Chimo) carries the freestyle icon on the operator's own table. skip drops the repeated 'TRAIL: DIFFICULTY: STATUS: COMMENTS' header row and the three non-piste rows the club lists in the same table: Hiking Trail, Skinning Trail and Skating Rink (the last is a rink, not a run); 'Champlain Terrain Park' is kept because the club grades it as a trail (freestyle icon). OPENING DAY is a hand-typed date that drifts from the page banner (h1 says 12/12/26 while the Champlain post says DECEMBER 19), so the date is not read. No 'updated': the only stamp on the page is each blog post's creation date, which still reads October 03, 2024 on posts whose body says 'OPENING DAY DECEMBER 19' — publishing it as operatorUpdatedAt would claim a freshness the board does not have. The club operates 5 lifts (Champlain High Speed Quad, Bay Street Double, Rogers Quad, Minute Mile Quad, Riot Platter) and lists 22 graded trails + the terrain park; the queue's 11 lifts is the OSM aerialway count and includes six aerialway=station ways — an Overpass read of the bbox returns 5 lift lines (Champlain Express, Bay Street Chair, Minute Mile Chair, Roger's Chair, Riot Platter) plus 6 stations, so 5 is the real installation count and the report should not be expected to reach 11. zero_open_ok is set because the club legitimately shows every lift CLOSED before opening day and outside operating hours."
+}

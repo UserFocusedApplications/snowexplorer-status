@@ -1,0 +1,33 @@
+{
+  "id": "la-chapelle-d-abondance",
+  "name": "La Chapelle d'Abondance",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/5763676"],
+  "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    },
+    "pistes": {
+      "rows": "li.item",
+      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
+      "name": ["span.title", "text"],
+      "status": ["span.status", "text"],
+      "open": ["ouverte", "ouvert"],
+      "closed": ["fermee", "ferme"],
+      "unknown": ["preparation"]
+    }
+  },
+  "license": "Portes du Soleil — état des pistes et remontées (SELCA / La Chapelle d'Abondance)",
+  "notes": "Portes du Soleil association page for the village, on the same Woody/snowflake CMS as Avoriaz, Les Gets and Champéry, and server-rendered (no JS needed). The page has one card per sector — Braitaz (2 lifts, 8 pistes) and Crêt-Béni (7 lifts, 18 pistes) — plus a 'Liaisons' card holding the village-to-Torgon link and the Crêt-Béni/La Panthiaz shuttle; rows are filtered by the heading of the card they sit in, so the two liaison rows are deliberately not read as lifts or pistes. Status is the text of span.status: 'Ouverte' / 'Fermée' / 'En préparation' (the class is status open/closed/prepare); preparation stays unknown because a prepared lift is not an open one. The operator page lists 9 lifts and 26 named pistes. The OSM relation has 11 aerialways mapped: those 9 plus Torgon's Tk Conche 2000 and Tk Djeu des Têtes, which sit on the Swiss side and belong to Torgon's own live report (the village page does not publish their status), so they are not reported here rather than guessed. OSM relation centre 46.2908846, 6.8056254 matches the queue coordinates (46.290885, 6.805625). No operator 'last updated' stamp is printed on the page."
+}

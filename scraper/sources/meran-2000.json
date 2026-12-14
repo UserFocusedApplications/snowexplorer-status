@@ -1,0 +1,67 @@
+{
+  "id": "meran-2000",
+  "name": "Meran 2000",
+  "scope": "Meran 2000 – Hafling/Vöran (Avelengo/Verano) über Meran, Burggrafenamt, Südtirol, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/9480447"
+  ],
+  "url": "https://www.meran2000.com/de/infos/live-info/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.ht-livetable div.livetable-item",
+      "context": {
+        "within": "div.ht-livetable",
+        "contains": "Lifte"
+      },
+      "name": [
+        "p",
+        "text"
+      ],
+      "status": [
+        "svg path",
+        "@fill"
+      ],
+      "kind": [
+        "p",
+        "text",
+        "^(Sessellift|Kabinenbahn|Umlaufbahn|Bergbahn|Zauberteppiche)"
+      ],
+      "open": [
+        "#5E7E48"
+      ],
+      "closed": [
+        "#B90738"
+      ]
+    },
+    "pistes": {
+      "rows": "div.ht-livetable div.livetable-item",
+      "context": {
+        "within": "div.ht-livetable",
+        "contains": "Pisten"
+      },
+      "name": [
+        "p",
+        "text"
+      ],
+      "status": [
+        "svg path",
+        "@fill"
+      ],
+      "open": [
+        "#5E7E48"
+      ],
+      "closed": [
+        "#B90738"
+      ]
+    }
+  },
+  "license": "Bergbahnen Meran 2000 AG — Lift- und Pistenstatus (Betreibermeldung, meran2000.com)",
+  "notes": "Betreiberseite: https://www.meran2000.com/de/infos/live-info/ ('Live Info'; deutsch, englisch unter /en/info/live-info/, italienisch unter /it/info/live-info/). Serverseitig gerenderte Nuxt-Seite: die Live-Tabellen stehen als div.ht-livetable bereits im HTML (curl/urllib genügt, kein JavaScript, kein Login); __NUXT_DATA__ ist vorhanden, wird aber nicht gebraucht. Vier Tabellen teilen sich dieselbe Zeilenklasse div.livetable-item: 'Freie Parkplätze' (2), 'Lifte' (8), 'Pisten' (11) und 'Hütten' (15). Die Zeilenselektoren sind deshalb über context.within='div.ht-livetable' plus contains='Lifte' bzw. 'Pisten' auf die beiden Skitabellen eingegrenzt (in_section vergleicht den Text des h4.title der Tabelle). Name: p. Status: es gibt KEINE Textspalte, keine Klasse und kein aria-/title-Attribut — der Zustand steckt ausschließlich in der Füllfarbe des ersten SVG-Pfads (Status-Icon): #5E7E48 (grün, Haken) = offen, #B90738 (rot, X) = geschlossen. Gelesen wird darum ['svg path','@fill']; gleiche Technik wie freesports-arena-dachstein-krippenstein. kind wird aus dem Namenspräfix gezogen (Sessellift/Kabinenbahn/Umlaufbahn/Bergbahn/Zauberteppiche) und ist damit die Anlagenart. Stand 14.12.2026 07:40 CET: 8 Lifte (7 offen, nur Sessellift Mittager geschlossen), 11 Pisten (9 offen, Kesselberg II und Mittager geschlossen) — deckungsgleich mit den Betreiber-Zählern der Seite ('7/8 Lifte', '9/11 Pisten'). Die Lifttabelle führt 8 Anlagen; der Betreiber zählt die 'Zauberteppiche an der Bergstation' als eine Anlage mit. OSM relation/9480447 hat laut Queue 11 gemappte Lifte (direkt in der Relation hängen 6 aerialway-Wege: Bergbahn Meran 2000, Umlaufbahn Falzeben, Mittager, St. Oswald, Kesselberg, Wallpach; Naifjoch und die Teppiche sind nicht als eigene Wege in der Relation) — Board ist die Betreibermeldung, OSM die Geometrie. Koordinaten geprüft: Relations-Bbox-Mittelpunkt 46.6796806/11.257141 stimmt mit der Queue (46.679681/11.257141) überein, Nominatim bestätigt 'Meran 2000, Falzeben, Hafling - Avelengo' (bbox 46.6654–46.6940, 11.2402–11.2960). Kein Betreiber-Zeitstempel auf der Seite (die 'lastUpdate'-Werte im Nuxt-Payload gehören zu CMS-Beschreibungen, nicht zum Live-Status), darum kein updated. zero_open_ok, weil das Gebiet täglich nur ca. 09:00–17:30 fährt und ein Abend-/Nachtlauf sonst als Kollaps gewertet würde."
+}
