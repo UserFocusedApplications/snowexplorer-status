@@ -1,0 +1,76 @@
+{
+  "id": "idre-himmelfjall",
+  "name": "Idre Himmelfjäll",
+  "scope": "Himmelfjället, Idre, Dalarna, Schweden",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": [
+    "way/1486140808"
+  ],
+  "url": "https://www.idrehimmelfjall.se/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.uk-accordion-content.slopes li.uk-text-right span.uk-text-meta",
+      "pattern": "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.uk-accordion-content.lifts li",
+      "name": [
+        "p > span:first-of-type",
+        "text",
+        "^[0-9A-Z]+(?:\\s+[0-9]+)?\\s+(.*)$"
+      ],
+      "status": [
+        "span.status-tag",
+        "text"
+      ],
+      "kind": [
+        "span.lift-tag",
+        "text"
+      ],
+      "open": [
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd"
+      ],
+      "unknown": [
+        "Öppnar",
+        "Stänger",
+        "Preliminär",
+        "Inställd"
+      ]
+    },
+    "pistes": {
+      "rows": "div.uk-accordion-content.slopes li:not(.uk-text-right)",
+      "name": [
+        "p > span:first-of-type",
+        "text",
+        "^[0-9A-Z]+(?:\\s+[0-9]+)?\\s+(.*)$"
+      ],
+      "status": [
+        "span.status-tag",
+        "text"
+      ],
+      "open": [
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd"
+      ],
+      "unknown": [
+        "Öppnar",
+        "Stänger",
+        "Preliminär",
+        "Inställd"
+      ]
+    }
+  },
+  "license": "Idre Himmelfjäll — Aktuellt på fjället (Betreiberbericht)",
+  "notes": "Betreiberseite idrehimmelfjall.se ist serverseitig gerendert (curl). Lifte stehen in div.uk-accordion-content.lifts, Pisten in div.uk-accordion-content.slopes (je li mit p > span:first-of-type = Code+Name und span.status-tag = Stängd/Öppen). Der Lifts-Block hat 12 Zeilen (A-N), der Slopes-Block 31 Zeilen plus eine li.uk-text-right mit dem Uppdaterad-Stempel; :not(.uk-text-right) haelt ihn aus den Pisten. Der Namens-Regex schneidet den Code vor dem Namen ab (A, B, 15 15) — die doppelte 15 bei 'Långstigen' ist ein Operator-Tippfehler. Stand 14.12.2026: alle Lifte und Pisten 'Stängd', Stempel 2026-04-13 08:09 (letzte Aktualisierung am Saisonende; Neueröffnung laut Seite am 18. Dezember) — zero_open_ok, weil die Seite ausserhalb der Saison bzw. vor Saisonstart komplett zu ist und sich am Saisonstart fuellt. Getrennte Anlage von Idre Fjäll (eigene Quelle idre-fjall.json, way/1241932808, ca. 10 km westlich). Queue zaehlt 10 OSM-Objekte."
+}
