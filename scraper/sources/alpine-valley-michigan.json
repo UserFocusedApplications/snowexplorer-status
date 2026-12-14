@@ -1,0 +1,32 @@
+{
+  "id": "alpine-valley-michigan",
+  "name": "Alpine Valley Ski Area (Michigan)",
+  "scope": "Alpine Valley Ski Area, White Lake, Michigan, USA",
+  "country": "us",
+  "timezone": "America/Detroit",
+  "osmIDs": ["way/278930064"],
+  "url": "https://skialpinevalley.com/snow-report/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": ["strong", "text", "^(.*?):?$"],
+      "status": ["", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Opening Soon", "Scheduled", "On Hold", "Delayed", "N/A"]
+    },
+    "pistes": {
+      "rows": "p.trail-access-name",
+      "name": ["strong", "text", "^(.*?):?$"],
+      "status": ["", "text"],
+      "kind": ["img", "@src", "/([a-z]+)\\.png"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Opening Soon", "Scheduled", "On Hold", "Delayed", "N/A"]
+    }
+  },
+  "license": "Alpine Valley Ski Area Michigan — Snow Report (skialpinevalley.com)",
+  "notes": "Betreiber: Alpine Valley Ski Area, White Lake MI (skialpinevalley.com/snow-report/), WordPress-Plugin ski-area-snow-report, serverseitig gerendert. Lifte p.slope-access-name (5 Zeilen: Chair Lift #4, #5, #7, #8, SkyTrak), Pisten p.trail-access-name (14 Zeilen); Terrain-Park-Zeilen p.terrain-park-access-name werden nicht gelesen. Name im strong-Tag mit Doppelpunkt, Status als Text (Open/Closed) in der Zeile. Pisten-Schwierigkeit aus dem img-Dateinamen (beginner/intermediate/advanced/expert). Queue zaehlt 13 OSM-Objekte, der Betreiber fuehrt 5 Lifte. Board am 14.12.2026: 0 von 5 Liften, 0 von 14 Pisten offen (Vorsaison)."
+}
