@@ -7,47 +7,58 @@
   "osmIDs": [
     "way/539220541"
   ],
-  "url": "https://liftradar.eu/json/at/kuehtai.details.json",
-  "kind": "json",
+  "url": "https://kuehtai.info/winter/skigebiet/bahnen-lifte",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "de,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "li.kuehtai-lifts__item",
+      "name": [
+        "span.kuehtai-lifts__name",
+        "text"
+      ],
+      "status": [
+        "span.kuehtai-lifts__status",
+        "text"
+      ],
+      "kind": [
+        "span.kuehtai-lifts__type",
+        "text"
+      ],
       "open": [
-        "open"
+        "offen"
       ],
       "closed": [
-        "closed"
+        "geschlossen"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "unknown": []
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "tr.kuehtai-slopes__item",
+      "name": [
+        "td.kuehtai-slopes__col-name",
+        "text"
+      ],
+      "status": [
+        "td.kuehtai-slopes__col-status",
+        "text"
+      ],
+      "kind": [
+        "td.kuehtai-slopes__col-difficulty",
+        "text"
+      ],
       "open": [
-        "open"
+        "offen"
       ],
       "closed": [
-        "closed"
+        "geschlossen"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "unknown": []
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei at/kuehtai.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Betreiberbericht (kuehtai.info)",
+  "notes": "Betreiber-Board der Kühtai Bergbahnen auf kuehtai.info/winter/skigebiet/bahnen-lifte, serverseitig gerendert. Lifte 12 Zeilen (10 offen), Pisten 33 Zeilen (19 offen) inklusive der vom Betreiber in derselben Tabelle gefuehrten Skiwege, Uebungshaenge, KPark und Nachtskilauf; die Tabelle fuehrt keine Kopfzaehler. Status aus dem sichtbaren Text offen/geschlossen."
 }

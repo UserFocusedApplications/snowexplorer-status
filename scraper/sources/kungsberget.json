@@ -7,47 +7,65 @@
   "osmIDs": [
     "way/1303064789"
   ],
-  "url": "https://liftradar.eu/json/se/kungsberget.details.json",
-  "kind": "json",
+  "url": "https://www.kungsberget.se/skidakning-i-kungsberget/backar-och-vader/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "sv,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table.slopes-table--lifts tbody tr",
+      "name": [
+        "span.bold-text",
+        "text"
+      ],
+      "status": [
+        "span.slopes-status-text",
+        "text"
+      ],
+      "kind": [
+        "td.slopes-table--description",
+        "text"
+      ],
       "open": [
-        "open"
+        "Öppen"
       ],
       "closed": [
-        "closed"
+        "Stängd"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "Öppnar",
+        "Prognos"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table.slopes-table--slopes tbody tr:has(.slopes__legend__icon--green, .slopes__legend__icon--blue, .slopes__legend__icon--red, .slopes__legend__icon--black)",
+      "name": [
+        "span.bold-text",
+        "text"
+      ],
+      "status": [
+        "span.slopes-status-text",
+        "text"
+      ],
+      "kind": [
+        "span.slopes__legend__icon",
+        "@class",
+        "slopes__legend__icon--([a-z]+)"
+      ],
       "open": [
-        "open"
+        "Öppen"
       ],
       "closed": [
-        "closed"
+        "Stängd"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "Öppnar",
+        "Prognos"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei se/kungsberget.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Betreiberbericht (kungsberget.se)",
+  "notes": "Betreiber-Board auf kungsberget.se/skidakning-i-kungsberget/backar-och-vader/, serverseitig gerendert. Lifttabelle 15 Zeilen, deckt sich mit dem Kopfzaehler 0/15. Pisten: 24 farbige Zeilen (gruen/blau/rot/schwarz), deckt sich mit dem Kopfzaehler 0/24; die 12 unnummerierten Snowpark-/Kinderland-/Aktivitaetszeilen (Icon-Klasse --other) sind nicht mitgezaehlt und werden per Selektor ausgeschlossen. Geplante Oeffnungen (Öppnar, Prognos) und leere Statuszellen bleiben unknown, nie offen."
 }

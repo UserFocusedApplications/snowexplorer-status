@@ -7,47 +7,52 @@
   "osmIDs": [
     "way/1121252796"
   ],
-  "url": "https://liftradar.eu/json/it/piani-di-bobbio.details.json",
-  "kind": "json",
+  "url": "https://pianidibobbio.com/it/ski-area/mappa/bobbio-valtorta",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
+    "Accept-Language": "it,en;q=0.8",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Resort's own report",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "#impianti_aperti > div:nth-child(1) table tr:has(span.label)",
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "\\*?\\s*(.+)$"
+      ],
+      "status": [
+        "span.label",
+        "@class"
+      ],
       "open": [
-        "open"
+        "label-success"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "label-important"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "#impianti_aperti > div:nth-child(2) table tr:has(span.label), #impianti_aperti > div:nth-child(3) table tr:has(span.label)",
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "\\*?\\s*(.+)$"
+      ],
+      "status": [
+        "span.label",
+        "@class"
+      ],
+      "skip": "Piste di Fondo|Snowpark|Percorso Ciaspole",
       "open": [
-        "open"
+        "label-success"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "label-important"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei it/piani-di-bobbio.details.json (Lift-fuer-Lift-Endpoint mit 12 Liften und 11 Pisten). Queue zaehlt 14 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel). Aufruf 14.12.2026."
+  "notes": "Betreiberboard ITB - Imprese Turistiche Barziesi, pianidibobbio.com/it/ski-area/mappa/bobbio-valtorta: 12 Lifte und 18 alpine Pisten (Piste 1-18; Piste di Fondo, Snowpark und Percorso Ciaspole per skip entfernt). Status aus span.label-Klasse (label-success offen, label-important zu), Kopfzahlen decken sich mit dem Live-Widget der Startseite (10 aperti su 12, 13 piste aperte von 18). Ersetzt die LiftRadar-Aggregatquelle. Abruf 14.12.2026."
 }

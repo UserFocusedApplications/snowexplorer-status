@@ -1,53 +1,72 @@
 {
-  "id": "le-collet-d-allevard",
-  "name": "Le Collet d'Allevard",
-  "scope": "Isère, FR",
-  "country": "fr",
-  "timezone": "Europe/Paris",
-  "osmIDs": [
-    "way/294939838"
-  ],
-  "url": "https://liftradar.eu/json/fr/le-collet-d-allevard.details.json",
-  "kind": "json",
-  "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+ "id": "le-collet-d-allevard",
+ "name": "Le Collet d'Allevard",
+ "scope": "Isère, FR",
+ "country": "fr",
+ "timezone": "Europe/Paris",
+ "osmIDs": [
+  "way/294939838"
+ ],
+ "url": "https://www.lecollet.com/hiver/skier/infos-pistes/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "fr,en;q=0.8"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "li.item",
+   "context": {
+    "within": "div.info-content.piste-wrapper",
+    "contains": "Remont"
+   },
+   "name": [
+    "span.title",
+    "text"
+   ],
+   "status": [
+    "span.status",
+    "text"
+   ],
+   "open": [
+    "ouverte",
+    "ouvert"
+   ],
+   "closed": [
+    "fermee",
+    "ferme"
+   ],
+   "unknown": [
+    "preparation"
+   ]
   },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
-  "extract": {
-    "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    },
-    "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    }
-  },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei fr/le-collet-d-allevard.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "pistes": {
+   "rows": "li.item",
+   "context": {
+    "within": "div.info-content.piste-wrapper",
+    "contains": "Pistes"
+   },
+   "name": [
+    "span.title",
+    "text"
+   ],
+   "status": [
+    "span.status",
+    "text"
+   ],
+   "open": [
+    "ouverte",
+    "ouvert"
+   ],
+   "closed": [
+    "fermee",
+    "ferme"
+   ],
+   "unknown": [
+    "preparation"
+   ]
+  }
+ },
+ "license": "Le Collet d'Allevard — Infos pistes (lecollet.com, Woody/snowflake CMS)",
+ "notes": "Betreiberseite Infos pistes: serverseitig gerendert, Woody/snowflake-CMS wie Portes du Soleil (Avoriaz/La Chapelle) und daher dieselbe Regel. Die Seite fuehrt Sektorkarten (Malatrait, Pre-rond, Super collet, Fontaine-terre, Super collet / Malatrait), jede mit getrennten Bloecken 'Pistes' (28 Pisten, 5 Sektoren) und 'Remontees mecaniques' (11 Anlagen, 4 Sektoren); die Zuordnung Lift/Piste laeuft ueber die Ueberschrift des Blocks (div.info-content.piste-wrapper), nicht ueber eine Klasse, weil beide Bloecke li.item-Zeilen und den Status 'Fermee'/'Ouverte' tragen. Liftnamen: Tufs, Malatrait, Tapetto, Marmotte, Marmottons, Pre-rond, Claran, Grand collet, Lacs 1, Lacs 2, Grand paul; die Betreiberzaehler (Pistes 0/28, Remontees 0/11) decken sich mit 28+11 Zeilen. Am 14.12.2026 druckt der Seitentext oberhalb des Widgets 'Les informations ... ne sont actuellement pas disponibles sur notre site' und alle Zeilen stehen auf 'Fermee' mit Betriebszeiten 09:00-14:30/16:30 - die Zeilen selbst werden gelesen, der Hinweis ist Prosa des Seitenkoerpers. Queue way/294939838 zaehlt 13 OSM-Objekte; der Betreiber fuehrt 11 Anlagen. LiftRadar hatte 11 Lifte/27 Pisten."
 }

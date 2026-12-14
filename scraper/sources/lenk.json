@@ -1,53 +1,76 @@
 {
-  "id": "lenk",
-  "name": "Lenk - Wallegg",
-  "scope": "Bern, CH",
-  "country": "ch",
-  "timezone": "Europe/Zurich",
-  "osmIDs": [
-    "way/1227291351"
-  ],
-  "url": "https://liftradar.eu/json/ch/lenk.details.json",
-  "kind": "json",
-  "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+ "id": "lenk",
+ "name": "Lenk - Wallegg",
+ "scope": "Bern, CH",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "way/1227291351"
+ ],
+ "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-CH,de;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "#tab-content-35 .facilities-item",
+   "name": [
+    ".facilities-item__title",
+    "text"
+   ],
+   "status": [
+    "span.facilities-item__state-icon + div",
+    "text"
+   ],
+   "context": {
+    "within": ".accordion-collapse",
+    "selector": ".accordion-header",
+    "contains": "Bahnen"
+   },
+   "open": [
+    "Offen"
+   ],
+   "closed": [
+    "Geschlossen",
+    "Ausserbetrieb",
+    "Betriebsferien",
+    "Ruhetag"
+   ],
+   "unknown": [
+    "In Vorbereitung"
+   ]
   },
-  "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
-  "extract": {
-    "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    },
-    "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    }
-  },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei ch/lenk.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "pistes": {
+   "rows": "#tab-content-35 .facilities-item",
+   "name": [
+    ".facilities-item__title",
+    "text"
+   ],
+   "status": [
+    "span.facilities-item__state-icon + div",
+    "text"
+   ],
+   "context": {
+    "within": ".accordion-collapse",
+    "selector": ".accordion-header",
+    "contains": "Pisten"
+   },
+   "open": [
+    "Offen"
+   ],
+   "closed": [
+    "Geschlossen",
+    "Ausserbetrieb",
+    "Betriebsferien",
+    "Ruhetag"
+   ],
+   "unknown": [
+    "In Vorbereitung"
+   ]
+  }
+ },
+ "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten (adelboden-lenk.ch)",
+ "notes": "Betreiberboard Adelboden-Lenk Bergbahnen, serverseitig gerendert, gleiche Seite wie die Gruppenquelle adelboden-lenk (way/665124161). Lenk Bergbahnen und Adelboden-Lenk sind eine Betreibergesellschaft; lenk-bergbahnen.ch leitet auf adelboden-lenk.ch um. Die Seite hat fuenf Gebiets-Tabs (Hauptgebiet Adelboden-Lenk, Lenk Betelberg, Engstligenalp, Elsigen-Metsch, Tschentenalp); dieser Zielpolygon way/1227291351 ist laut OSM-Tags 'Betelberg' und entspricht dem Tab 'Lenk Betelberg' (#tab-content-35, aria-labelledby tab-35). Die Zeilen werden deshalb per rows-Selektor auf dieses Tab begrenzt und zusaetzlich ueber den Accordion-Header (Bahnen 0/12 / Pisten 0/18) getrennt; die Gruppenquelle bleibt unveraendert und behaelt ihren way/665124161. Betelberg fuehrt 12 Bahnen (Lenk - Stoss, Stoss - Leiterli, Lenk - Wallegg, Wallegg - Muelkerblatten, Balmen, Hasler, Leiterli, Mauren, Kleinskilift Mauren, Kleinskilift Stoss, Foerderbaender Swiss Snow Kids Village, Gedecktes Foerderband Kinderland Stoss) und 18 Pisten, deckungsgleich mit den Betreiberzaehlern. Die alte LiftRadar-Quelle fuehrte 18 Lifte/39 Pisten und mischte damit Lifte der Adelbodener Seite (Stand-Xpress, Metschstand, Buehlberg) unter Lenk. Tab-ID 35 ist die CMS-Kennung des Gebiets; falls der Betreiber die Tabs umbaut, muss die ID nachgezogen werden. Stand 14.12.2026: 0 von 12 Bahnen offen."
 }

@@ -7,47 +7,53 @@
   "osmIDs": [
     "way/1577855223"
   ],
-  "url": "https://liftradar.eu/json/it/pescasseroli.details.json",
-  "kind": "json",
+  "url": "https://www.sciareapescasseroli.it/impianti-piste.html",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
+    "Accept-Language": "it,en;q=0.8",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Resort's own report",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table:has(th:nth-child(6)):not(:has(th:nth-child(7))) tr:has(td.text-blu)",
+      "name": [
+        "td.text-blu",
+        "text"
+      ],
+      "status": [
+        "button",
+        "text"
+      ],
       "open": [
-        "open"
+        "Aperta",
+        "Aperto"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "Chiusa",
+        "Chiuso"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table:has(th:nth-child(7)) tr:has(td.text-blu)",
+      "name": [
+        "td.text-blu",
+        "text"
+      ],
+      "status": [
+        "button",
+        "text"
+      ],
       "open": [
-        "open"
+        "Aperta",
+        "Aperto"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "Chiusa",
+        "Chiuso"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei it/pescasseroli.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiberboard Alta Quota srl, sciareapescasseroli.it/impianti-piste.html: zwei Tabellen (6 Lifte mit 6 Spalten, 15 Pisten mit 7 Spalten), Status im Button-Text (Aperta/Chiusa). Ersetzt die LiftRadar-Aggregatquelle. Abruf 14.12.2026: 0/6 Lifte, 0/15 Pisten offen."
 }
