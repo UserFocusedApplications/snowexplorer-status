@@ -1,0 +1,38 @@
+{
+  "id": "big-powderhorn",
+  "name": "Big Powderhorn Mountain Resort",
+  "scope": "Bessemer, Michigan, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": [
+    "way/473859024"
+  ],
+  "url": "https://www.bigpowderhorn.net/mountain-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "tr:has(td.bph-tr__run)",
+      "name": [
+        "td.bph-tr__run",
+        "text"
+      ],
+      "status": [
+        ".bph-tr__status-label",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ]
+    }
+  },
+  "license": "Snow Report / Mountain Report, Big Powderhorn Mountain Resort (Betreiberbericht)",
+  "notes": "WordPress-Board bigpowderhorn.net/mountain-report/ (curl, serverseitig). Pisten: vier Tabellen nach Schwierigkeit (Easiest/Most Difficult/More Difficult/Terrain Parks) mit 47 tr:has(td.bph-tr__run), Status CLOSED/OPEN im .bph-tr__status-label, Namen 47 eindeutig; Betreiberzaehler 'Open Trails 0/47' passt exakt. Lifte: der Betreiber veroeffentlicht nur den Zaehler 'Open Lifts 0/9' ohne Liftzeilen (keine Liftnamen im HTML) — daher allow_no_lifts, Pistenbericht ohne Liftstatus. Queue zaehlt 10 OSM-Liftobjekte."
+}
