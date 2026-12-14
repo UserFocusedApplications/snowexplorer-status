@@ -1,0 +1,51 @@
+{
+  "id": "broken-river",
+  "name": "Broken River Ski Area",
+  "scope": "Broken River Ski Club, Craigieburn Range, Canterbury, Neuseeland",
+  "country": "nz",
+  "timezone": "Pacific/Auckland",
+  "osmIDs": [
+    "way/274760685"
+  ],
+  "url": "https://brokenriver.co.nz/about-br/mountain/snow-report-and-webcam/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en,nz;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "p.update-time",
+      "pattern": "\\d{1,2}:\\d{2}(?:AM|PM),.*?\\d{4}"
+    },
+    "lifts": {
+      "rows": "div.facility",
+      "context": {
+        "within": "div.facilities",
+        "selector": "h5",
+        "contains": "Lifts"
+      },
+      "name": [
+        "span.f-name",
+        "text"
+      ],
+      "status": [
+        "span.f-status",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Standby",
+        "Scheduled",
+        "On hold"
+      ]
+    }
+  },
+  "license": "Snow Report & Webcam, Broken River Ski Club (Betreiberbericht)",
+  "notes": "Betreiberseite brokenriver.co.nz/about-br/mountain/snow-report-and-webcam/ ist serverseitig gerendert (curl). Die Seite fuehrt drei Bloecke div.facilities mit denselben Zeilenklassen (div.facility, span.f-name, span.f-status): 'Lifts', 'Services & Facilities' und 'Road'. Die Quelle liest nur den Block unter der Ueberschrift h5 'Lifts' (context within div.facilities, selector h5, contains Lifts); die anderen beiden Bloecke (Cafe, Parking, Gate etc.) wuerden sonst als Lifte zaehlen. Statuswoerter des Betreibers: Open / Closed. Zeitstempel p.update-time. Stand 03.10.2026 20:43 NZDT: Saison beendet ('Broken River is CLOSED for the season'), alle Lifte Closed, daher zero_open_ok — die Seite fuellt die Statuswoerter ab Saisonstart von selbst. Keine Pistenliste auf der Seite (nur Lifte, Services, Road), daher bewusst ohne Pisten. Der Lifts-Block fuehrt 8 Anlagen; die 13 Closed-Treffer der Seite verteilen sich auf Lifte, Services & Facilities und Road. Queue zaehlt 17 OSM-Objekte."
+}
