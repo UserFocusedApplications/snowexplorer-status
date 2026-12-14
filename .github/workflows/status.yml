@@ -23,7 +23,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
 
@@ -45,7 +45,7 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then
             python scraper/build.py --out v1 --only "${{ inputs.only }}"
           else
-            python scraper/build.py --out v1
+            python scraper/build.py --out v1 --pause 0.15
           fi
 
       - name: Commit what changed
