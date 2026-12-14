@@ -24,7 +24,7 @@
       "unknown": ["scheduled", "opening soon", "hold", "tbd"]
     },
     "pistes": {
-      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!\\s*(?:Nordic|Uphill)\\s*\\|)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*(?!(?:Nordic|Uphill)\\s*\\|)[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
       "flags": "m",
       "open": ["open"],
       "closed": ["closed"],
