@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "espot",
+    "name": "Espot",
+    "scope": "Catalunya, ES",
+    "osmIDs": [
+      "relation/4638630"
+    ]
+  },
+  "timezone": "Europe/Madrid",
+  "operatingDay": "2026-12-14",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-14T15:04:20+00:00",
+  "validUntil": "2026-12-21T15:04:20+00:00",
+  "source": {
+    "name": "Espot",
+    "url": "https://liftradar.eu/json/es/espot.details.json",
+    "provider": "snowexplorer-status",
+    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+  },
+  "counts": {
+    "open": 3,
+    "closed": 2,
+    "unknown": 0,
+    "total": 5
+  },
+  "lifts": [
+    {
+      "id": "espot-0",
+      "name": "Debutants II",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet"
+    },
+    {
+      "id": "espot-1",
+      "name": "Debutants I",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet"
+    },
+    {
+      "id": "espot-2",
+      "name": "TSD Bosc",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chairlift"
+    },
+    {
+      "id": "espot-3",
+      "name": "TSD La Roca",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chairlift"
+    },
+    {
+      "id": "espot-4",
+      "name": "TK La Font",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "drag_lift"
+    }
+  ],
+  "pisteCounts": {
+    "open": 0,
+    "closed": 0,
+    "unknown": 0,
+    "total": 0
+  },
+  "pistes": []
+}

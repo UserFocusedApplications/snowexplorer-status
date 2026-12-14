@@ -1,0 +1,37 @@
+{
+  "id": "bachledka",
+  "name": "Bachledova dolina",
+  "scope": "Prešovský kraj, SK",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": [
+    "relation/14599895"
+  ],
+  "url": "https://liftradar.eu/json/sk/bachledka.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei sk/bachledka.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+}
