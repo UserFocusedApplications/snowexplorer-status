@@ -7,19 +7,19 @@
   "osmIDs": [
     "relation/19938694"
   ],
-  "url": "https://liftradar.eu/json/es/la-molina.details.json",
+  "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Betreiberbericht FGC / Pirineu365 (La Molina, api.pirineu365.cat)",
   "extract": {
     "lifts": {
-      "root": "lifts",
+      "root": "data.skilifts.items",
       "name": "name",
-      "status": "status",
+      "status": "open_status",
       "kind": "type",
       "open": [
         "open"
@@ -28,15 +28,15 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "pending",
+        "preparation"
       ]
     },
     "pistes": {
-      "root": "slopes",
+      "root": "data.skislopes.items",
       "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "status": "open_status",
+      "kind": "type",
       "open": [
         "open"
       ],
@@ -44,10 +44,11 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "pending",
+        "preparation"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/es/la-molina.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://pirineu365.cat/. 16 Lifte mit Status; die Queue zählt 16 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "updated": "data.updated",
+  "notes": "Betreiber-API des eigenen Pirineu365-Webauftritts (FGC, Station 15 = La Molina): /api/v1/web/stations/15/report liefert den Infoneu-Bericht als JSON, dieselbe Quelle, aus der die Statusseite pirineu365.cat/ca/lamolina/en-directe/infoneu/ ihre Tabellen füllt. Die Seite zeigt die Tabellen nur clientseitig; die API ist maschinenlesbar. Lifte data.skilifts.items (16, davon ein gemeinsamer Eintrag für TCB Cadí-Moixeró Tram I + II), Pisten data.skislopes.items (67, Typen Verda/Blava/Vermella/Negra). Kopfzähler der API (Remuntadors 4/16, Pistes 6/67 am 14.12.2026) decken sich mit den Zeilen. updated ist die Betreiberzeit. open_status: open/closed, alles andere (pending) bleibt unknown. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten alles als geschlossen führt."
 }

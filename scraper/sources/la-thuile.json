@@ -7,47 +7,75 @@
   "osmIDs": [
     "relation/5752851"
   ],
-  "url": "https://liftradar.eu/json/it/la-thuile.details.json",
-  "kind": "json",
+  "url": "https://www.lathuile.it/get-impianti?locale=it&location=LA_THUILE&page=1&seasons=WINTER",
+  "kind": "json_html",
+  "html_root": "content",
   "headers": {
-    "Accept": "application/json",
+    "Accept": "application/json, text/javascript, */*; q=0.01",
+    "X-Requested-With": "XMLHttpRequest",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Betreiberbericht La Thuile (lathuile.it)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table.poi-table tbody tr",
+      "context": {
+        "within": "div.table-wrapper",
+        "contains": "Impianti di risalita"
+      },
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        ".slope-status",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-of-type(1)",
+        "@title"
+      ],
       "open": [
-        "open"
+        "OPEN"
       ],
       "closed": [
-        "closed"
+        "CLOSE",
+        "OUT_OF_PERIOD"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "IN_ANTICIPATION"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table.poi-table tbody tr",
+      "context": {
+        "within": "div.table-wrapper",
+        "contains": "Piste da sci"
+      },
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        ".slope-status",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-of-type(1)",
+        "@title"
+      ],
       "open": [
-        "open"
+        "OPEN"
       ],
       "closed": [
-        "closed"
+        "CLOSE",
+        "OUT_OF_PERIOD"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "IN_ANTICIPATION"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/it/la-thuile.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.lathuile.it/. 17 Lifte mit Status; die Queue zählt 17 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiber-Board lathuile.it: die Seite /it/impianti-di-risalita-e-aperture lädt ihre Tabellen per AJAX von /get-impianti?locale=it&location=LA_THUILE&page=1&seasons=WINTER. Antwort ist JSON mit dem fertigen Tabellen-HTML unter content (kind json_html). location=LA_THUILE scoped auf La Thuile; der Sektor La Rosière (location=LA_ROSIERE) liegt in derselben Seite und ist ausgeschlossen. Status nur in der Klasse div.slope-status: OPEN = offen, CLOSE und OUT_OF_PERIOD = geschlossen, IN_ANTICIPATION = geplante Öffnung (unknown). Lifte 18 Zeilen (Queue zählt 17 OSM-Objekte), Pisten 54 Zeilen; Typ/Kategorie aus dem title der ersten Zelle. Kein Betreiber-Zeitstempel in der Antwort. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten alles geschlossen führt."
 }
