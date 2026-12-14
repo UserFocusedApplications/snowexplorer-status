@@ -1,0 +1,44 @@
+{
+  "id": "perfect-north-slopes",
+  "name": "Perfect North Slopes",
+  "scope": "Lawrenceburg, Indiana, USA",
+  "country": "us",
+  "timezone": "America/Indiana/Indianapolis",
+  "osmIDs": [
+    "relation/19915884"
+  ],
+  "url": "https://www.perfectnorth.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "scheduled",
+        "on hold",
+        "delayed"
+      ]
+    }
+  },
+  "license": "Perfect North Slopes — official Snow Report (WordPress ski-area-snow-report plugin)",
+  "notes": "perfectnorth.com/snow-report ist serverseitig gerendert (WordPress-Plugin ski-area-snow-report): 5 Zeilen p.slope-access-name für die Sesselbahnen Blue/Green/Orange/Red/White Chair, Status als Text neben dem Icon (Closed/Open); red-x-32.png = geschlossen. Pisten: der Trail-Access-Block rendert am 14/12/2026 nur einen leeren Fortschrittskreis ohne Zeilen, daher keine Pisten im Bericht (Operator publiziert derzeit keine Pistenliste). Queue zählt 14 OSM-Objekte inkl. Stationen/Tapis."
+}
