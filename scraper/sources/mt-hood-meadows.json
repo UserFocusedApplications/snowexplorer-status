@@ -1,0 +1,67 @@
+{
+ "id": "mt-hood-meadows",
+ "name": "Mt. Hood Meadows",
+ "scope": "Oregon, USA",
+ "country": "us",
+ "timezone": "America/Los_Angeles",
+ "osmIDs": [
+  "way/866496711"
+ ],
+ "url": "https://www.skihood.com/api/weather/poi?include=Lifts",
+ "pistes_url": "https://www.skihood.com/api/weather/trails",
+ "kind": "json",
+ "headers": {
+  "Accept": "application/json",
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "root": "data[*].lifts",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "liftType",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out_of_period"
+   ],
+   "unknown": [
+    "forecast",
+    "scheduled",
+    "on hold",
+    "hold",
+    "pending"
+   ]
+  },
+  "pistes": {
+   "root": "data[*].trails",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "trailLevel",
+   "filter": {
+    "trailType": [
+     "DOWNHILL_SKIING"
+    ]
+   },
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out_of_period"
+   ],
+   "unknown": [
+    "forecast",
+    "scheduled",
+    "on hold",
+    "hold",
+    "pending"
+   ]
+  }
+ },
+ "license": "Mt. Hood Meadows' own mountain report (skihood.com weather API)",
+ "notes": "The mountain-report page (https://www.skihood.com/mountain-report) fills its lift table client-side from /api/weather/poi?include=Lifts (the page's own XHR also asks for Nordic Center, Parking Lots, Access Gates and TERRAIN_PARKS); the grooming-report page (https://www.skihood.com/mountain-report/grooming-report) reads /api/weather/trails. Both answer plain JSON with no token. Lifts sit in data[*].lifts (11 lifts: Buttercup, Daisy, Easy Rider, Ballroom Carpet, Cascade Express, Hood River Express, Mt. Hood Express, Shooting Star Express, Stadium Express, Vista Express, Heather), status in openingStatus (OPEN / CLOSED / FORECAST). FORECAST is a scheduled opening (the page prints 'Scheduled 9AM-4PM' or 'Unlikely less than 50%-Delayed opening'), so it is mapped to unknown rather than open. Trails sit in data[*].trails split over 16 lift-named sectors; the operator's own grooming counter reports 214 rows, of which the feed marks 187 as DOWNHILL_SKIING, 16 as CROSS_COUNTRY_SKIING and 11 as GATE. The piste rule filters DOWNHILL_SKIING (187 alpine runs; the Nordic Center and the Heather Canyon/Super Bowl access gates are not alpine pistes). OUT_OF_PERIOD means the run is not in the season yet and is mapped to closed. The queue's 14 lifts is close to the published 11-lift fleet: the feed carries 11 (including Heather and the Ballroom Carpet), not 14."
+}
