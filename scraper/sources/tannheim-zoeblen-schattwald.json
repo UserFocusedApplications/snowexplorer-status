@@ -1,0 +1,63 @@
+{
+  "id": "tannheim-zoeblen-schattwald",
+  "name": "Tannheim - Zöblen / Schattwald",
+  "scope": "Tannheimer Tal: Tannheim (Neunerköpfle) und Zöblen/Schattwald (Wannenjoch, Rohnenspitze), Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/7721342"],
+  "url": "https://tannheimertal.com/de/live/geoeffnete-anlagen",
+  "kind": "parts",
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "div#collapse-lifts div.item",
+          "context": {"within": "div.items", "selector": "div.header", "contains": "Tannheim"},
+          "name": ["div.name", "text"],
+          "status": ["div.status", "text"],
+          "kind": ["div.icon img", "@alt"],
+          "open": ["Offen"],
+          "closed": ["Geschlossen"],
+          "unknown": ["Geplant", "In Vorbereitung"]
+        },
+        "pistes": {
+          "rows": "div#collapse-slopes div.item",
+          "context": {"within": "div.items", "selector": "div.header", "contains": "Tannheim"},
+          "name": ["div.name", "text"],
+          "status": ["div.status", "text"],
+          "open": ["Offen"],
+          "closed": ["Geschlossen"],
+          "unknown": ["Geplant", "In Vorbereitung"]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "div#collapse-lifts div.item",
+          "context": {"within": "div.items", "selector": "div.header", "contains": "Zöblen"},
+          "name": ["div.name", "text"],
+          "status": ["div.status", "text"],
+          "kind": ["div.icon img", "@alt"],
+          "open": ["Offen"],
+          "closed": ["Geschlossen"],
+          "unknown": ["Geplant", "In Vorbereitung"]
+        },
+        "pistes": {
+          "rows": "div#collapse-slopes div.item",
+          "context": {"within": "div.items", "selector": "div.header", "contains": "Zöblen"},
+          "name": ["div.name", "text"],
+          "status": ["div.status", "text"],
+          "open": ["Offen"],
+          "closed": ["Geschlossen"],
+          "unknown": ["Geplant", "In Vorbereitung"]
+        }
+      }
+    }
+  ],
+  "license": "Tannheimer Tal Tourismus — Geöffnete Anlagen (tannheimertal.com)",
+  "notes": "Betreiber-/Destinationsboard des Tannheimer Tals (tannheimertal.com/de/live/geoeffnete-anlagen), serverseitig gerendert. Drei Regionenblöcke in div#collapse-lifts bzw. div#collapse-slopes, getrennt durch div.header mit div.region (Grän, Tannheim, Zöblen / Schattwald). Das Queue-Ziel relation/7721342 umfasst Tannheim und Zöblen/Schattwald (10 Lifte); der Block Grän (Füssener Jöchle, 5 Lifte) ist ein eigenes Gebiet und wird per context ausgeschlossen. Liftliste Tannheim 6 + Zöblen/Schattwald 4 = 10, deckt sich mit der Queue. Status Text 'Offen'/'Geschlossen' in div.status. Pisten aus div#collapse-slopes gleich gescoped. Board am 14.12.2026: Tannheim 0/6 Lifte offen (Saisonstart 19.12.), Zöblen/Schattwald 0/4 (Saisonstart 25.12.)."
+}
