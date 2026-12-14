@@ -1,0 +1,75 @@
+{
+  "id": "panorama-mountain-resort",
+  "name": "Panorama Mountain Resort",
+  "scope": "Invermere, British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/476844342"
+  ],
+  "url": "https://www.panoramaresort.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lifts-info tbody tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "On-hold",
+        "Delayed",
+        "Race in Progress",
+        "Scheduled",
+        "Hold"
+      ]
+    },
+    "pistes": {
+      "rows": "#trails-info tbody tr:not(.strong)",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2) i",
+        "@class",
+        "lvl-([a-z]+)"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "On-hold",
+        "Delayed",
+        "Race in Progress",
+        "Scheduled",
+        "Hold"
+      ],
+      "skip": "^(Jib Park|Stringer Park|Powder Trail Park)$"
+    }
+  },
+  "license": "Panorama Mountain Resort – Snow Report (panoramaresort.com/snow-report)",
+  "notes": "Betreiberseite snow-report, serverseitig gerendert. Zwei Tabellen in Tabs: #lifts-info (Name|Status|Comment) und #trails-info (Name|Level|Status|Groomed|Comment). Lifte 11 Zeilen inkl. Village Gondola, Little Ripper Carpet, Red Carpet, Silver Platter, Sunbird Chair, Champagne Express, Summit Quad, Monster X Snowcat (Schneekatze); Queue zaehlt 10 OSM-Objekte. Pisten: 145 Datenzeilen, davon 3 Terrain-Park-Zeilen (Jib Park, Stringer Park, Powder Trail Park) per skip entfernt, bleiben 142 alpine Pisten; die 11 Sektionskopfzeilen (tr.strong, colspan=5: Mile One, Discovery Zone, Toby, Sunbird, Champagne, Founder's Ridge, Sun Bowl, Extreme Dream Zone, Summit, Taynton Bowl, Terrain Park) fallen ueber tr:not(.strong) heraus. Schwierigkeit: beginner/intermediate aus lvl-Icon, schwarze Pisten tragen nur flaticon-diamond ohne lvl-Klasse. Status im span.label (success=Open, alert=Closed); 'Race in Progress' ist unknown (Rennsperre, nicht offen). Schwierigkeit aus dem lvl-Klassenteil des Icons in Spalte 2. Abruf 14.12.2026: 9/11 Lifte offen, 18/142 Pisten offen. zero_open_ok, weil ausserhalb der Betriebszeiten alles auf Closed steht."
+}
