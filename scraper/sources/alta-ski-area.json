@@ -1,0 +1,41 @@
+{
+  "id": "alta-ski-area",
+  "name": "Alta Ski Area",
+  "scope": "Little Cottonwood Canyon, Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "way/1023308077"
+  ],
+  "url": "https://www.alta.com/lift-terrain-status",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "decode_escaped_html": true,
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "\"name\":\"(?P<name>[^\"]+)\",\"slug\":\"[^\"]+\",\"capacity\":\\d+,[^{}]*?\"open\":(?P<status>true|false),\"notes\":(?:null|\"[^\"]*\"),\"ordered\":\\d+,\"runs\":\\[",
+      "open": [
+        "true"
+      ],
+      "closed": [
+        "false"
+      ],
+      "unknown": []
+    },
+    "pistes": {
+      "pattern": "\"name\":\"(?P<name>[^\"]+)\",\"slug\":\"[^\"]+\",\"open\":(?P<status>true|false),\"groomed\":(?:true|false),\"difficulty\":\"(?P<kind>[a-z]+)\"",
+      "open": [
+        "true"
+      ],
+      "closed": [
+        "false"
+      ],
+      "unknown": []
+    }
+  },
+  "license": "Alta Ski Area — official Lift & Terrain Status (alta.com)",
+  "notes": "alta.com/lift-terrain-status ist eine Laravel-Seite mit eingebettetem JSON (liftStatus.lifts[], je Lift runs[]; terrainAreas wiederholt dieselben Lifte ohne runs). kind text + decode_escaped_html liest die escaped-Objekte direkt: Lifte nur mit capacity+ordered+runs (5), sonst 20 Duplikate; Pisten an groomed+difficulty (128 = Summe der runs). Status ist der Boolean open (true/false), nicht das Textfeld status ('Groomed' steht auch auf geschlossenen Pisten vor Saisonstart). Am 14/12/2026 0/5 Lifte, 0/128 Pisten (Vorsaison); OSM-Queue zählt 14 Objekte inkl. Stationen/Tapis."
+}
