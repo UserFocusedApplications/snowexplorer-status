@@ -306,7 +306,13 @@ def extract_html(html: str, rule: dict) -> list[dict]:
         # selector would read the name as its status.
         raw_status = pick(node, rule["status"]) if rule.get("status") else ""
         if rule.get("status_attr"):
-            raw_status = node.get(rule["status_attr"], "") or raw_status
+            value = node.get(rule["status_attr"], "")
+            # bs4 returns a list for class and any multi-valued attribute. Handing that to
+            # interpret() crashed with AttributeValueList — two agents hit it and worked around
+            # it with ["", "@class"] instead. Join it here so both spellings behave the same.
+            if isinstance(value, list):
+                value = " ".join(str(part) for part in value)
+            raw_status = value or raw_status
         if rule.get("status_from_ancestor"):
             raw_status = from_ancestor(node, rule["status_from_ancestor"]) or raw_status
         kind = None
