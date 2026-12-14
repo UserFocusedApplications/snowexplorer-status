@@ -1,0 +1,40 @@
+{
+  "id": "ski-lysa",
+  "name": "SKI Lysá",
+  "scope": "Čergov, Prešovský kraj, Slovakia",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": ["way/957531431"],
+  "url": "https://www.skilysa.sk/mapa-strediska/",
+  "kind": "html",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "sk,cs;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.elementor-top-section",
+      "context": {"selector": "section.elementor-top-section:has(h2)", "contains": "Lyžiarske vleky"},
+      "name": ["section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title", "text"],
+      "status": ["div.elementor-container > div.elementor-column:nth-child(4) i", "@class"],
+      "open": ["check_circle"],
+      "closed": ["cancel"],
+      "unknown": ["question-circle"]
+    },
+    "pistes": {
+      "rows": "section.elementor-top-section",
+      "context": {"selector": "section.elementor-top-section:has(h2)", "contains": "Značené zjazdovky"},
+      "name": ["section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title", "text"],
+      "status": ["div.elementor-container > div.elementor-column:nth-child(4) i", "@class"],
+      "open": ["check_circle"],
+      "closed": ["cancel"],
+      "unknown": ["question-circle"]
+    }
+  },
+  "license": "SKI Lysá (skilysa.sk) – mapa strediska, stav lanoviek a zjazdoviek",
+  "engine_needs": [
+    "Report-level status override across pages: the operator's site-wide banner and /otvaracie-hodiny/ (modified 2026-10-31) state that the chairlift Tatrapoma TS-2 is NIE JE V PREVÁDZKE from 1.11.2026 for winter service, while the map page's Stav icon for that row still reads check_circle (the page's own post_modified is 2025-01-06). A row's status can only be read from that row's icon; there is no rule that forces a named row (or all rows) to closed from a notice elsewhere on the site. The report therefore reproduces the operator's last published per-lift state; an override would let the source follow the current notice until the winter board is refreshed."
+  ],
+  "notes": "The operator is SPORTxLysa, s.r.o. and skilysa.sk is its own site; https://www.skilysa.sk/mapa-strediska/ is the operator's resort map with a Stav (status) column. It is a WordPress/Elementor page that server-renders every row — no JavaScript or XHR is needed. Each lift and each piste is one top-level section.elementor-top-section; the table heading ('Lyžiarske vleky a sedačka', 'Značené zjazdovky') is an h2 in its own preceding section, so the rule uses context.selector to find the nearest preceding section that has an h2 and contains the table name — a plain rows selector cannot tell the lift table from the piste table because both use identical markup. The header row ('Dĺžka / Kapacita / Stav') has no inner name section, so its name is empty and the engine skips it. The name is the last column of the row's inner section rather than nth-child(3): the 'Klubová' piste row carries one extra empty column, and :last-child reads all 11 pistes. Status is only the icon in the fourth outer column: material-icons md-check_circle = open, md-cancel = closed for lifts; every piste row carries far fa-question-circle, the operator's own 'no current piste info, ask at the resort' marker (the legend says 'z dôvodu nevyspytateľnosti počasia, aktuálne informácie o zjazdovke vždy priamo v stredisku'), so pistes are reported unknown rather than guessed. Reading @class rather than @data-md-icon is deliberate: the piste marker is a Font Awesome icon with no data-md-icon attribute. State 2026-12-14: 5 lifts (Tatrapoma TS-2, H-60, P-300, H-180, P/F) with 4 check_circle and 1 cancel (H-60), and 11 pistes all unknown. Caveat the next maintainer must know: the page's own WordPress post_modified is 2025-01-06, while the current site-wide banner and /otvaracie-hodiny/ (modified 2026-10-31) say the chairlift is NIE JE V PREVÁDZKE from 1.11.2026 for winter service and the homepage says 'Zimná sezóna 2026/2027 UŽ ČOSKORO'. The icon column is therefore the operator's last published per-lift state, not a live winter board; it is read as published rather than overridden from prose. zero_open_ok is set because the resort closes completely off-season, so a genuine all-closed report must not be blocked by the plausibility guard. OSM check: way/957531431 is a landuse=winter_sports polygon tagged name='Ski Lysá', website=https://www.skilysa.sk/, contact:email=info@skilysa.sk; its nodes span 49.1520378–49.1690681 N, 21.1215114–21.1512445 E, centre 49.160553, 21.136378 — the queue coordinate 49.160615, 21.133519 is ~210 m away, the same resort above Drienica (Sabinov district, Prešov region, Slovakia — not Czechia). A 3 km OSM extract holds exactly the queue's 12 aerialway ways: the resort's five (TS-2, H-60, P-300, H130/H-180, P/F plus the second P/F and the disused Transporta VL-500) and four more above Drienica village; the operator runs four vleky and one sedačka."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "seefeld-gschwandtkopf",
+  "name": "Seefeld - Gschwandtkopf",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/642545662"
+  ],
+  "url": "https://www.seefeld.com/de/gschwandtkopf-seefeld.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"AWi94G_state\">.*?<p class=\"AWi94G_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"_7ULc8a_title\">.*?<span>(?P<name>[^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ]
+    },
+    "pistes": {
+      "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ]
+    },
+    "updated": {
+      "selector": "div.CeBJnq_footer",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}, \\d{2}:\\d{2}"
+    }
+  },
+  "license": "Region Seefeld – Tirols Hochplateau (seefeld.com), Statusmeldung der Gschwandtkopflifte (Schneider GmbH & Co. KG)",
+  "notes": "OSM: way/642545662 'Seefeld - Gschwandtkopf', landuse=winter_sports, operator 'Schneider GmbH & Co. KG', website https://www.skigebiet-seefeld.at/ — über die OSM-API geprüft; 26 Knoten, Bounding-Box 47.30873–47.32564 / 11.16073–11.18244, Zentrum 47.31935/11.17417. Der Queue-Punkt 47.318958/11.173864 liegt innerhalb der Fläche. BETREIBER: Die eigene Domain skigebiet-seefeld.at führt nur eine Aggregat-Ampel im Kopfbereich ('Gschwandtkopf Lifte: Geöffnet', 'Sonnenalm: Geöffnet') und auf /lifte-pisten lediglich Öffnungszeiten und Preise, keine Liftzeilen. Die einzige per-Lift-/Pisten-Meldung veröffentlicht die Gschwandtkopf-Gebietsseite der Region Seefeld (https://www.seefeld.com/de/gschwandtkopf-seefeld.html, Abschnitt 'Status Lifte & Pisten'); sie wird aus demselben Betreiber-Datensatz gespeist (RSC-Prop allFacilities, region='Gschwandtkopf', mit lastUpdate). Deshalb diese Seite statt der Betreiberdomain. ABGRENZUNG: Seefeld bündelt fünf Gebiete unter der Regionsmarke (Rosshütte, Gschwandtkopf, Katzenkopf Leutasch, Geigenbühel, Birkenlift); die Gebietsseite enthält ausschließlich Gschwandtkopf, der regionsweite Pistenbericht (pistenbericht.html) würde ohne Filter alle Gebiete liefern. EXTRAKTION: Status und Name stehen in zwei aufeinanderfolgenden Geschwister-divs ohne Zeilen-Wrapper (div.AWi94G_state → p.AWi94G_label 'Geöffnet'/'Geschlossen', direkt danach div._7ULc8a_title mit span-Namen; Pisten analog UCcJVq_state → aeJBAG_title, Schwierigkeit in M9bnMW_label 'Leicht'/'Mittel'/'Schwer'). kind=text matcht deshalb Status→Name-Paare im Roh-HTML; die Klassennamen sind CSS-Module-Hashes und können bei einem Deployment wechseln. ZÄHLUNG am 14.12.2026: 10 Lifte (4 offen, 6 geschlossen) und 10 Pisten (0 offen, 10 geschlossen). Der regionsweite Pistenbericht listet für Gschwandtkopf 11 Lifte — zusätzlich 'Übungslift Sportalm' (geschlossen) —, die Gebietsseite lässt ihn weg; OSM hat im Polygon 12 aerialway-Ways (darunter ein unbenanntes Fragment und Stations-Ways), also sind 10 von 12 erwartbar. Der Zeitstempel div.CeBJnq_footer steht direkt unter der Liftliste und trägt den jeweils aktuellen Betreiberstand ('Zuletzt aktualisiert am TT.MM.JJJJ, HH:MM Uhr').",
+  "engine_needs": [
+    "html: Status und Name als aufeinanderfolgende Geschwister ohne Zeilen-Wrapper. Die Engine kann mit pick() nur Nachfahren einer Zeile lesen; ein Feld wie name_from_next_sibling (oder eine Zeilengruppierung, die sechs aufeinanderfolgende divs zu einer Zeile zusammenfasst) fehlt. Deshalb musste dieser Quelltext als kind=text mit Regex auf dem Roh-HTML geschrieben werden. Mit einem solchen Feld ließe sich der regionsweite Pistenbericht (https://www.seefeld.com/de/pistenbericht.html) direkt per CSS lesen — inklusive 'Übungslift Sportalm', den die Gebietsseite nicht führt (11 statt 10 Lifte).",
+    "text: text-Regeln kennen weder context noch skip. Ein einzelner Gebietsblock einer Mehrgebietsseite (Seefeld: Rosshütte, Gschwandtkopf, Katzenkopf, Geigenbühel) lässt sich damit nicht eingrenzen; nur eine bereits gebietsweise Seite wie gschwandtkopf-seefeld.html ist lesbar. context auch für text würde den regionsweiten Bericht mit einem Regelwerk bedienbar machen.",
+    "html/updated: updated liest nur den ersten Treffer der Seite. Der regionsweite Pistenbericht führt vier getrennte 'Zuletzt aktualisiert'-Stempel (einen je Gebiet); die Gebietsseite hat nur einen, deshalb ist das hier unkritisch."
+  ]
+}

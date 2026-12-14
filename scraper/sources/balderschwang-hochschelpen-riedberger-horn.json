@@ -1,0 +1,36 @@
+{
+  "id": "balderschwang-hochschelpen-riedberger-horn",
+  "name": "Balderschwang – Hochschelpen/Riedberger Horn",
+  "scope": "Balderschwang, Hörnerdörfer, Allgäu, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/660211219"
+  ],
+  "url": "https://www.skigebiet-balderschwang.de/lifte/",
+  "pistes_url": "https://www.skigebiet-balderschwang.de/pisten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.container-lifte table tr",
+      "name": ["td:nth-child(2)", "text", "^(?:\\([^)]*\\)\\s*)?(.+)$"],
+      "status": ["td:nth-child(5)", "text"],
+      "open": ["Geöffnet"],
+      "closed": ["Geschlossen"]
+    },
+    "pistes": {
+      "rows": "div.container-pisten table tr",
+      "name": ["td:nth-child(2)", "text", "^(?:\\([^)]*\\)\\s*)?(.+)$"],
+      "status": ["td:nth-child(4)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "open": ["Geöffnet"],
+      "closed": ["Geschlossen"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Lift- und Pistenstatus der Bergbahn- und Skilift Balderschwang Betriebs GmbH & Co. KG (skigebiet-balderschwang.de)",
+  "notes": "Quelle sind die beiden Statusseiten des Betreibers, serverseitig gerendert (WordPress/Elementor, Shortcode-Tabellen; kein JavaScript, keine XHR/JSON nötig, per curl und urllib identisch). /lifte/ enthält genau eine Tabelle div.container-lifte mit 11 Zeilen (A Schelpenbahn, B Hochschelpenbahn, C Schwarzenberglift, D Gelbhansekopflift, E Riedbergerhornbahn, F Höflealplift, G Gschwendlift 1, H Gschwendlift 2, I Raubachlift, J Angerlift, K Schwabenhoflift). /pisten/ enthält eine Tabelle div.container-pisten mit 35 Pistenzeilen. Jede Zeile hat 4-5 td: Icon (i.fas.fa-circle.open/.closed), Name im <b> mit vorangestelltem Code in Klammern ('(A)', '(1)'), bei Pisten die Schwierigkeit (Experte/Fortgeschrittene/Anfänger) und als letzte Zelle den Statustext 'Geöffnet'/'Geschlossen'; gelesen wird der Statustext, nicht die Icon-Klasse. Der Klammer-Code wird per optionalem Regex aus dem Namen entfernt (liftradar/bergfex führen dieselben Kürzel: 'A Schelpenbahn'), ohne Klammer greift der Regex auf den ganzen Namen zurück, damit ein Formatwechsel keine Zeilen verschluckt; Pisten behalten ihre Nummer im Namen ('1 FIS Standard Strecke'), genau wie Brauneck. Die Seite trägt keinen Zeitstempel ('Letzte Aktualisierung'/Stand fehlt im gesamten HTML), daher kein updated-Feld; reportedAt bleibt null. zero_open_ok ist gesetzt, weil der Betrieb in der Vorsaison nur am Wochenende läuft (12.–13.12.) und das Brett an Wochentagen auch alle 11 Anlagen auf 'Geschlossen' setzen kann — das ist kein Extraktionsfehler. OSM-Gegenprobe am 14.12.2026 über api.openstreetmap.org/api/0.6/map im Bbox 10.080–10.155 E / 47.435–47.475 N: 11 Personen-Lifte (3 chair_lift, 6 t-bar, 2 platter) mit exakt den Namen des Bretts, dazu eine Materialbahn Stöckalpe (aerialway=goods); die von der Queue genannten '12 Lifte' zählen diese Materialbahn mit, das Statusbrett führt sie nicht (und die Betreiber-Startseite zählt das Snowtubing zu ihren 12 'Liftanlagen'). way/660211219: bbox 47.4405–47.4674 N, 10.0899–10.1471 E, Centroid 47.455396/10.110451 = exakt die Queue-Koordinate. Grasgehren/Riedberger Horn auf der Nordseite ist ein eigener Betreiber mit eigener Meldung und nicht Teil von way/660211219. Stand 14.12.2026, 07:39 CET: 2 von 11 Liften offen (A Schelpenbahn, F Höflealplift), 1 von 35 Pisten offen (3 Köpfleabfahrt); die Startseite meldet dieselben Zähler (Lifte 2/11, Pisten 4/38 km)."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "savognin",
+  "name": "Savognin",
+  "scope": "Savognin — Surses, Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/6720604"
+  ],
+  "url": "https://winter.intermaps.com/savognin_bivio_albula/snow-report/20039?lang=de",
+  "kind": "html",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml",
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.resort-detail--lift",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "kind": [
+        "img:nth-of-type(2)",
+        "@src",
+        "lifts/([a-z_-]+)\\.png"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb",
+        "ausser Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "teilweise geöffnet",
+        "unbekannt",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "rows": "div.resort-detail--slope:has(img[src*=\"/snow_report/slope/\"])",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "kind": [
+        "img:nth-of-type(2)",
+        "@src",
+        "slope/([a-z]+)\\.png"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb",
+        "ausser Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "teilweise geöffnet",
+        "unbekannt",
+        "keine Meldung"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Savognin Bergbahnen AG — intermaps-Wintersportbericht (winter.intermaps.com/savognin_bivio_albula), eingebettet auf valsurses.ch/de/savognin",
+  "notes": "The operator is Savognin Bergbahnen AG; its own site is https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen-winter (the winter sports report is also at https://valsurses.ch/wispo). Both embed the intermaps board https://winter.intermaps.com/savognin_bivio_albula in an iframe — that board is the operator's own report system, not a third-party aggregator. IMPORTANT: the board covers THREE areas in one map (Savognin, Bivio, Albula). Its whole-board feed https://winter.intermaps.com/savognin_bivio_albula/data?lang=de returns 16 lifts and 41 slopes, i.e. Savognin's 12/25 plus Bivio's 4/16 (Camon, Tua, Al Cant, Zauberteppich) — reading it unfiltered would show a skier Bivio's lifts under Savognin. The per-resort report used here is the board's own 'snow report' popup page (the widget links /<map>/snow-report/<resortId>?lang=de from openSnowReport in map.8b4f8efc35045f770381.js). Resort id 20039 is Savognin: the page's <h2> reads 'Savognin' and its counters 'Lifte 4/12' / 'Pisten 6/36'; the feed's POIs confirm the id scheme (Savognin's Kinderpiste Flurin/Funslope Kinderpark carry resort-id 20039, Bivio's Kinderland 20054, whose report header reads 'Bivio — Lifte 0/4'). No Bivio lift (Camon/Tua/Al Cant) appears in the 20039 document. Rows: div.resort-detail--lift (12) and div.resort-detail--slope. The slope block is the operator's full 'Pisten' block and mixes kinds: 25 downhill pistes plus 5 winter-hiking routes, 4 Schlittada sled runs, 1 cross-country loipe and the Kinderland row — 36 rows total, which is the '6/36' in the heading. The piste row selector uses :has(img[src*=snow_report/slope/]) to keep only rows whose type icon is a piste colour (easy/intermediate/difficult.png), which yields exactly the operator's own 25 pistes (valsurses.ch/wispo says 'Pisten (4/25)' for the same moment; 25 = 41 slopes in the feed minus Bivio's 16). Status sits only in the first <img> of each row: alt/title 'offen' or 'geschlossen' (German, hence lang=de in the URL and Accept-Language). The second <img> is the type/difficulty and is read into kind: 'cable_car', 'sixpack_chairlift', 't-bar', 'magic_carpet' for lifts; 'easy'/'intermediate'/'difficult' for pistes. No timestamp is published on this page, so the operatorUpdatedAt comes from the fetch. OSM: relation/6720604 is the site relation leisure=ski_resort, site=piste, name=Savognin (133 members: 8 aerialway ways + 14 downhill/sled route sub-relations + piste ways); 17 aerialway ways are mapped inside its bbox, including snow-school carpets, a rope tow and duplicate ways, while the operator counts 12 installations — the board's 12 are the authoritative list. The queue point 46.566825, 9.570135 is the centre of the relation's bbox (46.5316–46.5988 N, 9.5140–9.6263 E), verified against api.openstreetmap.org/api/0.6/relation/6720604/full.json. The 12 installations: 10er GB Savognin–Tigignas, 10er GB Tigignas–Somtgant, 6er SB Martegnas, Tellerlift Tigignas-Park, t-bars Laritg / Naladas / Radons I / Radons II / Piz Cartas I / Piz Cartas II, Kleinskilift La Nars, Zauberteppich La Nars. zero_open_ok because the board keeps its last state overnight but flips to all-closed once the season ends (the operator's published season is 5.12.2026–29.3.2027)."
+}

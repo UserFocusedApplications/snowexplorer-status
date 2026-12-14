@@ -1,0 +1,71 @@
+{
+  "id": "galtur",
+  "name": "Galtür",
+  "scope": "Galtür, Paznaun, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539402381"
+  ],
+  "url": "https://www.galtuer.com/en/winter/ski-resort/open-lifts-facilities?type=lift",
+  "pistes_url": "https://www.galtuer.com/en/winter/ski-resort/open-lifts-facilities?type=slope",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": ".accordion-item.facilities-accordion-item",
+      "name": [
+        ".facilities-accordion-grid__name h5",
+        "text"
+      ],
+      "status": [
+        ".facilities-accordion-item__status-icon",
+        "@class"
+      ],
+      "open": [
+        "status-icon--open"
+      ],
+      "closed": [
+        "status-icon--closed"
+      ],
+      "kind": [
+        ".facilities-accordion-grid__typ .icon",
+        "@class",
+        "icon-infr-([a-z0-9]+)"
+      ]
+    },
+    "pistes": {
+      "rows": ".accordion-item.facilities-accordion-item",
+      "name": [
+        ".facilities-accordion-grid__name h5",
+        "text"
+      ],
+      "status": [
+        ".facilities-accordion-item__status-icon",
+        "@class"
+      ],
+      "open": [
+        "status-icon--open"
+      ],
+      "closed": [
+        "status-icon--closed"
+      ],
+      "kind": [
+        ".facilities-accordion-grid__typ .status",
+        "@class",
+        "status--([a-z-]+)"
+      ]
+    },
+    "updated": {
+      "selector": ".capacity-update",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4},\\s*\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Bergbahnen Galtür — Live-Status auf galtuer.com (eigener Betriebsbericht)",
+  "engine_needs": [
+    "HTML name specs read one element only. On Galtür's piste board the slope number is a bare span beside the name, so '3 Familienabfahrt'/'3a Familienabfahrt', '10 Breitspitzabfahrt'/'10a Breitspitzabfahrt' and '12 Saggratabfahrt'/'12a Saggratabfahrt' all arrive with identical names; a way to concatenate a number field with the name (or a second name part) would disambiguate them."
+  ],
+  "notes": "Quelle ist der Live-Status der Bergbahnen Galtür auf galtuer.com (Paznaun-CMS, gleiche facilities-accordion-Komponente wie Kappl). Die deutschen Pfade (/de/winter/skigebiet/... bzw. /de/winter/ski-resort/...) antworten mit 404; die englische Seite liefert dieselben Namen und denselben Icon-Status. type=lift liefert 9 Liftzeilen, type=slope 27 Pistenzeilen (inkl. 6 Skirouten, die der Betreiber selbst in der Pistenliste führt); die Pistenzeilen stecken auf der Liftseite verschachtelt in den Accordion-Bodies, darum zwei getrennte URLs. Status steht nur in der Icon-Klasse facilities-accordion-item__status-icon--open/--closed, der Lifttyp in icon-infr-* (eub, sessel4, sessel6, schlep, band), die Pistenschwierigkeit in status--easy/medium/difficult/skiroute-orange. Die Seite zeigt die Pistennummer nur als nackten Span neben dem Schwierigkeits-Icon, nicht im Namen; Namen wie 'Familienabfahrt' kommen darum ohne Nummer, und 3/3a bzw. 10/10a bzw. 12/12a erscheinen als gleichnamige Zeilen — der Betreiber publiziert sie getrennt, die App zählt sie einzeln. 'Last update 14.12.2026, 07:35 o'clock' steht in .capacity-update; der HTML-updated-Pfad des Engines parst das (Komma zwischen Datum und Uhrzeit wird entfernt) — Achtung: die Uhrzeit ist Europe/Vienna-Wandzeit, der Engine hängt aber ein 'Z' an, operatorUpdatedAt liegt dadurch eine Stunde zu hoch. OSM: way/539402381 ist das landuse=winter_sports-Polygon 'Galtür' (website galtuer.com), bbox 46.9552–46.9715 N, 10.1105–10.1661 E; die Queue-Koordinate 46.964653,10.134794 liegt darin. Im Polygon liegen 9 OSM-aerialways (Alpkogelbahn, Ballunspitzbahn, Birkhahnbahn, Kopsseebahn, Breitspitzbahn, Klein-Zeinislift, Soppalift, Rückbringerlift, unbenanntes magic_carpet = Förderband) — dieselben 9, die der Betreiber führt; die '12 gemappten Lifte' der Queue sind offenbar eine ältere/weitere OSM-Zählung, der Betriebsbericht hat 9. Kein gemeinsames Board: intermaps hostet silvretta_montafon, silvretta_arena und galtuer als drei getrennte Datenendpunkte, und das silvretta_arena-Feed enthält keine Galtür-Lifte (Alpkogel & Co. fehlen in den 46 Zeilen); ein Per-Area-Filter über alle drei existiert nicht, darum eigene Quelle. Hinweis: Das intermaps-Feed derselben Seite (winter.intermaps.com/galtuer/data) hat 9 Lifte und 27 Pisten, ist aber älter (lastUpdate 13.12.2026 17:18) und nennt eine Zeile 'Variante' (unknown) statt 'Silvretta Skisafari' (closed); die HTML-Seite ist mit 14.12.2026 07:35 frischer und wird deshalb gelesen."
+}

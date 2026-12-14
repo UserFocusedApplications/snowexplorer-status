@@ -1,0 +1,49 @@
+{
+  "id": "stacja-narciarska-male-ciche",
+  "name": "Stacja Narciarska Małe Ciche",
+  "scope": "Małe Ciche, Podhale, Polen",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/1469454995"
+  ],
+  "url": "https://maleciche.com/stacja-narciarska/wyciagi",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "pl,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.table-hover tbody tr",
+      "context": {
+        "selector": "th",
+        "contains": "Wyciągi"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) span",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(1)",
+        "text",
+        "^(Kolej|Wyciąg orczykowy|Wyciąg taśmowy)"
+      ],
+      "open": [
+        "glyphicon-ok",
+        "text-success"
+      ],
+      "closed": [
+        "glyphicon-remove",
+        "text-danger"
+      ],
+      "skip": "^(Pokrywa śniegu|Godziny otwarcia)"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report — Stacja Narciarska Małe Ciche Sp. z o.o.",
+  "notes": "Operator's own board is the single 'Wyciągi narciarskie' table on https://maleciche.com/stacja-narciarska/wyciagi (menu: Stacja narciarska → Wyciągi). The two URLs /wyciagi and /stacja-narciarska/wyciagi both answer 200 but only the latter carries the board; the site is plain server-rendered HTML (Bootstrap 3, no JS needed, ~16 kB). Status is ONLY the icon in the second cell: <span class='glyphicon glyphicon-ok text-success'> = running, <span class='glyphicon glyphicon-remove text-danger'> = stopped. There is no status text and no alt text, so the class list is read as the raw status and the status words are the Bootstrap classes, never a Polish word. Do NOT switch to the visible text of that cell: it is empty. The same table appends two non-lift rows, 'Pokrywa śniegu' (snow depth, 'do 250 cm') and 'Godziny otwarcia Stacji' (opening hours) — they have no status icon and would arrive as lifts without the skip regex. The operator publishes 6 lifts (Kolej Zgorzelisko Express, Kolej Małe Ciche, Wyciąg orczykowy Duży, Wyciąg taśmowy, Wyciąg orczykowy Zgorzelisko, Wyciąg taśmowy Zgorzelisko); the queue's 12 is the OSM count of aerialway ways inside way/1469454995, where the extra objects are the station way, the un-named magic carpet and the Dyzio tow tagged separately — the board is the operator's own list, not the full terrain. OSM names match the board (Zgorzelisko Express A, Małe Ciche B, Duży C, Zgorzelisko F, Dyzio D), which is the cross-check that this is the right resort. PISTE STATUS IS NOT PUBLISHED: https://maleciche.com/stacja-narciarska/mapa-stoku lists the six 'niebieska' trails (1300/800/800/550/90/220 m) with length, snowmaking and lighting only — no open/closed column anywhere on the site — so the file ships a lift-only report instead of guessing piste state. No operator timestamp is rendered on the page (the news item '12 grudnia startujemy…' is a banner, not a board update), so operatorUpdatedAt is null. zero_open_ok is set because the icons plausibly go all-red once the station closes for the evening or the season; without it a legitimate all-stopped board would be rejected as a collapse. Coordinates verified against OSM: way/1469454995 (landuse=winter_sports, name 'Stacja narciarska Małe Ciche') has its centroid at 49.304664, 20.085167 — exactly the queue value — and the operator's address point 49.302188, 20.074446 (Małe Ciche 73c, the base station by the church) falls inside the way's own bounds (49.3017–49.3077, 20.0743–20.0930), 825 m from the centroid along the slope. Aerialway ways inside the way: 2 chair lifts, 3 platters, 1 magic carpet, 1 station; 11 downhill pistes tagged piste:type=downhill, piste:difficulty=easy."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "wisp-resort",
+  "name": "Wisp Resort",
+  "scope": "Maryland, USA — McHenry (Deep Creek Lake)",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/980981935"],
+  "url": "https://www.wispresort.com/mountain-report-cams/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section#lifts table.table tbody tr",
+      "name": ["td[data-title=\"Lift Name\"]", "text"],
+      "status": ["td[data-title=\"Status\"]", "@class"],
+      "open": ["open"],
+      "closed": ["closed", "closed for season"],
+      "unknown": ["opening soon", "coming soon", "scheduled"]
+    },
+    "pistes": {
+      "rows": "section#slopes table.table tbody tr",
+      "name": ["td[data-title=\"Run Name\"]", "text"],
+      "status": ["td[data-title=\"Status\"]", "@class"],
+      "kind": ["td:nth-child(1) img", "@data-lazy-src", "images/(green|blue|black|park)\\.svg"],
+      "skip": "^Central Park Terrain$|^Mountain Coaster$|^Snow Tubing$",
+      "open": ["open"],
+      "closed": ["closed", "closed for season"],
+      "unknown": ["opening soon", "coming soon", "scheduled"]
+    }
+  },
+  "license": "Wisp Resort's own Mountain Report",
+  "notes": "The operator's own live status board is https://www.wispresort.com/mountain-report-cams/ (WordPress, server-rendered; a plain GET with browser headers returns the complete report, ~199 KB, no JavaScript needed). Lifts: section#lifts holds one table of 10 rows — the name in td[data-title='Lift Name'] and the state in td[data-title='Status'], which is also the word 'closed' in the cell text and, more reliably, the td's class ('closed'; the page's CSS defines td.open for the green state). The Occupancy column ('3', '4', 'Surface') is a capacity/type mix, so liftType is deliberately left null rather than reading a number as a type. Slopes: section#slopes holds four server-rendered tables (Front Side 19 rows, North Camp 9, East Ridge 6, Mountain Park 2), each row carrying the difficulty icon in the first td (images/green.svg = easiest, blue.svg = more difficult, black.svg = most difficult, park.svg = terrain park/attraction), the name in td[data-title='Run Name'] and the state as the class on td[data-title='Status'] (the cell text is empty; it holds only a cross icon, so the class is read instead of a filename whose open-state icon is unknown). The Mountain Park table lists two attractions — Mountain Coaster and Snow Tubing — and Central Park Terrain is a terrain park, not a run; all three are skipped, which leaves exactly the operator's own 'Runs open … of 33' count (8 green, 15 blue, 10 black). Skipping only by those three names, not by the difficulty icon, keeps a row the day the operator adds a new word. Coordinates checked against OSM: way/980981935 is landuse=winter_sports, leisure=sports_centre, name 'Wisp Resort', operator 'Wisp Resort', addr 296 Marsh Hill Road, McHenry MD 21541, website wispresort.com; its bbox is 39.5412245-39.5594619 / -79.3915093 to -79.3592074 and the queue point 39.548481, -79.372652 is its node centroid (0.1 m away). The queue's 12 lifts are OSM aerialways; the operator publishes 10 rows (Chair 1-7, Central Park Handle Tow, Sunset Carpet 1/2), so the operator's roster is what is shipped. zero_open_ok is set because Wisp closes every chair outside operating hours and this December run is pre-season — at capture all 10 lifts and all 33 runs read closed, matching the operator's own 'Runs open 0 of 33'. There is no update stamp on the report (the JSON-LD dateModified is the WordPress page-edit time, not a snow-report time), so no `updated` rule is declared."
+}

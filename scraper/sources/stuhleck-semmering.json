@@ -1,0 +1,85 @@
+{
+  "id": "stuhleck-semmering",
+  "name": "Stuhleck - Semmering",
+  "scope": "Stuhleck – Spital am Semmering, Fischbacher Alpen, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/335626149"
+  ],
+  "url": "https://www.stuhleck.at/de/skiregion/aktuell/sesselbahnen-and-lifte",
+  "pistes_url": "https://www.stuhleck.at/de/skiregion/aktuell/pisten-and-schneebericht",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.min-w-full > li",
+      "name": [
+        "span.sr-only",
+        "text"
+      ],
+      "status": [
+        "div[aria-label^=\"Lift\"]",
+        "@aria-label"
+      ],
+      "open": [
+        "geöffnet",
+        "offen",
+        "in Betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb",
+        "kein Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "Wartung",
+        "geplant",
+        "folgt",
+        "noch nicht"
+      ],
+      "skip": "Nachtpiste"
+    },
+    "pistes": {
+      "rows": "ul.min-w-full > li",
+      "name": [
+        "span.sr-only",
+        "text",
+        "^([^,]+)"
+      ],
+      "status": [
+        "div[aria-label^=\"Piste\"]",
+        "@aria-label"
+      ],
+      "kind": [
+        "span.sr-only",
+        "text",
+        ",\\s*(leicht|mittel|schwer)"
+      ],
+      "open": [
+        "geöffnet",
+        "offen",
+        "in Betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb",
+        "kein Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "Wartung",
+        "geplant",
+        "folgt",
+        "noch nicht"
+      ],
+      "skip": "Beginner-Park|Lakeview-Park|SpeedCheck|SkiMovie"
+    }
+  },
+  "license": "Bergbahnen Stuhleck GmbH — Lift- und Pistenstatus (eigener Live-Bericht auf stuhleck.at)",
+  "notes": "Betreiber: Bergbahnen Stuhleck GmbH (Impressum /de/infos/allgemeines/impressum). Zwei eigene Statusseiten: 'Sesselbahnen & Lifte' und 'Pisten & Schneebericht', beide serverseitig gerendert (SvelteKit, kein JavaScript nötig, kein XHR): curl sieht die vollständigen Zeilen. Der Status steht nicht als Text, sondern nur im aria-label eines div[role=status]: 'Lift geöffnet'/'Lift geschlossen' bzw. 'Piste geöffnet'/'Piste geschlossen'. Die Pistenzeile trägt ZWEI role=status-Elemente — erst 'Schneetiefe: NNcm', dann den Pistenstatus; deshalb hängen beide Statusregeln an einem aria-label-Präfix (^=Lift bzw. ^=Piste) statt am bloßen role=status, sonst läse die Piste die Schneetiefe als Status. Zeilen sind li unter ul.min-w-full (je Seite genau eine solche Liste, 12 bzw. 23 Zeilen); der Name steht in span.sr-only, die Pistenzeile hängt dort die Schwierigkeit an ('1 – Stuhleck-Abfahrt , leichte Abfahrt') — das Namens-Regex schneidet am ersten Komma ab. Die Schwierigkeit wird aus demselben Text als 'leicht'/'mittel' gelesen; das Muster passt auf die Adjektive 'leichte'/'mittelschwere' (Präfix-Match), Stuhleck hat keine schwarzen Pisten (Betreiber: nur blau/rot). Liftseite: 12 Zeilen, davon ist 'E – Nachtpiste (17:30–20:30 Uhr)' eine Piste (Nachtbetrieb des Sonnenlifts, separates Ticket) und wird per skip entfernt → 11 Lifte; das deckt sich mit der Betreiberangabe 'elf Anlagen' und dem Homepage-Zähler '5 Lifte geöffnet' (5 offen: A–D, F; geschlossen: E, G, H, K, L, M). Pistenseite: 23 Zeilen = 19 Pisten + Beginner-Park, Lakeview-Park, SpeedCheck, SkiMovie; die vier sind keine Pisten und fliegen per skip raus → 19 Pisten. Der Homepage-Zähler '12 Pisten geöffnet' zählt den Beginner-Park mit, die Extraktion meldet daher 11 von 19 offen — dieselben Zeilen, nur ohne Park. Kein Betreiber-Zeitstempel auf beiden Seiten (kein 'Stand'/'aktualisiert'), daher reportedAt null. zero_open_ok, weil das Brett den Live-Betriebszustand zeigt und außerhalb der Saison bzw. nach Betriebsschluss alle Anlagen geschlossen sind. Kein Lifttyp in der Zeile (das Accordion-Detail ist serverseitig leer), daher liftType null. OSM-Gegenprobe: way/335626149 ist landuse=winter_sports, name 'Stuhleck - Semmering', website https://www.stuhleck.at/ (Bbox-Mitte 47.58996/15.77161; die Queue-Koordinate 47.592501/15.766961 liegt ~350 m daneben im selben Gebiet)."
+}

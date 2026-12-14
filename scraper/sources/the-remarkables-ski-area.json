@@ -1,0 +1,47 @@
+{
+  "id": "the-remarkables-ski-area",
+  "name": "The Remarkables",
+  "scope": "Queenstown, Otago, New Zealand",
+  "country": "nz",
+  "timezone": "Pacific/Auckland",
+  "osmIDs": [
+    "way/482928468"
+  ],
+  "url": "https://webcams-awb2e0ceg7cccsba.a02.azurefd.net/the-remarkables-data.json",
+  "kind": "json",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept-Language": "en-NZ,en;q=0.9"
+  },
+  "extract": {
+    "updated": "updatedAt",
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "on hold",
+        "wind hold",
+        "vis hold",
+        "de-icing",
+        "maintenance hold",
+        "avalanche control",
+        "rebuild"
+      ],
+      "unknown": [
+        "open from",
+        "opening",
+        "scheduled"
+      ]
+    }
+  },
+  "license": "The Remarkables' own snow report (NZSki weather-report widget feed)",
+  "engine_needs": [
+    "Report-level status gate: a scalar field in the same JSON document (MountainStatus) that, when it equals a given closed word, forces the rows of a rule to closed. The Remarkables page computes its trail summary as '0/N Open' whenever MountainStatus is 'closed', while the individual trail rows keep last season's 'Open'; a JSON rule can filter or skip rows but cannot override them from a sibling field. The same feed shape serves Coronet Peak and Mt Hutt, so one gate covers the NZSki family."
+  ],
+  "notes": "Operator's own snow report: https://www.theremarkables.co.nz/weather-report (title 'The Remarkables Weather Report | Snow Conditions & Lift Status'). The page is a Webflow site behind a Cloudflare challenge that answers plain curl and headless Chromium with 'Just a moment...', but its weather widget is client-side: the page embeds x-data=\"weatherApp()\" and https://webcams-awb2e0ceg7cccsba.a02.azurefd.net/js/weather-app.iife.js, whose fetch builds 'https://webcams-awb2e0ceg7cccsba.a02.azurefd.net/${slug}-data.json'. This source reads exactly that document (the-remarkables-data.json; the same host also serves coronet-peak-data.json and mt-hutt-data.json). osmIDs: way/482928468 is tagged name='The Remarkables Ski Area', leisure=sports_centre, landuse=winter_sports, website=https://www.theremarkables.co.nz/, bbox -45.06577..-45.04354 N / 168.79826..168.83195 E; the centroid (-45.055635, 168.813756) matches the queue coordinate exactly. The OSM way maps 12 lifts; the operator's live roster is 7 rows: Shadow Basin Chair, Curvey Basin Express, Sugar Bowl Express, Alta Chair, Rua Conveyor, Tahi Conveyor, Shorty Conveyor. The extra OSM count is the usual mapped-vs-operated gap (lift segments, carpets, the Shadow Basin surface lift). Lift statuses are the feed's own status field; the page's lift summary counts status=='open' and therefore agrees with our count. State 14 Dec 2026 (southern-hemisphere summer): MountainStatus 'Closed', dateClosed 2026-10-10, all 7 lifts 'Closed' -> 0 open, which is correct for the off-season. zero_open_ok is set because this is a seasonal mountain: closing day can report 3+ lifts open and the next run reports every lift closed for the whole off-season, which the plausibility guard would otherwise reject and leave the previous open report standing until it goes stale. Pistes are deliberately not read: the feed carries 51 trail rows, 44 of them still 'Open' from closing day, but the operator's own page computes '0/N Open' for trails whenever MountainStatus is 'closed'. Shipping those stale rows would show open terrain at a resort that has been closed since 10 October, so the source is lift-only until the report-level gate in engine_needs exists. When trails are added, note that trailDifficulty is '<difficulty> | <group>' ('Intermediate | Trails', 'Extreme Zones | Zones', 'Terrain Park | Parks'), one row has hide=true, and the page excludes zones/parks from its main trail summary."
+}

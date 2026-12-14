@@ -1,0 +1,81 @@
+{
+  "id": "ski-brule",
+  "name": "Ski Brule",
+  "scope": "Upper Peninsula, Michigan, USA — Iron River, Iron County",
+  "country": "us",
+  "timezone": "America/Detroit",
+  "osmIDs": [
+    "way/756340755"
+  ],
+  "url": "https://skibrule.com/brule-mountain/snow-conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.entry-content p strong",
+      "pattern": "([A-Z][a-z]+ \\d{1,2}, \\d{4})"
+    },
+    "lifts": {
+      "rows": "div.sb-report-cols:has(h3.sb-report-head:-soup-contains('Surface Lifts')) ul.sb-report-list > li",
+      "name": [
+        "",
+        "text",
+        "^(.*?)(?:\\s+(?:Open|Closed|Opening|Closing)\\b.*)?$"
+      ],
+      "status": [
+        "span.sb-status",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "closing soon",
+        "coming soon",
+        "target",
+        "waiting"
+      ]
+    },
+    "pistes": {
+      "rows": "div.sb-report-cols:has(h3.sb-report-head:-soup-contains('Beginner')) ul.sb-report-list > li",
+      "name": [
+        "",
+        "text",
+        "^(.*?)(?:\\s+(?:Open|Closed|Opening|Closing)\\b.*)?$"
+      ],
+      "status": [
+        "span.sb-status",
+        "text"
+      ],
+      "kind": [
+        "svg",
+        "@aria-label"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "closing soon",
+        "coming soon",
+        "target",
+        "waiting"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski Brule — Snow Conditions & Hours, operator's own report (skibrule.com)",
+  "engine_needs": [
+    "Lift type: the report splits lifts into two columns whose type is the text of an h3.sb-report-head ('Surface Lifts', 'Chairlifts') that is a sibling of the ul holding the rows. kind_from_ancestor only reads an attribute off an ancestor element, so liftType stays null. A variant that reads the nearest preceding heading's text into kind (the text counterpart of status_from_ancestor) would fill it."
+  ],
+  "notes": "Operator: Ski Brule, 397 Brule Mountain Road, Iron River, Iron County, Michigan 49935 — the task brief said Québec/Canada, but OSM way/756340755 is verified through Nominatim as leisure=sports_centre 'Ski Brule' in Michigan's Upper Peninsula (centre 46.0285 / -88.7056, bbox 46.0243–46.0327 / -88.7124–-88.6989, landuse=winter_sports, wikidata Q7534851); country 'us', timezone America/Detroit. The site is WordPress, server-rendered, no JavaScript and no JSON endpoint: staff edit the conditions page by hand, and every status is the text of a span.sb-status inside its li. The page has three div.wp-block-columns.sb-report-cols blocks — trails (four difficulty columns), lifts (two columns 'Surface Lifts' and 'Chairlifts'), and Additional Activities (lifts/tubing/hours prose that also uses ul.sb-report-list) — so each rule pins its block with :has(h3.sb-report-head:-soup-contains(...)); the activities block has no h3 and stays out. No element wraps a row's name (markup is '<li>Bunny Rope Tow<span class=\"sb-status\">Closed</span></li>'), so name is read as the row text with a regex that cuts a trailing Open/Closed/Opening/Closing word and leaves anything else intact. Piste difficulty comes from the row svg's aria-label: 'Beginner', 'More difficult', 'Difficult', 'Most difficult' (the site's own sentence case; 6 Beginner / 7 More difficult / 5 Difficult / 3 Most difficult labels exist on the page, but only 5 / 6 / 3 / 3 sit inside the Trails block — the others are trail-map widgets). The operator publishes 11 lifts (6 surface tows, 5 chairlifts) and 17 trails; the operator's own stats strip agrees (5 lifts + 6 surface tows = 11). The queue's 12 is the OSM count: an Overpass read of the resort bbox returns exactly 12 aerialway ways — Homestead Chair, North Forty Chair, Big Bear Chair, Sunrise Chair, Snowshoe Chair, Spillway T-Bar, Whitewater T-Bar, Fast Track Pony (= Pony Handle Tow), Bunny Rope, Bambi Rope, Gentle Ben Rope and Whitewater Tube Tow. Whitewater Tube Tow is the tubing-hill tow, which the operator reports under Additional Activities ('Whitewater Snow Tubing Park'), not as a ski lift, so it has no row in this report and the app's extra mapped lift stays unmatched. zero_open_ok is set because Ski Brule runs lifts only on operating days (early season Fri–Sun, 12/18–1/3 daily, then Thu–Sun) and on 2026-12-14 every row reads Closed, which is legitimate, not a broken extraction. Integrity note: the staff-edited conditions bar on the homepage says '4 of 17 Trails, 1 Lift, 1 Tow Open Fri-Sun 9-4' while the per-row table on this report page shows all rows Closed on 2026-12-14; the per-row table is the only per-lift truth on the site and is what this source reads — the homepage counter is a manually maintained summary of the last operating weekend and is not used. Operator timestamp: the report's own 'UPDATE: December 11, 2026' line (date only, normalised to midnight); span.sb-conditions__updated carries only relative prose ('Updated 5 hours ago'), which the engine cannot parse."
+}

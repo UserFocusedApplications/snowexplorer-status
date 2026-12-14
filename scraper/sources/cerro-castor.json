@@ -1,0 +1,69 @@
+{
+  "id": "cerro-castor",
+  "name": "Cerro Castor",
+  "scope": "Tierra del Fuego, Argentina",
+  "country": "ar",
+  "timezone": "America/Argentina/Ushuaia",
+  "osmIDs": [
+    "way/934046989"
+  ],
+  "url": "https://www.cerrocastor.com/es_ar/estado-pistas-medios.html",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "es-AR,es;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "span.itm_instalacion",
+      "name": [
+        ".pnl_instalacion",
+        "text",
+        "^\\s*[A-Z]\\d+\\s+(.*?)(?:\\s+de \\d{2}:\\d{2} hs.*)?$"
+      ],
+      "status": [
+        ".pnl_estado img",
+        "@alt"
+      ],
+      "open": [
+        "abierto",
+        "velocidad reducida"
+      ],
+      "closed": [
+        "cerrada",
+        "cerrado"
+      ],
+      "unknown": [
+        "parcial"
+      ]
+    },
+    "pistes": {
+      "rows": "span.itm_pista",
+      "name": [
+        ".pnl_pista",
+        "text",
+        "^\\s*\\d+\\s*-\\s*(.*?)(?:\\s*-\\s*\\d+\\s*m)?$"
+      ],
+      "status": [
+        ".pnl_estado img",
+        "@alt"
+      ],
+      "kind": [
+        ".pnl_dificultad img",
+        "@alt"
+      ],
+      "open": [
+        "abierta"
+      ],
+      "closed": [
+        "cerrada",
+        "cerrado"
+      ],
+      "unknown": [
+        "parcial"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Cerro Castor – Estado de pistas y medios (operator's own report)",
+  "notes": "Server-rendered ASP.NET page: both tab panes (PISTAS, MEDIOS DE ELEVACIÓN) are in the same HTML document, so one fetch covers lifts and pistes. The state is carried only by the alt/title attribute of the icon inside .pnl_estado (pistes: Abierta / Abierta parcialmente / Cerrada; lifts: Abierto / Abierto parcialmente / Cerrada / Velocidad reducida) — there is no status text node, hence @alt. 'Abierta/Abierto parcialmente' is mapped to unknown via the 'parcial' word so it is not counted as fully open; 'Velocidad reducida' is an operating lift and counts as open. zero_open_ok is set because from October to June (southern-hemisphere summer) the board legitimately reports every lift Cerrada. Lift names lose their board code (A1, C1, T1 …) and pistes lose the leading number and the trailing length so they line up with OSM names. OSM way/934046989 (landuse=winter_sports, contact:website www.cerrocastor.com) is the resort polygon around -54.715, -68.000; it currently holds 11 mapped aerialway ways, while the board lists 14 lifts (Telesilla del Valle, Magic Carpet Escuelita and Teleski del Parque are not mapped). No operator timestamp is published on the page."
+}

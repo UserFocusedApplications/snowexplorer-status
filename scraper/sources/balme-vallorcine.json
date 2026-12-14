@@ -1,0 +1,41 @@
+{
+  "id": "balme-vallorcine",
+  "name": "Balme - Vallorcine",
+  "scope": "Haute-Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/642249053"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"DOMAINE DE BALME\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"DOMAINE DE BALME\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "engine_needs": [
+    "A 'pending_ok' switch for pre-opening reports: before 09:00 the operator marks every lift 'scheduled' (forecast), so all lifts are unknown. plausible() rejects such a run once the previous file holds a status ('every lift came out unknown'), and zero_open_ok does not cover it. Needed: let a source declare that all-unknown is a legitimate state (e.g. all rows scheduled), or treat 'scheduled' as a known non-open state."
+  ],
+  "license": "Bulletin météo & d'ouvertures du domaine de la Compagnie du Mont-Blanc (Lumiplan)",
+  "notes": "Source: the official Compagnie du Mont-Blanc / Mont Blanc Natural Resort live bulletin (the same Lumiplan page that chamonix.com embeds and that the Brévent/Flégère source reads), card 'DOMAINE DE BALME'. The operator's own domain page https://domaineschamonix.montblancnaturalresort.com/fr/domaine/balme publishes the same 9 lifts and 27-row piste list but renders the piste tab only after a click, so the server-rendered bulletin is used. The card is selected by its uppercase title because the weather card 'Balme Tour-Vallorcine' (mixed case) carries no POI blocks. Lifts: 9 official installations (TC Charamillon, TC Vallorcine, TSD Autannes, TSD Tête de Balme, TK Aiguillette, TK Arve, TK Col, TK Des Posettes, TK Plan des Reines), matching the 9 named lift lines OSM maps inside the resort polygon (the queue's 11 counts two aerialway station polygons as well); the operator's report is the authority for status. Pistes block 'Pistes et activités' mixes 23 downhill pistes with the Summit Park snowpark, two snowshoe routes and the DVA fun zone; the :has(img.img_type[src*='DOWNHILL_SKIING']) filter keeps the pistes only, and the colour comes from image/type/DOWNHILL_SKIING_<COLOUR>.svg. Status lives only in image/etats/lp_runway_trail_*.svg: opened = open, closed/out_period/on_hold = closed, scheduled/delayed = unknown (pre-opening forecast, never an open lift). zero_open_ok is set because the bulletin closes every lift outside 09:00-16:30. In the morning before opening the lifts read 'scheduled' (unknown) while the pistes may already read open."
+}

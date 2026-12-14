@@ -1,0 +1,36 @@
+{
+  "id": "cypress-mountain",
+  "name": "Cypress Mountain",
+  "scope": "British Columbia, Kanada",
+  "country": "ca",
+  "timezone": "America/Vancouver",
+  "osmIDs": ["relation/15317924"],
+  "url": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+  "kind": "json",
+  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "liftsUpdated",
+    "lifts": {
+      "root": "facilities.areas.area[*].lifts.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    },
+    "pistes": {
+      "root": "facilities.areas.area[*].trails.trail",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "filter": { "type": ["downhill"] },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "hold", "scheduled", "pending"]
+    }
+  },
+  "license": "Cypress Mountain's own snow report (ReportPal feed)",
+  "notes": "Cypress Mountain (West Vancouver, BC), operator's own Next.js site (www.cypressmountain.com/mountain-report, also served at /downhill-conditions-and-cams). The page renders the Lift Status and Trail Status sections client-side behind a spinner; its own XHR is this ReportPal feed (?resortName=cy&useReportPal=true), which answers plain JSON with no login, cookies or special headers. Lifts sit in facilities.areas.area[*].lifts.lift (one list per area, flattened by the [*]), trails in facilities.areas.area[*].trails.trail. The feed mixes the downhill runs with the Nordic area's cross-country trails: 96 trail rows in total, of which 61 are type=downhill and 35 type=nordic — the operator's own numTrailsTotal is 61, so the piste rule filters type=downhill and keeps the downhill report only (the Nordic area has its own report page, nordic-mountain-report). Status words are Open / On Hold / Closed; lift type comes from `type` (Detachable Chairlift, Chairlift) and piste difficulty from `difficulty` (Novice/Intermediate/Advanced/Expert). The operator lists 6 lifts (Eagle Express, Lions Express, Raven Ridge, Easy Rider, Sky Quad, Midway Chair) and 61 downhill runs; OSM's relation/15317924 polygon (centre 49.392128, -123.19168, matching the queue's coordinates) maps 6 chair_lift lines plus one magic_carpet that the status feed does not list, so the app's 12 mapped lift segments are OSM line segments, not what the operator publishes. zero_open_ok is set because Cypress sells night skiing to 10 pm and legitimately reports every lift closed outside operating hours."
+}

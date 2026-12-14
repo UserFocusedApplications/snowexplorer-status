@@ -1,0 +1,33 @@
+{
+  "id": "chamois",
+  "name": "Chamois",
+  "scope": "Valtournenche, Valle d'Aosta, Italia — Chamois (Corgnolaz, Lago Lod, Teppa, Falinère)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/134469057"],
+  "url": "https://cervinia-data.devtherocks.it/piste",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "it-IT,it;q=0.9"
+  },
+  "updated": "all.0.DATEINFO",
+  "extract": {
+    "lifts": {
+      "root": "all.0.ETATS.SECTEUR.4.REMONTEE[*]",
+      "name": "@attributes.nom",
+      "status": "@attributes.etat",
+      "kind": "@attributes.type",
+      "open": ["O"],
+      "closed": ["F", "H", "HP"],
+      "unknown": ["P"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Cervino S.p.A. — Board «Impianti e piste» (cervinia.it/impianti)",
+  "notes": "Betreiber-eigene Live-Tafel. Die menschliche Seite https://www.cervinia.it/impianti ist eine Nuxt-Hülle; das serverseitige HTML trägt nur den aktiven Tab und seine CSS-Klassen sind build-gehasht. Der Store füllt die Tafel aus https://cervinia-data.devtherocks.it/piste (JSON, all[0].ETATS.SECTEUR). Der Sektor CHAMOIS führt nur die Funivia 'CHAMOIS' (TPH) und 'Lago Lod' (TS); Teppa, Falinère und die drei Zauberteppiche haben keine Zeile im Feed, und der Sektor hat kein PISTE-Array. Deshalb 2 Lifte und 0 Pisten, obwohl OSM 7 Lifte abbildet (12 aerialway-Wege inklusive Stationen und Güterbahn) und das Gebiet 3 Sessellifte, eine Funivia und 2 Teppiche betreibt. Statuscodes aus der Legende der Tafel: O = Aperto, P = Apertura prevista (unknown), F = Chiuso, H/HP = Fuori servizio (closed). zero_open_ok, weil die Tafel vor 08:30 eine Prognose zeigt und der letzte Lift um 16:30 fährt.",
+  "engine_needs": [
+    "json-Sektorauswahl über ein Attribut: Chamois ist nur als SECTEUR-Index 4 erreichbar. Ein where auf der Elterngruppe (root \"all.0.ETATS.SECTEUR[*].REMONTEE[*]\" mit where {\"@attributes.nom\": \"CHAMOIS\"}) würde verhindern, stillschweigend die Zeilen eines anderen Gebiets zu lesen, falls der Betreiber die Sektoren umsortiert.",
+    "PHP-Element-Array-Eigenheit: Der Feed gibt REMONTEE als Objekt statt als Liste aus, wenn ein Sektor nur einen Lift hat; der [*]-Pfad liefert dann 0 Zeilen. Ein Normalisierungsschritt für Ein-Element-Sammlungen würde JSON-Feeds auf diesem XML-nach-JSON-Stapel verlässlich machen."
+  ]
+}

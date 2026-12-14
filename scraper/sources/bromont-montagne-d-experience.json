@@ -1,0 +1,43 @@
+{
+  "id": "bromont-montagne-d-experience",
+  "name": "Bromont, montagne d'expériences",
+  "scope": "Montérégie, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["way/1244097962"],
+  "url": "https://www.bromontmontagne.com/conditions-detaillees/",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.maj-time",
+      "pattern": "\\d{2}-\\d{2}-\\d{4} \\d{2}:\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "#recap-remontes div.liste.remonte",
+      "name": ["span.nom", "text"],
+      "status": ["div.statut", "text"],
+      "kind": ["span.nom", "text", "Tapis [Mm]agique|Télésiège|Télécabine"],
+      "open": ["Ouvert"],
+      "closed": ["Fermé"],
+      "unknown": ["prévision", "ouverture", "retard"]
+    },
+    "pistes": {
+      "rows": "#recap-pistes div.liste, #recap-pistes-ssbois div.liste",
+      "name": ["span.nom", "text"],
+      "status": ["span.jour", "text"],
+      "kind": ["span.legende i", "@class", "ico-([a-z]+)"],
+      "open": ["Ouvert", "Partiellement ouvert"],
+      "closed": ["Fermé"],
+      "unknown": ["prévision"]
+    }
+  },
+  "license": "Bromont, montagne d'expériences — conditions détaillées (remontées et pistes), bromontmontagne.com",
+  "notes": "The operator's own detailed report, server-rendered by WordPress (no JS needed, no XHR behind it). Two tables: #recap-remontes holds one div.liste.remonte per lift in four versant blocks, #recap-pistes the day pistes and #recap-pistes-ssbois the 27 glades; both piste tables have the same row shape and are read together (the resort counts '122 pistes et sous-bois', 95 pistes + 27 sous-bois on 14 Dec 2026). The page prints three states per row: span.jour (open today), span.soir (open in the evening session, '-' for a piste that is not lit) and, on lifts only, div.statut labelled 'En temps réel' — the live state. Lifts use div.statut: it is the state the operator calls real-time and it follows the current session (7 of 11 open at 18:28 on 7 Feb 2026 while jour still read 11/11). Pistes have no statut block, so they use span.jour — the same table the site's 'Pistes ouvertes' counter shows. The piste table also prints 'En prévision d'ouverture' (planned opening, 2 rows on 6 Dec 2025) and 'Partiellement ouvert'; both contain 'ouvert', so 'prévision' is an unknown word or a planned run would read as open. Same for lifts: 'ouverture'/'retard' are unknown words so 'Ouverture retardée' cannot read as open. zero_open_ok because the board keeps the last state after closing time — every lift reads Fermé overnight, and the resort also closes whole weeks for snowmaking (14-17 Dec 2026), so an all-closed document is a real report, not a broken selector. Names are printed as the operator writes them, including the '#' number prefix on lifts ('#3 Télésiège quadruple - La Directe') and the same name used twice for two different pistes ('Max Parrot' 11 and 21). OSM way/1244097962 is the resort polygon (landuse=winter_sports, name 'Bromont Montagne d'Expérience', website bromontmontagne.com), centre 45.29306,-72.63963 against the queue's 45.293279,-72.640075. The queue's 11 mapped lifts equal the 11 rows the operator publishes (8 chairlifts + 3 magic carpets). The operator stamp is day-first with dashes and seconds ('13-12-2026 16:12:52'), which normalise_timestamp cannot parse, so operatorUpdatedAt stays null.",
+  "engine_needs": [
+    "normalise_timestamp: DATE_FORMATS has no '%d-%m-%Y %H:%M:%S' (Bromont stamps 'Mise à jour le 13-12-2026 16:12:52'), so the stamp is read by extract.updated yet operatorUpdatedAt/reportedAt come out null — the same gap as the other day-first prose stamps.",
+    "A per-field value map (regex capture → label) for piste difficulty: it exists only as the row icon's class (ico-facile, ico-intermed, ico-difficile, ico-tdifficile), so kind ships the raw key. Bromont's legend maps those keys to facile / difficile / très difficile / extrême — ico-intermed is the resort's 'difficile', so a consumer that reads the key as 'intermediate' would be one step off.",
+    "region (area/versant) for kind=html: the lifts and pistes sit in seven div.bloc_versant blocks headed 'Versant du Village', 'Versant du Lac', 'Versant des Épinettes', 'Versant du Midi', 'Versant de la Côte Ouest', 'Mont Soleil', and the row carries no area of its own, so region is null on every entry."
+  ]
+}

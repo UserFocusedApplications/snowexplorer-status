@@ -1,0 +1,38 @@
+{
+  "id": "cascade-mountain",
+  "name": "Cascade Mountain",
+  "scope": "Wisconsin, USA — Portage (Baraboo Bluffs)",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": ["way/552426422"],
+  "url": "https://www.cascademountain.com/snow-report/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.snow_table:not(.trailsTable) table tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening later", "scheduled", "opens", "tbd"]
+    },
+    "pistes": {
+      "rows": "div.snow_table.trailsTable div.table-row:has(div.easierIcon, div.moreicon, div.moreicon1)",
+      "name": ["div.clsSnowColOne", "text"],
+      "status": ["div.clsSnowColFour", "text"],
+      "kind": ["div.clsSnowColOne", "@class", "fixed-col (easierIcon|moreicon1?) clsSnowColOne"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening later", "scheduled", "opens", "tbd"],
+      "skip": "^NAMES$"
+    }
+  },
+  "license": "Cascade Mountain's own Snow Report (cascademountain.com/snow-report/)",
+  "notes": "The operator's own Snow Report, Lift Status & Trail Status page (linked in the site nav; the OSM way carries website https://www.cascademountain.com/index.php). Server-rendered WordPress/Elementor with the operator's own 'clsSnowReport' shortcode tables — curl gets every row, no JavaScript or XHR is involved (the accesso.js on the page is the ticket store, not the report). Lifts: one <table> inside div.snow_table (the widget without .trailsTable), 11 <tr> rows, name in td 1 and state as text in td 2 ('Open' / 'Closed'), mirrored in the class snow_open1/snow_close1. Trails: div.snow_table.trailsTable rows — name in div.clsSnowColOne, state as text in div.clsSnowColFour ('Open' / 'Closed'); the second trails table on the same page is the terrain-park report (3 parks: Cottontail Progression Park, JJ Park, Mountain Top Park) and the page also carries a hidden elementor-hidden duplicate table with stale states, so the row selector is restricted to rows whose name cell has a difficulty class (easierIcon / moreicon / moreicon1), which only the 48 real trail rows have. 19 Easier + 18 More Difficult + 11 Most Difficult = 48, matching the operator's own 'Trails Open 0/48' counter. The piste difficulty is only a CSS class on the name cell; 'kind' therefore emits the raw token (easierIcon / moreicon / moreicon1) — the mapping to the operator's words is in engine_needs. The lift table includes Tube Town, the snow-tubing carpet, because the operator counts it among its 11 lifts; OSM carries 11 aerialways in the resort (Carpet Lift, Cindy Pop Express, JL2, Mountain Top Express, Manitou, Magic Carpet, Schoolmarm, Bunny, Cottontail, B-Dub, one unnamed rope tow) and the queue's figure is 11 too. The top-of-page tiles ('Lifts Open 0/11', 'Trails Open 0/48', 'Today's Hours Closed', 'Updated: 12/11/26 5pm') are hand-typed Elementor text and disagree with the per-lift table, which read 2/11 lifts and 7/48 trails open at capture; the per-lift table is the operator's only row-level report, so the file follows it and nothing is inferred from the tiles. zero_open_ok is set because the hill closes every lift outside operating hours and before opening day. OSM check: way/552426422 'Cascade Mountain', landuse=winter_sports, leisure=sports_centre, W10441 Cascade Mountain Road, Portage WI 53901, wikidata Q5048151 (en:Cascade Mountain (ski area)), bbox 43.49385–43.50684 N, 89.52387–89.50195 W, centre 43.50006, -89.51735 — the queue point 43.500092, -89.517458 lies inside it. Other US 'Cascade Mountain' features (the Adirondack 4093-ft peak in New York, the Banff summit in Canada) are not ski areas and share neither the OSM id nor the website.",
+  "engine_needs": [
+    "html: piste difficulty is a CSS class on the row's name cell (easierIcon = Easier, moreicon = More Difficult, moreicon1 = Most Difficult). A per-source value map (e.g. \"kind_map\": {\"easierIcon\": \"Easier\", \"moreicon\": \"More Difficult\", \"moreicon1\": \"Most Difficult\"}) would publish the operator's own words; today only the raw token can be emitted, so the app cannot colour these 48 trails by difficulty.",
+    "updated: the operator stamps the report 'Updated: 12/11/26 5pm' — a bare hour with no minutes. normalise_timestamp's DATE_FORMATS has %m/%d/%y %I:%M%p but not %m/%d/%y %I%p, so the stamp normalises to None and operatorUpdatedAt stays null. Reading only the date would hit the day-first %d/%m/%y format first and silently swap day and month, so 'updated' is omitted rather than guessed."
+  ]
+}
