@@ -1,0 +1,73 @@
+{
+  "id": "tahko",
+  "name": "Tahko",
+  "scope": "Tahko, Nilsiä (Kuopio), Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": [
+    "way/1321816209"
+  ],
+  "url": "https://www.tahko.com/en/things-to-do/activities/skiing-and-snowboarding/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9,fi;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.lifts-table tr.single-lift",
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(.*?)(?:\\s*/-.*)?$"
+      ],
+      "status": [
+        "p.lift-status",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opens",
+        "Opening",
+        "Scheduled",
+        "Coming"
+      ]
+    },
+    "pistes": {
+      "rows": "table.slopes-table tr.single-slope",
+      "name": [
+        "span.slope-name-inner p",
+        "text",
+        "^(.*?)(?:\\s*/-.*)?$"
+      ],
+      "status": [
+        "td:nth-child(3) p",
+        "text"
+      ],
+      "kind": [
+        "span.colored",
+        "@class",
+        "color-is-([a-z]+)"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opens",
+        "Opening",
+        "Scheduled",
+        "Coming"
+      ]
+    }
+  },
+  "license": "Tahko Ski Resort — Lift- und Pistenstatus (tahko.com)",
+  "notes": "Betreiber: Tahko Ski Resort (tahko.com). Server-rendered WordPress-Shortcode-Tabellen auf /en/things-to-do/activities/skiing-and-snowboarding/ (dieselbe Seite auf Finnisch unter /nae-ja-koe/aktiviteetit/laskettelu-ja-lumilautailu/): Lifte in table.lifts-table tr.single-lift (12 Zeilen), Pisten in table.slopes-table tr.single-slope (26 Zeilen), Status jeweils als Text ('Open'/'Closed'; fi. 'Auki'/'Suljettu') in p.lift-status bzw. td:nth-child(3) p. Pistenfarbe aus span.colored-Klasse color-is-mus (schwarz), color-is-pun (rot), color-is-sin (blau). Namen tragen Saisonhinweise wie '/- Avataan 13.11.' oder '/- Avaustavoite 24.12.' — per Regex ab ' /-' abgeschnitten. Am 14.12.2026 meldete die Tabelle 0/12 Lifte und 0/26 Pisten offen (Vorsaison, alle 'Closed'), daher zero_open_ok. Die Queue zählt 16 OSM-Objekte (way/1321816209, landuse=winter_sports am Tahko 63.29 N 28.02 E); der Betreiber führt 12 Lifte. Die dritte Statusvariante (z.B. 'Opens ...') wird als unknown behandelt, damit geplante Öffnungen nie offen lesen."
+}
