@@ -1,0 +1,32 @@
+{
+  "id": "portillo",
+  "name": "Portillo",
+  "scope": "Los Andes, Valparaíso, Chile — Ski Portillo",
+  "country": "cl",
+  "timezone": "America/Santiago",
+  "osmIDs": [
+    "way/934285904"
+  ],
+  "url": "https://skiportillo.com/montana/clima-y-condiciones/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "es-CL,es;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tr",
+      "name": ["td:first-child", "text", "^(.*?)\\s*:\\s*$"],
+      "status": ["td:nth-child(2)", "@class"],
+      "context": {
+        "selector": "h2",
+        "contains": "Estado andariveles"
+      },
+      "open": ["abierto"],
+      "closed": ["cerrado"],
+      "unknown": ["por abrir", "por cerrar", "suspendido"]
+    }
+  },
+  "license": "Ski Portillo (skiportillo.com) — Informe de nieve, Estado andariveles",
+  "notes": "Betreiberseite skiportillo.com/montana/clima-y-condiciones (WordPress). Die beiden Andariveles-Tabellen folgen auf die Ueberschrift 'Estado andariveles' und enthalten 14 Lifte (Zeilen mit zwei td.col); Status in der Klasse der zweiten Zelle (col abierto / col cerrado, Legende Abierto/Por abrir/Cerrado/Por cerrar). Die Schneetabelle davor (Nieve a caida…) traegt dieselbe td.col-Struktur, wird aber ueber den Kontext auf die Ueberschrift ausgeschlossen. 'Estado de Rutas' auf derselben Seite ist der Strassenzugang nach Portillo, kein Pistenbrett; die Seite fuehrt keine Pistenzeilen. Queue zaehlt 16 OSM-Liftobjekte, der Betreiber fuehrt 14 Andariveles. Stand 14.12.2026 vor Saisonbeginn alles cerrado. zero_open_ok."
+}
