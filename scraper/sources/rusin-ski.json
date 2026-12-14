@@ -7,7 +7,7 @@
   "osmIDs": [
     "way/972046510"
   ],
-  "url": "https://liftradar.eu/json/pl/rusin-ski.details.json",
+  "url": "https://api.skiportal.bergregions.pl/api/external/v1/widgets/60098ce5fcca6d1d17202926",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
@@ -19,35 +19,37 @@
       "root": "lifts",
       "name": "name",
       "status": "status",
-      "kind": "type",
+      "kind": "liftType",
       "open": [
-        "open"
+        "OPEN"
       ],
       "closed": [
-        "closed"
+        "CLOSED"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "IN_PREPARATION",
+        "PREPARATION",
+        "UNKNOWN"
       ]
     },
     "pistes": {
-      "root": "slopes",
+      "root": "runs",
       "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "status": "state",
+      "kind": "category",
       "open": [
-        "open"
+        "OPEN"
       ],
       "closed": [
-        "closed"
+        "CLOSED"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "IN_PREPARATION",
+        "PREPARATION",
+        "UNKNOWN"
       ]
     }
   },
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
-  "notes": "Aggregator-Notlösung: LiftRadar-Detaildatei json/pl/rusin-ski.details.json (fetched_at 2026-12-14), CC BY 4.0; LiftRadar nennt als Quelle https://tatrysuperski.pl/. 5 Lifte (3 offen: Doppelmayr 4os., Orczyk Duży, Taśma) und 5 Pisten (3 offen) mit Status. Die Queue zählt 19 OSM-Liftobjekte — deutlich mehr als die 5 Anlagen des Betreibers (OSM enthält hier Bahnhofs-Outlines/weitere Schlepplift-Wege); keine Zeilen aufgefüllt. zero_open_ok, da nach Betriebsschluss alles zu meldet. Bei mehr Einträgen des Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Rusiń-Ski / Tatry Super Ski – Betreiber-Widget (widget.bergregions.pl, Skiportal API), eingebunden auf rusin-ski.pl",
+  "notes": "Betreiber-Board statt LiftRadar: rusin-ski.pl bindet auf der Startseite das Widget widget.bergregions.pl/?id=60098ce5fcca6d1d17202926 ein; dessen JSON-Feed (api.skiportal.bergregions.pl/api/external/v1/widgets/<id>) ist dasselbe Datenmodell wie LiftRadar, aber direkt vom Betreiber verlinkt. 5 Lifte (Doppelmayr 4os., Orczyk Duży, Taśma offen; Orczyk Mały, Porsche Bartholet 6os. geschlossen) und 5 Pisten (Trasa A/B/D offen; C geschlossen; E IN_PREPARATION → unknown). Die Queue zählt 19 OSM-Liftobjekte — deutlich mehr als die 5 Anlagen des Betreibers (OSM enthält hier Bahnhofs-Outlines/weitere Schlepplift-Wege); keine Zeilen aufgefüllt. zero_open_ok, da nach Betriebsschluss alles zu meldet. Stand der Zeilen: 12.12.2026 (Lifte), 30.11.2026 (Trasa E)."
 }

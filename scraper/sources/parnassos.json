@@ -7,47 +7,32 @@
   "osmIDs": [
     "way/1467641576"
   ],
-  "url": "https://liftradar.eu/json/gr/parnassos.details.json",
-  "kind": "json",
+  "url": "https://parnassos-ski.gr/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
+    "Accept-Language": "el-GR,el;q=0.9,en;q=0.5",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Resort's own report — Χιονοδρομικό Κέντρο Παρνασσού (parnassos-ski.gr)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "#lifts.et_pb_section_0_tb_footer table.lifttab tr:has(div.status):not([style*='display:none'])",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(1) div.status", "@class"],
+      "open": ["isopen"],
+      "closed": ["isclosed"],
+      "unknown": ["wait", "off", "night", "chain"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "div.pistabox table tr:has(div.status):not([style*='display:none'])",
+      "name": ["td:nth-child(3)", "text"],
+      "status": ["td:nth-child(1) div.status", "@class"],
+      "open": ["isopen"],
+      "closed": ["isclosed"],
+      "unknown": ["wait", "off", "night", "chain"],
+      "skip": "^Snow Park$"
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei gr/parnassos.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 20 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiberstatus: parnassos-ski.gr Startseite (Footer-Bereich #lifts), Tabelle 'ΑΝΑΒΑΤΗΡΕΣ' (table.lifttab) und 'ΠΙΣΤΕΣ' (div.pistabox table). Serverseitig gerendert, kein JavaScript nötig. Jede Zeile hat zwei Statuspunkte: Spalte 1 'ΛΕΙΤΟΥΡΓΙΑ' (heute) und Spalte 2 'ΠΡΟΒΛΕΨΗ' (Vorhersage für morgen) — gelesen wird nur Spalte 1. Zustand nur als Klasse des Punkts: 'status isopen' (Kανονική λειτουργία) = offen, 'status isclosed' (Eκτός λειτουργίας) = zu, 'wait' (Αναμονή λειτουργίας) = unbekannt. Die Lifttabelle erscheint zweimal im DOM (Footer und Popup div#divi-area-9385); der Selektor ist auf den Footer #lifts.et_pb_section_0_tb_footer eingegrenzt, sonst würden alle Lifte doppelt zählen. Zeilen mit style='display:none' sind stillgelegte Einträge (Ηρακλής) und werden ausgeschlossen. Snow Park ist keine Piste und per skip entfernt. Stand 14.12.2026: 17 Anlagen im Betreiber-Katalog (13 Hauptlifte + 4 Baby), davon Ηρακλής ausgeblendet → 16 Zeilen; 26 Pistenzeilen; alle bei Nacht/außerhalb der Betriebszeit geschlossen, daher zero_open_ok. Kein Zeitstempel auf der Seite."
 }
