@@ -11,8 +11,8 @@
   "timezone": "Europe/London",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": "2026-12-14T14:19:00Z",
-  "fetchedAt": "2026-12-14T14:35:38+00:00",
-  "validUntil": "2026-12-21T14:35:38+00:00",
+  "fetchedAt": "2026-12-14T19:36:44+00:00",
+  "validUntil": "2026-12-21T19:36:44+00:00",
   "source": {
     "name": "Lecht 2090",
     "url": "https://preview.lecht.co.uk/mountain-report?season=winter",
@@ -22,13 +22,13 @@
   "counts": {
     "open": 0,
     "closed": 9,
-    "unknown": 2,
-    "total": 11
+    "unknown": 3,
+    "total": 12
   },
   "lifts": [
     {
       "id": "lecht-2090-0",
-      "name": "Eagle 2",
+      "name": "Eagle 1",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "lecht-2090-1",
-      "name": "Eagle 1",
+      "name": "Eagle 2",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
       "region": null,
@@ -84,6 +84,14 @@
     },
     {
       "id": "lecht-2090-7",
+      "name": "Penguin Sunkid",
+      "status": "unknown",
+      "reportedAt": "2026-12-14T14:19:00Z",
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "lecht-2090-8",
       "name": "Kestrel",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
@@ -91,7 +99,7 @@
       "liftType": null
     },
     {
-      "id": "lecht-2090-8",
+      "id": "lecht-2090-9",
       "name": "Falcon",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
@@ -99,7 +107,7 @@
       "liftType": null
     },
     {
-      "id": "lecht-2090-9",
+      "id": "lecht-2090-10",
       "name": "Harrier",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
@@ -107,7 +115,7 @@
       "liftType": null
     },
     {
-      "id": "lecht-2090-10",
+      "id": "lecht-2090-11",
       "name": "Buzzard",
       "status": "closed",
       "reportedAt": "2026-12-14T14:19:00Z",
@@ -117,87 +125,9 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 9,
-    "unknown": 2,
-    "total": 11
+    "closed": 0,
+    "unknown": 0,
+    "total": 0
   },
-  "pistes": [
-    {
-      "id": "lecht-2090-p0",
-      "name": "Robin",
-      "kind": "Green",
-      "status": "unknown",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p1",
-      "name": "Wren",
-      "kind": "Green",
-      "status": "unknown",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p2",
-      "name": "Kestrel",
-      "kind": "Green",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p3",
-      "name": "Osprey",
-      "kind": "Blue",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p4",
-      "name": "Eagle 1",
-      "kind": "Blue",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p5",
-      "name": "Eagle 2",
-      "kind": "Blue",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p6",
-      "name": "Grouse",
-      "kind": "Blue",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p7",
-      "name": "Snowy Owl",
-      "kind": "Blue",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p8",
-      "name": "Buzzard",
-      "kind": "Red",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p9",
-      "name": "Falcon",
-      "kind": "Red",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    },
-    {
-      "id": "lecht-2090-p10",
-      "name": "Harrier",
-      "kind": "Black",
-      "status": "closed",
-      "reportedAt": "2026-12-14T14:19:00Z"
-    }
-  ]
+  "pistes": []
 }
