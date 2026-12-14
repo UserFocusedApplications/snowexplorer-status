@@ -1,0 +1,38 @@
+{
+  "id": "vallter",
+  "name": "Estació d'esquí i muntanya Vallter 2000",
+  "scope": "Vallter, Katalonien, Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": [
+    "relation/7811657"
+  ],
+  "url": "https://liftradar.eu/json/es/vallter.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "notes": "Aggregator-Notlösung: LiftRadar-Detaildatei json/es/vallter.details.json (fetched_at 2026-12-14), CC BY 4.0; LiftRadar nennt als Quelle https://pirineu365.cat/. Die Detaildatei führt 14 Pisten mit Status (alle closed am 14.12., Vorsaison) und KEINE Liftzeilen (lifts fehlt) — daher Pistenbericht mit allow_no_lifts, kein Liftstatus erfunden. Das Betreiberboard pirineu365.cat/vallter/en-directe/infoneu/ rendert seine Tabellen per JS und liefert mit curl nur Platzhalterzeilen ('–'). zero_open_ok (Vorsaison/Betriebsschluss). Bei mehr Einträgen des Betreibers gewinnt dessen Bericht (Projektregel)."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rusin-ski",
+  "name": "Rusiń-Ski",
+  "scope": "Bukowina Tatrzańska, Polen",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/972046510"
+  ],
+  "url": "https://liftradar.eu/json/pl/rusin-ski.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "notes": "Aggregator-Notlösung: LiftRadar-Detaildatei json/pl/rusin-ski.details.json (fetched_at 2026-12-14), CC BY 4.0; LiftRadar nennt als Quelle https://tatrysuperski.pl/. 5 Lifte (3 offen: Doppelmayr 4os., Orczyk Duży, Taśma) und 5 Pisten (3 offen) mit Status. Die Queue zählt 19 OSM-Liftobjekte — deutlich mehr als die 5 Anlagen des Betreibers (OSM enthält hier Bahnhofs-Outlines/weitere Schlepplift-Wege); keine Zeilen aufgefüllt. zero_open_ok, da nach Betriebsschluss alles zu meldet. Bei mehr Einträgen des Betreibers gewinnt dessen Bericht (Projektregel)."
+}
