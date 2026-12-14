@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T02:41:49+00:00",
-  "validUntil": "2026-12-21T02:41:49+00:00",
+  "fetchedAt": "2026-12-14T10:39:13+00:00",
+  "validUntil": "2026-12-21T10:39:13+00:00",
   "source": {
     "name": "Titlis Bergbahnen",
     "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
@@ -20,9 +20,9 @@
     "license": "Titlis Bergbahnen AG — Live-Status, SisControl/SisMedia-Export der Betreiber-Website"
   },
   "counts": {
-    "open": 5,
-    "closed": 7,
-    "unknown": 6,
+    "open": 8,
+    "closed": 9,
+    "unknown": 1,
     "total": 18
   },
   "lifts": [
@@ -85,7 +85,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-7",
       "name": "TITLIS Xpress Trübsee – Stand",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-10",
       "name": "Ice Flyer",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-11",
       "name": "Gletscher Skilift",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-12",
       "name": "Rindertitlis – Laubersgrat",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,16 +165,16 @@
     {
       "id": "skipisten-titlis-bergbahnen-17",
       "name": "TITLIS Connect Stand – Titlis",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 15,
-    "unknown": 9,
+    "open": 9,
+    "closed": 16,
+    "unknown": 1,
     "total": 26
   },
   "pistes": [
@@ -203,14 +203,14 @@
       "id": "skipisten-titlis-bergbahnen-p3",
       "name": "2a Stand - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p4",
       "name": "2b Rindertitlis - Trübsee",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -287,21 +287,21 @@
       "id": "skipisten-titlis-bergbahnen-p15",
       "name": "3b Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p16",
       "name": "4a Erika: Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p17",
       "name": "4b Erika: Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -315,7 +315,7 @@
       "id": "skipisten-titlis-bergbahnen-p19",
       "name": "9b Graustock Jochpass - Trübsee",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -336,7 +336,7 @@
       "id": "skipisten-titlis-bergbahnen-p22",
       "name": "2c Laubersgrat - Stand",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -350,14 +350,14 @@
       "id": "skipisten-titlis-bergbahnen-p24",
       "name": "2 Stand - Rindertitlis (Zubringer)",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p25",
       "name": "2d Stand – Rindertitlis (Skiweg)",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     }
   ]

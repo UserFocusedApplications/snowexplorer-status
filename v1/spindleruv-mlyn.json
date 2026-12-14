@@ -11,8 +11,8 @@
   "timezone": "Europe/Prague",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T02:41:49+00:00",
-  "validUntil": "2026-12-21T02:41:49+00:00",
+  "fetchedAt": "2026-12-14T10:39:13+00:00",
+  "validUntil": "2026-12-21T10:39:13+00:00",
   "source": {
     "name": "Špindlerův Mlýn",
     "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
@@ -140,9 +140,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 13,
-    "unknown": 0,
+    "open": 12,
+    "closed": 11,
+    "unknown": 1,
     "total": 24
   },
   "pistes": [
@@ -164,7 +164,7 @@
       "id": "spindleruv-mlyn-p2",
       "name": "Lesní",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -185,7 +185,7 @@
       "id": "spindleruv-mlyn-p5",
       "name": "Vodovodní cesta Vrcholová",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

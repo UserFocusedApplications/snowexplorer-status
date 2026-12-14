@@ -9,8 +9,8 @@
   "timezone": "Asia/Tokyo",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T02:41:49+00:00",
-  "validUntil": "2026-12-21T02:41:49+00:00",
+  "fetchedAt": "2026-12-14T10:39:13+00:00",
+  "validUntil": "2026-12-21T10:39:13+00:00",
   "source": {
     "name": "Niseko United",
     "url": "https://www.niseko.ne.jp/ja/niseko-lift-status/",
@@ -18,16 +18,16 @@
     "license": "Niseko United — the operator's own lift and slope status (niseko.ne.jp, web-api.yukiyama.biz)"
   },
   "counts": {
-    "open": 12,
-    "closed": 8,
-    "unknown": 7,
+    "open": 8,
+    "closed": 19,
+    "unknown": 0,
     "total": 27
   },
   "lifts": [
     {
       "id": "niseko-united-0",
       "name": "アンヌプリゴンドラ",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -35,7 +35,7 @@
     {
       "id": "niseko-united-1",
       "name": "ドリーム第1クワッド",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -51,7 +51,7 @@
     {
       "id": "niseko-united-3",
       "name": "ジャンボ第2ペア",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -75,7 +75,7 @@
     {
       "id": "niseko-united-6",
       "name": "ニセコゴンドラ",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -91,7 +91,7 @@
     {
       "id": "niseko-united-8",
       "name": "ビレッジエクスプレス",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -107,7 +107,7 @@
     {
       "id": "niseko-united-10",
       "name": "バンザイチェア",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -163,7 +163,7 @@
     {
       "id": "niseko-united-17",
       "name": "エース第3クワッド",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -179,7 +179,7 @@
     {
       "id": "niseko-united-19",
       "name": "キング第３シックス",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -203,7 +203,7 @@
     {
       "id": "niseko-united-22",
       "name": "スインギングモンキー",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -211,7 +211,7 @@
     {
       "id": "niseko-united-23",
       "name": "HANAZONOシンフォニーゴンドラ",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -219,7 +219,7 @@
     {
       "id": "niseko-united-24",
       "name": "HANAZONO第1リフト フード付",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -227,7 +227,7 @@
     {
       "id": "niseko-united-25",
       "name": "花園第2クワッド",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -235,15 +235,15 @@
     {
       "id": "niseko-united-26",
       "name": "花園第3クワッド フード付",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 28,
-    "closed": 54,
+    "open": 8,
+    "closed": 74,
     "unknown": 0,
     "total": 82
   },
@@ -266,42 +266,42 @@
       "id": "niseko-united-p2",
       "name": "ファイナル・フリング",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p3",
       "name": "シェイキー・ニーズ",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p4",
       "name": "ネクストステージ",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p5",
       "name": "ばんざい",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p6",
       "name": "ピュア・マジック",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p7",
       "name": "クルーザー",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -350,7 +350,7 @@
       "id": "niseko-united-p14",
       "name": "こぐま",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -497,7 +497,7 @@
       "id": "niseko-united-p35",
       "name": "8. グリーンコース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -511,14 +511,14 @@
       "id": "niseko-united-p37",
       "name": "10. 白樺コース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p38",
       "name": "11. センターコース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -567,7 +567,7 @@
       "id": "niseko-united-p45",
       "name": "18. ホリデーコース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -581,14 +581,14 @@
       "id": "niseko-united-p47",
       "name": "20. 林間コース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p48",
       "name": "21. ジャンボコース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -756,21 +756,21 @@
       "id": "niseko-united-p72",
       "name": "羊蹄サンセット",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p73",
       "name": "パラレルコース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p74",
       "name": "マンゴーサラダ",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -784,21 +784,21 @@
       "id": "niseko-united-p76",
       "name": "シルバードリーム",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p77",
       "name": "クリスタルガーデン",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "niseko-united-p78",
       "name": "ステアウェイ トゥ ヘブン",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -819,7 +819,7 @@
       "id": "niseko-united-p81",
       "name": "連絡コース",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ]
