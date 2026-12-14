@@ -1,0 +1,54 @@
+{
+ "id": "steinplatte-waidring",
+ "name": "Steinplatte Waidring",
+ "scope": "Waidring, Tirol, Österreich (3-Länder-Freizeitarena Steinplatte-Winklmoosalm)",
+ "country": "at",
+ "timezone": "Europe/Vienna",
+ "osmIDs": [
+  "way/342015824"
+ ],
+ "url": "https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html",
+ "kind": "text",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "pattern": "<div class=\"State_state__g150f\">.*?<p class=\"State_label__r20mr\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__x2fyk\">.*?<span>(?P<name>[^<]+)</span>",
+   "flags": "s",
+   "open": [
+    "Geöffnet"
+   ],
+   "closed": [
+    "Geschlossen"
+   ],
+   "unknown": [
+    "Voraussichtlich",
+    "geplant",
+    "Keine Angabe"
+   ]
+  },
+  "pistes": {
+   "pattern": "<div class=\"State_state__dIY1y\">.*?<p class=\"State_label__opsqj\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__uRzSv\"><span>(?!Skiroute)(?P<name>[^<]+)</span>.*?<p class=\"Type_label__0MLqQ\">(?P<kind>[^<]+)",
+   "flags": "s",
+   "open": [
+    "Geöffnet"
+   ],
+   "closed": [
+    "Geschlossen"
+   ],
+   "unknown": [
+    "Voraussichtlich",
+    "geplant",
+    "Keine Angabe"
+   ]
+  },
+  "updated": {
+   "selector": "div.Footer_footer__N9GOi",
+   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+  }
+ },
+ "license": "Bergbahnen Steinplatte-Waidring GmbH – 3-Länder-Freizeitarena (3laenderfreizeitarena.com)",
+ "notes": "Steinplatte Waidring (Tirol): die Betreiberseite https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html ist serverseitig gerendert (mco-Pistenstatus, Next.js) und führt das ganze verbundene Gebiet der 3-Länder-Freizeitarena: 14 Anlagen einschliesslich der Winklmoosalm-/Reit-im-Winkl-Bahnen (Roßalm, Scheibelberg, Winklmoosalmbahn) sowie 23 Pisteneinträge, davon 2 Skirouten, die per Regex-Lookahead im Namen ausgeschlossen werden -> 21 Pisten. Pisten-Typ aus Type_label (Leicht/Mittel/Schwer). Fußzeile 'Zuletzt aktualisiert am 14.12.2026 Uhr'. Queue way/342015824 zählt 15 OSM-Objekte, der Betreiber 14 Anlagen. zero_open_ok."
+}

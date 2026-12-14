@@ -1,0 +1,54 @@
+{
+ "id": "seefeld-rosshuette",
+ "name": "Seefeld - Rosshütte",
+ "scope": "Seefeld in Tirol, Tirol, Österreich",
+ "country": "at",
+ "timezone": "Europe/Vienna",
+ "osmIDs": [
+  "way/539217104"
+ ],
+ "url": "https://www.seefeld.com/de/rosshuette-skigebietsstatus.html",
+ "kind": "text",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "pattern": "<div class=\"AWi94G_state\">.*?<p class=\"AWi94G_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"_7ULc8a_title\">.*?<span>(?P<name>[^<]+)</span>",
+   "flags": "s",
+   "open": [
+    "Geöffnet"
+   ],
+   "closed": [
+    "Geschlossen"
+   ],
+   "unknown": [
+    "Voraussichtlich",
+    "geplant",
+    "Keine Angabe"
+   ]
+  },
+  "pistes": {
+   "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\\\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
+   "flags": "s",
+   "open": [
+    "Geöffnet"
+   ],
+   "closed": [
+    "Geschlossen"
+   ],
+   "unknown": [
+    "Voraussichtlich",
+    "geplant",
+    "Keine Angabe"
+   ]
+  },
+  "updated": {
+   "selector": "div.CeBJnq_footer",
+   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}, \\d{2}:\\d{2}"
+  }
+ },
+ "license": "Region Seefeld – Tirols Hochplateau (seefeld.com), Statusmeldung der Bergbahnen Rosshütte",
+ "notes": "Seefeld – Rosshütte (Tirol), Betreiber Bergbahnen Rosshütte. Die Regionsseite https://www.seefeld.com/de/rosshuette-skigiebietsstatus.html ist eine Next.js-Seite (mco-view-component) und listet die Region 'Rosshütte' vollständig: 12 Lifte (Brandllift, Härmelekopfbahn, Hochangerbahn, Kaltwasserlift, Reitheralmbahn, Rosshütten-Express, Seefelder Jochbahn, Sportis Megastar, Sportis Zauberteppich 1/2/XL, Standseilbahn) und 13 Pisten. Gleiches Regelwerk und dieselben CSS-Hashes wie seefeld-gschwandtkopf.json (AWi94G/UCcJVq/aeJBAG/M9bnMW); die Seite enthält nur region='Rosshütte'. Fußzeile 'Zuletzt aktualisiert am 14.12.2026, 10:43 Uhr'. Queue way/539217104 zählt 17 OSM-Objekte, der Betreiber 12 Anlagen. zero_open_ok."
+}
