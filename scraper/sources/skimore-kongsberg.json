@@ -1,0 +1,80 @@
+{
+  "id": "skimore-kongsberg",
+  "name": "Skimore Kongsberg",
+  "scope": "Kongsberg, Buskerud, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": [
+    "relation/6417677"
+  ],
+  "url": "https://www.skimore.no/kongsberg/status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.af-sp__liste > li.af-sp__rad",
+      "context": {
+        "within": "div.af-sp__kort",
+        "contains": "Heiser"
+      },
+      "name": [
+        ".af-sp__navn span",
+        "text"
+      ],
+      "status": [
+        ".af-sp__status",
+        "text"
+      ],
+      "open": [
+        "åpen"
+      ],
+      "closed": [
+        "stengt"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt"
+      ]
+    },
+    "pistes": {
+      "rows": "ul.af-sp__liste > li.af-sp__rad",
+      "context": {
+        "within": "div.af-sp__kort",
+        "contains": "Løyper"
+      },
+      "name": [
+        ".af-sp__navn span",
+        "text"
+      ],
+      "status": [
+        ".af-sp__status",
+        "text"
+      ],
+      "open": [
+        "åpen"
+      ],
+      "closed": [
+        "stengt"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt"
+      ]
+    },
+    "updated": {
+      "selector": ".af-sp__opp",
+      "pattern": "\\d{1,2}\\.\\s*\\w+\\s+kl\\.\\s*\\d{2}\\.\\d{2}"
+    }
+  },
+  "license": "Skimore Kongsberg live status (skimore.no)",
+  "engine_needs": [
+    "Norwegian prose stamp: .af-sp__opp prints 'Oppdatert 14. desember kl. 02.20'. normalise_timestamp has no '%d. %B %Y kl. %H.%M' shape and %B is C-locale, so the value the rule reads arrives as null in operatorUpdatedAt/reportedAt (same gap as the French/Spanish prose stamps in other sources).",
+    "Value map for difficulty/type: this board marks a piste's difficulty only by a one-letter class on the icon (af-sp__niv--g / --r / --s) and a lift's type not at all. The three-element field spec can only regex-capture, not translate, so 'g' cannot become 'easy'. A small 'map' object (matched value -> published label) next to the field spec would let single-letter class boards ship kind."
+  ],
+  "notes": "Ursprünglich als 'hannibalbakken' angelegt, weil die Zielliste dieses Gebiet so nannte. Das war falsch: relation/6579625 ist der stillgelegte Kongsberg-Skisprunghang (landuse=winter_sports + abandoned=yes + tourism=attraction, letzter Sprung 1996, heute Rodelhang) und enthält keinen einzigen Lift. Die Lifte, die der Agent fand, gehören Skimore Kongsberg in Funkelia, 1,4 bis 2,0 km entfernt. Diese Datei trägt deshalb jetzt den richtigen Namen und relation/6417677, das echte Betriebsgelände. Ein Bericht unter dem alten Schlüssel hätte einem Skifahrer Lifte an einem Rodelhang gezeigt."
+}

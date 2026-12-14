@@ -1,0 +1,51 @@
+{
+  "id": "grosser-arber",
+  "name": "Großer Arber",
+  "scope": "Großer Arber, Bayerisch Eisenstein, Bayerischer Wald, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/396129253"
+  ],
+  "url": "https://srm.intermaps.com/reports/arber/arber.aspx?lang=de",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.last-update",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s+\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.infra div.d-flex.align-items-center.gap2",
+      "name": ["div", "text"],
+      "status": ["img:nth-of-type(1)", "@src", "icons/(open|closed)\\.svg"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "context": {
+        "within": "div.infra",
+        "selector": "h5",
+        "contains": "Anlagen"
+      }
+    },
+    "pistes": {
+      "rows": "div.infra div.d-flex.align-items-center.gap2",
+      "name": ["div", "text"],
+      "status": ["img:nth-of-type(1)", "@src", "icons/(open|closed)\\.svg"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "context": {
+        "within": "div.infra",
+        "selector": "h5",
+        "contains": "Pisten"
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Wintersportbericht der Großen Arber Bergbahnen (arber.de, Bericht eingebettet von srm.intermaps.com/reports/arber)",
+  "notes": "Quelle ist der Wintersportbericht der Großen Arber Bergbahnen, den arber.de auf /aktuell/schneebericht/ als iframe einbindet (https://srm.intermaps.com/reports/arber/arber.aspx?lang=de). Die Seite ist serverseitig gerendert (19 KB, kein JavaScript, kein XHR/JSON nötig); ?no_static_off=1&lang=de liefert byte-identisch dasselbe Dokument. Die Liftseite /skigebiet/seilbahnen-und-lifte/ beschreibt die Anlagen nur, sie trägt keinen Status. Aufbau: sechs Blöcke div.infra, jedem steht eine h5 mit dem Betreiberzähler voran — '1 von 7 Anlagen in Betrieb', '3 von 14 Pisten in Betrieb', 'Flutlichtbetrieb ...', '0 von 2 Rodelbahnen', '0 von 5 Winterwanderwege', '1 von 8 Gastronomiebetriebe' (46 Zeilen zusammen). Eine Zeile ist div.d-flex.align-items-center.gap2 mit zwei <img> und einem <div> für den Namen; ohne context würden Flutlicht-, Rodelbahn-, Wanderweg- und Gastronomiezeilen mitgelesen, deshalb bindet 'context' die Lifte an die h5 mit 'Anlagen' und die Pisten an die h5 mit 'Pisten'. Der Status steht ausschließlich im Dateinamen des ERSTEN img: ./images/icons/open.svg bzw. ./images/icons/closed.svg — kein alt, kein title, kein Statustext; der Regex akzeptiert nur open|closed, ein dritter Zustand würde als unknown erscheinen statt geraten. Das zweite img ist das Typ-Icon (lift_type_set_11/21.svg Zauberteppich, 23 Gondelbahn/Einseilumlaufbahn, 30 Sesselbahn, 31 Skilift; bei Pisten 417 leicht, 419 mittel, 422 schwer); die Dateinamen sind Zahlen, keine Typnamen, deshalb bleibt liftType/kind leer. Gegenprobe am Panoramafeed derselben Karte (winter.intermaps.com/arber/data, das Backend des verlinkten Pistenpanoramas): 6 Lifte und 20 Pisten mit identischen Namen und Status, 0 Abweichungen am 14.12.2026 — der Feed nennt Typ und Schwierigkeit als popup.subtitle ('6er Sesselbahn', 'Pisten, mittel'), der Bericht nicht. Der Betreiber zählt 7 Anlagen (die vier Förderbänder des ArBär Kinderlands sind eine Zeile, '6 ArBär Kinderland mit 4 Förderbändern') und 14 Pisten (Buchstaben A-N); die Pistentabelle führt 20 Zeilen, weil G-Osthangverlängerung, J-Liftschneise 1 und 2 (J zählt einmal), Kinderland/Zwergerlgarten, L Familien-Cross-Park und die drei '(Flutlicht)'-Nachtpisten zusätzlich als eigene Zeilen stehen — gelesen wird die Tabelle, also 20 Pistenzeilen, ohne Zeile zu erfinden oder zu verwerfen. '9 Zwergenland' fehlt im intermaps-Panoramafeed (winter.intermaps.com/arber/data, dort nur 6 Lifte), ist im Bericht aber als Anlage geführt; der Bericht ist damit die vollständigere Liste. Zeitstempel 'Letzte Aktualisierung: 12.12.2026 00:00:16' in div.last-update; das Muster schneidet die Sekunden ab, weil die DATE_FORMATS des Engines nur %d.%m.%Y %H:%M kennen (mit Sekunden bliebe operatorUpdatedAt null). Der Bericht stand am 14.12.2026 noch auf dem Stand 12.12.2026 00:00 — Vorsaison, der Betreiber aktualisiert nicht täglich; die Wetterleiste im Kopf zeigt weiter Sa/So/Mo, die Seite ist also die aktuelle Fassung und nicht hängen geblieben. zero_open_ok: der Bericht wird bei Datenänderung neu erzeugt und behält den Tagesendstand — die um 00:00:16 erzeugte Fassung führt Sonnenhang weiter als offen, und der Panoramafeed trägt denselben Stand (lastUpdate 2026-12-12T00:01:49) —, eine 0-offen-Meldung heißt also, dass der Betreiber alles geschlossen hat, nicht dass nachts zurückgesetzt wird; ohne das Flag würde die Plausibilitätsprüfung an einem echten Schließtag den Vortag mit offenen Liften stehen lassen. OSM-Abgleich: way/396129253 ist 'Großer Arber', landuse=winter_sports, sport=skiing, website arber.de, in Bayerisch Eisenstein, Landkreis Regen, Bayern; Nominatim-Zentrum 49.12106 N / 13.13751 E, bbox 49.1116-49.1320 N / 13.1308-13.1464 E — die Queue-Koordinate 49.12174/13.139485 liegt darin. Die 12 Lifte der Queue sind die OSM-Zählung (Förderbänder und Teil-Anlagen einzeln); maßgeblich ist die Betreiberliste mit 7 Anlagen. Stand 14.12.2026: 1 von 7 Anlagen offen (6er Sesselbahn Sonnenhang), 3 von 14 Pisten offen (C Sonnenhang, D Damenstrecke, E Familienstrecke; in der Tabelle 6 offene Zeilen wegen der drei Flutlicht-Duplikate).",
+  "engine_needs": [
+    "Verknüpfung über den Namen: Status und Zeilenliste stehen im Betreiberbericht, Lifttyp und Pistenschwierigkeit nur im intermaps-Panoramafeed (winter.intermaps.com/arber/data, popup.subtitle: '6er Sesselbahn', 'Pisten, mittel'). `join` verlangt eine id, die die Berichtszeilen nicht haben; die Namen sind in beiden Dokumenten identisch ('6er Gondelbahn', 'C - Sonnenhang'). Ein `join.left.name` ↔ `join.right.name` (normalisiert) würde 7 Lifte mit Typ und 20 Pisten mit Schwierigkeit in einem File liefern, ohne die Zeilenzahl zu ändern."
+  ]
+}

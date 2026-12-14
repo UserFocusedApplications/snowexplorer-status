@@ -1,0 +1,88 @@
+{
+  "id": "axamer-lizum-muttereralm",
+  "name": "Axamer Lizum - Muttereralm",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/6151487"
+  ],
+  "url": "https://www.axamer-lizum.at/winter/skigebiet",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "url": "https://www.axamer-lizum.at/winter/skigebiet",
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "#lifte ul > li",
+          "name": "li > div:nth-child(1) span.schrift-flach",
+          "status": "li > div:nth-child(2) span.schrift-flach",
+          "open": [
+            "Geöffnet"
+          ],
+          "closed": [
+            "Geschlossen"
+          ]
+        },
+        "pistes": {
+          "rows": "#pisten ul > li, #skirouten ul > li",
+          "name": "li > div:nth-child(1) span.schrift-flach",
+          "status": "li > div:nth-child(2) span.schrift-flach",
+          "open": [
+            "Geöffnet"
+          ],
+          "closed": [
+            "Geschlossen"
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://winter.intermaps.com/muttereralm_ski/data?lang=de",
+      "kind": "json",
+      "extract": {
+        "lifts": {
+          "root": "lifts",
+          "name": "popup.title",
+          "status": "popup.status",
+          "kind": "popup.subtitle",
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "unknown"
+          ]
+        },
+        "pistes": {
+          "root": "slopes",
+          "name": "popup.title",
+          "status": "popup.status",
+          "kind": "popup.subtitle",
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "unknown"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Axamer Lizum Bergbahnen GmbH & Co KG (axamer-lizum.at) und Muttereralm Bergbahnen (muttereralm.at, intermaps-Karte) — Betreibermeldungen",
+  "notes": "Zwei Betreiber, ein OSM-Datensatz: relation/6151487 (name 'Axamer Lizum - Muttereralm', site=piste) enthält 12 Lift-Ways aus beiden Gebieten — Hoadlbahn (2 Ways, eine Anlage), Karleiten, Birgitzköpfl, Pleisen, Talboden, Götzner Grube, Kaserwald I auf der Lizum und Muttereralmbahn, Nockspitzbahn, Pfriemesköpfl, Almbodenlift auf der Muttereralm. Deshalb kind=parts mit je einer Betreiberquelle; eine einzelne Seite deckt nur die Hälfte des Datensatzes ab. TEIL 1 — Axamer Lizum: https://www.axamer-lizum.at/winter/skigebiet ist die eigene Statusseite des Betreibers ('LIFT ÜBERSICHT', 'PISTEN ÜBERSICHT', 'SKIROUTEN ÜBERSICHT'), serverseitig gerendert (Tailwind, kein JS nötig). Jede Zeile ist ein <li> mit genau zwei direkten <div>s: links der Name in span.schrift-flach, rechts der Status in span.schrift-flach ('Geöffnet'/'Geschlossen'). WICHTIG: 'div:last-child' oder 'div:last-of-type' greift auf den Namen, weil der innere Wrapper-Div des Namensfeldes selbst das letzte Kind seines Parents ist; nur 'li > div:nth-child(2)' trifft die Statuszelle. Pisten-Selector ist bewusst '#pisten ul > li, #skirouten ul > li': der Betreiber zählt seine Skirouten in der Pistenkennzahl mit — Kopfzeile der Seite am 14.12.2026 'Pisten offen 11/30' = 24 Pisten + 6 Skirouten, und die Extraktion ergibt genau 11 offene von 30. Der Liftzähler 'Lifte offen 5' deckt sich mit 5/9. TEIL 2 — Muttereralm: muttereralm.at/winter bettet nur die intermaps-Karte ein (iframe winter.intermaps.com/muttereralm_ski); die Lift-/Pistenzahl-Tabellen der Seite laden ihre Fragmente von /api/muttereralm/lanovky bzw. /snehove-zjazdovky, die inzwischen 404 liefern. Gelesen wird daher das JSON-Backend derselben Karte (winter.intermaps.com/muttereralm_ski/data?lang=de): lifts[] (6 Zeilen inkl. 'Kinderland Mutters', Förderband ohne Status) und slopes[] (10), jeweils popup.title / popup.status (open/closed/unknown) / popup.subtitle (Lifttyp bzw. 'Skipiste (blau|rot|schwarz)'). Namen tragen das Anlagenkürzel der Karte ('A Muttereralmbahn', 'C Pfriemesköpfl') — so druckt es der Betreiber, nicht gekürzt. routes[] (4 Rodelbahnen) sind keine Pisten und bleiben außen vor; die Axamer-Rodelbahn-Seite ebenfalls. Kein Betreiber-Zeitstempel im Report: die intermaps-Antwort hat lastUpdate, aber read_source() verwirft den Stempel jedes parts-Teils. zero_open_ok, weil beide Gebiete täglich nur ca. 08:30-16:00 fahren und ein Abendlauf legitim 0 offene Lifte sehen kann. Keine Pisten-Schwierigkeit aus Teil 1: die Lizum kodiert blau/rot/schwarz nur als Farbpunkt (Tailwind bg-[#0000ff] / bg-[#ff0000]), es gibt keinen Text dafür.",
+  "engine_needs": [
+    "parts: den Betreiber-Zeitstempel des Teils durchreichen. read_source() verwirft ihn für jeden part ('got_lifts, got_pistes, _'), deshalb bleibt operatorUpdatedAt für dieses Resort null, obwohl der gelesene Muttereralm-Feed unter lastUpdate einen Betreiberstempel führt (2026-12-13T08:23:41). Ein parts-Modus, der den jüngsten Teil-Stempel (oder einen benannten Teil) übernimmt, würde das lösen.",
+    "html: eine Pisten-Schwierigkeit, die nur als Farbe vorliegt, ist nicht abbildbar. Die Axamer-Lizum-Seite setzt den Schwierigkeitsgrad als Farbpunkt (span[aria-hidden] mit Tailwind-Klasse bg-[#0000ff] blau, bg-[#ff0000] rot, schwarz analog); die Engine kann @class lesen, aber keinen Hexwert auf 'leicht/mittel/schwer' abbilden. Deshalb bleiben die Axamer-Pisten hier ohne kind — die Intermaps-Variante des Feeds (winter.intermaps.com/axamer_lizum/data, popup.additional-info.difficulty) hätte den Wert, liefert aber abweichende Namen ('C Hoadl I') und einen zusätzlichen Sonnenlift Axams."
+  ]
+}

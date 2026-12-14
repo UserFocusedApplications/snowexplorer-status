@@ -1,0 +1,42 @@
+{
+  "id": "belalp",
+  "name": "Belalp",
+  "scope": "Blatten-Belalp, Naters, Wallis, Schweiz — Belalp, Sparrhorn, Hohstock, Bruchegg",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/15310559"],
+  "url": "https://www.belalp.ch/de/pisten-status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.season-report__last-update",
+      "pattern": "Letztes Update:\\s*(.+)"
+    },
+    "lifts": {
+      "rows": "div.season-report__tile[data-element-type='facility']",
+      "name": ["div.season-report__tile-title-text", "text"],
+      "status": ["div.season-report__tile-status-text", "text"],
+      "kind": ["", "@data-type-icon"],
+      "open": ["offen", "in Betrieb"],
+      "closed": ["ausser Betrieb", "geschlossen"],
+      "unknown": ["in Vorbereitung"]
+    },
+    "pistes": {
+      "rows": "div.season-report__tile[data-element-type='slope']",
+      "name": ["div.season-report__tile-title-text", "text"],
+      "status": ["div.season-report__tile-status-text", "text"],
+      "kind": ["div.season-report__tile-meta-info-difficulty", "text"],
+      "open": ["offen", "in Betrieb"],
+      "closed": ["ausser Betrieb", "geschlossen"],
+      "unknown": ["in Vorbereitung"]
+    }
+  },
+  "license": "Belalp Bergbahnen AG — Pisten- und Statusbericht (belalp.ch)",
+  "engine_needs": [
+    "prose date rewrite: the stamp is 'Letztes Update: 14. Dezember 2026, 3.02 Uhr' and normalise_timestamp has no format for it (DATE_FORMATS stops at '%d %B %Y %H:%M', which this misses on the dot after the day, the comma, the '.' between hour and minute and the trailing 'Uhr'), so operatorUpdatedAt/reportedAt arrive null (same as the other sources whose stamps are German prose)."
+  ],
+  "notes": "Operator page 'Pisten- und Statusbericht' (Hier und Jetzt > Vor Ort), server-rendered HTML, no JS and no API for the status itself. It is the same Cyon/season-report widget family as Aletsch Arena, so every facility is a div.season-report__tile and its data-element-type separates the groups: 10 'facility' (= Anlagen), 33 'slope' (= Skipisten), plus hiking/hikingSnowshoe 14, miscellaneous 14, snowpark 6, tobogganing 3, crossCountrySkiing 1 — the two rules select exactly their own type, so nothing is counted twice (81 tiles on the page, 10 + 33 used). All tiles carry data-location-name='Belalp'; the page has one report for the whole area (Belalp, Sparrhorn, Hohstock, Bruchegg, Blatten) and no per-sector tabs. Name is the visible text of div.season-report__tile-title-text, NOT its data-title attribute — that attribute holds the location name ('Belalp') on every tile. Status is read only from div.season-report__tile-status-text, which prints 'offen / in Betrieb', 'offen / keine Meldung', 'offen /' (2325 Blatten-Belalp), 'ausser Betrieb / ausser Betrieb', 'ausser Betrieb / geschlossen' and 'geschlossen / geschlossen' (28 Strasse Bruchegg-Bergstation); the tile also carries the numeric code in data-status (1 and 8 open, 7/14/15 closed) and the length in data-length-total, and reading the tile text would risk pulling '3,30 km' into the state. 'keine Meldung' is deliberately NOT an unknown word: it appears on open rows too ('offen / keine Meldung'), so it must not swing them. 'in Vorbereitung / keine Meldung' is the operator's planned state and is listed as unknown; it only occurs on hiking routes, never on a lift or piste today. Counters on 14.12.2026: 'Anlagen 7 von 10 offen' — exactly the 7 open facility tiles; 'Skipisten 12 von 45 km offen' — the 9 open slope tiles sum to 11.60 km of 44.77 km, i.e. the operator rounds to whole km, and the tile count and the km count are different measures (9 pistes open, not 12). Lift type from the tile attribute data-type-icon ('chairlift-6-persons', 'chairlift-4-persons', 'aerial-cableway', 'gondelbahn', 'ski-lift', 'magic-carpet'); piste difficulty from the visible div.season-report__tile-meta-info-difficulty ('schwer', 'mittelschwer', 'einfach', 'blau / rote Piste', 'Gelbe Piste (Skiroute)'). The 10 Anlagen are the operator's whole winter lift fleet (Sparrhorn 6er, Kelchbach 4er, Bruchegg 4er, Blatten-Belalp Luftseilbahn, Sparrhorngrat, Hohstock, Stafellift, Färrich, Hexenland Förderband, Blatten-Chiematte Gondelbahn) while the OSM relation holds 12 lift ways — the app matches by name, the operator's own names are kept verbatim ('2326 Sparrhorn', '2324 Blatten-Chiematte' and '2325 Blatten-Belalp' carry the line number the operator prints, as on the piste list where the number is what makes '9' and '9a' distinct). Ski routes 50-55 are published as pistes with difficulty 'Gelbe Piste (Skiroute)' and are kept: the operator counts them in its own piste report. relation/15310559 is tagged type=site + site=piste, name=Belalp, website=https://www.belalp.ch/; its 970 member nodes span 46.3589-46.4070 N / 7.9594-7.9903 E, bbox centre 46.382939 / 7.974889 — the queue coordinates."
+}

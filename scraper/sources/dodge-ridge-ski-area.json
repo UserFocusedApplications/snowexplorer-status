@@ -1,0 +1,34 @@
+{
+  "id": "dodge-ridge-ski-area",
+  "name": "Dodge Ridge Ski Area",
+  "scope": "California, USA — Stanislaus National Forest above Pinecrest",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/3139919"],
+  "url": "https://dodgeridge.com/lift-status/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "lifts_urls": ["https://dodgeridge.com/wp-admin/admin-ajax.php?action=fetch_lift_data"],
+  "pistes_url": "https://dodgeridge.com/wp-admin/admin-ajax.php?action=fetch_trail_data",
+  "extract": {
+    "lifts": {
+      "rows": "div.lift",
+      "name": ["p.lift-name", "text"],
+      "status": ["p.lift-status", "text"],
+      "kind": ["p.lift-type", "text", "^Type:\\s*(.+)$"],
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "div.trail",
+      "name": ["p.trail-name", "text"],
+      "status": ["p.trail-status", "text"],
+      "kind": ["img", "@src", "difficulty_icons/([a-z_]+)\\.png"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Dodge Ridge Mountain Resort's own lift and trail status",
+  "notes": "The operator's own status board (dodgeridge.com/lift-status, linked from the snow report and from the resort's OpenSnow page) is a WordPress shortcode page whose two containers, #lift-status-container and #trail-status-container, are empty in the delivered HTML: the site's own plugin (wp-content/plugins/skiresortstatusv1-1/js/script.js) POSTs action=fetch_lift_data and action=fetch_trail_data to /wp-admin/admin-ajax.php and drops the answer in as HTML. WordPress reads the action from $_REQUEST, so a plain GET to admin-ajax.php?action=fetch_lift_data answers the identical fragment (200, text/html, 3.6 kB lifts / 22.9 kB trails) without JavaScript — that is what this source reads. The engine's POST support cannot be used here: it sends the body as application/json, which leaves PHP's $_POST empty and the endpoint answers 400 with a one-byte body; form-encoded POST and GET both work. Parser-independent markup, verified with both lxml and html.parser. Lifts: 11 rows in div.lift, name in p.lift-name ('Chair 1 - Triple Nugget', 'Conveyer 1 River's Otter Run', 'TBar - 643'), state as the word in p.lift-status ('open' / 'closed'), type in p.lift-type behind a 'Type: ' prefix ('Triple Chair', 'Double', 'Quad Chair', 'Magic Carpet', 'T-Bar'), stripped by the regex in `kind`. The state is also a span colour (#36B44C open / #A02040 closed) but the word is authoritative and no image or class has to be read. Trails: 69 rows in div.trail, name in p.trail-name, state in p.trail-status, area in p.trail-area ('Lower Mountain' / 'Upper Mountain' / 'Backside'), difficulty only as the icon filename in img@src — difficulty_icons/green_circle.png, blue_square.png, black_diamond.png, double_black_diamond.png — cut out for `kind`; the icon alt text carries the trail name and would be a fallback for the name. Counting at capture: 7/11 lifts open (Chair 5 Gold Rush, Conveyer 1, Conveyor 2 and TBar - 643 closed) and 55/69 trails open, 14 closed (Coyote Trail, Double Shot, Dynamite, Elevator Shaft, Exhibition, Getaway, Granite Bowl, Lower Stagecoach, Powder Keg, Quicksilver, Separator, Separator Access, Stagecoach, Sun Bowl) — the operator advertises 69 trails, matching the 69 rows. Names are kept verbatim, including the operator's own labels and spelling ('Chair 1 - Triple Nugget', 'Conveyer 1 River's Otter Run', 'TBar - 643'). The queue's 12 mapped lifts are OSM's aerialways in the bbox: 11 lift ways that are members of relation/3139919 (7 chair_lift, 3 magic_carpet, 1 t-bar) plus way/582377688, a building tagged aerialway=station, which is a station house and not a lift — so the operator's 11 rows correspond one-to-one with OSM's 11 lifts (Triple Nugget, Motherlode 3, Comstock 4, Gold Rush 5, Clementine 6, Prospector 7, Boulder Creek 8, Conveyor 1/2/3, T-Bar 643). Seat count in the operator's names (Triple/Double/Quad) matches OSM's aerialway values on the named chairs. No operator timestamp is published for the lift/trail board — neither the page nor the ajax fragment carries a 'last updated' line (the snow report's 'December 13' and 'as of 5AM' refer to weather/snow, not lift status), so `updated` is omitted and operatorUpdatedAt is honestly null. Coordinates checked against OSM: relation/3139919 'Dodge Ridge Ski Area' (site=piste, wikidata Q5287887, wikipedia en:Dodge Ridge Ski Area) has its centre at 38.1911092, -119.9387476, identical to the queue's 38.191109, -119.938748; the relation is the ski area itself (89 members) and contains all 11 lift ways. The markup is malformed at every row — `<div class=\"lift\"><span style=\"color:…\"><img…><div class=\"lift-details\">…</div></div></span>` closes the div before the span — and both parsers recover it with the details block inside the row and one row per lift, no nesting. `zero_open_ok` is not set: Dodge Ridge does not night-ski and the board is staff-updated state rather than a live per-minute feed; if the operator ever flattens it to all-closed overnight, a drop from open lifts to zero should be looked at, not silenced.",
+  "engine_needs": ["html: a piste's area is lost. Dodge Ridge prints 'Area: Lower Mountain' / 'Upper Mountain' / 'Backside' in p.trail-area for each of its 69 trails, but extract_html has no `region` field spec (extract_json reads one) and build_document writes `region` only on lifts, so the operator's three trail areas never reach the report. A `region` spec on the HTML rule plus the same field on piste entries would carry them."]
+}

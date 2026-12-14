@@ -1,0 +1,69 @@
+{
+  "id": "golm",
+  "name": "Golm",
+  "scope": "Erlebnisberg Golm — Tschagguns und Vandans, Montafon, Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/539424277"
+  ],
+  "url": "https://golm.at/de/aktuelles",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.area--opening-status div.item",
+      "context": {
+        "within": "details.accordion",
+        "contains": "lifte"
+      },
+      "name": [
+        "span.item--name",
+        "text"
+      ],
+      "status": [
+        "span.item--status",
+        "text"
+      ],
+      "kind": [
+        "i",
+        "@class",
+        "icon--(?:diverses|transport)-([a-z_]+)"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    },
+    "pistes": {
+      "rows": "div#pisten div.item",
+      "name": [
+        "span.item--name",
+        "text"
+      ],
+      "status": [
+        "span.item--status",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb"
+      ]
+    }
+  },
+  "license": "Golm Silvretta Lünersee Tourismus GmbH — Lift- und Pistenstatus (eigener Live-Bericht auf golm.at)",
+  "engine_needs": [
+    "Der Lifttyp existiert nur in der Klasse des Zeilen-Icons (icon--diverses-cablecar, icon--transport-sessellift, icon--transport-tellerlift). Das Dritt-Element-Regex liefert deshalb den internen Namen ('cablecar', 'sessellift', 'tellerlift') als liftType; ein per-Feld-Map fehlt, um daraus die Betreiber-Labels ('Kabinenbahn', 'Sesselbahn', 'Tellerlift') zu machen."
+  ],
+  "notes": "Betreiber ist die Golm Silvretta Lünersee Tourismus GmbH (Impressum-Footer). Eigene Statusseite ist golm.at/de/aktuelles — im Menü 'Wetter, Webcams & geöffnete Anlagen', Überschrift 'Geöffnete Anlagen'; die englische Zwillingsseite /en/current-information liefert dieselben Zeilen (Open/Closed). Die Seite ist serverseitig gerendert (kein JavaScript, kein XHR): der Status steht als Text in span.item--status ('Geöffnet'/'Geschlossen'), die Zeile ist div.item mit span.item--name; zusätzlich trägt der Status die Klasse item--status--open bzw. item--status--closed, gelesen wird aber der explizite Text. Das CMS legt den Bericht in Akkordeons (details.accordion): #accordion-17-1 'Lifte' enthält drei Blöcke div.area--opening-status (opening-status-0 = Golmerbahn I–III, opening-status-1 = Außergolmbahn/Hüttenkopfbahn/Matschwitz/Rätikonbahn, opening-status-2 = Innerbach/Sücka, zusammen 9 Anlagen), #accordion-17-2 'Pisten' ist der Container div#pisten mit 17 Zeilen, #accordion-17-3 'Erlebnisse' (Golmis Wilde Welt, Golmines Wellengarten, Naturrodelbahn Latschau–Vandans, Alpine-Coaster-Golm) und #accordion-17-4 'Winterwanderwege' (Maisäß Runde Matschwitz, Winterwanderweg Hüttenkopf) benutzen exakt dieselbe div.item/span.item--name-Markup und würden ohne Eingrenzung als Lifte bzw. Pisten mitgelesen. Deshalb hängt die Lift-Regel am Überschriften-Kontext ('within': 'details.accordion', 'contains': 'lifte' — die Akkordeon-IDs accordion-17-x sind CMS-generiert und verschieben sich, wenn der Betreiber ein Akkordeon einfügt), und die Pisten-Regel nutzt den semantischen Container div#pisten. Die IDs opening-status-0/1/2 sind innerhalb der Seite und auf dem Montafon-Sammelboard mehrfach vergeben und taugen nicht als Selektor. 9 Lifte / 17 Pisten: die Pistenliste enthält die Nummern 1–10, die beiden Übungshänge (Innerbach, Sücka) und die fünf Skirouten 21–25; der Betreiber führt die Skirouten selbst unter 'Pisten' (anders als Hochkönig, wo 'Skiroute' ein eigener typeName ist), und Bergfex zählt dieselben 17, deshalb bleiben alle 17 Zeilen mit ihrem Namen erhalten. Kein Betreiber-Zeitstempel für den Status: das einzige 'Letzte Aktualisierung: TT.MM.JJJJ HH:MM Uhr' der Seite gehört zum GeoSphere-Wetter-Widget (direkt darunter 'Quelle: © GeoSphere Austria') und wird bewusst nicht als updated gelesen, operatorUpdatedAt/reportedAt bleiben null. zero_open_ok ist nicht gesetzt: der Status wird nachts nicht genullt (Abruf 14.12.2026 03:06 zeigte 9/9 geöffnet), ein 0-offen-Bericht wäre also eine echte Vollsperrung. OSM-Gegenprobe: way/539424277 ist landuse=winter_sports, name 'Golm', website https://www.golm.at, wikidata Q1239826, bbox 47.060134–47.091243 N / 9.831648–9.876354 E; der Schwerpunkt 47.074209/9.859237 ist exakt der Queue-Punkt. Die 12 Lifte aus der Queue sind die OSM-Zählung von aerialway-Objekten: Overpass liefert im Gebiet 3 gondola-Segmente (Golmerbahn 1/2/3), 4 chair_lift (Außergolmbahn, Hüttenkopfbahn, Rätikonbahn, Sesselbahn Matschwitz), 1 platter (Sücka) und 1 rope_tow (Innerbach) = die 9 Anlagen des Betreibers, dazu aber aerialway=goods (Materialseilbahn), aerialway=zip_line (Flying-Fox-Golm) und aerialway=station (Golmerbahn-Bergstation) — 12 Objekte, von denen nur 9 Lifte sind. Die Namen decken sich mit dem Betreiber bis auf 'Sesselbahn Matschwitz' vs. 'Matschwitz'; 'Golmerbahn I–III' beim Betreiber sind 'Golmerbahn 1–3' in OSM. Montafon-Gruppe geprüft: montafon.at/de/skifahren-snowboarden/pisten-anlagen ist EIN gemeinsames Board für Kristbergbahn, Gargellner Bergbahnen, Erlebnisberg Golm, Silvretta Montafon (Hochjoch und Nova) und Silvretta-Bielerhöhe (englisch zusätzlich Muttersbergbahn) — gleiches CMS-Markup, getrennt nur durch die details-Überschriften, und die opening-status-IDs wiederholen sich in jeder Area, ein Selektor darauf würde alle Gebiete mischen; eine Golm-Quelle auf diesem Board bräuchte den Kontext-Filter 'contains: Erlebnisberg Golm'. Diese Datei liest trotzdem golm.at, weil das die Betreiber-Seite ist und sie ausschließlich Golm enthält (kein Filter nötig). Gegenprobe am 14.12.2026: beide Boards zeigen dieselben 9 Lifte und 17 Pisten mit identischem Status (9/9 Lifte offen, 8/17 Pisten offen)."
+}

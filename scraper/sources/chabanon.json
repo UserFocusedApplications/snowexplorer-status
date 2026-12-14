@@ -1,0 +1,50 @@
+{
+  "id": "chabanon",
+  "name": "Chabanon",
+  "scope": "Selonnet, Alpes-de-Haute-Provence, Frankreich (Vallée de la Blanche)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/3923526"
+  ],
+  "url": "https://selonnetchabanon-tourisme.fr/article-infos-pistes.563543.40147.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"col-3[^\"]*\">\\s*(?:<strong>\\s*)?<img[^>]+src=\"/images/professionnel/563543/[^\"/]+\\.(?:png|jpg|svg)\"[^>]*>\\s*(?:</strong>\\s*)?</div>\\s*<div class=\"col-6[^\"]*\">\\s*<p[^>]*>\\s*(?:<strong>\\s*)?(?P<name>(?:TK |Télésiège |Tapis )[^<]+?)\\s*(?:<br\\s*/?>\\s*)?(?:</strong>\\s*)?(?:<strong\\s*>\\s*</strong>\\s*)?</p>\\s*</div>\\s*<div class=\"col-3[^\"]*\">\\s*(?:<p[^>]*>\\s*)?<img[^>]+src=\"/images/professionnel/563543/(?P<status>[^\"/]+?)\\.png\"",
+      "open": [
+        "piste-ouverte"
+      ],
+      "closed": [
+        "piste-ferme",
+        "piste-hors"
+      ],
+      "unknown": [
+        "piste-en-cours"
+      ]
+    },
+    "pistes": {
+      "pattern": "<div class=\"col-3[^\"]*\">\\s*(?:<strong>\\s*)?<img[^>]+src=\"/images/professionnel/563543/(?:piste-(?P<kind>verte|bleu|rouge|noire)|[^\"/]+?)\\.(?:png|jpg|svg)\"[^>]*>\\s*(?:</strong>\\s*)?</div>\\s*<div class=\"col-6[^\"]*\">\\s*<p[^>]*>\\s*(?:<strong>\\s*)?(?P<name>(?!(?:TK |Télésiège |Tapis |Piste de Luge))[^<]+?)\\s*(?:<br\\s*/?>\\s*)?(?:</strong>\\s*)?(?:<strong\\s*>\\s*</strong>\\s*)?</p>\\s*</div>\\s*<div class=\"col-3[^\"]*\">\\s*(?:<p[^>]*>\\s*)?<img[^>]+src=\"/images/professionnel/563543/(?P<status>[^\"/]+?)\\.png\"",
+      "open": [
+        "piste-ouverte"
+      ],
+      "closed": [
+        "piste-ferme",
+        "piste-hors"
+      ],
+      "unknown": [
+        "piste-en-cours"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Selonnet Chabanon Tourisme (site officiel de la station) — tableau d'ouverture des remontées et des pistes",
+  "notes": "The station's own board. selonnetchabanon-tourisme.fr (Office de Tourisme Selonnet-Chabanon, the resort's official site) renders 'OUVERTURE des pistes' server-side: one div.row per sector, and inside it three adjacent cells per lift or piste — a type/colour icon (div.col-3), the name (div.col-6 > p, usually in <strong>, TK Les Clots has a stray <br> inside it), and the state (div.col-3 holding ONLY an image). curl needs --http1.1 for this host (it answers an HTTP/2 upgrade header curl rejects); the engine's urllib fetch reads the page fine. The state never appears as text: it is the filename of the status image, and the page's own legend names the four values — Piste-ouverte.png = 'Ouvert', Piste-ferme.png = 'Fermé', Piste-en-cours.png = 'En prévision d'ouverture', Piste-Hors periode.png = 'Hors période de fonctionnement'. 'Hors période' is mapped to closed: a lift outside its operating period is not running, the same reading les-rousses gives Lumiplan's OUT_OF_PERIOD. 'En prévision d'ouverture' stays unknown — a planned opening is not an open lift. kind=text because the engine's HTML rule cannot read a sibling: rows here are not wrapped elements, the name cell and the state cell are two adjacent divs of one Bootstrap grid, and pick() resolves field selectors with select_one() on the row only ('+ div.col-3' is a syntax error, ':scope + div.col-3' returns None). The two patterns therefore match the whole three-cell group in the raw body and require the cells to be contiguous (only whitespace between them), so a cell that goes missing breaks the match instead of borrowing the next row's state. The lift pattern is keyed on the operator's naming (TK / Télésiège / Tapis); the piste pattern excludes that naming and 'Piste de Luge' — the sledging hill is the 32nd row of the piste block and the one row over the operator's own 9+7+9+6 = 31. Lifts: 11, exactly the operator's table (1 tapis roulant 'Tapis de Cabane', 9 téléskis, 1 télésiège 2 places 'Les Monges'); the queue's 12 is the area's OSM count, not the board's: relation/3923526 itself carries 10 aerialway ways (Les Monges plus nine platters) — OSM maps an 'Ubarguet' drag lift the board does not list, and the board's 'TK Les Marmottons' and the carpet 'Tapis de Cabane' are the two OSM lacks, so the sets differ. This file publishes the operator's own 11. liftType is left null on purpose: the type icon filenames are partly arbitrary uploads (the tapis row uses 20241009-091204.jpg, Le Relais uses 20211012-113242.png), so only the names say what a lift is. Pistes: 31, and the colour comes from the same icon filename (piste-verte/-bleu/-rouge/-noire, the operator's own words); two pistes (Le Relais, La Crête des Mélèzes) carry a photo instead of a colour icon and come out with no kind — which is the operator's own arithmetic: the split reads 9 verte / 7 bleu / 7 rouge / 6 noire + those two, and the summary at the top of the same page is 9/7/9/6, so the two photo rows are its missing reds. The page publishes no last-update stamp, so operatorUpdatedAt stays null. zero_open_ok: the board reads 'Hors période' on every row outside the operating period — the whole pre-season, and every evening after 17:00 — which is a real all-closed report, not a broken selector. Checked 2026-12-14: all 44 rows 'Hors période' (season opens 19 December 2026).",
+  "engine_needs": [
+    "An HTML rule cannot read a value from a row's next sibling. Chabanon's board is a flat Bootstrap grid — type cell, name cell, state cell, three sibling divs per lift — so the status image lives outside the element that holds the name and no field selector can reach it (a leading combinator is a SelectorSyntaxError, ':scope + div' matches nothing). A 'row_span' or 'group' option that wraps N adjacent cells into one row, or a field spec that may step to the next sibling, would express this page with selectors instead of the raw-HTML regex this file has to use.",
+    "kind=text has no `skip` and no `kind` filter: rows that are not lifts have to be excluded with a negative lookahead on the name, and the luge would need a second lookahead. 'skip' (as in HTML rules) would be the natural place for 'Piste de Luge'."
+  ]
+}

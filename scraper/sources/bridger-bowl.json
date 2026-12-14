@@ -1,0 +1,32 @@
+{
+  "id": "bridger-bowl",
+  "name": "Bridger Bowl",
+  "scope": "Montana, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1228627171"],
+  "url": "https://bridgerbowl.com/weather/snow-report",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "extract": {
+    "updated": {
+      "selector": "script#__NUXT_DATA__",
+      "pattern": "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "section:has(> h3:-soup-contains(\"Lift Status\")) li",
+      "name": ["div > span.font-bold", "text"],
+      "status": ["div > span:last-child", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening soon", "opens soon", "not yet open", "on hold", "scheduled", "pending"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bridger Bowl's own snow report",
+  "notes": "Operator's snow report page (/weather/snow-report; bridgerbowl.com/weather is the same report). Server-rendered Nuxt page; the rows are scoped by the section whose own h3 announces 'Lift Status', so the temperature / windspeed / conditions / snow-surface lists, which share the same label + dotted-leader + value markup, cannot leak in as lifts. Inside a row the name is the bold span and the status is the last span — plain 'Open'/'Closed', no opening hours in that cell. The bullet icon (svg[data-icon=circle] green / circle-stop red) also encodes the state but is deliberately not used, so a third state still arrives and is read from its text instead of vanishing; statuses are read from text only, never guessed from colour. No lift type is published. The page has NO piste/trail status anywhere (h3 sections are Message, Temperature, Windspeed, Conditions, Snow Surface, Weekly Snowfall, Lift Status; /weather/tables is weather history and /mountain/trail-map is a static map), so this is a lift-only source and pisteCounts stays 0. Operator publishes 10 lifts; OSM has 12 aerialways in the resort polygon — 'Deer Park' (magic carpet) and 'Ski Patrol Poma Lift' are mapped but never appear in the public lift status, which explains 10 here against 12 mapped. The visible stamp reads 'Last updated Sunday, December 13th, 2026 at 4:01pm', a month-first ordinal + am/pm prose that build.py's DATE_FORMATS cannot parse, so 'updated' reads the machine stamp ('2026-12-13 16:01:40', the snow_report date) out of the Nuxt payload; that exact pattern occurs once on the page. That stamp is local wall time (America/Denver) and the engine labels a zone-less stamp Z. zero_open_ok is set because the report is a once-a-day snapshot, not a live board: a real all-closed day or the spring closure would otherwise be rejected forever against the last open report. Verified 2026-12-13: 7 open (Sunnyside, Virginia City, Bridger, Alpine, Powder Park, Pierre's Knob, Sundog), 3 closed (Snowflake, Schlasman's, Flurry), matching the site's own 'Lift Status 7 of 10'.",
+  "engine_needs": [
+    "A date format for US prose stamps: 'Sunday, December 13th, 2026 at 4:01pm' fails normalise_timestamp (month-first, ordinal suffix, am/pm) even though the page prints it as its own last-update line. This source has to read the machine stamp out of the Nuxt payload instead; a '%B %d, %Y at %I:%M%p' format with the ordinal stripped first would let the visible line be used.",
+    "A way to read a synthetic value out of a page's JSON payload as a field: the flat __NUXT_DATA__ array (strings and integer indices into itself) is readable only by regex because 'kind: json' cannot follow index references."
+  ]
+}

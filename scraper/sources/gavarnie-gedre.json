@@ -1,0 +1,38 @@
+{
+  "id": "gavarnie-gedre",
+  "name": "Gavarnie-Gèdre",
+  "scope": "Gavarnie & Gèdre (Les Espécières), Hautes-Pyrénées, Pyrénées, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/2878966"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=gavarnie&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} à \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    }
+  },
+  "license": "Bulletin neige & ouverture, Gavarnie-Gèdre (Lumiplan) — rapport officiel de l'exploitant",
+  "notes": "Gavarnie-Gèdre's own opening board. The operator's page https://www.ski-gavarnie.com/fr/bulletin-ouverture ('Bulletin d'ouverture de Gavarnie-Gèdre', site officiel of the Régie des Remontées Mécaniques, website tag on the OSM way) is a shell that embeds this Lumiplan bulletin in an <iframe src='https://bulletinv3.lumiplan.pro/bulletin.php?station=gavarnie&lang=fr&isSoir=false'> (station slug is 'gavarnie', not 'gavarnie-gedre' — that slug answers an empty 636-byte page). The bulletin is the URL fetched here: server-rendered HTML, no JavaScript, no cookie. Layout is the same Lumiplan board as peyragudes: one div.meteo_card per area (Col des Tentes, Pied de piste, Conseil du jour, Conditions de séjour, ALPIN, NORDIQUE, PIED DE PISTES, RAQUETTES, SKI DE RANDO); inside a card a div.POI_title heading ('Remontées Mécaniques' or 'Pistes et activités') is immediately followed by a div.liaisons of div.POI_info rows, the name in span.nom and the opening hours in div.heure (so the row's own text is name + '09:00 - 17:00' and must never be read as the status). The state exists ONLY in the filename of img[alt='statut ouverture'] (image/etats/lp_runway_trail_*.svg) — the same two statut imgs are present on every row, the first always DEFAULT_IMAGE_TRANSPARENTE. Legend: lp_runway_trail_opened = Ouvert; closed / out_period (Hors période) / on_hold (Arrêt) = closed, the lift is not running; scheduled (Prévision) and delayed (Retardé) stay unknown, because a planned opening is not an open lift. Lift type and piste colour come from img.img_type (CHAIRLIFT, SURFACE_LIFT — the tapis is also tagged SURFACE_LIFT / GREEN, BLUE, RED, BLACK). The lift rule is scoped to the 'Remontées Mécaniques' block AND to lift-type icons, so the restaurant/billetterie/raquettes/rando rows of the other cards can never arrive as lifts; the piste rule keys on the DOWNHILL_SKIING icon, which drops the NORDIQUE cross-country trail ('Montagnette', CROSS_COUNTRY_SKIING), the sledging hill, the raquettes route, the two SKI_TOURING routes and the 'Zone ludique des Marmottes' fun zone (FUN_ZONE_GREEN) — the operator counts 27 pistes on its domaine page while the live board carries 26 downhill rows, and this report follows the board. As of writing every row is lp_runway_trail_closed because the 2026-2027 season opens 19/12/2026, hence zero_open_ok. The board stamps itself in span.intro_maj ('Mis à jour le 14/12/2026 à 03:04'), which the engine parses via its %d/%m/%Y à %H:%M format. OSM cross-check: relation/2878966 is 'Gavarnie-Gèdre' (site=piste, 39 member ways) and holds exactly 12 piste:type=lift ways — Labas Blanc (chair), Pic des Tentes (chair), Belvédère (2 chair versions + TKE platter), Holle (chair), Mourgat / Pahule / Saint-André / Soutoulet / Raille (platters), Éterlous (magic carpet) — matching the 12 lifts the app maps; the relation bbox (42.714-42.738 N, -0.0558..-0.0190 E) contains the resort point 42.72607/-0.037392."
+}

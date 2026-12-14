@@ -1,0 +1,32 @@
+{
+  "id": "buck-hill",
+  "name": "Buck Hill",
+  "scope": "Minnesota, USA — Burnsville (Twin Cities)",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": ["way/1344641638"],
+  "url": "https://buckhill.com/skiing-snowboarding/winter-trail-map/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.wpDataTableContainerSimpleTable table.wpdtSimpleTable tbody tr",
+      "context": { "within": "div.wpDataTableContainerSimpleTable", "contains": "LIFTS" },
+      "name": ["td:nth-child(1)", "text", "^(?:\\d+\\s*-\\s*)?(.+)$"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "rows": "div.wpDataTableContainerSimpleTable table.wpdtSimpleTable tbody tr",
+      "context": { "within": "div.wpDataTableContainerSimpleTable", "contains": "TRAILS" },
+      "name": ["td:nth-child(1)", "text", "^(?:\\d+\\s*-\\s*)?(.+)$"],
+      "status": ["td:nth-child(2)", "text"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Buck Hill's own Winter Trail Map status report",
+  "notes": "Operator's own live status board on buckhill.com (WordPress, wpDataTables simple tables) — server-rendered, a plain curl with browser headers returns the whole report (~167 KB), no JavaScript needed. The page publishes three hand-built tables in the order TRAILS (15 runs), PARKS (6), LIFTS (10), each with the columns NAME | STATUS | NOTES; the heading sits in the table's <thead> first cell, and the three tables share one class, so rows are selected with tbody tr and kept by the `context` rule on the container's own text (TRAILS / PARKS / LIFTS) instead of the plugin's generated ids (#wpdtSimpleTable-4/5/6), which shift if the operator ever rebuilds a table. Rows read '1 - Freeway Rope Tow', so the name spec strips the leading 'N - ' numbering with an optional-group regex — a row added without a number would still be kept rather than silently dropped. Status is plain text in the second cell (OPEN / CLOSED) with a notes column that is never read; no difficulty column and no lift-type column exist (the type is only in the name: 'Rope Tow', 'Quad Lift', 'Triple Lift', 'Carpet'), so liftType and piste difficulty stay null rather than being parsed out of the prose. The 6 PARKS rows are deliberately not read as pistes: 3 of them (The Knob, Redtail Ridge, Little Jibber) repeat trail names already in the TRAILS table, so including them would double-count. OSM maps 12 lifts and 16 trails for way/1344641638 (Burnsville, MN, addr:street Buck Hill Road, website buckhill.com — verified, several US hills carry this name); the operator publishes 10 lifts and 15 trails, the smaller roster being the operator's own. zero_open_ok is set because the hill legitimately shows every lift CLOSED outside operating hours and in the off season (this report is edited by staff, not gated live), so an all-closed evening would otherwise be rejected once a previous file had 3+ open lifts. The operator's own row text 'LIttle Jibber' keeps its typo verbatim. There is no update stamp anywhere on the page, so no `updated` rule is declared. Snapshot at this run: 1 of 10 lifts open (Redtail Ridge Rope Tow) and 1 of 15 pistes open (Redtail Ridge) — early-season Saturday, everything else still closed."
+}

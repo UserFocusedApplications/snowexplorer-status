@@ -1,0 +1,75 @@
+{
+  "id": "guzet-neige",
+  "name": "Guzet-Neige",
+  "scope": "Couserans, Ariège, Frankreich — Guzet 1400, Prat Mataou und Freychet (Ustou / Aulus-les-Bains)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/2924760"
+  ],
+  "url": "https://www.guzet.ski/fr/ouverture-pistes",
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/guzet/assets/all",
+  "timeout": 45,
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "region": "sector",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "risk-of-closure",
+        "should-open",
+        "reserved"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "filter": {
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "risk-of-closure",
+        "should-open",
+        "reserved"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Guzet-Neige / Remontées Mécaniques de Guzet, bulletin d'ouverture officiel (widget DigiSnow)",
+  "notes": "Die offizielle Seite guzet.ski/fr/ouverture-pistes ist eine Skiplan-B2C-Seite, deren Bulletin komplett aus DigiSnow-Web-Components besteht (<widget-digisnow-stats-estate>, <widget-digisnow-map>, station=\"guzet\"); im HTML steht keine einzige Zeile mit Lift- oder Pistennamen, die Components rendern in ein Shadow Root. Die Daten liegen auf demselben DigiPoulpe-MQTT-Broker wie Ax 3 Domaines (wss.mqtt.digibox.app:443/mqtt, Benutzer digiPoulpe), Topic poulpe/DigiSnow/guzet/assets/all (retained); der Broker braucht beim ersten Verbindungsaufbau gelegentlich mehrere Sekunden, ein Probelauf lief in den 30-s-Default — deshalb timeout 45. Payload: fuenf Sektoren (Freychet, Guzet, Prat Mataou, Ski de randonnée, activités été); die ersten drei tragen lifts/slopes, die letzten beiden nur routes bzw. bikes/activities/services. Der Motor flacht sie zu lifts[*] und slopes[*] ab und setzt den Sektor als region — daher kommen die Lift-Regionen 'Freychet', 'Guzet', 'Prat Mataou' direkt aus dem Feed. Bestand am 14.12.2026: 13 Lifte (4 Télésièges TS, 9 Téléskis TK) und 34 Pistenzeilen, davon 31 type=alpine, 2 snow-park (Freeride, Snowpark) und 1 slides (Luge); der filter type=alpine haelt genau die 31 Alpinpisten, die der Betreiber selbst zaehlt — sein stats/estate-Topic meldet assetTypes.alpine.nbTotal 31 und nbTotalSeason.winter 53 = 34 Pistenzeilen + 13 Lifte + 6 weitere Winter-Assets. Die Farbaufteilung des Feeds (6 V, 11 B, 10 R, 4 N) weicht von der Broschuere (7/9/9/4) leicht ab. Statuswoerter des Betreibers (config/station/all, openingStatus): open='ouvert', closed='fermé' (zwei Codes, beide 'closed'), risk-of-closure='risque de fermeture', temporary-stop='temporairement fermé', out-of-period='hors exploitation', should-open='prévision ouverture'/'ouverture décalée', reserved='réservé'. out-of-period und temporary-stop gelten als geschlossen (eine Anlage ausserhalb ihrer Periode faehrt nicht), should-open bleibt unknown — eine geplante Oeffnung ist kein offener Lift (gleiche Regel wie les-rousses/espace-diamant). risk-of-closure bleibt ebenfalls unknown: DigiSnow fuehrt ihn als eigenen Zustand neben 'ouvert', und die Betreiber-Statistik zaehlt nur codeAPI 'open' als offen — ein Lift mit Warnung ist weder nachweislich offen noch geschlossen, also wird nichts geraten. zero_open_ok, weil die Saison erst am 19.12.2026 beginnt und das Board bis dahin — und ausserhalb 09:00–16:45 — legitim komplett auf out-of-period/closed steht; am 14.12.2026 waren alle 13 Lifte und 34 Pistenzeilen out-of-period. Sektoren Ski de randonnée (routes) und activités été (bikes) liefern keine Lifte/Pisten und werden dadurch nicht gemeldet. LastUpdated des Feeds ist ein Sektor-Zeitstempel (2026-12-07T10:40:38Z), der Motor uebernimmt den ersten als operatorUpdatedAt. Abgleich OSM relation/2924760 ('Guzet-Neige', site=piste, 60 Weg-Mitglieder): Mittelpunkt 42.772275 / 1.305636, identisch mit den Koordinaten der Queue; die Relation traegt 10 benannte Liftwege (Freychet, Col d'Escot, Muscadet, Picou, Roc 1, Col de la Trappe, Écureuil, Vallon Blanc, Les sapins brulés, Ruisseau), im weiteren Umfeld liegen zusaetzlich Baby Prat 1/2, Roc 2 und Souleillous 1/2 sowie Éterlou (magic_carpet) — die Queue zaehlt 12 kartierte Lifte, der Feed veroeffentlicht 13 (er nennt keine der beiden platter und kein magic carpet). Die Liftnamen kommen unveraendert vom Betreiber ('Télésiège Freychet', 'TS Col d'Escot', 'TK Baby Prat 1'); die Rohcodes TS/TK stehen als liftType im Bericht.",
+  "engine_needs": [
+    "Keine Code-Tabelle fuer liftType/difficulty: 'kind' gibt den Rohcode des Feeds aus ('TS', 'TK' bzw. 'V', 'B', 'R', 'N'). Die Lumiplan-Boards holen denselben Typ ueber eine Attribut-Regex aus dem Icon-Dateinamen (image/type/CHAIRLIFT.svg), aber diese Form gibt es nur fuer HTML-Regeln — fuer JSON/MQTT fehlt eine Map Rohcode -> Label (z. B. TS -> Sesselbahn, N -> schwarz).",
+    "`region` wird nur bei Liften in den Bericht geschrieben: build_document legt fuer Pisten kein region-Feld an, obwohl extract_json die Sektor-Angabe auch fuer slopes[*] liest. Die Sektoren Freychet / Guzet / Prat Mataou gehen in der Pistenliste dadurch verloren.",
+    "Der Feed traegt openingStatusLastUpdate pro Anlage (hier 2026-12-07T10:40:33Z), aber ein Bericht kennt nur einen dokumentweiten operatorUpdatedAt; abweichende Pro-Zeile-Stempel (z. B. wenn nur ein Lift nachgezogen wird) lassen sich nicht abbilden."
+  ]
+}

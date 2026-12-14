@@ -1,0 +1,32 @@
+{
+  "id": "area-sciistica-ussita-frontignano",
+  "name": "Area Sciistica Ussita Frontignano",
+  "scope": "Frontignano di Ussita, Monti Sibillini — Marche, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/403607285"],
+  "url": "https://frontignano360.it/inverno/piste-impianti",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.bo-ilist > li",
+      "name": ["b", "text"],
+      "status": ["span.bo-badge", "text"],
+      "open": ["aperto", "aperta", "aperti", "aperte", "in funzione"],
+      "closed": ["chiuso", "chiusa", "chiusi", "chiuse", "fuori servizio"],
+      "unknown": ["in preparazione", "in allestimento", "previsto"]
+    },
+    "pistes": {
+      "rows": "div.bo-piste tbody tr.bo-f-piste",
+      "name": ["th", "text"],
+      "status": ["td.bo-num span.bo-badge", "text"],
+      "open": ["aperto", "aperta", "aperti", "aperte", "in funzione"],
+      "closed": ["chiuso", "chiusa", "chiusi", "chiuse", "fuori servizio"],
+      "unknown": ["in preparazione", "in allestimento", "previsto"]
+    }
+  },
+  "license": "Frontignano360 (Funivie Bolognolaski) — stato piste e impianti",
+  "notes": "Pagina ufficiale della stazione, renderizzata lato server (WordPress + Elementor, shortcode dell'operatore): una GET semplice riceve già tutte le righe, nessun JavaScript e nessun endpoint XHR. Impianti: ul.bo-ilist > li, nome nel <b> (il codice OC/01, OM/09, T sta nel <strong> accanto), stato nello span.bo-badge ('Aperto' / 'In preparazione' / 'Chiuso'). Piste: tabella unica dentro div.bo-piste, una riga per pista in tbody: numero in td.bo-n, nome nello <th scope=row>, stato nello span.bo-badge dentro td.bo-num ('Aperta' / 'Chiusa'). La legenda (div.bo-leg-stati) porta altri tre badge Aperto/In preparazione/Chiuso ma vive fuori dalle righe e fuori da tbody, quindi non entra nei conteggi. 'In preparazione' è elencato come unknown: una pista in allestimento non è aperta. Al 14/12/2026 l'operatore pubblica 3 impianti e 12 piste, tutti chiusi. Il contatore della home (frontignano360.it) dice 'Impianti aperti 0/3', 'Piste aperte 0/10', 'Snowpark 0/1', 'Campo scuola 0/1': 10 + 1 + 1 = le 12 righe della tabella piste, e 0 su 3 impianti coincide, quindi l'estrazione combacia con i numeri dell'operatore su entrambe le pagine. La stagione 2026/27 non è ancora iniziata per la neve: zero aperti è il dato reale, non un'estrazione rotta, per questo zero_open_ok. L'operatore elenca 3 impianti in esercizio (2 seggiovie quadriposto + tapis roulant del campo scuola), non i 12 impianti tracciati su OSM: il comprensorio ha una storia lunga (chiuso dopo il terremoto 2016, riaperto nel 2022) e la mappa conta anche impianti dismessi o smontati e i tratti del settore Canalone, che l'operatore dichiara 'in fase di ripristino'. La tabella piste include anche 'Area slittini' (n. 7) e 'Saliere Snow Park' (P2) perché l'operatore li pubblica nella stessa tabella con uno stato proprio: si riportano come li dà l'operatore invece di scartarli. Il settore Canalone (Jacci di Bicco, Canalone, La Coturnice, Del Cornaccione e i collegamenti) non compare nella tabella dell'operatore perché non è in esercizio. La pagina non espone un timestamp di aggiornamento."
+}

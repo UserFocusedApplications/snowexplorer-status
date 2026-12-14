@@ -1,0 +1,36 @@
+{
+  "id": "gausta-skisenter",
+  "name": "Gausta Skisenter",
+  "scope": "Tinn, Telemark, Norwegen",
+  "country": "no",
+  "timezone": "Europe/Oslo",
+  "osmIDs": ["relation/8191791"],
+  "url": "https://connect.spotlio.com/integration/skitude/v2/integrationsData?api=&resortUuid=109ed450e49a99c6731d797151a97a8e5a3843eeba686b53ddd26b015093d135",
+  "kind": "json",
+  "headers": { "Accept": "application/json", "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "facilities[*].list",
+      "name": "name",
+      "status": "state",
+      "kind": "lift_type",
+      "filter": { "type": ["lift"] },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["partially-open", "in-preparation", "preparation"]
+    },
+    "pistes": {
+      "root": "facilities[*].list",
+      "name": "name",
+      "status": "state",
+      "kind": "difficulty",
+      "filter": { "type": ["slope"] },
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["partially-open", "in-preparation", "preparation"]
+    }
+  },
+  "license": "Gausta Skisenter – Status for heis (gausta.com/Statusforheis, Spotlio open-status board)",
+  "notes": "Official status page https://www.gausta.com/Statusforheis/ ('Status for heis', English counterpart /en-US/Statusforlifts/; it is listed in the operator's sitemap but not in the menu). The page is a Gatsby/Spotlio shell that fills client-side — 784 KB of HTML contains no lift name and no state — so this rule reads the widget's own feed instead: https://connect.spotlio.com/integration/skitude/v2/integrationsData?resortUuid=109ed450e49a99c6731d797151a97a8e5a3843eeba686b53ddd26b015093d135 answers {weatherforecast, snowreport, facilities, zones, isMultizone}. facilities is a two-element array: [{type:'slope', total:46, status:{open:18,closed:28}, list:[46]}, {type:'lift', total:13, status:{open:6,closed:7}, list:[13]}], and each item carries name, state ('open'/'closed'), type, updated, and — for lifts lift_type ('t-bar'/'chair_lift'/'magic_carpet'), for pistes difficulty ('green'/'blue'/'red'/'black'). Both rules read the same facilities[*].list and are separated by `filter` on `type`; the wildcard flattens the two per-type arrays into one list, which is exactly what it exists for. The endpoint answers a plain GET with no key, cookie or CORS header; the api_key and user_token that the page-data carries in the module settings are not needed. The operator's own counters agree with the rows on the page: Heiser 6/13, Bakker 18/46 (green 10/22, blue 3/6, red 3/12, black 2/6). Slopes include 4 entries with timeofyear 'always' (the children's/beginner area); they are part of the operator's 46 and are kept. zero_open_ok is set because the lifts run 09:00–15:30 (to 16:30 from 6 February), so the evening board is legitimately all-closed and would otherwise trip the collapse guard. No 'updated' rule: the only stamps are per-facility prose ('2026-12-04 08:34:14', each item stamped when its own state last changed, weeks apart across the list) and snowreport[0].updated, a unix integer the timestamp normaliser rejects, so operatorUpdatedAt stays null rather than passing one lift's stale stamp off as the resort's. 'partially-open' and 'in-preparation' are named as unknown so a half-open piste is never reported as fully open; the board has shown only open/closed so far. OSM relation/8191791 is landuse=winter_sports 'Gausta skisenter', Tinn, Telemark, contact:website https://www.gausta.com/, centre 59.8762517/8.7055627, bbox 59.85998–59.89256 N / 8.69975–8.75895 E, which contains the queue's 59.876268/8.729349. Overpass holds 12 aerialway ways in a 59.84–59.91 / 8.66–8.80 box — A Lilleputt, B Skipsheisen, C Utsikten, D Tinnheisen, E Vatnedalheisen, F Vatnedal 2, G Gaustablikk Ekspressen, H Brendstaulheisen, I Fyriegg Exspressen, J Fyrieggheisen, K Fjellheisen, M Parkheisen — the queue's 12, while the operator publishes 13: the thirteenth, L. Barneheisen, is the single magic_carpet the operator counts and OSM does not map. OSM labels ref I 'Fyriegg Exspressen' where the operator's I is 'Ronnyheisen' (renamed since mapping); the other eleven agree apart from Gaustablikk Ekspressen/Gaustablikkekspressen and Vatnedalheisen/Vatnedalsheisen. Fjellheisen (way/52463037, 59.85996/8.71535) sits a few metres outside the relation's southern edge, which is why Overpass counts 11 inside the area and 12 in the box."
+}

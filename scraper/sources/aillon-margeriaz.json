@@ -1,0 +1,77 @@
+{
+  "id": "aillon-margeriaz",
+  "name": "Aillon-Margériaz",
+  "scope": "Massif des Bauges, Savoie, Frankreich — Margériaz (1400) und Val d'Aillon (1000)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/3922976"
+  ],
+  "url": "https://reservation.chamberymontagnes.com/pistes-iframe.html",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8",
+    "Referer": "https://www.aillons-margeriaz.com/plan-pistes"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.piste.objet_REMONTEE",
+      "name": [
+        "div.nom span",
+        "text",
+        "^(.*?)\\s*:\\s*$"
+      ],
+      "status": [
+        "div.ouverture",
+        "@class"
+      ],
+      "open": [
+        "piste-ouvert"
+      ],
+      "closed": [
+        "piste-ferme"
+      ],
+      "unknown": [
+        "piste-prevision"
+      ],
+      "kind": [
+        "div.remontee > div",
+        "@class",
+        "piste-(.+)$"
+      ]
+    },
+    "pistes": {
+      "rows": "div.domaine.DA1 div.piste.objet_PISTE",
+      "name": [
+        "div.nom span",
+        "text",
+        "^(.*?)\\s*:\\s*$"
+      ],
+      "status": [
+        "div.ouverture",
+        "@class"
+      ],
+      "open": [
+        "piste-ouvert"
+      ],
+      "closed": [
+        "piste-ferme"
+      ],
+      "unknown": [
+        "piste-prevision"
+      ],
+      "kind": [
+        "",
+        "@class",
+        "couleur_([A-Z]+)"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "SEM des Bauges — Aillons-Margériaz, « Ouverture des pistes » live board (RESADISPO), eingebettet auf aillons-margeriaz.com/plan-pistes",
+  "engine_needs": [
+    "operatorUpdatedAt: the board prints « Mis à jour dimanche 29 mars 2026 à 17:00 »; DATE_FORMATS has no weekday + French-month + 'à' shape and %B is C-locale, so the stamp cannot be parsed and operatorUpdatedAt stays null.",
+    "status_attr with 'class' crashes: it returns the BeautifulSoup AttributeValueList without joining it (extract_html line ~309), while the equivalent status spec ['', '@class'] joins it. Either join there like pick() does or document that status_attr is for string attributes only."
+  ],
+  "notes": "Operator: SEM des Bauges (aillons-margeriaz.com, the resort's own site). Its « Plan des pistes » page has no rows itself; it embeds an iframe to the RESADISPO live board reservation.chamberymontagnes.com/pistes-iframe.html, which is server-rendered HTML and is what this source reads (the URL in this file is that board, its parent page is the operator's). The board carries one sector, « Margériaz (Aillons-Margériaz 1400) » — correct for the whole lift-served domain: the Val d'Aillon (1000) page says « Le domaine skiable se situe à Margériaz, à 10 minutes en voiture … navette intersite », so the village base has no lifts of its own. Rows are div.piste with objet_REMONTEE (10 lifts) or objet_PISTE; the 28 alpine pistes are scoped to div.domaine.DA1 (Domaine Alpin) because ESPACESLUD repeats Karst (same domaine_DA1/page_DA1 code on the map) and the other blocks are nordic, pedestrian, ski-touring, snowshoe, luge and dog-sled rows that are not pistes. Status is read from the class of the row's div.ouverture: piste-ouvert / piste-ouvertdame / piste-ouvertnondame are open, piste-ferme / piste-fermemeteo closed, piste-prevision / piste-previsionrm unknown ('PRÉVISION : ouverture prévue, après validation des pisteurs' per the operator's legend — a planned opening is not an open piste). Do NOT read the row's own class: it contains 'ouverture_FERME', and 'ouverture' starts with 'ouvert', so an open-word match on 'OUVERT' turns every closed row into an open one (observed: 10/10 lifts open). Name cells carry a trailing ' :' — the regex strips it. Kind is the inner remontee div class (telesiege/teleski/tapis) and couleur_* on the piste row (VERTE/BLEUE/ROUGE/NOIRE). zero_open_ok because the board keeps listing every lift outside operating hours: on 14 Dec 2026 (season opens 19 Dec) it shows 0/10 and 0/28 from the last update of 29 Mar 2026. Build on 14 Dec 2026: OK 0/10 lifts, 28 pistes, all closed — matching the operator's own 0/10 and 0/28. OSM check: relation/3922976 bbox 45.6294811–45.659191 N, 6.033712–6.0672512 E, centre 45.644336, 6.050482 — matches the queue coordinates. OSM tags 8 aerialways, the queue says 12 mapped lifts and the operator lists 10 (two tapis, one chair, seven drags); the board is the operator's own count."
+}

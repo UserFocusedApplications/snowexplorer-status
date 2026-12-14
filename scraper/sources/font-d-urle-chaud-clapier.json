@@ -1,0 +1,80 @@
+{
+  "id": "font-d-urle-chaud-clapier",
+  "name": "Font d'Urle Chaud Clapier",
+  "scope": "Vercors, Drôme, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/601135063"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=font-d-urle&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='CHAIRLIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TELECABIN'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "unknown": [
+        "trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "unknown": [
+        "trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Font d'Urle Chaud Clapier (Lumiplan)",
+  "notes": "Official Font d'Urle bulletin served by Lumiplan, linked as the station's own status page from lesstationsdeladrome.fr/ouverture (the site OSM carries as the resort's website on way/601135063: https://www.lesstationsdeladrome.fr/) with the href https://bulletinv3.lumiplan.pro/bulletin.php?station=font-d-urle&lang=fr&isSoir=false. Server-rendered HTML, same board as La Norma/La Clusaz: the page opens with 'Bulletin météo & d'ouverture du domaine', 'Mis à jour le <stamp>' and the font-d-urle logo. Three cards: 'Domaine Nordique Chaud Clapier' (nordic tracks, 19 + 6 rows), 'Font d'Urle' (alpine) and 'Remontées Mécaniques / Pistes et activités' inside the alpine card. The alpine lift block lists 11 lifts (8 SURFACE_LIFT téléskis, Ecureuil + Eterlou MAGIC_CARPET, Dahu ROPE_TOW) and the alpine piste block 27 rows (14 green, 8 blue, 4 red, 1 black) including 4 'Liaison' runs, 'Variante Renardeau', 'Retour Caisse', 'Boarder Cross' and the 'Renardeau piste ludique' — kept verbatim as the operator publishes them, the way La Norma's bulletin is. The nordic card, snowpark (SNOWPARK_RED), the two sledging hills (SLEDDING_HILL_GREEN), cross-country/snowshoe/multi-use trails and the 'Caisse'/'Salle hors sac' rows are excluded by the img_type filter. The state exists only as an icon filename: img[alt='statut ouverture'] @src is lp_runway_trail_opened / _closed / _scheduled / _out_period / _on_hold / _delayed; the companion img[alt='statut damage'] is ignored. 'Prévision' (_scheduled) is a planned opening and maps to unknown, never to open; 'Hors période', 'Arrêt' and 'Retardé' count as closed. On 14/12/2026 (season announced 19/12/2026 - 14/03/2027) every lift and piste row reads 'Hors période', so the report is 0/11 open: that is the operator's own state, not a broken selector. Two liaison pistes ('Liaison Lapiaz Lutins', 'Liaison loup mouflon') carry no status icon at all (src DEFAULT_IMAGE_TRANSPARENTE.svg) and come out unknown. OSM check: way/601135063 is landuse=winter_sports 'Font d'Urle Chaud Clapier' spanning 44.8979-44.9224 N / 5.3099-5.3370 E, which contains the queue coordinate 44.911288, 5.323823; the 12 mapped lifts in that box are Cairn, Chaud Clapier, Combe, Dahu, Forêt, Lapiaz, Lutins, Parking, École, Écureuil, Éterlou and Bambi (rope_tow), of which the bulletin runs the same 11 minus Bambi — the small rope tow that OSM maps but the operator does not publish. Lift type and piste colour come out as kind through the icon-filename regex (SURFACE_LIFT, MAGIC_CARPET, ROPE_TOW / GREEN, BLUE, RED, BLACK)."
+}

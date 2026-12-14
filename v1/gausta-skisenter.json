@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "gausta-skisenter",
+    "name": "Gausta Skisenter",
+    "scope": "Tinn, Telemark, Norwegen",
+    "osmIDs": [
+      "relation/8191791"
+    ]
+  },
+  "timezone": "Europe/Oslo",
+  "operatingDay": "2026-12-14",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-14T02:17:54+00:00",
+  "validUntil": "2026-12-21T02:17:54+00:00",
+  "source": {
+    "name": "Gausta Skisenter",
+    "url": "https://connect.spotlio.com/integration/skitude/v2/integrationsData?api=&resortUuid=109ed450e49a99c6731d797151a97a8e5a3843eeba686b53ddd26b015093d135",
+    "provider": "snowexplorer-status",
+    "license": "Gausta Skisenter – Status for heis (gausta.com/Statusforheis, Spotlio open-status board)"
+  },
+  "counts": {
+    "open": 6,
+    "closed": 7,
+    "unknown": 0,
+    "total": 13
+  },
+  "lifts": [
+    {
+      "id": "gausta-skisenter-0",
+      "name": "A. Lilleputt",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-1",
+      "name": "B. Skipsheisen",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-2",
+      "name": "C. Utsikten",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-3",
+      "name": "D. Tinnheisen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-4",
+      "name": "E. Vatnedalsheisen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-5",
+      "name": "F. Vatnedal 2",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-6",
+      "name": "G. Gaustablikkekspressen",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chair_lift"
+    },
+    {
+      "id": "gausta-skisenter-7",
+      "name": "H. Brendstaulheisen",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-8",
+      "name": "J. Fyrieggheisen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-9",
+      "name": "K. Fjellheisen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-10",
+      "name": "L. Barneheisen",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "magic_carpet"
+    },
+    {
+      "id": "gausta-skisenter-11",
+      "name": "M. Parkheisen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar"
+    },
+    {
+      "id": "gausta-skisenter-12",
+      "name": "I. Ronnyheisen",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chair_lift"
+    }
+  ],
+  "pisteCounts": {
+    "open": 18,
+    "closed": 28,
+    "unknown": 0,
+    "total": 46
+  },
+  "pistes": [
+    {
+      "id": "gausta-skisenter-p0",
+      "name": "01. Hotellbakken",
+      "kind": "red",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p1",
+      "name": "02. Pukkelen",
+      "kind": "black",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p2",
+      "name": "03. Kofferten",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p3",
+      "name": "04. Lilleputt",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p4",
+      "name": "05. Øvingen",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p5",
+      "name": "06. Pipen - upreppet løype",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p6",
+      "name": "07. Tilbringeren",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p7",
+      "name": "08. Tinnbakken",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p8",
+      "name": "09. Henget - Upreppet løype",
+      "kind": "black",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p9",
+      "name": "10. Soria Moria",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p10",
+      "name": "11. Sklia",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p11",
+      "name": "12. Stubben",
+      "kind": "blue",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p12",
+      "name": "13. Vatnedalen",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p13",
+      "name": "14. Telemarksvingen",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p14",
+      "name": "15. Sondreløypa",
+      "kind": "red",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p15",
+      "name": "16. Skogturen - Upreppet løype",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p16",
+      "name": "17. Tyttebæret - Upreppet løype",
+      "kind": "black",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p17",
+      "name": "18. Svart'n",
+      "kind": "black",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p18",
+      "name": "19a. Linken",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p19",
+      "name": "19b. Linken",
+      "kind": "blue",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p20",
+      "name": "19c. Linken",
+      "kind": "blue",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p21",
+      "name": "20. Kula",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p22",
+      "name": "21a. Kvitå",
+      "kind": "black",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p23",
+      "name": "21b. Kvitå",
+      "kind": "red",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p24",
+      "name": "22a. Grimmern",
+      "kind": "black",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p25",
+      "name": "22b. Grimmern",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p26",
+      "name": "23. Fyriegglinken",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p27",
+      "name": "24a. Brendstaullia",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p28",
+      "name": "25. Daleløypa",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p29",
+      "name": "26. Dalelinken",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p30",
+      "name": "27a. Fyrieggen",
+      "kind": "blue",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p31",
+      "name": "28. Heddersløypa - Upreppet løype",
+      "kind": "blue",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p32",
+      "name": "29. Fjelløypa",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p33",
+      "name": "30. Parkbakken",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p34",
+      "name": "31. Lilleskaret - Upreppet løype",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p35",
+      "name": "32. Myrstaulløypa",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p36",
+      "name": "33. Skicross - Upreppet løype",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p37",
+      "name": "34a. Hovdestaulløypa",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p38",
+      "name": "34b. Hovdestaulløypa",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p39",
+      "name": "35. Brendstaul'n - Upreppet løype",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p40",
+      "name": "36. Barnebakken",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p41",
+      "name": "37. Fjellinken",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p42",
+      "name": "24b. Brendstaullia",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p43",
+      "name": "27b. Fyrieggen",
+      "kind": "blue",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p44",
+      "name": "38. Pine Rush",
+      "kind": "green",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gausta-skisenter-p45",
+      "name": "39. Transporten",
+      "kind": "green",
+      "status": "open",
+      "reportedAt": null
+    }
+  ]
+}

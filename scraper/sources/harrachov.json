@@ -1,0 +1,34 @@
+{
+  "id": "harrachov",
+  "name": "Sportovní areál Harrachov",
+  "scope": "Krkonoše, Liberecký kraj, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["relation/17570864"],
+  "url": "https://skiareal.com/lanovky-a-vleky/",
+  "pistes_url": "https://skiareal.com/sjezdovky/",
+  "kind": "html",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "cs,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.vc_row:has(h3):has(.wpcf7)",
+      "name": ["h3", "text"],
+      "status": [".wpcf7 .col-container > div:nth-of-type(1) span", "text"],
+      "open": ["V PROVOZU"],
+      "closed": ["MIMO PROVOZ"]
+    },
+    "pistes": {
+      "rows": "div.vc_row:has(h3):has(.wpcf7)",
+      "name": ["h3", "text"],
+      "status": [".wpcf7 .col-container > div:nth-of-type(1) span", "text"],
+      "open": ["OTEVŘENA", "V PROVOZU"],
+      "closed": ["UZAVŘENA", "MIMO PROVOZ"]
+    }
+  },
+  "license": "Sportovní areál Harrachov (skiareal.com) – provozní přehled lanových drah, vleků a sjezdovek",
+  "notes": "The operator is Sportovní areál Harrachov and skiareal.com is its own site, a WordPress/WPBakery page that server-renders every state — no JavaScript and no XHR are needed. Lifts are read from https://skiareal.com/lanovky-a-vleky/ and pistes from https://skiareal.com/sjezdovky/; both pages use the same block shape: one div.vc_row per lift/piste, with the operator's name in the block's h3 and the status in the first cell of the .wpcf7 info card. The rows selector therefore needs :has(h3) (the block title) and :has(.wpcf7) (the info card), which excludes the page's outer rows, the 'Info lanovky'/'Info Sjezdovky' summary rows and the 'Večerní lyžování' block — none of those carry an h3, and the summaries repeat only Delta, Alfa and Doplik / five of the seven pistes, so they must not be read (they would drop Amálka, Zákoutí and the lower slopes). Status is the span inside the FIRST div of .col-container: div:nth-of-type(1) matters because Doplik and Osvětlenka carry a second, independent 'Večerní lyžování: MIMO PROVOZ' state in a later cell of the same card, and reading the whole card would mix the daytime state with the evening state. The state words are the operator's own uppercase Czech: 'V PROVOZU' / 'MIMO PROVOZ' for lifts, and 'OTEVŘENA' / 'UZAVŘENA' for the main pistes — the two lower pistes Amálka and Zákoutí print 'MIMO PROVOZ' instead, so that word is in the piste closed list as well; the engine folds case and diacritics, so 'V PROVOZU' does not match inside 'MIMO PROVOZ' (which only contains 'PROVOZ'). The site sits behind WEDOS.protection, which answers HTTP 455 'Blocked' to a request that carries only User-Agent and Accept-Language; the explicit browser Accept header in 'headers' is required (verified: without it the build FAILs, with it the page answers 200). Verified on 2026-12-14 03:07 CET: 5 lifts (Delta, Alfa, Doplik, Amálka, Zákoutí) with 2 open (Delta, Doplik), and 7 pistes (Červená I., Modrá, Černá, Červená II, Osvětlenka, Amálka, Zákoutí) with 2 open (Červená II, Osvětlenka); the piste count 7 matches the operator's own '2 z 7 sjezdovek' summary. Osvětlenka is the lit lower part of Červená II and the operator lists it as its own piste, so it is kept. The pages send cache-control: no-store, no-cache, must-revalidate (server: ATS), so unlike Benecko there is no stale-cache trap; there is also no operator update stamp anywhere in the markup ('aktualiz'/'poslední změna' absent), so 'updated' is omitted. OSM check: relation/17570864 is tagged name=Harrachov, site=piste, type=site; its member bbox centre is 50.764595, 15.434352, exactly the queue's coordinates. The relation contains 4 aerialway ways (chair_lift Čertova hora = Delta, chair_lift Ryžoviště = Alfa, platter Amálka, platter Doplík) and 14 downhill piste ways; the operator also publishes Zákoutí, which is not mapped in the relation, so the operator's 5 lifts are authoritative over the relation's 4. The queue's 12 'mapped lifts' is an app inventory count, not the number of lifts the operator reports. zero_open_ok is set because the area runs 8:00–16:00 (evening skiing on Doplik only from 25.12.2026), so the board legitimately shows every lift 'MIMO PROVOZ' after closing."
+}

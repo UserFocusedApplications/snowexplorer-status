@@ -1,0 +1,101 @@
+{
+  "id": "bergbahnen-disentis",
+  "name": "Bergbahnen Disentis",
+  "scope": "Disentis/Mustér — Caischavedra, Gendusas, Lai Alv, Péz Ault, Cuolm da Vi; Surselva, Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1210030245"
+  ],
+  "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/disentis",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "article.anlagen-overview-row",
+      "name": [
+        ".anlagen-overview-title strong",
+        "text"
+      ],
+      "status": [
+        ".anlagen-overview-status .status-label",
+        "text"
+      ],
+      "kind": [
+        ".anlagen-overview-title span",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
+    },
+    "pistes": {
+      "rows": "article.anlagen-overview-row",
+      "name": [
+        ".anlagen-overview-title",
+        "text"
+      ],
+      "status": [
+        ".anlagen-overview-status .status-label",
+        "text"
+      ],
+      "kind": [
+        ".anlagen-overview-time strong",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
+    }
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/disentis",
+      "pistes_url": "https://live.andermatt-sedrun-disentis.ch/pisten/disentis"
+    },
+    {
+      "kind": "html",
+      "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/sedrun",
+      "extract": {
+        "lifts": {
+          "rows": "article.anlagen-overview-row",
+          "name": [
+            ".anlagen-overview-title strong",
+            "text"
+          ],
+          "status": [
+            ".anlagen-overview-status .status-label",
+            "text"
+          ],
+          "kind": [
+            ".anlagen-overview-title span",
+            "text"
+          ],
+          "open": [
+            "Offen"
+          ],
+          "closed": [
+            "Geschlossen"
+          ],
+          "skip": "Valtgeva|Strem|Zauberteppich|Druni"
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "A+S+D Live Dashboard (ASDM AG / Andermatt-Sedrun Sport AG)",
+  "engine_needs": [
+    "Scoping a shared board to one area needs a name allowlist: the operator lists four of Disentis's twelve installations on the Sedrun tab (22 Parlet, 23 Gendusas-Dadens, 26 Salins-Cuolm Da Vi, 27 Skilift Cuolm da Vi), so this source reads the Sedrun page and drops the three Sedrun installations there by name (`skip`: Valtgeva|Strem|Zauberteppich). A `keep` regex — the counterpart of `skip` for HTML rows — would state the four Disentis lifts directly instead of naming what is not Disentis, and would not swallow the next Sedrun lift the day the operator adds one.",
+    "`parts` returns no operator timestamp and HTML rules carry no `region` field, so the Teilgebiet the dashboard prints (Disentis / Sedrun) is not passed on to the rows."
+  ],
+  "notes": "Operator's own live dashboard at live.andermatt-sedrun-disentis.ch (ASDM AG, the company behind Andermatt-Sedrun Sport AG and Bergbahnen Disentis Sedrun AG; disentis-sedrun.ch redirects into andermatt-sedrun-disentis.ch/disentis-sedrun). Server-rendered HTML, no JavaScript needed. ONE BOARD, FIVE AREAS: the dashboard is shared by Gemsstock, Andermatt-Oberalppass, Oberalppass-Dieni, Sedrun and Disentis and always shows one area per page; this source is scoped to Disentis and reads exactly two of those pages. The Disentis tab (title 'Disentis – Anlagen', header counter 'Anlagen 0 | 8') carries 8 installations: Caischavedra Förderband, Skischullift und Snowly Kinderland, 18 Disentis-Caischavedra, 19 Caischavedra-Gendusas, 20 Gendusas-Lai Alv, 21 Lai Alv-Péz Ault, 24 Ponylift, 25 Palius. Four more installations that belong to Disentis are filed on the Sedrun tab (22 Parlet, 23 Gendusas-Dadens, 26 Salins-Cuolm Da Vi, 27 Skilift Cuolm da Vi — the operator's own numbering, 22/23/26/27, sits inside the 18–27 Disentis block): their pistes 140 Dadens, 150 Parlets and 160 Cuolm da Vi are reported on the Disentis piste page, and all four lie inside OSM way/1210030245. Reading them makes 12 lifts. OpenStreetMap maps thirteen aerialway features inside that polygon: these eleven named lifts, one 'Cungieri' node tagged aerialway=yes near Cuolm da Vi, and an unnamed rope_tow above the village; the queue's count of 12 is the eleven plus Cungieri. The board's own twelfth entry is the Skischullift und Snowly Kinderland, a Kinderlift OSM does not map as its own aerialway, so both lists come to 12 with one name different. The Sedrun tab's own installations — 12 Valtgeva-Lift, 13 Strem-Lift, Zauberteppich Druni KidsArena — are dropped by name, see engine_needs; Sedrun-Tgom is not on the live board at all. Status is the plain text of .status-label: 'Offen' or 'Geschlossen' (the row class status-2/status-1 carries the same state). Lift type ('Pendelbahn', 'Sesselbahn 4er', 'Skilift', 'Förderband', 'Kinderlift') sits in the span beside the name inside .anlagen-overview-title; on piste rows the first .anlagen-overview-time block holds the difficulty ('Blaue Piste', 'Rote Piste', 'Schwarze Piste'). Pistes come from /pisten/disentis alone: 19 rows (header counter 'Pisten 0 | 19'), including the two Talabfahrten sections 100/101 and the yellow 'Pardi/Acletta' freeride variant 104, exactly as the operator lists them; the Sedrun piste page holds only its own two pistes (50 Valtgeva, 52 Strem) and is not read. Every row can be read twice on its page — once in the overview list and once in a 'Details zu den Anlagen' block — but only the overview carries article.anlagen-overview-row, so nothing is counted twice. zero_open_ok is set because the whole domain closes at night (last lift 16:30–17:00) and the board then reports 0 open. The dashboard publishes no update timestamp, so operatorUpdatedAt stays null instead of guessing one."
+}

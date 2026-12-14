@@ -1,0 +1,50 @@
+{
+  "id": "bonneval-sur-arc",
+  "name": "Bonneval-sur-Arc",
+  "scope": "Haute Maurienne Vanoise, Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/4664783"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?isSoir=false&lang=fr&station=bonneval-sur-arc",
+  "kind": "html",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold",
+        "lp_runway_trail_delayed"
+      ],
+      "unknown": ["lp_runway_trail_scheduled"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold",
+        "lp_runway_trail_delayed"
+      ],
+      "unknown": ["lp_runway_trail_scheduled"],
+      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Bonneval-sur-Arc (Lumiplan)",
+  "notes": "The operator's own live report, not a third party: bonneval-sur-arc.com/ski-et-glisse/le-domaine-skiable/ publishes this Lumiplan bulletin as its 'bulletin des pistes', and the board is filled in for the domaine run by SOGEVAL (Société de Gestion du Vallonnet). Server-rendered HTML, a plain GET with browser headers returns the whole table — no JavaScript, no JSON endpoint. Layout is the same Lumiplan bulletin as Espace Lumière / La Norma / Les Sybelles: a div.meteo_card with one div.POI_title heading per block ('Remontées Mécaniques', then 'Pistes et activités'), each immediately followed by a div.liaisons whose div.POI_info children are the rows, so the `+ div.liaisons` adjacency in `rows` (selected off the preceding title with :-soup-contains) is what keeps lifts and pistes apart and skips the two empty 'Liaisons' divs. The state exists only as an icon filename: img[alt='statut ouverture'] @src gives lp_runway_trail_opened / _closed / _scheduled / _out_period / _on_hold / _delayed, while its sibling img[alt='statut damage'] is ignored. 'Prévision' (_scheduled) is a planned opening, neither open nor closed, so it stays unknown and is never read as open — at capture Vallonnet and Barme read so, with the operator's note 'Ouverture aux clubs uniquement'. 'Hors période', 'Arrêt' and 'Retardé' mean the lift is not running and count as closed, the same reading as the other Lumiplan sources in this repo. Piste rows are filtered to img.img_type DOWNHILL_SKIING_* and that yields exactly the operator's own 26 pistes (6 vertes, 10 bleues, 7 rouges, 3 noires); the same block also lists the 'Stade' snowpark (SNOWPARK_YELLOW) and the two 'Boarder Cross des Lacs / du Mulinet' runs (BOARDERCROSS_RED), which are not pistes in the operator's count and are dropped by the filter. Lifts come out as 10 rows — 3 télésièges (3000, Andagne, Vallonnet) + 7 téléskis (Barme, Chalençon, Lac 1, Lac 2, Moulinet, Pierre Fendue, Pré du Vas) — exactly the '3 télésièges – 7 téléskis' the resort prints on its own domaine page (the STRMTG register counts 11 devices incl. one carpet; the board does not list the carpet). Names are the operator's own: the board writes 'Moulinet' and 'Lac 1'/'Lac 2' where OSM writes 'Mulinet' and 'Lacs 1'/'Lacs 2'. zero_open_ok is set because a 0-open board is a real state here: the season runs 19/12/2026–24/04/2027 and the last lifts stop at 16:00–16:55, so pre-season and every evening legitimately read 0 open (at capture: 0 open, 8 closed, 2 forecast lifts and 0 open, 24 closed, 2 forecast pistes). The counters at the top of the page must not be read as an open count: at capture they read '2 /10' lifts and '2 /26' pistes while every row with a scheduled opening is still 'Prévision', so the operator's numerator counts prepared rows — the same behaviour as Avoriaz and the Les Sybelles bulletin. The update stamp is prose in span.intro_maj ('Mis à jour le 14/12/2026 à 03:05') and its day-first form matches the engine's '%d/%m/%Y à %H:%M' format, so operatorUpdatedAt is filled. Coordinates: OSM relation/4664783 is name 'Bonneval-sur-Arc', type=site, site=piste, 60 member ways, node centroid 45.361158 / 7.056898, bbox 45.3507–45.3744 / 7.0431–7.0720, which contains the queue point 45.362534 / 7.057526; its 9 aerialway ways (3 chair_lift, 5 drag_lift, 1 platter) are the queue's '12 lifts' figure, while the operator publishes the 10 it runs."
+}

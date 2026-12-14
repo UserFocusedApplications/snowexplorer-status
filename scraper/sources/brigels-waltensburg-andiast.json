@@ -1,0 +1,45 @@
+{
+  "id": "brigels-waltensburg-andiast",
+  "name": "Brigels-Waltensburg-Andiast",
+  "scope": "Brigels, Waltensburg, Andiast — Surselva, Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/9050228"],
+  "url": "https://api.siscontrol.ch/api/webreport/brigels",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "de,en;q=0.8",
+    "Origin": "https://www.siscontrol.ch",
+    "Referer": "https://www.siscontrol.ch/report/brigels"
+  },
+  "extract": {
+    "lifts": {
+      "root": "webReportAssetsByCategory.lift",
+      "name": "name",
+      "status": "status",
+      "kind": "typeDescription",
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["0", "3"]
+    },
+    "pistes": {
+      "root": "webReportAssetsByCategory.slope",
+      "name": "name",
+      "status": "status",
+      "kind": "typeDescription",
+      "filter": {
+        "type": ["pisteleicht", "pistemittel", "pisteschwer"]
+      },
+      "open": ["2"],
+      "closed": ["1"],
+      "unknown": ["0", "3"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bergbahnen Brigels Waltensburg Andiast AG — SISControl-Wintersportbericht (brigels-bergbahnen.ch)",
+  "engine_needs": [
+    "compose two fields into a row name: two distinct pistes are both called 'Buckelpiste' (operator numbers 11 and 11.1, 1847 m and 0 m) and the label that tells them apart cannot be combined with the name in a json extract rule, so the app receives two identically named pistes."
+  ],
+  "notes": "The operator's own status board is the SISControl webreport iframe on https://www.brigels-bergbahnen.ch/offene-anlagen (src https://www.siscontrol.ch/report/brigels?header=false&footer=true&legend=true&columns=1), linked from the site's 'Offene Anlagen' menu. siscontrol.ch is an Angular app that renders nothing server-side; its data comes from https://api.siscontrol.ch/api/webreport/brigels, which is what this file reads. That endpoint answers 401 Unauthorized unless an Origin header is sent — no key or login, just the browser origin the widget itself uses — so the Origin/Referer headers are mandatory, and a sudden FAIL is most likely one of them being dropped. status is the SISControl enum, which is NOT a 0/1 boolean: 0 Disabled (no status), 1 Closed, 2 Open, 3 Preparation, 7 Free, 8 Full. Verified against the frontend bundle (Fu enum) and against the rendered board, where every status-1 lift draws the red sis-closed ion-icon (name=\"sis-closed\") and every status-2 row the green sis-open one — reading '1' as open, as the engine's fallback vocabulary does, would invert the whole report, hence the explicit open/closed/unknown lists. Lifts: the board publishes 13 Anlagen — 4 Sesselbahnen (Brigels–Crest Falla, Waltensburg–Alp Dado, Crest Falla–La Cauma, Alp Dado–Fil), 6 Skilifte (Parli–Alp Dado, Miret–Fil, Tellerlift Brigels, Taulift Pradas, Taulift Cumpriva, Taulift Waltensburg, all but the first two run by the snow-sports schools) and 3 Förderbänder (2 Zauberteppiche plus Snowtubing Alp Dado), which the operator counts as installations too; the queue's 12 mapped lifts are the OSM relation, and the report is the operator's own list, so a 13th row is the operator's Snowtubing conveyor, not a stray capture. Pistes: the slope array holds 35 rows — 24 downhill pistes (pisteleicht/pistemittel/pisteschwer, 33.582 km, exactly the operator's own 'Pisten 0/34 km' and 'Anzahl Pisten lokal 24'), 7 Schlitteln toboggan runs, 2 Langlauf loipes and 2 Talabfahrten; the filter keeps the 24 pistes and drops the rest, and the 2 Talabfahrten are excluded on purpose because the operator reports them as their own line ('0/2 Talabfahrten'), not as part of the 24 pistes. Two pistes share the name 'Buckelpiste' (labels 11 and 11.1); they are distinct operator rows. The payload carries no last-update stamp, so 'updated' is omitted and reportedAt falls back to the fetch time. zero_open_ok is set because the board is switched to all-closed outside operating hours (liftsOpenFrom 08:30, liftsOpenTo 16:00 in sisMediaSetting) and before the season: on 14 Dec 2026 all 13 lifts read status 1 while winterSeasonStartDate is 19 Dec 2026, so an all-closed report is a real state here, not a broken extraction. Coordinates verified against OSM: relation/9050228 is tagged name=Brigels-Waltensburg-Andiast, type=site, site=piste, url=https://www.brigels-bergbahnen.ch/, with 90 member ways/relations over the Brigels/Waltensburg/Andiast slopes; the tenant's own positionGeoMap is [46.78895, 9.07753], the queue's point 46.788959/9.08066, about 240 m apart inside the same area."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hatsvali",
+  "name": "Hatsvali",
+  "scope": "Svaneti, Georgien — Hatsvali bei Mestia",
+  "country": "ge",
+  "timezone": "Asia/Tbilisi",
+  "osmIDs": ["way/1588413584"],
+  "url": "https://mta.ski/api/operations-inventory?slug=mestia&locale=en",
+  "kind": "json",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "en,ka;q=0.8,ru;q=0.7"
+  },
+  "extract": {
+    "updated": "generatedAt",
+    "lifts": {
+      "root": "assets",
+      "name": "name",
+      "status": "effectiveStatus",
+      "kind": "liftType",
+      "region": "area",
+      "filter": { "type": ["lift"], "area": ["hatsvali"] },
+      "open": ["open", "operational"],
+      "closed": ["closed", "maintenance", "suspended"],
+      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+    },
+    "pistes": {
+      "root": "assets",
+      "name": "name",
+      "status": "effectiveStatus",
+      "kind": "difficulty",
+      "filter": { "type": ["trail"], "area": ["hatsvali"] },
+      "open": ["open", "operational"],
+      "closed": ["closed", "maintenance", "suspended"],
+      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+    }
+  },
+  "license": "MTA — Mountain Trails Agency of Georgia, live operations data for the Mestia resort (Hatsvali area)",
+  "notes": "Hatsvali is one of the two ski areas of the Mestia resort (the other is Tetnuldi), run by MTA — Mountain Trails Agency, the state company that also runs Gudauri and Bakuriani. It has no resort page of its own: https://mta.ski/en/resorts/hatsvali answers 404, the human page is https://mta.ski/en/resorts/mestia, and the old board https://status.mta.ski/en/svaneti/hatsvali that search engines still index is gone — the host answers NXDOMAIN. The human page is server-rendered but its 28 rows (14 lifts, 19 trails over both areas) ship with the catalog status baked in: every row reads data-operational-status=\\\"PENDING_CONFIRMATION\\\" / 'Unconfirmed' in curl and only flips to CLOSED after the client fetch, so reading the markup would report 4 unknown lifts on a board that actually says closed. This source therefore reads the same-origin XHR the page itself calls: /api/operations-inventory?slug=mestia&locale=en (the payload is also embedded in the page's RSC stream). The slug is the resort, not the area — slug=hatsvali answers 400 INVALID_RESORT and an extra &area=hatsvali query parameter is ignored (still 28 assets) — so the area split is done in the extraction: assets[] is flat, every record carries type 'lift' or 'trail', an 'area' field ('hatsvali' / 'tetnuldi'), effectiveStatus, liftType (gondola / chairlift / drag-lift), difficulty, reason, lastVerifiedAt and the day's operatingFrom/operatingTo window. Both rules read root 'assets' and filter on two fields at once: {type: lift|trail, area: hatsvali}. That leaves 4 lifts (ZURULDI gondola, HATSVALI chairlift, SLALOM and BEGINER drag lifts) and 9 trails (Givi, Slalom, Tezo 2, Beginner, Beginner 2, No N, Tezo, Zuruldi, Ski Way), matching the resort page's per-area accordion (liftsTotal 4 / trailsTotal 9 in the response's areas[]). Status is a closed English enum (CLOSED now; OPEN when running, DISRUPTED = 'Delayed', PENDING_CONFIRMATION = 'Unknown'), so the word lists stay English whatever the locale; locale=en only selects the Latin names ('ZURULDI', 'SLALOM'), ka and ru exist. Note the lift names are upper-case while the trail names are mixed case — that is the operator's data, not a selector problem. generatedAt is regenerated per request and is the report stamp; lastVerifiedAt sits at 2026-11-04T12:57Z for every asset (the operator's last manual inventory confirmation before the season), not a live tick. zero_open_ok is set because Mestia's published hours are 10:00–16:00 every day (mta.ski FAQ of 11 Jan 2026), so every lift is legitimately closed outside that window and an evening run must not look like a collapse. Snapshot 14 Dec 2026 03:10 local (00:10 UTC): all 4 lifts and 9 trails CLOSED with reason PLANNED_OPEN_CLOSE — the 2026/27 season runs 27 December – 29 March, so zero open is the true state, not a broken selector. Do not read the piste 'Ski Way' / 'Tezo' rows from the tetnuldi block: the area filter is what separates the two, and Tetnuldi's feed has duplicate trail names (Goji, Boris, Ski Way appear twice) that would double-count if the filter were only on type. OSM (way/1588413584, landuse=winter_sports, name 'Hatsvali', centre 43.0280/42.7378) still maps only 5 aerialway ways within 3 km (gondola, chair_lift, drag_lift, platter, zip_line) — the task's 12 was the queue's count, not the operator's; the operator's catalog is the status authority and lists 4."
+}
