@@ -11,213 +11,115 @@
   "timezone": "Europe/Warsaw",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:28:55+00:00",
+  "validUntil": "2026-12-21T20:28:55+00:00",
   "source": {
     "name": "Jaworzyna Krynicka",
-    "url": "https://liftradar.eu/json/pl/jaworzyna-krynicka.details.json",
+    "url": "https://jaworzynakrynicka.pl/koleje-i-trasy",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Resort's own report (jaworzynakrynicka.pl, Kolej Gondolowa Jaworzyna Krynicka S.A.)"
   },
   "counts": {
-    "open": 5,
-    "closed": 5,
+    "open": 11,
+    "closed": 0,
     "unknown": 0,
-    "total": 10
+    "total": 11
   },
   "lifts": [
     {
       "id": "jaworzyna-krynicka-0",
-      "name": "A - Gondola (trasa nr 1)",
+      "name": "A - GONDOLA",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-1",
-      "name": "B - Harnaś Express (trasa nr 2)",
+      "name": "B - Harnaś Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-2",
-      "name": "C - IZWÓR (trasa nr 2a)",
-      "status": "closed",
+      "name": "C - IZWÓR",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-3",
-      "name": "D - Diabelski (trasa nr 3)",
+      "name": "D - Diabelski",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-4",
-      "name": "E - Łącznik (trasa nr 4)",
-      "status": "closed",
+      "name": "E - Łącznik",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-5",
-      "name": "F - Mistrzowski (trasa nr 5)",
-      "status": "closed",
+      "name": "F - Mistrzowski",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-6",
-      "name": "G - Jaworzyna Express (trasa nr 6)",
-      "status": "closed",
+      "name": "G - Jaworzyna Express",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-7",
-      "name": "H - Siódemka (trasa 7)",
+      "name": "H - Siódemka",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-8",
-      "name": "I - Magiczny Dywan (przy trasie nr 6)",
-      "status": "closed",
+      "name": "I - Żółwik",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     },
     {
       "id": "jaworzyna-krynicka-9",
-      "name": "J - Żółwik (przy trasie nr 2)",
+      "name": "J - Magiczny Dywan",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
+    },
+    {
+      "id": "jaworzyna-krynicka-10",
+      "name": "K - Taśma na szczyt",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 5,
-    "closed": 10,
+    "open": 0,
+    "closed": 0,
     "unknown": 0,
-    "total": 15
+    "total": 0
   },
-  "pistes": [
-    {
-      "id": "jaworzyna-krynicka-p0",
-      "name": "Trasa nr 1 z góry na sam dół - 2600m",
-      "kind": "intermediate",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p1",
-      "name": "Trasa nr 2 (900m)",
-      "kind": "intermediate",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p2",
-      "name": "Trasa nr 2A - Pucharowa (900m)",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p3",
-      "name": "Trasa nr 3 (700m)",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p4",
-      "name": "Trasa nr 4 (1000m)",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p5",
-      "name": "Trasa nr 5",
-      "kind": "difficult",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p6",
-      "name": "Trasa nr 6 (1050m)",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p7",
-      "name": "Trasa nr 6 Sport (1050m)",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p8",
-      "name": "Trasa nr 7 - Idealna do nauki (500m)",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p9",
-      "name": "Trasa nr 8 - Szkoleniowa Żółwik (160m)",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p10",
-      "name": "Trasa nr 9 - Szkoleniowa MISIEK (80m)",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p11",
-      "name": "Trasa nr 10 - SKICROSS dla każdego (900m)",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p12",
-      "name": "Trasa nr 11 - SLALOM (350m)",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p13",
-      "name": "Leśna Nartostrada nr 12b do dolnej stacji (NOWOŚĆ) ok 1500m",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "jaworzyna-krynicka-p14",
-      "name": "Mini Snowpark Krynistler na trasie nr 2",
-      "kind": "easy",
-      "status": "closed",
-      "reportedAt": null
-    }
-  ]
+  "pistes": []
 }

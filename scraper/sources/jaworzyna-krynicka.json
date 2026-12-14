@@ -7,47 +7,32 @@
   "osmIDs": [
     "way/514010835"
   ],
-  "url": "https://liftradar.eu/json/pl/jaworzyna-krynicka.details.json",
-  "kind": "json",
+  "url": "https://jaworzynakrynicka.pl/koleje-i-trasy",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "pl,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "section:has(h3):not(:has(section))",
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "p.flex.shrink-0 span.whitespace-nowrap",
+        "html",
+        "(>\\s*[^<>]+?\\s*</span>)"
+      ],
       "open": [
-        "open"
+        ">czynne<"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    },
-    "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        ">nieczynne<"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei pl/jaworzyna-krynicka.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 14 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Resort's own report (jaworzynakrynicka.pl, Kolej Gondolowa Jaworzyna Krynicka S.A.)",
+  "notes": "Betreiber-Board: https://jaworzynakrynicka.pl/koleje-i-trasy (Next.js template shared with pkl.pl, server-rendered; jaworzynakrynicka.pl is the operator's own domain, the old -hyphen domain is parked). One <section> per lift with an <h3> (A - GONDOLA ... K - Taśma na szczyt), 11 lifts; the status <p> holds a coloured dot and the operator's word 'Czynne'/'Nieczynne'. The status word is read as HTML and matched WITH its '>' delimiter ('>czynne<' / '>nieczynne<'): 'nieczynne' contains 'czynne' and the engine checks the open list first, so the bare words would read every closed lift as open. The operator's site publishes no per-piste status rows anywhere (sitemap/pl has only koleje for lifts; the home page mentions open trails only as prose), so the report carries lifts only. Queue counts 14 OSM objects for this area; the operator publishes 11 installations. zero_open_ok because the area runs daytime hours only (09:00-16:00)."
 }
