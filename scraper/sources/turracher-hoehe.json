@@ -1,0 +1,31 @@
+{
+  "id": "turracher-hoehe",
+  "name": "Turracher Höhe",
+  "scope": "Steiermark/Kärnten, Österreich — Turracher Höhe Seilbahnen",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/341903564"],
+  "url": "https://turracherhoehe.at/de/winter/bahnen-und-pisten",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tr",
+      "context": {"selector": "h2", "contains": "Bahnen & Lifte"},
+      "name": ["td:first-child span:last-child", "text"],
+      "status": ["td:last-child", "text"],
+      "open": ["offen"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "table tr",
+      "context": {"selector": "h2", "contains": "Skipisten"},
+      "name": ["td:first-child span:last-child", "text"],
+      "status": ["td:last-child", "text"],
+      "open": ["offen"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "license": "Turracher Höhe Seilbahnen — Bahnen & Pisten (tagesaktuell)",
+  "notes": "Drei Tabellen auf der Seite: Lifte (16), Pisten (40), Snowparks (8), alle mit derselben Kopfzeile Name/Typ/Status. Getrennt werden sie ueber context mit dem h2 davor: 'Bahnen & Lifte' bzw. 'Skipisten'. Der Status steht zweimal - als Klasse am Punkt (span.status.opened / .closed) und als Text in der letzten Zelle (offen). Gelesen wird der Text. Der Name ist das letzte span in der ersten Zelle, weil dort vorher noch der Statuspunkt sitzt."
+}
