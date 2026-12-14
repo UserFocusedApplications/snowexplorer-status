@@ -24,6 +24,7 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
     signal. `scroll` walks to the bottom so lazily loaded rows exist before the DOM is read.
     """
     try:
+        from playwright.sync_api import TimeoutError as PlaywrightTimeout
         from playwright.sync_api import sync_playwright
     except ImportError as error:
         raise RuntimeError(
@@ -40,10 +41,17 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
         page = context.new_page()
         page.set_default_timeout(timeout_ms)
         page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
-        if wait_for:
-            page.wait_for_selector(wait_for, timeout=timeout_ms)
-        else:
-            page.wait_for_load_state("networkidle", timeout=timeout_ms)
+        # networkidle never arrives on pages with an analytics beacon or an open websocket, and one
+        # such page used to kill the entire refresh: Playwright's TimeoutError does not inherit from
+        # Python's builtin, so the per-source handler in build.py never saw it. Whatever rendered by
+        # the deadline is still worth reading — the extraction decides whether it contains rows.
+        try:
+            if wait_for:
+                page.wait_for_selector(wait_for, timeout=timeout_ms)
+            else:
+                page.wait_for_load_state("networkidle", timeout=timeout_ms)
+        except PlaywrightTimeout:
+            pass
         if scroll:
             page.evaluate(
                 """async () => {
