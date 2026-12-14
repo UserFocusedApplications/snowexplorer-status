@@ -1,0 +1,39 @@
+{
+  "id": "winsport",
+  "name": "WinSport Canada Olympic Park",
+  "scope": "Canada Olympic Park, Calgary, Alberta",
+  "country": "ca",
+  "timezone": "America/Edmonton",
+  "osmIDs": [
+    "way/272201823"
+  ],
+  "url": "https://www.winsport.ca/winsport-info/hill-report/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.table-wrap table:has(td:-soup-contains(\"Lifts\")) tr:has(span.open), div.table-wrap table:has(td:-soup-contains(\"Lifts\")) tr:has(span.closed)",
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opening",
+        "Scheduled",
+        "TBD"
+      ]
+    }
+  },
+  "license": "WinSport Canada Olympic Park — Hill Report (winsport.ca)",
+  "notes": "Betreiber: WinSport Canada Olympic Park, Calgary (winsport.ca/winsport-info/hill-report/), serverseitig gerendert. Tabelle mit Kopf 'Lifts | Status', Zeilen tr mit td:first-child Name und span.open/span.closed Text (Open/Closed). Die zweite Tabelle 'Other' (West Road Access, Mini Golf) wird per context ausgeschlossen. Kein Pistenboard auf der Seite. Queue zaehlt 10 OSM-Objekte (Schanzen, Anlagen, stillgelegte Wege), der Betreiber fuehrt 2 Lifte (88 Lift Express, Legacy Chairlift)."
+}

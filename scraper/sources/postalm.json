@@ -1,0 +1,40 @@
+{
+  "id": "postalm",
+  "name": "Postalm Winterpark",
+  "scope": "Postalm, Abtenau/Strobl, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/16271680",
+    "way/1576988690"
+  ],
+  "url": "https://postalm.ski/service/schneeinfo/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.elementor-element-87a3330 .jet-listing-grid__item",
+      "name": [
+        "div.jet-listing-dynamic-field__content",
+        "text"
+      ],
+      "status": [
+        "i",
+        "@class",
+        "fa-([a-z-]+)"
+      ],
+      "open": [
+        "check-square"
+      ],
+      "closed": [
+        "window-close"
+      ],
+      "unknown": [
+        "clock",
+        "minus"
+      ]
+    }
+  },
+  "license": "Postalm Winterpark — Schnee- & Lift Info (postalm.ski)",
+  "notes": "Betreiber: Postalm Winterpark (postalm.ski/service/schneeinfo/), serverseitig gerendert (Elementor/JetEngine). Die Lifte-Liste ist das Grid jet-listing-grid--1319 (post type lifte, 5 Eintraege: 1er Skischullift, 2er Welserlift, 3er Stroblerlift, 5er Edtlift, 6er Foerderband-Zauberteppich). Status steht nur im Icon-Klassennamen des Listeneintrags: far fa-check-square = offen, far fa-window-close = geschlossen (an der Straszenliste verifiziert: 'Strasse Strobl' offen mit check-square, 'Strasse Abtenau' geschlossen mit window-close). Die uebrigen Grids (Strassen, Winterwanderwege, Rodelbahn, Loipen) werden ueber die Grid-Klasse ausgeschlossen. Kein alpines Pistenboard. Zwei Queue-Polygone (relation/16271680 und way/1576988690) fuer dasselbe Gebiet. Board am 14.12.2026: 0 von 5 offen."
+}
