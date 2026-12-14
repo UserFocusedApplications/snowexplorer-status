@@ -1,0 +1,44 @@
+{
+  "id": "bittersweet",
+  "name": "Bittersweet Ski Resort",
+  "scope": "Otsego, Michigan, USA",
+  "country": "us",
+  "timezone": "America/Detroit",
+  "osmIDs": [
+    "way/1249475098"
+  ],
+  "url": "https://skibittersweet.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "scheduled",
+        "on hold",
+        "delayed"
+      ]
+    }
+  },
+  "license": "Bittersweet Ski Resort — official Snow Report (WordPress ski-area-snow-report plugin)",
+  "notes": "Bittersweet Ski Resort (skibittersweet.com/snow-report/), serverseitig gerendert mit dem WordPress-Plugin ski-area-snow-report: 11 Zeilen p.slope-access-name für Lifte (8 Sesselbahnen/Schlepplifte plus 3 Wondercarpets/Ropes), Status als Text neben dem Icon (Closed/Open, red-x-32.png = geschlossen). Der Trail-Access-Block rendert am 14.12.2026 nur einen leeren Fortschrittskreis ohne Zeilen — daher keine Pisten im Bericht (Vorsaison, 0/11 Lifte offen), zero_open_ok. Die Queue zählt 10 OSM-Objekte (way/1249475098, 42.465 N 85.761 W in Michigan). Namen tragen im Strong-Element einen Doppelpunkt, der per Regex abgeschnitten wird."
+}
