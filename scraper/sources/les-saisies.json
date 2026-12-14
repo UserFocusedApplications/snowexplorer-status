@@ -1,0 +1,80 @@
+{
+  "id": "les-saisies",
+  "name": "Les Saisies",
+  "scope": "Les Saisies, Savoie, Auvergne-Rhône-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/599426852"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=les-saisies&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.card-content:has(div.POI_title:-soup-contains('Remontées Mécaniques')) div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.card-content:has(img.img_type[src*='DOWNHILL_SKIING_']) div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station",
+  "notes": "Les Saisies (Savoie), eigener Lumiplan-Bulletin, serverseitig gerendert. Das Bulletin führt den alpinen Bereich (Karte 'Remontées Mécaniques' mit 29 Anlagen und Karte 'Pistes et activités' mit den 87 Abfahrtspisten), dazu das Domaine Nordique (Loipen, 1 ROPE_TOW) und die 'Liaisons Espace Diamant' (LINK), die über den Icon-Filter bzw. den Kartenfilter (CHAIRLIFT in der Karte) nicht gelesen werden. Die Seitenzähler lauten 16/30 Lifte und 69/88 Pisten: sie zählen den nordischen TELECORDE TROLLS und die Nacht-Ski-Zeile 'SKI DE NUIT' mit; beide Zeilen werden hier als Lifte/Pisten mitgeführt, damit die Summe den Betreiberzählern entspricht (30 Lifte, 88 Pisten). Ziel ist die Espace-Diamant-Teilfläche way/599426852 (Les Saisies); die Schwesterquelle espace-diamant.json liest das Gruppenbulletin relation/5993384. Status aus img[alt='statut ouverture'] src. Stand 14.12.2026 14:10 CET."
+}
