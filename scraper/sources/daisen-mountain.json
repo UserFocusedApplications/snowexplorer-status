@@ -1,0 +1,35 @@
+{
+  "id": "daisen-mountain",
+  "name": "Daisen White Resort",
+  "scope": "Daisen, Tottori, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/1458699771"],
+  "url": "https://tjzihd4sucjd8j9l7bnd.helloreaddy.com/rest/v1/lift_status?select=*&order=sort_order.asc",
+  "pistes_url": "https://tjzihd4sucjd8j9l7bnd.helloreaddy.com/rest/v1/course_status?select=*",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "apikey": "sb_publishable_Q0tH2lXNtsW379m2QxWA08QV2XRCsb5x",
+    "Authorization": "Bearer sb_publishable_Q0tH2lXNtsW379m2QxWA08QV2XRCsb5x"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "name": "name",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["partial"]
+    },
+    "pistes": {
+      "name": "course_key",
+      "status": "status",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["partial"]
+    }
+  },
+  "license": "大山マウンテンリゾート (daisen-mountain.jp) — 雪情報・ゲレンデ状況",
+  "notes": "Betreiber: daisen-resort.jp antwortet 410 Gone; die Seite ist auf daisen-mountain.jp umgezogen (大山マウンテンリゾート, gleiche Lifte/Gelaende: N1-N4 中の原, U1A/U1B/U2 上原, K3/K4, G1/G2, アクセスリフト). Die Statusseite /snow-conditions ist eine readdy.ai-SPA; sie liest ihre Tabellen per supabase-js aus dem projekt-eigenen Backend https://tjzihd4sucjd8j9l7bnd.helloreaddy.com (URL und publishable key stehen im Chunk assets/supabase-*.js). REST: lift_status (8 Zeilen, name/status/operating_time/note/sort_order, status open|partial|closed) und course_status (8 Kurse, Spalten course_key/status/snow_cm/compaction/note). Pisten-Namen sind die Betreiber-Keys (kokusai-main, kokusai-forest, kokusai-woods, kokusai-family, nakanohara-central, uenohara-paradise, uenohara-panorama, gouenzan); die japanischen Anzeigenamen stehen nur im JS-Bundle (snow.course1..8.name). 'partial' (一部運行) in unknown. snow_info.updated_at war am 14.12.2026 18:18 UTC aktuell, Liftstatus zuletzt 18.10.2026, alle Lifte closed (Saisonstart 18.12.2026 geplant) -> zero_open_ok. Queue zaehlt 13 OSM-Objekte, Betreiber fuehrt 8 Lifte und 8 Kurse."
+}
