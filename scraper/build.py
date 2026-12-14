@@ -844,19 +844,32 @@ def main() -> int:
     for path in files:
         source = json.loads(path.read_text(encoding="utf-8"))
         target = out_dir / f"{source['id']}.json"
-        try:
-            lifts, pistes, stamp = read_source(source)
-        except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError) as error:
-            failed += 1
-            print(f"FAIL {source['id']}: {error}", file=sys.stderr)
-            # A failed fetch must not drop the resort from the index and the bundle. The previous
-            # report is still on disk and still true as of its own timestamp; leaving it out made
-            # the app show two resorts as having no data at all.
-            if target.exists():
-                try:
-                    index_entries.append(summarise(json.loads(target.read_text(encoding="utf-8"))))
-                except ValueError:
-                    pass
+        # A page can answer 200 with no rows at all: a bot wall serving an empty shell, a template
+        # that rendered halfway, a CDN hiccup. The retry inside fetch() only covers exceptions, so
+        # this case fell straight through to the plausibility guard and looked like a layout change.
+        # On the runner that happened to four sources that build fine locally. Read once more before
+        # deciding anything.
+        lifts = None
+        for attempt in range(2):
+            try:
+                lifts, pistes, stamp = read_source(source)
+            except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError) as error:
+                failed += 1
+                print(f"FAIL {source['id']}: {error}", file=sys.stderr)
+                # A failed fetch must not drop the resort from the index and the bundle. The previous
+                # report is still on disk and still true as of its own timestamp; leaving it out made
+                # the app show two resorts as having no data at all.
+                if target.exists():
+                    try:
+                        index_entries.append(summarise(json.loads(target.read_text(encoding="utf-8"))))
+                    except ValueError:
+                        pass
+                break
+            if lifts or pistes or source.get("allow_no_lifts") or attempt == 1:
+                break
+            print(f"RETRY {source['id']}: no rows on the first read", file=sys.stderr)
+            time.sleep(3)
+        if lifts is None:
             continue
 
         document = build_document(source, lifts, pistes, stamp, now)
