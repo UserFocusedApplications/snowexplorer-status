@@ -1,0 +1,62 @@
+{
+ "id": "snowshoe",
+ "name": "Snowshoe Mountain",
+ "scope": "West Virginia, USA — Snowshoe and Silver Creek",
+ "country": "us",
+ "timezone": "America/New_York",
+ "osmIDs": [
+  "relation/5883752"
+ ],
+ "url": "https://www.mtnpowder.com/feed?resortId=2",
+ "kind": "json",
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "root": "MountainAreas[*].Lifts",
+   "name": "Name",
+   "status": "StatusEnglish",
+   "kind": "LiftType",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "unknown": [
+    "opening",
+    "scheduled",
+    "pending",
+    "hold"
+   ]
+  },
+  "pistes": {
+   "root": "MountainAreas[*].Trails",
+   "name": "Name",
+   "status": "StatusEnglish",
+   "kind": "Difficulty",
+   "skip_filter": {
+    "Difficulty": [
+     "MediumPark"
+    ]
+   },
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "unknown": [
+    "opening",
+    "scheduled",
+    "pending",
+    "hold"
+   ]
+  },
+  "updated": "SnowReport.LastUpdate"
+ },
+ "license": "Snowshoe Mountain mountain report (Alterra mtnfeed/mtnpowder widget feed)",
+ "notes": "Snowshoe is an Alterra resort; its official conditions page is an mtnfeed widget whose public config https://v4.mtnfeed.com/resorts/snowshoe.json pins resortIds [2] and a public bearer token. This source reads the same document via https://www.mtnpowder.com/feed?resortId=2, which answers plain JSON with no token. The feed covers both Snowshoe and its Silver Creek pod (MountainAreas: 'Snowshoe' 8 lifts / 46 trails, 'Silver Creek' 6 lifts / 19 trails). Lifts: 14 rows; the operator's own SnowReport.TotalLifts counter reads 13 (the counter does not include the Mountaineer Rope Tow surface tow). Trails: 65 rows; 4 are terrain parks (Difficulty MediumPark: Evolution Park, Progression Park, Mountaineer Park, Timberjack Park), dropped by skip_filter, leaving 61 named ski runs, which matches SnowReport.TotalTrails = 61 exactly. Status is StatusEnglish (open/closed); on this December pre-season day all rows are closed, hence zero_open_ok. The queue's 13 lifts matches the operator's counter; OSM's relation is the resort polygon covering both pods."
+}
