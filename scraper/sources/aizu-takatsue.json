@@ -1,0 +1,62 @@
+{
+  "id": "aizu-takatsue",
+  "name": "Aizu Kogen Takatsue Ski Resort",
+  "scope": "Minamiaizu, Fukushima, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/319842653"
+  ],
+  "url": "https://takatsue.jp/gelande/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#lift-status .course-item",
+      "name": [
+        "span.d-flex > span:last-child",
+        "text"
+      ],
+      "status": [
+        "i.status",
+        "@class"
+      ],
+      "open": [
+        "status--open"
+      ],
+      "closed": [
+        "status--close"
+      ],
+      "unknown": []
+    },
+    "pistes": {
+      "rows": "#condition .course-item",
+      "name": [
+        "span.d-flex > span:last-child",
+        "text"
+      ],
+      "status": [
+        "i.status",
+        "@class"
+      ],
+      "kind": [
+        "span.course-number",
+        "@class",
+        "(black|blue|red|green)"
+      ],
+      "open": [
+        "status--open"
+      ],
+      "closed": [
+        "status--close"
+      ],
+      "unknown": [],
+      "skip": "^(スノーパーク|ハーフパイプ|チャレンジトラバース①|チャレンジトラバース②|わいわいパーク)$"
+    }
+  },
+  "license": "北日光たかつえスキー場 (takatsue.jp) — ゲレンデ情報",
+  "notes": "takatsue.jp/gelande/ ist serverseitig gerendert (Bootstrap, kein JSON): Abschnitt #lift-status (8 Lifte) und #condition (21 Kurse) mit je div.course-item, Name im letzten span der d-flex-Zeile, Status nur als Klassen-String i.status status--open / status--close (Legende der Seite 運行中/運休中). Die Kursliste enthaelt Snowpark, Halfpipe, zwei Traversen und den Kinderpark わいわいパーク -> per skip entfernt, 16 alpine Pisten. Schwierigkeit in span.course-number class (black/blue/red). 14.12.2026: alle 8 Lifte und alle Kurse 'close' (Vorsaison) -> zero_open_ok. Queue zaehlt 10 OSM-Objekte, Betreiber 8 Lifte."
+}
