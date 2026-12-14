@@ -7,47 +7,58 @@
   "osmIDs": [
     "way/341994406"
   ],
-  "url": "https://liftradar.eu/json/at/shuttleberg-flachauwinkl-kleinarl.details.json",
-  "kind": "json",
+  "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+  "pistes_url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachauwinkl-kleinarl/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+  "kind": "json_html",
+  "html_root": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "de,en;q=0.8",
+    "X-Requested-With": "XMLHttpRequest"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table.live-infos-table tbody tr",
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
       "open": [
-        "open"
+        "state-opened"
       ],
       "closed": [
-        "closed"
+        "state-closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "state-preparation"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table.live-infos-table tbody tr",
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
       "open": [
-        "open"
+        "state-opened"
       ],
       "closed": [
-        "closed"
+        "state-closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
-      ]
+        "state-preparation"
+      ],
+      "skip": "SchüttAlm - Hütte/Bergrestaurant|Panorama Point|Winterwanderweg"
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei at/shuttleberg-flachauwinkl-kleinarl.details.json (12 Lifte, 24 Pisten). Queue zaehlt 13 OSM-Objekte. Eigene Quelle des Betreibers (shuttleberg.com) war nicht erreichbar; LiftRadar fuehrt das Gebiet getrennt von Zauchensee-Flachauwinkl (bestehende Quelle zauchensee-flachauwinkl betrifft die Nachbarseite). Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel). Aufruf 14.12.2026."
+  "license": "Shuttleberg Flachauwinkl-Kleinarl Betriebsstatus via Ski amadé (skiamade.com)",
+  "notes": "Betreiber-Board: die Anlagen-Seite des Ski-amadé-Portals für Flachauwinkl-Kleinarl (Micado-gestützt, serverseitig gerendert), gleiche Technik wie scraper/sources/flachau.json. Der Lifte/Pisten-Umschalter ist ein AJAX-Formular: mit X-Requested-With: XMLHttpRequest und ajax=1 antwortet die Seite mit JSON {\"success\":true,\"html\":\"<Fragment>\"} (kind json_html, html_root html). Der Status steckt nur im Sprite-Icon (#state-opened / #state-closed / #state-preparation); die Zeilen existieren doppelt für Desktop und Mobil, deshalb liest name die Desktop-Zelle td.live-infos-table__name, wodurch die Mobilzeilen ohne Namen wegfallen. Board-Lieferung 14.12.2026: 12 Lifte (9 offen, 3 geschlossen: 4 SB Bubble Shuttle, Beginnerlift Flachauwinkl, Förderband F Magic Carpet) und 35 Pistenzeilen, davon 3 keine Piste (SchüttAlm - Hütte/Bergrestaurant, Panorama Point, Panorama Point - Winterwanderweg) per skip entfernt. Snowpark-Linien (Jib Park, Kicker Line, Rail-Halfpipe Line, Burton Lil Stash, Cross Run) stehen in der Pistenliste des Betreibers und bleiben daher als Pistenzeilen stehen. Die Queue zählt 13 OSM-Objekte. Ein operator-Update-Zeitstempel steht nicht im Fragment."
 }
