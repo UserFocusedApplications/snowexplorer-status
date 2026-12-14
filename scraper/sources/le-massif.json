@@ -1,0 +1,31 @@
+{
+  "id": "le-massif",
+  "name": "Le Massif de Charlevoix",
+  "scope": "Petite-Rivière-Saint-François, Charlevoix, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["relation/8027590"],
+  "url": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.4" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "article.node--type-lift",
+      "name": ["div.cell.title .m-t-0", "text"],
+      "status": ["div.cell.status", "@class"],
+      "open": ["status ouvert"],
+      "closed": ["status ferm"]
+    },
+    "pistes": {
+      "rows": "article.node--type-trail",
+      "name": ["div.cell.title .m-t-0", "text"],
+      "status": ["div.cell.status", "@class"],
+      "open": ["status ouvert"],
+      "closed": ["status ferm"],
+      "skip": "Hors-piste|Off-piste|Moussaillon"
+    }
+  },
+  "license": "Remontées, pistes et damage, Le Massif de Charlevoix (lemassif.com) — Betreiberbericht",
+  "notes": "Drupal-Board, serverseitig gerendert: Lifte sind article.node--type-lift (8 Stück: Camp-Boule Express, Grande-Pointe Express, Tapis magique base/sommet, Maillard Express, Massif Express, Téléski débutant base/sommet), Pisten article.node--type-trail. Name in div.cell.title .m-t-0, Status nur als Klasse von div.cell.status: 'status ouvert' = Ouvert, 'status ferm' = Fermé (Icon-Titel ebenso). Die 62 Trail-Knoten enthalten 2 Hors-piste-Zonen, 1 Off-piste-Aufstieg und den Parc à neige 'La Moussaillon' (per skip entfernt) → 58 alpine Pisten; der Kopfzähler der Seite nennt 6/53 Pisten und 2/8 Lifte, die Zeilen selbst zeigen 7 offene Pisten (inkl. La Simard (Bretelle) und La Desjardins). Gelesen am 14.12.2026; zero_open_ok wegen Saisonbetrieb außerhalb der Öffnungszeiten."
+}
