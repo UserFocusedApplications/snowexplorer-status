@@ -1,0 +1,53 @@
+{
+  "id": "zauchensee-flachauwinkl",
+  "name": "Zauchensee-Flachauwinkl",
+  "scope": "Zauchensee/Flachauwinkl, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/461926159"
+  ],
+  "url": "https://liftradar.eu/json/at/zauchensee-flachauwinkl.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/at/zauchensee-flachauwinkl.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.skiamade.com/ (Ski amadé). 16 Lifte mit Status open/closed/preparation/unknown; die Queue zählt 17 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+}

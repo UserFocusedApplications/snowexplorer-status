@@ -1,0 +1,53 @@
+{
+  "id": "parnassos",
+  "name": "Αθηναικός Όμιλος Φίλων Σκι",
+  "scope": "Central Greece, GR",
+  "country": "gr",
+  "timezone": "Europe/Athens",
+  "osmIDs": [
+    "way/1467641576"
+  ],
+  "url": "https://liftradar.eu/json/gr/parnassos.details.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparation",
+        "unknown"
+      ]
+    }
+  },
+  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei gr/parnassos.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 20 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+}
