@@ -7,20 +7,21 @@
   "osmIDs": [
     "relation/7811657"
   ],
-  "url": "https://liftradar.eu/json/es/vallter.details.json",
+  "url": "https://api.pirineu365.cat/api/v1/web/stations/17/report?days_offset=0&format=json&language=ca",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
+    "Accept-Language": "ca",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
   "allow_no_lifts": true,
   "extract": {
     "pistes": {
-      "root": "slopes",
+      "root": "data.skislopes.items",
       "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "status": "open_status",
+      "kind": "type",
       "open": [
         "open"
       ],
@@ -28,11 +29,11 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
+        "pending",
         "unknown"
       ]
     }
   },
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
-  "notes": "Aggregator-Notlösung: LiftRadar-Detaildatei json/es/vallter.details.json (fetched_at 2026-12-14), CC BY 4.0; LiftRadar nennt als Quelle https://pirineu365.cat/. Die Detaildatei führt 14 Pisten mit Status (alle closed am 14.12., Vorsaison) und KEINE Liftzeilen (lifts fehlt) — daher Pistenbericht mit allow_no_lifts, kein Liftstatus erfunden. Das Betreiberboard pirineu365.cat/vallter/en-directe/infoneu/ rendert seine Tabellen per JS und liefert mit curl nur Platzhalterzeilen ('–'). zero_open_ok (Vorsaison/Betriebsschluss). Bei mehr Einträgen des Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Betreiberbericht (FGC / Pirineu365 API, api.pirineu365.cat)",
+  "notes": "Betreiber-API des FGC-Portals pirineu365.cat (Station 17 = Vallter), abgerufen am 14.12.2026: updated 14/12/2026 08:16, 14 Pisten (skislopes), 0 offen (Vorsaison). Der Betreiber veroeffentlicht keine Liftzeilen: skilifts total 0 / items leer — daher Pistenbericht mit allow_no_lifts, kein Liftstatus erfunden. Die JS-Tabellen der Infoneu-Seite sind nur Platzhalter, die Daten kommen aus diesem JSON. zero_open_ok (Vorsaison/Betriebsschluss)."
 }

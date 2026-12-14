@@ -7,47 +7,41 @@
   "osmIDs": [
     "relation/5563712"
   ],
-  "url": "https://liftradar.eu/json/it/valmalenco.details.json",
-  "kind": "json",
+  "url": "https://cpsnetxml.feratel.com/cpsnet20/internet/?id=FINET,160,100,",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
+    "Accept": "application/xml,text/xml,*/*",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
+      "rows": "lift",
       "name": "name",
-      "status": "status",
-      "kind": "type",
+      "status": "statuswert",
+      "kind": "typname",
       "open": [
-        "open"
+        "1"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "2",
+        "0"
       ]
     },
     "pistes": {
-      "root": "slopes",
+      "rows": "piste",
       "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "status": "statuswert",
+      "kind": "typname",
       "open": [
-        "open"
+        "1"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "2",
+        "0"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei it/valmalenco.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Betreiberbericht (Feratel-cpsnet-Feed des Betreibers Valmalenco/F.A.B. S.r.l.)",
+  "notes": "Betreiber-Feed hinter dem Board valmalencoskiresort.com/sciare/piste-impianti-valmalenco/: die Seite rendert die Statuszellen per impianti-piste.js aus cpsnetxml.feratel.com (RESORT Chiesa in Valmalenco, Stand 13.12.2026 15:50). Gesamtzaehler des Feeds: 9 Lifte (7 offen), 36 Pisten (14 offen), deckt sich mit den Kopfzahlen der Seite; Aenderungen: 0 = gesperrt/geschlossen. Queue zaehlt 10 OSM-Objekte, der Betreiber fuehrt 9 (inkl. Sessellift S.Antonio, STATUSWERT 0). zero_open_ok (Betriebsschluss)."
 }
