@@ -1,0 +1,185 @@
+{
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "id": "jakobshorn",
+  "name": "Jakobshorn",
+  "scope": "Graubünden, Schweiz — Davos Jakobshorn (Davos Platz, 1 560–2 590 m)",
+  "osmIDs": [
+    "relation/9326272"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=319",
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Installations"
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pistes ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Infosnow-Bulletin Jakobshorn (xid=319), publié via infosnow.ch / APG Montagne",
+  "notes": "Jakobshorn (Davos) über das Infosnow-Bulletin xid=319 (Station 'Jakobshorn' in der Portal-Liste infosnow.ch/portal). Gleiches Layout wie pizol/vercorin: drei Anlagen bzw. Pisten pro <tr>, daher parts mit Offsets 1/3, 4/6, 7/9; Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung, /0.gif keine Meldung (beide unknown). Kopfzeile 14.12.2026: 'Installations (10 sur 12 Installations en service)', 'Pistes (9 sur 17 Pistes ouvertes)'. Queue relation/9326272 zählt 14 OSM-Liftobjekte, der Betreiber führt 12 Anlagen. zero_open_ok wegen Betriebsschluss."
+}
