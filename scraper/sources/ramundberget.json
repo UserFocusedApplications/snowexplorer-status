@@ -1,0 +1,28 @@
+{
+  "id": "ramundberget",
+  "name": "Ramundberget",
+  "scope": "Härjedalen, Jämtland, Schweden",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": [
+    "way/1210007674"
+  ],
+  "url": "https://www.ramundberget.se/sv/information/liftstatus-vinter",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "name": ["td:first-child", "text"],
+      "status": ["td:last-child span.sr-only", "text"],
+      "open": ["Öppen"],
+      "closed": ["Stängd"],
+      "unknown": ["Stänger", "Öppnar"]
+    }
+  },
+  "license": "Liftstatus vinter, Ramundberget (Betreiberbericht)",
+  "notes": "Serverseitig gerenderte Tabelle auf ramundberget.se/sv/information/liftstatus-vinter: eine Tabelle mit 10 Liften (Name td:first-child, Status als sr-only-Text Öppen/Stängd in der letzten Zelle, Farbe nur als CSS-Klasse). Keine Pistentabelle auf der Seite. Die 10 Zeilen decken sich mit den 10 Liften der Queue (way/1210007674). Stand 14.12.2026: alle 10 Stängd (Vorsaison), daher zero_open_ok."
+}

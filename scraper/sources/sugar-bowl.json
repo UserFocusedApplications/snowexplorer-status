@@ -1,0 +1,37 @@
+{
+  "id": "sugar-bowl",
+  "name": "Sugar Bowl Resort",
+  "scope": "Norden, Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "relation/10326057"
+  ],
+  "url": "https://www.sugarbowl.com/conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lift_status_top",
+      "name": ["div.fw_semi_bold", "text"],
+      "status": ["span[data-update-id$='_status_text']", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "on hold", "hold", "opening soon"]
+    },
+    "pistes": {
+      "rows": "div.run_info_row",
+      "name": ["div.run_name", "text"],
+      "status": ["div.run_status", "text"],
+      "kind": ["div.run_difficulty_icon", "@data-difficulty"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "on hold", "hold"]
+    }
+  },
+  "license": "Conditions, Sugar Bowl Resort (Betreiberbericht)",
+  "notes": "Serverseitige Statusseite sugarbowl.com/conditions: 12 Lifte in div.lift_status_top (Name div.fw_semi_bold, Status im Span mit data-update-id lift_XX_status_text, Text Open/Closed) und 105 Pistenzeilen div.run_info_row (Name div.run_name, Status div.run_status, Schwierigkeit data-difficulty im Icon). Die Seitenicons sind nur Klassennamen (run_status_open/closed), der Text im run_status ist maßgeblich. Stand 14.12.2026: 8 von 12 Liften offen, 101 von 105 Pisten open, 4 closed. zero_open_ok wegen abendlicher Schließung. Queue zaehlt 13 OSM-Lifte; der Betreiber listet 12."
+}
