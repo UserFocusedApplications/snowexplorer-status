@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:37:02+00:00",
+ "generatedAt": "2026-12-14T19:58:37+00:00",
  "resorts": [
   {
    "id": "abondance",
@@ -861,14 +861,14 @@
    "name": "Beaver Creek Resort",
    "status": "open",
    "lifts": {
-    "open": 3,
-    "closed": 16,
-    "unknown": 6,
+    "open": 12,
+    "closed": 13,
+    "unknown": 0,
     "total": 25
    },
    "pistes": {
-    "open": 25,
-    "closed": 157,
+    "open": 33,
+    "closed": 149,
     "unknown": 0,
     "total": 182
    },
@@ -1334,11 +1334,11 @@
   {
    "id": "breckenridge",
    "name": "Breckenridge Resort",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
+    "open": 22,
     "closed": 13,
-    "unknown": 22,
+    "unknown": 0,
     "total": 35
    },
    "pistes": {
@@ -2284,11 +2284,11 @@
   {
    "id": "crested-butte-mountain-resort",
    "name": "Crested Butte Mountain Resort",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
+    "open": 6,
     "closed": 9,
-    "unknown": 6,
+    "unknown": 0,
     "total": 15
    },
    "pistes": {
@@ -3863,9 +3863,9 @@
    "name": "Heavenly Mountain Resort",
    "status": "open",
    "lifts": {
-    "open": 16,
+    "open": 15,
     "closed": 11,
-    "unknown": 0,
+    "unknown": 1,
     "total": 27
    },
    "pistes": {
@@ -4583,16 +4583,16 @@
   {
    "id": "keystone",
    "name": "Keystone Resort",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
+    "open": 14,
     "closed": 7,
-    "unknown": 14,
+    "unknown": 0,
     "total": 21
    },
    "pistes": {
-    "open": 31,
-    "closed": 113,
+    "open": 29,
+    "closed": 115,
     "unknown": 0,
     "total": 144
    },
@@ -4680,9 +4680,9 @@
    "name": "Kitzsteinhorn / Kaprun",
    "status": "open",
    "lifts": {
-    "open": 6,
+    "open": 14,
     "closed": 0,
-    "unknown": 11,
+    "unknown": 3,
     "total": 17
    },
    "pistes": {
@@ -6675,9 +6675,9 @@
    "name": "Mount Snow",
    "status": "open",
    "lifts": {
-    "open": 4,
+    "open": 3,
     "closed": 14,
-    "unknown": 0,
+    "unknown": 1,
     "total": 18
    },
    "pistes": {
@@ -7110,10 +7110,10 @@
   {
    "id": "northstar-at-tahoe-resort",
    "name": "Northstar at Tahoe Resort",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
-    "closed": 19,
+    "open": 10,
+    "closed": 9,
     "unknown": 0,
     "total": 19
    },
@@ -7549,14 +7549,14 @@
    "name": "Park City Mountain Resort",
    "status": "open",
    "lifts": {
-    "open": 1,
-    "closed": 25,
-    "unknown": 17,
+    "open": 20,
+    "closed": 23,
+    "unknown": 0,
     "total": 43
    },
    "pistes": {
-    "open": 85,
-    "closed": 264,
+    "open": 89,
+    "closed": 260,
     "unknown": 0,
     "total": 349
    },
@@ -9692,6 +9692,25 @@
    "file": "skiwelt-wilder-kaiser-brixental.json"
   },
   {
+   "id": "snow-space-salzburg",
+   "name": "Snow Space Salzburg",
+   "status": "open",
+   "lifts": {
+    "open": 36,
+    "closed": 13,
+    "unknown": 0,
+    "total": 49
+   },
+   "pistes": {
+    "open": 36,
+    "closed": 40,
+    "unknown": 0,
+    "total": 76
+   },
+   "updatedAt": null,
+   "file": "snow-space-salzburg.json"
+  },
+  {
    "id": "snow-summit",
    "name": "Snow Summit",
    "status": "closed",
@@ -10131,18 +10150,18 @@
   {
    "id": "stevens-pass",
    "name": "Stevens Pass",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
-    "closed": 14,
+    "open": 5,
+    "closed": 9,
     "unknown": 0,
     "total": 14
    },
    "pistes": {
-    "open": 0,
-    "closed": 48,
+    "open": 14,
+    "closed": 35,
     "unknown": 0,
-    "total": 48
+    "total": 49
    },
    "updatedAt": null,
    "file": "stevens-pass.json"
@@ -10853,16 +10872,16 @@
   {
    "id": "vail",
    "name": "Vail Mountain",
-   "status": "closed",
+   "status": "open",
    "lifts": {
-    "open": 0,
+    "open": 13,
     "closed": 21,
-    "unknown": 13,
+    "unknown": 0,
     "total": 34
    },
    "pistes": {
-    "open": 94,
-    "closed": 183,
+    "open": 96,
+    "closed": 181,
     "unknown": 0,
     "total": 277
    },
@@ -11254,16 +11273,16 @@
    "name": "Whistler Blackcomb",
    "status": "open",
    "lifts": {
-    "open": 1,
-    "closed": 16,
+    "open": 15,
+    "closed": 2,
     "unknown": 0,
     "total": 17
    },
    "pistes": {
-    "open": 113,
-    "closed": 182,
+    "open": 116,
+    "closed": 180,
     "unknown": 0,
-    "total": 295
+    "total": 296
    },
    "updatedAt": null,
    "file": "whistler-blackcomb.json"
