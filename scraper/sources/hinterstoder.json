@@ -1,0 +1,59 @@
+{
+  "id": "hinterstoder",
+  "name": "Hinterstoder",
+  "scope": "Oberösterreich, Österreich — Hinterstoder-Wurzeralm Bergbahnen",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/1156442220"
+  ],
+  "url": "https://skisport.com/hinterstoder/de/live-info/lifte-pisten",
+  "kind": "browser",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "@class"
+      ],
+      "open": [
+        "item-status-open"
+      ],
+      "closed": [
+        "item-status-closed"
+      ],
+      "context": {
+        "selector": "h2",
+        "contains": "Geöffnete Lifte"
+      }
+    },
+    "pistes": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "@class"
+      ],
+      "open": [
+        "item-status-open"
+      ],
+      "closed": [
+        "item-status-closed"
+      ],
+      "context": {
+        "selector": "h2",
+        "contains": "Geöffnete Pisten"
+      }
+    }
+  },
+  "license": "Hinterstoder-Wurzeralm Bergbahnen — Lifte und Pisten live",
+  "notes": "Drei Tabellen auf der Seite (Lifte 13, Pisten 20, Anlagen 4) mit identischen Klassen; sie unterscheiden sich nur durch ihre Ueberschrift. Deshalb section: der Zeile wird der naechste h2 vorgehalten, 'Geöffnete Lifte' oder 'Geöffnete Pisten'. Der Status ist wieder eine Klasse am ersten td (item-status-open / item-status-closed), der Name steht im zweiten."
+}
