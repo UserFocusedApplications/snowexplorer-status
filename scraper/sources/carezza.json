@@ -1,0 +1,70 @@
+{
+  "id": "carezza",
+  "name": "Carezza",
+  "scope": "Carezza / Karersee, Nova Levante (Welschnofen), Südtirol, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/334817747"
+  ],
+  "kind": "parts",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,it;q=0.8,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "lifts": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "30"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "extract": {
+        "pistes": {
+          "root": "Items",
+          "name": "Shortname",
+          "status": "IsOpen",
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "30"
+            ]
+          },
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Carezza",
+  "notes": "Carezza (Karersee) über die Dolomiti-Superski-Open-Data-API, derselbe Endpunkt wie gitschberg-jochtal.json. Der Katalog 'ODHActivityPoi?source=dss&tagfilter=and(lifts)|and(slopes)' wird geladen und in der Quelle über Mapping.dss.skiresort_rid=30 auf Carezza gefiltert (Feld Mapping muss dafür in fields stehen). rid 30 enthält die Carezza-Anlagen (Koenig Laurin 1/2, Paolina, Tschein, Franzin, Golf I/II, Hubertus, Nani, Le Pope, Pra di Tori, Tiers, Welschnofen–Frommer Alm) und 30 Skipisten (inkl. Carezza Snowpark und Skiweg Latmoralm, die DSS als slopes führt). IsOpen ist ein Boolean (true/false), daher open [\"1\"], closed [\"0\"]. Am 14/12/2026: 11 von 13 Liften, 24 von 30 Pisten offen. Queue zählt 14 OSM-Objekte, DSS führt 13 Lifte. zero_open_ok für die Sommerpause."
+}
