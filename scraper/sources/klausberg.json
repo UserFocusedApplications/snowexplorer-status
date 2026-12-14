@@ -1,0 +1,65 @@
+{
+  "id": "klausberg",
+  "name": "Klausberg",
+  "scope": "Ahrntal (Südtirol), Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/542210741"
+  ],
+  "url": "https://www.skiworldahrntal.it/de/winter/information/allgemein/geoeffnete-pisten-lifte/",
+  "kind": "browser",
+  "wait_for": ".mask_lifts .table-wrapper table tbody tr",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".mask_lifts .table-wrapper table tbody tr:has(td.table-area:-soup-contains(\"Klausberg\"))",
+      "name": [
+        "td.table-name",
+        "text"
+      ],
+      "status": [
+        "td.table-status",
+        "@class"
+      ],
+      "kind": [
+        "td.table-typ",
+        "text"
+      ],
+      "open": [
+        "open-status"
+      ],
+      "closed": [
+        "closed-status"
+      ],
+      "unknown": []
+    },
+    "pistes": {
+      "rows": ".mask_slopes .table-wrapper table tbody tr:has(td.table-area:-soup-contains(\"Klausberg\"))",
+      "name": [
+        "td.table-name",
+        "text"
+      ],
+      "status": [
+        "td.table-status",
+        "@class"
+      ],
+      "kind": [
+        "td.table-difficulty",
+        "text"
+      ],
+      "open": [
+        "open-status"
+      ],
+      "closed": [
+        "closed-status"
+      ],
+      "unknown": []
+    }
+  },
+  "license": "Skiworld Ahrntal — Geöffnete Pisten & Lifte (skiworldahrntal.it)",
+  "notes": "Skiworld Ahrntal (Klausberg + Speikboden) veroeffentlicht eine gemeinsame Live-Tabelle; die Seite fuellt sie clientseitig, daher kind browser (Playwright) mit wait_for auf die erste Datenzeile. Zwei Tabellen: .mask_lifts (Lifte, Spalten Status/Name/Nr./Typ/Oeffnungszeiten/Skigebiet) und .mask_slopes (Pisten, Status/Name/Nr./Schwierigkeit/Laenge/Hoehenmeter/Skigebiet). Die Zeilen werden ueber die Spalte Skigebiet auf 'Klausberg' gefiltert (:has(td.table-area:-soup-contains)) — ohne Filter kaemen Speikboden, Rein in Taufers und Weissenbach mit. Ergebnis 14.12.2026: 11 Lifte, 31 Pisten (alle Status open-status). Der Status ist eine Klasse an td.table-status; open-status ist belegt, der Gegenwert closed-status folgt demselben Schema, war aber am Abruftag nicht beobachtbar (alles offen) — ein anderer Token wuerde als unknown statt faelschlich als offen gelesen."
+}
