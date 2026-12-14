@@ -1,0 +1,36 @@
+{
+  "id": "sierra-at-tahoe",
+  "name": "Sierra-at-Tahoe",
+  "scope": "South Lake Tahoe, Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "relation/9963336"
+  ],
+  "url": "https://sierraattahoe.com/lifts-trails-grooming/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.sierra_lift",
+      "name": ["h4.lift-title", "text"],
+      "status": ["p.sierra-status-badge", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "standby", "on hold", "coming soon"]
+    },
+    "pistes": {
+      "rows": "li.sierra_trail",
+      "name": ["h4", "text"],
+      "status": ["p.sierra-status-badge", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "standby", "on hold", "coming soon"]
+    }
+  },
+  "license": "Lifts + Trails, Sierra-at-Tahoe (Betreiberbericht)",
+  "notes": "Serverseitig gerenderte WordPress-Seite sierraattahoe.com/lifts-trails-grooming/: Lifte li.sierra_lift (14), Pisten li.sierra_trail (50), Name h4, Status im ersten p.sierra-status-badge (open/closed; Pistenzeilen tragen ein zweites Badge fuer Grooming, gelesen wird nur das erste). Gates/Parks (5) sind eigene Typen und werden nicht gelesen. Kopfzeile 14.12.2026: Lifts Open 5/14, Trails Open 26/50, Groomed 15/50 — Zeilenzahlen decken sich mit den Betreiberzählern. zero_open_ok wegen abendlicher Schliessung. Queue zaehlt 13 OSM-Lifte, der Betreiber 14."
+}
