@@ -1,0 +1,62 @@
+{
+  "id": "hachi-kogen",
+  "name": "Hachi Kogen",
+  "scope": "ハチ高原スキー場, Hyogo, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1220421289"
+  ],
+  "url": "https://yukiyama-web.com/skiarea/308",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Origin": "https://yukiyama-web.com",
+    "Referer": "https://yukiyama-web.com/skiarea/308"
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=308",
+      "extract": {
+        "lifts": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPERATING",
+            "OPERATION_SLOWED"
+          ],
+          "closed": [
+            "TODAY_CLOSED",
+            "SUSPENDED"
+          ],
+          "unknown": [
+            "STANDBY",
+            "OPERATION_TEMPORARILY_SUSPENDED"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "json",
+      "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=308",
+      "extract": {
+        "pistes": {
+          "root": "results",
+          "name": "name",
+          "status": "status",
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Yukiyama (web-api.yukiyama.biz) own report",
+  "notes": "Yukiyama-API, skiareaId 308 (ハチ高原, Hyogo, Betreiber hachi-hachikita.co.jp). latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig, mit lang=en sind Namen ausserhalb von Niseko leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Abgleich: API 11 Lifte (林間ペアリフト, ファミリートリプルリフト, 中央ペアリフト, … 大久保第1リフト) und 12 Pistenzeilen inkl. キッズパーク; die Yukiyama-Seite skiarea/308 nennt lift_total 11 / piste_total 9. Die skiareaId ist das Gebiet ハチ高原, nicht ハチ北 — die Liftnamen (中央…, 千石平…, 高丸…) gehoeren zu ハチ高原/鉢伏. osmID way/1220421289 ist das landuse=winter_sports-Polygon ハチ高原スキー場 (name:en Hachikogen Ski Resort), Zentroid 35.38624/134.53265, Yukiyama nennt 35.386121/134.534393 (gleiches Gebiet). Stand 14/12/2026."
+}
