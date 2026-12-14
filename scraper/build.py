@@ -955,6 +955,12 @@ def main() -> int:
         "prefix a kind with ! to exclude it. Lets the slow browser renders run as their own job.",
     )
     parser.add_argument("--check", action="store_true", help="Fetch and report, write nothing")
+    parser.add_argument(
+        "--no-index",
+        action="store_true",
+        help="Write the reports but not index.json/bundle.json. Two jobs sharing the refresh "
+        "would otherwise overwrite each other's index with a half-filled one.",
+    )
     parser.add_argument("--pause", type=float, default=0.5)
     args = parser.parse_args()
 
@@ -1046,7 +1052,7 @@ def main() -> int:
         )
         time.sleep(args.pause)
 
-    if not args.check and not args.only:
+    if not args.check and not args.only and not args.no_index:
         (out_dir / "index.json").write_text(
             json.dumps(
                 {
@@ -1060,15 +1066,27 @@ def main() -> int:
             encoding="utf-8",
         )
 
-    if not args.check and not args.only:
+    if not args.check and not args.only and not args.no_index:
         # One document with every report, so the app refreshes with a single request. Fetching
         # 172 files in a burst hits GitHub's throttle; a third of the resorts stayed on their
         # previous copy because their download never got through.
         reports = []
-        for entry in index_entries:
-            path = out_dir / entry["file"]
-            if path.exists():
-                reports.append(json.loads(path.read_text(encoding="utf-8")))
+        # Every report on disk, not just the ones this run built. Two jobs share the refresh now,
+        # and the one that writes the bundle sees only its own half — building from the directory
+        # keeps the other half's reports in it instead of silently dropping them.
+        seen = set()
+        for path in sorted(out_dir.glob("*.json")):
+            if path.name in ("index.json", "bundle.json"):
+                continue
+            try:
+                report = json.loads(path.read_text(encoding="utf-8"))
+            except ValueError:
+                continue
+            resort_id = (report.get("resort") or {}).get("id")
+            if not resort_id or resort_id in seen:
+                continue
+            seen.add(resort_id)
+            reports.append(report)
         (out_dir / "bundle.json").write_text(
             json.dumps(
                 {
