@@ -1,0 +1,72 @@
+{
+  "id": "nauders",
+  "name": "Nauders Bergkastel",
+  "scope": "Nauders, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/5634878"
+  ],
+  "url": "https://winter.intermaps.com/nauders/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Nauders Bergkastel (Tiroler Oberland) – JSON-Feed der intermaps-Karte, die der Betreiber auf nauders.at einbettet. lifts[] 15 Zeilen, slopes[] 32 Zeilen (inkl. Skirouten mit popup.subtitle 'Skirouten'), routes[] nicht gelesen. Namen entsprechen dem Gebiet (Bergkastelseilbahn, Zirmbahn, Tscheyeckbahn, Gaislochbahn, Goldseebahn, Mutzkopf, Snow Base). Status open/closed, lastUpdate ISO 2026-12-13T17:19:45. Checked 14.12.2026: 9 Lifte und 17 Pisten offen, 6 Lifte / 15 Pisten geschlossen. Die 13 Lifte im Queue-Ziel sind OSM-Objektzahlen, nicht die Betreiberzahl 15."
+}

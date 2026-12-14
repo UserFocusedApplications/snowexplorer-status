@@ -1,0 +1,80 @@
+{
+  "id": "aussois",
+  "name": "Aussois",
+  "scope": "Aussois, Maurienne, Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/45524871"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=aussois&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station",
+  "notes": "Aussois (Savoie), own Lumiplan bulletin, server-rendered HTML. The alpine block 'Aussois Alpin' carries 7 lifts (2 detachable chairlifts, 2 chairlifts, 3 surface lifts) and 21 downhill pistes (5 green, 6 blue, 7 red, 3 black); the Boardercross row is excluded by the DOWNHILL_SKIING icon filter, the 'Nordique du Monolithe' cross-country rows likewise. The page's counters read 3/7 lifts and 7/21 pistes, matching the extracted rows. Status comes from img[alt='statut ouverture'] src (lp_runway_trail_opened/closed/out_period/on_hold; scheduled/delayed as unknown). Checked 14.12.2026 13:14 CET: 3 lifts and 7 pistes open, the rest closed."
+}

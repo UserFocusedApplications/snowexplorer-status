@@ -1,0 +1,72 @@
+{
+  "id": "feldberg",
+  "name": "Feldberg",
+  "scope": "Hochschwarzwald, Baden-Württemberg, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "relation/8997548"
+  ],
+  "url": "https://winter.intermaps.com/feldberg/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Feldberg (Hochschwarzwald) – intermaps-JSON-Feed hinter feldberg.de. lifts[] 13 Zeilen (Feldbergbahn, Zeigerbahn, Herzogenhorn-Bahn, Zellerlift I/II, Resilift I/II, Grafenmattlift I/II, Silberwiesenlift II, 3 Förderbänder Seebuck), slopes[] 16 Zeilen (Skipisten blau/schwarz; 'Familienabfahrt' open_ungroomed zählt als offen). lastUpdate 2026-12-14T08:30:45. Checked 14.12.2026: 3 Lifte offen / 10 geschlossen, 15 Pisten geschlossen, 1 offen (ungroomed)."
+}

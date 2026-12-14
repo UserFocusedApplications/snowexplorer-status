@@ -1,0 +1,72 @@
+{
+  "id": "kals-matrei",
+  "name": "Kals-Matrei",
+  "scope": "Osttirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/342013032"
+  ],
+  "url": "https://winter.intermaps.com/kals_matrei/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Kals-Matrei (Grossglockner Resort, Osttirol) – intermaps-JSON-Feed. lifts[] 18 Zeilen (Goldried I/II, Cimaross, Glocknerblick, Kals I/II, Figollift, Blauspitz, Dorflift, Gamslift, Tembler, Zauberteppiche; 'Glocknerblick' steht zweimal im Feed, vermutlich je Sektion), slopes[] 35 Zeilen. Ein Pistenstatus 'unknown' wird als unknown gemappt. lastUpdate 2026-12-14T08:08:57. Checked 14.12.2026: 8 Lifte offen / 10 geschlossen, 21 Pisten offen / 13 geschlossen / 1 unknown."
+}

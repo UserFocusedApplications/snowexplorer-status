@@ -1,0 +1,60 @@
+{
+  "id": "klovsjo-storhogna",
+  "name": "Klövsjö / Storhogna",
+  "scope": "Vemdalen, Härjedalen, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": [
+    "way/1021886213"
+  ],
+  "url": "https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/klovsjo/SimpleView/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ]
+    }
+  },
+  "license": "SkiStar Vemdalen – lift- och piststatus",
+  "notes": "Klövsjö/Storhogna ist einer der drei SkiStar-Vemdalen-Teilbereiche (Vemdalsskalet way/1021886212, Björnrike). Der server-gerenderte Fragment-Endpunkt .../vader-och-backar/klovsjo/SimpleView/ liefert nur diesen Bereich: 16 Lifte in vier Gruppen (Stolliftar 1, Bygelliftar 3, Knappliftar 10, Rullband 2) und 22 Pistenzeilen, davon 20 mit Schwierigkeits-Icon (gruen/blau/rot/schwarz); die zwei Park-Zeilen (Valles Skogsbrant --green-park, Parken --blue-park) werden per :has-Filter ausgeschlossen. Status nur in der Klasse div.c-lpv-list__item-status (c-lpv-list__item-status--is-closed / --is-open); sichtbarer Text ist 'Stängd'. Am 14.12.2026 vor Saisonstart alle 16 Lifte und 20 Pisten geschlossen, daher zero_open_ok."
+}

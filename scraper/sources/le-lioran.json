@@ -1,0 +1,80 @@
+{
+  "id": "le-lioran",
+  "name": "Le Lioran",
+  "scope": "Cantal, Auvergne, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/758151764"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=le-lioran&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station",
+  "notes": "Le Lioran (Cantal, Auvergne), own Lumiplan bulletin, server-rendered HTML, no JS needed. Only rows with an alpine lift/piste type icon are read from the 'Remontées Mécaniques' blocks: img_type LIFT/CHAIRLIFT/DETACHABLE_CHAIRLIFT/SURFACE_LIFT/MAGIC_CARPET/TRAM, pistes DOWNHILL_SKIING_*. Nordic lanes (CROSS_COUNTRY_SKIING), snowshoe, sledding, snowpark, tyrolienne, paragliding, ice rink, ticket offices and the two LINK 'Liaison Le Lioran - Prat de Bouc' rows are excluded by the icon filter. The page's own counters read 0/17 lifts and 0/43 downhill pistes; the rows are 17 lifts and 43 pistes. Status is the filename of img[alt='statut ouverture']: opened/closed/out_period/on_hold/scheduled/delayed. Checked 14.12.2026 13:13 CET: every row out_period (pre-season), zero_open_ok true."
+}

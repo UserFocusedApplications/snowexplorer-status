@@ -1,0 +1,80 @@
+{
+  "id": "la-bresse-hohneck",
+  "name": "La Bresse - Hohneck",
+  "scope": "La Bresse, Vosges, Grand Est, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/404277791"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=bresse&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='TRAM'], img.img_type[src*='GONDOLA'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin d'ouverture Lumiplan – rapport de la station",
+  "notes": "La Bresse-Hohneck (Vosges), own Lumiplan bulletin, server-rendered HTML. The bulletin holds the four alpine sectors Artimont, Chitelet-Goulet, La Lande-Kastelberg and Vologne; the Espaces Ludiques block (snowpark, sledding, coaster) has no DOWNHILL_SKIING/lift icons and is skipped. Rows: 15 lifts (7 surface lifts, 6 chairlifts, 2 magic carpets) and 29 downhill pistes in four colours; the page's own counter reads 0/15 lifts and 0/28 pistes — one more piste row (Waouland, out_period) than the counter, the rows are reported as published. La Bresse Brabant is a separate ski area and not part of this bulletin. Status from img[alt='statut ouverture'] src. Checked 14.12.2026 13:16 CET: all lifts/pistes closed or out of period (pre-season), zero_open_ok true."
+}
