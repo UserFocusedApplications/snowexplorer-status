@@ -7,47 +7,52 @@
   "osmIDs": [
     "way/549102651"
   ],
-  "url": "https://liftradar.eu/json/fr/gresse-en-vercors.details.json",
-  "kind": "json",
+  "url": "https://gresse-en-vercors.fr/ouverture-des-pistes-ski-alpin-hauteur-de-neige/",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
+    "Accept-Language": "fr,en;q=0.8",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "table:has(td:nth-of-type(4)) tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
       "open": [
-        "open"
+        "ouvert"
       ],
       "closed": [
-        "closed"
+        "ferme"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "skip": "^APPAREILS"
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "table:has(td:nth-of-type(4)) tr",
+      "name": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(5)",
+        "text"
+      ],
       "open": [
-        "open"
+        "ouvert",
+        "ouverte"
       ],
       "closed": [
-        "closed"
+        "ferme"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "skip": "^PISTE$"
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei fr/gresse-en-vercors.details.json (Lift-fuer-Lift-Endpoint mit 10 Liften und 26 Pisten). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel). Aufruf 14.12.2026."
+  "license": "Mairie de Gresse-en-Vercors / Domaine skiable Gresse-en-Vercors – Betreiberbericht",
+  "notes": "Betreiber-Statusseite der Gemeinde/Station gresse-en-vercors.fr ('Ouverture des pistes & Hauteur de neige', tägliche Pflege laut Seite). Eine HTML-Tabelle mit sechs Spalten: Liftname | Liftstatus (FERME/OUVERT) | Pisten-Nr | Pistenname | Pistenstatus (fermée/ouverte) | Bemerkungen. Liftzeilen nur mit Name in Spalte 1 (10 Anlagen: Tapis L'Age de Glace, TK Bessard I/II, TS Blanchon, TK Pras I/II, TK Pierre Blanche, TK Pré Levé, TK Blavet, TK Alleyrons — deckt die 10 OSM-Objekte der Queue); Pistenzeilen mit Name in Spalte 4 (26 Pisten). Die Folgetabellen (Luge, Schneehöhen) haben nur 2–3 Spalten und werden über table:has(td:nth-of-type(4)) ausgeschlossen. Kein maschineller Zeitstempel, kein Schwierigkeitsgrad/Lifttyp auf der Seite. Gegenprobe Archivsnapshot 25.01.2026: dort OUVERT/ouverte-Zeilen vorhanden, die Tabelle ist also ein gepflegtes Live-Board und keine dauerhaft geschlossene Vorlage. Stand 14.12.2026: 'station fermée, ouverture en décembre 2026', alle Zeilen FERME/fermée (Vorsaison), zero_open_ok."
 }

@@ -3,7 +3,7 @@
   "resort": {
     "id": "espot",
     "name": "Espot",
-    "scope": "Catalunya, ES",
+    "scope": "Espot, Pallars Sobirà, Catalunya, ES",
     "osmIDs": [
       "relation/4638630"
     ]
@@ -11,13 +11,13 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:29:50+00:00",
+  "validUntil": "2026-12-21T20:29:50+00:00",
   "source": {
     "name": "Espot",
-    "url": "https://liftradar.eu/json/es/espot.details.json",
+    "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Betreiberbericht FGC / Pirineu365 (Espot, api.pirineu365.cat)"
   },
   "counts": {
     "open": 3,
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "espot-1",
@@ -40,23 +40,23 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "espot-2",
-      "name": "TSD Bosc",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift"
-    },
-    {
-      "id": "espot-3",
       "name": "TSD La Roca",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Telecadira desembragable"
+    },
+    {
+      "id": "espot-3",
+      "name": "TSD Bosc",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "espot-4",
@@ -64,7 +64,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     }
   ],
   "pisteCounts": {
@@ -77,154 +77,154 @@
     {
       "id": "espot-p0",
       "name": "Debutants",
-      "kind": "easy",
+      "kind": "Verda",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "espot-p1",
       "name": "Múixing",
-      "kind": "easy",
+      "kind": "Verda",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p2",
       "name": "Accés al camí del llop",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p3",
       "name": "Accés cota 2000",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p4",
       "name": "Bruseres",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p5",
       "name": "Camí del Llop",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p6",
       "name": "Clots de la bassa",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p7",
       "name": "L'Obaga",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p8",
       "name": "L'Orri",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p9",
       "name": "La Font",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p10",
       "name": "La Pista",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p11",
       "name": "La Solana",
-      "kind": "easy",
+      "kind": "Blava",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p12",
       "name": "Estadi",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p13",
       "name": "La Pala d'Eixe",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p14",
       "name": "La Quatre",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "espot-p15",
       "name": "La Rampa",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p16",
       "name": "La Roca",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p17",
       "name": "Pletillo",
-      "kind": "intermediate",
+      "kind": "Vermella",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p18",
       "name": "La Dos",
-      "kind": "difficult",
+      "kind": "Negra",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p19",
       "name": "La Tres",
-      "kind": "difficult",
+      "kind": "Negra",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p20",
       "name": "La U",
-      "kind": "difficult",
+      "kind": "Negra",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espot-p21",
       "name": "Tub de La Pala",
-      "kind": "difficult",
+      "kind": "Negra",
       "status": "closed",
       "reportedAt": null
     }

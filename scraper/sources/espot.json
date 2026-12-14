@@ -1,25 +1,25 @@
 {
   "id": "espot",
   "name": "Espot",
-  "scope": "Catalunya, ES",
+  "scope": "Espot, Pallars Sobirà, Catalunya, ES",
   "country": "es",
   "timezone": "Europe/Madrid",
   "osmIDs": [
     "relation/4638630"
   ],
-  "url": "https://liftradar.eu/json/es/espot.details.json",
+  "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Betreiberbericht FGC / Pirineu365 (Espot, api.pirineu365.cat)",
   "extract": {
     "lifts": {
-      "root": "lifts",
+      "root": "data.skilifts.items",
       "name": "name",
-      "status": "status",
+      "status": "open_status",
       "kind": "type",
       "open": [
         "open"
@@ -28,15 +28,15 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "pending",
+        "preparation"
       ]
     },
     "pistes": {
-      "root": "slopes",
+      "root": "data.skislopes.items",
       "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "status": "open_status",
+      "kind": "type",
       "open": [
         "open"
       ],
@@ -44,10 +44,11 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "pending",
+        "preparation"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei es/espot.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "updated": "data.updated",
+  "notes": "Betreiber-API des eigenen Pirineu365-Webauftritts (FGC, Station 18 = Espot): /api/v1/web/stations/18/report liefert den Infoneu-Bericht als JSON, dieselbe Quelle, aus der pirineu365.cat/ca/espotesqui/en-directe/infoneu/ seine Tabellen (Pistes / Remuntadors) clientseitig füllt. Die HTML-Tabellen der Seite enthalten nur Platzhalterzeilen ('-'); die API ist maschinenlesbar. Lifte data.skilifts.items (5: Cinta transportadora, Telecadira desembragable, Teleesquí), Pisten data.skislopes.items (22, Typen Verda/Blava/Vermella/Negra). Kopfzähler der API am 14.12.2026 08:35: Remuntadors 3/5, Pistes 2/22 — deckt sich mit den Zeilen. updated ist die Betreiberzeit. open_status: open/closed, alles andere (pending) bleibt unknown. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten alles als geschlossen führt."
 }

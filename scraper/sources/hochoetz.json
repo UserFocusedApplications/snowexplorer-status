@@ -7,47 +7,85 @@
   "osmIDs": [
     "way/539220542"
   ],
-  "url": "https://liftradar.eu/json/at/hochoetz-oetz.details.json",
+  "url": "https://winter.intermaps.com/hochoetz/data?lang=de",
   "kind": "json",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "de,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
+    "updated": "lastUpdate",
     "lifts": {
       "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
       "open": [
-        "open"
+        "open",
+        "offen",
+        "geöffnet"
       ],
       "closed": [
-        "closed"
+        "closed",
+        "geschlossen"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
-      ]
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "filter": {
+        "number": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
       "open": [
-        "open"
+        "open",
+        "offen",
+        "geöffnet"
       ],
       "closed": [
-        "closed"
+        "closed",
+        "geschlossen"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
-      ]
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip_filter": {
+        "subtitle": [
+          "Skirouten"
+        ]
+      }
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/at/hochoetz-oetz.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://www.intermaps.com/ (Betreiber Bergbahnen Hochoetz). 15 Lifte mit Status; die Queue zählt 13 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Bergbahnen Hochoetz – intermaps Panorama (winter.intermaps.com/hochoetz)",
+  "notes": "intermaps-Feed der Betreiberkarte (winter.intermaps.com/hochoetz). Achtung: derselbe Feed enthält auch das Nachbargebiet Kühtai (12 Lifte ohne Nummer: KaiserBahn, HochAlterBahn, DreiSeenBahn, HoheMutBahn, StartBahn, Sonnenlift, Schwarzmooslift, GaisKogelBahn, Alpenrosenlift, KühTeppich, Wunderteppich, WiesBergBahn) und gehört damit zur Gruppe Hochoetz+Kühtai. Die 15 Lifte des Gebiets Hochoetz/Ochsengarten tragen im Feed die Betreibernummern 1–15; filter auf number hält genau diese 15 Zeilen (13 offen), was mit der Betreiberübersicht oetztal.com/.../status?region=130507 ('Hochoetz 13/15') übereinstimmt. slopes[] enthält 20 Einträge = 14 Pisten + 6 Skirouten; die Skirouten werden per skip_filter entfernt -> 14 Pisten (12 offen). Die Betreiberübersicht zählt die Skirouten in ihrer Pistenkennzahl mit (13/20), daher weicht die Pisten-Gesamtzahl hier bewusst ab. routes[] (Rodelbahnen/Winterwege) bleiben außen vor. lastUpdate ist der Betreiberstempel. zero_open_ok, weil das Gebiet außerhalb 08:45–16:30 alles als geschlossen führt."
 }
