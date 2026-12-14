@@ -1,0 +1,35 @@
+{
+  "id": "mt-hood-skibowl",
+  "name": "Mt. Hood Skibowl",
+  "scope": "Government Camp, Oregon, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "way/1155730256"
+  ],
+  "url": "https://skibowl.com/winter-condition-and-lift-status/",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"jet-table__cell-text\">(?P<name>(?!(?:Snow Tube|Open|Closed))[^<]+)</div></div></div></td><td[^>]*><div class=\"jet-table__cell-inner\"><div class=\"jet-table__cell-content\"><div class=\"jet-table__cell-text\">(?P<status>Open|Closed)\\s*</div>",
+      "flags": "s",
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Waiting",
+        "Scheduled",
+        "Standby"
+      ]
+    }
+  },
+  "license": "Winter Condition & Lift Status, Mt. Hood Skibowl (Betreiberbericht)",
+  "notes": "Elementor-Jet-Tables auf skibowl.com/winter-condition-and-lift-status/: die Liftstatustabelle hat pro Zeile zwei Lifte (Name | Status | Hinweis | Name | Status | Hinweis), deshalb kind text mit Regex auf direkt aufeinanderfolgende Name- und Status-Zellen; Snow Tube Conveyor Lift wird per Negativ-Lookahead ausgelassen (kein Ski-Lift, Status waere 'Open for Weekend...'). Keine Pistentabelle auf der Seite (dritte Tabelle ist Grooming pro Sessel, keine Pistenzeilen). Stand 14.12.2026: alle 7 Skilifte Closed ('Waiting for snow to fall'), daher zero_open_ok. Queue zaehlt 10 OSM-Lifte."
+}
