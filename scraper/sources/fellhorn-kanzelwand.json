@@ -1,0 +1,31 @@
+{
+  "id": "fellhorn-kanzelwand",
+  "name": "Skigebiet Fellhorn/Kanzelwand",
+  "scope": "Allgäu / Kleinwalsertal — OK Bergbahnen",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": ["relation/18841519"],
+  "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#okb-status-panel-fellhorn-fhb li.okb-status__panel-row, #okb-status-panel-fellhorn-kwb li.okb-status__panel-row",
+      "context": {"within": ".okb-status__panel-group", "contains": "Lifte"},
+      "name": ["span.okb-status__panel-name", "text"],
+      "status": ["span.okb-status__tag", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "#okb-status-panel-fellhorn-fhb li.okb-status__panel-row, #okb-status-panel-fellhorn-kwb li.okb-status__panel-row",
+      "context": {"within": ".okb-status__panel-group", "contains": "Pisten"},
+      "name": ["span.okb-status__panel-name", "text"],
+      "status": ["span.okb-status__tag", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal",
+  "notes": "Eine Seite traegt den Status von acht Gebieten. Jedes Gebiet ist ein Panel mit eigener id (okb-status-panel-fellhorn-fhb, -fellhorn-kwb fuer Kanzelwand, -soellereck-soellereck, -whbibhb-heuberg/ifen/walmendingerhorn). Fellhorn und Kanzelwand liegen in zwei Panels, deshalb eine Komma-Liste im rows-Selektor. Innerhalb eines Panels stehen sechs Gruppen (Lifte, Pisten, Einrichtungen, Winterwanderwege, Parkplaetze, Gastronomie) mit gleicher Zeilenklasse - context mit within .okb-status__panel-group und contains Lifte bzw. Pisten trennt sie, weil der Gruppenkopf im selben Block liegt und der Blocktext das Wort traegt. Der Name kommt aus span.okb-status__panel-name und enthaelt die Badge-Nummer (Wertung), der Status ist Text im span.okb-status__tag (geöffnet/geschlossen)."
+}
