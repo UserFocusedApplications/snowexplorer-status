@@ -7,47 +7,41 @@
   "osmIDs": [
     "way/1011031764"
   ],
-  "url": "https://liftradar.eu/json/cz/dolni-morava.details.json",
-  "kind": "json",
+  "url": "https://www.dolnimorava.cz/sjezdovky-lanovky-a-vleky",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.5"
   },
+  "allow_no_lifts": true,
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
-    "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
-    },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "div.status__block--table table.text-centered tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td span.status",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(3) span.diff",
+        "@title"
+      ],
       "open": [
-        "open"
+        "Otevřena"
       ],
       "closed": [
-        "closed"
+        "Zavřena",
+        "Mimo provoz"
       ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "skip": "Snow fun trail|Snow cross trail|Snowpark"
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei cz/dolni-morava.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 10 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Dolní Morava (dolnimorava.cz) — eigener Bericht 'Aktuální provoz sjezdovek'",
+  "engine_needs": [
+    "Aggregat-Zähler als Liftbericht: Der Betreiber veröffentlicht den Liftstatus nur als Summe ('Lanovky a vleky: 5 v provozu / 8' im Block 'Sněhové zpravodajství'), nicht als Zeilen — weder auf /sjezdovky-lanovky-a-vleky noch auf /provozni-doby (dort nur Betriebszeiten). Eine Quellenform wie \"counts\": {\"lifts\": {\"selector\": \"...\", \"open\": \"...\", \"total\": \"...\"}} würde die Betreiberangabe (5/8) ausdrückbar machen, ohne Lifte zu erfinden; heute bleibt der Bericht pisten-only und der Liftstand steht nur in notes."
+  ],
+  "notes": "Betreiber-Board statt LiftRadar. Offizielle Statusseite https://www.dolnimorava.cz/sjezdovky-lanovky-a-vleky (Menü 'Sjezdovky, lanovky a vleky'), serverseitig gerendert (kein JS/XHR, kein JSON-Endpunkt; robots.txt und sitemap.xml antworten 404, /lanovky-a-vleky und /sjezdovky sind 404, /sedackova-lanovka ist reine Prosa). Aufbau: Block 'Sněhové zpravodajství' (div.snow-report) mit Summen — 'Lanovky a vleky 5 v provozu / 8', 'Otevřené sjezdové tratě 5,0 km / 10,0 km', 'Otevřené běžecké tratě 50 km / 50 km', Sníh 70–120 cm, Nový sníh 5 cm — danach 'Aktuální provoz sjezdovek' mit EINER Tabelle div.status__block--table table.text-centered: Spalten Provoz | Název | Obtížnost | Délka [m] | Převýšení [m] | Zasněžování | Večerní lyžování. Der Status steht nur im Icon: span.status.status--2 title='Otevřena' (offen) bzw. span.status--3 title='Zavřena' oder title='Mimo provoz' (zu), gelesen über @title; die Schwierigkeit ist span.diff title='lehká'/'střední'/'těžká'/'lehká - střední'/'střední - těžká' und wird als Pisten-kind übernommen. Die Tabelle führt 11 echte Pisten (1 Ondráš, 1a Velký Slon, 1b Malý Slon, 2 Sněžník A, 2a Kamila, 3 Sněžník B, 4 Slamník, 5a/5b/5c Vyhlídková 1–3, 6 Mamutíkův skipark) plus drei Fun-Zeilen mit colspan (Snow fun trail, Snow cross trail, Snowpark), die das skip-Regex entfernt — das sind keine Pisten. Kopfzeile hat nur th, fällt über den leeren Namen heraus. KEIN Lift-Zeilenbericht: die Seite nennt nirgends einen Lift als Zeile; der Liftstatus existiert nur als Zähler (5 v provozu / 8). Gegen einen archivierten In-Season-Stand geprüft (Wayback 2026-03-10, https://web.archive.org/web/20260310095754id_/https://www.dolnimorava.cz/sjezdovky-lanovky-a-vleky): identischer Aufbau, genau eine Tabelle, 14 status-Spans, keine Liftnamen — der Liftzähler ist also keine Winter-Lücke, sondern die dauerhafte Form des Betreiberberichts. Folge: allow_no_lifts=true, der Bericht ist pisten-only (11 Pisten; am 14.12.2026 sechs offen: 2a Kamila, 3 Sněžník B, 4 Slamník, 5a/5b Vyhlídková 1–2, 6 Mamutíkův skipark; geschlossen 1 Ondráš, 1a Velký Slon, 1b Malý Slon, 2 Sněžník A, 5c Vyhlídková 3). Die abgelöste LiftRadar-Quelle führte 8 Lifte (LD U Slona, LD Sněžník, LV Ondráš, LV Kamila, LV Slamník, Dětský LV Amálka, SunKid pás malý, SunKid pás velký) und dieselben 11 Pisten; die 8 Lifte des Aggregators deckten sich mit dem Betreiberzähler (8), der Betreiber nennt selbst '2 čtyřsedačky, 2 kotvy, 1 poma, dětský vlek' plus Förderbänder. Queue zählt 10 OSM-Objekte und 98 Pistensegmente; der Betreiber führt 8 Anlagen und 11 Pisten. zero_open_ok=true, weil die Tabelle außerhalb der Betriebszeiten (täglich 8:30–16:00, 24. 12. bis 12:00, Abendfahren 18:00–21:00 laut /provozni-doby) bzw. bei Schlechtwetter auch tagsüber durchgehend 'Zavřena' zeigt. Kein Betreiber-Zeitstempel auf der Seite (nur Schneehöhen und Öffnungszeiten), daher kein updated-Feld."
 }
