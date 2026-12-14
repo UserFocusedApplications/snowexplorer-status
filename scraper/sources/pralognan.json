@@ -1,0 +1,67 @@
+{
+  "id": "pralognan",
+  "name": "Pralognan-la-Vanoise",
+  "scope": "Pralognan-la-Vanoise, Savoie, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/45523958"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/pralognan/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
+  },
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "filter": {
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period"
+      ],
+      "unknown": [
+        "should-close",
+        "unknown",
+        "maintenance"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Pralognan-la-Vanoise, Live-Board über DigiSnow (MQTT, retained topic)",
+  "notes": "DigiSnow über MQTT (kind=mqtt): Topic poulpe/DigiSnow/pralognan/assets/all auf wss.mqtt.digibox.app. Sektoren centre-station (12 Lifte) und sommet-station (1 Lift, Aladin) ergeben 13 Lifte; build.py flacht sie ab. Pistenfilter type=alpine hält 24 Alpinpisten und entfernt boardercross und 2 slides (Luge). Stand des Boards am 14/12/2026: alle Lifte und Pisten closed, lastUpdated 26/11/2026 (Vorsaison, Betreiber öffnet später); zero_open_ok gesetzt. Queue zählt 13 OSM-Objekte, deckt sich mit den 13 Liften des Betreibers."
+}
