@@ -1,0 +1,38 @@
+{
+  "id": "rusutsu",
+  "name": "Rusutsu Resort",
+  "scope": "Rusutsu, Abuta-gun, Hokkaido, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/1081650975"],
+  "url": "https://rusutsu.com/assets/partial/ajax/trail-and-lift/get-front.php",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Referer": "https://rusutsu.com/en/lift-and-trail-status/"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lift",
+      "name": "nm",
+      "status": "stat",
+      "kind": "k",
+      "open": ["運行中"],
+      "closed": ["運休"],
+      "unknown": ["運行待ち", "準備中", "一部規制あり"]
+    },
+    "pistes": {
+      "root": "trail.[*]",
+      "name": "nm",
+      "status": "stat",
+      "kind": "lv",
+      "open": ["オープン"],
+      "closed": ["クローズ"],
+      "unknown": ["一部規制あり", "準備中"],
+      "skip": "^(サイドカントリーパーク|フリーダムパーク|デビューパーク|サムライキッズパーク|クレヨンしんちゃんクロス|クレヨンしんちゃんキッツリーラン|イーストMt\\. 駐車場|山頂散策コース|トレッキングコース|ジョギングコース)$"
+    }
+  },
+  "license": "Rusutsu Resort — Trail & Lift Status (rusutsu.com)",
+  "notes": "Die Statusseite rusutsu.com/en/lift-and-trail-status/ fuellt ihre Listen per JS aus /assets/js/front/lift-and-trail-status/index.js; der ajax-Endpunkt /assets/partial/ajax/trail-and-lift/get-front.php liefert das JSON serverseitig (13 KB, curl, kein Render). Struktur: lift[] (18 Eintraege, nm/stat/k) und trail als Objekt mit sieben Listen (west 16, east 9, isola 25, spark 3 Terrainparks, kpark 3 Kinderparks, parking 1, trail 3 Wander-/Joggingrouten). Pisten via root trail.[*] (Wildcard ueber die Objektwerte) und skip-Regex auf die zehn Nicht-Pisten-Namen (Parks, Kinderpark, Parkplatz, Wanderwege) -> 50 alpine Pisten. Statuswoerter aus der Seite selbst (output-lift.js: 運行中/運休/運行待ち, output-trail.js: オープン/クローズ; '一部規制あり' = teilweise gesperrt -> unknown). Am 14.12.2026 7:38 JST: alle 18 Lifte '運休/本日営業終了' (Vorsaison, Lifte noch nicht in Betrieb), Pisten 27 offen / 20 zu / 3 teilweise gesperrt (unknown) — daher zero_open_ok. Yukiyama-API kennt Rusutsu nicht (skiareaId 400 liefert results: []), der Betreiberfeed ist die Substanz. Queue zaehlt 23 OSM-Objekte (way/1081650975), Betreiber fuehrt 18 Lifte."
+}
