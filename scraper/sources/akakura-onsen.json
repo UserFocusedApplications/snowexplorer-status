@@ -1,0 +1,35 @@
+{
+  "id": "akakura-onsen",
+  "name": "Akakura Onsen Ski Area",
+  "scope": "Myoko, Niigata, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/937100227"],
+  "url": "http://akakura-ski.com/gelande",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.normal.main tr:has(td.title.lift)",
+      "name": ["td.title.lift", "text", "^\\d+\\)\\s*(.+)$"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "kind": ["td.title.lift", "@class", "lift\\s+(?:pair|triple|quad|single)"],
+      "open": ["○", "〇", "運行中"],
+      "closed": ["×", "✕", "運休"],
+      "unknown": ["△", "--", "－"]
+    },
+    "pistes": {
+      "rows": "table.normal.main tr:has(td.title:not(.lift))",
+      "name": ["td.title", "text", "^\\d+\\)\\s*(.+)$"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "kind": ["td:nth-of-type(2)", "@class"],
+      "open": ["○", "〇", "OPEN"],
+      "closed": ["×", "✕", "CLOSE"],
+      "unknown": ["△", "--", "－"],
+      "skip": "キッズスノーパーク"
+    }
+  },
+  "license": "赤倉温泉スキー場 (akakura-ski.com) — ゲレンデ リフト運行状況",
+  "notes": "akakura-ski.com/gelande ist serverseitig gerendert (WP-Theme, kein JS noetig). Eine Tabelle table.normal.main traegt beide Bloecke: Lifte als tr mit td.title.lift (14 Zeilen, Klassen pair/triple/quad), Pisten als tr mit td.title ohne lift-Klasse (18 Zeilen, davon eine キッズスノーパーク mit Level '-' -> per skip entfernt, 17 Pisten). Status in der dritten Zelle (○/×/△, Legende der Seite), Level-Klasse der zweiten Zelle ist green/red/black. Nummerierung '1) ' per Regex aus dem Namen geschnitten. Am 14.12.2026 alle 14 Lifte '×' (Saisonstart 12.12.2026, noch keine Pisten offen) -> zero_open_ok. Queue zaehlt 15 OSM-Objekte, Betreiber fuehrt 14 Lifte (Yodel/Kumado/Ginrei)."
+}
