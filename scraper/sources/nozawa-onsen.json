@@ -4,7 +4,9 @@
   "scope": "Nagano, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": [],
+  "osmIDs": [
+    "way/938550591"
+  ],
   "url": "https://nozawaski.com/winter/lift_price/lift_time/",
   "pistes_url": "https://nozawaski.com/winter/course/",
   "kind": "html",
@@ -59,5 +61,5 @@
     }
   },
   "license": "Nozawa Onsen lift and course pages",
-  "notes": "The course page carries lift state only in image filenames (_on.gif / _off.gif), so lifts are read from the timetable page instead, which lists them with a 運行状況 column. Pistes come from #now_course: name in the second cell, 〇/×/△ in the third. The two pages are combined through pistes_url."
+  "notes": "The course page carries lift state only in image filenames (_on.gif / _off.gif), so lifts are read from the timetable page instead, which lists them with a 運行状況 column. Pistes come from #now_course: name in the second cell, 〇/×/△ in the third. The two pages are combined through pistes_url. OSM-ID way/938550591 (野沢温泉スキー場) ergaenzt, damit das Queue-Ziel schliesst."
 }
