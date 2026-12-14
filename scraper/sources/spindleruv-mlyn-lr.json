@@ -7,47 +7,32 @@
   "osmIDs": [
     "relation/13943326"
   ],
-  "url": "https://liftradar.eu/json/cz/spindleruv-mlyn.details.json",
-  "kind": "json",
+  "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
+  "pistes_url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/snehove-zjazdovky?lang=cs",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "cs,en;q=0.8",
+    "Referer": "https://www.skiareal.cz/resort/zima/sjezdovky-lanovky"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "table#lanovky_table tbody tr",
+      "name": ["td.name", "text"],
+      "status": ["td.stav img", "@alt"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "unknown": ["Příprava", "V přípravě"]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
-      ]
+      "rows": "table#zjazdovky_table tbody tr",
+      "name": ["td:nth-child(4)", "text"],
+      "status": ["td.stav img", "@alt"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "unknown": ["Příprava", "V přípravě"]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei cz/spindleruv-mlyn.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 13 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek (Betreiberangabe)",
+  "notes": "Betreiber-Board ist die Statusseite https://www.skiareal.cz/resort/zima/sjezdovky-lanovky; ihre Tabellen kommen von laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs und .../snehove-zjazdovky?lang=cs (HTML-Tabellen, kein JSON) und werden mit Referer gelesen. Status nur im Bild-Alternativtext td.stav img/@alt: 'V provozu' = offen, 'Mimo provoz' = zu; 'Otevřená s omezením' (Piste Lesní, status-3) bleibt wie in der Schwesterquelle spindleruv-mlyn unknown. Das Betreiber-Board ist resortweit (14 Lifte, 24 Pisten; Sektor-Spalte und Sektorparameter existieren nicht), daher nicht auf den Teilsektor Svatý Petr - Pláň eingrenzbar: die Quelle meldet die Gesamtanlage des Skiareáls unter relation/13943326 (das App-Ziel Svatý Petr - Pláň), genau wie scraper/sources/spindleruv-mlyn.json dasselbe Board fuer relation/13943327 (Medvědín) und relation/13938246 (Horní Domky) liest. Getrennte Betreiberzahlen fuer Svatý Petr gibt es nicht. zero_open_ok, weil das Gebiet nach Betriebsschluss alle Anlagen schliesst. Ersetzt die fruehere LiftRadar-Aggregatquelle."
 }

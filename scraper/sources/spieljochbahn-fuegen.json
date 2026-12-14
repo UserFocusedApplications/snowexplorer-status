@@ -7,20 +7,21 @@
   "osmIDs": [
     "way/585748317"
   ],
-  "url": "https://liftradar.eu/json/at/spieljochbahn-fuegen.details.json",
+  "url": "https://zillertal.intermaps.com/hochzillertal_spieljoch/data?lang=de",
   "kind": "json",
   "headers": {
     "Accept": "application/json",
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
+  "license": "Spieljochbahn Fügen (Betreiberangabe), INTERMAPS-Liveboard Hochzillertal/Spieljoch",
   "extract": {
+    "updated": "lastUpdate",
     "lifts": {
       "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
       "open": [
         "open"
       ],
@@ -28,15 +29,29 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
-      ]
+        "unknown",
+        "preparation"
+      ],
+      "filter": {
+        "id": [
+          "L_23611",
+          "L_23612",
+          "L_23613",
+          "L_23614",
+          "L_23615",
+          "L_23634",
+          "L_23635",
+          "L_23644",
+          "L_23646",
+          "L_23647"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
       "open": [
         "open"
       ],
@@ -44,10 +59,34 @@
         "closed"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
-      ]
+        "unknown",
+        "preparation"
+      ],
+      "filter": {
+        "id": [
+          "R_23616",
+          "R_23617",
+          "R_23618",
+          "R_23619",
+          "R_23620",
+          "R_23621",
+          "R_23622",
+          "R_23623",
+          "R_23639",
+          "R_23645",
+          "R_23650",
+          "R_23675",
+          "R_24196",
+          "R_24251",
+          "R_25020"
+        ]
+      },
+      "skip_filter": {
+        "popup.subtitle": [
+          "Skirouten"
+        ]
+      }
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei at/spieljochbahn-fuegen.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 11 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "notes": "Betreiber-Board: die eigene Schneebericht-Seite https://www.spieljochbahn.at/winter/schneebericht-anlagen/ bettet das INTERMAPS-Board 'best_of_zillertal' ein, das nur Regionssummen zeigt (Spieljoch 8/10 Lifte, 8/13 Pisten); die maschinenlesbare Lift-fuer-Lift-Quelle dahinter ist das INTERMAPS-Gebietsboard https://zillertal.intermaps.com/hochzillertal_spieljoch/data?lang=de (JSON lifts/slopes, popup.title/status/subtitle, lastUpdate 2026-12-14T15:06:32). Dieses Board umfasst die ganze Schultz-Gruppe (Hochzillertal, Hochfügen, Spieljoch) und hat kein Sektorfeld; deshalb werden die Zeilen ueber die exakten INTERMAPS-Objekt-IDs des Spieljoch-Sektors gefiltert (Lifte L_23611..L_23647, Pisten R_23616..R_25020). Kontrolle gegen den Betreiberzaehler: 8/10 Lifte offen und nach Entfernen der zwei Skirouten (subtitle exakt 'Skirouten') 8/13 Pisten offen, identisch mit den Summen auf spieljochbahn.at. Lifte = 10 (I/II Spieljochbahn, Panoramabahn Geols, Onkeljoch-/Arzjochbahn, Onkeljochlift, Moesllift, 3 Foerderbaender), Pisten = 13 inkl. Funny-Slope und Uebungspisten. way/585748317 ist das Spieljoch-Polygon laut Queue. zero_open_ok, weil das Gebiet ausserhalb 08:30-16:30 alle Anlagen schliesst. Aeltere LiftRadar-Quelle ersetzt."
 }

@@ -7,47 +7,74 @@
   "osmIDs": [
     "relation/2259942"
   ],
-  "url": "https://liftradar.eu/json/no/tryvann.details.json",
-  "kind": "json",
+  "url": "https://www.skimore.no/oslo/status",
+  "kind": "html",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "ul.af-sp__liste > li.af-sp__rad",
+      "context": {
+        "within": "div.af-sp__kort",
+        "contains": "Heiser"
+      },
+      "name": [
+        ".af-sp__navn span",
+        "text"
+      ],
+      "status": [
+        ".af-sp__status",
+        "text"
+      ],
       "open": [
-        "open"
+        "åpen"
       ],
       "closed": [
-        "closed"
+        "stengt"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "åpner",
+        "forventet",
+        "planlagt"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "ul.af-sp__liste > li.af-sp__rad",
+      "context": {
+        "within": "div.af-sp__kort",
+        "contains": "Løyper"
+      },
+      "name": [
+        ".af-sp__navn span",
+        "text"
+      ],
+      "status": [
+        ".af-sp__status",
+        "text"
+      ],
       "open": [
-        "open"
+        "åpen"
       ],
       "closed": [
-        "closed"
+        "stengt"
       ],
       "unknown": [
-        "preparation",
-        "unknown"
+        "åpner",
+        "forventet",
+        "planlagt"
       ]
+    },
+    "updated": {
+      "selector": ".af-sp__opp",
+      "pattern": "\\d{1,2}\\.\\s*\\w+\\s+kl\\.\\s*\\d{2}\\.\\d{2}"
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei no/tryvann.details.json (experimentelles Lift-fuer-Lift-Endpoint). Queue zaehlt 19 OSM-Objekte. Aggregator-Notloesung: bei mehr Eintraegen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Skimore Oslo live status (skimore.no)",
+  "engine_needs": [
+    "Norwegian prose stamp: .af-sp__opp prints 'Oppdatert 14. desember kl. 21.20'. normalise_timestamp has no '%d. %B %Y kl. %H.%M' shape and %B is C-locale, so the value the rule reads arrives as null in operatorUpdatedAt/reportedAt (same gap as the French/Spanish prose stamps in other sources).",
+    "Value map for difficulty/type: this board marks a piste's difficulty only by a one-letter class on the icon (af-sp__niv--g / --b / --r / --s) and a lift's type not at all. The three-element field spec can only regex-capture, not translate, so 'g' cannot become 'easy'. A small 'map' object (matched value -> published label) next to the field spec would let single-letter class boards ship kind."
+  ],
+  "notes": "Betreiberboard Skimore Oslo (skimore.no/oslo/status), serverseitig gerendert: zwei div.af-sp__kort-Bloecke 'Heiser' und 'Løyper' mit je li.af-sp__rad-Zeilen; Status als Text Åpen/Stengt. 8 Lifte (3 offen) und 21 Pisten (6 offen), identisch mit der alten LiftRadar-Quelle (8/21). Die eingebettete headerAnleggData nennt loyper.totalt 35, der Løyper-Block selbst '6 av 21 åpne' und listet 21 Namen — gemeldet werden die 21 Betreiberzeilen. Pisten-Schwierigkeit nur als Einzelbuchstaben-Klasse, daher ohne kind (siehe engine_needs). Queue zaehlt 19 OSM-Objekte."
 }
