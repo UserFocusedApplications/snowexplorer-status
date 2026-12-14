@@ -11,13 +11,13 @@
   "timezone": "Europe/Ljubljana",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:28:41+00:00",
+  "validUntil": "2026-12-21T20:28:41+00:00",
   "source": {
     "name": "Krvavec",
-    "url": "https://liftradar.eu/json/si/krvavec.details.json",
+    "url": "https://rtc-krvavec.si/krvavec-live",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Resort's own report (rtc-krvavec.si)"
   },
   "counts": {
     "open": 5,
@@ -28,281 +28,288 @@
   "lifts": [
     {
       "id": "krvavec-0",
-      "name": "Krožna kabinska žičnica",
+      "name": "A Krožna kabinska žičnica",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola"
+      "liftType": null
     },
     {
       "id": "krvavec-1",
-      "name": "Štirisedežnica Tiha dolina",
+      "name": "C Štirisedežnica Tiha dolina",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-2",
-      "name": "Šestsedežnica Vrh Krvavca",
+      "name": "E Šestsedežnica Vrh Krvavca",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-3",
-      "name": "Dvosedežnica Njivice 1",
+      "name": "F1 Dvosedežnica Njivice 1",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-4",
-      "name": "Dvosedežnica Njivice 2",
+      "name": "F2 Dvosedežnica Njivice 2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-5",
-      "name": "Šestsedežnica OTP banka Zvoh",
+      "name": "H Šestsedežnica OTP banka Zvoh",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-6",
-      "name": "Dvosedežnica Kriška Planina",
+      "name": "I Dvosedežnica Kriška Planina",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-7",
-      "name": "Enosedežnica Gospinca",
+      "name": "B Enosedežnica Gospinca",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": null
     },
     {
       "id": "krvavec-8",
-      "name": "Vlečnica Luža",
+      "name": "D Vlečnica Luža",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "krvavec-9",
-      "name": "Vlečnica Kržišče A",
+      "name": "J1 Vlečnica Kržišče A",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "krvavec-10",
-      "name": "Vlečnica Kržišče B",
+      "name": "J2 Vlečnica Kržišče B",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": null
     },
     {
       "id": "krvavec-11",
-      "name": "Otroški trak Gospinca",
+      "name": "K Otroški trak Gospinca",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     },
     {
       "id": "krvavec-12",
-      "name": "Otroški trak Kriška Planina",
+      "name": "L Otroški trak Kriška Planina",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet"
+      "liftType": null
     }
   ],
   "pisteCounts": {
     "open": 8,
-    "closed": 16,
+    "closed": 17,
     "unknown": 0,
-    "total": 24
+    "total": 25
   },
   "pistes": [
     {
       "id": "krvavec-p0",
-      "name": "Ror",
-      "kind": "intermediate",
+      "name": "1 Ror",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p1",
-      "name": "Luža za začetnike",
-      "kind": "easy",
+      "name": "2 Luža za začetnike",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p2",
-      "name": "Hanek",
-      "kind": "intermediate",
+      "name": "3 Hanek",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p3",
-      "name": "Dom - Gospinca (freeride)",
-      "kind": "ski_route",
+      "name": "4 Dom - Gospinca (freeride)",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p4",
-      "name": "Dom - Tiha dolina",
-      "kind": "intermediate",
+      "name": "5 Dom - Tiha dolina",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p5",
-      "name": "Neteptana Gospinca (freeride)",
-      "kind": "ski_route",
+      "name": "6 Neteptana Gospinca (freeride)",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p6",
-      "name": "Otroška",
-      "kind": "easy",
+      "name": "7 Otroška",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p7",
-      "name": "Loacker park",
-      "kind": "easy",
+      "name": "8 Loacker park",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p8",
-      "name": "Dom - Kriška planina",
-      "kind": "easy",
+      "name": "9 Dom - Kriška planina",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p9",
-      "name": "Vrh Krvavca - Gradišče - Tiha dolina",
-      "kind": "easy",
+      "name": "10 Vrh Krvavca - Gradišče - Tiha dolina",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p10",
-      "name": "Njivice - Gradišče",
-      "kind": "intermediate",
+      "name": "11 Njivice - Gradišče",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p11",
-      "name": "Spomladanska proga",
-      "kind": "easy",
+      "name": "12 Spomladanska proga",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p12",
-      "name": "Zvoh",
-      "kind": "intermediate",
+      "name": "13 Zvoh",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p13",
-      "name": "Smučarska proga",
-      "kind": "difficult",
+      "name": "14 Smučarska proga",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p14",
-      "name": "Njivice 1",
-      "kind": "difficult",
+      "name": "16 Njivice 1",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p15",
-      "name": "Poligon Triglav: FIS race course (1)",
-      "kind": "intermediate",
+      "name": "17 Poligon Triglav: FIS race course (1)",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p16",
-      "name": "Proga Jureta Koširja",
-      "kind": "intermediate",
+      "name": "17a Proga Jureta Koširja",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p17",
-      "name": "Poligon Triglav: FIS race course (2)",
-      "kind": "intermediate",
+      "name": "17b Poligon Triglav: FIS race course (2)",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p18",
-      "name": "Smučarska proga",
-      "kind": "intermediate",
+      "name": "20 Smučarska proga",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p19",
-      "name": "Vrh Krvavca - plato - Tiha dolina",
-      "kind": "intermediate",
+      "name": "18 Vrh Krvavca - plato - Tiha dolina",
+      "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "krvavec-p20",
-      "name": "INTERSPORT proga",
-      "kind": "intermediate",
+      "name": "18a INTERSPORT proga",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p21",
-      "name": "Njivice 2",
-      "kind": "difficult",
+      "name": "19 Njivice 2",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p22",
-      "name": "Kržišče A",
-      "kind": "easy",
+      "name": "21 Kržišče A",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "krvavec-p23",
-      "name": "Kržišče B",
-      "kind": "intermediate",
+      "name": "22 Kržišče B",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "krvavec-p24",
+      "name": "10 Snežni park",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     }

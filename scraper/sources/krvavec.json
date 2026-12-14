@@ -7,47 +7,49 @@
   "osmIDs": [
     "relation/4594387"
   ],
-  "url": "https://liftradar.eu/json/si/krvavec.details.json",
-  "kind": "json",
+  "url": "https://rtc-krvavec.si/krvavec-live",
+  "kind": "browser",
+  "wait_for": "#flush-collapse1 tr:not(.d-none)",
   "headers": {
-    "Accept": "application/json",
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+    "Accept-Language": "sl,en;q=0.8"
   },
   "zero_open_ok": true,
-  "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)",
   "extract": {
     "lifts": {
-      "root": "lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "type",
+      "rows": "#flush-collapse1 tr:not(.d-none)",
+      "name": [
+        "th.list-offer-first",
+        "text"
+      ],
+      "status": [
+        "td.list-offer-third img",
+        "@src"
+      ],
       "open": [
-        "open"
+        "open.png"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "close.png"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "name",
-      "status": "status",
-      "kind": "difficulty",
+      "rows": "#flush-collapse2 tr:not(.d-none)",
+      "name": [
+        "th.list-offer-first",
+        "text"
+      ],
+      "status": [
+        "td.list-offer-third img",
+        "@src"
+      ],
       "open": [
-        "open"
+        "open.png"
       ],
       "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "preparation",
-        "unknown"
+        "close.png"
       ]
     }
   },
-  "notes": "Aggregatdaten von LiftRadar (liftradar.eu, CC BY 4.0), Detaildatei json/si/krvavec.details.json (experimentelles Lift-für-Lift-Endpoint). LiftRadar nennt als eigene Quelle https://rtc-krvavec.si/. 13 Lifte mit Status; die Queue zählt 13 OSM-Objekte. Aggregator-Notlösung: bei mehr Einträgen eines Betreibers gewinnt dessen Bericht (Projektregel)."
+  "license": "Resort's own report (rtc-krvavec.si)",
+  "notes": "Betreiber-Board: https://rtc-krvavec.si/krvavec-live, section 'Obratovanje naprav in aktivnosti'. The page ships empty table shells; assets/js/dataLoad.js fills them from /krvavec-data.json, an array of {selector, values:[html strings]} where lift names and lift states sit in two PARALLEL arrays with no shared row object — kind json cannot zip them, so kind browser renders the populated rows: #flush-collapse1 = NAPRAVE (13 lifts), #flush-collapse2 = PROGE (25 pistes). Rows JS leaves empty keep class d-none and are excluded by the selector. State is the icon filename in the row: assets/img/open.png (the cell also prints the operating hours) vs assets/img/close.png (text 'Zaprto'); the open/closed tokens are the file names because the text is a time range and carries no status word. Counters in krvavec-data.json are 5/13 lifts and 8/25 pistes matching the row counts; the static HTML hardcodes '/27' for pistes but the script replaces it with '/25'. 13 lifts matches the queue's 13 OSM objects. Pistes keep the operator's number prefix (e.g. '1 Ror') and their colour circle is not passed as difficulty. No machine-readable update stamp on the rendered page. zero_open_ok: daytime operation only."
 }
