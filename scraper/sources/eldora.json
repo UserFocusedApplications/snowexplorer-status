@@ -1,0 +1,36 @@
+{
+  "id": "eldora",
+  "name": "Eldora Mountain Resort",
+  "scope": "Nederland, Boulder County, Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "way/427517284"
+  ],
+  "url": "https://api.eldora.com/api/v1/dor/agent-friendly/lifts",
+  "pistes_url": "https://api.eldora.com/api/v1/dor/agent-friendly/trails",
+  "kind": "text",
+  "headers": {
+    "Accept": "text/plain",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+    },
+    "pistes": {
+      "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!\\s*(?:Nordic|Uphill)\\s*\\|)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
+      "flags": "m",
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+    }
+  },
+  "license": "Eldora Mountain Resort – agent-friendly snow report (api.eldora.com/api/v1/dor/agent-friendly)",
+  "notes": "Betreiber veroeffentlicht zwei Markdown-Tabellen ausdruecklich fuer Agenten: /api/v1/dor/agent-friendly/lifts (Spalten Name|Sector|Status|Type|...) und /trails (Name|Sector|Status|Difficulty|Groom|Features|Notes), wie Snowbird/Boreal. Status woertlich open/closed. Lifte: 10 Zeilen, passend zur Queue (10); Sektoren Little Hawk 7, Corona 1, Challenge Mountain 1, Indian Peaks 1. Pisten: 92 Zeilen, davon 25 Nordic-Loipen (Sektor Nordic) und 4 Uphill-Routen (Sektor Uphill) — beide per Pattern ausgeschlossen, bleiben 63 alpine Pisten (Challenge Mountain 21, Little Hawk 17, Corona 15, Indian Peaks 10). Abruf 14.12.2026: 8/10 Lifte offen, 15/63 Pisten offen. zero_open_ok, weil das Gebiet ausserhalb der Betriebszeiten alles auf closed setzt."
+}

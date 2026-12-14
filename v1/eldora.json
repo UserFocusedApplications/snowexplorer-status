@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "eldora",
+    "name": "Eldora Mountain Resort",
+    "scope": "Nederland, Boulder County, Colorado, USA",
+    "osmIDs": [
+      "way/427517284"
+    ]
+  },
+  "timezone": "America/Denver",
+  "operatingDay": "2026-12-14",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-14T15:54:44+00:00",
+  "validUntil": "2026-12-21T15:54:44+00:00",
+  "source": {
+    "name": "Eldora Mountain Resort",
+    "url": "https://api.eldora.com/api/v1/dor/agent-friendly/lifts",
+    "provider": "snowexplorer-status",
+    "license": "Eldora Mountain Resort – agent-friendly snow report (api.eldora.com/api/v1/dor/agent-friendly)"
+  },
+  "counts": {
+    "open": 8,
+    "closed": 2,
+    "unknown": 0,
+    "total": 10
+  },
+  "lifts": [
+    {
+      "id": "eldora-0",
+      "name": "Caribou",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "double"
+    },
+    {
+      "id": "eldora-1",
+      "name": "Little Hawk",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "double"
+    },
+    {
+      "id": "eldora-2",
+      "name": "Sundance",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "double"
+    },
+    {
+      "id": "eldora-3",
+      "name": "Corona",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "quad"
+    },
+    {
+      "id": "eldora-4",
+      "name": "Alpenglow",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "six_person"
+    },
+    {
+      "id": "eldora-5",
+      "name": "Sunkid",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet"
+    },
+    {
+      "id": "eldora-6",
+      "name": "Indian Peaks",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "quad"
+    },
+    {
+      "id": "eldora-7",
+      "name": "Race",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "surface"
+    },
+    {
+      "id": "eldora-8",
+      "name": "EZ",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "triple"
+    },
+    {
+      "id": "eldora-9",
+      "name": "Tenderfoot",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet"
+    }
+  ],
+  "pisteCounts": {
+    "open": 15,
+    "closed": 77,
+    "unknown": 0,
+    "total": 92
+  },
+  "pistes": [
+    {
+      "id": "eldora-p0",
+      "name": "Psychopath",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p1",
+      "name": "Upper Around the Horn",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p2",
+      "name": "Sidewinder",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p3",
+      "name": "Placer Glades",
+      "kind": "extreme_terrain",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p4",
+      "name": "Lower Diamondback",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p5",
+      "name": "Lower Ambush",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p6",
+      "name": "Liftline",
+      "kind": "extreme_terrain",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p7",
+      "name": "City Lights",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p8",
+      "name": "Ambush",
+      "kind": "extreme",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p9",
+      "name": "Windmill",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p10",
+      "name": "Sunset",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p11",
+      "name": "Summer Road",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p12",
+      "name": "Upper Diamondback",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p13",
+      "name": "Powderhorn Glades",
+      "kind": "extreme",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p14",
+      "name": "Powderhorn",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p15",
+      "name": "Mary's Way",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p16",
+      "name": "La Belle Dame",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p17",
+      "name": "Klondike",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p18",
+      "name": "Jolly Jug Glades",
+      "kind": "extreme",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p19",
+      "name": "Jolly Jug",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p20",
+      "name": "International",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p21",
+      "name": "Hot Dog Alley",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p22",
+      "name": "Hornblower",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p23",
+      "name": "Red Tail",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p24",
+      "name": "Pipeline Route",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p25",
+      "name": "Early Morning Route",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p26",
+      "name": "Backside Route",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p27",
+      "name": "Frontside Route",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p28",
+      "name": "Caribou Crossing",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p29",
+      "name": "Tenderfoot",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p30",
+      "name": "Reel It In",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p31",
+      "name": "Wolf Tongue",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p32",
+      "name": "West Ridge",
+      "kind": "extreme_terrain",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p33",
+      "name": "Wayback",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p34",
+      "name": "Salto Glades",
+      "kind": "extreme_terrain",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p35",
+      "name": "Dream & Scream",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p36",
+      "name": "Pipeline",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p37",
+      "name": "Muleshoe",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p38",
+      "name": "Moose Glades",
+      "kind": "extreme_terrain",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p39",
+      "name": "Lower Around the Horn",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p40",
+      "name": "Gully Glades",
+      "kind": "extreme",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p41",
+      "name": "Corona Road",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p42",
+      "name": "Corona",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p43",
+      "name": "Cascade",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p44",
+      "name": "Brian's Glades",
+      "kind": "extreme",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p45",
+      "name": "Alpenhorn",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p46",
+      "name": "Ja Sure",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p47",
+      "name": "Twin Twisted Tree",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p48",
+      "name": "Stadium",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p49",
+      "name": "Snowcat",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p50",
+      "name": "Sawmill",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p51",
+      "name": "Roller Coaster",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p52",
+      "name": "Porcupine Park Loop",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p53",
+      "name": "Phoebe Snow Loop",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p54",
+      "name": "Peterson's Return",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p55",
+      "name": "Mill Iron",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p56",
+      "name": "Meadows Loop",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p57",
+      "name": "Jenny Creek Loop",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p58",
+      "name": "Woodcutter",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p59",
+      "name": "Gandy Dancer",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p60",
+      "name": "For Pete's Sake",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p61",
+      "name": "Dixie",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p62",
+      "name": "Deadman's Gulch",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p63",
+      "name": "Cheaters Corner",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p64",
+      "name": "Buckeye Basin Loop",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p65",
+      "name": "Bogwaun",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p66",
+      "name": "Beaver's Revenge",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p67",
+      "name": "Antelope Creek",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p68",
+      "name": "Annie B",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p69",
+      "name": "Ryder's",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p70",
+      "name": "Crewcut",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p71",
+      "name": "Corona Traverse",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p72",
+      "name": "Challenge",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p73",
+      "name": "Cannonball Run",
+      "kind": "most_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p74",
+      "name": "Bonanza",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p75",
+      "name": "4 O'Clock",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p76",
+      "name": "Upper Bunnyfair",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p77",
+      "name": "Uncle Bob's",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p78",
+      "name": "Trick Ditch",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p79",
+      "name": "Sunkid",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p80",
+      "name": "Sundance",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p81",
+      "name": "17th Avenue",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p82",
+      "name": "Little Hawk",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p83",
+      "name": "Gabor's",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p84",
+      "name": "Fun Zone",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p85",
+      "name": "Fun Gully",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p86",
+      "name": "Foxtail",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p87",
+      "name": "Easyway",
+      "kind": "easiest",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p88",
+      "name": "EZ Liftline",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p89",
+      "name": "Chute",
+      "kind": "more_difficult",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p90",
+      "name": "Bunnyfair",
+      "kind": "easiest",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "eldora-p91",
+      "name": "Zarlengo Loop",
+      "kind": "more_difficult",
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
+}
