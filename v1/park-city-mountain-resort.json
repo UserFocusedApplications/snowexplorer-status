@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T14:35:43+00:00",
-  "validUntil": "2026-12-21T14:35:43+00:00",
+  "fetchedAt": "2026-12-14T19:36:45+00:00",
+  "validUntil": "2026-12-21T19:36:45+00:00",
   "source": {
     "name": "Park City Mountain Resort",
     "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Park City Mountain terrain and lift status"
   },
   "counts": {
-    "open": 1,
-    "closed": 25,
-    "unknown": 17,
+    "open": 20,
+    "closed": 23,
+    "unknown": 0,
     "total": 43
   },
   "lifts": [
     {
       "id": "park-city-mountain-resort-0",
       "name": "Bonanza Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "park-city-mountain-resort-1",
       "name": "McConkey's Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "park-city-mountain-resort-2",
       "name": "Pioneer Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "park-city-mountain-resort-17",
       "name": "Frostwood Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "park-city-mountain-resort-18",
       "name": "Red Pine Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "park-city-mountain-resort-20",
       "name": "Sunrise Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "park-city-mountain-resort-22",
       "name": "Saddleback Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,7 +221,7 @@
     {
       "id": "park-city-mountain-resort-24",
       "name": "High Meadow",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "park-city-mountain-resort-27",
       "name": "Sweet Pea",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,7 +253,7 @@
     {
       "id": "park-city-mountain-resort-28",
       "name": "Crescent Lift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -269,7 +269,7 @@
     {
       "id": "park-city-mountain-resort-30",
       "name": "First Time Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -277,7 +277,7 @@
     {
       "id": "park-city-mountain-resort-31",
       "name": "PayDay Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -293,7 +293,7 @@
     {
       "id": "park-city-mountain-resort-33",
       "name": "Town Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -301,7 +301,7 @@
     {
       "id": "park-city-mountain-resort-34",
       "name": "Mine Cart",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -317,7 +317,7 @@
     {
       "id": "park-city-mountain-resort-36",
       "name": "9990 Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -325,7 +325,7 @@
     {
       "id": "park-city-mountain-resort-37",
       "name": "Tombstone Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -341,7 +341,7 @@
     {
       "id": "park-city-mountain-resort-39",
       "name": "Peak 5",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -357,7 +357,7 @@
     {
       "id": "park-city-mountain-resort-41",
       "name": "Silverlode Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -365,15 +365,15 @@
     {
       "id": "park-city-mountain-resort-42",
       "name": "Thaynes Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 85,
-    "closed": 264,
+    "open": 89,
+    "closed": 260,
     "unknown": 0,
     "total": 349
   },
@@ -2328,7 +2328,7 @@
       "id": "park-city-mountain-resort-p278",
       "name": "Middle Crowning Glory",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2342,7 +2342,7 @@
       "id": "park-city-mountain-resort-p280",
       "name": "Power Alley",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2419,7 +2419,7 @@
       "id": "park-city-mountain-resort-p291",
       "name": "Upper Crowning Glory",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2461,7 +2461,7 @@
       "id": "park-city-mountain-resort-p297",
       "name": "Mystic Pines",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
