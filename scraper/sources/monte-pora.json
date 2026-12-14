@@ -1,0 +1,32 @@
+{
+  "id": "monte-pora",
+  "name": "Monte Pora",
+  "scope": "Monte Pora — Castione della Presolana / Rogno, Val Seriana, Bergamo, Lombardia, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/1360310702"],
+  "url": "https://www.montepora.com/impianti/",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "extract": {
+    "lifts": {
+      "rows": "section.component_table div.component_table_single_table:nth-of-type(1) tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "kind": ["td:nth-of-type(2)", "text", "^(Skilift|Seggiovia|Sciovie|Sciovia|Tapis Roulant|Funivia|Cabinovia|Telecabina)"],
+      "open": ["aperto", "aperta", "in funzione"],
+      "closed": ["chiuso", "chiusa"]
+    },
+    "pistes": {
+      "rows": "section.component_table div.component_table_single_table:nth-of-type(2) tbody tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "kind": ["td:nth-of-type(3)", "text"],
+      "status": ["td:nth-of-type(4)", "text"],
+      "skip": "^Snow Tube$",
+      "open": ["aperto", "aperta", "in funzione"],
+      "closed": ["chiuso", "chiusa"]
+    }
+  },
+  "license": "Resort's own report — IRTA S.p.A. (montepora.com), Seite «Impianti»",
+  "notes": "Betreiber ist die IRTA S.p.A.; montepora.com/impianti ist die eigene Statusseite des Betreibers ('Impianti e Piste', verlinkt von der Startseite mit 'Clicca qui per conoscere impianti e piste aperte!'). Serverseitig gerendertes WordPress-HTML (Theme-Komponente, kein JavaScript, kein XHR noetig): eine section.component_table mit zwei gleich aufgebauten Tabellen — Tabelle 1 'Impianti' (7 Zeilen, Spalten Nr. | NOME IMPIANTO | APERTURA), Tabelle 2 'Piste' (24 Zeilen, Spalten Nr. | NOME PISTA | LIVELLO | APERTURA). Der Zustand steht als reiner Text 'aperto'/'chiuso' in der letzten Zelle, die Schwierigkeit als 'blu'/'rossa'/'nera' in der LIVELLO-Spalte; beide Tabellen werden ueber :nth-of-type(1)/(2) getrennt. Der Lifttyp steht nicht als eigene Spalte, sondern im Namen ('Skilift', 'Seggiovia', 'Tapis Roulant') und wird per Dritt-Element-Regex aus der Namenszelle gelesen, der Name bleibt vollstaendig wie beim Betreiber. Stand 14 Dec 2026: 4/7 Lifte offen (Termen, Tapis Roulant primi passi Termen, Tapis Roulant campo scuola Termen, Cima Pora) und 6/23 Pisten offen; geschlossen sind Magnolini, Valzelli und Pian de L'Asen. Gegenprobe am Wayback-Stand 21.01.2026: dieselben Tabellen, 7 Lifte (5 offen, Magnolini und 'Sciovie Pian dell'Asen' geschlossen) und 23 Pisten — die Regel liest damit auch die aeltere Namensvariante 'Sciovie' (deshalb im Typ-Regex). Am 05.12.2024 21:20 UTC (22:20 Ortszeit) standen noch 3 Lifte auf 'aperto': das Board schaltet ueber Nacht nicht auf geschlossen, zero_open_ok bleibt deshalb weg. 'Snow Tube' (Zeile 24, Schwierigkeit blu) ist eine Tubingbahn und keine Skipiste und wird per skip entfernt — der Betreiber zaehlt sie in seiner Pistentabelle mit. Kein Betreiber-Zeitstempel auf der Seite; die einzelnen impianto/pista-Posts tragen nur WordPress-Aenderungsdaten (02.–13.12.2026), die Tabelle selbst wird bei jedem Aufruf aus diesen Posts gerendert. Die 12 Lifte im Queue-Eintrag sind die OSM-Zaehlung von way/1360310702; der Betreiber fuehrt 7 Anlagen (OSM kennt zusaetzlich u. a. die stillgelegte Sesselbahn Vareno und ein unbeschriftetes Foerderband). Koordinaten gegen OSM geprueft: way/1360310702 ist landuse=winter_sports, name='Monte Pora', operator='IRTA S.p.A.', website=https://www.montepora.com/, Knoten-Schwerpunkt 45.893516/10.099958 — exakt die Queue-Koordinate. Nominatim findet in Italien nur diesen einen winter_sports-'Monte Pora' (Bergamo/Lombardia); der gleichnamige Gipfel node/26863940 liegt 1,2 km noerdlich im selben Gebiet, andere 'Monte Pora' in Italien gibt es nicht. Kein zero_open_ok: die Seite ist ein manuell gepflegter Tagesstatus, kein Zeitplan, der abends auf null schaltet."
+}

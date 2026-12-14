@@ -1,0 +1,36 @@
+{
+  "id": "mt-brighton",
+  "name": "Mt. Brighton",
+  "scope": "Michigan, USA",
+  "country": "us",
+  "timezone": "America/Detroit",
+  "osmIDs": ["way/1057669089"],
+  "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "wait_for": ".liftStatus__lifts__row",
+  "scroll": true,
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [".liftStatus__lifts__row__title", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".sr-only", "text"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [".trailStatus__trails__row--name", "text"],
+      "status": ["[class*='icon-status-']", "@class"],
+      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+    }
+  },
+  "license": "Mt. Brighton's own lift and terrain status",
+  "notes": "Operator's own Lift & Terrain Status page. Mt. Brighton is a Vail Resorts property and runs the same platform as Afton Alps, Hunter Mountain and Mount Snow: Akamai answers every plain HTTP request (page, /dist/*.js, cache.snow.com/api/TerrainApi/GetTerrainStatus) with the 1 867-byte 'Request Rejected' page, and the tables exist only after the page's JavaScript has rendered the inline FR.TerrainStatusFeed, so kind is browser. wait_for the first lift row rather than networkidle — analytics/beacons keep the network open, and the page's own XHR to cache.snow.com fails under automation, leaving the server-rendered feed in the DOM. Each row carries its state as a class on its leading icon (icon-status-open / -closed / -scheduled); the selector is pinned to the icon-status- prefix and only the first match is read, because the next icon names the lift type (icon-lift-towrope, icon-lift-*) or the trail difficulty (icon-status-beginner / -mostdifficult / -terrainpark / -snowcat, none of which is a state) and the trailing grooming icon (icon-status-snowcat) matches the same prefix. The lift name must come from the first .liftStatus__lifts__row__title span: a second span with the identical class plus liftStatus__lifts__row__time holds the hours and renders as 'Invalid date - Invalid date'. Lift type comes from the row's first .sr-only ('tow', 'quad', …); the second .sr-only is the bare status word. Trail difficulty comes from the second icon's class via the icon-status-([a-z]+) regex. The feed publishes GroomingAreas (Backside, Beginner Area, Front Side, Terrain Park) and the DOM is flat, so rows come out without an area name. Mt. Brighton's own summary counters read data-total=12 lifts and data-total=26 trails, which matches the 12 aerialway ways mapped in OSM around way/1057669089 (5 chair_lift, 2 magic_carpet, 5 rope_tow); on 2026-12-14 the operator published only the terrain-park subset (1 lift 'Rope Tow 8' closed, 4 Front Side trails all closed) because the 26/27 season has not opened — the Hours Of Operation page still reads 'STAY TUNED FOR AN OPENING ANNOUNCEMENT' and every day of the week as Closed. The pre-season feed is partial and fills in as the area opens; the rule reads whatever the operator lists, nothing is invented. Like the other Vail sources, kind browser cannot carry the operator's timestamp (the engine drops updated on that path), so operatorUpdatedAt stays null."
+}

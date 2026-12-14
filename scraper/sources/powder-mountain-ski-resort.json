@@ -1,0 +1,34 @@
+{
+  "id": "powder-mountain-ski-resort",
+  "name": "Powder Mountain Ski Resort",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1124250244"],
+  "url": "https://powdermountain.com/powderhaven-conditions",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "[class*=\"status_lift\"]",
+      "name": ["[class*=\"status_liftName\"]", "text"],
+      "status": ["[class*=\"status_tag\"]", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "on hold", "hold", "scheduled", "tbd"],
+      "context": { "within": "[class*=\"status_card\"]", "contains": "Lift Status" }
+    },
+    "pistes": {
+      "rows": "[class*=\"status_trail__\"]",
+      "name": ["[class*=\"status_trailName\"]", "text"],
+      "status": ["[class*=\"status_tag\"]", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["expected", "on hold", "hold", "scheduled", "tbd"],
+      "context": { "within": "[class*=\"status_card\"]", "contains": "Lift Status" }
+    }
+  },
+  "license": "Powder Mountain's own Mountain Report (powdermountain.com)",
+  "notes": "powdermountain.com/conditions is the main-mountain view and lists only the 8 lifts of that pod; /powderhaven-conditions is the same server-rendered report for the whole resort and enumerates all 13 lift rows (the page's own counter reads 'Lift Status 2/12' — it excludes the Sun Tunnel surface lift), so it is the url here. It also carries the Powder Haven terrain (Mary's, Raintree, Village, Primetime, Foxtrot Express) that OSM maps inside this resort boundary, which the main page omits. Both pages are Next.js server-rendered: the Skidata/Intermaps-shaped payload (openingStatus, trailType, countInTotals) is only embedded in the flight script with no public JSON endpoint, so the rendered DOM is read instead. Classes are CSS modules with a build hash — status_lift__fJfOk, status_trail__r0qkU, status_tag__mNu6g with status_tag_open__0KVur / _closed__ / _hold__ modifiers — so every selector matches the class prefix, not the hash. The same status_lift class is also used by the 'Adventure Terrain Status' (hike-to zones) and 'Nordic Trail Status' (cross-country) cards, which are not lifts: the context rule keeps only rows inside the card whose own text says 'Lift Status', which drops both. A lift row's own tag is the first status_tag inside it, ahead of the nested trail rows, so the lift never inherits a trail's state. Status words are Open / Closed / Expected; 'Expected' is tag_hold and is a planned opening, not an open lift, hence the unknown list. The board repeats a run under every lift that serves it (Sun Slope under both Sundown and Sun Tunnel), so 204 piste rows carry 193 distinct names — the same shape 73 other sources in this repo already have. zero_open_ok is set because every lift closes at 4:00 PM (Sundown and Sun Tunnel at 8:30 PM), so the all-closed evening report is real and would otherwise be rejected after a day with lifts open. No operator timestamp: the header prints only 'Updated 04:09 PM MST' in conditionsSummary_metaUpdated with the date in a sibling element, so no single selector yields a stamp the app can decode and operatorUpdatedAt stays empty. Verified against OSM way/1124250244 (name 'Powder Mountain Ski Resort', landuse=winter_sports, centroid 41.3755,-111.7621, Eden, Weber County, Utah — matches the queue point 41.375841,-111.762102); other US ski areas with 'Powder' in the name (Big Powderhorn, Powder Ridge) are in Michigan/Minnesota and nowhere near these coordinates. Name gap against OSM in that boundary: the report lists Sun Tunnel and DMI, which OSM does not map here, while OSM's Saddle Horn and Tiger rope tows are not on the report — normal operator/OSM disagreement, not an extraction fault."
+}

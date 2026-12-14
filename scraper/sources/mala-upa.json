@@ -1,0 +1,38 @@
+{
+  "id": "mala-upa",
+  "name": "Ski areál Malá Úpa",
+  "scope": "Krkonoše, Královéhradecký kraj, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["relation/17574396"],
+  "url": "https://www.skimu.cz/zima/vleky-a-sjezdovky",
+  "kind": "html",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "cs,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.table-slopes tbody tr",
+      "context": {"within": "section.lifts-slopes-list", "contains": "PROVOZ VLEKŮ"},
+      "name": ["td:nth-child(2)", "text"],
+      "kind": ["td:nth-child(3)", "text"],
+      "status": ["td.stav span", "@title"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "skip": "^Celkem$"
+    },
+    "pistes": {
+      "rows": "table.table-slopes tbody tr",
+      "context": {"within": "section.lifts-slopes-list", "contains": "PROVOZ SJEZDOVEK"},
+      "name": ["td:nth-child(3)", "text"],
+      "kind": ["td:nth-child(2) i", "@title"],
+      "status": ["td.stav span", "@title"],
+      "open": ["V provozu"],
+      "closed": ["Mimo provoz"],
+      "skip": "^Celkem$"
+    }
+  },
+  "license": "SKiMU a.s. (skimu.cz) – provozní přehled vleků a sjezdovek",
+  "notes": "The operator is SKiMU a.s. and skimu.cz is its own site. https://www.skimu.cz/zima/vleky-a-sjezdovky is the live status page (Czech; English twin /en/zima/vleky-a-sjezdovky), a Nette Framework page that server-renders both tables — no JavaScript or XHR is needed, and the 'PROVOZ VLEKŮ' / 'PROVOZ SJEZDOVEK' tables arrive complete in the raw HTML. Both tables share the same class (table.table-slopes), so the CSS rows selector alone cannot tell them apart: the rule uses context.within=section.lifts-slopes-list with contains='PROVOZ VLEKŮ' / 'PROVOZ SJEZDOVEK', because each table sits in its own section.lifts-slopes-list whose heading text names it. The state is only the icon: <td class='stav'><span class='state state--green|state--off' title='V provozu|Mimo provoz'>. Read the title, not the class — the class carries the colour but the title is the operator's own word. U Kostela 400 (piste) has an empty td.stav and no span at all, so the engine reports it unknown; the page's header widget nevertheless says '9 / 3 sjezdovky v provozu', which disagrees with its own table (2 green + this blank). Do not infer a status for it. Rows include a 'Celkem' total row that is skipped. The page publishes no last-update stamp (only the season schedule on /novinky), so 'updated' is omitted. osmID relation/17574396 is the OSM site=piste relation for Malá Úpa: its 19 member ways include 6 aerialway ways (U Kostela 1000, U Kostela 400, Rennerovka, Lesní hřeben, Kolbenka, Trautenberk) plus 13 piste ways; the computed bbox centre of those ways is exactly 50.740312, 15.823857, matching the queue's coordinate. The operator's board lists 9 lifts and 13 pistes. The queue's '12 mapped lifts' is a wider OSM count: an Overpass query around the relation centre returns 15 aerialway ways within 2.5 km, 12 of them named (Eliščino údolí, Hýbnerka, Kolbenka, Lesní hřeben, Nové Domky, Rennerovka, Rottrovy boudy, SKiMU Park Provázek, Trautenberk, U Kostela 1000, U Kostela 400, Černá voda), while relation/17574396 itself carries only 6 lift ways plus 13 piste ways. Six of those named lifts (Eliščino údolí, Lesní hřeben, Nové Domky, Rottrovy boudy, Černá voda, SKiMU Park Provázek) are not on SKiMU's board and the operator publishes no status for them, so this source covers the resort's own 9 lifts rather than inventing states for the rest. Verified on 2026-12-14 03:23 CET while the resort was in its pre-season partial opening: Pomezky and Dětský park Pomezky open (2/9 lifts), all other lifts Mimo provoz; pistes Pomezky and Dětský Skimu Park Pomezky open, 10 closed, U Kostela 400 unknown."
+}

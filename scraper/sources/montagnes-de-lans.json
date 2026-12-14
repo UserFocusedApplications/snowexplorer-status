@@ -1,0 +1,40 @@
+{
+  "id": "montagnes-de-lans",
+  "name": "Montagnes de Lans",
+  "scope": "Vercors, Isère, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/331655170"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=lans-en-vercors&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine des Montagnes de Lans (Lumiplan), publié par la station de Lans-en-Vercors",
+  "notes": "Page de l'exploitant : le bulletin Lumiplan « météo & ouverture du domaine » de Lans-en-Vercors, celui que skipass.lansenvercors.com/fr/infos-pistes (le site de la station, contact ski@lansenvercors.fr) affiche dans son iframe « Info Live ». Rendu côté serveur, un GET avec en-têtes navigateur suffit — aucun JavaScript, aucun cookie, aucun point d'accès JSON. Structure identique aux autres bulletins Lumiplan du dépôt (Bonneval-sur-Arc, Dévoluy, Brévent/Flégère, Espace Lumière, Galibier-Thabor) : un div.meteo_card par secteur, dans lequel un div.POI_title (« Remontées Mécaniques », puis « Pistes et activités ») précède immédiatement son div.liaisons, dont les enfants div.POI_info sont les lignes. C'est l'adjacence `+ div.liaisons` qui sépare remontées et pistes et évite les div.liaisons vides. Quatre cartes alpines — PREMIERE TRACE (5 remontées), DEUXIEME TRACE (2), LES VIRETS (2), ROCHE ROUSSE (3) — soit exactement 12 remontées, le chiffre de l'exploitant (« 12 remontées mécaniques », mairie de Lans-en-Vercors et skipass.lansenvercors.com) et celui du relevé OSM. Les deux cartes suivantes sont les domaines nordiques des Allières et du Val de Lans : leur premier bloc s'intitule « Liaisons » et non « Remontées Mécaniques », elles ne peuvent donc pas ajouter de fausses remontées. L'état n'existe que dans le nom du fichier image de img[alt='statut ouverture'] @src ; l'icône sœur img[alt='statut damage'] est ignorée. Vocabulaire lu dans la légende de la page elle-même (six états, étiquettes imprimées) : lp_runway_trail_opened = « Ouvert » ; lp_runway_trail_closed « Fermé », lp_runway_trail_out_period « Hors période » et lp_runway_trail_on_hold « Arrêt » = fermé, l'appareil ne tourne pas ; lp_runway_trail_scheduled « Prévision » et lp_runway_trail_delayed « Retardé » = unknown, une ouverture annoncée n'est pas une remontée ouverte (même lecture que Bonneval-sur-Arc et Brévent/Flégère). Les blocs « Pistes et activités » mêlent pistes alpines, espace freestyle (FUN_ZONE_RED), itinéraire nordique (ROUTE_OF_CROSS_COUNTRY_RED) et boucles de fond (CROSS_COUNTRY_*) : le filtre :has(img.img_type[src*='DOWNHILL_SKIING']) ne garde que les 33 lignes alpines — 8 dans Première Trace, 6 dans Deuxième Trace, 9 aux Virets, 10 à Roche Rousse — et kind vaut VERT/BLEU/ROUGE/NOIR (deux lignes, LA COMBE OURSIERE et LE COQ DE BRUYERE, n'ont pas de couleur dans l'icône : kind reste null, la ligne est conservée comme piste). Les 33 lignes dépassent les « 23 pistes » annoncées par la station parce que le bulletin détaille les tronçons et variantes (LES GENTIANES / MILIEU, LES CHAMOIS / CHAMOIS BAS, LES OURSONS / OURSONS BAS, LE LIEVRE / LIEVRE BAS, LES MARTAGONS côté piste, STADE DE SLALOM) : c'est le découpage de l'exploitant, pas un sélecteur trop large. zero_open_ok est nécessaire : le domaine ferme toutes ses remontées le soir (9h-17h, 9h-16h30 hors vacances) et, hors saison, tout est « Fermé » ; à la capture (14/12/2026, saison 19/12/2026-07/03/2027) le bulletin donne 0 ouverte / 12 fermées, et un rapport de nuit ou d'avant-saison à 0 ouverte est un état réel. L'horodatage est en prose dans span.intro_maj (« Mis à jour le 14/12/2026 à 03:23 ») ; le format jour-d'abord correspond à '%d/%m/%Y à %H:%M' du moteur, donc operatorUpdatedAt est rempli. Le compteur en tête de bloc ne doit pas être lu comme un décompte d'ouvertes (il compte parfois les lignes en prévision, comme à Bonneval et Avoriaz). Voisinage : Lans-en-Vercors et Villard-de-Lans/Corrençon ne partagent PAS un tableau — Villard-Corrençon est chez ATEN (live.aten-altitude.com/villard, 20 remontées, source villard-de-lans-correncon.json) et ce bulletin Lumiplan ne contient aucune ligne Villard ni Corrençon, alors que le tableau ATEN de Villard ne contient aucune des remontées de Lans (Jassinet, Sapinière, Virets, Roche Rousse, Martagons) ; aucune remontée n'est donc comptée deux fois. Coordonnées vérifiées sur OSM : way/331655170, name « Montagnes de Lans », landuse=winter_sports, site web lansenvercors.com, centroïde 45.111970 / 5.616820, bbox 45.0958-45.1236 / 5.6076-5.6254, qui contient le point de la file d'attente 45.111873 / 5.616558 (à ~15 m du centroïde)."
+}

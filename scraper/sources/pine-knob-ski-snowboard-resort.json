@@ -1,0 +1,33 @@
+{
+  "id": "pine-knob-ski-snowboard-resort",
+  "name": "Pine Knob Ski & Snowboard Resort",
+  "scope": "Michigan, USA — Clarkston",
+  "country": "us",
+  "timezone": "America/Detroit",
+  "osmIDs": ["way/278929769"],
+  "url": "https://skipineknob.com/snow-report/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p.slope-access-name",
+      "name": ["strong", "text", "^(.*?):?$"],
+      "status": ["", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+    },
+    "pistes": {
+      "rows": "p.trail-access-name",
+      "name": ["strong", "text", "^(.*?):?$"],
+      "status": ["", "text"],
+      "kind": ["img:not(.status-icon)", "@src", "images/([a-z-]+)\\.png"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+    }
+  },
+  "license": "Pine Knob Ski & Snowboard Resort's own Snow Report (skipineknob.com)",
+  "notes": "Operator's own Snow Report page (skipineknob.com/snow-report/, linked from the site nav and the OSM website tag), server-rendered WordPress with the 'ski-area-snow-report' plugin — the statuses are plain HTML, no JavaScript or XHR needed (the plugin's public JS only drives the percentage dials), so a plain GET is enough. Three flat lists of <p> rows: Slope Access = lifts (p.slope-access-name, 13 rows), Trail Access = pistes (p.trail-access-name, 14 rows), Terrain Park Access = 3 parks (p.terrain-park-access-name, not read: they are parks, not pistes). Each row is '<strong>Name:</strong> Open|Closed', so the name comes from the <strong> with the operator's trailing colon cut by the regex, and the status is the row text; no lift or trail name contains a status word ('Wonder Carpet #1', 'Chair Lift #5', 'Rope Tow #1', 'Lower Cedar Bowl', ...), and the unknown list is checked first so 'Opening Soon' cannot read as open. The plugin also renders a status icon (green-check-32.png = open, red-x-32.png = closed) but the words are the operator's own and are always present. Piste difficulty is the leading non-status icon filename (beginner.png / intermediate.png / expert.png / expert-only.png). No lift type is published. No update timestamp anywhere on the page ('updated' omitted, operatorUpdatedAt stays null). zero_open_ok because the resort is closed outside operating hours and before opening day. OSM check: way/278929769 'Pine Knob Ski & Snowboard Resort' (landuse=winter_sports, 7778 Sashabaw Road, Clarkston MI) bbox 42.74134–42.74858 N, 83.37209–83.36018 W, centre 42.74496, -83.36613 — the queue point 42.74483, -83.367372 lies inside it. The OSM map call for the same bbox returns exactly 12 aerialways (the queue's 12 mapped lifts: 2 magic carpets, 5 chairs, 5 rope tows) and 14 piste:type=downhill ways, while the operator publishes 13 lifts (Wonder Carpet #1–3, Chair Lift #1/2/3/5/6, Rope Tow #1–5 — Chair #4 no longer exists) and 14 trails; the file follows the operator's own count. Snapshot 14 Dec 2026 (season opens 18 Dec): all 13 lifts and all 14 trails Closed, 0/13 and 0/14."
+}

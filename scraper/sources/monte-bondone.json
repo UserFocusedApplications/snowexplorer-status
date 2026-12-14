@@ -1,0 +1,34 @@
+{
+  "id": "monte-bondone",
+  "name": "Monte Bondone",
+  "scope": "Monte Bondone — Vaneze, Vason und Palon bei Trento, Trentino, Italien",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/336234488"],
+  "url": "https://www.skimontebondone.it/sciare-sul-monte-bondone-stato-piste-campi-scuola-e-snowpark/",
+  "lifts_urls": ["https://www.funiviecampiglio.it/impianti-piste/impianti-mb.php"],
+  "pistes_url": "https://www.funiviecampiglio.it/impianti-piste/piste-mb.php",
+  "kind": "html",
+  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "table:has(td:nth-of-type(5)) tr",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td:nth-of-type(3) img", "@src"],
+      "kind": ["td:nth-of-type(1) img", "@src", "img-situaz/([a-z]+)"],
+      "open": ["aperta", "aperto"],
+      "closed": ["chiusa", "chiuso"]
+    },
+    "pistes": {
+      "rows": "table:has(td:nth-of-type(7)) tr:has(img)",
+      "name": ["td:nth-of-type(3)", "text"],
+      "status": ["td:nth-of-type(4) img", "@src"],
+      "kind": ["td:nth-of-type(2) img", "@src", "img-situaz/([a-z]+)\\.png"],
+      "open": ["aperta", "aperto"],
+      "closed": ["chiusa", "chiuso"],
+      "skip": "Boardercross|SnowPark|SCI NOTTURNO|Palon Direttissima|Free Ride Palon|Canalon\\s*-\\s*Gran Pista|Freeride Gran Pista|3 - Tre Chiesetta"
+    }
+  },
+  "license": "Resort's own report — Trento Funivie S.p.A. (skimontebondone.it)",
+  "notes": "Betreiber ist Trento Funivie S.p.A.; die offizielle Statusseite skimontebondone.it/sciare-sul-monte-bondone-stato-piste-campi-scuola-e-snowpark/ bettet die Tabellen als zwei iframes von funiviecampiglio.it ein (gemeinsames Live-Board der Trentiner Gebiete). Die iframe-Ziele sind serverseitig gerendert, curl bekommt alle Zeilen, kein JavaScript und keine API noetig; deshalb steht die Lifttabelle in lifts_urls und die Pistenseite in pistes_url, waehrend url die oeffentliche Betreiberseite bleibt. Der Status ist kein Text, sondern ein Icon in der Spalte 'Aperto/Chiuso' (img-situaz/aperta.gif bzw. chiusa.gif), gelesen mit @src — sprachunabhaengig und ohne Datum im Text. Die Lifttabelle hat 5 Spalten (die 4-spaltige Tabelle 'Programma di funzionamento' darueber wird dadurch nicht mitgelesen); die Pistenseite hat 7 Spalten, und tr:has(img) ueberspringt die Kopfzeile. Die fuenf Zeilen mit dem fp.png-Icon (Palon Direttissima, Free Ride Palon, Canalon - Gran Pista, Freeride Gran Pista, 3 - Tre Chiesetta) haben eine leere Statuszelle; sie werden zusammen mit Boardercross, SnowPark und der Nachtroute per skip entfernt — das sind keine Pisten bzw. fuer sie veroeffentlicht der Betreiber keinen Zustand, damit kein Status geraten wird. Uebrig bleiben die 14 Pisten und der Campo Primi Passi, die der Betreiber selbst als '14 piste' + '1 campo scuola' nennt. Pisten-schwierigkeit und Lifttyp stehen nur im Icon-Dateinamen (rossa/azzurra/nera bzw. seggiovia) und werden als kind mitgelesen. Stand 14 Dec 2026: 2/4 Lifte offen (Montesel und Palon; 3 - Tre und Rocce-Rosse geschlossen) und 6/15 Pisten offen (9 geschlossen) — exakt die 15 Pisten und Status des LiftRadar-Reports vom 13.12.2026 im App-Bundle (it-monte-bondone.json). Die Seite nennt als Saison 04.12.2026-04.04.2027 (laufende Saison). Der Betreiber fuehrt live nur 4 Seilbahn-Anlagen (4 Seggiovie, dazu 3 Tapis roulant und der Campo Primi Passi, die nicht in der Lifttabelle stehen); die 12 Lifte der Queue sind ein Katalogwert (OSM-Zaehlung inkl. Schlepplifte/Tapis/Segmente). Kein Betreiber-Zeitstempel auf der Seite. OSM verifiziert: way/336234488 'Monte Bondone', landuse=winter_sports, website skimontebondone.it, Zentrum 46.0396/11.0643, BBox 46.0256-46.0525 N / 11.0350-11.0733 E (Vaneze-Vason-Palon)."
+}

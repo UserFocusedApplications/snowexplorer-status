@@ -1,0 +1,56 @@
+{
+  "id": "lac-blanc",
+  "name": "Lac Blanc",
+  "scope": "Vosges, Haut-Rhin, Frankreich — Lac Blanc 900 (Le Bonhomme) und Lac Blanc 1200 (Col du Calvaire, Orbey)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/328853752"
+  ],
+  "url": "https://www.lac-blanc.com/hiver/ski-et-snowboard/bulletin-neige/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.maj-bn span",
+      "pattern": "\\d{2}/\\d{2}/\\d{4} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.bloc-neige.remontee div.sous-bloc-neige",
+      "name": [
+        "strong",
+        "text"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "ouverte",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "closed": [
+        "fermé",
+        "fermée",
+        "0"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin neige officiel de la station du Lac Blanc (Syndicat mixte / Office de Tourisme)",
+  "engine_needs": [
+    "Gebietsebene statt Zeilen: Das offizielle Bulletin veröffentlicht nur Kategorienzähler (Télésiège 0/1, Téléskis 0/7, Tapis roulant fermé) und niemals eine Zeile pro Anlage; die 8 namentlichen Lifte (Montjoie, Téléski Montjoie, Lac Blanc, Bichettes, Carrefour 1, Carrefour 2, Tinfronce, Baby) stehen nur in der Tarif-Tabelle einer anderen Seite, ohne Statusspalte. Eine Regel 'Gebiet geschlossen + Kategorienzähler' (review/engine-needs.md Punkt 7) würde daraus die echten Anlagen machen."
+  ],
+  "notes": "Offizielles Winter-Bulletin der Station Lac Blanc (lac-blanc.com, WordPress/Illico-GestionDonnees). Server-gerendertes HTML, kein JS, kein JSON-Endpunkt (wp-json führt keinen Bulletin- oder Lift-Typ). Die Seite hat zwei Bulletin-Blöcke (#bulletin-neige: DOMAINE ALPIN und DOMAINE NORDIQUE); nur der alpine Block hat eine Remontée-Sektion, der Selektor div.bloc-neige.remontee div.sous-bloc-neige trifft deshalb genau die drei Zeilen Télésiège / Téléskis / Tapis roulant. Der Status steht im ersten <span> der Zeile: '0' bzw. '1' (Anzahl offen) oder 'fermé' beim Tapis; die Gesamtzahl steht als Text dahinter ('/ 1', '/ 7'). WICHTIG: Das Bulletin listet keine einzelnen Lifte, nur diese Kategorien — die drei Zeilen sind die einzige maschinenlesbare Statusquelle des Betreibers; die Liftnamen der App (OSM: Montjoie, Téléski Montjoie, Lac Blanc, Bichettes, Carrefour 1, Carrefour 2, Tinfronce, Baby) erscheinen auf der Seite nicht. Die Alpinpisten stehen nur als Farbzähler (0/0, weil der Betreiber die Gesamtzahl in der geschlossenen Saison genullt hat), die Nordikpisten als Farbzähler 0/13; deshalb keine Pisten-Regel. Betreiber-Zeitstempel: 'Dernière mise à jour : Le 26/11/2026 16:45:41' (dd/mm/yyyy, normalisiert). Laut Betreiber ist der alpine Skibetrieb ab der Saison 2026-27 eingestellt: 'Le domaine skiable alpin du Lac Blanc est fermé. Le télésiège Montjoie est fermé pour la saison hivernale ainsi que les téléskis.' (plan-station-Seite https://www.lac-blanc.com/hiver/pratique-hiver/plan-station-ski-lac-blanc-vosges/, FAQ und Bulletin; die Liftnamen stehen ohne Status in der Tarif-Tabelle https://www.lac-blanc.com/hiver/ski-et-snowboard/tarifs-prix-forfaits-ski-alpin-vosges/), der Zähler bleibt also dauerhaft 0/1 und 0/7; zero_open_ok, weil ein komplett geschlossenes Gebiet hier der Normalfall ist. OSM: way/328853752 ist laut Nominatim 'Lac Blanc', landuse=winter_sports, Le Bonhomme/Orbey, Haut-Rhin, bbox 48.1314–48.1474 / 7.0735–7.0941, Zentrum 48.13951 / 7.08382 (Queue: 48.13659 / 7.08434); Overpass zählt im selben Gebiet 11 Aerialway-Wege (1 chair_lift Montjoie, 7 platter, 3 drag_lift Tricky Track — die Alpine-Coaster-Strecke), die Queue nennt 12 kartierte Lifte. Der Betreiber selbst zählt 9 Anlagen (1 Télésiège, 7 Téléskis, 1 Tapis)."
+}

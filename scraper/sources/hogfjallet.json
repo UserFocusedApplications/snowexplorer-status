@@ -1,0 +1,31 @@
+{
+  "id": "hogfjallet",
+  "name": "Högfjället",
+  "scope": "Sälen, Dalarna, Sverige",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": ["relation/17961541"],
+  "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hogfjallet/SimpleView/",
+  "kind": "html",
+  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    },
+    "pistes": {
+      "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
+      "name": "div.c-lpv-list__item-name",
+      "status": ["div.c-lpv-list__item-status", "@class"],
+      "open": ["is-open"],
+      "closed": ["is-closed"],
+      "unknown": ["is-unknown"]
+    }
+  },
+  "license": "SkiStar Sälen – lift- och piststatus",
+  "notes": "Högfjället is the northernmost of SkiStar's four Sälen areas; the public board is https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hogfjallet (SkiStar AB operates it, per OSM relation/17961541 operator tag). That board renders client-side, but its area tab carries a data-url .../hogfjallet/SimpleView/ which returns a finished server-rendered HTML fragment holding both the lift block div.lpvliftlistblock and the piste block div.lpvslopelistblock, so the source reads the fragment directly. Status sits only in the class of div.c-lpv-list__item-status (c-lpv-list__item-status--is-open / --is-closed); the visible text mixes in opening hours ('Öppen 9:00 – 15:30') and 'Stängd', so the class is read instead to avoid mistaking a planned opening for a running lift. Each list can repeat an 'Avvikelser' (deviations) group, whose toggle carries c-lpv-list__group-toggle--deviation and repeats rows already listed under their type group; the :not(:has(...)) guard drops it (no such group existed on 2026-12-14). Group headers 'N av M ... för säsongen' are season statistics, not today's state, so they are not read. On 2026-12-14 the fragment held 14 lift rows (Stolliftar 0/1, Bygelliftar 0/3, Knappliftar 2/9, Rullband 0/1) with 2 open (Minken 1, Minken 2), matching the page's own line '2 av 14 liftar öppna', and 9 piste rows (Mycket lätt 2/7, Lätt 0/2), all graded green/blue — no ungraded 'Övriga' rows, so no icon filter is needed. OSM relation/17961541 is landuse=winter_sports name=Högfjället, multipolygon of 5 ways, centroid 61.1532423,13.1380469 — identical to the queue pin 61.153242,13.138047 — and the board's lift names (Renen, Vesslan, Vargen 1/2, Älgen, Illern, Mården, Minken 1/2, Bävern, Järven, Björnen, Räven, Rullband Högfjället) are the ones mapped around that area. The 12 in the queue is the OSM aerialway count; the operator lists 14 lifts, including the Rullband magic carpet and both Vargen/Minken sections. No operator timestamp is published in the fragment, so 'updated' is omitted. Same selector family as salen.json/bjornrike.json, which also read the SkiStar SimpleView fragments."
+}

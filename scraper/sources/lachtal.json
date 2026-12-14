@@ -1,0 +1,39 @@
+{
+  "id": "lachtal",
+  "name": "Lachtal",
+  "scope": "Lachtal – Oberwölz, Wölzer Tauern, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/340487785"],
+  "url": "https://winter.intermaps.com/lachtal/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.additional-info.difficulty",
+      "open": ["open", "offen", "geöffnet"],
+      "closed": ["closed", "geschlossen"],
+      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"],
+      "skip": "Skiroute"
+    }
+  },
+  "license": "Lachtal-Lifte u. Seilbahnen GmbH — Live-Status des eigenen Pistenplans (lachtal.at, intermaps-Karte)",
+  "notes": "Betreiber: Lachtal-Lifte u. Seilbahnen GmbH, lachtal.at (Lachtal 402, 8831 Oberwölz). Die einzige Live-Statusfläche des Betreibers ist der Pistenplan unter https://www.lachtal.at/pisten/pistenplan/ — eine intermaps-Karte im iframe (https://winter.intermaps.com/lachtal?show=lifts:status,slopes:nostatus,707,709,708&zoomCalculationMode=fitHeight), also JavaScript, im HTML der Seite steht kein Status. Die Karte holt ihren Stand selbst von https://winter.intermaps.com/lachtal/data?lang=de (derselbe intermaps-Stack wie das Schwestergebiet Kreischberg, scraper/sources/kreischberg.json), daher kind=json auf diesen Endpunkt statt auf das DOM. Payload: {lifts[], slopes[], routes[], pois{}, lookup{}, lastUpdate}. Gelesen werden nur lifts (10) und slopes (24); routes[] enthält Winterwanderweg, Loipen und Rodelbahn und bleibt bewusst draussen. name = popup.title (Lifte tragen die Buchstaben des Betreibers: 'A Lachtal', 'B Schönberg-Schaukel', 'C Hebert 1' … 'J Teddy Seillift'), status = popup.status mit den Werten 'open'/'closed', Lifttyp = popup.subtitle ('6er Sesselbahn', 'Skilift', 'Zauberteppich', 'Seillift'). Pisten: popup.title = '1 Nici-Hang' … '13 Hirzmann', Schwierigkeit als kind aus popup.additional-info.difficulty ('leicht'/'mittel'/'schwer'); die Schwierigkeit steht NICHT im Feld popup.difficulty, das bei allen Zeilen gesetzt ist, aber für das Kind egal wäre. WICHTIG Pisten: slopes[] enthält 24 Zeilen, davon eine Skiroute (type 2617, popup.subtitle 'Skirouten, Talabfahrt', ohne Schwierigkeit und ohne Länge) — '1 Skiroute Großlachtal'. Der Betreiber trennt in seiner eigenen Beschreibung Pisten und Skirouten ('36 km blau-rot-schwarze Pisten' auf /pisten/, '10 km anspruchsvolle Skirouten' auf /pisten/seilbahnen/), deshalb fliegt die Skiroute per skip auf den Namen raus; sonst stünde eine Skiroute ohne Farbe in der Pistenliste. Danach 23 Pisten. Kontrolle der Zählung: die Betreiberseite schreibt 'Zehn moderne Seilbahnen und Lifte' — der Feed listet genau 10 Liftzeilen; die Summe der Pistenlängen im Feed ergibt 26,1 km, was dem bergfex-Wert '26,2 km of 26,2 km' für denselben Tag entspricht (die '36 km' der Website sind die Vermarktungszahl inklusive Varianten). Die 12 Lifte in scraper/queue/wave-open-7.json sind die OSM-Zählung des Polygons way/340487785 (kurze Teil-Anlagen einzeln), nicht die Anlagenliste des Betreibers. HINWEIS Pistenstatus: die Karten-URL fordert slopes:nostatus an, d.h. der öffentliche Pistenplan zeichnet die Pisten ohne Status-Symbol; das Datenfeld popup.status ist pro Piste trotzdem gefüllt und gepflegt (am 13.12.2026 15:45: 16 offen, 7 geschlossen, passend zur Beschneiungslage am Saisonbeginn), deshalb wird es gelesen — wer die Pisten lieber ohne Status führen will, streicht den pistes-Block. Zeitstempel: 'lastUpdate' = '2026-12-13T15:45:42', lokale Wandzeit ohne Zone; die Engine hängt 'Z' an (siehe build.py normalise_timestamp). zero_open_ok: das Board behält ausserhalb des Betriebs den letzten Stand (Abruf am 14.12.2026 03:24 zeigte noch 6 offene Lifte vom Vortag 15:45), aber zum Saisonende und in der Zwischensaison meldet der Betreiber alle Anlagen geschlossen — ohne das Flag würde der erste Sommertag nach einem Winterfile mit offenen Liften als Kollaps verworfen und der Winterbericht bliebe den ganzen Sommer veröffentlicht. Koordinaten gegen OSM geprüft: way/340487785 ist landuse=winter_sports, name='Lachtal', sport=skiing, website=https://www.lachtal.at/ (Zentrum 47,2626 N / 14,3614 O, deckungsgleich mit dem Queue-Eintrag)."
+}

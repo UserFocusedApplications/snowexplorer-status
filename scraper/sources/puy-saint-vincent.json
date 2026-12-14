@@ -1,0 +1,39 @@
+{
+  "id": "puy-saint-vincent",
+  "name": "Puy-Saint-Vincent",
+  "scope": "Hautes-Alpes, Frankreich — Vallouise, Stations 1400/1600/1800",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["relation/3207144"],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=puy-saint-vincent&lang=fr&isSoir=false&displayBloc=0-3-4-5",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} à \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info",
+      "context": { "within": "div.liaisons", "selector": "div.bloc_title", "contains": "REMONTEES" },
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info",
+      "context": { "within": "div.liaisons", "selector": "div.bloc_title", "contains": "SECTEUR" },
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "skip": "SNOWPARK"
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Puy-Saint-Vincent (Lumiplan), linked as « Voir le bulletin détaillé » from puysaintvincent.com/etat-pistes-remontees",
+  "notes": "The operator's own status page puysaintvincent.com/etat-pistes-remontees is server-rendered Drupal and links this Lumiplan bulletin as its detailed report; the board carries the state only as an icon filename, so status reads @src of img[alt='statut ouverture'] (lp_runway_trail_opened = ouvert, _closed = fermé, _out_period = hors période, _on_hold = arrêt — all three closed because the lift is not running; _scheduled = prévision and _delayed = retardé stay unknown, a planned opening is not an open lift). The page groups rows in div.bloc_title blocks: REMONTEES holds the lift rows, SECTEUR 1400 / 1600 / 2000 the alpine piste rows, and PIETONS-RAQUETTES, RANDO SKI, ESPACES LUDIQUES and SKI DE FOND other activities; the context rule keeps only rows whose block announces REMONTEES (lifts) or SECTEUR (alpine pistes), so snowshoe routes, fun zones and the 10 nordic pistes never land in the piste list. The alpine blocks hold 38 rows, one of which is the SNOWPARK in SECTEUR 2000 — an activity, not a piste, skipped by name — leaving the 37 pistes the operator's own Drupal board prints as 'Pistes de ski alpin 0 / 37' (BOARDERCROSS is counted by the operator among its 37 and is kept). The lift board lists 8 lifts, the same 8 names as the Drupal widget and its '0 / 8' counter: LES PRES, CRETE DES BANS, LA BERGERIE, ESCAPADE, LA PENDINE, LAUZES, LE ROCHER NOIR, LE CRAPAHUTE. The static timetable further down the operator page names Téléski Exercice 1400, Télésiège des Bruyères and Téléski du Puy, but those three have no row on the live board (the bulletin lists only facilities in the current plan), so they cannot be reported; the queue's 12 lifts are the OSM mapping of relation/3207144 (its bbox centre 44.820298, 6.476927 matches the queue point and its member ways carry 10 named aerialways), not the operator's live catalogue. zero_open_ok is set because outside the 9h-17h window the board carries no _opened row at all — the 14/12/2026 03:23 snapshot reads 1 Fermé and 7 Prévision, 0 open, and the site itself says that after 17h it shows the next day's forecasts — so an evening run is legitimately 0/8. The operator stamp 'Mis à jour le 14/12/2026 à 03:23' sits in span.intro_maj and the engine's day-first '%d/%m/%Y à %H:%M' format parses it; normalise_timestamp then treats the Paris wall time as UTC, so reportedAt is one hour ahead of local legal time (the same engine behaviour the Brevent/Megeve notes record), the date is right. Lift type and piste colour are not published on this board (every row's img.img_type is DEFAULT_IMAGE_TRANSPARENTE), so liftType/kind stay null."
+}

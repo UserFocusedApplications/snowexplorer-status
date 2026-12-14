@@ -1,0 +1,34 @@
+{
+  "id": "purgatory-resort",
+  "name": "Purgatory Resort",
+  "scope": "Colorado, USA — Durango (San Juan Mountains)",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/529997955"],
+  "url": "https://www.purgatory.ski/mountain/weather-conditions-webcams/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.m-lifts-list:not(.m-terrain-list) > li",
+      "name": ["h3.m-lift-header", "text"],
+      "status": ["div.m-status", "text"],
+      "kind": ["img", "@alt"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "open as needed"]
+    },
+    "pistes": {
+      "rows": "ul.m-lifts-and-trails li.m-filter-target",
+      "name": ["h4", "text"],
+      "status": ["div.m-lifts-and-trails-meta div.m-status", "text"],
+      "kind": ["h4", "@class", "m-status-(double-black|double-blue|green|blue|black)"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "unknown": ["on hold", "open as needed"]
+    }
+  },
+  "license": "Purgatory Resort's own Weather, Conditions & Webcams report",
+  "notes": "Operator's own conditions page on purgatory.ski (WordPress theme 'mcp', server-rendered): a plain curl with browser headers returns the full ~264 KB HTML with every row in it, no JavaScript and no XHR endpoint. The page publishes lifts and trails in separate tabs; the lift tab is ul.m-lifts-list and the terrain-park tab is the same class plus m-terrain-list (6 rows: Horns, Halo, Headwaters, Pitchfork, Pitchfork Halfpipe, Nastar Race Area), so the :not(.m-terrain-list) in the rows selector keeps the parks out of the lift list. 12 lift rows: Purgatory Express #1, Engineer Double #2, Hermosa Park Express #3, Twilight Double #4, Grizzly Double #5, Needles Triple #6, Graduate Triple #7, Legends Express #8, Columbine Triple #9, Ski School Magic Carpet #10, Columbine Magic Carpet #11 and Colorado Couloir — exactly the operator's '8 / 12 lifts' and the 12 lifts OSM maps inside way/529997955. Colorado Couloir has no aerialway counterpart in name but is listed by the operator itself in the lift table with a 3-person icon and is counted in its 12, so it is kept rather than second-guessed. Status sits in div.m-status ('Open'/'Closed', class m-status-open/m-status-closed); the li also carries m-lift-status-* but the text is read so a future icon-only state still parses. Lift kind comes from the icon alt (6 Person / 4 Person / 3 Person / 2 Person / Magic Carpet). The trail tab is one ul.m-lifts-and-trails with three area accordions — Frontside 33/56, Columbine Beginner Area 3/6, Backside 47/52 — and li.m-filter-target selects the 114 individual trail rows, exactly the operator's 114; the accordion headers are li.m-accordion and are not matched. Each trail row has two divs in div.m-lifts-and-trails-meta: the grooming note ('Groomed', class has-m-h-small-font-size only) and the status (div.m-status); the selector reads only the latter, so 'Groomed' cannot become a status. Name is h4 and its m-status-<colour> class supplies the difficulty kind via the regex (green/blue/black/double-blue/double-black; the operator's five 'm-status-double-black-extreme-terrain' rows resolve through the double-black prefix, so nothing is lost). 'On Hold' and 'Open as needed' are the operator's two extra radio-filter states (present in the filter UI, not on any row at capture); both are listed as unknown because neither is an open lift, and 'open as needed' would otherwise match the word 'open'. No operator timestamp is published on the page ('Today's Report' has no date), so operatorUpdatedAt stays null instead of guessing one. zero_open_ok is set because Purgatory day-operates 9am-4pm (some lifts 8:30am / 3:30pm): outside operating hours every lift is legitimately closed and the evening report must not be rejected as a collapse. OSM check: way/529997955 is tagged landuse=winter_sports, name 'Purgatory Resort', website purgatory.ski, node centroid 37.6250/-107.8254 — the queue's 37.625307/-107.825122 is ~30 m away, same resort, not the Purgatory ski-area nodes elsewhere. The queue's 12 lifts are the OSM count, which here equals the operator's own 12."
+}

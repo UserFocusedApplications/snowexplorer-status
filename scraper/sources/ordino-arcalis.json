@@ -1,0 +1,42 @@
+{
+  "id": "ordino-arcalis",
+  "name": "Ordino Arcalís",
+  "scope": "Ordino, Andorra",
+  "country": "ad",
+  "timezone": "Europe/Andorra",
+  "osmIDs": ["relation/4638282"],
+  "url": "https://www.ordinoarcalis.com/ca/estacio/estat-de-pistes",
+  "kind": "html",
+  "headers": { "Accept-Language": "ca,es;q=0.8,en;q=0.6" },
+  "extract": {
+    "lifts": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "kind": ["span.badge__icon", "@aria-label", "^(.+?) - "],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Instal·lacions" }
+    },
+    "pistes": {
+      "rows": "div.board-details__content .board-pane--type-details .badge",
+      "name": [".badge__label", "text"],
+      "status": ["span.badge__icon", "@aria-label"],
+      "kind": ["span.badge__icon", "@aria-label", "Pista ([^-]+) - "],
+      "open": ["obert", "habilitat"],
+      "closed": ["tancat", "manteniment"],
+      "unknown": ["previsió"],
+      "context": { "within": "div.board-pane--type-details", "contains": "Pistes" }
+    },
+    "updated": {
+      "selector": ".board-panel__subtitle",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4} - \\d{2}:\\d{2})"
+    }
+  },
+  "engine_needs": [
+    "A timestamp format for the operator's prose: the piste board prints 'Darrera actualització: dg., 13/12/2026 - 09:37' (Catalan weekday abbreviation, day-first date, then ' - ' before the time). DATE_FORMATS has '%d/%m/%Y %H:%M' but neither the weekday prefix nor the ' - ' separator is understood, so extract.updated finds the stamp yet operatorUpdatedAt comes out null. A '%d/%m/%Y - %H:%M' entry (after the weekday is stripped) would carry it."
+  ],
+  "license": "Ordino Arcalís — Estat de pistes i instal·lacions (ordinoarcalis.com)",
+  "notes": "The operator's own Catalan status page is server-rendered (Drupal + nevasa board components, the same component set as GrandValira and Pal-Arinsal); plain urllib gets the whole board, no JavaScript and no XHR. The board is split into panes, each with a progress-bar label: 'Instal·lacions' (16 lifts), 'Pistes' (27 pistes), then 'Zones especials', 'Circuits infantils', 'Skimo' and 'Àrees freeride'. All panes use the same div.badge rows, so lifts and pistes are separated by the pane that contains them: the lift pane announces 'Instal·lacions', the piste pane 'Pistes'; the other four panes are excluded by context. A row's name is span.badge__label; the state is the aria-label of span.badge__icon, formatted 'Tipus - Estat' for lifts ('Telecadira - Tancat', 'Tapís - Obert') and 'Pista Color - Estat' for pistes ('Pista Verda - Obert', 'Pista Blava - Parcialment obert'), so numbers and opening hours never leak into the status. Beginner-zone lifts (Els Marrecs, Els Vailets, Planells) carry an extra span.badge__debutant with aria-label 'Zona de debutants' before the real icon; selecting span.badge__icon reads the actual 'Telesquí - Tancat' state instead of the zone label. 'Parcialment obert'/'Parcialment habilitat' count as open, reproducing the page's own 6/27; 'Previsió d'obertura' is unknown and is checked before 'obert' can match inside 'obertura'. 'En manteniment' is treated as closed, as on the other Andorran boards. Page totals at the time of writing: 16 installations (4 open, 11 closed, 1 forecast) and 27 pistes (6 open via 2 open + 4 partially open, 21 closed); the app's bundled 12 lifts are OSM-mapped lifts, the operator counts 16 including magic carpets and beginner cords. OSM relation/4638282 (site=piste, name Ordino-Arcalis, 41 ways) spans 42.6171-42.6380 N, 1.4744-1.5049 E, centroid ~42.6271/1.4890, matching the queue's 42.627555/1.489633."
+}

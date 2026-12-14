@@ -1,0 +1,28 @@
+{
+  "id": "mt-baker",
+  "name": "Mt. Baker",
+  "scope": "Washington, USA — North Cascades, Whatcom County",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": ["relation/19108017"],
+  "url": "https://www.mtbaker.us/2025-26-report-check/",
+  "kind": "html",
+  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.table-lifts tbody tr",
+      "name": ["span.chair-num, span.tow-num", "text"],
+      "status": ["td.lift-status span.sr-only", "text"],
+      "open": ["open"],
+      "closed": ["closed"],
+      "skip": "Feature\\s*Zone|^FZ$"
+    }
+  },
+  "engine_needs": [
+    "html: no way to join the two halves of a lift name. Mt. Baker prints the type only as the row icon's alt text ('Chair' / 'Handletow') and the identifier alone in the span next to it (span.chair-num '1'..'8', span.tow-num 'HM'/'WS'), so the report can only carry bare numbers and two-letter tow codes; 'Chair 1' and 'Handle Tow HM' would need a name_prefix or a two-part name spec (['img','@alt'] + ['span','text']).",
+    "updated: the operator prints the report date in span.conditions-reportdate ('December 13, 2026') and the wall time in a sibling p.upat ('Last Updated 9:47 AM'); extract.updated reads one element only and normalise_timestamp accepts neither a time-only value nor a month-name date, so operatorUpdatedAt is left null."
+  ],
+  "license": "Mt. Baker Ski Area's own snow report / anticipated operations",
+  "notes": "Operator's own report on mtbaker.us (WordPress, server-rendered; no JavaScript needed). The public page https://www.mtbaker.us/snow-report/ carries the conditions summary but, at capture (pre-season, 13 Dec 2026), no operations table; the operator's report-check page https://www.mtbaker.us/2025-26-report-check/ is the same page-template (page-templates/snowreport.php) with the 'Anticipated Operations For' block filled in, and that is what this source reads. That block has one table per base-area column: table.table-lifts, 6 rows in the first and 4 lift rows plus a Feature Zone row in the second — 10 lifts total (Chairs 1-8 and the two handle tows, HM and WS), matching the operator's own FAQ '8 quad chairs ... along with 2 handle tows'. The Feature Zone row is a terrain-park status, not a lift, and is dropped by the name skip. State is the operator's word in td.lift-status span.sr-only ('open'/'closed'); the coloured span class and the fa-times/fa-check icon are ignored so only the word decides. Names are the operator's identifiers only — the table prints a chair icon and the number, not 'Chair 1' (see engine_needs). Pistes: the report has no per-run status at all; 'Slope Conditions' is a single resort-wide word (CLOSED at capture), so no piste rule is shipped and the build prints 0 pistes. The operator timestamp is printed as 'December 13, 2026' + 'Last Updated 9:47 AM' in two sibling elements with no machine-readable date-time, so extract.updated is omitted and operatorUpdatedAt stays null. zero_open_ok is set because the ski area has no night skiing and the board is legitimately all-closed outside 9:00-15:30 and before opening day. Coordinates: OSM relation/19108017 (landuse=winter_sports, name 'Mt Baker', website mtbaker.us, wikidata Q14713834) has node-centroid 48.85712, -121.66516 and bbox 48.8459-48.8651, -121.6862 to -121.6463; the 12 aerialway ways inside it are Chair 1-8 (48.850-48.862, -121.678..-121.654) and Handle Tow 1/2, plus two ways tagged aerialway=station for Chairs 1 and 7 — the queue's 12 mapped features. Snapshot at capture: 0/10 lifts open (pre-season, opening announced for the end of the following week)."
+}

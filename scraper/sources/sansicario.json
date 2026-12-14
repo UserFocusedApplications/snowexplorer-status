@@ -1,0 +1,43 @@
+{
+  "id": "sansicario",
+  "name": "Sansicario",
+  "scope": "Piemont, Italien — Via Lattea, Sansicario (Cesana Torinese, Fraiteve)",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["way/45438175"],
+  "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
+  "kind": "html",
+  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "div.ws-digisnow-last-update",
+      "pattern": "(\\d{2}/\\d{2}/\\d{2} \\d{2}h\\d{2})"
+    },
+    "lifts": {
+      "rows": "li.lift-infos",
+      "name": ["div.lift-name", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
+      "context": { "within": "details.sector-details", "contains": "SANSICARIO" }
+    },
+    "pistes": {
+      "rows": "li.slopes-infos",
+      "name": ["div.slope-name", "text"],
+      "kind": ["div.difficulty", "text"],
+      "status": ["div.status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"],
+      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
+      "context": { "within": "details.sector-details", "contains": "SANSICARIO" }
+    }
+  },
+  "license": "Sestrieres S.p.A. a s.u. — Bollettino apertura impianti-piste (Vialattea), published as the Via Lattea 'DigiSnow' board on montgenevre.com (Montgenèvre, the French end of the same ski area)",
+  "engine_needs": [
+    "map for class-derived values: the board's piste difficulty arrives as the operator's own letter (the text of div.difficulty, V/B/R/N for verte/blaue/rouge/noire), while the app colours and labels only 'easy' / 'intermediate' / 'difficult'. A per-field map would turn the letter into that vocabulary; without it the letter is shipped as-is, which the app reads as unknown.",
+    "liftType from the name prefix: the board encodes the lift type only in the name (SC/SG4 chair, TC8 gondola, TP carpet) and the row's icon is a path-only inline SVG with no class, so extract.lifts.kind stays null. A name-pattern field (or a regex capture on `name`) would fill liftType without a second document."
+  ],
+  "notes": "Operator of the Via Lattea (Sansicario included) is Sestrieres S.p.A. a s.u.; OSM way/45438175 is landuse=winter_sports, name=Sansicario, operator=Vialattea, website=https://www.vialattea.it, Nominatim centre 44.9650273/6.8381964, bbox 44.9448354-44.9825966 / 6.7955039-6.8695521 — the queue point 44.964017/6.833348 lies inside the polygon. The operator's own report at https://www.vialattea.it/piste-e-impianti/ is not readable here: the page only renders 'PDF IS BEING GENERATED, PLEASE WAIT…' and the bollettino is a PDF generated on demand by /pdf-generator/?loc_set=…&pdf_request=1 ('BOLLETTINO APERTURA IMPIANTI-PISTE'), which this engine cannot parse (kinds html/json/text only), and the whole host answers Akamai 'Access Denied' (HTTP 403, 395 bytes) to every direct request from this network while answering 200 to a reader service — an IP/geo block, not a broken page. This file therefore reads the same Via Lattea report in its server-rendered HTML form: the DigiSnow board on montgenevre.com, the one board that covers the whole group with one details.sector-details block per area — MONTGENEVRE 22 lifts, CLAVIERE 8, SAUZE D'OULX 13, SESTRIERE 19, SANSICARIO 7 sum to 69 lifts, exactly the impianti total the consortium publishes, so the 7 of the SANSICARIO block are the operator's complete allocation for this area and not a truncated table. The context rule keeps only rows whose block announces SANSICARIO; the second half of the page (Liaisons) repeats the sector names ('SAUZE D'OULX - SANSICARIO', 'CESANA - SANSICARIO', 'SESTRIERE - SANSICARIO') but its rows are li.link-infos, which neither row selector matches. Markup: li.lift-infos with div.lift-name and div.status, pistes li.slopes-infos with div.difficulty (the letter, e.g. 'B'), div.slope-name and the same div.status; the state is the visible text after an inline SVG, everything server-rendered (no JavaScript, no XHR). Status vocabulary is French because the board is served by the Montgenèvre site: ouvert / fermé / devrait ouvrir / hors période / ouverture prévue — a planned opening and an out-of-period lift are neither open nor closed and stay unknown, and 'ouverture prévue' must be listed because it would otherwise match 'ouvert' as a substring. Outside operating hours the operator resets every running lift to 'devrait ouvrir' (the 03h20 report showed 0 open), so zero_open_ok is set: an evening run is a real all-closed report, not a selector collapse. Operator stamp: 'Dernière mise à jour : dd/mm/yy hhhmm' in div.ws-digisnow-last-update. Cross-check of the queue's 12 mapped lifts against the board's 7: SC FRAITEVE SX / SC FRAITEVE DX are still mapped as the older platters Fraiteve 1 / Fraiteve 2 (refs 35/34), TP FRAITEVE as magic_carpet Fraiteve (ref 33), SG4 BABY SANSICARIO -> Baby Sansicario (ref 38), SG4* ROCCIA ROTONDA -> TSD4 Soleil Boeuf - Roccia Rotonda (ref 36), SG4* SKI LODGE SELLETTE -> TSD4 Ski Lodge - La Sellette (ref 37), TC8* CESANA SKI LODGE -> the two ways Cesana-Ski Lodge 1 and 2 (both ref 39, one lift mapped twice), plus the Sestriere-Fraiteve link gondola (ref 32) that crosses this polygon and three unnamed magic carpets at the baby slope / Olympic Centre that the operator does not publish individually. No lift is missing from the board because it is shut — the difference is OSM noise and naming, not a live filter. The 7 lifts / 48 pistes and the piste names agree row for row with the LiftRadar report the app already bundles for the same way (SkiExplorer/Resources/liftstatus/v1/it-sansicario.json), which independently confirms the sector block is the complete Sansicario list."
+}

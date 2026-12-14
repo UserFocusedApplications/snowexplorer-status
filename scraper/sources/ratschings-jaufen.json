@@ -1,0 +1,32 @@
+{
+  "id": "ratschings-jaufen",
+  "name": "Ratschings-Jaufen",
+  "scope": "Wipptal, Südtirol, Italien — Ratschings (Racines) und Jaufenpass (Passo Giovo), Skigebiet Ratschings-Jaufen / Kalcheralm",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": ["relation/9469878"],
+  "url": "https://www.ratschings-jaufen.it/de/bergbahnen/live/pisten-liftanlagen.html",
+  "kind": "html",
+  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#snowreportlifts div.snowreport-table-item",
+      "name": ["span.snowreport-item__name", "text"],
+      "status": ["span.snowreport-item__icon-open", "@title"],
+      "kind": ["div.snowreport-lifts__col-type div.snowreport__column", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    },
+    "pistes": {
+      "rows": "#snowreportslopes div.snowreport-table-item",
+      "name": ["span.snowreport-item__name", "text"],
+      "status": ["span.snowreport-item__icon-open", "@title"],
+      "kind": ["span.snowreport-item__difficulty", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"]
+    }
+  },
+  "license": "Bergbahnen Ratschings-Jaufen GmbH — Lift- und Pistenstatus (Betreibermeldung, ratschings-jaufen.it)",
+  "notes": "Betreiberseite: https://www.ratschings-jaufen.it/de/bergbahnen/live/pisten-liftanlagen.html ('Live' > 'Pisten & Liftanlagen'; deutsch, englisch unter /en/). Serverseitig gerendert (TYPO3/tm-SnowReport-Modul), kein JavaScript, kein Login — curl und urllib liefern die komplette Tabelle. Die SnowReport-Seite enthält VIER Listen mit derselben Zeilenklasse div.snowreport-table-item: #snowreportlifts (Lifte), #snowreportslopes (Pisten), #snowreportskitracks (Langlauf) und #snowreportslides (Rodelbahn); die Zeilenselektoren sind darum auf die beiden IDs eingegrenzt. Name: span.snowreport-item__name (das Status-Icon darin ist ein leeres &nbsp;-Span). Status: NICHT der Text und NICHT die Klasse des Namens-Spans ('open' fehlt bei geschlossenen, es gibt aber kein Gegen-Wort), sondern das title-Attribut des Icon-Spans ('geöffnet' / 'geschlossen'); beide Zustände tragen dieselbe Klasse snowreport-item__icon-open, nur die Farbe unterscheidet sie. Typ bei Liften: div.snowreport-lifts__col-type ('Kabinenbahn', 'Sessellift', 'Skilift Kleinskilift'). Schwierigkeit bei Pisten: span.snowreport-item__difficulty ('leicht' / 'mittel' / 'schwer'), Farbe zusätzlich als Klasse d2/d4/d6. Stand 14.12.2026 03:30: 7 Lifte (7 offen), 25 Pisten (14 offen / 11 geschlossen) — identisch mit der Betreiber-Kurzanzeige der Seite ('7 / 7 Lifte', '14 / 25 Pisten'). Ein Last-Update-Stempel existiert nur pro Zeile ('Letzte Änderungen: 04.12.2026 08:10' im Detailbereich), nicht für das Board; 'updated' ist deshalb weggelassen. Die Lifttabelle führt 7 Anlagen; OSM hat im Polygon relation/9469878 acht aerialway-Wege (zusätzlich den Sesselift Blosegg, der auf der Ratschings-Seite liegt, aber nicht im Board steht) — Board ist die Betreibermeldung, OSM die Geometrie. Die Pistenliste mischt Abfahrten, Talabfahrt, Verbindungen und Waldabfahrten, so wie der Betreiber sie zählt (25). zero_open_ok, weil das Gebiet täglich nur 08:30–16:15 fährt und ein Abend-/Nachtlauf sonst als Kollaps gewertet würde; aktuell zeigt das Board nachts noch den Tagesstand. Koordinaten geprüft: Bounding-Box-Mittelpunkt von relation/9469878 = 46.852187, 11.304910 (OSM API 0.6, Stand 13.04.2025) = Queue-Werte; Relation trägt name='Ratschings-Jaufen', site='piste', url='http://www.ratschings-jaufen.it/'."
+}

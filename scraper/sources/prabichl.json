@@ -1,0 +1,39 @@
+{
+  "id": "prabichl",
+  "name": "Präbichl",
+  "scope": "Skigebiet Präbichl — Vordernberg und Eisenerz, Hochsteiermark, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/1272683666"
+  ],
+  "url": "https://www.praebichl.at/winter/schneebericht-geoeffnete-lifte/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.dce.dce_lifte > p",
+      "name": [
+        "span.highlighted",
+        "text"
+      ],
+      "status": [
+        "svg path",
+        "@style",
+        "fill:(#[0-9a-fA-F]{6})"
+      ],
+      "open": [
+        "#3fa535"
+      ]
+    }
+  },
+  "license": "Präbichl Bergbahnen GmbH — eigener Bericht 'Geöffnete Lifte & Schneebericht' (praebichl.at)",
+  "engine_needs": [
+    "Offene-Liste: Die Betreiberseite veröffentlicht unter der Überschrift 'Geöffnete Lifte' ausschließlich die aktuell laufenden Anlagen; ein geschlossener Lift hat keine Zeile, und die Seite enthält nirgends das Wort 'geschlossen'. Das ist keine Statusspalte, sondern eine Positivliste. Ein Schalter wie \"open_only\": true (jede gelesene Zeile ist offen; eine leere Liste heißt 'nichts offen') würde den Bericht ausdrücken, ohne den Status aus der Icon-Farbe zu lesen, und würde im Winterbetrieb bei leerer Liste den ganzen Betrieb als geschlossen melden statt den Vortag stehen zu lassen.",
+    "Anlagen-Inventar: Die Betreiber-Homepage nennt mehr Anlagen (zwei 4er-Sesselbahnen, zwei Schlepplifte, ein 1er-Sessellift, ein Tellerlift/Übungslift, ein Förderband), als die Statusseite jemals als Zeilen führt; der 1er-Sessellift 'Polster Einser' taucht nur im Betriebszeiten-Hinweis auf ('Donnerstag bis Sonntag, in Ferienzeiten täglich'). Ohne eine Möglichkeit, ein statisches Anlagenverzeichnis mit der Offene-Liste zu verschmelzen (nicht gelistet = geschlossen bzw. außer Betrieb), zeigt die Datei nur die fünf gelisteten offenen Anlagen statt des vollständigen Inventars – die fehlende Anlage ist aber ein Betriebszeiten-/Saisonfall, kein Ausfall.",
+    "Kein Pistenstatus: Die Seite hat keinen Pistenbericht; der Schneebericht nennt nur Schneehöhen ('Schneehöhe Tal/Berg') und 'Letzter Schneefall Region'. Ein Pisten-Block existiert auf praebichl.at nicht (auch /winter/pistenplan ist nur Text plus PDF-Pistenplan), deshalb bleibt extract.pistes leer."
+  ],
+  "notes": "Betreiber ist die Präbichl Bergbahnen GmbH (Impressum), Skigebiet zwischen Vordernberg und Eisenerz (Bezirk Leoben), Steiermark. OSM way/1272683666 ist landuse=winter_sports, name 'Präbichl', website https://www.praebichl.at/, Zentrum ca. 47.5181/14.9594; die Seite selbst trägt ICBM 47.51692/14.961951 – deckungsgleich. Die Statusseite ist die eigene Seite des Betreibers (Menü 'Aktuelles' → 'Geöffnete Lifte & Schneebericht', Titel 'Geöffnete Lifte & Schneebericht | Präbichl Bergbahnen'), serverseitig gerendert (TYPO3, DCE-Element dce_lifte, kein JavaScript/XHR). Markup je offener Anlage: <p><svg>…grüner Haken…</svg><span class=\"highlighted blue\">Name</span></p><div class=\"clear\"></div>, fünf direkte <p> im Container div.dce.dce_lifte. Es gibt keinen Statustext und keine Statusklasse; der einzige Zustandsmarker ist die Füllfarbe des ersten SVG-Pfads: fill:#3fa535 (grüner Kreis mit weißem Haken) = geöffnet. Deshalb liest die Regel den Hexwert aus dem style-Attribut; ein anderer/unbekannter Farbwert ergibt 'unknown' statt fälschlich 'open'. Die Statusseite listet nur die offenen Anlagen: am 14.12.2026 waren das Polster Quattro, Grübl Quattro, Arena Schlepplift, Übungslift und Zauberteppich (5 Zeilen); der 1er-Sessellift 'Polster Einser' ist laut Betriebszeiten-Hinweis auf derselben Seite nur Donnerstag bis Sonntag und in Ferienzeiten in Betrieb und fehlt daher montags. Die Betreiber-Homepage zählt das Inventar als zwei 4er-Sesselbahnen, zwei Schlepplifte, ein 1er-Sessellift, ein Tellerlift (Übungslift) und ein Förderband ('Zauberteppich'). Ein Betreiber-Zeitstempel existiert nicht: 'Letzter Schneefall Region: 12.12.2026' ist der letzte Schneefall, nicht die Berichtszeit; deshalb kein updated-Feld. Pistenstatus wird auf praebichl.at nicht veröffentlicht (nur Pistenkilometer 20 km / 6 leicht / 11 mittel / 3 schwer und ein PDF-Pistenplan), daher extract.pistes weggelassen und der Build meldet 0 Pisten. Außerhalb der Saison ist div.dce.dce_lifte vorhanden, aber leer (0 <p>, z. B. Archiv 21.04.2026); die Engine verwirft das als 'no lifts extracted' und behält die Vorjahresdatei – bewusst kein allow_no_lifts, weil ein leerer Bericht hier 'nichts offen' hieße und nicht 'keine Lifte vorhanden'. Kein zero_open_ok nötig, weil die Offene-Liste bei 0 offenen Anlagen gar keine Zeilen liefert."
+}

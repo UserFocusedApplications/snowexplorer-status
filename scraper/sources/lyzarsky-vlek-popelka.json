@@ -1,0 +1,33 @@
+{
+  "id": "lyzarsky-vlek-popelka",
+  "name": "Lyžařský vlek Popelka",
+  "scope": "Strážné, Krkonoše, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": ["relation/14022722"],
+  "url": "https://www.strazne.eu/skiareal/sjezdovky/",
+  "kind": "html",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "cs,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "table.hi-slopes tbody tr",
+      "name": ["td:nth-child(1)", "text"],
+      "kind": ["td:nth-child(2)", "text"],
+      "status": ["td:nth-child(4)", "text"],
+      "open": ["Otevřena", "Otevřeno", "v provozu"],
+      "closed": ["Zavřena", "Zavřeno", "uzavřena", "uzavřeno", "mimo provoz"],
+      "unknown": ["provoz so-ne"]
+    }
+  },
+  "license": "Obec Strážné – Skiareál Strážné, provozní přehled sjezdových tratí a vleků (strazne.eu)",
+  "engine_needs": [
+    "Per-lift status: the operator publishes no lift rows. The only lift-level statement is a resort-wide shortcode in the page header, <span class=\"stav-provozu spt-on|spt-off\">V PROVOZU|MIMO PROVOZ</span> (it appears twice — desktop header and mobile menu — and is the same state for the whole ski area), plus a 4-row piste table. Attaching that one global state to the 12 mapped OSM lifts would need an engine rule the file format does not have: a static name list with a constant or single-element status source (e.g. lift names + one status selector), or a resort-level status field. Without it the report is piste-only (allow_no_lifts) rather than inventing a lift row.",
+    "`provoz so-ne` is a weekly schedule ('runs Sat–Sun'), not a state; it is mapped to unknown so a Monday report does not claim an open piste, the same choice as skiareal-klinovec. A weekday-aware rule (open only on the days named in the word) would let the engine report it as open on the day the operator actually runs."
+  ],
+  "notes": "The operator is the municipality Obec Strážné, which runs Skiareál Strážné; https://www.strazne.eu/skiareal/sjezdovky/ (page title 'Sjezdovky – lyžařské vleky', WordPress page id 1112) is its own status page and is server-rendered in full — no JavaScript and no XHR are needed, and curl gets the same table the browser shows. The board is one table, table.hi-slopes (an Elementor HTML widget, no DataTables, no plugin endpoint): one tbody tr per piste, td1 the name, td2 the difficulty (střední/lehká), td3 the length in metres, td4 the state. On 2026-12-14 the four rows were Kotva (střední, 500 m, Zavřena), Pod Starou školou (střední, 350 m, Zavřena), Kolonka (lehká, 400 m, provoz so-ne) and Freestyle park (-, 200 m, Zavřena). 'Zavřena' is closed; 'provoz so-ne' is the operator's weekend schedule and is listed under unknown because it is not a state (the page repeats it above the table as 'Stav provozu: provoz So-Ne', and the season announcement on /skiareal/o-skiarealu/ says the 2026/27 season opened with vlek Kolonka on the weekend of 12–13 December and vlek Kotva follows on 19–20 December). The page header carries a resort-wide shortcode switch (span.stav-provozu, currently 'MIMO PROVOZ', green 'V PROVOZU' when on) on every page, but it is one state for the whole area and there is no per-lift table anywhere on strazne.eu — the sitemap lists only these ten /skiareal/ pages and the WP pages API has no other status page — so no lift rows are fabricated; the file ships the operator's four piste rows with allow_no_lifts. zero_open_ok is set because the area publishes weekend-only operation in December and can legitimately report everything closed on a weekday. 'updated' is omitted: the only stamps in the markup are the WordPress article:modified_time / JSON-LD dateModified (2026-10-19T07:41:58Z), which is the page revision, not the report's last change. The name 'Lyžařský vlek Popelka' comes from OSM relation/14022722, whose computed bbox centre is 50.66615865, 15.61209945 — exactly the queue's 50.666159, 15.612099 (0 m) in Strážné, okres Trutnov; the relation's two members are the Popelka platter and the Popelka downhill piste. The queue's 12 mapped lifts is the app-level OSM aggregation for relation/14022722, not this operator's list: it mixes the five village lifts around Popelka (Popelka, Kolonka 1, Kolonka 2, Dětský vlek, Šestidomí) with seven ways from the neighbouring Herlíkovice/Bubákov area (Bubákov, Bubákov 800, Žalý, Sever, two magic carpets and a station), which another operator runs; Obec Strážné publishes no per-lift state for any of them, only the four piste rows above. The board's piste names are also not the names in the OSM ways (the app's piste list for this osmID holds 'Popelka', 'Spojka', '1', '2', '4' and Herlíkovice runs), so a status entry matches only by its literal name; nothing is renamed to fit. Horalové ski school (horaloveskischool.cz) is based 'u vleku Popelka' and confirms the lift's name but publishes no status."
+}
