@@ -1,0 +1,76 @@
+{
+ "id": "biel-kinzig",
+ "name": "Biel - Kinzig",
+ "scope": "Biel-Kinzig, Schächental, Uri, Schweiz",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "relation/9284208"
+ ],
+ "url": "https://www.biel-kinzigag.ch/informationen/anlagenstatus/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-CH,de;q=0.9,en;q=0.6"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "updated": {
+   "selector": "strong + span.cdt-api-interface-value__text",
+   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+  },
+  "lifts": {
+   "rows": "span.cdt-api-interface:has(span[style*=\"pendelbahn.svg\"]), span.cdt-api-interface:has(span[style*=\"skilift.svg\"]), span.cdt-api-interface:has(span[style*=\"kinderlift.svg\"]), span.cdt-api-interface:has(span[style*=\"sesselbahn2.svg\"])",
+   "name": [
+    "span.cdt-api-interface-value__text",
+    "text"
+   ],
+   "status": [
+    "span.cdt-api-interface-value__status",
+    "@data-value"
+   ],
+   "kind": [
+    "span.cdt-api-interface-value__status:nth-of-type(2)",
+    "@style",
+    "/([a-z0-9_-]+)\\.svg"
+   ],
+   "open": [
+    "2"
+   ],
+   "closed": [
+    "1"
+   ],
+   "unknown": [
+    "0",
+    "3"
+   ]
+  },
+  "pistes": {
+   "rows": "span.cdt-api-interface:has(span[style*=\"piste.svg\"]), span.cdt-api-interface:has(span[style*=\"kinderskiland.svg\"])",
+   "name": [
+    "span.cdt-api-interface-value__text",
+    "text"
+   ],
+   "status": [
+    "span.cdt-api-interface-value__status",
+    "@data-value"
+   ],
+   "kind": [
+    "span.cdt-api-interface-value__status:nth-of-type(3)",
+    "@style",
+    "/([a-z]+)_[0-9]+\\.svg"
+   ],
+   "open": [
+    "2"
+   ],
+   "closed": [
+    "1"
+   ],
+   "unknown": [
+    "0",
+    "3"
+   ]
+  }
+ },
+ "license": "Biel-Kinzig AG – Anlagenstatus (biel-kinzigag.ch)",
+ "notes": "Biel-Kinzig (Uri): Die Betreiberseite /informationen/anlagenstatus/ ist serverseitig gerendert und liest ihre Werte selbst aus SIScontrol (data-value: 2 offen, 1 geschlossen). Die Statuszeilen sind spans mit cdt-api-interface, getrennt nur durch h3-Überschriften; die Art wird über das Typ-Icon (pendelbahn/skilift/kinderlift/sesselbahn2 vs. piste/kinderskiland) gewählt. Lifte: 2 Luftseilbahnen (Brügg–Riedlig, Riedlig–Biel) und 3 Liftanlagen (Skilift Biel–Weissenboden, Kinderskilift Weissenboden, Sesselbahn Zopfen–Eggen) = 5 Anlagen; Pisten: 9 Zeilen inkl. Kinder-SnowPark. Winterwanderwege, Schneeschuhpfade und Gastronomie werden nicht gelesen. Queue relation/9284208 hat 19 OSM-Mitglieder; der Betreiber führt 5 Lifte. Stand 13.12.2026 17:10:11: 2 von 5 Liften offen (nur die Luftseilbahnen), 0 von 9 Pisten. zero_open_ok."
+}

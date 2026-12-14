@@ -1,0 +1,43 @@
+{
+ "id": "willingen",
+ "name": "Willingen",
+ "scope": "Willingen (Upland), Hessen, Deutschland",
+ "country": "de",
+ "timezone": "Europe/Berlin",
+ "osmIDs": [
+  "relation/5640653"
+ ],
+ "url": "https://www.skigebiet-willingen.de/news-vom-skigebiet/lift-und-pistenstatus/",
+ "kind": "text",
+ "headers": {
+  "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "pattern": "<tr><td class=\"text-center notranslate\"><strong>[^<]+</strong></td><td class=\"text-center\"><div data-flow=\"top\" data-tooltip=\"(?P<kind>[^\"]+)\"><img[^>]*class=\"imgz\"[^>]*></div></td><td class=\"notranslate\">(?P<name>[^<]+)(?:<a|</td>)(?:(?!<tr>).)*?data-tooltip=\"(?P<status>[^\"]+)\"><img[^>]*class=\"imgs\"[^>]*>(?:(?!<tr>).)*?class=\"imgz\"[^>]*(?:src=\"[^\"]*pic-(?:ski|kinderland)|alt=\"(?:Rot|Blau|Kinderland)\")",
+   "flags": "s",
+   "open": [
+    "Anlage in Betrieb",
+    "Anlage in Betrieb"
+   ],
+   "closed": [
+    "Nicht in Betrieb",
+    "Ausser Betrieb",
+    "Außer Betrieb"
+   ],
+   "unknown": [
+    "Wartung",
+    "In Vorbereitung",
+    "Voraussichtlich",
+    "geplant"
+   ]
+  },
+  "updated": {
+   "selector": "p.small.mt-4",
+   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+  }
+ },
+ "license": "Skigebiet Willingen — Lift- und Pistenstatus (skigebiet-willingen.de)",
+ "notes": "Willingen (Sauerland, Hessen): Die Betreiberseite /news-vom-skigebiet/lift-und-pistenstatus/ ist serverseitig gerendert, aber der Tabellen-Quelltext ist fehlerhaft (fehlende </td>/</tr>), weshalb eine Ganzseiten-Regex (kind text) die Zeilen der Lift-Tabelle liest. Die Tabelle führt 17 Lifte (A-L, K1-K3 Kinderland, U1/U3) mit Liftstatus als data-tooltip des Status-Icons ('Nicht in Betrieb'/'Anlage in Betrieb'); die beiden Rodelpisten-Zeilen R1/R2 (ohne Pisten-Typ-Icon) und die separate Tabelle der Sommerbahnen (G, M, S, ML) werden durch das Pflicht-Pisten-Typ-Icon (pic-ski/pic-kinderland) nicht erfasst. Die Seite veröffentlicht keine einzelnen Pistenzeilen, nur die Kopfzähler ('0 Lifte und 0 Pisten geöffnet'); deshalb bewusst keine pistes-Regel (keine erfundenen Pisten). Queue relation/5640653 (site=piste, 50 Mitglieder) zählt 17 OSM-Liftobjekte, passend zu den 17 Betreiber-Liften. Stand 14.12.2026 12:37: 0 von 17 Liften offen (Saison noch nicht gestartet). zero_open_ok."
+}

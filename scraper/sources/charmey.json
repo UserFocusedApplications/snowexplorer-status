@@ -1,0 +1,72 @@
+{
+ "id": "charmey",
+ "name": "Charmey",
+ "scope": "Charmey (Val-de-Charmey), Freiburg, Schweiz",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "way/1225703746"
+ ],
+ "url": "https://www.charmey.ch/infos-pratiques/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "fr-CH,fr;q=0.9,de;q=0.6,en;q=0.5"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "table.table-component.openings tr",
+   "name": [
+    ".flex.items-baseline.justify-between > div.flex.gap-2.items-center > div:last-child",
+    "text"
+   ],
+   "status": [
+    "span.infosnow-state",
+    "text"
+   ],
+   "context": {
+    "selector": "h4",
+    "contains": "Installations"
+   },
+   "open": [
+    "Ouvert"
+   ],
+   "closed": [
+    "Fermé"
+   ],
+   "unknown": [
+    "En préparation",
+    "Prévision",
+    "Maintenance"
+   ]
+  },
+  "pistes": {
+   "rows": "table.table-component.openings tr",
+   "name": [
+    ".flex.items-baseline.justify-between > div.flex.gap-2.items-center > div:last-child",
+    "text"
+   ],
+   "status": [
+    "span.infosnow-state",
+    "text"
+   ],
+   "context": {
+    "selector": "h4",
+    "contains": "Pistes de ski"
+   },
+   "open": [
+    "Ouvert"
+   ],
+   "closed": [
+    "Fermé"
+   ],
+   "unknown": [
+    "En préparation",
+    "Prévision",
+    "Maintenance"
+   ]
+  }
+ },
+ "license": "TéléCharmey / Charmey Tourisme — Infos pratiques, état des installations et des pistes (charmey.ch)",
+ "notes": "Charmey (Freiburg): Die Betreiberseite /infos-pratiques/ rendert die Infosnow-Zustände serverseitig in Tabellen (table.table-component.openings) unter den h4-Überschriften 'Installations - 0/7' und 'Pistes de ski - 0/13'. Status im span.infosnow-state (Fermé/Ouvert). Lifte: 7 Zeilen — Télécabine Charmey-Vounetz, Télécabine - station intermédiaire (der Betreiber führt die Mittelstation als eigene Zeile), Télésiège La Scie-Vounetz, Banderettes 1 - Assiettes, Banderettes 2 - Arbalette, Jardin des neiges - Skilift, Jardin des neiges - Tapis. Pisten: 13 Zeilen inkl. Itinéraire - Freeride und Jardin des neiges, genau wie die Überschrift 0/13 zählt. Aktivitäten, Luge, Ski de randonnée, Raquettes, Piéton und Gastronomie werden per h4-Kontext nicht gelesen. Queue way/1225703746 (landuse=winter_sports, operator=Charmey.ch) zählt 17 OSM-Liftobjekte; der Betreiber führt 7 Installationen. Stand 14.12.2026: alles geschlossen (Saisonstart 19.12.2026). zero_open_ok."
+}

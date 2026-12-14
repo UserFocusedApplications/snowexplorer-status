@@ -1,0 +1,70 @@
+{
+ "id": "roc-denfer",
+ "name": "Roc d'Enfer",
+ "scope": "Saint-Jean-d'Aulps / La Chèvrerie, Haute-Savoie, Frankreich",
+ "country": "fr",
+ "timezone": "Europe/Paris",
+ "osmIDs": [
+  "relation/5757156"
+ ],
+ "url": "https://www.rocdenfer.com/plan-et-ouverture-des-pistes-hiver/",
+ "kind": "mqtt",
+ "host": "wss.mqtt.digibox.app",
+ "port": 443,
+ "path": "/mqtt",
+ "topic": "poulpe/DigiSnow/rocdenfer/assets/all",
+ "timeout": 45,
+ "auth": {
+  "user": "digiPoulpe",
+  "password": "WyumfcItTe2ZJ1HhOovJ"
+ },
+ "extract": {
+  "lifts": {
+   "root": "lifts[*]",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "type",
+   "region": "sector",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out-of-period",
+    "temporary-stop"
+   ],
+   "unknown": [
+    "risk-of-closure",
+    "should-open",
+    "reserved"
+   ]
+  },
+  "pistes": {
+   "root": "slopes[*]",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "difficulty",
+   "filter": {
+    "type": [
+     "alpine"
+    ]
+   },
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out-of-period",
+    "temporary-stop"
+   ],
+   "unknown": [
+    "risk-of-closure",
+    "should-open",
+    "reserved"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Roc d'Enfer / Régie des remontées mécaniques de Saint-Jean-d'Aulps — bulletin d'ouverture officiel (widget DigiSnow)",
+ "notes": "Roc d'Enfer (Saint-Jean-d'Aulps, Haute-Savoie): Die Betreiberseite /plan-et-ouverture-des-pistes-hiver/ bindet das DigiSnow-Widget von rocdenfer.digisnow.app ein; die Daten liegen nur auf dem DigiPoulpe-MQTT-Broker (wss.mqtt.digibox.app:443/mqtt), Topic poulpe/DigiSnow/rocdenfer/assets/all. Der Feed enthält drei Sektoren: 'LIAISONS' (nur Links, keine Lifte/Pisten), 'SAINT JEAN D'AULPS' (9 Lifte, 19 Pisten) und 'LA CHEVRERIE' (6 Lifte, 13 Pisten) — zusammen 15 Lifte und 32 Alpinpisten; der Filter type=alpine hält genau diese. Queue relation/5757156 (site=piste, 89 Mitglieder) zählt 17 OSM-Liftobjekte, der Betreiber führt 15 Anlagen. Stand 14.12.2026: alle Lifte und Pisten out-of-period (Saison noch nicht gestartet), daher zero_open_ok."
+}

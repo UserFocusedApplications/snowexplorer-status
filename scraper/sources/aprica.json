@@ -1,0 +1,77 @@
+{
+ "id": "aprica",
+ "name": "Aprica",
+ "scope": "Aprica, Lombardei, Italien",
+ "country": "it",
+ "timezone": "Europe/Rome",
+ "osmIDs": [
+  "way/540663720"
+ ],
+ "url": "https://www.apricaonline.com/it/situazione-neve-e-piste",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "table.views-table.cols-3 tbody tr",
+   "name": [
+    "td:nth-of-type(1)",
+    "text"
+   ],
+   "status": [
+    "div[class*=\"elemento-\"]",
+    "text"
+   ],
+   "kind": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "open": [
+    "Aperta",
+    "Aperto"
+   ],
+   "closed": [
+    "Chiusa",
+    "Chiuso"
+   ],
+   "unknown": [
+    "In apertura",
+    "In preparazione",
+    "Prevista"
+   ]
+  },
+  "pistes": {
+   "rows": "table.views-table.cols-5 tbody tr",
+   "name": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "status": [
+    "div[class*=\"elemento-\"]",
+    "text"
+   ],
+   "kind": [
+    "td:nth-of-type(2) div",
+    "@class",
+    "point-(.*)"
+   ],
+   "open": [
+    "Aperta",
+    "Aperto"
+   ],
+   "closed": [
+    "Chiusa",
+    "Chiuso"
+   ],
+   "unknown": [
+    "In apertura",
+    "In preparazione",
+    "Prevista"
+   ]
+  }
+ },
+ "license": "S.I.T.A. – Società Industrie Turistiche dell'Aprica S.p.A. — Situazione neve e piste (apricaonline.com)",
+ "notes": "Aprica (Valtellina, Lombardei): Die Betreiberseite /it/situazione-neve-e-piste ist serverseitig gerendert (Drupal Views) und führt zwei getrennte Tabellen: Pisten (table.cols-5, 29 Zeilen) und Impianti (table.cols-3, 15 Zeilen). Status steht als Text Aperta/Chiusa in div.elemento-Aperta/-Chiusa; die Pistenfarbe steckt in der Klasse point-Blu/Rossa/Nera des Farbpunkts. 15 Lifte (2 Kabinenbahnen, 4 Sesselbahnen, 9 Skilifte) und 29 Pisten (inkl. Verbindungspisten). Queue way/540663720 zählt 16 OSM-Liftobjekte; der Betreiber führt 15 Anlagen. Stand 14.12.2026: 10 von 15 Liften und 7 von 29 Pisten offen. zero_open_ok."
+}

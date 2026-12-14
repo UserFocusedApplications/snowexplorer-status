@@ -1,0 +1,76 @@
+{
+ "id": "adelboden-lenk",
+ "name": "Adelboden - Lenk",
+ "scope": "Adelboden-Lenk (Betelberg, Engstligenalp, Elsigen-Metsch, Silleren-Chuenisbärgli, Tschentenalp), Berner Oberland, Schweiz",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "way/665124161"
+ ],
+ "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-CH,de;q=0.9,en;q=0.6"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": ".facilities-item",
+   "name": [
+    ".facilities-item__title",
+    "text"
+   ],
+   "status": [
+    "span.facilities-item__state-icon + div",
+    "text"
+   ],
+   "context": {
+    "within": ".accordion-collapse",
+    "selector": ".accordion-header",
+    "contains": "Bahnen"
+   },
+   "open": [
+    "Offen"
+   ],
+   "closed": [
+    "Geschlossen",
+    "Ausserbetrieb",
+    "Betriebsferien",
+    "Ruhetag"
+   ],
+   "unknown": [
+    "In Vorbereitung"
+   ]
+  },
+  "pistes": {
+   "rows": ".facilities-item",
+   "name": [
+    ".facilities-item__title",
+    "text"
+   ],
+   "status": [
+    "span.facilities-item__state-icon + div",
+    "text"
+   ],
+   "context": {
+    "within": ".accordion-collapse",
+    "selector": ".accordion-header",
+    "contains": "Pisten"
+   },
+   "open": [
+    "Offen"
+   ],
+   "closed": [
+    "Geschlossen",
+    "Ausserbetrieb",
+    "Betriebsferien",
+    "Ruhetag"
+   ],
+   "unknown": [
+    "In Vorbereitung"
+   ]
+  }
+ },
+ "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)",
+ "notes": "Adelboden-Lenk (Berner Oberland): Die Betreiberseite /de/Service/Anlagen-Pisten ist serverseitig gerendert und führt fünf Accordions der Teilgebiete, jeweils mit Kopfzählern 'Bahnen x/y geöffnet' und 'Pisten x/y geöffnet'. Die Zeilen sind .facilities-item mit .facilities-item__title und Status-Text neben dem Icon (Offen/Geschlossen/Ausserbetrieb/Betriebsferien/Ruhetag/In Vorbereitung); die Zuordnung Lift/Piste erfolgt über den vorangehenden Accordion-Header (Bahnen vs. Pisten), nicht über ein Klassenmerkmal. Summe: 55 Bahnen (21+12+8+10+4) und 113 Pisten (61+18+11+19+4); Fun-Anlagen, Schlittelwege, Wanderwege, Restaurants und Langlauf werden nicht gelesen. Queue way/665124161 (landuse=winter_sports, name Adelboden - Lenk) zählt 17 OSM-Objekte; der Betreiber führt 55 Bahnen im ganzen Gebiet. Stand 14.12.2026: 21 von 55 Bahnen und 26 von 113 Pisten offen. zero_open_ok."
+}

@@ -1,0 +1,70 @@
+{
+ "id": "les-karellis",
+ "name": "Les Karellis",
+ "scope": "Les Karellis (Montricher-Albanne), Maurienne, Savoie, Frankreich",
+ "country": "fr",
+ "timezone": "Europe/Paris",
+ "osmIDs": [
+  "relation/4661006"
+ ],
+ "url": "https://www.karellis.com/plan-des-pistes/",
+ "kind": "mqtt",
+ "host": "wss.mqtt.digibox.app",
+ "port": 443,
+ "path": "/mqtt",
+ "topic": "poulpe/DigiSnow/leskarellis/assets/all",
+ "timeout": 45,
+ "auth": {
+  "user": "digiPoulpe",
+  "password": "WyumfcItTe2ZJ1HhOovJ"
+ },
+ "extract": {
+  "lifts": {
+   "root": "lifts[*]",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "type",
+   "region": "sector",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out-of-period",
+    "temporary-stop"
+   ],
+   "unknown": [
+    "risk-of-closure",
+    "should-open",
+    "reserved"
+   ]
+  },
+  "pistes": {
+   "root": "slopes[*]",
+   "name": "name",
+   "status": "openingStatus",
+   "kind": "difficulty",
+   "filter": {
+    "type": [
+     "alpine"
+    ]
+   },
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed",
+    "out-of-period",
+    "temporary-stop"
+   ],
+   "unknown": [
+    "risk-of-closure",
+    "should-open",
+    "reserved"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Les Karellis — bulletin d'ouverture officiel (widget DigiSnow)",
+ "notes": "Les Karellis (Montricher-Albanne, Savoie): Die Betreiberseite /plan-des-pistes/ lädt das DigiSnow-Widget von leskarellis.digisnow.app; die Daten liegen auf dem DigiPoulpe-MQTT-Broker (wss.mqtt.digibox.app:443/mqtt), Topic poulpe/DigiSnow/leskarellis/assets/all. Vier Sektoren: 'Espace Nordique Raquette Piétons' (nur routes), 'Albanne' (3 Lifte, 12 Pisten), 'Karellis' (5 Lifte, 16 Pisten) und 'Front de neige' (8 Lifte, 6 slope-Zeilen, davon 1 Luge type=slides) — zusammen 16 Lifte und 33 Alpinpisten; der Filter type=alpine entfernt die Luge. Queue relation/4661006 (site=piste, 91 Mitglieder) zählt 20 OSM-Liftobjekte, der Betreiber führt 16 Anlagen. Stand 14.12.2026: alles out-of-period (Saison noch nicht gestartet), daher zero_open_ok."
+}

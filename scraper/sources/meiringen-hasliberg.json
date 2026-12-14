@@ -1,0 +1,62 @@
+{
+ "id": "meiringen-hasliberg",
+ "name": "Meiringen - Hasliberg",
+ "scope": "Meiringen, Hasliberg, Berner Oberland, Schweiz",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "relation/3578623"
+ ],
+ "url": "https://api.siscontrol.ch/api/webreport/meiringen",
+ "kind": "json",
+ "headers": {
+  "Accept": "application/json, text/plain, */*",
+  "Accept-Language": "de-CH,de;q=0.9,en;q=0.8",
+  "Origin": "https://www.siscontrol.ch",
+  "Referer": "https://www.siscontrol.ch/report/meiringen"
+ },
+ "extract": {
+  "lifts": {
+   "root": "webReportAssetsByCategory.lift",
+   "name": "name",
+   "status": "status",
+   "kind": "typeDescription",
+   "open": [
+    "2"
+   ],
+   "closed": [
+    "1"
+   ],
+   "unknown": [
+    "0",
+    "3"
+   ]
+  },
+  "pistes": {
+   "root": "webReportAssetsByCategory.slope",
+   "name": "name",
+   "status": "status",
+   "kind": "typeDescription",
+   "filter": {
+    "type": [
+     "pisteleicht",
+     "pistemittel",
+     "pisteschwer"
+    ]
+   },
+   "open": [
+    "2"
+   ],
+   "closed": [
+    "1"
+   ],
+   "unknown": [
+    "0",
+    "3"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Bergbahnen Meiringen - Hasliberg AG — SISControl-Webreport (meiringen-hasliberg.ch)",
+ "notes": "Meiringen - Hasliberg (Berner Oberland): Die Betreiberseite https://meiringen-hasliberg.ch/Infos/heute-offen bindet den SISControl-Webreport als iframe ein (https://www.siscontrol.ch/report/meiringen?header=true&footer=true&legend=true&season=2). Gelesen wird die JSON-API dahinter, https://api.siscontrol.ch/api/webreport/meiringen; sie antwortet nur mit Origin-Header (401 ohne), wie bei Sörenberg/Brigels. Status ist das SISControl-Enum: 2 offen, 1 geschlossen, 0/3 unbekannt (nicht als 0/1-Boolean lesen). Lifte: 16 Anlagen (7 Skilifte, 4 Gondelbahnen, 2 Sesselbahnen 6er, 2 Sesselbahnen 4er, 1 Pendelbahn). Pisten: 28 slope-Zeilen, davon 23 Alpinpisten (8 leicht, 12 mittel, 3 schwer) und 5 weitere (2 Langlauf, 3 Schlitteln) — der filter behält die 23 Pisten. Queue relation/3578623 zählt 92 OSM-Mitglieder, der Betreiber führt 16 Lifte. Stand 14.12.2026: 4 von 16 Liften und 3 von 23 Pisten offen (Vorsaison). zero_open_ok."
+}

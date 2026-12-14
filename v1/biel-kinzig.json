@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "biel-kinzig",
+    "name": "Biel - Kinzig",
+    "scope": "Biel-Kinzig, Schächental, Uri, Schweiz",
+    "osmIDs": [
+      "relation/9284208"
+    ]
+  },
+  "timezone": "Europe/Zurich",
+  "operatingDay": "2026-12-14",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-14T13:02:24+00:00",
+  "validUntil": "2026-12-21T13:02:24+00:00",
+  "source": {
+    "name": "Biel - Kinzig",
+    "url": "https://www.biel-kinzigag.ch/informationen/anlagenstatus/",
+    "provider": "snowexplorer-status",
+    "license": "Biel-Kinzig AG – Anlagenstatus (biel-kinzigag.ch)"
+  },
+  "counts": {
+    "open": 2,
+    "closed": 3,
+    "unknown": 0,
+    "total": 5
+  },
+  "lifts": [
+    {
+      "id": "biel-kinzig-0",
+      "name": "Luftseilbahn Brügg – Riedlig",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "pendelbahn"
+    },
+    {
+      "id": "biel-kinzig-1",
+      "name": "Luftseilbahn Riedlig – Biel",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "pendelbahn"
+    },
+    {
+      "id": "biel-kinzig-2",
+      "name": "Skilift Biel – Weissenboden",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "skilift"
+    },
+    {
+      "id": "biel-kinzig-3",
+      "name": "Kinderskilift Weissenboden",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "kinderlift"
+    },
+    {
+      "id": "biel-kinzig-4",
+      "name": "Sesselbahn Zopfen – Eggen",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "sesselbahn2"
+    }
+  ],
+  "pisteCounts": {
+    "open": 0,
+    "closed": 9,
+    "unknown": 0,
+    "total": 9
+  },
+  "pistes": [
+    {
+      "id": "biel-kinzig-p0",
+      "name": "Kapelle",
+      "kind": "blue",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p1",
+      "name": "Gadenstettli",
+      "kind": "blue",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p2",
+      "name": "Verbindung Skilift-Sesselbahn",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p3",
+      "name": "Verbindung Sesselbahn-Skilift",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p4",
+      "name": "Hundschopf",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p5",
+      "name": "Training",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p6",
+      "name": "Standard Hauptpiste",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p7",
+      "name": "Hinter Weissenboden",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "biel-kinzig-p8",
+      "name": "Kinder-SnowPark",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
+}
