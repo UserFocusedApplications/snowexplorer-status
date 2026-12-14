@@ -1,0 +1,24 @@
+{
+  "id": "itoigawa-seaside-valley",
+  "name": "Itoigawa Seaside Valley Ski Area",
+  "scope": "Itoigawa, Niigata, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": ["way/323049815"],
+  "url": "https://seasidevalley.com/",
+  "kind": "html",
+  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.lift_table tr:has(td.lift_name)",
+      "name": ["td.lift_name", "text"],
+      "status": ["td.lift_bg:nth-of-type(2)", "text"],
+      "open": ["〇", "○", "運行"],
+      "closed": ["×", "✕", "終了"],
+      "unknown": ["△", "見合わせ", "点検", "--", "－"]
+    }
+  },
+  "license": "糸魚川シーサイドバレースキー場 (seasidevalley.com) — リフト運行状況",
+  "notes": "seasidevalley.com (WordPress) druckt die Liftliste serverseitig: table.lift_table mit fuenf Zeilen (第１クワッド, 第２/第３/第５/第６ペア), Status in der zweiten Zelle, Legende der Seite '〇：運行 △：見合わせ・点検 ×：運休'. Am 14.12.2026 traegt die Seite noch den Stand '2026年03月23日 10:40更新' mit '今シーズンの営業は終了いたしました。' fuer alle fuenf Lifte und der Ankuendigung '来シーズンは12月18日（金）オープン予定' — der Bericht liest also den Saisonabschlussbericht (alle zu), was der aktuellen Lage entspricht; sobald die Seite die neue Saison fuellt, greifen 〇/△/×. Keine Pistenliste auf der Seite (nur Lifte). Queue zaehlt 15 OSM-Objekte, der Betreiber fuehrt 5 Lifte."
+}
