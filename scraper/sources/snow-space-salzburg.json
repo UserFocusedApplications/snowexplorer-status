@@ -1,0 +1,183 @@
+{
+ "id": "snow-space-salzburg",
+ "name": "Snow Space Salzburg",
+ "scope": "Snow Space Salzburg (Flachau, Wagrain, St. Johann-Alpendorf), Salzburger Sportwelt / Ski amadé, Österreich",
+ "country": "at",
+ "timezone": "Europe/Vienna",
+ "osmIDs": [
+  "relation/15072985"
+ ],
+ "url": "https://www.snow-space.com/",
+ "kind": "parts",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8",
+  "X-Requested-With": "XMLHttpRequest"
+ },
+ "zero_open_ok": true,
+ "parts": [
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "lifts": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/wagrain/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "pistes": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "lifts": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/flachau/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "pistes": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=lifts&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "lifts": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json_html",
+   "url": "https://www.skiamade.com/de/skigebiete/12-gipfel-skiregion/stjohann/anlagen?facility-switch=slopes&season-switch=winter&ajax=1",
+   "html_root": "html",
+   "extract": {
+    "pistes": {
+     "rows": "table.live-infos-table tbody tr",
+     "name": [
+      "td.live-infos-table__name",
+      "text"
+     ],
+     "status": [
+      ".live-infos-table__state use",
+      "@xlink:href"
+     ],
+     "open": [
+      "state-opened"
+     ],
+     "closed": [
+      "state-closed"
+     ],
+     "unknown": [
+      "state-preparation"
+     ]
+    }
+   }
+  }
+ ],
+ "license": "Ski amadé / Snow Space Salzburg Betriebsstatus (skiamade.com) — Summe der Sektoren Flachau, Wagrain und St. Johann-Alpendorf",
+ "notes": "Das Queue-Objekt relation/15072985 ist die Dachrelation Snow Space Salzburg mit den Mitgliedern Flachau, Wagrain und St. Johann im Pongau. Die drei Sektoren haben je eine eigene Ski-amadé-Seite (Micado, serverseitig; Ajax-Formular mit X-Requested-With: XMLHttpRequest und facility-switch=lifts|slopes). Diese Quelle fasst die drei offiziellen Sektoren-Boards unter der Dach-osmID zusammen; die separaten Quellen wagrain.json und flachau.json bleiben unverändert und behalten ihre eigenen osmIDs. Status aus dem Sprite-Icon (#state-opened/#state-closed/#state-preparation), Namen aus td.live-infos-table__name (die doppelten Mobilzeilen ohne Namen fallen weg). Keine erfundenen Zeilen: Queue zählt 11 OSM-Objekte der Relation, der Betreiber veröffentlicht die Anlagen je Sektor."
+}

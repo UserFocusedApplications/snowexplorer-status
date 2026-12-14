@@ -1,0 +1,48 @@
+{
+  "id": "schoenried-saanenmoeser-zweisimmen",
+  "name": "Schönried – Saanenmöser – Zweisimmen",
+  "scope": "Schönried/Saanenmöser/Zweisimmen (Rinderberg, Saanerslochgrat, Hornberg, Horneggli), Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/665163885"
+  ],
+  "url": "https://winter.intermaps.com/gstaad/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "skip": "^(Chalberhöni\\ \\-\\ Vorderes\\ Eggli|Lengebrand\\ \\-\\ Parwengesattel|Rougemont\\ \\-\\ La\\ Videmanette|Chalberhöni\\ \\-\\ Les\\ Gouilles|Les\\ Gouilles\\ \\(Va\\-et\\-vient\\)|Col\\ du\\ Pillon\\ \\-\\ Cabane|Gstaad\\ \\-\\ Wasserngrat|Glacier\\ \\-\\ Scex\\ Rouge|Rüebeldorf\\ Rennpiste|Oldenalp\\ \\-\\ Oldenegg|Cabane\\ \\-\\ Scex\\ Rouge|Rougemont\\ Rennpiste|Oldenegg\\ \\-\\ Cabane|Reusch\\ \\-\\ Oldenegg|Quille\\ du\\ Diable|Stand\\ \\-\\ Wispile|Gstaad\\-Wispile|Gstaad\\ \\-\\ Eggli|Saanen\\ \\-\\ Eggli|Stand\\ \\-\\ Eggli|Tsanfleuron|Zückerli|Schopfen|Lauenen|Gsteig|Läger|Rütti|Dôme)$",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Gstaad Mountain Rides — intermaps-Livekarte (winter.intermaps.com/gstaad)",
+  "notes": "Gstaad Mountain Rides, Sektor Schönried–Saanenmöser–Zweisimmen. Die offizielle intermaps-Livekarte des Destination Gstaad (https://winter.intermaps.com/gstaad/data?lang=de) führt das ganze Board mit 42 Liften in einem Dokument; die Karte hat kein Sektor-/Gebietsfeld (clients-sub-id ist nur die Lifttyp-Gruppe), also wird der Sektor über die Liftnamen abgegrenzt: 14 Lifte des Sektors (Rinderberg: Zweisimmen–Eggweid, Eggweid–Rinderberg, Birrmoos; Oeschseite: Büelti, Chübeli; Saanenmöser: Saanenmöser–Saanenwald, Saanenwald–Saanerslochgrat, Chaltebrunne-Verbindungen, Saanenwald–Hornberg; Lochstafel, Hornfluh, Hüenerspil; Schönried–Horneggli) bleiben, alle Lifte der Sektoren Gstaad–Saanen–Rougemont und Glacier 3000 (letzterer hat eine eigene Quelle glacier-3000.json) werden per skip-Regex entfernt. Queue zählt 17 OSM-aerialway-Objekte (inkl. Stationen/Doppelwege), der Betreiber meldet 14 auf diesem Sektor. Die zwei Rennpisten-Skilifte (Rougemont Rennpiste, Rüebeldorf Rennpiste, Status unknown) sind keinem Sektor eindeutig zuzuordnen und bleiben draußen. Pisten fehlen bewusst: die 92 Pistenzeilen des Feeds tragen keine belastbare Sektorzuordnung (Namen wie 'Piste 1' oder 'Verbindungspiste'), wir erfinden keine. zero_open_ok, weil die Bahnen nach Betriebsschluss alle geschlossen melden. Stand 14.12.2026 16:09 Uhr."
+}

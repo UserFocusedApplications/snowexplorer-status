@@ -1,0 +1,34 @@
+{
+  "id": "berwang",
+  "name": "Skiarena Berwang",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["relation/7723005"],
+  "url": "https://www.berwang.tirol/geoeffnete-anlagen",
+  "kind": "html",
+  "headers": {"Accept-Language": "de,en;q=0.8"},
+  "extract": {
+    "lifts": {
+      "rows": ".lift.item",
+      "name": [".description", "text"],
+      "status": [".status img", "@src", "status-(\\d)\\.svg"],
+      "open": ["1"],
+      "closed": ["2"],
+      "unknown": ["0"],
+      "skip": "^Lifte$"
+    },
+    "pistes": {
+      "rows": ".track.item",
+      "name": [".description", "text"],
+      "status": [".status img", "@src", "status-(\\d)\\.svg"],
+      "open": ["1"],
+      "closed": ["2"],
+      "unknown": ["0"],
+      "skip": "^Pisten$"
+    }
+  },
+  "license": "Bergbahnen Berwang, eigener Betriebsstatus",
+  "zero_open_ok": true,
+  "notes": "Betreiber-Statusseite www.berwang.tirol/geoeffnete-anlagen (Skiarena Berwang, Bergbahnen Berwang). Server-gerendertes HTML, kein JS. Status ist nur der Bildname des Status-Icons: status-1.svg ist ein gruener Haken (fill rgb(27,132,60)) = offen, status-2.svg ein rotes Kreuz (fill rgb(225,31,29)) = geschlossen; alt ist nur '1'/'2'. Lifte stehen in div.lift.item, Pisten in div.track.item, der Block 'Infrastruktur' (Hochalm, Huetten, Rodelbahn) traegt eine andere Klasse und wird nicht gelesen. Der Betreiber nennt 'zwoelf Bahnen und Lifte', listet aber 13 Zeilen inkl. Zauberteppich Thanellerbahn; die Queue zaehlt 17 OSM-Objekte (aerialway-Stationen und unbenannte Schlepper). Pisten: 31 Zeilen; kein Betreiber-Zeitstempel fuer den Status auf der Seite. Abruf 14.12.2026 ~21:00: 3/13 Lifte offen (Obere Karbahn I, Thanellerbahn, Zauberteppich), 5/31 Pisten offen - Saisonstart laut Seite 18.12.2026, daher zero_open_ok (abends schaltet das Board alles auf geschlossen)."
+}
