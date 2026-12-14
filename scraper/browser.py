@@ -76,6 +76,22 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
                 page.wait_for_load_state("networkidle", timeout=timeout_ms)
         except PlaywrightTimeout:
             pass
+        # Some boards fill their table in bursts (ORDA): wait_for fires on the first row and the
+        # rest arrives afterwards, and the render then reads a half-filled page. Wait until the
+        # count of rows stops changing, capped at a few seconds.
+        try:
+            page.evaluate(
+                """async () => {
+                    let last = -1, stable = 0;
+                    for (let i = 0; i < 20 && stable < 3; i++) {
+                        const n = document.querySelectorAll('tr, li').length;
+                        if (n === last) { stable++; } else { stable = 0; last = n; }
+                        await new Promise(r => setTimeout(r, 250));
+                    }
+                }"""
+            )
+        except Exception:
+            pass
         if scroll:
             page.evaluate(
                 """async () => {
