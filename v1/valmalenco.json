@@ -11,19 +11,19 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-14",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-14T20:27:24+00:00",
+  "validUntil": "2026-12-21T20:27:24+00:00",
   "source": {
     "name": "Valmalenco Bernina",
-    "url": "https://liftradar.eu/json/it/valmalenco.details.json",
+    "url": "https://cpsnetxml.feratel.com/cpsnet20/internet/?id=FINET,160,100,",
     "provider": "snowexplorer-status",
-    "license": "LiftRadar (liftradar.eu), CC BY 4.0 – Aggregatdaten (Attribution im Info-Screen erforderlich)"
+    "license": "Betreiberbericht (Feratel-cpsnet-Feed des Betreibers Valmalenco/F.A.B. S.r.l.)"
   },
   "counts": {
     "open": 7,
-    "closed": 1,
+    "closed": 2,
     "unknown": 0,
-    "total": 8
+    "total": 9
   },
   "lifts": [
     {
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "cable_car"
+      "liftType": "Tragseilbahn, Pendelbahn"
     },
     {
       "id": "valmalenco-1",
@@ -40,7 +40,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "funicular"
+      "liftType": "Standseilbahn"
     },
     {
       "id": "valmalenco-2",
@@ -48,7 +48,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-3",
@@ -56,7 +56,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-4",
@@ -64,7 +64,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-5",
@@ -72,7 +72,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "2er Sesselbahn"
     },
     {
       "id": "valmalenco-6",
@@ -80,7 +80,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-7",
@@ -88,140 +88,274 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "4er Sesselbahn"
+    },
+    {
+      "id": "valmalenco-8",
+      "name": "L S.Antonio",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "2er Sesselbahn"
     }
   ],
   "pisteCounts": {
-    "open": 12,
-    "closed": 6,
+    "open": 14,
+    "closed": 22,
     "unknown": 0,
-    "total": 18
+    "total": 36
   },
   "pistes": [
     {
       "id": "valmalenco-p0",
       "name": "1 Nana Sasso Alto",
-      "kind": "difficult",
+      "kind": "Piste schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p1",
       "name": "1 Sasso Alto - Palu",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p2",
       "name": "1 Bocchel del Torno",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p3",
       "name": "4 Thoeni",
-      "kind": "difficult",
+      "kind": "Piste schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p4",
       "name": "2 Dosso dei Vetti",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p5",
       "name": "2 Dosso dei Vetti",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p6",
       "name": "2 Pista Allenamenti",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p7",
       "name": "3 Barchi",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p8",
       "name": "3 Barchi",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p9",
       "name": "4 Prati Pedrana",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p10",
       "name": "5 Del Dosso",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p11",
       "name": "5 Del Dosso Blu",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p12",
       "name": "5 Del Dosso nera",
-      "kind": "difficult",
+      "kind": "Piste schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p13",
       "name": "6 Primavera 1",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p14",
       "name": "6 Primavera 2",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p15",
       "name": "6 Primavera 3",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p16",
       "name": "6 Baby",
-      "kind": "easy",
+      "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p17",
       "name": "7 Plateau",
-      "kind": "intermediate",
+      "kind": "Piste mittel",
       "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p18",
+      "name": "10 In Allestimento",
+      "kind": "Piste leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p19",
+      "name": "13 Skiweg Ascensore",
+      "kind": "Piste leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p20",
+      "name": "13 Skiweg Alpe palu",
+      "kind": "Piste schwer",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p21",
+      "name": "S1 Soft Trail",
+      "kind": "Piste sehr leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p22",
+      "name": "S2 Trail delle Valli",
+      "kind": "Piste leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p23",
+      "name": "S3 Piazzo Trail",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p24",
+      "name": "S3 Prabellino",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p25",
+      "name": "S3 European DH 1+2",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p26",
+      "name": "S3 Cournasc - Lanzada",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p27",
+      "name": "XC Cross Country trail",
+      "kind": "allgemeine Route (Wandern, etc.)",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p28",
+      "name": "S2 Intro",
+      "kind": "Piste leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p29",
+      "name": "S2+ Boletus",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p30",
+      "name": "S2+ Bioline",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p31",
+      "name": "S3 En Paluetto",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p32",
+      "name": "S3 En Piazzetto",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p33",
+      "name": "S3 En Giuel",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p34",
+      "name": "S3 First Lady",
+      "kind": "Piste mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "valmalenco-p35",
+      "name": "XC Anello lago trail",
+      "kind": "Piste leicht-mittel",
+      "status": "closed",
       "reportedAt": null
     }
   ]
