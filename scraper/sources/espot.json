@@ -16,6 +16,7 @@
   "zero_open_ok": true,
   "license": "Betreiberbericht FGC / Pirineu365 (Espot, api.pirineu365.cat)",
   "extract": {
+    "updated": "data.updated",
     "lifts": {
       "root": "data.skilifts.items",
       "name": "name",
@@ -49,6 +50,5 @@
       ]
     }
   },
-  "updated": "data.updated",
   "notes": "Betreiber-API des eigenen Pirineu365-Webauftritts (FGC, Station 18 = Espot): /api/v1/web/stations/18/report liefert den Infoneu-Bericht als JSON, dieselbe Quelle, aus der pirineu365.cat/ca/espotesqui/en-directe/infoneu/ seine Tabellen (Pistes / Remuntadors) clientseitig füllt. Die HTML-Tabellen der Seite enthalten nur Platzhalterzeilen ('-'); die API ist maschinenlesbar. Lifte data.skilifts.items (5: Cinta transportadora, Telecadira desembragable, Teleesquí), Pisten data.skislopes.items (22, Typen Verda/Blava/Vermella/Negra). Kopfzähler der API am 14.12.2026 08:35: Remuntadors 3/5, Pistes 2/22 — deckt sich mit den Zeilen. updated ist die Betreiberzeit. open_status: open/closed, alles andere (pending) bleibt unknown. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten alles als geschlossen führt."
 }
