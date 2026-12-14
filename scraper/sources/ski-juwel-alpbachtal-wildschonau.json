@@ -5,7 +5,8 @@
   "country": "at",
   "timezone": "Europe/Vienna",
   "osmIDs": [
-    "relation/14300493"
+    "relation/14300493",
+    "way/642536248"
   ],
   "url": "https://skijuwel.com/de/winter/lifte-und-pisten/lift-und-pistenstatus",
   "kind": "html",
@@ -60,5 +61,5 @@
   },
   "zero_open_ok": true,
   "license": "Ski Juwel Alpbachtal Wildschönau — operator's own lift and piste status page (skijuwel.com)",
-  "notes": "Server-rendered HTML, no JavaScript needed: one page carries the whole resort (Alpbachtal and Wildschönau). Three tables matter. (1) The 'Anlagen' table (#Anlagen) lists 43 lifts with columns Status | Name | Typ; the status cell holds no text, only a span whose class ends in table__status--open or table__status--closed, so the rule reads @class and matches the class name. (2) The piste table has no id and columns Status | Typ | Name | Nummer, so its rows are recognised by the only cell of class slope__table-cell (the difficulty cell) — 80 rows, difficulty read from slope-difficulty--red/blue/black. (3) An unlabelled two-column table (4th div.table--scroll, under the Highlights heading) adds Böglerlift and Schießhüttllift; the operator counts them in its own 'Lifte 21 / 45' banner (43 + 2 = 45), so they are included via nth-of-type(4). Do not read the hero tiles (Talabfahrt, Verbindungsbahn): both are already rows in the tables. zero_open_ok is set because the lifts stop between 16:30 and 17:00 (Betriebs- und Öffnungszeiten page), so an evening run is legitimately all-closed. No operator timestamp is published on this page, so 'updated' is omitted. The queue's 23 lifts / 424 pistes are the OSM count; the operator lists 45 lift rows and 80 piste rows."
+  "notes": "Server-rendered HTML, no JavaScript needed: one page carries the whole resort (Alpbachtal and Wildschönau). Three tables matter. (1) The 'Anlagen' table (#Anlagen) lists 43 lifts with columns Status | Name | Typ; the status cell holds no text, only a span whose class ends in table__status--open or table__status--closed, so the rule reads @class and matches the class name. (2) The piste table has no id and columns Status | Typ | Name | Nummer, so its rows are recognised by the only cell of class slope__table-cell (the difficulty cell) — 80 rows, difficulty read from slope-difficulty--red/blue/black. (3) An unlabelled two-column table (4th div.table--scroll, under the Highlights heading) adds Böglerlift and Schießhüttllift; the operator counts them in its own 'Lifte 21 / 45' banner (43 + 2 = 45), so they are included via nth-of-type(4). Do not read the hero tiles (Talabfahrt, Verbindungsbahn): both are already rows in the tables. zero_open_ok is set because the lifts stop between 16:30 and 17:00 (Betriebs- und Öffnungszeiten page), so an evening run is legitimately all-closed. No operator timestamp is published on this page, so 'updated' is omitted. The queue's 23 lifts / 424 pistes are the OSM count; the operator lists 45 lift rows and 80 piste rows. Zusatz-osmID way/642536248 (Polygon \"Niederau (Wildschönau)\"): der Ski-Juwel-Bericht fuehrt die Niederauer Lifte selbst (Markbachjochbahn, Lanerköpflbahn, Riedmannlift I/II). Damit schliesst das Gebietsblatt Niederau an dieser Quelle (Regel: eine Gruppenquelle, die die Lifte des Teilgebiets selbst fuehrt, traegt dessen osmID)."
 }
