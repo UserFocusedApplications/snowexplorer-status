@@ -1,0 +1,80 @@
+{
+  "id": "corralco",
+  "name": "Corralco",
+  "scope": "Araucanía, Chile — Corralco Mountain & Ski Resort (Lonquimay, 1 450–2 000 m)",
+  "country": "cl",
+  "timezone": "America/Santiago",
+  "osmIDs": [
+    "way/1412281678"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=corralco&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,es;q=0.8,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='GONDOLA'], img.img_type[src*='ROPE_TOW'], img.img_type[src*='CABLE_CAR'], img.img_type[src*='TRAM'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin neige & ouvertures, Corralco (Lumiplan) — rapport officiel de l'exploitant",
+  "notes": "Offizielles Lumiplan-Bulletin des chilenischen Resorts Corralco, station=corralco, isSoir=false, serverseitig gerendert (gleiche Technik wie val-d-allos-la-foux.json / les-saisies.json). Die Seite führt zwei Blöcke: 'Remontées Mécaniques' und 'Pistes et activités'; unterschieden wird über img.img_type: Lifte = CHAIRLIFT (3: Cornisa, Volcán, Volcán Express), SURFACE_LIFT (4: Coloradito, Cruce, Cumbre, Navidad), MAGIC_CARPET (1: Escuelita) = 8 Anlagen; Pisten = DOWNHILL_SKIING_* = 30 (11 grün, 8 blau, 5 rot, 6 schwarz). Ein MOUNTAIN_RESTAURANT-Eintrag im selben Block wird durch beide Filter ausgeschlossen. Kopfzähler der Seite: 0/8 Lifte und 30/30 Pisten (am 14.12.2026 15:46 Ortszeit sind alle 8 Lifte geschlossen, alle 30 Pisten offen; die Saison läuft, Betriebszeiten 08:00–13:00). Status opened offen; closed/out_period/on_hold geschlossen; scheduled/delayed unbekannt. Queue zählt 10 OSM-Liftobjekte, der Betreiber führt 8. zero_open_ok wegen Betriebsschluss."
+}
