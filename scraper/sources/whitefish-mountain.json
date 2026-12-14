@@ -1,0 +1,29 @@
+{
+  "id": "whitefish-mountain",
+  "name": "Whitefish Mountain Resort",
+  "scope": "Montana, USA — Whitefish Mountain Resort",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1388573249"],
+  "url": "https://skiwhitefish.com/snowreport",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.wmr-lift-section",
+      "name": ["div.wmr-accordion-header span", "text"],
+      "status": ["img.wmr-lift-status-img", "@alt"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    },
+    "pistes": {
+      "rows": "div.wmr-run-row",
+      "name": ["p.wmr-run-name", "text"],
+      "status": ["img.wmr-status-img", "@alt"],
+      "open": ["Open"],
+      "closed": ["Closed"]
+    }
+  },
+  "license": "Whitefish Mountain Resort — Snow Report (wmr snow report plugin)",
+  "notes": "Die Snowreport-Seite rendert Lifte als div.wmr-lift-section mit dem Namen im Header-Span (Chair 1 - Big Mountain Express) und dem Status als alt des img.wmr-lift-status-img (Open/Closed, src /assets/is_open.svg bzw. is_closed). Pisten stehen darunter in div.wmr-run-row mit p.wmr-run-name; ihr Status ist alt am img.wmr-status-img in wmr-col-status. Die Zusammenfassung oben (Open 25) ist eine Zahl, kein Status und wird nicht gelesen."
+}
