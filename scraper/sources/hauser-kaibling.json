@@ -1,0 +1,34 @@
+{
+  "id": "hauser-kaibling",
+  "name": "Hauser Kaibling",
+  "scope": "Haus im Ennstal, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": ["way/341898611"],
+  "url": "https://www.hauser-kaibling.at/de/info-service/bergbericht/hauser-kaibling_resort_6323",
+  "kind": "html",
+  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.8" },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.lift-status-area tr.table-area__table-row--facilities",
+      "name": ["div.table-area__lift-item-title", "text"],
+      "status": ["span.table-area__status-icon", "@class"],
+      "open": ["table-area__indicator--open"],
+      "closed": ["table-area__indicator--closed"],
+      "unknown": ["table-area__indicator--maintenance"],
+      "skip": "^Skischaukel"
+    },
+    "pistes": {
+      "rows": "section.slope-status-area tr.table-area__table-row",
+      "name": ["td:last-child", "text"],
+      "status": ["span.table-area__indicator", "@class"],
+      "kind": ["span.table-area__category", "@class", "table-area__category--([a-z]+)"],
+      "open": ["table-area__indicator--open"],
+      "closed": ["table-area__indicator--closed"],
+      "unknown": ["table-area__indicator--maintenance"]
+    }
+  },
+  "license": "Hauser Kaibling / Ski amadé — Bergbericht (Betreibermeldung, hauser-kaibling.at)",
+  "notes": "Same feratel 'facilities-detail' board as planai-hochwurzen: hauser-kaibling.at/de/info-service/bergbericht lists the resort pages and the detail page hauser-kaibling_resort_6323 carries the lift table (section.lift-status-area, 15 rows) and the piste table (section.slope-status-area, 24 rows) server-rendered with no JS. Status only in the icon class table-area__indicator--open|--closed|--maintenance; piste colour in span.table-area__category--green|blue|red|black. Row 1 of the lift table is the 'Skischaukel Schladming' link, skipped like in planai-hochwurzen, leaving 14 lifts and matching the queue's 14 OSM objects. The piste table lists some runs twice (3 Höfi-Abfahrt as blue and red, 4 Weltcup-Abfahrt red and blue, 6 Die Schönste black and blue) — the operator's own rows, kept as published. zero_open_ok because the board goes all-closed outside operating hours. Queue way/341898611 is landuse=winter_sports Hauser Kaibling at 47.4237/10.7521, matching Haus im Ennstal."
+}
