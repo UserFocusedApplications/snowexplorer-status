@@ -1,0 +1,37 @@
+{
+  "id": "rogla",
+  "name": "Rogla",
+  "scope": "Zreče, Štajerska, Slowenien",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": ["way/1577841752"],
+  "url": "https://api.unitur.eu/Front/SnowConditions/GetConditions/rogla",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "Basic d2ViOnRlc3QxMjM="
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "items.0.modified",
+    "lifts": {
+      "root": "items[*].devices",
+      "name": "name",
+      "status": "dailyOperation",
+      "filter": { "categoryName": ["Naprave"] },
+      "open": ["1"],
+      "closed": ["0"]
+    },
+    "pistes": {
+      "root": "items[*].devices",
+      "name": "name",
+      "status": "dailyOperation",
+      "filter": { "categoryName": ["Proge"] },
+      "open": ["1"],
+      "closed": ["0"]
+    }
+  },
+  "license": "Naprave in proge / SnowConditions, Rogla — Unitur (api.unitur.eu)",
+  "notes": "Die Seite rogla.eu ist eine React-SPA; ihr App-Bundle nennt die API https://api.unitur.eu/Front/SnowConditions/GetConditions/rogla mit Basic-Auth web:test123 (d2ViOnRlc3QxMjM=). Antwort: items[0].devices mit categoryName 'Naprave' (12 Lifte) und 'Proge' (16 Pisten), Status als Boolean dailyOperation (true = heute in Betrieb), Name = name, Schwierigkeit = trackDifficulty (1/2/3). Weitere Kategorien (Koče in restavracije, Tekaške proge, Adrenalinski spusti, Dodatna ponudba) werden per filter ausgeschlossen. Gelesen am 14.12.2026: alle dailyOperation false (Vorsaison) → zero_open_ok; der Feed aktualisiert sich mit dem Saisonstart. Queue zählt 13 OSM-Objekte."
+}
