@@ -1,0 +1,33 @@
+{
+  "id": "mitterdorf-almberg",
+  "name": "Mitterdorf - Almberg",
+  "scope": "Mitterfirmiansreut, Bayerischer Wald, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/396128219"
+  ],
+  "url": "https://www.mitterdorf.info/",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<i class=\"(?P<status>green|orange|red)[^\"]*\"[^>]*></i>\\s*(?P<name>(?![^<]*(?:–|loipe|Runde))[^<]+)(?:<br>|</div>)",
+      "flags": "s",
+      "open": [
+        "green"
+      ],
+      "closed": [
+        "red"
+      ],
+      "unknown": [
+        "orange"
+      ]
+    }
+  },
+  "license": "Lift- und Loipenstatus, Mitterdorf - Dein Almberg Erlebnis (Betreiberbericht)",
+  "notes": "Betreiberseite mitterdorf.info, serverseitig gerendert (WordPress/Elementor, curl genuegend). Die Statusliste 'Lifte in Betrieb' ist div.lift-status-list: je Anlage ein <i class=\"green|orange|red ...\"></i> mit dem Namen als Textknoten und <br> dahinter; Legende der Seite: green = geöffnet, red = geschlossen, orange = in Vorbereitung (bleibt unknown). Kopfzeile der Seite zeigt 'Lifte 4 / 8'; die Liste fuehrt genau 8 Anlagen, davon heute 4 gruen, 2 orange (Große Almbergbahn, Babylift) und 2 rot (Kißlingerlift, Förderband Rodelbahn). Die beiden weiteren Statuslisten derselben Seite (div.loipe-status-list = Loipen, div.trail-status-list = Winterwanderwege) haben dieselben Icons und werden per Negativ-Lookahead im Namensmuster (Namen mit – / loipe / Runde) entfernt — skip greift bei kind text nicht. Pisten sind auf der Seite nur als Plan/Bild vorhanden, keine Pistenstatusliste — daher bewusst ohne Pisten. Queue nennt 16 Lifte; der Betreiber fuehrt 8 (inkl. JuniorSkiZirkus und Förderband Rodelbahn)."
+}
