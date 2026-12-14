@@ -1,0 +1,46 @@
+{
+  "id": "cairngorm-mountain",
+  "name": "Cairngorm Mountain",
+  "scope": "Aviemore, Highlands, Scotland",
+  "country": "gb",
+  "timezone": "Europe/London",
+  "osmIDs": [
+    "way/1547698360"
+  ],
+  "url": "https://www.cairngormmountain.co.uk/mountain-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.special-report-table tr:has(td)",
+      "context": {
+        "selector": "h2",
+        "contains": "Lift Status"
+      },
+      "name": ["td:nth-of-type(1) b", "text"],
+      "status": ["td:nth-of-type(2) span", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Expected", "Opening", "Closing", "On Hold", "Scheduled"]
+    },
+    "pistes": {
+      "rows": "table.special-report-table tr:has(td)",
+      "context": {
+        "selector": "h2",
+        "contains": "Run Status"
+      },
+      "name": ["td:nth-of-type(1) b", "text"],
+      "status": ["td:nth-of-type(2) span", "text"],
+      "kind": ["td:nth-of-type(3)", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "unknown": ["Expected", "Opening", "Closing", "On Hold", "Scheduled"]
+    }
+  },
+  "license": "Cairngorm Mountain – Mountain Report (cairngormmountain.co.uk)",
+  "notes": "Betreiberseite mountain-report, serverseitig gerendert. Drei Tabellen derselben Klasse table.special-report-table (Lift Status, Run Status, Activity Status) — getrennt ueber die jeweils darueber stehende h2 per context (selector h2, contains 'Lift Status' / 'Run Status'). Lifte 13 Zeilen (Funicular, 2 Snowbadger Carpet, Polar Express Trainer Lift, Fiacaill Ridge Poma, Day Lodge Poma, Sunkid Tow, Coire Cas T-bar, M1 Poma, Ptarmigan T-Bar, Coire Na Ciste T-Bar, West Wall Poma, Car Park T-Bar); die Queue zaehlt 14 OSM-Objekte, der Betreiber fuehrt 13. Pisten 35 Zeilen (Snowbadger Learners 1/2, Car Park Run, ... West Wall, Aonach Bowl, ...), Schwierigkeit aus Spalte 3 (Easy/Intermediate/Difficult/Expert). Status nur im span.open/span.closed der zweiten Spalte. Abruf 14.12.2026: 1/13 Lifte offen (Funicular), 0/35 Pisten. zero_open_ok, weil das schottische Gebiet ausserhalb der Betriebszeiten und bei Schneemangel alles auf Closed setzt."
+}
