@@ -1,0 +1,97 @@
+{
+  "id": "alpe-du-grand-serre",
+  "name": "L'Alpe du Grand Serre",
+  "scope": "Matheysine, Isère, Auvergne-Rhône-Alpes, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/549108702"
+  ],
+  "url": "https://carte.matheysine-tourisme.com/fr/domaine-skiable/alpe-du-grand-serre",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.4",
+    "X-Return-Format": "html"
+  },
+  "lifts_urls": [
+    "https://r.jina.ai/https://carte.matheysine-tourisme.com/fr/domaine-skiable/alpe-du-grand-serre"
+  ],
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.ski-trail-connection:has(a.ski-trail-connection__title[href*='/remontees-mecaniques/'])",
+      "name": [
+        "a.ski-trail-connection__title",
+        "text"
+      ],
+      "status": [
+        "span.realtime-opening-label__label",
+        "text"
+      ],
+      "kind": [
+        "use",
+        "@href",
+        "#i-([a-z-]+)"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé",
+        "domaine fermé",
+        "hors période",
+        "arrêt"
+      ],
+      "unknown": [
+        "aucune information",
+        "ouverture",
+        "préparation",
+        "prévue",
+        "retardé",
+        "prévision"
+      ]
+    },
+    "pistes": {
+      "rows": "div.ski-trail-connection:has(a.ski-trail-connection__title[href*='/pistes-de-ski/'])",
+      "name": [
+        "a.ski-trail-connection__title",
+        "text"
+      ],
+      "status": [
+        "span.realtime-opening-label__label",
+        "text"
+      ],
+      "kind": [
+        "use",
+        "@href",
+        "#i-difficultylevel-(\\d)"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé",
+        "domaine fermé",
+        "hors période",
+        "arrêt"
+      ],
+      "unknown": [
+        "aucune information",
+        "ouverture",
+        "préparation",
+        "prévue",
+        "retardé",
+        "prévision"
+      ]
+    },
+    "snow": {
+      "valley": "Bas de la station\\s*\\d+\\s*m\\s*(\\d+)\\s*cm",
+      "mountain": "Haut de la station\\s*\\d+\\s*m\\s*(\\d+)\\s*cm"
+    }
+  },
+  "license": "Carte interactive des ouvertures de pistes, Office de Tourisme de Matheysine (Resalocal) — rapport officiel du domaine de l'Alpe du Grand Serre",
+  "notes": "Operator's own live board is the Resalocal interactive ski map embedded on the Matheysine tourism office page https://www.matheysine-tourisme.com/fr/alpedugrandserre/activites/en-hiver/ski-snowboard/infos-neige-pistes/ (the old static 'infos-pistes' URL now redirects to the ticket page; the current page iframes https://carte.matheysine-tourisme.com/fr/domaine-skiable/alpe-du-grand-serre). Both the map and its JSON API realtime.resalocal.com sit behind a Cloudflare managed challenge that rejects urllib and headless Playwright with 403 'Just a moment...', so the SSR HTML is fetched through the r.jina.ai reader with X-Return-Format: html (same workaround as pats-peak; engine_needs below). Structure: each row is div.ski-trail-connection with an anchor a.ski-trail-connection__title; the href separates lifts (/fr/remontees-mecaniques/…) from pistes (/fr/pistes-de-ski/…), the name is the anchor text, the status only in span.realtime-opening-label__label ('Domaine fermé', 'Fermé', in season presumably 'Ouvert' etc.), the icon in use/@href carries the type (#i-chairlift, #i-ski-lift; piste colour as #i-difficultylevel-1..4 = green/blue/red/black). OSM: way/549108702 is landuse=winter_sports name='L'Alpe du Grand Serre', bbox 44.9881-45.0273 / 5.8261-5.8640 matching the queue centre 45.008183/5.845568; the polygon has no members, the lifts are separate ways inside. Checked 15/12/2026: board is pre-season and reports 'Domaine fermé' for all rows; winter map lists 13 lifts (3 chairlifts, 10 drags) and 39 pistes. The operator FAQ and the queue say 14 lifts (3 télésièges + 11 téléskis); the missing one is TSF BLACHE, which the Resalocal data files under the separate bike-park map (https://carte.matheysine-tourisme.com/fr/domaine-skiable/alpe-du-grand-serre-bike-park, one lift, realtime API status 500 'Aucune information') and which therefore has no status published on the winter board — reported here as the board publishes it (13 lifts), not padded to 14. Snow: the map prints 'Bas de la station 1367m 0cm / Haut de la station 2184m 0cm' (state snow_level 0/0); same 0 cm/0 cm on the tourism page. zero_open_ok because the domain reports 'Domaine fermé' outside operating hours and before the 19/12/2026 season opening.",
+  "engine_needs": [
+    "Cloudflare: carte.matheysine-tourisme.com and realtime.resalocal.com answer urllib and headless Playwright with a 403 managed challenge ('Just a moment...'), including robots.txt and static /_nuxt assets. This source reads the operator's server-rendered map HTML through the r.jina.ai reader with X-Return-Format: html (like pats-peak); a Cloudflare-capable fetch would remove the third-party reader dependency. The underlying API https://realtime.resalocal.com/api/v1/groups/ags returns the 53 item names/status codes as JSON (visible through the same reader) but carries no lift/piste type field."
+  ]
+}

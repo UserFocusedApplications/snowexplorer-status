@@ -1,0 +1,67 @@
+{
+  "id": "jarvsobacken",
+  "name": "Järvsöbacken",
+  "scope": "Järvsö, Hälsingland, Schweden",
+  "country": "se",
+  "timezone": "Europe/Stockholm",
+  "osmIDs": [
+    "way/1355210065"
+  ],
+  "url": "https://www.jarvsobacken.se/backtuellt/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:has(th:-soup-contains(\"Lift\")) tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "Öppen",
+        "öppna"
+      ],
+      "closed": [
+        "Stängd",
+        "Stängt"
+      ],
+      "unknown": [
+        "Öppnar",
+        "Snötillverkning"
+      ],
+      "skip": "^Rullband"
+    },
+    "pistes": {
+      "rows": "table:has(th:-soup-contains(\"Backe\")) tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "Öppen",
+        "öppna"
+      ],
+      "closed": [
+        "Stängd",
+        "Stängt"
+      ],
+      "unknown": [
+        "Öppnar",
+        "Snötillverkning"
+      ]
+    }
+  },
+  "license": "Järvsöbacken AB — Järvsöbacken just nu (Betreiberbericht)",
+  "notes": "Betreiberseite jarvsobacken.se/backtuellt/ ('Järvsöbacken just nu – om nedfarter och liftar', WordPress/Avada, serverseitig gerendert) führt zwei Tabellen mit identischer Klasse (div.table-2.awb-table) und identischer Spaltenzahl (Nr | Name | Prognos): Lifte (10 Zeilen A–J) und Pisten (25 Zeilen 1–25, inkl. Järvsö Snowpark und Pulkabacken = die vom Betreiber genannten 25 nedfarter). Die Regel trennt sie über die Kopfzelle th 'Lift' bzw. 'Backe' per :-soup-contains. Statuswerte der Spalte 'Prognos': 'Öppen', 'Öppen från …' und 'Alla fem öppna' (offen), 'Stängd' (zu), 'Öppnar <Datum>', 'Öppnar delvis …' und 'Snötillverkning' (unknown; 'Öppnar' steht in unknown, damit öppna nicht als offen zählt). Die Zeile 'I Rullband (5 st)' fasst fünf Förderbänder in einer Zeile zusammen und wird per skip entfernt; übrig bleiben die neun vom Betreiber genannten Lifte A–H und J. Die Kopfzähler auf derselben Seite (Liftar 9/9, Rullband 5/5, Nedfarter 16/25) sind am 14.12.2026 der Ausblick auf die am 18.12. startende Saison und werden nicht gelesen. Schneewerte: 'Snödjup Pist: 80 cm / Natur: 10 cm' im Zählerblock; die Heuristik schreibt depthCm 80 (Pistwert). In der Vorsaison (Stand 15.12.2026) steht in allen Zeilen 'Öppnar 18 december' bzw. 'Snötillverkning' → unknown; zero_open_ok, weil das Gebiet nach Betriebsschluss und in der Vorsaison komplett zu ist. In-Season-Beleg (Wayback 15.02.2026): alle neun Lifte 'Öppen', Pisten 'Öppen'. Queue zählt 13 OSM-Objekte, der Betreiber nennt 9 Lifte plus 5 Rullband."
+}
