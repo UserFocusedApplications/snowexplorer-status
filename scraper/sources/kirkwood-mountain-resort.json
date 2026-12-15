@@ -1,0 +1,74 @@
+{
+ "id": "kirkwood-mountain-resort",
+ "name": "Kirkwood Mountain Resort",
+ "scope": "California, USA",
+ "country": "us",
+ "timezone": "America/Los_Angeles",
+ "osmIDs": [
+  "way/319472357"
+ ],
+ "url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+ "kind": "browser",
+ "wait_for": ".liftStatus__lifts__row",
+ "scroll": true,
+ "zero_open_ok": true,
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "extract": {
+  "lifts": {
+   "rows": ".liftStatus__lifts__row",
+   "name": [
+    ".liftStatus__lifts__row__title",
+    "text"
+   ],
+   "status": [
+    "[class*='icon-status-']",
+    "@class"
+   ],
+   "kind": [
+    ".sr-only",
+    "text"
+   ],
+   "open": [
+    "icon-status-open"
+   ],
+   "closed": [
+    "icon-status-closed"
+   ],
+   "unknown": [
+    "icon-status-scheduled",
+    "icon-status-hold"
+   ]
+  },
+  "pistes": {
+   "rows": ".trailStatus__trails__row",
+   "name": [
+    ".trailStatus__trails__row--name",
+    "text"
+   ],
+   "status": [
+    "[class*='icon-status-']",
+    "@class"
+   ],
+   "kind": [
+    ".trailStatus__trails__row--icon:nth-of-type(2)",
+    "@class",
+    "icon-status-([a-z]+)"
+   ],
+   "open": [
+    "icon-status-open"
+   ],
+   "closed": [
+    "icon-status-closed"
+   ],
+   "unknown": [
+    "icon-status-scheduled",
+    "icon-status-hold"
+   ],
+   "skip": "^(?:\\*|Caples - |Schneider-|Uphill Access)"
+  }
+ },
+ "license": "Kirkwood Mountain Resort lift and terrain status",
+ "notes": "Kirkwood Mountain Resort (Kirkwood, Alpine County, CA) - a Vail Resorts property, live status page on kirkwood.com. Plain HTTP gets Vail's 1 867-byte Akamai block, so kind browser with wait_for on .liftStatus__lifts__row is required (never networkidle). The page renders the full Vail FR.TerrainStatusFeed board (the earlier board-families note describing Kirkwood as counter-only was a stale pre-season snapshot). Lifts: 12 rows in .liftStatus__lifts__row - #2 Caples Crest, #3 Iron Horse, #4 Sunrise, #6 Cornice Express, #1 Snowkirk, #5 Solitude, #10 The Wall, #11 The Reut, #7 TC Express, #9 Bunny, #12 Ski School Magic Carpet, #13 Public Magic Carpet; the page's own counter reads '0 / 13 Lifts Open' and every row is icon-status-scheduled at capture (pre-season), so the 13th lift has no row on the page. The queue's 13 is an OSM object count. State is the first [class*='icon-status-'] match (icon-status-open / -closed / -scheduled / -hold); the second icon is the lift type (icon-lift-quad etc.) and is skipped by the icon-status- prefix; lift type comes from the first .sr-only ('triple', 'quad', 'double', 'conveyor'), the second .sr-only is the bare status word. Pistes: 111 rows across five panels (Frontside 55, Backside 18, Timber Creek 13, Bowls 5, Cross Country Center 20); the skip regex drops the 20 Cross Country Center rows (Expedition Kirkwood XC trail systems, 'Caples - ...', 'Schneider-...' and 'Uphill Access'), leaving 91 alpine rows while the page counter reads '83 / 84 trails Open' (the operator's 84 excludes the six bowls and the race course). Difficulty comes from the second trail icon: beginner / intermediate / mostdifficult / expert. Snow: page header prints '0in 24 Hour Snowfall 0cm 24 Hour Snowfall 30in Base Depth 76cm Base Depth'; the generic reader extracts newCm=0 and depthCm=76 from the cm values."
+}

@@ -1,0 +1,72 @@
+{
+ "id": "whiteface-mountain",
+ "name": "Whiteface Mountain",
+ "scope": "Adirondacks, New York, USA",
+ "country": "us",
+ "timezone": "America/New_York",
+ "osmIDs": [
+  "way/428125408"
+ ],
+ "url": "https://whiteface.com/mountain/conditions/",
+ "kind": "browser",
+ "wait_for": "div.conditions-data-row.lifts-row",
+ "zero_open_ok": true,
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "div.conditions-data-row.lifts-row",
+   "name": [
+    ".lift-name",
+    "text"
+   ],
+   "status": [
+    ".lift-icon img",
+    "@src"
+   ],
+   "kind": [
+    ".lift-type img",
+    "@alt",
+    "Icon for (.+)"
+   ],
+   "open": [
+    "icon-open"
+   ],
+   "closed": [
+    "icon-closed"
+   ],
+   "unknown": [
+    "icon-on-hold"
+   ],
+   "skip": "Gondola Ride"
+  },
+  "pistes": {
+   "rows": "div.trails-mountain-area:not(.trails-mountain-area-terrain-parks) div.conditions-data-row.trails-row",
+   "name": [
+    ".trail-name",
+    "text"
+   ],
+   "status": [
+    ".trail-icon img",
+    "@src"
+   ],
+   "kind": [
+    ".trail-type img",
+    "@alt",
+    "Icon for (.+)"
+   ],
+   "open": [
+    "icon-open"
+   ],
+   "closed": [
+    "icon-closed"
+   ],
+   "unknown": [
+    "icon-on-hold"
+   ]
+  }
+ },
+ "license": "Whiteface Mountain conditions report",
+ "notes": "Whiteface Mountain (Wilmington, Adirondacks, NY) – operator is ORDA (Olympic Regional Development Authority), site whiteface.com, same WordPress plugin orda-conditions as gore-mountain. Cloudflare answers curl with 'Just a moment'; Playwright passes and the page is server-rendered, so kind browser with wait_for on the first lifts-row. The lift table has 12 div.conditions-data-row.lifts-row rows; the 12th is 'Cloudsplitter Gondola Ride | Winter' (the scenic gondola ride product, not a lift) and is dropped with skip 'Gondola Ride', leaving the 11 lifts the operator counts (header 'Lifts 0 of 11'; mountain-stats page lists 1 gondola, 2 high-speed detachable quads, 3 fixed quads, 1 triple, 2 doubles, 2 conveyor lifts): Cub Carpet, Coyote Carpet, Freeway, Little Whiteface, Lookout Mountain, Warhorse, Face Lift, Summit Quad, Falcon Flyer, The Notch, Cloudsplitter Gondola. Status is only the icon file name in .lift-icon img/@src (icon-open.svg / icon-closed.svg / icon-on-hold.svg; 'On Hold' -> unknown). Pistes: the operator counts 97 trails ('Trails 0 of 97'; mountain-stats page 'Total number of trails: 97'). The board prints 106 trail rows in 8 area panels (Main Valley Area 17, Lower Mountain 9, Bear Den Mountain 10, Little Whiteface 28, Lookout Mountain 4, Whiteface Summit 20, Terrain Parks 6, Glades and Slides 12). The 6 Terrain Parks rows repeat trail names already listed under Lower Mountain / Bear Den Mountain (Bear, Mixing Bowl, Wolf, Wolf Run, Flying Squirrel, Round-a-bout) with the same difficulty icons – a plugin duplication, excluded by the rows selector :not(.trails-mountain-area-terrain-parks). 100 rows are reported; the remaining 3-row gap to the operator counter is not explained on the page (likely The Slides, Slide Out, Slide View Glades). Difficulty from .trail-type img/@alt (Easier / More Difficult / Most Difficult / Expert Only). zero_open_ok is set: at capture (15 Dec 2026, 03:23 ET; the board's report stamp read 'Updated: 7:07 AM, December 14, 2026') all 11 lifts and 100 pistes read closed and the header showed 0 of 11 lifts, 0 of 97 trails; the notice said Whiteface was closed Monday 14 Dec and planned to reopen Tuesday 15 Dec. Snow is printed in inches only (Base Depth 10-30 in, Season Total 9 in, Snowfall past 24 hrs 0 in, last 7 days 1 in) and the page prints no cm, so no snow key is written. The board's report stamp ('Updated: 7:07 AM, December 14, 2026') is not wired as updated: the engine's _strip_prose removes the 'AM' token before parsing, so normalise_timestamp returns None for this time-first month-first shape; leaving operatorUpdatedAt null is the honest reading rather than a date-only stamp. Queue way/428125408 is tagged landuse=winter_sports, name Whiteface Mountain Ski Center, website whiteface.com; its centre 44.373783/-73.877938 reverse-geocodes to Wilmington, Essex County, New York (America/New_York)."
+}

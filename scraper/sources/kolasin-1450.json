@@ -1,0 +1,34 @@
+{
+  "id": "kolasin-1450",
+  "name": "Kolašin 1450",
+  "scope": "Skijalište Jezerine, Bjelasica, Opština Kolašin, Montenegro",
+  "country": "me",
+  "timezone": "Europe/Podgorica",
+  "osmIDs": [
+    "way/1446758558"
+  ],
+  "url": "https://kolasin1450.com/liftovi.php",
+  "kind": "browser",
+  "wait_for": "i.fa-window-close, i.fa-check-circle",
+  "headers": {
+    "Accept-Language": "sr-Latn-ME,sr;q=0.9,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.card-info",
+      "name": ["span", "text", "^Lift:\\s*(.+?)\\s*$"],
+      "status": ["i", "@class"],
+      "open": ["fa-check-circle"],
+      "closed": ["fa-window-close"],
+      "unknown": ["fa-spin"],
+      "skip": "^K8"
+    },
+    "snow": {
+      "depth": "\"visina_snijega\"\\s*:\\s*\"([1-9][0-9]*)\""
+    }
+  },
+  "snow_url": "https://admin.kolasin1450.com/wp-json/ski_data/liftovi",
+  "zero_open_ok": true,
+  "license": "Kolašin 1450's own live lift status board",
+  "notes": "Operator's own liftovi.php board, verified against the OSM polygon way/1446758558 (Jezerine base at 42.819, 19.634; operator tag 'SKI RESORT KOLAŠIN 1450', website https://kolasin1450.com/). The page ships a JavaScript shell: it fetches https://admin.kolasin1450.com/wp-json/ski_data/liftovi ({k7,k8,vilina_voda,cupovi,carev_do,jezerine,kljuc,baby_lift,visina_snijega} as '1'/'0') and turns each row's <i> into fa-check-circle (running) or fa-window-close (not running), so the browser render is needed; open/closed therefore read the icon class after the AJAX call. The board lists 7 cards but the first has an empty label and the K8 (Troglava) card belongs to Kolašin 1600 (its OSM ways sit ~2 km outside this polygon at 42.845, 19.649), so K8 is skipped: 5 lifts remain (Viline Vode, Ćupovi, Jezerine, Ključ, Baby lift). The feed also carries k7 (K7 Klisura, the Kolašin 1600 connector outside the polygon) and carev_do; the operator has commented the Carev Do card out on liftovi.php, so it is not reported (its feed value is in the same key/value feed if ever re-enabled). Queue count 15 is OSM object count (stations, duplicate/old ways); the operator publishes 5 lifts here. All rows are closed on 2026-12-15 before the 19 Dec 2026 season opening, hence zero_open_ok. Snow depth comes from the feed's visina_snijega field (written only when > 0; currently 0, i.e. omitted)."
+}

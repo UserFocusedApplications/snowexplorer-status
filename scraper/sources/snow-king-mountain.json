@@ -1,0 +1,44 @@
+{
+ "id": "snow-king-mountain",
+ "name": "Snow King Mountain",
+ "scope": "Jackson, Wyoming, USA",
+ "country": "us",
+ "timezone": "America/Denver",
+ "osmIDs": [
+  "way/1076348034"
+ ],
+ "url": "https://snowkingmountain.com/mountain/conditions/",
+ "kind": "browser",
+ "wait_for": "div.skm_snowreport_row_newsletter table tr",
+ "allow_no_lifts": true,
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "extract": {
+  "pistes": {
+   "rows": "div.skm_snowreport_row_newsletter table tr",
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "^(.+?)\\s*(?:\\((?:Green|Blue|Black|Double Black)\\))?$"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "kind": [
+    "td:nth-of-type(1)",
+    "text",
+    "\\((Green|Blue|Black|Double Black)\\)"
+   ],
+   "open": [
+    "Open"
+   ],
+   "closed": [
+    "Closed"
+   ]
+  }
+ },
+ "license": "Snow King Mountain conditions report",
+ "notes": "Snow King Mountain (Jackson, Teton County, Wyoming) – operator's own site snowkingmountain.com. Cloudflare answers curl with 403, so kind browser with wait_for on the first trail row; the trail table is server-rendered. The board's LIFT & TRAIL STATUS block publishes counters only (LIFTS 2 / 8, TRAILS 2 / 46) and the page has no lift table at all – no lift names or per-lift statuses exist there, and the trail-map and terrain pages carry no status either – so this is a piste-only report with allow_no_lifts: true; the 2/8 lift counter is deliberately not reported as lifts. The trail table (div.skm_snowreport_row_newsletter table, the only table on the page) has one tr per trail, 46 rows, matching the counter 2 / 46; cell 1 is the name with the difficulty in parentheses, cell 2 Open/Closed, cell 3 Groomed/Ungroomed (grooming is not read). The name regex strips the parenthetical; difficulty goes to kind via regex (Green / Blue / Black / Double Black; the 9 rows without a parenthetical keep kind null). At capture (15 Dec 2026, 01:24 MST) the header read 2/8 lifts and 2/46 trails, the table had 2 open (Kelly's Alley, Little King) and 44 closed, and the daily message said it was opening day with the base-area Magic Carpet and the Rafferty Lift to Mid-Station operating. Snow is printed in inches only (Average Snow 8-8\", Base 8\", Summit 8\", New Snow in 24 Hours 0\", Season Total 30\") and the page prints no cm, so no snow key is written. Queue way/1076348034 is tagged landuse=winter_sports, name Snow King Mountain, wikidata Q7548259; its centre 43.467825/-110.758681 reverse-geocodes to Snow King Mountain, Teton County, Wyoming (America/Denver). Queue counts 13 OSM lift objects against the operator's 8 lifts."
+}

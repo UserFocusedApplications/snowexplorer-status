@@ -1,0 +1,84 @@
+{
+ "id": "skiarena-steibis",
+ "name": "Skiarena Steibis",
+ "scope": "Steibis / Imberg, Oberstaufen, Bayern, Deutschland",
+ "country": "de",
+ "timezone": "Europe/Berlin",
+ "osmIDs": [
+  "relation/14359225"
+ ],
+ "url": "https://poi3.api.eberl-online.net/region/poi/?apiKey=Vdd6XM05TSEOkDSmVYFGP8Ed1wIF5Dt3H98b1KQg&mainPoi=60b9fddd7d5510001159c1bb",
+ "kind": "json",
+ "headers": {
+  "Accept": "application/json",
+  "Accept-Language": "de-DE,de;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "root": "",
+   "name": "title",
+   "status": "state.state",
+   "kind": "categoryURIPart",
+   "filter": {
+    "categoryURIPart": [
+     "kabinenbahn",
+     "sessellift",
+     "schlepplift",
+     "lift",
+     "tellerlift"
+    ]
+   },
+   "open": [
+    "open",
+    "offen",
+    "geöffnet",
+    "in Betrieb"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "openingHours",
+    "prognosis"
+   ]
+  },
+  "pistes": {
+   "root": "",
+   "name": "title",
+   "status": "state.state",
+   "kind": "state.difficulty",
+   "filter": {
+    "categoryURIPart": [
+     "skipiste",
+     "uebungspiste-gelaende"
+    ]
+   },
+   "open": [
+    "open",
+    "offen",
+    "geöffnet",
+    "in Betrieb"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "openingHours",
+    "prognosis"
+   ]
+  },
+  "snow": {
+   "valley": "\"valleySnowDepth\"\\s*:\\s*([1-9]\\d{0,2})",
+   "mountain": "\"mountainSnowDepth\"\\s*:\\s*([1-9]\\d{0,2})",
+   "new": "\"freshSnow\"\\s*:\\s*([1-9]\\d{0,2})"
+  }
+ },
+ "snow_url": "https://poi3.api.eberl-online.net/region/mainPoi/?apiKey=Vdd6XM05TSEOkDSmVYFGP8Ed1wIF5Dt3H98b1KQg&mainPoi=60b9fddd7d5510001159c1bb",
+ "license": "Hündle & Imberg Bergbahnen / Skiarena Steibis own Pistenplan & Status (Eberl Online POI feed)",
+ "notes": "Operator: Imbergbahn & Skiarena Steibis GmbH & Co. KG, huendle-imberg.de. The page https://www.huendle-imberg.de/winter/imberg/pistenplaene-status/ embeds the Eberl Online (OYA) POI widget (data-poi=imberg, data-api-url=https://poi3.api.eberl-online.net/), whose feed is this region/poi endpoint scoped by mainPoi 60b9fddd7d5510001159c1bb (Imberg, verified against way/18831565 and the site's Pistenplan). The same feed's region/subPoisOpen says 13 lifts and 19 slopes, matching the 13 lift rows and 19 piste rows here; the queue's 14 is the OSM object count relation/14359225 (13 aerialway ways plus duplicate Babylift/Förderband). Hündle (mainPoi 60b76c084279e90012718004, 4 lifts) is a separate area 4 km north and not part of relation/14359225, so it is not included. The main POI's state carries valleySnowDepth/mountainSnowDepth/freshSnow (currently null on 2026-12-15 before the 19.12.2026 season start; read via snow_url and extract.snow). zero_open_ok because the board is legitimately all-closed outside operating hours and in pre-season."
+}

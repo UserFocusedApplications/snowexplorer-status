@@ -1,0 +1,26 @@
+{
+  "id": "bjelasnica",
+  "name": "Olimpijski centar Bjelašnica",
+  "scope": "Skijalište Babin Do, Bjelašnica, Kanton Sarajevo, Bosna i Hercegovina",
+  "country": "ba",
+  "timezone": "Europe/Sarajevo",
+  "osmIDs": [
+    "way/1580119358"
+  ],
+  "url": "https://mapa.ocbjelasnica.com/",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "bs-BA,bs;q=0.9,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "\\.(?P<name>Heliodrom|K1|BX1|BX2|Vucko|Sestosjed|Kotlovi|Dvosjed)\\s*\\{\\s*color:\\s*(?P<status>#[0-9A-Fa-f]{6});\\s*\\}",
+      "open": ["#82CD33"],
+      "closed": ["#75818c"]
+    },
+    "snow": false
+  },
+  "zero_open_ok": true,
+  "license": "Olimpijski centar Bjelašnica's own live map/status page",
+  "notes": "The operator's official 'Mapa i status liftova' / 'Stanje na stazama' page (linked from ocbjelasnica.com, operator KJKP ZOI '84 Sarajevo) is a server-rendered SVG panorama. There is no text table: each lift is a <g class=\"…\"> inside <g class=\"Lifts\"> and its live status is the colour rule in the inline SVG <style> block (.K1 { color: #82CD33 } = running, #75818c grey = closed). Wayback confirms the colour is status, not styling: Jan 2025 in-season Sestosjed and K1 are #82CD33, June 2025 all 8 are #75818c. The 8 class ids are the operator's own map labels (its lift table reads Šestosjed / Olimpijski spust, BX1, BX2, K1, Četverosjed / Vučko, Heliodrom, Kotlovi, Dvosjed) and match the operator's 'tri žičare i pet ski liftova'; the child 'BabyLift'/Pokretna traka in Dječji park is not in the Lifts group and is not counted. On 2026-12-15 only K1 is green (season opened 9 Dec 2026). Queue count 15 is OSM objects; the operator's lift table has 8. Pistes are not included: the SVG piste groups carry only codes (Piste3Blue, Piste1Red, …) and the piste names are vector glyphs, so a piste rule would ship codes rather than names — needs an engine mapping. Snow depths are not published on this page (snow: false); snow_url has no operator figure either."
+}
