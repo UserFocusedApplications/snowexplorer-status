@@ -1,0 +1,51 @@
+{
+ "id": "annaberg",
+ "name": "Annaberg",
+ "osmIDs": [
+  "way/335644325"
+ ],
+ "url": "https://www.annaberg.info/liftstatus",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "div.winterDataTable--detail-lifts div.winterDataTable__row",
+   "name": [
+    "div.cell:nth-of-type(2)",
+    "text"
+   ],
+   "status": [
+    "span.status-icon",
+    "@class"
+   ],
+   "open": [
+    "status-icon--open"
+   ],
+   "closed": [
+    "status-icon--closed"
+   ]
+  },
+  "pistes": {
+   "rows": "div.winterDataTable--detail-slopes div.winterDataTable__row",
+   "name": [
+    "div.cell:nth-of-type(2)",
+    "text"
+   ],
+   "status": [
+    "span.status-icon",
+    "@class"
+   ],
+   "open": [
+    "status-icon--open"
+   ],
+   "closed": [
+    "status-icon--closed"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Annaberg (NÖ) — Liftstatus/Schneebericht (Betreiberbericht)",
+ "notes": "annaberg.info/liftstatus: div.winterDataTable--detail-lifts (6 Zeilen: Status-Icon span.status-icon--open|closed, Name in Zelle 2, Typ in Zelle 3) und --detail-slopes (13 Zeilen, Zelle 3 = Schwierigkeit). Status über @class des Icons."
+}
