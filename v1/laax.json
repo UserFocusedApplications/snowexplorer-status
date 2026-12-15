@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T09:23:25+00:00",
+  "validUntil": "2026-12-22T09:23:25+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,16 +21,16 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 0,
-    "closed": 17,
-    "unknown": 14,
+    "open": 13,
+    "closed": 18,
+    "unknown": 0,
     "total": 31
   },
   "lifts": [
     {
       "id": "laax-0",
       "name": "SB 6 Alp Dado - Crest La Siala",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -54,7 +54,7 @@
     {
       "id": "laax-3",
       "name": "GB 8 Flims - Plaun (1.Sektion)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -62,7 +62,7 @@
     {
       "id": "laax-4",
       "name": "GB 8 Scansinas - Nagens (3.Sektion)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -78,7 +78,7 @@
     {
       "id": "laax-6",
       "name": "SL Pipelift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -86,7 +86,7 @@
     {
       "id": "laax-7",
       "name": "GB 8 Plaun - Scansinas (2.Sektion)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -126,7 +126,7 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -134,7 +134,7 @@
     {
       "id": "laax-13",
       "name": "SB 6 Plaun - Crap Sogn Gion",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -166,7 +166,7 @@
     {
       "id": "laax-17",
       "name": "SB 6 Scansinas - Mutta Rodunda",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -174,7 +174,7 @@
     {
       "id": "laax-18",
       "name": "SB 4 Curnius - Crap Sogn Gion",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -190,7 +190,7 @@
     {
       "id": "laax-20",
       "name": "GB 12 Larnags - Curnius (2.Sektion)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -198,7 +198,7 @@
     {
       "id": "laax-21",
       "name": "GB 12 Laax Murschetg - Larnags (1.Sektion)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -214,7 +214,7 @@
     {
       "id": "laax-23",
       "name": "SL Ils Plauns 1",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -246,7 +246,7 @@
     {
       "id": "laax-27",
       "name": "LSB 1 Laax Murschetg - Crap Sogn Gion",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -262,7 +262,7 @@
     {
       "id": "laax-29",
       "name": "SL Ils Plauns 2",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
@@ -277,8 +277,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 25,
-    "closed": 122,
+    "open": 29,
+    "closed": 118,
     "unknown": 0,
     "total": 147
   },
@@ -728,7 +728,7 @@
       "id": "laax-p63",
       "name": "Crap Sogn Gion - Curnius",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -840,7 +840,7 @@
       "id": "laax-p79",
       "name": "Beginner Park",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -945,7 +945,7 @@
       "id": "laax-p94",
       "name": "Crap Sogn Gion - Curnius",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1085,7 +1085,7 @@
       "id": "laax-p114",
       "name": "Crap Sogn Gion - Curnius",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

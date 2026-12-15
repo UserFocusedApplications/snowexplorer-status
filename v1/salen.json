@@ -11,8 +11,8 @@
   "timezone": "Europe/Stockholm",
   "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T00:36:13+00:00",
-  "validUntil": "2026-12-22T00:36:13+00:00",
+  "fetchedAt": "2026-12-15T09:23:25+00:00",
+  "validUntil": "2026-12-22T09:23:25+00:00",
   "source": {
     "name": "Sälen",
     "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/",
@@ -20,8 +20,8 @@
     "license": "SkiStar Sälen – lift- och piststatus"
   },
   "counts": {
-    "open": 42,
-    "closed": 62,
+    "open": 43,
+    "closed": 61,
     "unknown": 0,
     "total": 104
   },
@@ -45,7 +45,7 @@
     {
       "id": "salen-2",
       "name": "Gustav Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -333,7 +333,7 @@
     {
       "id": "salen-38",
       "name": "Rullband Valleberget 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -605,7 +605,7 @@
     {
       "id": "salen-72",
       "name": "Teknikliften 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -701,7 +701,7 @@
     {
       "id": "salen-84",
       "name": "East Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -773,7 +773,7 @@
     {
       "id": "salen-93",
       "name": "Vinkelliften",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -860,8 +860,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 34,
-    "closed": 76,
+    "open": 35,
+    "closed": 75,
     "unknown": 0,
     "total": 110
   },
@@ -996,7 +996,7 @@
       "id": "salen-p18",
       "name": "Jullan",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1638,6 +1638,7 @@
     }
   ],
   "snow": {
-    "depthCm": 10
+    "valleyCm": 15,
+    "mountainCm": 70
   }
 }
