@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-15T10:05:24+00:00",
+  "validUntil": "2026-12-22T10:05:24+00:00",
   "source": {
     "name": "Keystone Resort",
     "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Keystone Resort terrain and lift status"
   },
   "counts": {
-    "open": 14,
+    "open": 0,
     "closed": 7,
-    "unknown": 0,
+    "unknown": 14,
     "total": 21
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "keystone-1",
       "name": "River Run Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -45,7 +45,7 @@
     {
       "id": "keystone-2",
       "name": "Montezuma Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -53,7 +53,7 @@
     {
       "id": "keystone-3",
       "name": "Peru Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,7 +61,7 @@
     {
       "id": "keystone-4",
       "name": "Ruby Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -69,7 +69,7 @@
     {
       "id": "keystone-5",
       "name": "Summit Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -77,7 +77,7 @@
     {
       "id": "keystone-6",
       "name": "Discovery",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -85,7 +85,7 @@
     {
       "id": "keystone-7",
       "name": "Ranger",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -101,7 +101,7 @@
     {
       "id": "keystone-9",
       "name": "Double Barrel 1",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -109,7 +109,7 @@
     {
       "id": "keystone-10",
       "name": "Double Barrel 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -117,7 +117,7 @@
     {
       "id": "keystone-11",
       "name": "Kokomo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -125,7 +125,7 @@
     {
       "id": "keystone-12",
       "name": "Mid-Station Ski School",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -149,7 +149,7 @@
     {
       "id": "keystone-15",
       "name": "Tubing Hill",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -157,7 +157,7 @@
     {
       "id": "keystone-16",
       "name": "Outpost Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -165,7 +165,7 @@
     {
       "id": "keystone-17",
       "name": "Santiago Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -1210,5 +1210,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 5,
+    "depthCm": 45
+  }
 }

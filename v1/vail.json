@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-15T10:05:24+00:00",
+  "validUntil": "2026-12-22T10:05:24+00:00",
   "source": {
     "name": "Vail Mountain",
     "url": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Vail Mountain terrain and lift status"
   },
   "counts": {
-    "open": 13,
+    "open": 0,
     "closed": 21,
-    "unknown": 0,
+    "unknown": 13,
     "total": 34
   },
   "lifts": [
@@ -77,7 +77,7 @@
     {
       "id": "vail-6",
       "name": "Game Creek Express #7",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "vail-9",
       "name": "Gopher Hill #12",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "vail-11",
       "name": "Elvis Bahn #25",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "vail-12",
       "name": "Patty Bahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "vail-14",
       "name": "Eagle Bahn Gondola #19",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "vail-15",
       "name": "Avanti Express #2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,7 +157,7 @@
     {
       "id": "vail-16",
       "name": "Born Free Express #8",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "vail-19",
       "name": "Little Eagle #15",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,7 +221,7 @@
     {
       "id": "vail-24",
       "name": "Thunder Cat Carpet #35",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,7 +229,7 @@
     {
       "id": "vail-25",
       "name": "Mountaintop Express #4",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "vail-26",
       "name": "Wildwood Express #3",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,7 +253,7 @@
     {
       "id": "vail-28",
       "name": "Northwoods Express #11",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -293,7 +293,7 @@
     {
       "id": "vail-33",
       "name": "Gondola One",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2245,5 +2245,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 2,
+    "depthCm": 66
+  }
 }

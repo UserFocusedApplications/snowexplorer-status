@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-15T10:05:24+00:00",
+  "validUntil": "2026-12-22T10:05:24+00:00",
   "source": {
     "name": "Stevens Pass",
     "url": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,8 +20,8 @@
     "license": "Stevens Pass (Vail Resorts) — Lift and Terrain Status"
   },
   "counts": {
-    "open": 5,
-    "closed": 9,
+    "open": 0,
+    "closed": 14,
     "unknown": 0,
     "total": 14
   },
@@ -29,7 +29,7 @@
     {
       "id": "stevens-pass-0",
       "name": "Brooks Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "stevens-pass-3",
       "name": "Skyline Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "stevens-pass-4",
       "name": "Daisy",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "stevens-pass-12",
       "name": "Rope Tow 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,15 +133,15 @@
     {
       "id": "stevens-pass-13",
       "name": "Rope Tow 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 35,
+    "open": 0,
+    "closed": 49,
     "unknown": 0,
     "total": 49
   },
@@ -150,7 +150,7 @@
       "id": "stevens-pass-p0",
       "name": "Promenade",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -220,21 +220,21 @@
       "id": "stevens-pass-p10",
       "name": "Brennan's Trail",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p11",
       "name": "Broadway",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p12",
       "name": "Waterfall",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -269,21 +269,21 @@
       "id": "stevens-pass-p17",
       "name": "Easy Street",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p18",
       "name": "Tye Creek",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p19",
       "name": "Barrier Ridge",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -332,7 +332,7 @@
       "id": "stevens-pass-p26",
       "name": "Marmot Meadows",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -346,7 +346,7 @@
       "id": "stevens-pass-p28",
       "name": "SkyLine",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -367,28 +367,28 @@
       "id": "stevens-pass-p31",
       "name": "Barrier Bowl",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p32",
       "name": "Exhibition",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p33",
       "name": "Lower Terminal",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stevens-pass-p34",
       "name": "Panorama",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -402,7 +402,7 @@
       "id": "stevens-pass-p36",
       "name": "Training Grounds Park",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -489,5 +489,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 2,
+    "depthCm": 96
+  }
 }
