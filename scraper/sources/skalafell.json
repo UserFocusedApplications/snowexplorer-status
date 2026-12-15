@@ -1,0 +1,24 @@
+{
+  "id": "skalafell",
+  "name": "Skálafell",
+  "scope": "Kjalarnes, Höfuðborgarsvæðið, Ísland",
+  "country": "is",
+  "timezone": "Atlantic/Reykjavik",
+  "osmIDs": ["way/997385950"],
+  "url": "https://skidasvaedi.is/skalafell/svaedi/",
+  "kind": "html",
+  "headers": { "Accept-Language": "is,en;q=0.8" },
+  "extract": {
+    "lifts": {
+      "rows": "div.skidalyftur ul.list-opnanir li",
+      "name": ["", "text"],
+      "status_attr": "class",
+      "context": { "within": "div.skidalyftur", "contains": "Lyftur" },
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report — Skíðasvæðin (Bláfjöll/Skálafell)",
+  "notes": "The queue's website megazipline.is is a zipline attraction at Skálafell, not the ski area. The OSM way names operator Knattspyrnufélag Reykjavíkur and website kr.is/skidi/ (a 404 shell); the area is actually reported on skidasvaedi.is, the shared site of Skíðasvæðin (Bláfjöll and Skálafell, owned by six capital-region municipalities). Server-rendered HTML: div.skidalyftur blocks with ul.list-opnanir li rows carry the status in the li class ('open' / 'closed'). The page has two blocks: 'Lyftur' (4 lifts) and 'Gönguleiðir' (2 walking routes); only the lift block is read, the walking routes are not pistes. No alpine piste table is published, so the source reports lifts only. The operator lists 4 lifts against 19 OSM objects in the queue (aerialway=station nodes and old/disused tow lines). On 15 Dec 2026 all 4 lifts are closed and the page states 'Lokað er í Skálafelli í vetur' (Skálafell is closed this winter); archived snapshots since Feb 2016 also show every row closed, so the board has been all-closed for seasons. zero_open_ok is set because the area is legitimately all-closed (winter closure and outside operating hours). The page stamp 'Uppfært: 15/12/26 kl 00:00' uses a 'kl' separator the engine's date parser does not accept, so no updated rule is set. No snow height on the page (weather widget shows temperature and wind only)."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "liepkalnis",
+  "name": "Liepkalnis",
+  "scope": "Vilnius, Litauen",
+  "country": "lt",
+  "timezone": "Europe/Vilnius",
+  "osmIDs": [
+    "way/61421650"
+  ],
+  "url": "https://liepkalnis.lt/lt/trasu-zemelapis/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "lt,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "map area[onmouseover*='zemelapis-keltuvas'], map area[onmouseover*='zemelapis-rytine-trasa']",
+      "name": [
+        "",
+        "@onmouseover",
+        "zemelapis-(keltuvas-siaurinis|keltuvas\\d+|rytine-trasa)\\.png"
+      ],
+      "status": [
+        "",
+        "@title",
+        "^(.)"
+      ],
+      "open": [
+        "V"
+      ],
+      "closed": [
+        "N"
+      ]
+    },
+    "pistes": {
+      "rows": "map area[onmouseover*='zemelapis-trasa']",
+      "name": [
+        "",
+        "@onmouseover",
+        "zemelapis-(trasa\\d+-\\d+|trasa\\d+)\\.png"
+      ],
+      "skip": "trasa3-1",
+      "status": [
+        "",
+        "@title",
+        "^(.)"
+      ],
+      "open": [
+        "V"
+      ],
+      "closed": [
+        "N"
+      ]
+    }
+  },
+  "license": "Operator's own trail map (liepkalnis.lt)",
+  "notes": "Liepkalnis ski centre, Vilnius (way/61421650 landuse=winter_sports). The operator's server-rendered trail-map page marks every slope and lift with an image-map <area> whose title is VEIKIA (open) or NEVEIKIA (closed). The closed word contains the open word, so the status field takes the first letter via regex (V/N) before mapping; without that 'NEVEIKIA' would match open first. Rows: 10 lifts (keltuvas1-8, keltuvas-siaurinis / Šiaurinis, rytine-trasa which the map labels RYTINIS) and 10 pistes (trasa1-10). The map also draws a second branch of run 3 (trasa3-1) with its own open/closed marker; it is dropped with skip, matching the operator's own ticker and 10-slope count, which treats it as part of run 3. Names are the map's own IDs extracted from the hover image filename; the map prints no other names. The page header ticker agrees on the open set (1,2,3,4,5,10 slopes; lifts 1,2,3,4,Šiaurinis,7,8). No snow depth is published on the page (weather widget only). The queue's 15 lifts is the OSM object count; the operator publishes 10 lifts and 10 slopes. Checked 15.12.2026: 7/10 lifts open, 6/10 pistes open."
+}
