@@ -1,0 +1,62 @@
+{
+ "id": "hanazono",
+ "name": "ニセコHANAZONOリゾート",
+ "scope": "ニセコHANAZONOリゾート — Japan",
+ "country": "jp",
+ "timezone": "Asia/Tokyo",
+ "osmIDs": [
+  "sector/niseko-united/hanazono"
+ ],
+ "url": "https://yukiyama-web.com/skiarea/379",
+ "kind": "parts",
+ "headers": {
+  "Accept-Language": "ja,en;q=0.8",
+  "Origin": "https://yukiyama-web.com",
+  "Referer": "https://yukiyama-web.com/skiarea/379"
+ },
+ "zero_open_ok": true,
+ "parts": [
+  {
+   "kind": "json",
+   "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=lift&lang=ja&skiareaId=379",
+   "extract": {
+    "lifts": {
+     "root": "results",
+     "name": "name",
+     "status": "status",
+     "open": [
+      "OPERATING",
+      "OPERATION_SLOWED"
+     ],
+     "closed": [
+      "TODAY_CLOSED",
+      "SUSPENDED"
+     ],
+     "unknown": [
+      "STANDBY",
+      "OPERATION_TEMPORARILY_SUSPENDED"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "json",
+   "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=379",
+   "extract": {
+    "pistes": {
+     "root": "results",
+     "name": "name",
+     "status": "status",
+     "open": [
+      "OPEN"
+     ],
+     "closed": [
+      "CLOSED"
+     ]
+    }
+   }
+  }
+ ],
+ "license": "Yukiyama (web-api.yukiyama.biz) own report",
+ "notes": "yukiyama-web.com/skiarea/379 (per Koordinatennähe 0.08 km gefunden; Gebietsname ニセコHANAZONOリゾート). Wie hachikita-kogen: web-api.yukiyama.biz latest-facility backward lifts+slopes."
+}

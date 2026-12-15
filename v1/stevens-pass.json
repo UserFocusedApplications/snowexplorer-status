@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T11:17:44+00:00",
-  "validUntil": "2026-12-22T11:17:44+00:00",
+  "fetchedAt": "2026-12-15T14:31:18+00:00",
+  "validUntil": "2026-12-22T14:31:18+00:00",
   "source": {
     "name": "Stevens Pass",
     "url": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 14,
-    "unknown": 0,
+    "closed": 11,
+    "unknown": 3,
     "total": 14
   },
   "lifts": [
     {
       "id": "stevens-pass-0",
       "name": "Brooks Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "stevens-pass-3",
       "name": "Skyline Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "stevens-pass-4",
       "name": "Daisy",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -491,7 +491,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
-    "depthCm": 96
+    "newCm": 17,
+    "depthCm": 114
   }
 }
