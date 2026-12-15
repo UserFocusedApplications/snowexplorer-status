@@ -1,0 +1,35 @@
+{
+ "id": "planneralm",
+ "name": "Planneralm",
+ "osmIDs": [
+  "way/321514318"
+ ],
+ "url": "https://www.planneralm.at/de/page/31/betriebszeiten",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "div.anlage-item",
+   "name": [
+    "div.anlage-item-name",
+    "text"
+   ],
+   "status": [
+    "div.status",
+    "text"
+   ],
+   "open": [
+    "geöffnet",
+    "offen"
+   ],
+   "closed": [
+    "geschlossen"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Planneralm — Betriebszeiten/Anlagenstatus (Betreiberbericht)",
+ "notes": "planneralm.at/de/page/31/betriebszeiten: div.anlage-list mit sechs div.anlage-item (Name in .anlage-item-name, Status in .status: 'offen'/'geschlossen'). Sechs Anlagen laut Seite, OSM führt acht Liftobjekte."
+}

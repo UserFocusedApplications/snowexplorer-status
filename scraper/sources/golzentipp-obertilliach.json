@@ -1,0 +1,47 @@
+{
+ "id": "golzentipp-obertilliach",
+ "name": "Golzentipp/Obertilliach",
+ "osmIDs": [
+  "way/342009902"
+ ],
+ "url": "https://bergbahnen-obertilliach.com/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text",
+    "^(.+?)\\s*:"
+   ],
+   "status_attr": "class",
+   "open": [
+    "is-open"
+   ],
+   "closed": [
+    "is-closed"
+   ],
+   "rows": "div.liftstatus-col:has(h4#liftstatus-lifte-title) li.liftstatus-item"
+  },
+  "pistes": {
+   "name": [
+    "",
+    "text",
+    "^(.+?)\\s*:"
+   ],
+   "status_attr": "class",
+   "open": [
+    "is-open"
+   ],
+   "closed": [
+    "is-closed"
+   ],
+   "rows": "div.liftstatus-col:has(h4#liftstatus-pisten-title) li.liftstatus-item"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Bergbahnen Obertilliach — Lifte & Pisten Status (Betreiberbericht)",
+ "notes": "bergbahnen-obertilliach.com: div.liftstatus-columns mit zwei Spalten (h4#liftstatus-lifte-title / h4#liftstatus-pisten-title), je li.liftstatus-item mit Klasse is-open/is-closed; der sichtbare Text nennt Name + ' : geschlossen' (Name-Regel schneidet am Doppelpunkt)."
+}
