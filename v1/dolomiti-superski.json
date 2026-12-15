@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T09:23:25+00:00",
+  "validUntil": "2026-12-22T09:23:25+00:00",
   "source": {
     "name": "Dolomiti Superski",
     "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
@@ -20,8 +20,8 @@
     "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dolomitisuperski.com)"
   },
   "counts": {
-    "open": 335,
-    "closed": 104,
+    "open": 346,
+    "closed": 93,
     "unknown": 0,
     "total": 439
   },
@@ -29,7 +29,7 @@
     {
       "id": "dolomiti-superski-0",
       "name": "5 Torri",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "dolomiti-superski-1",
       "name": "5 Torri",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "dolomiti-superski-11",
       "name": "Antercrëp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -677,7 +677,7 @@
     {
       "id": "dolomiti-superski-81",
       "name": "Cima Tognola",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -765,7 +765,7 @@
     {
       "id": "dolomiti-superski-92",
       "name": "Col de Valvacin",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -1909,7 +1909,7 @@
     {
       "id": "dolomiti-superski-235",
       "name": "Mesola",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2021,7 +2021,7 @@
     {
       "id": "dolomiti-superski-249",
       "name": "Norei - Cinque Dita",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2197,7 +2197,7 @@
     {
       "id": "dolomiti-superski-271",
       "name": "Paradiso",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2205,7 +2205,7 @@
     {
       "id": "dolomiti-superski-272",
       "name": "Paradiso",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2485,7 +2485,7 @@
     {
       "id": "dolomiti-superski-307",
       "name": "Plateau",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2493,7 +2493,7 @@
     {
       "id": "dolomiti-superski-308",
       "name": "Plateau",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2845,7 +2845,7 @@
     {
       "id": "dolomiti-superski-352",
       "name": "Rodella - Des Alpes",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2925,7 +2925,7 @@
     {
       "id": "dolomiti-superski-362",
       "name": "Salei - Rodella",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2981,7 +2981,7 @@
     {
       "id": "dolomiti-superski-369",
       "name": "Sass de la Vegla",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -3293,7 +3293,7 @@
     {
       "id": "dolomiti-superski-408",
       "name": "Tasa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -3437,7 +3437,7 @@
     {
       "id": "dolomiti-superski-426",
       "name": "Valcigolera",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -3453,7 +3453,7 @@
     {
       "id": "dolomiti-superski-428",
       "name": "Vallon",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -3540,8 +3540,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 614,
-    "closed": 344,
+    "open": 621,
+    "closed": 337,
     "unknown": 0,
     "total": 958
   },
@@ -3760,7 +3760,7 @@
       "id": "dolomiti-superski-p30",
       "name": "Azzurra",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -5643,7 +5643,7 @@
       "id": "dolomiti-superski-p299",
       "name": "Fertazza - Col fioret",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -7288,7 +7288,7 @@
       "id": "dolomiti-superski-p534",
       "name": "Panorama",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -7302,7 +7302,7 @@
       "id": "dolomiti-superski-p536",
       "name": "Panorama",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -7456,7 +7456,7 @@
       "id": "dolomiti-superski-p558",
       "name": "Pelmo",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -9220,7 +9220,7 @@
       "id": "dolomiti-superski-p810",
       "name": "Tasa",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -9241,7 +9241,7 @@
       "id": "dolomiti-superski-p813",
       "name": "Thoeni",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -10004,14 +10004,14 @@
       "id": "dolomiti-superski-p922",
       "name": "Verbindungspiste",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "dolomiti-superski-p923",
       "name": "Verbindungspiste",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T09:23:25+00:00",
+  "validUntil": "2026-12-22T09:23:25+00:00",
   "source": {
     "name": "Hochkönig",
     "url": "https://www.hochkoenig.at/de/winter/skigebiet/lift-und-pistenstatus.html",
@@ -20,8 +20,8 @@
     "license": "Hochkönig Tourismus / Bergbahnen Hochkönig — Lift- & Pistenstatus (eigener Live-Bericht auf hochkoenig.at)"
   },
   "counts": {
-    "open": 27,
-    "closed": 9,
+    "open": 25,
+    "closed": 11,
     "unknown": 0,
     "total": 36
   },
@@ -205,7 +205,7 @@
     {
       "id": "hochkonig-22",
       "name": "Zachhofalmbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "4er Sesselbahn"
@@ -261,7 +261,7 @@
     {
       "id": "hochkonig-29",
       "name": "Fellersbachbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "6er Sesselbahn"
@@ -333,7 +333,7 @@
       "id": "hochkonig-p1",
       "name": "10a Ahornabfahrt",
       "kind": "Piste mittel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -648,7 +648,7 @@
       "id": "hochkonig-p46",
       "name": "3 Fellersbachabfahrt",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -693,5 +693,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 75,
+    "mountainCm": 125
+  }
 }
