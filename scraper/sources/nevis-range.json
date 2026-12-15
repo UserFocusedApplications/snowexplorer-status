@@ -1,0 +1,73 @@
+{
+  "id": "nevis-range",
+  "name": "Nevis Range",
+  "scope": "Torlundy, Fort William, Highlands, Scotland",
+  "country": "gb",
+  "timezone": "Europe/London",
+  "osmIDs": [
+    "way/1577818781"
+  ],
+  "url": "https://www.nevisrange.co.uk/mountain-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "#report-header h6",
+      "pattern": "\\d{2}/\\d{2}/\\d{4}"
+    },
+    "lifts": {
+      "rows": "#lift-status dl",
+      "name": [
+        "dt.gondola, dt.button, dt.tow, dt.towchain, dt.chair, dt.tbar",
+        "text"
+      ],
+      "status": [
+        "dd",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "Opening",
+        "Closing",
+        "On Hold",
+        "Scheduled"
+      ]
+    },
+    "pistes": {
+      "rows": ".pistemapruns article dl",
+      "name": [
+        "dt",
+        "text"
+      ],
+      "status": [
+        "dd",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "Opening",
+        "Closing",
+        "On Hold",
+        "Scheduled"
+      ]
+    }
+  },
+  "license": "Resort's own report",
+  "notes": "Operator's server-rendered WordPress Mountain Report (no JS/XHR). OSM way/1577818781 is tagged landuse=winter_sports, name 'Nevis Range', contact:website https://www.nevisrange.co.uk/, centre 56.832/-4.972 in Highland, Scotland. The page switches templates by season: in winter #lift-status lists the ski lifts (Gondola, Summit Button, Rope Tow, Bunny Hopper, Linnhe / Lochy Button, Great Glen Chair, Alpha Button, Rob Roy T-Bar, Quad Chair, Goose T-Bar; 10 rows in the Feb 2026 archive) and .pistemapruns holds the run list grouped by area (Summit, Goose, Quad Chair, Alpha, Bunny Hopper, Linnhe, Rob Roy, Back Corries; 27 runs) as dl/dt/dd rows. In summer the same #lift-status block instead lists bike facilities (Downhill, Top Chief, Nevis Blue Doon, Witch's Trails, Nevis Bike School), whose dt has class 'bike'; the name selector matches only the lift classes (gondola/button/tow/towchain/chair/tbar), so those rows are dropped because extract_html skips rows with an empty name. Checked 15 Dec 2026 (pre-season): only the year-round 'Gondola' row is present, status 'Expected' -> unknown; 0 pistes because the summer template omits .pistemapruns entirely. No lift types are published (only decorative dt classes). The visible stamp 'Updated 14/12/2026 at 8:10pm' is read as the date only because build.py's DATE_FORMATS has no day-first 12-hour am/pm format. No snow depths anywhere on the report or weather-forecast pages (the old snowsports.nevisrange.co.uk/snow-report.asp link is a 404 now). zero_open_ok set: off-season and after closing every lift reads closed/expected. Note for after the season: when the page flips back to the summer template the lift count drops from ~10 to 1, which the plausibility guard ('lifts fell from N to M') will reject against the last winter report until v1/nevis-range.json is refreshed or removed."
+}

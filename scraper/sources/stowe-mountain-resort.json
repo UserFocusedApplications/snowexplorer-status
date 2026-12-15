@@ -1,0 +1,73 @@
+{
+ "id": "stowe-mountain-resort",
+ "name": "Stowe Mountain Resort",
+ "scope": "Vermont, USA",
+ "country": "us",
+ "timezone": "America/New_York",
+ "osmIDs": [
+  "way/620836496"
+ ],
+ "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+ "kind": "browser",
+ "wait_for": ".liftStatus__lifts__row",
+ "scroll": true,
+ "zero_open_ok": true,
+ "headers": {
+  "Accept-Language": "en-US,en;q=0.9"
+ },
+ "extract": {
+  "lifts": {
+   "rows": ".liftStatus__lifts__row",
+   "name": [
+    ".liftStatus__lifts__row__title",
+    "text"
+   ],
+   "status": [
+    "[class*='icon-status-']",
+    "@class"
+   ],
+   "kind": [
+    ".sr-only",
+    "text"
+   ],
+   "open": [
+    "icon-status-open"
+   ],
+   "closed": [
+    "icon-status-closed"
+   ],
+   "unknown": [
+    "icon-status-scheduled",
+    "icon-status-hold"
+   ]
+  },
+  "pistes": {
+   "rows": ".trailStatus__trails__row",
+   "name": [
+    ".trailStatus__trails__row--name",
+    "text"
+   ],
+   "status": [
+    "[class*='icon-status-']",
+    "@class"
+   ],
+   "kind": [
+    ".trailStatus__trails__row--icon:nth-of-type(2)",
+    "@class",
+    "icon-status-([a-z]+)"
+   ],
+   "open": [
+    "icon-status-open"
+   ],
+   "closed": [
+    "icon-status-closed"
+   ],
+   "unknown": [
+    "icon-status-scheduled",
+    "icon-status-hold"
+   ]
+  }
+ },
+ "license": "Stowe Mountain Resort lift and terrain status",
+ "notes": "Stowe Mountain Resort (Stowe, Lamoille County, VT) – a Vail Resorts property, live status page on stowe.com. stowemt.com is NOT the operator: it is a GoDaddy website-builder site ('Stowe MT') whose sitemap holds no conditions page. stowe.com answers plain HTTP with a 1 867-byte Akamai block (the same shell Hunter, Okemo, Breckenridge and Mount Snow see) and the tables exist only after the page's JavaScript has rendered the inline FR.TerrainStatusFeed, so kind browser with wait_for on the first lift row (never networkidle — beacons keep the socket open). The page carries ResortId 18; the shared cache.snow.com endpoint is dead for every Vail resort checked so far, so the rendered DOM is the source. Lifts: 12 rows in .liftStatus__lifts__row — Over Easy Gondola, FourRunner Quad, Sunrise Lift, Fletcher's Lookout, Mansfield Gondola, Toll House Double, Sensation Quad, Sunny Spruce Quad, Adventure Triple, Meadows Quad, Adventure Carpet, Meadows Carpet — and the page's own counters read '0 / 12 LIFTS OPEN' (the queue's 13 lifts are an OSM object count; the operator publishes 12). State is a class on the first [class*='icon-status-'] match (icon-status-open / icon-status-closed / icon-status-scheduled); the second icon div names the lift type (icon-lift-gondola, icon-lift-quad, icon-lift-conveyor, …) and is skipped by the icon-status- prefix. The name must come from the first .liftStatus__lifts__row__title span: a second span with the identical class plus liftStatus__lifts__row__time holds the hours ('7:30 AM - 5:00 PM', 'Invalid date - Invalid date' for closed lifts) and would otherwise fold into the name. Lift type comes from the row's first .sr-only ('gondola', 'quad', 'six', 'triple', 'double', 'conveyor'); the second .sr-only is the bare status word. 'scheduled' (a lift due to open later) and 'hold' are listed as unknown so a planned opening never reads open. Pistes: 130 rows in .trailStatus__trails__row across five panels (Mt. Mansfield - FourRunner, Mt. Mansfield - Gondola, Mt. Mansfield - Toll House, Spruce Peak, Terrain Parks), matching the page's own '14 / 130 trails Open' counter; difficulty comes from the second .trailStatus__trails__row--icon via icon-status-([a-z]+) → beginner 20 / intermediate 69 / mostdifficult 19 / expert 19 / terrainpark 3. Each row's first icon is the status (icon-status-closed / -open), the second is the difficulty, so the first [class*='icon-status-'] match is the state. zero_open_ok is set: at capture (15 Dec 2026, 03:00 ET; FR.TerrainStatusFeed Date 2026-12-15T08:58+01:00) the page showed 0 of 12 lifts open with 5 lifts Scheduled and the rest Closed while 14 of 130 trails read open — the lift list is between days and an evening/all-closed run would otherwise trip the open-fell-to-zero guard. Snow: the page header carries both units — '0in 24 Hour Snowfall 0cm 24 Hour Snowfall 12in Base Depth 30cm Base Depth' — so the general cm reader writes newCm 0 and depthCm 30 (12 in base). kind browser cannot carry the operator's timestamp (FR.TerrainStatusFeed Date is present in the DOM but the engine returns None on this path, as noted for Okemo). OSM check against the public API: way/620836496 is tagged landuse=winter_sports, leisure=recreation_ground, name Stowe Mountain Resort, website stowe.com, wikidata Q7620695; the queue coordinate 44.530371/-72.788199 is on the mountain in Stowe, Vermont."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ochsenkopf",
+  "name": "Skigebiet Ochsenkopf",
+  "scope": "Ochsenkopf, Fichtelgebirge (Bischofsgrün / Warmensteinach), Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1348220144"
+  ],
+  "url": "https://www.ochsenkopf.info/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "article.openings h1 em",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+    },
+    "lifts": {
+      "rows": "article.openings .row:has(p.name)",
+      "name": [
+        "p.name span",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen",
+        "in Betrieb",
+        "open"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "voraussichtlich",
+        "geplant",
+        "expected",
+        "scheduled"
+      ],
+      "skip": "Alpine Coaster|Rodelhang"
+    },
+    "pistes": {
+      "rows": "article.pisten-zustand .row:has(p.name)",
+      "name": [
+        "p.name span",
+        "text"
+      ],
+      "status": [
+        "div.text",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ],
+      "unknown": [
+        "voraussichtlich",
+        "geplant"
+      ],
+      "skip": "Allgemeiner Zustand|Ringloipe|Gipfelloipe|Aufstiegsroute|Schlittenhang|Bikepark"
+    }
+  },
+  "license": "Resort's own report",
+  "notes": "Operator's server-rendered homepage (Kirby CMS, ochsenkopf.info) carries the winter status board in article.openings (rows div.row with class open/closed, p.name span and span.status 'gerade geschlossen' / 'geöffnet') and the piste conditions in article.pisten-zustand (name, condition rating like 'sehr schlecht'/'kein Schnee', and div.text with the actual state 'Die Abfahrt ist gesperrt!' / 'geöffnet'). The OSM way/1348220144 is tagged landuse=winter_sports, name 'Skigebiet Ochsenkopf', website https://www.ochsenkopf.info/winter/; centre 50.032/11.810 in Warmensteinach, Landkreis Bayreuth, Bayern. The openings board lists only the facilities currently in its winter template: Kabinenseilbahn Nord Bischofsgrün, Anfängerlift Tal Nord Bischofsgrün, Kabinenseilbahn Süd Fleckl plus two non-lift rows (Allwetterrodelbahn 'Alpine Coaster' Bischofsgrün, Rodelhang Tal Süd Fleckl) which the skip regex drops -> 3 lifts against the queue's 11 (OSM counts aerialway stations/ways; the operator's own /winter/seilbahnen-und-lifte page names two gondolas and two drag lifts, but the board currently publishes three lift rows). Pistes: 3 real downhill pistes (Hauptabfahrt Nord, Hauptabfahrt Süd, Anfängergelände Tal Nord) out of 10 rows; the overall-condition row, loipes (Ringloipe/Gipfelloipe), ski-tour ascent route, sled slope and bike-park trails are dropped by skip. Captured 15 Dec 2026, pre-season revision: stamp 'Stand: 08.12.2026', all 3 lifts 'gerade geschlossen', all 3 pistes 'gesperrt', planned winter start 18.12.2026. No snow heights published anywhere on the site (no 'Schneehöhe'/'cm' on home, /winter/, /gipfelwetter/ or the English mirror; checked 15 Dec 2026). zero_open_ok set because the area closes outside operating hours and during revision."
+}
