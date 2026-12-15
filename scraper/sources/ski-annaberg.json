@@ -1,0 +1,68 @@
+{
+ "id": "ski-annaberg",
+ "name": "Ski Annaberg",
+ "osmIDs": [
+  "relation/9477001"
+ ],
+ "url": "https://winter.intermaps.com/annaberg/data?lang=de",
+ "kind": "json",
+ "headers": {
+  "Accept-Language": "de-DE,de;q=0.9"
+ },
+ "extract": {
+  "updated": "lastUpdate",
+  "lifts": {
+   "root": "lifts",
+   "name": "popup.title",
+   "status": "popup.status",
+   "kind": "popup.subtitle",
+   "open": [
+    "open",
+    "offen",
+    "geöffnet"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "closed_outoforder",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "unknown",
+    "nostatus",
+    "no status",
+    "in_preparation",
+    "scheduled",
+    "keine Meldung"
+   ]
+  },
+  "pistes": {
+   "root": "slopes",
+   "name": "popup.title",
+   "status": "popup.status",
+   "kind": "popup.difficulty",
+   "open": [
+    "open",
+    "offen",
+    "geöffnet"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "closed_outoforder",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "unknown",
+    "nostatus",
+    "no status",
+    "in_preparation",
+    "scheduled",
+    "keine Meldung"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Ski Annaberg — intermaps-Winterpanorama (Betreiber-Widget)",
+ "notes": "intermaps-Winter-Widget winter.intermaps.com/annaberg/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 6 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+}

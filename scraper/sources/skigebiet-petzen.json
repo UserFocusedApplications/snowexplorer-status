@@ -1,0 +1,68 @@
+{
+ "id": "skigebiet-petzen",
+ "name": "Skigebiet Petzen",
+ "osmIDs": [
+  "relation/7845886"
+ ],
+ "url": "https://winter.intermaps.com/petzen/data?lang=de",
+ "kind": "json",
+ "headers": {
+  "Accept-Language": "de-DE,de;q=0.9"
+ },
+ "extract": {
+  "updated": "lastUpdate",
+  "lifts": {
+   "root": "lifts",
+   "name": "popup.title",
+   "status": "popup.status",
+   "kind": "popup.subtitle",
+   "open": [
+    "open",
+    "offen",
+    "geöffnet"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "closed_outoforder",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "unknown",
+    "nostatus",
+    "no status",
+    "in_preparation",
+    "scheduled",
+    "keine Meldung"
+   ]
+  },
+  "pistes": {
+   "root": "slopes",
+   "name": "popup.title",
+   "status": "popup.status",
+   "kind": "popup.difficulty",
+   "open": [
+    "open",
+    "offen",
+    "geöffnet"
+   ],
+   "closed": [
+    "closed",
+    "geschlossen",
+    "closed_outoforder",
+    "außer Betrieb"
+   ],
+   "unknown": [
+    "unknown",
+    "nostatus",
+    "no status",
+    "in_preparation",
+    "scheduled",
+    "keine Meldung"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Skigebiet Petzen — intermaps-Winterpanorama (Betreiber-Widget)",
+ "notes": "intermaps-Winter-Widget unter winter.intermaps.com/petzen/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 6 Lifte, 22 Pisten, 4 Namensüberdeckung mit OSM."
+}
