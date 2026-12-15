@@ -13,8 +13,8 @@
   "timezone": "Europe/Oslo",
   "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T00:42:45+00:00",
-  "validUntil": "2026-12-22T00:42:45+00:00",
+  "fetchedAt": "2026-12-15T10:05:33+00:00",
+  "validUntil": "2026-12-22T10:05:33+00:00",
   "source": {
     "name": "Rauland skisenter",
     "url": "https://www.fnugg.no/rauland/",
@@ -22,8 +22,8 @@
     "license": "fnugg.no — Hafjell heiser og løyper"
   },
   "counts": {
-    "open": 2,
-    "closed": 10,
+    "open": 6,
+    "closed": 6,
     "unknown": 0,
     "total": 12
   },
@@ -31,7 +31,7 @@
     {
       "id": "rauland-skisenter-0",
       "name": "A-Tilbringerheisen",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -47,14 +47,14 @@
     {
       "id": "rauland-skisenter-2",
       "name": "C-Tiurheisen",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "rauland-skisenter-3",
-      "name": "D-Barneheisen",
+      "name": "D-Knøtteheisen",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -63,7 +63,7 @@
     {
       "id": "rauland-skisenter-4",
       "name": "E-Rugde",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -103,15 +103,15 @@
     {
       "id": "rauland-skisenter-9",
       "name": "J-Hytteheisen",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "rauland-skisenter-10",
-      "name": "K-Skibåndet",
-      "status": "open",
+      "name": "K-Skibånd",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -119,210 +119,217 @@
     {
       "id": "rauland-skisenter-11",
       "name": "L-Vierli Barneheis",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 26,
+    "open": 8,
+    "closed": 21,
     "unknown": 0,
-    "total": 28
+    "total": 29
   },
   "pistes": [
     {
       "id": "rauland-skisenter-p0",
       "name": "1-Tilbringeren",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "rauland-skisenter-p1",
-      "name": "2-Barnebakken",
+      "name": "2-Tiur barneområdet",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "rauland-skisenter-p2",
-      "name": "3-Rugde",
+      "name": "3a - Selftimerløypa Rugde",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "rauland-skisenter-p3",
+      "name": "3b- Rugde",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "rauland-skisenter-p4",
       "name": "4-Skliløypa",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p4",
+      "id": "rauland-skisenter-p5",
       "name": "5-Hotellbakken",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p5",
+      "id": "rauland-skisenter-p6",
       "name": "6-Orre",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p6",
+      "id": "rauland-skisenter-p7",
       "name": "7-Tiur",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p7",
+      "id": "rauland-skisenter-p8",
       "name": "8-Rupa",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p8",
+      "id": "rauland-skisenter-p9",
       "name": "9-Fjellrupa",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p9",
+      "id": "rauland-skisenter-p10",
       "name": "10-Holtarbakken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p10",
+      "id": "rauland-skisenter-p11",
       "name": "11-Nordsia",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p11",
+      "id": "rauland-skisenter-p12",
       "name": "12- Tverrli",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p12",
+      "id": "rauland-skisenter-p13",
       "name": "13-Fjellsteggen (A) til topp Fjellrupa",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p13",
+      "id": "rauland-skisenter-p14",
       "name": "13-Fjellsteggen (B) fra topp Fjellrupa til Tverrli",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p14",
+      "id": "rauland-skisenter-p15",
       "name": "14-Skileiken",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p15",
+      "id": "rauland-skisenter-p16",
       "name": "15-Silkedalstunet",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p16",
+      "id": "rauland-skisenter-p17",
       "name": "16-Snarvegen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p17",
+      "id": "rauland-skisenter-p18",
       "name": "17-Kattepina",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p18",
+      "id": "rauland-skisenter-p19",
       "name": "18-Kappleiken",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p19",
+      "id": "rauland-skisenter-p20",
       "name": "19-Gromguten",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p20",
+      "id": "rauland-skisenter-p21",
       "name": "20-Fjelløypa",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p21",
+      "id": "rauland-skisenter-p22",
       "name": "21-Kirkebakken",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p22",
+      "id": "rauland-skisenter-p23",
       "name": "22-Akebakken",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p23",
+      "id": "rauland-skisenter-p24",
       "name": "23-Silkedalen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p24",
+      "id": "rauland-skisenter-p25",
       "name": "24-Kirkebakken",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "rauland-skisenter-p25",
-      "name": "25-Vierli barneområde",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "rauland-skisenter-p26",
-      "name": "26- Barneområdet Holtardalen",
+      "name": "25-Vierli barneområde",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "rauland-skisenter-p27",
+      "name": "26- Holtar barneområde",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "rauland-skisenter-p28",
       "name": "27- Ringeriket",
       "kind": null,
       "status": "closed",

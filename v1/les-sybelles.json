@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T10:05:33+00:00",
+  "validUntil": "2026-12-22T10:05:33+00:00",
   "source": {
     "name": "Les Sybelles",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
@@ -21,9 +21,9 @@
     "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)"
   },
   "counts": {
-    "open": 39,
-    "closed": 16,
-    "unknown": 0,
+    "open": 41,
+    "closed": 13,
+    "unknown": 1,
     "total": 55
   },
   "lifts": [
@@ -102,7 +102,7 @@
     {
       "id": "les-sybelles-9",
       "name": "46-TK BAIKO",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "les-sybelles-14",
       "name": "53-TK PRAZ DE CHARVIN",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -262,7 +262,7 @@
     {
       "id": "les-sybelles-29",
       "name": "26-TSF GRAND TRUC",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -469,9 +469,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 62,
-    "closed": 54,
-    "unknown": 5,
+    "open": 67,
+    "closed": 48,
+    "unknown": 6,
     "total": 121
   },
   "pistes": [
@@ -479,7 +479,7 @@
       "id": "les-sybelles-p0",
       "name": "BAIKO",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -647,7 +647,7 @@
       "id": "les-sybelles-p24",
       "name": "FRITE BAS",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -710,7 +710,7 @@
       "id": "les-sybelles-p33",
       "name": "ESPACE DEBUTANT SJA",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -913,7 +913,7 @@
       "id": "les-sybelles-p62",
       "name": "GRAND TRUC",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -969,7 +969,7 @@
       "id": "les-sybelles-p70",
       "name": "PISTE A PAT",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1004,7 +1004,7 @@
       "id": "les-sybelles-p75",
       "name": "VILLARINE",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1228,7 +1228,7 @@
       "id": "les-sybelles-p107",
       "name": "BALME",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1322,5 +1322,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 0
+  }
 }
