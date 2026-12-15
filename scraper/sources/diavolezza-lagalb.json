@@ -1,0 +1,37 @@
+{
+ "id": "diavolezza-lagalb",
+ "name": "Diavolezza-Lagalb",
+ "osmIDs": [
+  "way/642477771"
+ ],
+ "url": "https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(2)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Ausser Betrieb"
+   ],
+   "skip": "Name",
+   "rows": "div:nth-of-type(2) > ul > li:nth-of-type(2) > div > div > table tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Diavolezza-Lagalb — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten. Tabelle mit 13 Statuszeilen; 9 von 13 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+ "allow_no_lifts": true
+}

@@ -1,0 +1,37 @@
+{
+ "id": "mt-spokane",
+ "name": "Mt. Spokane",
+ "osmIDs": [
+  "way/1263733813"
+ ],
+ "url": "https://www.mtspokane.com/trail-maps",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "skip": "Trail\\ Name",
+   "rows": "div:nth-of-type(4) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Mt. Spokane — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://www.mtspokane.com/trail-maps. Tabelle mit 18 Statuszeilen; 17 von 18 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+ "allow_no_lifts": true
+}

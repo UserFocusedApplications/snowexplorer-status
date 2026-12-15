@@ -1,0 +1,37 @@
+{
+ "id": "oak-mountain",
+ "name": "Oak Mountain",
+ "osmIDs": [
+  "overview/us/oak-mountain-ny"
+ ],
+ "url": "https://oakmountainski.com/the-mountain/snowreport",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "CLOSED"
+   ],
+   "skip": "Easy",
+   "rows": "table.easy-level tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Oak Mountain — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://oakmountainski.com/the-mountain/snowreport. Tabelle mit 10 Statuszeilen; 10 von 10 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+ "allow_no_lifts": true
+}

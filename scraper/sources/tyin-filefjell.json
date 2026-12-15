@@ -1,0 +1,36 @@
+{
+ "id": "tyin-filefjell",
+ "name": "Tyin-Filefjell",
+ "osmIDs": [
+  "way/1257436350"
+ ],
+ "url": "https://www.tyinfilefjell.no/ski/skisenter/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(4)",
+    "text"
+   ],
+   "open": [
+    "* Tirsdag + Torsdag åpen 10.00 - 18.00"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "skip": "Heiser",
+   "rows": "div:nth-of-type(2) > div > div:nth-of-type(6) > div > div > table:nth-of-type(4) tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Tyin-Filefjell — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://www.tyinfilefjell.no/ski/skisenter/. Tabelle mit 4 Statuszeilen; 2 von 4 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen."
+}

@@ -100,18 +100,44 @@ def fetch(
     for attempt in range(2):
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
-                charset = response.headers.get_content_charset() or "utf-8"
+                charset = response.headers.get_content_charset()
                 payload = response.read()
                 # One API sends gzip even to a client that never asked for it, and the JSON parse
                 # then fails on binary noise. Cheap to handle here instead of per source.
                 if (response.headers.get("Content-Encoding") or "").lower() == "gzip":
                     payload = gzip.decompress(payload)
-                return payload.decode(charset, errors="replace")
+                return decode_payload(payload, charset)
         except (TimeoutError, urllib.error.URLError) as error:
             last = error
             if attempt == 0:
                 time.sleep(3)
     raise last
+
+
+def decode_payload(payload: bytes, charset: str | None = None) -> str:
+    """Decode a response body when the server sends no charset.
+
+    Many older club sites answer without a Content-Type charset and write ISO-8859-1 or
+    windows-1252 in a <meta> tag only; urllib's get_content_charset() is then None and a
+    blind utf-8 decode turns "Übungsgelände" into "�bungsgelände", which survives every
+    structural check and ships a mangled name. Try utf-8 strictly first, then the charset
+    announced in the document's head, then windows-1252 (the superset of ISO-8859-1).
+    """
+    if charset:
+        return payload.decode(charset, errors="replace")
+    try:
+        return payload.decode("utf-8")
+    except UnicodeDecodeError:
+        pass
+    head = payload[:4096].decode("ascii", "ignore")
+    match = re.search(r"""charset\s*=\s*["']?\s*([A-Za-z0-9_-]+)""", head, re.I)
+    candidates = [match.group(1)] if match else []
+    for candidate in candidates + ["windows-1252", "latin-1"]:
+        try:
+            return payload.decode(candidate)
+        except (UnicodeDecodeError, LookupError):
+            continue
+    return payload.decode("utf-8", errors="replace")
 
 
 def folded(text: str) -> str:

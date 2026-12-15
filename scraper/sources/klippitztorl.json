@@ -1,0 +1,37 @@
+{
+ "id": "klippitztorl",
+ "name": "Klippitztörl",
+ "osmIDs": [
+  "way/319736079"
+ ],
+ "url": "https://www.klippitz.at/winter/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "open": [
+    "geöffnet"
+   ],
+   "closed": [
+    "geschlossen"
+   ],
+   "skip": "Lifte",
+   "rows": "table.avia-builder-el-34 tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Klippitztörl — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://www.klippitz.at/winter/. Tabelle mit 5 Statuszeilen; 2 von 5 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+ "allow_no_lifts": true
+}

@@ -1,0 +1,37 @@
+{
+ "id": "greek-peak-mountain-resort",
+ "name": "Greek Peak Mountain Resort",
+ "osmIDs": [
+  "way/691521201"
+ ],
+ "url": "https://www.greekpeak.net/ski-ride/current-conditions/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "skip": "Trail",
+   "rows": "table#gp-trail-table tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Greek Peak Mountain Resort — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://www.greekpeak.net/ski-ride/current-conditions/. Tabelle mit 57 Statuszeilen; 46 von 57 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+ "allow_no_lifts": true
+}

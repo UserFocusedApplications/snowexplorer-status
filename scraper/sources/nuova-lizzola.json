@@ -1,0 +1,36 @@
+{
+ "id": "nuova-lizzola",
+ "name": "Nuova Lizzola",
+ "osmIDs": [
+  "way/1358867540"
+ ],
+ "url": "https://nuovalizzola.it/impianti-sciistici-bergamo/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "th:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(4)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Chiuso"
+   ],
+   "skip": "Impianto",
+   "rows": "table.nl-stato__table tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Nuova Lizzola — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus der Betreiberseite https://nuovalizzola.it/impianti-sciistici-bergamo/. Tabelle mit 5 Statuszeilen; 2 von 5 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen."
+}
