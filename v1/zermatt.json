@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T11:18:00+00:00",
-  "validUntil": "2026-12-22T11:18:00+00:00",
+  "fetchedAt": "2026-12-15T14:31:32+00:00",
+  "validUntil": "2026-12-22T14:31:32+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,38 +20,14 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 32,
-    "closed": 2,
+    "open": 12,
+    "closed": 22,
     "unknown": 0,
     "total": 34
   },
   "lifts": [
     {
       "id": "zermatt-0",
-      "name": "Zermatt - Sunnegga",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-1",
-      "name": "Sunnegga - Blauherd",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-2",
-      "name": "Blauherd - Rothorn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-3",
       "name": "Tufternkumme - Rothorn",
       "status": "open",
       "reportedAt": null,
@@ -59,9 +35,33 @@
       "liftType": null
     },
     {
+      "id": "zermatt-1",
+      "name": "Zermatt - Sunnegga",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-2",
+      "name": "Sunnegga - Blauherd",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-3",
+      "name": "Blauherd - Rothorn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "zermatt-4",
       "name": "Hublot-Express: Gant - Blauherd",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "zermatt-5",
       "name": "Eja - Sunnegga",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,7 +77,7 @@
     {
       "id": "zermatt-6",
       "name": "Eja - Breitenboden",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "zermatt-7",
       "name": "Patrullarve",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "zermatt-8",
       "name": "Leisee-Shuttle",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "zermatt-15",
       "name": "Furi - Riffelberg",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,7 +157,7 @@
     {
       "id": "zermatt-16",
       "name": "Matterhorn Glacier Ride I",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "zermatt-17",
       "name": "Matterhorn Glacier Ride II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "zermatt-18",
       "name": "Furggsattel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -213,7 +213,7 @@
     {
       "id": "zermatt-23",
       "name": "Gifthittli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,21 +221,13 @@
     {
       "id": "zermatt-24",
       "name": "Gant - Hohtälli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-25",
-      "name": "Plan Maison",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-26",
       "name": "Breuil-Cervinia - Plan Maison",
       "status": "open",
       "reportedAt": null,
@@ -243,7 +235,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-27",
+      "id": "zermatt-26",
       "name": "Plan Maison - Cime Bianche Laghi",
       "status": "open",
       "reportedAt": null,
@@ -251,7 +243,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-28",
+      "id": "zermatt-27",
       "name": "Cime Bianche Laghi - Plateau Rosa",
       "status": "open",
       "reportedAt": null,
@@ -259,9 +251,17 @@
       "liftType": null
     },
     {
+      "id": "zermatt-28",
+      "name": "Plan Maison",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "zermatt-29",
       "name": "Fornet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -269,7 +269,7 @@
     {
       "id": "zermatt-30",
       "name": "Bontadini",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -277,7 +277,7 @@
     {
       "id": "zermatt-31",
       "name": "Cretaz",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -285,7 +285,7 @@
     {
       "id": "zermatt-32",
       "name": "Pancheron",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -293,7 +293,7 @@
     {
       "id": "zermatt-33",
       "name": "Gran Sometta",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
