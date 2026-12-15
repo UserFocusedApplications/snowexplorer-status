@@ -38,6 +38,9 @@
       "unknown": [
         "standby"
       ]
+    },
+    "snow": {
+      "new": "Snowfall\\s*24hrs\\s*(\\d{1,3})\\s*cm"
     }
   },
   "engine_needs": [
@@ -45,5 +48,6 @@
     "text/html: HTML-decode captured groups. Drupal escapes apostrophes as &#039;, so eleven names arrive encoded ('Goat&#039;s Eye Express Quad', 'Kid&#039;s Play', ...); a decode pass over name/kind/status would fix them."
   ],
   "license": "Banff Sunshine Village — Lifts & Trails Report (skibanff.com)",
-  "notes": "Banff Sunshine Village's own Lifts & Trails Report, server-rendered Drupal page — no JavaScript or XHR endpoint needed (jsonapi and the old wp-json/sunshine/v1/lifts feed are dead/403). The document holds 12 lift rows (div.node--type-lift) and 139 trail rows (div.node--type-trail); the page's own totals on 2026-12-13 read '9 of 12 lifts Open' and '68 of 139 trails Open', which the extraction reproduces exactly (9 open / 3 closed lifts, 68 open / 71 closed pistes). Each row's state is only the visually-hidden word inside div.icon-status (Open / Closed / Standby); the opening hours ('9:30am-4:30pm') sit in a child div of .title and are never read as a state. Standby is the operator's third legend state and is mapped to unknown, not open. kind is text rather than html because the name is a loose text node next to a child div: a CSS selector on .title would append the hours to every lift name and the difficulty to every trail name. The piste difficulty (Easiest / More Difficult / Most Difficult / Experts Only) is captured as kind. The page itself carries no update stamp (the Current Conditions page's 'Updated' line is not on this report), so 'updated' is omitted and operatorUpdatedAt stays null. The queue's 36 lifts / 207 pistes are OSM counts: the resort's own list — and the ski area's XML feed at xml.skibanff.com (lifts-total 12, runs-total 139) — is 12 lifts and 139 named trails."
+  "notes": "Banff Sunshine Village's own Lifts & Trails Report, server-rendered Drupal page — no JavaScript or XHR endpoint needed (jsonapi and the old wp-json/sunshine/v1/lifts feed are dead/403). The document holds 12 lift rows (div.node--type-lift) and 139 trail rows (div.node--type-trail); the page's own totals on 2026-12-13 read '9 of 12 lifts Open' and '68 of 139 trails Open', which the extraction reproduces exactly (9 open / 3 closed lifts, 68 open / 71 closed pistes). Each row's state is only the visually-hidden word inside div.icon-status (Open / Closed / Standby); the opening hours ('9:30am-4:30pm') sit in a child div of .title and are never read as a state. Standby is the operator's third legend state and is mapped to unknown, not open. kind is text rather than html because the name is a loose text node next to a child div: a CSS selector on .title would append the hours to every lift name and the difficulty to every trail name. The piste difficulty (Easiest / More Difficult / Most Difficult / Experts Only) is captured as kind. The page itself carries no update stamp (the Current Conditions page's 'Updated' line is not on this report), so 'updated' is omitted and operatorUpdatedAt stays null. The queue's 36 lifts / 207 pistes are OSM counts: the resort's own list — and the ski area's XML feed at xml.skibanff.com (lifts-total 12, runs-total 139) — is 12 lifts and 139 named trails.",
+  "snow_url": "https://www.skibanff.com/the-mountain/mountain-report/historical-snowfall"
 }

@@ -4,27 +4,57 @@
   "scope": "Trøndelag, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["way/1359304443"],
+  "osmIDs": [
+    "way/1359304443"
+  ],
   "url": "https://www.alpinco.com/no/oppdal/snorapport",
   "kind": "html",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#accordionLifts li.list-group-item",
-      "name": ["", "text", "^(.*?)\\s+(?:Åpen|Stengt)$"],
-      "status": ["span", "text"],
-      "open": ["Åpen"],
-      "closed": ["Stengt"]
+      "name": [
+        "",
+        "text",
+        "^(.*?)\\s+(?:Åpen|Stengt)$"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "Åpen"
+      ],
+      "closed": [
+        "Stengt"
+      ]
     },
     "pistes": {
       "rows": "#accordionSlopes li.list-group-item",
-      "name": ["", "text", "^(.*?)\\s+(?:Åpen|Stengt)$"],
-      "status": ["span", "text"],
-      "open": ["Åpen"],
-      "closed": ["Stengt"]
+      "name": [
+        "",
+        "text",
+        "^(.*?)\\s+(?:Åpen|Stengt)$"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "Åpen"
+      ],
+      "closed": [
+        "Stengt"
+      ]
+    },
+    "snow": {
+      "mountain": "Snow condition\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Alpinco – Oppdal snørapport (operatørens egen status)",
-  "notes": "Alpinco runs Oppdal and publishes the live board on the Norwegian snow-report page; oppdalskisenter.no redirects here. The page is server-rendered (no JS, no JSON endpoint needed): lifts sit in #lifts > #accordionLifts (15 rows across two ul.list-group, the second inside #collapseLifts), pistes in #slopes > #accordionSlopes split into four accordion bodies by colour (Easy/blue 14, Very easy/green 11, Intermediate/red 5, Difficult/black 4 = 34 rows). Every row is li.list-group-item whose own text node is the name and whose only span holds the status word, so the name is the li text with the trailing Åpen/Stengt cut by the third-element regex and the status is read from span alone (never the whole row, which would contain the name). Norwegian words: Åpen = open, Stengt = closed; no other state appears on the board. The operator's own header counters agree with the rows: Heiser (4/15) and the four piste headers sum to 5/34. Piste difficulty lives only in the accordion header ('Easy (1/14)' etc.) while the row carries no colour marker, so the engine cannot attach it (same limitation as Gunstock); the app takes piste difficulty from OSM, not from this report, so nothing is lost. The 'Sist oppdatert' stamp is English prose without a year ('December 13 17:27'), which normalise_timestamp cannot parse, so no updated rule is declared rather than emitting a null claim. zero_open_ok is set because the page's own opening-hours table lists 10:00-16:00 every day, so the evening report legitimately shows every lift closed and would otherwise trip the collapse guard. OSM way/1359304443 is landuse=winter_sports, name 'Oppdal Skisenter', operator Alpinco, centre 62.61376/9.67849 against the queue's 62.613582/9.678987, and its 15 aerialways match the operator's 15 lifts in count: letters A, B, C, F, H, I, J, K, L, M, O carry the same or a near-identical name, while OSM labels D 'Barneheisen', N 'Stølen 2' and puts the rullbånd at ref E instead of P, so the names differ on those three even though the roster is complete."
+  "notes": "Alpinco runs Oppdal and publishes the live board on the Norwegian snow-report page; oppdalskisenter.no redirects here. The page is server-rendered (no JS, no JSON endpoint needed): lifts sit in #lifts > #accordionLifts (15 rows across two ul.list-group, the second inside #collapseLifts), pistes in #slopes > #accordionSlopes split into four accordion bodies by colour (Easy/blue 14, Very easy/green 11, Intermediate/red 5, Difficult/black 4 = 34 rows). Every row is li.list-group-item whose own text node is the name and whose only span holds the status word, so the name is the li text with the trailing Åpen/Stengt cut by the third-element regex and the status is read from span alone (never the whole row, which would contain the name). Norwegian words: Åpen = open, Stengt = closed; no other state appears on the board. The operator's own header counters agree with the rows: Heiser (4/15) and the four piste headers sum to 5/34. Piste difficulty lives only in the accordion header ('Easy (1/14)' etc.) while the row carries no colour marker, so the engine cannot attach it (same limitation as Gunstock); the app takes piste difficulty from OSM, not from this report, so nothing is lost. The 'Sist oppdatert' stamp is English prose without a year ('December 13 17:27'), which normalise_timestamp cannot parse, so no updated rule is declared rather than emitting a null claim. zero_open_ok is set because the page's own opening-hours table lists 10:00-16:00 every day, so the evening report legitimately shows every lift closed and would otherwise trip the collapse guard. OSM way/1359304443 is landuse=winter_sports, name 'Oppdal Skisenter', operator Alpinco, centre 62.61376/9.67849 against the queue's 62.613582/9.678987, and its 15 aerialways match the operator's 15 lifts in count: letters A, B, C, F, H, I, J, K, L, M, O carry the same or a near-identical name, while OSM labels D 'Barneheisen', N 'Stølen 2' and puts the rullbånd at ref E instead of P, so the names differ on those three even though the roster is complete.",
+  "snow_url": "https://www.alpinco.com/en/oppdal/snow-report"
 }

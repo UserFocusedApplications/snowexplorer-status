@@ -19,19 +19,48 @@
     },
     "lifts": {
       "rows": "#liftStatus table.ktgTable tbody tr",
-      "name": ["td[scope=\"row\"].hideOnMobile", "text"],
-      "status": ["td.status div.tableDot", "@class", "closed|^tableDot$"],
-      "open": ["tableDot"],
-      "closed": ["closed"],
-      "kind": ["td.type i", "@class", "icon-([a-z]+)"]
+      "name": [
+        "td[scope=\"row\"].hideOnMobile",
+        "text"
+      ],
+      "status": [
+        "td.status div.tableDot",
+        "@class",
+        "closed|^tableDot$"
+      ],
+      "open": [
+        "tableDot"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "kind": [
+        "td.type i",
+        "@class",
+        "icon-([a-z]+)"
+      ]
     },
     "pistes": {
       "rows": "#pistenStatus table.ktgTable tbody tr",
-      "name": ["td.workingPeriod", "text"],
-      "status": ["td.status div.tableDot", "@class", "closed|^tableDot$"],
-      "open": ["tableDot"],
-      "closed": ["closed"],
-      "kind": ["td.classification", "text"],
+      "name": [
+        "td.workingPeriod",
+        "text"
+      ],
+      "status": [
+        "td.status div.tableDot",
+        "@class",
+        "closed|^tableDot$"
+      ],
+      "open": [
+        "tableDot"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "kind": [
+        "td.classification",
+        "text"
+      ],
       "skip": "Rodelbahn|Funslope|Snowpark|Tubingbahn|Gletscherstra(ß|ss)e"
     }
   },
@@ -39,5 +68,6 @@
     "normalise_timestamp: accept the operator's stamp format '%d.%m.%Y um %H:%M'. The page prints 'Aktualisiert am 13.12.2026 um 09:10'; the updated rule already extracts exactly that string, but DATE_FORMATS has no 'um' variant, so operatorUpdatedAt/reportedAt are null until the engine learns it."
   ],
   "license": "Kaunertaler Gletscherbahnen GmbH — eigene Statusseite (Nowbox: Pistenplan/Liftstatus)",
-  "notes": "Betreiber-Seite, serverseitig gerendert (kein JavaScript, kein XHR-Endpunkt): /kaunertaler-gletscher/nowbox.html ist die 'Pistenübersicht und Liftstatus auf einen Blick', verlinkt von der Betriebszeiten-Seite; kanonisch www.kaunertaler-gletscher.at, die URL ohne www antwortet mit 301. Zwei Tabellen in eigenen statusWrappern: #liftStatus (10 Anlagen) und #pistenStatus (27 Zeilen). Der Status steht nirgends als Text, nur als Klasse am Punkt: <div class=\"tableDot closed\"> = geschlossen, <div class=\"tableDot \"> (leer) = offen. Deshalb liest die status-Regel @class und schneidet per Regex 'closed|^tableDot$' den Wert 'closed' bzw. 'tableDot' heraus; ohne diese Extraktion wäre 'tableDot' in beiden Fällen enthalten und jede Zeile offen. Kein dritter Zustand in der Tabelle (kein 'in Vorbereitung'), unknown-Liste daher nicht nötig. Namen: Anlagen aus td[scope=row].hideOnMobile, Pisten aus td.workingPeriod (die Mobil-Duplikate in td.showOnMobile werden nicht gelesen). Pisten-Tabelle: 21 echte Abfahrten (Nr. 1-5, 7-12, 14-23; 6 und 13 fehlen) plus 6 Zeilen, die keine Pisten sind und per skip entfernt werden: Rodelbahn Sonnleiten, Funslope, Snowpark Kaunertal, Tubingbahn, sowie die zwei Straßenabschnitte 'Gletscherstraße: Mautstelle - Ochsenalm'/'Ochsenalm - Gletscherparkplatz' (Nr. x/z); die Straßen sind die Mautstraßen-Sektionen, keine Abfahrten. Typ-Spalte der Pisten trägt die Schwierigkeit (Leicht/Mittel/Schwer), Anlagen-Typ kommt aus dem Icon (icon-schlepplift/icon-sessellift/icon-gondel). Der Gletscher teilt sich das CMS mit den Bergbahnen Fendels: der gemeinsame Liveticker /liveticker.html listet in zwei Tabellen die 10 Gletscher-Anlagen und die 6 Fendels-Anlagen; diese Quelle liest bewusst die gletschereigene Nowbox-Seite, die nur die Gletscher-Tabellen enthält, also keine Fendels-Zeilen. Die Tabelle führt als letzte Zeile 'Dorflift in Feichten' — ein Tal-Lift im Dorf, den die Kaunertaler Gletscherbahnen selbst unter 'Anlagen am Kaunertaler Gletscher' veröffentlichen; er bleibt deshalb drin (die anderen 9 sind die Gletscher-Anlagen). Die 15 Lifte im Queue-Eintrag sind die OSM-Zählung von way/601130440 (landuse=winter_sports 'Kaunertaler Gletscher', Mittelpunkt 46.8657/10.7075, Queue-Koordinate 46.864769/10.707213 — passt), der Betreiber veröffentlicht 10. Kein zero_open_ok: der Gletscher läuft ganzjährig, die Seite ist ein Tagesplan mit 6/10 offenen Anlagen; ein Abendbericht mit 0 offenen wäre ein Sturmfall und soll die Plausibilitätsprüfung auslösen. Kein allow_no_lifts nötig. Stand 14.12.2026 02:57 CET (Seitenstempel 13.12.2026 um 09:10): 6/10 Anlagen offen — geschlossen sind Nörderjoch, Fernerlift, Zauberteppich und Dorflift in Feichten; 15/21 Pisten offen (geschlossen 3, 4, 5, 11, 12, 23)."
+  "notes": "Betreiber-Seite, serverseitig gerendert (kein JavaScript, kein XHR-Endpunkt): /kaunertaler-gletscher/nowbox.html ist die 'Pistenübersicht und Liftstatus auf einen Blick', verlinkt von der Betriebszeiten-Seite; kanonisch www.kaunertaler-gletscher.at, die URL ohne www antwortet mit 301. Zwei Tabellen in eigenen statusWrappern: #liftStatus (10 Anlagen) und #pistenStatus (27 Zeilen). Der Status steht nirgends als Text, nur als Klasse am Punkt: <div class=\"tableDot closed\"> = geschlossen, <div class=\"tableDot \"> (leer) = offen. Deshalb liest die status-Regel @class und schneidet per Regex 'closed|^tableDot$' den Wert 'closed' bzw. 'tableDot' heraus; ohne diese Extraktion wäre 'tableDot' in beiden Fällen enthalten und jede Zeile offen. Kein dritter Zustand in der Tabelle (kein 'in Vorbereitung'), unknown-Liste daher nicht nötig. Namen: Anlagen aus td[scope=row].hideOnMobile, Pisten aus td.workingPeriod (die Mobil-Duplikate in td.showOnMobile werden nicht gelesen). Pisten-Tabelle: 21 echte Abfahrten (Nr. 1-5, 7-12, 14-23; 6 und 13 fehlen) plus 6 Zeilen, die keine Pisten sind und per skip entfernt werden: Rodelbahn Sonnleiten, Funslope, Snowpark Kaunertal, Tubingbahn, sowie die zwei Straßenabschnitte 'Gletscherstraße: Mautstelle - Ochsenalm'/'Ochsenalm - Gletscherparkplatz' (Nr. x/z); die Straßen sind die Mautstraßen-Sektionen, keine Abfahrten. Typ-Spalte der Pisten trägt die Schwierigkeit (Leicht/Mittel/Schwer), Anlagen-Typ kommt aus dem Icon (icon-schlepplift/icon-sessellift/icon-gondel). Der Gletscher teilt sich das CMS mit den Bergbahnen Fendels: der gemeinsame Liveticker /liveticker.html listet in zwei Tabellen die 10 Gletscher-Anlagen und die 6 Fendels-Anlagen; diese Quelle liest bewusst die gletschereigene Nowbox-Seite, die nur die Gletscher-Tabellen enthält, also keine Fendels-Zeilen. Die Tabelle führt als letzte Zeile 'Dorflift in Feichten' — ein Tal-Lift im Dorf, den die Kaunertaler Gletscherbahnen selbst unter 'Anlagen am Kaunertaler Gletscher' veröffentlichen; er bleibt deshalb drin (die anderen 9 sind die Gletscher-Anlagen). Die 15 Lifte im Queue-Eintrag sind die OSM-Zählung von way/601130440 (landuse=winter_sports 'Kaunertaler Gletscher', Mittelpunkt 46.8657/10.7075, Queue-Koordinate 46.864769/10.707213 — passt), der Betreiber veröffentlicht 10. Kein zero_open_ok: der Gletscher läuft ganzjährig, die Seite ist ein Tagesplan mit 6/10 offenen Anlagen; ein Abendbericht mit 0 offenen wäre ein Sturmfall und soll die Plausibilitätsprüfung auslösen. Kein allow_no_lifts nötig. Stand 14.12.2026 02:57 CET (Seitenstempel 13.12.2026 um 09:10): 6/10 Anlagen offen — geschlossen sind Nörderjoch, Fernerlift, Zauberteppich und Dorflift in Feichten; 15/21 Pisten offen (geschlossen 3, 4, 5, 11, 12, 23).",
+  "snow_url": "https://www.kaunertaler-gletscher.at/bergbahnen-fendels/wetter-und-schneehoehe.html"
 }

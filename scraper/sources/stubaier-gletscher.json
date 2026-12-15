@@ -15,19 +15,40 @@
   "extract": {
     "lifts": {
       "rows": ".infrastructures-content__item.lift table.contenttable--status tbody tr",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(1) i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-xmark"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ]
     },
     "pistes": {
       "rows": ".infrastructures-content__item.slope table.contenttable--status tbody tr",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(1) i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-xmark"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1) i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ]
     }
   },
   "license": "Stubaier Gletscher Bergbahnen — eigene Statusseite (Geöffnete Anlagen)",
-  "notes": "Die Seite 'Stubai Live > Geöffnete Anlagen' rendert alle Tabellen serverseitig (TYPO3, feratel-Infrastrukturmodul); kein JavaScript nötig. Die Tabs Anlagen/Pisten/Skirouten/Snowpark/Gastronomie/Infrastruktur stehen alle im selben HTML, nur die jeweils inaktiven sind mit class 'hide' versteckt, daher zwei getrennte rows-Selektoren über die Blockklassen 'lift' und 'slope'. Der Status steckt nicht im Text, sondern nur im Icon: <i class=\"fa-solid fa-check\"> = offen, <i class=\"fa-solid fa-xmark\"> = geschlossen; deshalb wird das class-Attribut gelesen und auf 'fa-check'/'fa-xmark' gematcht. Namen stehen in der dritten Spalte (erste Spalte Status, zweite Spalte Typ-Icon). Die Anlagen-Tabelle führt 25 Lifte (inkl. Zauberteppiche, Übungslift, Zoo-Shuttle, Schneekarussell) — der Queue-Eintrag mit 26 Liften ist die OSM-Zählung, die Betreiber-Kachel auf derselben Seite zeigt ebenfalls 25. Die Pisten-Tabelle listet 29 Abfahrten (die Kachel 'Geöffnete Abfahrten' nennt 20/40 als Marketing-Summe inkl. Varianten). Skirouten (7, alle geschlossen) und Snowpark stehen in eigenen Tabs und werden bewusst nicht als Pisten gelesen. Kein Betreiber-Zeitstempel auf der Seite; der Status kommt live aus feratel."
+  "notes": "Die Seite 'Stubai Live > Geöffnete Anlagen' rendert alle Tabellen serverseitig (TYPO3, feratel-Infrastrukturmodul); kein JavaScript nötig. Die Tabs Anlagen/Pisten/Skirouten/Snowpark/Gastronomie/Infrastruktur stehen alle im selben HTML, nur die jeweils inaktiven sind mit class 'hide' versteckt, daher zwei getrennte rows-Selektoren über die Blockklassen 'lift' und 'slope'. Der Status steckt nicht im Text, sondern nur im Icon: <i class=\"fa-solid fa-check\"> = offen, <i class=\"fa-solid fa-xmark\"> = geschlossen; deshalb wird das class-Attribut gelesen und auf 'fa-check'/'fa-xmark' gematcht. Namen stehen in der dritten Spalte (erste Spalte Status, zweite Spalte Typ-Icon). Die Anlagen-Tabelle führt 25 Lifte (inkl. Zauberteppiche, Übungslift, Zoo-Shuttle, Schneekarussell) — der Queue-Eintrag mit 26 Liften ist die OSM-Zählung, die Betreiber-Kachel auf derselben Seite zeigt ebenfalls 25. Die Pisten-Tabelle listet 29 Abfahrten (die Kachel 'Geöffnete Abfahrten' nennt 20/40 als Marketing-Summe inkl. Varianten). Skirouten (7, alle geschlossen) und Snowpark stehen in eigenen Tabs und werden bewusst nicht als Pisten gelesen. Kein Betreiber-Zeitstempel auf der Seite; der Status kommt live aus feratel.",
+  "snow_url": "https://www.stubaier-gletscher.com/stubai-live/schneebericht/"
 }

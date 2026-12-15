@@ -4,31 +4,72 @@
   "scope": "Kalifornien, USA — Wrightwood (San Gabriel Mountains)",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/3185646"],
+  "osmIDs": [
+    "relation/3185646"
+  ],
   "url": "https://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.StatusReport--lifts tbody tr",
-      "name": ["th.StatusReport-title", "text", "^(.*?)(?:\\s+\\d{1,2}:\\d{2}\\s*(?:am|pm)?\\s*-\\s*\\d{1,2}:\\d{2}\\s*(?:am|pm)?)?$"],
-      "status": ["td.StatusReport-status span", "text"],
-      "kind": ["td.StatusReport-type span", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "hold"]
+      "name": [
+        "th.StatusReport-title",
+        "text",
+        "^(.*?)(?:\\s+\\d{1,2}:\\d{2}\\s*(?:am|pm)?\\s*-\\s*\\d{1,2}:\\d{2}\\s*(?:am|pm)?)?$"
+      ],
+      "status": [
+        "td.StatusReport-status span",
+        "text"
+      ],
+      "kind": [
+        "td.StatusReport-type span",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "hold"
+      ]
     },
     "pistes": {
       "rows": "table.StatusReport--trails tbody tr",
-      "name": ["th.StatusReport-title", "text", "^(.*?)(?:\\s+\\d{1,2}:\\d{2}\\s*(?:am|pm)?\\s*-\\s*\\d{1,2}:\\d{2}\\s*(?:am|pm)?)?$"],
-      "status": ["td.StatusReport-status span", "text"],
-      "kind": ["td.StatusReport-type span", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "hold", "groomed", "race"]
+      "name": [
+        "th.StatusReport-title",
+        "text",
+        "^(.*?)(?:\\s+\\d{1,2}:\\d{2}\\s*(?:am|pm)?\\s*-\\s*\\d{1,2}:\\d{2}\\s*(?:am|pm)?)?$"
+      ],
+      "status": [
+        "td.StatusReport-status span",
+        "text"
+      ],
+      "kind": [
+        "td.StatusReport-type span",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "hold",
+        "groomed",
+        "race"
+      ]
     }
   },
   "license": "Mountain High's own Lift & Trail Status report",
-  "notes": "Operator's own 'Lift & Trail Status' page on mthigh.com (Plone, server-rendered): a curl with plain browser headers gets the full HTML (~185 KB) with every row in it, no JavaScript needed. The page splits the mountain into 'West Resort' and 'East Resort' (h2), and each publishes two tables — table.StatusReport--lifts and table.StatusReport--trails — so four tables on one page and one selector per kind picks up both areas; a third area ('Yeti') is named in the site footer but has no table today, and would be read automatically the day one appears. Rows: td.StatusReport-type holds the lift type (quad/triple/double/movingcarpet) or the piste difficulty (beginner/intermediate/advanced/expert) as text inside span.ir.i-lift-* / i-skill-*; td.StatusReport-status holds the state as text inside span.ir.i-status-* ('open', 'closed', 'expected', 'hold') — the text, not the class, so a future icon still reads. The name sits in th.StatusReport-title together with a hidden <span> that repeats the opening hours ('Blue Ridge Express 9:00 am - 10:00 pm'), so the name spec cuts the trailing 'H:MM am - H:MM pm' with the third-element regex; without it names arrive with their hours glued on and every rebuild would look like a new lift. Snapshot at this run: 13 lifts (8 West, 5 East) and 50 pistes (34 West, 16 East), matching the operator's own 'Open Trails: 8' over 50 runs. Lift states were 3 open (Blue Ridge Express, Coyote, Moving Carpet West Long), 2 'expected' (Moving Carpet West Short, Snowflake), 2 'hold' (Exhibition, Roadrunner) and 6 closed; 'expected' and 'hold' are listed under unknown because a planned opening is not an open lift — that is why the page footer's 'Open Lifts: 5' counts two more than this source's open count, the operator folding its own 'Expected To Open' rows into 'Open'. The trail legend also offers 'Groomed' and 'Race', which state neither open nor closed, so both are unknown rather than a guess. The queue's 15 lifts are OSM's count of the landuse relation (relation/3185646, name 'Mountain High', website mthigh.com, bbox 34.357-34.387 / -117.698 to -117.674 — Wrightwood, California, not one of the other US 'Mountain High' areas); OSM maps 11 named chair lifts there today, while the operator runs 13 including the three carpets. No 'updated' stamp: the page prints 'Lift Status Updated: Sunday, December 13, 2026 05:14 AM', a format none of the engine's DATE_FORMATS parse, so operatorUpdatedAt stays null rather than publishing a guessed date. zero_open_ok is set because this is a night-skiing mountain (West open 9:00 am - 10:00 pm): every lift is legitimately closed outside operating hours."
+  "notes": "Operator's own 'Lift & Trail Status' page on mthigh.com (Plone, server-rendered): a curl with plain browser headers gets the full HTML (~185 KB) with every row in it, no JavaScript needed. The page splits the mountain into 'West Resort' and 'East Resort' (h2), and each publishes two tables — table.StatusReport--lifts and table.StatusReport--trails — so four tables on one page and one selector per kind picks up both areas; a third area ('Yeti') is named in the site footer but has no table today, and would be read automatically the day one appears. Rows: td.StatusReport-type holds the lift type (quad/triple/double/movingcarpet) or the piste difficulty (beginner/intermediate/advanced/expert) as text inside span.ir.i-lift-* / i-skill-*; td.StatusReport-status holds the state as text inside span.ir.i-status-* ('open', 'closed', 'expected', 'hold') — the text, not the class, so a future icon still reads. The name sits in th.StatusReport-title together with a hidden <span> that repeats the opening hours ('Blue Ridge Express 9:00 am - 10:00 pm'), so the name spec cuts the trailing 'H:MM am - H:MM pm' with the third-element regex; without it names arrive with their hours glued on and every rebuild would look like a new lift. Snapshot at this run: 13 lifts (8 West, 5 East) and 50 pistes (34 West, 16 East), matching the operator's own 'Open Trails: 8' over 50 runs. Lift states were 3 open (Blue Ridge Express, Coyote, Moving Carpet West Long), 2 'expected' (Moving Carpet West Short, Snowflake), 2 'hold' (Exhibition, Roadrunner) and 6 closed; 'expected' and 'hold' are listed under unknown because a planned opening is not an open lift — that is why the page footer's 'Open Lifts: 5' counts two more than this source's open count, the operator folding its own 'Expected To Open' rows into 'Open'. The trail legend also offers 'Groomed' and 'Race', which state neither open nor closed, so both are unknown rather than a guess. The queue's 15 lifts are OSM's count of the landuse relation (relation/3185646, name 'Mountain High', website mthigh.com, bbox 34.357-34.387 / -117.698 to -117.674 — Wrightwood, California, not one of the other US 'Mountain High' areas); OSM maps 11 named chair lifts there today, while the operator runs 13 including the three carpets. No 'updated' stamp: the page prints 'Lift Status Updated: Sunday, December 13, 2026 05:14 AM', a format none of the engine's DATE_FORMATS parse, so operatorUpdatedAt stays null rather than publishing a guessed date. zero_open_ok is set because this is a night-skiing mountain (West open 9:00 am - 10:00 pm): every lift is legitimately closed outside operating hours.",
+  "snow_url": "https://www.mthigh.com/site/trails-and-conditions/conditions/snow-and-weather-report"
 }

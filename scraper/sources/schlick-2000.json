@@ -16,22 +16,60 @@
   "extract": {
     "lifts": {
       "rows": "table:has(th:nth-child(7)) tr:has(td)",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:first-child i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-xmark"],
-      "unknown": ["fa-clock", "fa-circle", "fa-minus"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:first-child i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ],
+      "unknown": [
+        "fa-clock",
+        "fa-circle",
+        "fa-minus"
+      ]
     },
     "pistes": {
       "rows": "table:has(th:nth-child(4)):has(th:-soup-contains('Typ')) tr:has(td)",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:first-child i", "@class"],
-      "kind": ["td:nth-child(2) i", "@class", "text-(blue|red|black)"],
-      "open": ["fa-check"],
-      "closed": ["fa-xmark"],
-      "unknown": ["fa-clock", "fa-circle", "fa-minus"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:first-child i",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(2) i",
+        "@class",
+        "text-(blue|red|black)"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ],
+      "unknown": [
+        "fa-clock",
+        "fa-circle",
+        "fa-minus"
+      ]
+    },
+    "snow": {
+      "valley": "Schneehöhe Tal\\s*\\d+\\s*m\\s*(\\d{1,3})\\s*cm",
+      "mountain": "Berg\\s*\\d+\\s*m\\s*(\\d{1,3})\\s*cm",
+      "new": "Neuschnee\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Schlick 2000 / stubai.at — Geöffnete Anlagen im Winter (feratel-Infrastruktur, Betreiberseite)",
-  "notes": "Betreiberseite www.stubai.at/skigebiete/schlick2000/schlick-live/geoeffnete-anlagen (TYPO3 mit webx_feratel_infrastructure), serverseitig gerenderte Tabellen. Lifttabelle (7 Spalten) 11 Zeilen, Pistentabelle (4 Spalten, Kopf 'Typ') 21 Zeilen; die 2 Skirouten-Zeilen (Kopf 'Nr.') und Snowpark/Funpark-Spalten (3-Spalten-Tabellen) werden nicht gelesen. Status nur als Icon-Klasse im ersten Tabellenzellchen: fa-check offen, fa-xmark zu. Pistenfarbe aus text-blue/text-red/text-black im Typ-Icon. Queue zaehlt 14 OSM-Liftobjekte, der Betreiber fuehrt 11 Anlagen und 21 Pisten. Stand 14.12.2026. zero_open_ok, da das Board ausserhalb der Betriebszeiten alle Zeilen als geschlossen zeigt."
+  "notes": "Betreiberseite www.stubai.at/skigebiete/schlick2000/schlick-live/geoeffnete-anlagen (TYPO3 mit webx_feratel_infrastructure), serverseitig gerenderte Tabellen. Lifttabelle (7 Spalten) 11 Zeilen, Pistentabelle (4 Spalten, Kopf 'Typ') 21 Zeilen; die 2 Skirouten-Zeilen (Kopf 'Nr.') und Snowpark/Funpark-Spalten (3-Spalten-Tabellen) werden nicht gelesen. Status nur als Icon-Klasse im ersten Tabellenzellchen: fa-check offen, fa-xmark zu. Pistenfarbe aus text-blue/text-red/text-black im Typ-Icon. Queue zaehlt 14 OSM-Liftobjekte, der Betreiber fuehrt 11 Anlagen und 21 Pisten. Stand 14.12.2026. zero_open_ok, da das Board ausserhalb der Betriebszeiten alle Zeilen als geschlossen zeigt.",
+  "snow_url": "https://www.stubai.at/skigebiete/schlick2000/schlick-live/schneehoehe/"
 }

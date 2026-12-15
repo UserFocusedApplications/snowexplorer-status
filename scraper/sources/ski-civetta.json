@@ -4,31 +4,75 @@
   "scope": "Dolomiten, Italien — Veneto (Val di Zoldo, Alleghe, Selva di Cadore - Fertazza)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9752774"],
+  "osmIDs": [
+    "relation/9752774"
+  ],
   "url": "https://skicivetta.com/it/live/impianti-e-piste",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div.tabella-scroll tr",
-      "name": ["th[scope=row]", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(2)", "text"],
-      "open": ["aperto"],
-      "closed": ["chiuso"],
-      "context": { "within": "div.tabella-scroll", "contains": "impianti" }
+      "name": [
+        "th[scope=row]",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "context": {
+        "within": "div.tabella-scroll",
+        "contains": "impianti"
+      }
     },
     "pistes": {
       "rows": "div.tabella-scroll tr",
-      "name": ["th[scope=row]", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(2)", "text"],
-      "open": ["aperto"],
-      "closed": ["chiuso"],
-      "context": { "within": "div.tabella-scroll", "contains": "piste" }
+      "name": [
+        "th[scope=row]",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "context": {
+        "within": "div.tabella-scroll",
+        "contains": "piste"
+      }
     },
-    "updated": { "selector": "p.aggiornato", "pattern": "\\d{1,2} \\w+ \\d{4} alle ore \\d{2}:\\d{2}" }
+    "updated": {
+      "selector": "p.aggiornato",
+      "pattern": "\\d{1,2} \\w+ \\d{4} alle ore \\d{2}:\\d{2}"
+    },
+    "snow": {
+      "mountain": "Neve\\s*(\\d{1,3})\\s*[–-]\\s*\\d{1,3}\\s*cm",
+      "valley": "Neve\\s*\\d{1,3}\\s*[–-]\\s*(\\d{1,3})\\s*cm"
+    }
   },
   "license": "Resort's own report — Consorzio Impianti a Fune Civetta (skicivetta.com)",
-  "notes": "Official status page of the Consorzio Impianti a Fune Civetta (Ski Civetta, one of the twelve Dolomiti Superski areas) at https://skicivetta.com/it/live/impianti-e-piste — the link the resort's own site calls 'Impianti e piste aperti'. The page is server-rendered (Astro): one section per access (Val di Zoldo, Selva di Cadore - Fertazza, Alleghe), each holding a lift table and a piste table inside div.tabella-scroll. The tables share their column layout (th[scope=row] name, then Tipo/Difficoltà, Orario/Lunghezza, Stato), so lifts and pistes are told apart by the table's caption/aria-label ('Impianti – …' vs 'Piste – …') via context.contains, not by a separate class; the header row carries th[scope=col] and is dropped because th[scope=row] does not match. Status is the operator's own Italian words Aperto/Chiuso in the fourth cell (also mirrored as a 'badge aperto/chiuso' class), read as text. The operator's own stamp is p.aggiornato ('Ultimo aggiornamento: 12 dicembre 2026 alle ore 07:23'). On 12 Dec 2026 the page reported 15/22 lifts and 19/47 pistes open, exactly the header totals 'Impianti aperti 15/22 · Piste aperte 19/47' — the consortium publishes 22 lifts and 72 km of pistes for the whole ski area. The queue's 32 lifts / 128 pistes is the OSM catalogue (relation 9752774 counts every mapped lift/piste way, including skibus links and split piste segments), not the operator's live inventory; as with Folgaria and Roccaraso the operator's own report is authoritative. dolomitisuperski.com/it/live-info/impianti/civetta carries the same lifts (plus the skibus lines) but that host answers 403 behind Cloudflare to the engine's client, so the resort's own page is used. The site lists no lifts beyond these three access points; Palafavera appears in the Val di Zoldo table."
+  "notes": "Official status page of the Consorzio Impianti a Fune Civetta (Ski Civetta, one of the twelve Dolomiti Superski areas) at https://skicivetta.com/it/live/impianti-e-piste — the link the resort's own site calls 'Impianti e piste aperti'. The page is server-rendered (Astro): one section per access (Val di Zoldo, Selva di Cadore - Fertazza, Alleghe), each holding a lift table and a piste table inside div.tabella-scroll. The tables share their column layout (th[scope=row] name, then Tipo/Difficoltà, Orario/Lunghezza, Stato), so lifts and pistes are told apart by the table's caption/aria-label ('Impianti – …' vs 'Piste – …') via context.contains, not by a separate class; the header row carries th[scope=col] and is dropped because th[scope=row] does not match. Status is the operator's own Italian words Aperto/Chiuso in the fourth cell (also mirrored as a 'badge aperto/chiuso' class), read as text. The operator's own stamp is p.aggiornato ('Ultimo aggiornamento: 12 dicembre 2026 alle ore 07:23'). On 12 Dec 2026 the page reported 15/22 lifts and 19/47 pistes open, exactly the header totals 'Impianti aperti 15/22 · Piste aperte 19/47' — the consortium publishes 22 lifts and 72 km of pistes for the whole ski area. The queue's 32 lifts / 128 pistes is the OSM catalogue (relation 9752774 counts every mapped lift/piste way, including skibus links and split piste segments), not the operator's live inventory; as with Folgaria and Roccaraso the operator's own report is authoritative. dolomitisuperski.com/it/live-info/impianti/civetta carries the same lifts (plus the skibus lines) but that host answers 403 behind Cloudflare to the engine's client, so the resort's own page is used. The site lists no lifts beyond these three access points; Palafavera appears in the Val di Zoldo table.",
+  "snow_url": "https://skicivetta.com/it/live/neve-e-meteo"
 }

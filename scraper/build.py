@@ -916,6 +916,19 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
                 if snow:
                     break
 
+    if snow is None and source.get("snow_url"):
+        # A separate snow report page linked from the board, for boards whose main page hides
+        # the depths.
+        try:
+            page = fetch(source["snow_url"], headers=source.get("headers"), timeout=20)
+            spec = rule.get("snow")
+            if isinstance(spec, dict):
+                snow = snow_from_spec(page_text(page), spec) or snow_from_spec(page, spec)
+            else:
+                snow = snow_from_text(page_text(page))
+        except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError):
+            snow = None
+
     return lifts, pistes, stamp, snow
 
 

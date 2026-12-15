@@ -66,8 +66,13 @@
         "prévu"
       ],
       "skip": "Nordique|Piéton|Sentiers Givrés|Luge|SnowTubing|Ski rando"
+    },
+    "snow": {
+      "mountain": "En haut\\s*(\\d{1,3})\\s*cm",
+      "valley": "En bas\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Altiservice / Font-Romeu Pyrénées 2000 snow report",
-  "notes": "Official Altiservice 'Infos pistes' page, server-rendered HTML (no JS needed). One div.selector-item per sector (Pistes Ludiques, Gallinera, La Calme, Pyrenees 2000, the two Nordic areas, Piéton Farneils, Sentiers Givrés, Luge/SnowTubing, Ski rando); each sector holds div.left-section (Pistes) and div.right-section (Remontées), each row a div.result-wrapper with div.name and div.status. Sector headings are not carried into the report (the HTML rule has no per-row region), so names repeat across sectors. Statuses: 'Ouvert', 'Fermé', 'Prévision d'ouverture' (planned, mapped unknown). Outside operating hours the operator flips every row to 'Fermé' and shows the next day as 'Prévision d'ouverture' — hence zero_open_ok. Nordic/pedestrian sectors render the text 'Il n'y a pas de remontée pour ce secteur.' instead of rows, so they simply contribute no lifts. The page reports 24 lifts / 41 alpine pistes (87 piste rows including nordic, pedestrian paths, sledges and ski touring); the queue's 28/196 are OSM totals, not this report's."
+  "notes": "Official Altiservice 'Infos pistes' page, server-rendered HTML (no JS needed). One div.selector-item per sector (Pistes Ludiques, Gallinera, La Calme, Pyrenees 2000, the two Nordic areas, Piéton Farneils, Sentiers Givrés, Luge/SnowTubing, Ski rando); each sector holds div.left-section (Pistes) and div.right-section (Remontées), each row a div.result-wrapper with div.name and div.status. Sector headings are not carried into the report (the HTML rule has no per-row region), so names repeat across sectors. Statuses: 'Ouvert', 'Fermé', 'Prévision d'ouverture' (planned, mapped unknown). Outside operating hours the operator flips every row to 'Fermé' and shows the next day as 'Prévision d'ouverture' — hence zero_open_ok. Nordic/pedestrian sectors render the text 'Il n'y a pas de remontée pour ce secteur.' instead of rows, so they simply contribute no lifts. The page reports 24 lifts / 41 alpine pistes (87 piste rows including nordic, pedestrian paths, sledges and ski touring); the queue's 28/196 are OSM totals, not this report's.",
+  "snow_url": "https://www.altiservice.com/saint-lary/meteo-et-enneigement"
 }

@@ -4,31 +4,77 @@
   "scope": "Hautes-Pyrénées, Frankreich — Pla d'Adet, Le Vallon und Espiaube",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/2926613", "way/962494483"],
+  "osmIDs": [
+    "relation/2926613",
+    "way/962494483"
+  ],
   "url": "https://www.altiservice.com/saint-lary/info-pistes",
   "kind": "html",
-  "headers": { "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.3" },
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.3"
+  },
   "zero_open_ok": true,
   "extract": {
-    "updated": { "selector": "div.update-ago p", "pattern": "\\d{2}/\\d{2}/\\d{4}\\s+\\d{2}:\\d{2}" },
+    "updated": {
+      "selector": "div.update-ago p",
+      "pattern": "\\d{2}/\\d{2}/\\d{4}\\s+\\d{2}:\\d{2}"
+    },
     "lifts": {
       "rows": "div.right-section div.result-wrapper",
-      "name": ["div.name", "text", "^(.+?)\\.?$"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert", "open"],
-      "closed": ["fermé", "closed"],
-      "unknown": ["prévision", "prévue", "prévu"]
+      "name": [
+        "div.name",
+        "text",
+        "^(.+?)\\.?$"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "open"
+      ],
+      "closed": [
+        "fermé",
+        "closed"
+      ],
+      "unknown": [
+        "prévision",
+        "prévue",
+        "prévu"
+      ]
     },
     "pistes": {
       "rows": "div.left-section div.result-wrapper",
-      "name": ["div.name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert", "open"],
-      "closed": ["fermé", "closed"],
-      "unknown": ["prévision", "prévue", "prévu"],
+      "name": [
+        "div.name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "open"
+      ],
+      "closed": [
+        "fermé",
+        "closed"
+      ],
+      "unknown": [
+        "prévision",
+        "prévue",
+        "prévu"
+      ],
       "skip": "Luge|Snowtubing|nordique|Piéton|Raquettes|Snowalk|Escargot|Sabourès Line|Snow Park"
+    },
+    "snow": {
+      "mountain": "En haut\\s*(\\d{1,3})\\s*cm",
+      "valley": "En bas\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Altiservice / Saint-Lary-Soulan — « Infos pistes » (rapport officiel de l'exploitant)",
-  "notes": "Official Altiservice 'Infos pistes' page for Saint-Lary-Soulan, the live board behind altiservice.com/saint-lary (the operator's own site; the same Altiservice page type as font-romeu-pyrenees-2000). Server-rendered HTML, no JavaScript and no cookies, although the page also embeds a DigiSnow map iframe further down which is not read. One div.selector-item per sector — Village/Station, Pla d'Adet, Le Vallon, Espiaube, Espaces Piéton/Fond, Espaces de Glisse — each with div.left-section ('Pistes') and div.right-section ('Remontées'); every row is a div.result-wrapper with div.name and div.status, so the rules take right-section rows as lifts and left-section rows as pistes. Lift and piste statuses are text: 'Ouvert' (open), 'Fermé' (closed), \"Prévision d'ouverture\" (planned, mapped unknown and checked first so the 'ouvert' inside 'ouverture' can never read as open). Outside opening hours the operator flips every row to 'Fermé' and marks the next day's starts as \"Prévision d'ouverture\" — the page says so in words under the stamp — hence zero_open_ok. The piste skip drops the non-alpine rows of the Espaces Piéton/Fond and Espaces de Glisse blocks (luge, snowtubing, nordic, pedestrian, snowshoe, snowalk, snowpark features) so the report keeps the operator's 59 downhill runs (21 Pla d'Adet + 20 Le Vallon + 18 Espiaube); the bulletins' own counters are Pistes 0/59 and Remontées 0/24 at the time of writing, and the lift table carries exactly 24 rows (the app's OSM relation has 20 mapped lifts). The lift name regex strips the trailing dot the board puts after sector lift names ('Adet.' -> 'Adet'). Updated stamp is div.update-ago p, first paragraph, e.g. '13/12/2026 19:30'. Difficulty/type are not exposed semantically: the icons are inline SVG whose only difficulty cue is a fill colour (#3AAA35 green, #0000FF blue, #E30613 red, #000000 black), so no kind is written rather than shipping hex colours as piste kinds. Second OSM record: the queue also lists way/962494483 'Domaine de Saint-Lary' (landuse=winter_sports) as its own resort. It is the landuse polygon of this same domain — 18 of relation 2926613's 20 lifts lie inside it, only the Vignec gondola and the Pic Lumière cable car (both village access) outside — so it gets no second source file: both ids ride on this one document, the same shape as serre-chevalier (way/599436073 + relation/3160540), and the app's 'Domaine de Saint-Lary' entry is served by this report."
+  "notes": "Official Altiservice 'Infos pistes' page for Saint-Lary-Soulan, the live board behind altiservice.com/saint-lary (the operator's own site; the same Altiservice page type as font-romeu-pyrenees-2000). Server-rendered HTML, no JavaScript and no cookies, although the page also embeds a DigiSnow map iframe further down which is not read. One div.selector-item per sector — Village/Station, Pla d'Adet, Le Vallon, Espiaube, Espaces Piéton/Fond, Espaces de Glisse — each with div.left-section ('Pistes') and div.right-section ('Remontées'); every row is a div.result-wrapper with div.name and div.status, so the rules take right-section rows as lifts and left-section rows as pistes. Lift and piste statuses are text: 'Ouvert' (open), 'Fermé' (closed), \"Prévision d'ouverture\" (planned, mapped unknown and checked first so the 'ouvert' inside 'ouverture' can never read as open). Outside opening hours the operator flips every row to 'Fermé' and marks the next day's starts as \"Prévision d'ouverture\" — the page says so in words under the stamp — hence zero_open_ok. The piste skip drops the non-alpine rows of the Espaces Piéton/Fond and Espaces de Glisse blocks (luge, snowtubing, nordic, pedestrian, snowshoe, snowalk, snowpark features) so the report keeps the operator's 59 downhill runs (21 Pla d'Adet + 20 Le Vallon + 18 Espiaube); the bulletins' own counters are Pistes 0/59 and Remontées 0/24 at the time of writing, and the lift table carries exactly 24 rows (the app's OSM relation has 20 mapped lifts). The lift name regex strips the trailing dot the board puts after sector lift names ('Adet.' -> 'Adet'). Updated stamp is div.update-ago p, first paragraph, e.g. '13/12/2026 19:30'. Difficulty/type are not exposed semantically: the icons are inline SVG whose only difficulty cue is a fill colour (#3AAA35 green, #0000FF blue, #E30613 red, #000000 black), so no kind is written rather than shipping hex colours as piste kinds. Second OSM record: the queue also lists way/962494483 'Domaine de Saint-Lary' (landuse=winter_sports) as its own resort. It is the landuse polygon of this same domain — 18 of relation 2926613's 20 lifts lie inside it, only the Vignec gondola and the Pic Lumière cable car (both village access) outside — so it gets no second source file: both ids ride on this one document, the same shape as serre-chevalier (way/599436073 + relation/3160540), and the app's 'Domaine de Saint-Lary' entry is served by this report.",
+  "snow_url": "https://www.altiservice.com/saint-lary/meteo-et-enneigement"
 }
