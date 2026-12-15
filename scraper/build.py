@@ -567,7 +567,153 @@ def mqtt_fetch(source: dict) -> dict:
     return json.loads(received[topic])
 
 
-def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
+def page_text(body: str) -> str:
+    """The visible text of a page: no scripts, no styles, single spaces."""
+    if BeautifulSoup is not None:
+        soup = BeautifulSoup(body, "lxml" if "lxml" in sys.modules else "html.parser")
+        for tag in soup(["script", "style"]):
+            tag.decompose()
+        text = soup.get_text(" ", strip=True)
+    else:
+        text = re.sub(r"<[^>]+>", " ", body)
+    return re.sub(r"\s+", " ", text)
+
+
+# Words with which operators label their snow depths. German, English, French, Italian and a few
+# Nordic ones; the value only counts when it stands right next to one of them.
+SNOW_DEPTH_WORD = (
+    r"(?:schneehöhe|schneehöhen|schneehoehe|schneelage|schneedecke|gesamtschnee|"
+    r"snow\s*(?:depth|base|height)|base\s*depth|"
+    r"hauteur\s+de\s+neige|enneigement|"
+    r"altezza\s+(?:della\s+)?neve|spessore\s+neve|"
+    r"sneeuwdikte|snødybde|snodybde|snödjup|snodjup|śnieżność|wysokość\s+śniegu)"
+)
+SNOW_FRESH_WORD = (
+    r"(?:neuschnee|neuer\s+schnee|fresh\s+snow|new\s+snow|"
+    r"neige\s+(?:fraîche|fraiche)|neve\s+fresca|nysnö|nysno|"
+    r"świeży\s+śnieg|snowfall|letzter\s+schneefall|last\s+snowfall)"
+)
+SNOW_VALLEY_WORD = r"\b(?:tal|ort|valley|village|base|bottom|dorf|station\s+de\s+base)\b"
+SNOW_MOUNTAIN_WORD = r"\b(?:berg|gipfel|mountain|summit|top|peak|haut|montagne|cima|vetta|topp|fjell)\b"
+
+
+SNOW_LABELS = (
+    ("fresh", SNOW_FRESH_WORD),
+    ("valley", SNOW_VALLEY_WORD),
+    ("mountain", SNOW_MOUNTAIN_WORD),
+    ("depth", SNOW_DEPTH_WORD),
+)
+SNOW_PAIR_PLACES = re.compile(
+    r"(?:tal|ort|berg|valley|base|bottom|village|mountain|summit)"
+    r"\s*/\s*"
+    r"(?:tal|ort|berg|valley|base|bottom|village|mountain|summit)",
+    re.I,
+)
+
+
+SNOW_SPEC_FIELDS = ("valley", "mountain", "new", "depth")
+
+
+def snow_from_spec(text: str, spec: dict) -> dict | None:
+    """Snow depths from explicitly written patterns, for pages the general reader misreads."""
+    result: dict[str, int] = {}
+    for field in SNOW_SPEC_FIELDS:
+        pattern = spec.get(field)
+        if not isinstance(pattern, str):
+            continue
+        found = re.search(pattern, text, re.I | re.S)
+        if not found:
+            continue
+        try:
+            number = int(re.sub(r"\D", "", found.group(1) if found.re.groups else found.group(0)))
+        except (IndexError, ValueError):
+            continue
+        if 0 <= number <= 900:
+            result[f"{field}Cm"] = number
+    return result or None
+
+
+def snow_from_text(text: str) -> dict | None:
+    """Snow depths on a page: a number only counts right next to a snow word with its unit.
+
+    A bare number somewhere on the page is not a depth. The label closest to the number decides
+    the field ("Schneehöhe Berg", "Valley", "Tal"); "Ort/Berg" pairs are split by size (the valley
+    floor is never the deeper side), a pair without a place label likewise, and a single
+    unqualified value is just "depth".
+    """
+    snow: dict[str, int] = {}
+    depths: list[int] = []
+
+    def save(field: str, value: int) -> None:
+        if 0 <= value <= 900 and field not in snow:
+            snow[field] = value
+
+    for match in re.finditer(r"(\d{1,3})\s*cm\b", text, re.I):
+        value = int(match.group(1))
+        window = text[max(0, match.start() - 60):match.start()]
+        # Only what stands after the previous number belongs to this one; the label of an
+        # earlier value must not decide this value's field.
+        last_digit = max(window.rfind(digit) for digit in "0123456789")
+        window = window[last_digit + 1:]
+        best: tuple[int, str] | None = None
+        for field, pattern in SNOW_LABELS:
+            for found in re.finditer(pattern, window, re.I):
+                if best is None or found.end() > best[0]:
+                    best = (found.end(), field)
+        if best is None:
+            continue
+        field = best[1]
+        pair = re.match(r"\s*(?:[/–-]|bis|und|to)?\s*(\d{1,3})\s*cm\b",
+                        text[match.end():match.end() + 40], re.I)
+        other = int(pair.group(1)) if pair else None
+
+        if field == "fresh":
+            save("new", max(value, other) if other is not None else value)
+            continue
+        if field in ("valley", "mountain") and SNOW_PAIR_PLACES.search(window[-24:]):
+            field = "both"
+        if field == "both":
+            if other is not None:
+                save("valley", min(value, other))
+                save("mountain", max(value, other))
+            else:
+                depths.append(value)
+        elif field == "valley":
+            save("valley", value)
+        elif field == "mountain":
+            save("mountain", value)
+        elif other is not None:
+            depths.extend([min(value, other), max(value, other)])
+        else:
+            depths.append(value)
+
+    if depths:
+        if "valley" not in snow and "mountain" not in snow:
+            if len(depths) >= 2:
+                save("valley", min(depths))
+                save("mountain", max(depths))
+            else:
+                save("depth", depths[0])
+        elif "valley" not in snow:
+            save("valley", min(depths))
+        elif "mountain" not in snow:
+            save("mountain", max(depths))
+
+    if not snow:
+        return None
+    result: dict[str, int] = {}
+    if "valley" in snow:
+        result["valleyCm"] = snow["valley"]
+    if "mountain" in snow:
+        result["mountainCm"] = snow["mountain"]
+    if "new" in snow:
+        result["newCm"] = snow["new"]
+    if "depth" in snow and "valleyCm" not in result and "mountainCm" not in result:
+        result["depthCm"] = snow["depth"]
+    return result or None
+
+
+def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict | None]:
     """Fetch one source and return its lifts, its pistes and the operator's timestamp.
 
     `lifts_urls` reads lifts and pistes from several pages with the same rule — Zermatt publishes
@@ -595,6 +741,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
             extract_json(flattened, rule["lifts"]) if rule.get("lifts") else [],
             extract_json(flattened, rule["pistes"]) if rule.get("pistes") else [],
             stamp,
+            None,
         )
     if kind == "browser":
         # A page behind a web application firewall or filled only by JavaScript. The renderer is
@@ -613,6 +760,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
             extract_html(html, rule["lifts"]) if rule.get("lifts") else [],
             extract_html(html, rule["pistes"]) if rule.get("pistes") else [],
             None,
+            None,
         )
     if kind == "parts":
         # One resort, several operators with unrelated sources: Paradiski is Les Arcs (HTML) and
@@ -622,16 +770,17 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
         for part in source.get("parts") or []:
             sub = {**source, **part}
             sub.pop("parts", None)
-            got_lifts, got_pistes, _ = read_source(sub)
+            got_lifts, got_pistes, _, _ = read_source(sub)
             lifts_all.extend(got_lifts)
             pistes_all.extend(got_pistes)
-        return lifts_all, pistes_all, None
+        return lifts_all, pistes_all, None, None
     if kind == "join":
         # The joined list is built once and filtered twice, so each selection works on its own copy.
         joined = extract_join(source)
         return (
             select_rows(joined, rule.get("lifts") or {}),
             select_rows(joined, rule.get("pistes") or {}),
+            None,
             None,
         )
     lift_urls = source.get("lifts_urls") or [source["url"]]
@@ -691,7 +840,21 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None]:
         if not isinstance(stamp, str):
             stamp = None
 
-    return lifts, pistes, stamp
+    snow = None
+    snow_spec = rule.get("snow")
+    if isinstance(snow_spec, dict) and bodies:
+        # A source whose page lays the numbers out its own way writes the patterns itself; they
+        # run over the visible page text and take the first number the pattern names.
+        snow = snow_from_spec(page_text(bodies[0]), snow_spec)
+    elif snow_spec is not False and bodies and kind not in ("json", "json_html"):
+        # The same page carrying the lift board usually carries the snow depths too. `"snow": false`
+        # in a source switches a resort off where a page prints something that only looks like one.
+        body = bodies[0]
+        if source.get("decode_escaped_html"):
+            body = decode_escaped_html(body)
+        snow = snow_from_text(page_text(body))
+
+    return lifts, pistes, stamp, snow
 
 
 def counted(entries: list[dict]) -> dict:
@@ -864,7 +1027,8 @@ def normalise_timestamp(value, tz_name: str | None = None):
     return text
 
 
-def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: str | None, now: datetime) -> dict:
+def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: str | None, now: datetime,
+                   snow: dict | None = None) -> dict:
     # The zone the operator printed its wall clock in. Every stamps is coerced to UTC with it.
     zone = source.get("timezone")
     valid_until = (now + timedelta(days=STALE_AFTER_DAYS)).replace(microsecond=0)
@@ -913,6 +1077,9 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
         "lifts": entries_lifts,
         "pisteCounts": counted(entries_pistes),
         "pistes": entries_pistes,
+        # Snow depths from the same page, when the operator prints them. Left out entirely
+        # otherwise, so "no snow report" never reads as zero centimetres.
+        **({"snow": snow} if snow else {}),
     }
 
 
@@ -1060,7 +1227,7 @@ def main() -> int:
         lifts = None
         for attempt in range(2):
             try:
-                lifts, pistes, stamp = read_source(source)
+                lifts, pistes, stamp, snow = read_source(source)
             except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError) as error:
                 failed += 1
                 print(f"FAIL {source['id']}: {error}", file=sys.stderr)
@@ -1080,7 +1247,7 @@ def main() -> int:
         if lifts is None:
             continue
 
-        document = build_document(source, lifts, pistes, stamp, now)
+        document = build_document(source, lifts, pistes, stamp, now, snow)
         previous = None
         if target.exists():
             try:

@@ -16,19 +16,50 @@
   "extract": {
     "lifts": {
       "rows": "#lifts ul.data-table li",
-      "name": ["span:first-child", "text"],
-      "status": ["span:last-child", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Coming Soon", "Standby", "Scheduled"]
+      "name": [
+        "span:first-child",
+        "text"
+      ],
+      "status": [
+        "span:last-child",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Coming Soon",
+        "Standby",
+        "Scheduled"
+      ]
     },
     "pistes": {
       "rows": "#runs ul.data-table li",
-      "name": ["span:first-child", "text"],
-      "status": ["span:last-child", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Coming Soon", "Standby", "Scheduled"]
+      "name": [
+        "span:first-child",
+        "text"
+      ],
+      "status": [
+        "span:last-child",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Coming Soon",
+        "Standby",
+        "Scheduled"
+      ]
+    },
+    "snow": {
+      "new": "24hrs\\s+(\\d{1,3})cm"
     }
   },
   "license": "Current Conditions, Grouse Mountain (Betreiberbericht)",

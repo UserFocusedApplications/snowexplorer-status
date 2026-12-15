@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T00:23:51+00:00",
+  "validUntil": "2026-12-22T00:23:51+00:00",
   "source": {
     "name": "Sapporo Teine",
     "url": "https://sapporo-teine.com/snow/lang/en/trailstatus/",
@@ -20,9 +20,9 @@
     "license": "Sapporo Teine (Kamori Kanko Group) — offizielle Trail-Status-Seite"
   },
   "counts": {
-    "open": 0,
+    "open": 6,
     "closed": 3,
-    "unknown": 7,
+    "unknown": 1,
     "total": 10
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "sapporo-teine-1",
       "name": "PANORAMA No.2",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "sapporo-teine-2",
       "name": "Summit Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "sapporo-teine-3",
       "name": "PARADISE",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "sapporo-teine-4",
       "name": "EIGHT gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "sapporo-teine-5",
       "name": "SHIRAKABA No.1",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "sapporo-teine-7",
       "name": "SHIRAKABA No.3",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -113,5 +113,10 @@
     "unknown": 0,
     "total": 0
   },
-  "pistes": []
+  "pistes": [],
+  "snow": {
+    "valleyCm": 130,
+    "mountainCm": 180,
+    "newCm": 30
+  }
 }
