@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-15T09:23:27+00:00",
+  "validUntil": "2026-12-22T09:23:27+00:00",
   "source": {
     "name": "Crested Butte Mountain Resort",
     "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Crested Butte Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 6,
-    "closed": 9,
-    "unknown": 0,
+    "open": 0,
+    "closed": 8,
+    "unknown": 7,
     "total": 15
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "crested-butte-mountain-resort-1",
       "name": "Paradise Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "crested-butte-mountain-resort-2",
       "name": "Teocalli Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -53,7 +53,7 @@
     {
       "id": "crested-butte-mountain-resort-3",
       "name": "Red Lady Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -61,7 +61,7 @@
     {
       "id": "crested-butte-mountain-resort-4",
       "name": "Silver Queen Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -77,7 +77,7 @@
     {
       "id": "crested-butte-mountain-resort-6",
       "name": "Aspen Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -109,7 +109,7 @@
     {
       "id": "crested-butte-mountain-resort-10",
       "name": "Peachtree Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -133,7 +133,7 @@
     {
       "id": "crested-butte-mountain-resort-13",
       "name": "Painter Boy Lift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -1330,5 +1330,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 2,
+    "depthCm": 73
+  }
 }
