@@ -4,30 +4,48 @@
   "scope": "Großarltal – Dorfgastein, Salzburg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/341992395"],
+  "osmIDs": [
+    "way/341992395"
+  ],
   "url": "https://www.grossarltal.info/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api&region=grossarltal-dorfgastein&type=lift&lang=de",
   "pistes_url": "https://www.grossarltal.info/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api&region=grossarltal-dorfgastein&type=piste&lang=de",
   "kind": "json",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "updated": "meta.lastUpdate",
     "lifts": {
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
       "kind": "type"
     },
     "pistes": {
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
       "kind": "type"
+    },
+    "snow": {
+      "mountain": "\"identifier\"\\s*:\\s*\"snow-height-mountain\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "valley": "\"identifier\"\\s*:\\s*\"snow-height-valley\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "new": "\"identifier\"\\s*:\\s*\"snow-height-new\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\""
     }
   },
   "license": "Lift- und Pistenstatus der Skischaukel Großarltal-Dorfgastein (grossarltal.info, Micado Web API)",
-  "notes": "Die Statusseite grossarltal.info/de/winter/skiurlaub/aktueller-lift-pistenstatus.html wird serverseitig als Next.js-Flight-Payload gerendert und laedt ihre Daten aus der Micado-FacilityApi; die Webapi-Antwort ist dieselbe Liste, die die Seite anzeigt. region=grossarltal-dorfgastein umfasst beide Talseiten (Bergbahnen Großarl und Dorfgasteiner Bergbahnen). status ist 1 = offen, 2 = geschlossen (gegen die Labels 'Geöffnet'/'Geschlossen' der Seite geprueft); es gibt keinen dritten Wert, spaeter startende Anlagen stehen als geschlossen. Die API liefert 18 Lifte (die Seite rendert 17 und laesst '58 Sonnenbahn' weg, eine Anlage ohne Nummer und Betriebszeiten) und 45 Pistenzeilen (die Seite zeigt 40; sie blendet die drei Skitouren ST8/ST9a/ST9b sowie 'Skiroute Haarlehenalm' und 'D2a Schuhflickerpiste' aus). Die zusaetzlichen Zeilen sind alle geschlossen, der Offen-Zaehler bleibt gleich. count.length = 66300 m; die Pistenliste enthaelt auch Skirouten, Kinderareal, Funpark und die WISBI-Messstrecke. Die 38 Lifte in scraper/queue stehen nicht in der Betreiberliste; die Micado-Antwort enthaelt 18 Anlagen."
+  "notes": "Die Statusseite grossarltal.info/de/winter/skiurlaub/aktueller-lift-pistenstatus.html wird serverseitig als Next.js-Flight-Payload gerendert und laedt ihre Daten aus der Micado-FacilityApi; die Webapi-Antwort ist dieselbe Liste, die die Seite anzeigt. region=grossarltal-dorfgastein umfasst beide Talseiten (Bergbahnen Großarl und Dorfgasteiner Bergbahnen). status ist 1 = offen, 2 = geschlossen (gegen die Labels 'Geöffnet'/'Geschlossen' der Seite geprueft); es gibt keinen dritten Wert, spaeter startende Anlagen stehen als geschlossen. Die API liefert 18 Lifte (die Seite rendert 17 und laesst '58 Sonnenbahn' weg, eine Anlage ohne Nummer und Betriebszeiten) und 45 Pistenzeilen (die Seite zeigt 40; sie blendet die drei Skitouren ST8/ST9a/ST9b sowie 'Skiroute Haarlehenalm' und 'D2a Schuhflickerpiste' aus). Die zusaetzlichen Zeilen sind alle geschlossen, der Offen-Zaehler bleibt gleich. count.length = 66300 m; die Pistenliste enthaelt auch Skirouten, Kinderareal, Funpark und die WISBI-Messstrecke. Die 38 Lifte in scraper/queue stehen nicht in der Betreiberliste; die Micado-Antwort enthaelt 18 Anlagen.",
+  "snow_url": "https://www.grossarltal.info/webapi/micadoweb?api=SkigebieteManager%2FMicado.SkigebieteManager.Plugin.PropertyApi%2FListProperties.api&region=grossarltal-dorfgastein&lang=de"
 }

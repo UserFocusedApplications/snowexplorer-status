@@ -39,8 +39,14 @@
       "closed": [
         "2"
       ]
+    },
+    "snow": {
+      "mountain": "\"identifier\"\\s*:\\s*\"snow-height-mountain\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "valley": "\"identifier\"\\s*:\\s*\"snow-height-valley\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "new": "\"identifier\"\\s*:\\s*\"snow-height-new\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\""
     }
   },
   "license": "Resort's own report",
-  "notes": "Betreiber-Board: offizielle Micado-SkigebieteManager-FacilityApi der Bergbahnen St. Johann in Tirol, die auch das Schneebericht-/Liftstatus-Widget auf bergbahnen-stjohann.at speist (valClient https://sgm.bergbahnen-stjohann.at, Region/Location stjohann). Endpunkte ListFacilities.api mit type=lift bzw. type=piste, Antwort JSON {count, facilities[]} mit title, status und typename. status: 1 = offen, 2 = geschlossen (die Antwort enthält nur diese beiden Werte; Gegenzähler count.open/total = 6/9 Lifte und 9/20 Pisten deckt sich mit der Statusmeldung der Betreiberseite: geöffnet Eichenhof 10 EUB, Eichenhof 6 SB, Jodlalm 10 EUB plus die ab 11.12. in Betrieb genommenen Harschbichl I/II und Pisten 1,1a,1b,2,3,4,4a,5,5a). Kein Zeitstempel in der API. Die Queue zählt 17 OSM-Objekte; der Betreiber veröffentlicht 9 Lifte und 20 Pisten. LiftRadar-Aggregatquelle durch Betreiberquelle ersetzt (Aufruf 14.12.2026)."
+  "notes": "Betreiber-Board: offizielle Micado-SkigebieteManager-FacilityApi der Bergbahnen St. Johann in Tirol, die auch das Schneebericht-/Liftstatus-Widget auf bergbahnen-stjohann.at speist (valClient https://sgm.bergbahnen-stjohann.at, Region/Location stjohann). Endpunkte ListFacilities.api mit type=lift bzw. type=piste, Antwort JSON {count, facilities[]} mit title, status und typename. status: 1 = offen, 2 = geschlossen (die Antwort enthält nur diese beiden Werte; Gegenzähler count.open/total = 6/9 Lifte und 9/20 Pisten deckt sich mit der Statusmeldung der Betreiberseite: geöffnet Eichenhof 10 EUB, Eichenhof 6 SB, Jodlalm 10 EUB plus die ab 11.12. in Betrieb genommenen Harschbichl I/II und Pisten 1,1a,1b,2,3,4,4a,5,5a). Kein Zeitstempel in der API. Die Queue zählt 17 OSM-Objekte; der Betreiber veröffentlicht 9 Lifte und 20 Pisten. LiftRadar-Aggregatquelle durch Betreiberquelle ersetzt (Aufruf 14.12.2026).",
+  "snow_url": "https://sgm.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.PropertyApi/ListProperties.api?lang=de&region=stjohann&location=stjohann&client=https%3A%2F%2Fsgm.bergbahnen-stjohann.at"
 }

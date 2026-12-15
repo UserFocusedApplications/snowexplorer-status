@@ -4,30 +4,48 @@
   "scope": "Kitzbühel – Kirchberg – Mittersill, Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/10938000"],
+  "osmIDs": [
+    "relation/10938000"
+  ],
   "url": "https://www.kitzski.at/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api&region=kitzski&type=lift&lang=de",
   "kind": "json",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "updated": "meta.lastUpdate",
     "lifts": {
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
       "kind": "type"
     },
     "pistes": {
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
       "kind": "type"
+    },
+    "snow": {
+      "mountain": "\"identifier\"\\s*:\\s*\"snow-height-mountain\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "valley": "\"identifier\"\\s*:\\s*\"snow-height-valley\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\"",
+      "new": "\"identifier\"\\s*:\\s*\"snow-height-new\"[^{}]*?\"value\"\\s*:\\s*\"(\\d{1,3})\""
     }
   },
   "pistes_url": "https://www.kitzski.at/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api&region=kitzski&type=piste&lang=de",
   "license": "KitzSki Liftstatus, Bergbahn Aktiengesellschaft Kitzbühel",
-  "notes": "The lift status page (kitzski.at/de/aktuelle-info/kitzski-liftstatus.html) renders client-side; the table is filled from this Micado FacilityApi endpoint (type=lift / type=piste, region=kitzski). status is 1=open, 2=closed, and there is no third value even for lifts whose season starts later — those are genuinely listed as closed today. meta.lastUpdate is the operator's timestamp. The API returns 59 lift rows while the resort advertises 58; the extra row is 'Schneekatze', a slope groomer that the resort itself lists at the end of its lift table, so it is kept to mirror the page. The piste payload (105 rows) is fetched from the same endpoint with type=piste; its rows include skiroutes and practice slopes."
+  "notes": "The lift status page (kitzski.at/de/aktuelle-info/kitzski-liftstatus.html) renders client-side; the table is filled from this Micado FacilityApi endpoint (type=lift / type=piste, region=kitzski). status is 1=open, 2=closed, and there is no third value even for lifts whose season starts later — those are genuinely listed as closed today. meta.lastUpdate is the operator's timestamp. The API returns 59 lift rows while the resort advertises 58; the extra row is 'Schneekatze', a slope groomer that the resort itself lists at the end of its lift table, so it is kept to mirror the page. The piste payload (105 rows) is fetched from the same endpoint with type=piste; its rows include skiroutes and practice slopes.",
+  "snow_url": "https://www.kitzski.at/webapi/micadoweb?api=SkigebieteManager%2FMicado.SkigebieteManager.Plugin.PropertyApi%2FListProperties.api&region=kitzski&lang=de"
 }
