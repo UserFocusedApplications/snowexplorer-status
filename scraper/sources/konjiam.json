@@ -1,0 +1,41 @@
+{
+  "id": "konjiam",
+  "name": "곤지암리조트 스키장 (Konjiam Resort)",
+  "scope": "Gwangju, Gyeonggi-do, Südkorea",
+  "country": "kr",
+  "timezone": "Asia/Seoul",
+  "osmIDs": [
+    "way/469518150"
+  ],
+  "url": "https://www.konjiamresort.co.kr/ski/slopeOpenClose.dev",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5"
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "table.chart-a1:not(.mt10) tbody tr",
+      "name": [
+        "span",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Close"
+      ]
+    }
+  },
+  "license": "곤지암리조트 슬로프현황 (Konjiam Resort, LG/D&O) — operator's own slope status board",
+  "notes": "Operator board https://www.konjiamresort.co.kr/ski/slopeOpenClose.dev ('슬로프현황'): one table of 9 slopes, columns 슬로프 | 수준 | 주간 | 야간 | 백야 (day/night/overnight). Status words are English 'Open'/'Close'; td class open/close mirrors it. The lift block below ('리프트 오픈 현황') is a TRANSPOSED table: column headers are the 5 lift names (그램/익시오/씽큐/홈봇/CNP) and the single body row '오픈현황' holds one open/close cell per lift — a shape the row-based engine cannot express (engine_needs), so lifts are not read and the report is piste-only. OSM: way/469518150 landuse=winter_sports, name 곤지암스키장, Gwangju, Gyeonggi-do. No snow depth published on the board. Checked 15/12/2026 pre-season: all 9 slopes Close.",
+  "engine_needs": [
+    "Transposed HTML table: lift names in <thead> th.td-lift, statuses in the single <tbody> row of td.open/td.close (Konjiam)."
+  ]
+}

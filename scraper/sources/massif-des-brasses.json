@@ -1,0 +1,87 @@
+{
+  "id": "massif-des-brasses",
+  "name": "Massif des Brasses",
+  "scope": "Haute-Savoie, Auvergne-Rhône-Alpes, France",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/5757130"
+  ],
+  "url": "https://www.mole-brasses.com/fr/domaine-skiable/les-brasses",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.4",
+    "X-Return-Format": "html"
+  },
+  "lifts_urls": [
+    "https://r.jina.ai/https://www.mole-brasses.com/fr/domaine-skiable/les-brasses"
+  ],
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.ski-trail-connection:has(a.ski-trail-connection__title[href*='/remontees-mecaniques/'])",
+      "name": [
+        "a.ski-trail-connection__title",
+        "text"
+      ],
+      "status": [
+        "span.realtime-opening-label__label",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé",
+        "domaine fermé",
+        "hors période",
+        "arrêt"
+      ],
+      "unknown": [
+        "aucune information",
+        "ouverture",
+        "préparation",
+        "prévue",
+        "retardé",
+        "prévision"
+      ]
+    },
+    "pistes": {
+      "rows": "div.ski-trail-connection:has(a.ski-trail-connection__title[href*='/pistes-de-ski/'])",
+      "name": [
+        "a.ski-trail-connection__title",
+        "text"
+      ],
+      "status": [
+        "span.realtime-opening-label__label",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé",
+        "domaine fermé",
+        "hors période",
+        "arrêt"
+      ],
+      "unknown": [
+        "aucune information",
+        "ouverture",
+        "préparation",
+        "prévue",
+        "retardé",
+        "prévision"
+      ]
+    },
+    "snow": {
+      "valley": "Chaîne d'Or\\s*\\d+\\s*m\\s*(\\d+)\\s*cm",
+      "mountain": "Pointe des Brasses\\s*\\d+\\s*m\\s*(\\d+)\\s*cm"
+    }
+  },
+  "license": "Carte interactive des ouvertures de pistes, Massif des Brasses (Resalocal) — rapport officiel du domaine",
+  "notes": "Operator board: the 'Infos Pistes' page on lesbrasses.com embeds the Resalocal map at mole-brasses.com/fr/domaine-skiable/les-brasses (iframe). Both the map and its realtime API sit behind a Cloudflare challenge (403 to urllib/Playwright), so the SSR HTML is fetched through r.jina.ai with X-Return-Format: html (same workaround as alpe-du-grand-serre). Rows are div.ski-trail-connection; the href separates lifts (/fr/remontees-mecaniques/…) from pistes (/fr/pistes-de-ski/…), name in a.ski-trail-connection__title, status in span.realtime-opening-label__label ('Fermé' today). The r.jina HTML strips the <svg> icons, so lift type and piste colour are absent. Checked 15/12/2026: 12 lifts and 22 pistes listed, all Fermé (page banner still carries the end-of-last-season text; board state is what counts). Snow: 'Chaîne d'Or 1200m 0cm' / 'Pointe des Brasses 1503m 0cm'. OSM: relation/5757130 site=piste 'Massif des Brasses'.",
+  "engine_needs": [
+    "cloudflare via r.jina.ai reader (already used for pats-peak/alpe-du-grand-serre)"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "hundle",
+  "name": "Hündle",
+  "scope": "Thalkirchdorf / Oberstaufen, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1227329748"
+  ],
+  "url": "https://poi3.api.eberl-online.net/region/poi/?apiKey=Vdd6XM05TSEOkDSmVYFGP8Ed1wIF5Dt3H98b1KQg&mainPoi=60b76c084279e90012718004",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "",
+      "name": "title",
+      "status": "state.state",
+      "kind": "categoryURIPart",
+      "filter": {
+        "categoryURIPart": [
+          "kabinenbahn",
+          "sessellift",
+          "schlepplift",
+          "lift",
+          "tellerlift"
+        ]
+      },
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "openingHours",
+        "prognosis"
+      ]
+    },
+    "pistes": {
+      "root": "",
+      "name": "title",
+      "status": "state.state",
+      "kind": "state.difficulty",
+      "filter": {
+        "categoryURIPart": [
+          "skipiste",
+          "uebungspiste-gelaende"
+        ]
+      },
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "openingHours",
+        "prognosis"
+      ]
+    },
+    "snow": {
+      "valley": "\"valleySnowDepth\"\\s*:\\s*([1-9]\\d{0,2})",
+      "mountain": "\"mountainSnowDepth\"\\s*:\\s*([1-9]\\d{0,2})",
+      "new": "\"freshSnow\"\\s*:\\s*([1-9]\\d{0,2})"
+    }
+  },
+  "snow_url": "https://poi3.api.eberl-online.net/region/mainPoi/?apiKey=Vdd6XM05TSEOkDSmVYFGP8Ed1wIF5Dt3H98b1KQg&mainPoi=60b76c084279e90012718004",
+  "license": "Hündle & Imberg Bergbahnen — eigener Pistenplan & Status (Eberl Online POI feed)",
+  "notes": "Hündle side of huendle-imberg.de (page /winter/huendle/pistenplaene-status/ embeds the Eberl Online POI widget with data-poi='huendle-thalkirchdorf'; its mainPoi id is 60b76c084279e90012718004, Imberg's is 60b9fddd7d5510001159c1bb). Same feed and rules as skiarena-steibis: 4 lifts (Hündle Gondelbahn, Hochsiedelbahn, Gratlift, Tellerlift) and 14 pistes incl. the Übungspiste. OSM way/1227329748 = landuse=winter_sports name 'Hinterstaufen' (OSM label for the Hündle slope area), matched via website huendle-imberg.de. Snow fields valleySnowDepth/mountainSnowDepth/freshSnow read from the mainPoi endpoint; null out of season."
+}
