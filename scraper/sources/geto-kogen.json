@@ -1,0 +1,40 @@
+{
+ "id": "geto-kogen",
+ "name": "Geto Kogen",
+ "scope": "Geto Kogen — Japan",
+ "country": "jp",
+ "timezone": "Asia/Tokyo",
+ "osmIDs": [
+  "way/1201571470"
+ ],
+ "url": "https://yukiyama-web.com/skiarea/24",
+ "kind": "parts",
+ "headers": {
+  "Accept-Language": "ja,en;q=0.8",
+  "Origin": "https://yukiyama-web.com",
+  "Referer": "https://yukiyama-web.com/skiarea/24"
+ },
+ "zero_open_ok": true,
+ "parts": [
+  {
+   "kind": "json",
+   "url": "https://web-api.yukiyama.biz/web-api/latest-facility/backward?facilityType=slope&lang=ja&skiareaId=24",
+   "extract": {
+    "pistes": {
+     "root": "results",
+     "name": "name",
+     "status": "status",
+     "open": [
+      "OPEN"
+     ],
+     "closed": [
+      "CLOSED"
+     ]
+    }
+   }
+  }
+ ],
+ "license": "Yukiyama (web-api.yukiyama.biz) own report",
+ "notes": "yukiyama-web.com/skiarea/24 (Koordinatentreffer 1,1 km). API liefert nur slope-Daten (14 Pisten), keine Lifte → allow_no_lifts, nur Pisten.",
+ "allow_no_lifts": true
+}
