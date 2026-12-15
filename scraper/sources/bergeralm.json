@@ -1,0 +1,45 @@
+{
+ "id": "bergeralm",
+ "name": "Bergeralm",
+ "osmIDs": [
+  "way/539200232"
+ ],
+ "url": "https://www.bergeralm.net/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "span.pdsk-name",
+    "text"
+   ],
+   "status_attr": "data-status",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "rows": "div.pdsk-block:has(h3.pdsk-h3:-soup-contains(\"Lifte\")) li.pdsk-row"
+  },
+  "pistes": {
+   "name": [
+    "span.pdsk-name",
+    "text"
+   ],
+   "status_attr": "data-status",
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "rows": "div.pdsk-block:has(h3.pdsk-h3:-soup-contains(\"Pisten\")) li.pdsk-row"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Bergeralm — Anlagen- und Pistenstatus (Betreiberbericht)",
+ "notes": "bergeralm.net: pdsk-Widget, drei div.pdsk-block (h3.pdsk-h3 'Lifte'/'Pisten'/'Rodeln, Langlauf & Wandern'), Zeilen li.pdsk-row mit data-status open|closed und span.pdsk-name (Typ steht als <small> dahinter, z.B. '3er Lift Schlepplift'). Die dritte Liste (Rodeln/Wandern) wird nicht gelesen."
+}

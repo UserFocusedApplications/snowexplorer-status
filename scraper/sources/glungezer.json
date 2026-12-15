@@ -1,0 +1,51 @@
+{
+ "id": "glungezer",
+ "name": "Glungezer",
+ "osmIDs": [
+  "relation/6125772"
+ ],
+ "url": "https://www.glungezerbahn.at/winter/oeffnungszeiten/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "status": [
+    "td i",
+    "@class"
+   ],
+   "open": [
+    "fa-check"
+   ],
+   "closed": [
+    "fa-xmark"
+   ],
+   "rows": "table:has(th:-soup-contains(\"Anlagen\")) tr"
+  },
+  "pistes": {
+   "name": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "status": [
+    "td i",
+    "@class"
+   ],
+   "open": [
+    "fa-check"
+   ],
+   "closed": [
+    "fa-xmark"
+   ],
+   "rows": "table:has(th:-soup-contains(\"Abfahrten\")) tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Glungezerbahn — Anlagen- und Pistenstatus (Betreiberbericht)",
+ "notes": "glungezerbahn.at/winter/oeffnungszeiten: TYPO3-Tabellen mit Spalten Status/Typ/Anlagen|Abfahrten; Status ist ein Icon (<i class='fa-solid fa-check'> offen, fa-xmark zu), Name in der dritten Zelle. Weitere Tabellen (Gastronomie, Infrastruktur) werden ignoriert."
+}
