@@ -671,7 +671,12 @@ def snow_from_text(text: str) -> dict | None:
             # Some boards print the label after the number ("50–65 cm Schneehöhe").
             tail = text[match.end():match.end() + 30]
             for name, pattern in SNOW_LABELS:
-                if re.match(r".{0,20}?" + pattern, tail, re.I):
+                # No digit between the number and its label: otherwise the label of the next
+                # value ("10 cm Nysnö: 0 cm") would be taken for this one's.
+                found = re.match(r"[^\d]{0,20}?" + pattern, tail, re.I)
+                # A label that is followed by its own number ("Nysnö: 0 cm") belongs to that
+                # value, not to the one before it.
+                if found and not re.match(r"\s*[:：]?\s*\d{1,3}\s*cms?\b", tail[found.end():], re.I):
                     best = (0, name)
                     break
         if best is None:
@@ -804,7 +809,12 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
             try:
                 call = {"headers": source.get("headers"), "method": source.get("method", "GET"),
                         "body": source.get("body")}
-                snow_found = snow_from_text(page_text(fetch(source["url"], **call)))
+                page = fetch(source["url"], **call)
+                spec = rule.get("snow")
+                if isinstance(spec, dict):
+                    snow_found = snow_from_spec(page_text(page), spec) or snow_from_spec(page, spec)
+                else:
+                    snow_found = snow_from_text(page_text(page))
             except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError):
                 snow_found = None
         return lifts_all, pistes_all, None, snow_found

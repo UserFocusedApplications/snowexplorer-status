@@ -55,7 +55,10 @@
         "ff9d00"
       ]
     },
-    "snow": false
+    "snow": {
+      "depth": "Hauteur de neige\\s*(\\d{1,3})\\s*cm",
+      "new": "Neige fraiche\\s*:\\s*(\\d{1,3})\\s*cm"
+    }
   },
   "license": "Alpe d'Huez / SATA — ATEN \"Informations neige\" live report (embedded on skipass.alpedhuez.com)",
   "notes": "SATA's live report is the ATEN 'Informations neige' page, server-rendered (no JS needed) and embedded as an iframe on skipass.alpedhuez.com. #zoneAll is the 'Tout le domaine' tab; its lift tables are the 53 ids starting tableREMONTEE_divAll_, its piste tables the 122 starting tablePISTE_divAll_. The other tabs repeat the same lifts per sector, so scoping to #zoneAll avoids duplicates. Status is read from the inline background colour of the status div, not its text: the French label 'Ouverture décalée' (delayed opening, still closed) contains 'ouvert' and would be mistaken for open by a word match. Colours seen: #43c759 ouvert, #f53b31 fermé, #161532 fermé jusqu'à demain, #c0c0c0 hors période d'exploitation, #f89503 fermeture momentanée, #ff9d00 ouverture décalée (all but the green count as closed; a lift that opens later today is not open now). A new colour comes out unknown rather than wrong. Liaisons (6, same tableREMONTEE-like block 'Liaisons') are not read. The page prints 'Mise à jour : dd/mm/yyyy hh:mm' but the html engine cannot fill operatorUpdatedAt."
