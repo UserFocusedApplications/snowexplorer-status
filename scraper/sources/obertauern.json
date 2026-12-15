@@ -4,10 +4,15 @@
   "scope": "Obertauern, Salzburg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/3165847"],
+  "osmIDs": [
+    "relation/3165847",
+    "way/341899728"
+  ],
   "url": "https://www.ski-obertauern.at/proxy.php",
   "kind": "text",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
   "extract": {
     "updated": {
       "selector": "zuletzt_aktualisiert",
@@ -16,14 +21,24 @@
     "lifts": {
       "pattern": "<LIFT><GUID>[^<]*</GUID><ID>(?!16[0-3]<)[^<]*</ID>(?:(?!</LIFT>).)*?<NAME>(?:\\d+\\s+)?(?P<name>[^<]+)</NAME>(?:(?!</LIFT>).)*?<TYPNAME>(?P<kind>[^<]+)</TYPNAME>(?:(?!</LIFT>).)*?<STATUS>(?P<status>[^<]+)</STATUS>",
       "flags": "s",
-      "open": ["offen"],
-      "closed": ["gesperrt", "geschlossen"]
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
     },
     "pistes": {
       "pattern": "<PISTE>(?:(?!</PISTE>).)*?<NAME>(?P<name>[^<]+)</NAME>(?:(?!</PISTE>).)*?<TYPNAME>(?P<kind>[^<]+)</TYPNAME>(?:(?!</PISTE>).)*?<STATUS>(?P<status>[^<]+)</STATUS>",
       "flags": "s",
-      "open": ["offen"],
-      "closed": ["gesperrt", "geschlossen"]
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ]
     }
   },
   "license": "Lift- und Pistenstatus der Obertauern Bergbahnen (ski-obertauern.at, feratel-Statusfeed)",

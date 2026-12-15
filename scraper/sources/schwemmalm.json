@@ -4,27 +4,58 @@
   "scope": "Südtirol, Italien — Ski- und Wandergebiet Schwemmalm, Kuppelwies/Ulten (Ultental bei Meran)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9470551"],
+  "osmIDs": [
+    "relation/9470551",
+    "way/1467038340"
+  ],
   "url": "https://www.merano-suedtirol.it/de/schwemmalm/winter/pisten-lifte.html",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#snowreportlifts .snowreport-item",
-      "name": ["a.snowreport-item__name", "text"],
-      "status": ["span.snowreport-item__icon-open", "@title"],
-      "kind": [".snowreport-item__row > div:nth-child(3) .snowreport__column", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "a.snowreport-item__name",
+        "text"
+      ],
+      "status": [
+        "span.snowreport-item__icon-open",
+        "@title"
+      ],
+      "kind": [
+        ".snowreport-item__row > div:nth-child(3) .snowreport__column",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     },
     "pistes": {
       "rows": "#snowreportslopes .snowreport-item",
-      "name": [".snowreport-item__name", "text"],
-      "status": ["span.snowreport-item__icon-open", "@title"],
-      "kind": ["div[class*='difficulty-']", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        ".snowreport-item__name",
+        "text"
+      ],
+      "status": [
+        "span.snowreport-item__icon-open",
+        "@title"
+      ],
+      "kind": [
+        "div[class*='difficulty-']",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     }
   },
   "license": "Ski- und Wandergebiet Schwemmalm, Kuppelwies/Ulten — Lift- und Pistenstatus (Betreibermeldung)",

@@ -4,27 +4,54 @@
   "scope": "Schöneben-Haideralm / Belpiano - Malga San Valentino — Südtirol, Italien (Reschenpass)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9063556"],
+  "osmIDs": [
+    "relation/9063556",
+    "way/653944640"
+  ],
   "url": "https://winter.intermaps.com/reschenpass/snow-report/21240",
   "kind": "html",
-  "headers": { "Accept-Language": "de-IT,de;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-IT,de;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.resort-detail--lift",
       "name": null,
-      "status": ["img", "@alt"],
-      "open": ["offen", "geöffnet", "in Betrieb"],
-      "closed": ["geschlossen", "außer Betrieb"]
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "open": [
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb"
+      ]
     },
     "pistes": {
       "rows": "div.resort-detail--slope",
       "name": null,
-      "status": ["img", "@alt"],
-      "kind": ["img:nth-of-type(2)", "@src", "slope/([a-z]+)\\.png"],
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "kind": [
+        "img:nth-of-type(2)",
+        "@src",
+        "slope/([a-z]+)\\.png"
+      ],
       "skip": "^(Rodelbahn|St\\. Valentin)$",
-      "open": ["offen", "geöffnet"],
-      "closed": ["geschlossen"]
+      "open": [
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     }
   },
   "license": "Schöneben AG — Live-Status von Liften und Pisten (intermaps-Schneebericht der Betreiberkarte auf schoeneben.it)",

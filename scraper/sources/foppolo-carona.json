@@ -4,7 +4,10 @@
   "scope": "Lombardia, Italia — Alpi di Bergamo, Valle Brembana: Foppolo e Carona",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9442251"],
+  "osmIDs": [
+    "relation/9442251",
+    "way/540656131"
+  ],
   "url": "https://belmont-alpidibergamo.it/api/situazione",
   "kind": "json",
   "headers": {
@@ -17,18 +20,32 @@
       "name": "nome",
       "status": "stato",
       "kind": "tipo",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["preparing", "maintenance"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparing",
+        "maintenance"
+      ]
     },
     "pistes": {
       "root": "piste",
       "name": "nome",
       "status": "stato",
       "kind": "tipo",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["preparing", "maintenance"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "preparing",
+        "maintenance"
+      ]
     }
   },
   "license": "Belmont Alpi di Bergamo — stato impianti e piste (belmont-alpidibergamo.it)",

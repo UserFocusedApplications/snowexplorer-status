@@ -4,23 +4,42 @@
   "scope": "Ötztal, Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/15961562"],
+  "osmIDs": [
+    "relation/15961562",
+    "way/438793320"
+  ],
   "url": "https://www.soelden.com/de/live-infos/status?card=lifts",
   "kind": "text",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "pattern": "&quot;type&quot;:&quot;lift&quot;,&quot;title&quot;:&quot;(?P<name>[^&]+)&quot;,&quot;state&quot;:&quot;(?P<status>[a-z]+)&quot;",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "planned"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "planned"
+      ]
     },
     "pistes": {
       "pattern": "&quot;title&quot;:&quot;(?P<name>[^&]+)&quot;,&quot;state&quot;:&quot;(?P<status>[a-z]+)&quot;(?:(?!&quot;title&quot;:).)*?&quot;type&quot;:&quot;slope&quot;",
       "flags": "s",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "planned"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "planned"
+      ]
     }
   },
   "license": "Bergbahnen Sölden Live-Status (soelden.com)",

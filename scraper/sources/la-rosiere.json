@@ -4,27 +4,58 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5752780"],
+  "osmIDs": [
+    "relation/5752780",
+    "way/542214330"
+  ],
   "url": "https://www.larosiere.net/ouverture-des-pistes/",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.remontee",
-      "name": ["span.titre", "text"],
-      "status": ["i[class*=icon-statut]", "@class"],
-      "kind": ["span.propriete", "@title"],
-      "open": ["icon-statut-ouvert"],
-      "closed": ["icon-statut-ferme"]
+      "name": [
+        "span.titre",
+        "text"
+      ],
+      "status": [
+        "i[class*=icon-statut]",
+        "@class"
+      ],
+      "kind": [
+        "span.propriete",
+        "@title"
+      ],
+      "open": [
+        "icon-statut-ouvert"
+      ],
+      "closed": [
+        "icon-statut-ferme"
+      ]
     },
     "pistes": {
       "rows": "li.piste",
-      "name": ["span.titre", "text"],
-      "status": ["i[class*=icon-statut]", "@class"],
-      "kind": ["span.difficulte", "@title"],
+      "name": [
+        "span.titre",
+        "text"
+      ],
+      "status": [
+        "i[class*=icon-statut]",
+        "@class"
+      ],
+      "kind": [
+        "span.difficulte",
+        "@title"
+      ],
       "skip": "^PARCOURS",
-      "open": ["icon-statut-ouvert"],
-      "closed": ["icon-statut-ferme"]
+      "open": [
+        "icon-statut-ouvert"
+      ],
+      "closed": [
+        "icon-statut-ferme"
+      ]
     },
     "updated": {
       "selector": "div.intro",

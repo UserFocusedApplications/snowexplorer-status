@@ -4,7 +4,10 @@
   "scope": "Graubünden, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/7119568"],
+  "osmIDs": [
+    "relation/7119568",
+    "way/601135365"
+  ],
   "url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergbahnen/Wintersportbericht",
   "kind": "html",
   "headers": {
@@ -13,20 +16,46 @@
   "extract": {
     "lifts": {
       "rows": "#collapse-lifts div.facilities-arrange",
-      "name": ["span.facilities__name", "text"],
-      "status": ["span.anlagen-status i", "@aria-label"],
-      "kind": ["span.anlagen-cat i", "@aria-label"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"],
+      "name": [
+        "span.facilities__name",
+        "text"
+      ],
+      "status": [
+        "span.anlagen-status i",
+        "@aria-label"
+      ],
+      "kind": [
+        "span.anlagen-cat i",
+        "@aria-label"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
       "skip": "^(Anlagen|Arosa|Lenzerheide)$"
     },
     "pistes": {
       "rows": "#slopes div.arrange.arrange--middle",
-      "name": ["div.arrange-sizeFill", "text"],
-      "status": ["span.anlagen-status i", "@aria-label"],
-      "kind": ["span.anlagen-cat--difficulty__circle", "@aria-label"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"],
+      "name": [
+        "div.arrange-sizeFill",
+        "text"
+      ],
+      "status": [
+        "span.anlagen-status i",
+        "@aria-label"
+      ],
+      "kind": [
+        "span.anlagen-cat--difficulty__circle",
+        "@aria-label"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
       "skip": "^(Pisten|Arosa|Lenzerheide)$"
     }
   },

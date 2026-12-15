@@ -4,26 +4,62 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5994241"],
+  "osmIDs": [
+    "relation/5994241",
+    "way/599427053"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=la-clusaz&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ]
     },
     "pistes": {
       "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ]
     },
-    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
   },
   "license": "Bulletin météo & d'ouverture du domaine, La Clusaz (Lumiplan)",
   "engine_needs": [

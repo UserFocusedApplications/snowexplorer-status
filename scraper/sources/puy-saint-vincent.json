@@ -4,10 +4,15 @@
   "scope": "Hautes-Alpes, Frankreich — Vallouise, Stations 1400/1600/1800",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/3207144"],
+  "osmIDs": [
+    "relation/3207144",
+    "way/599030875"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=puy-saint-vincent&lang=fr&isSoir=false&displayBloc=0-3-4-5",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,21 +21,59 @@
     },
     "lifts": {
       "rows": "div.liaisons div.POI_info",
-      "context": { "within": "div.liaisons", "selector": "div.bloc_title", "contains": "REMONTEES" },
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+      "context": {
+        "within": "div.liaisons",
+        "selector": "div.bloc_title",
+        "contains": "REMONTEES"
+      },
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
     },
     "pistes": {
       "rows": "div.liaisons div.POI_info",
-      "context": { "within": "div.liaisons", "selector": "div.bloc_title", "contains": "SECTEUR" },
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "context": {
+        "within": "div.liaisons",
+        "selector": "div.bloc_title",
+        "contains": "SECTEUR"
+      },
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
       "skip": "SNOWPARK"
     }
   },

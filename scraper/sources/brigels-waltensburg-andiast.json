@@ -4,7 +4,10 @@
   "scope": "Brigels, Waltensburg, Andiast — Surselva, Graubünden, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/9050228"],
+  "osmIDs": [
+    "relation/9050228",
+    "way/1226398682"
+  ],
   "url": "https://api.siscontrol.ch/api/webreport/brigels",
   "kind": "json",
   "headers": {
@@ -19,9 +22,16 @@
       "name": "name",
       "status": "status",
       "kind": "typeDescription",
-      "open": ["2"],
-      "closed": ["1"],
-      "unknown": ["0", "3"]
+      "open": [
+        "2"
+      ],
+      "closed": [
+        "1"
+      ],
+      "unknown": [
+        "0",
+        "3"
+      ]
     },
     "pistes": {
       "root": "webReportAssetsByCategory.slope",
@@ -29,11 +39,22 @@
       "status": "status",
       "kind": "typeDescription",
       "filter": {
-        "type": ["pisteleicht", "pistemittel", "pisteschwer"]
+        "type": [
+          "pisteleicht",
+          "pistemittel",
+          "pisteschwer"
+        ]
       },
-      "open": ["2"],
-      "closed": ["1"],
-      "unknown": ["0", "3"]
+      "open": [
+        "2"
+      ],
+      "closed": [
+        "1"
+      ],
+      "unknown": [
+        "0",
+        "3"
+      ]
     }
   },
   "zero_open_ok": true,

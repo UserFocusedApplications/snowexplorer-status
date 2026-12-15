@@ -4,10 +4,15 @@
   "scope": "Alpes-Maritimes, France — station de la Tinée (Mercantour)",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/3545221"],
+  "osmIDs": [
+    "relation/3545221",
+    "way/23079840"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=isola-2000&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "updated": {
       "selector": "span.intro_maj",
@@ -15,21 +20,59 @@
     },
     "lifts": {
       "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
     },
     "pistes": {
       "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
     }
   },
   "zero_open_ok": true,

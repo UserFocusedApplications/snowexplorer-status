@@ -4,26 +4,62 @@
   "scope": "Haute-Savoie, Frankreich — Combloux, Megève-Jaillet, La Giettaz, Cordon",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5993417"],
+  "osmIDs": [
+    "relation/5993417",
+    "way/599426194"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=portes-du-mont-blanc&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ]
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']), div.POI_title:-soup-contains('Liaisons') + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ]
     },
-    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
   },
   "license": "Bulletin météo & d'ouverture du domaine, Les Portes du Mont-Blanc (Lumiplan)",
   "notes": "Bulletin neige et ouvertures officiel de la SEM Les Portes du Mont-Blanc (Combloux, Megève-Jaillet, La Giettaz, Cordon), servi par Lumiplan : c'est exactement l'iframe que la page 'LIVE' de l'exploitant, https://www.lesportesdumontblanc.fr/hiver/infoneige-portes-du-mont-blanc/, intègre (station=portes-du-mont-blanc). HTML rendu côté serveur, une carte par secteur : 'PORTES DU MONT-BLANC Remontées mécaniques' (18 appareils) et 'SECTEUR CORDON' (4 appareils), donc la règle lifts part du titre 'Remontées Mécaniques' et prend les deux blocs — 22 remontées au total. Les 5 caisses, les 13 activités et services (luge, snowtubing, zone ludique, salles hors sac, restaurant) et les 12 itinéraires ski de fond / raquettes / ski de rando vivent dans des cartes 'Pistes et activités' séparées ; le filtre ':has(img.img_type[src*=DOWNHILL_SKIING])' ne garde que les 52 pistes alpines du domaine plus les 11 de Cordon, et écarte la ligne SALES_OFFICE que Cordon compte dans son total. Les deux 'LIAISON SKI JAILLET > COMBLOUX / GIETTAZ' sont ajoutées : l'exploitant les publie dans sa propre carte 'Liaisons', sous le titre 'Pistes', et le type LINK est un tracé skiable — 65 pistes au total (63 descentes + 2 liaisons). L'état n'existe que dans le nom du fichier de l'icône img[alt='statut ouverture'] : trail_opened = ouvert, trail_scheduled = ouverture prévue pour la journée d'exploitation (le bulletin bascule sur le lendemain après la fermeture, d'où le comptage comme ouvert, comme megeve.json et la-clusaz.json), trail_closed / trail_out_period (hors période) / trail_on_hold (arrêt) / trail_delayed (retardé) = fermé. Les 27 remontées et 206 pistes de la file d'attente sont le décompte OSM de la relation, pas ce que l'exploitant publie : son bulletin annonce 18 + 4 remontées et 52 + 2 + 12 lignes de piste, et les appareils de Megève, Saint-Gervais et des Contamines ont leurs propres fichiers. Pas de zero_open_ok : le bulletin du jour conserve les états de la journée et passe en 'Prévision' la nuit, comme les autres sources Lumiplan v3 du dépôt. Le type de remontée et la difficulté des pistes n'existent que sous forme de nom d'icône et restent nuls. Au relevé du 13/12/2026 20:35 (ouverture générale le 19/12/2026), tout le domaine est 'Hors période' : 0/22 remontées et 0/65 pistes ouvertes."

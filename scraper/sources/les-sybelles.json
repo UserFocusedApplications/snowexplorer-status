@@ -4,7 +4,10 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/6960124"],
+  "osmIDs": [
+    "relation/6960124",
+    "way/601290756"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
   "kind": "html",
   "headers": {
@@ -13,19 +16,39 @@
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
       "kind": [],
-      "open": ["trail_opened"],
-      "closed": ["trail_closed"]
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed"
+      ]
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
       "kind": [],
-      "open": ["trail_opened"],
-      "closed": ["trail_closed"]
+      "open": [
+        "trail_opened"
+      ],
+      "closed": [
+        "trail_closed"
+      ]
     }
   },
   "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)",

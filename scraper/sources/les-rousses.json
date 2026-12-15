@@ -4,10 +4,15 @@
   "scope": "Jura, Frankreich — Les Rousses, Lamoura, Prémanon, Bois-d'Amont (Jura sur Léman)",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/3161169"],
+  "osmIDs": [
+    "relation/3161169",
+    "way/758334415"
+  ],
   "url": "https://www.lesrousses.com/sejourner/informations-pratique/infos-pistes-station-des-rousses/infos-pistes-ski-alpin",
   "kind": "parts",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "join",
@@ -29,10 +34,23 @@
       },
       "extract": {
         "lifts": {
-          "kind": ["LIFT"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED", "OUT_OF_PERIOD"],
-          "unknown": ["FORECAST", "DELAYED", "STOPPED", "ON_HOLD", "UNDEF"]
+          "kind": [
+            "LIFT"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "OUT_OF_PERIOD"
+          ],
+          "unknown": [
+            "FORECAST",
+            "DELAYED",
+            "STOPPED",
+            "ON_HOLD",
+            "UNDEF"
+          ]
         }
       }
     },
@@ -56,10 +74,23 @@
       },
       "extract": {
         "pistes": {
-          "kind": ["DOWNHILL_SKIING"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED", "OUT_OF_PERIOD"],
-          "unknown": ["FORECAST", "DELAYED", "STOPPED", "ON_HOLD", "UNDEF"]
+          "kind": [
+            "DOWNHILL_SKIING"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "OUT_OF_PERIOD"
+          ],
+          "unknown": [
+            "FORECAST",
+            "DELAYED",
+            "STOPPED",
+            "ON_HOLD",
+            "UNDEF"
+          ]
         }
       }
     }

@@ -4,29 +4,64 @@
   "scope": "Kalifornien, USA — Lakeshore, Sierra National Forest (Fresno County)",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/15717134"],
+  "osmIDs": [
+    "relation/15717134",
+    "way/1162245573"
+  ],
   "url": "https://www.skichinapeak.com/conditions",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.row.chair-bar",
-      "name": ["", "text", "^(.*?):"],
-      "status": ["span", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled"],
+      "name": [
+        "",
+        "text",
+        "^(.*?):"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled"
+      ],
       "skip": "Tubing Hill|^\\*"
     },
     "pistes": {
       "rows": "div.run-status",
-      "name": ["td:nth-child(2)", "text", "^(.*?)\\s+[OCS]$"],
-      "status": ["span", "text"],
-      "kind": ["table img", "@src", "level_([a-z]+)\\.jpg"],
-      "open": ["o"],
-      "closed": ["c"],
-      "unknown": ["scheduled"]
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(.*?)\\s+[OCS]$"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "kind": [
+        "table img",
+        "@src",
+        "level_([a-z]+)\\.jpg"
+      ],
+      "open": [
+        "o"
+      ],
+      "closed": [
+        "c"
+      ],
+      "unknown": [
+        "scheduled"
+      ]
     }
   },
   "engine_needs": [

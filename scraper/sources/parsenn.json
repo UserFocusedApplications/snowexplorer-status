@@ -4,7 +4,10 @@
   "scope": "Graubünden, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/5974629"],
+  "osmIDs": [
+    "relation/5974629",
+    "way/601299396"
+  ],
   "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
   "pistes_url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos?active=slopes",
   "kind": "html",
@@ -19,11 +22,24 @@
         "selector": "h2.accordion-header",
         "contains": "Parsenn"
       },
-      "name": ["p.font-bold", "text"],
-      "status": ["div.state-circle", "@class"],
-      "kind": [".state-circle__icon", "@aria-label"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        "p.font-bold",
+        "text"
+      ],
+      "status": [
+        "div.state-circle",
+        "@class"
+      ],
+      "kind": [
+        ".state-circle__icon",
+        "@aria-label"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ]
     },
     "pistes": {
       "rows": "div.data-row--slopes",
@@ -32,10 +48,20 @@
         "selector": "h2.accordion-header",
         "contains": "Parsenn"
       },
-      "name": ["p.font-bold", "text"],
-      "status": ["div.state-circle", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        "p.font-bold",
+        "text"
+      ],
+      "status": [
+        "div.state-circle",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ]
     }
   },
   "license": "Davos Klosters Mountains live info",

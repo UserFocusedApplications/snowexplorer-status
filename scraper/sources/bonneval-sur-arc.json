@@ -4,7 +4,10 @@
   "scope": "Haute Maurienne Vanoise, Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/4664783"],
+  "osmIDs": [
+    "relation/4664783",
+    "way/588986745"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?isSoir=false&lang=fr&station=bonneval-sur-arc",
   "kind": "html",
   "zero_open_ok": true,
@@ -14,31 +17,59 @@
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
       "closed": [
         "lp_runway_trail_closed",
         "lp_runway_trail_out_period",
         "lp_runway_trail_on_hold",
         "lp_runway_trail_delayed"
       ],
-      "unknown": ["lp_runway_trail_scheduled"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+      "unknown": [
+        "lp_runway_trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ]
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
       "closed": [
         "lp_runway_trail_closed",
         "lp_runway_trail_out_period",
         "lp_runway_trail_on_hold",
         "lp_runway_trail_delayed"
       ],
-      "unknown": ["lp_runway_trail_scheduled"],
-      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+      "unknown": [
+        "lp_runway_trail_scheduled"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ]
     },
     "updated": {
       "selector": "span.intro_maj",

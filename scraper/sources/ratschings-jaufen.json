@@ -4,27 +4,58 @@
   "scope": "Wipptal, Südtirol, Italien — Ratschings (Racines) und Jaufenpass (Passo Giovo), Skigebiet Ratschings-Jaufen / Kalcheralm",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9469878"],
+  "osmIDs": [
+    "relation/9469878",
+    "way/1320343678"
+  ],
   "url": "https://www.ratschings-jaufen.it/de/bergbahnen/live/pisten-liftanlagen.html",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#snowreportlifts div.snowreport-table-item",
-      "name": ["span.snowreport-item__name", "text"],
-      "status": ["span.snowreport-item__icon-open", "@title"],
-      "kind": ["div.snowreport-lifts__col-type div.snowreport__column", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "span.snowreport-item__name",
+        "text"
+      ],
+      "status": [
+        "span.snowreport-item__icon-open",
+        "@title"
+      ],
+      "kind": [
+        "div.snowreport-lifts__col-type div.snowreport__column",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     },
     "pistes": {
       "rows": "#snowreportslopes div.snowreport-table-item",
-      "name": ["span.snowreport-item__name", "text"],
-      "status": ["span.snowreport-item__icon-open", "@title"],
-      "kind": ["span.snowreport-item__difficulty", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "span.snowreport-item__name",
+        "text"
+      ],
+      "status": [
+        "span.snowreport-item__icon-open",
+        "@title"
+      ],
+      "kind": [
+        "span.snowreport-item__difficulty",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     }
   },
   "license": "Bergbahnen Ratschings-Jaufen GmbH — Lift- und Pistenstatus (Betreibermeldung, ratschings-jaufen.it)",

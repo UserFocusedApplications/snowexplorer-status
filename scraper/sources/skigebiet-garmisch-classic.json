@@ -4,24 +4,51 @@
   "scope": "Garmisch-Classic (Hausberg – Kreuzeck – Alpspitze), Garmisch-Partenkirchen, Bayern, Deutschland",
   "country": "de",
   "timezone": "Europe/Berlin",
-  "osmIDs": ["relation/18842423"],
+  "osmIDs": [
+    "relation/18842423",
+    "way/538954797"
+  ],
   "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
   "kind": "html",
-  "headers": { "Accept-Language": "de-DE,de;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "section[aria-labelledby$=\"garmisch-classic-lifts\"] li.status-list__row",
-      "name": ["div.status-list__name", "text"],
-      "status": ["span.status-list__dot", "@class"],
-      "open": ["dot--open", "dot--limited"],
-      "closed": ["dot--closed"]
+      "name": [
+        "div.status-list__name",
+        "text"
+      ],
+      "status": [
+        "span.status-list__dot",
+        "@class"
+      ],
+      "open": [
+        "dot--open",
+        "dot--limited"
+      ],
+      "closed": [
+        "dot--closed"
+      ]
     },
     "pistes": {
       "rows": "section[aria-labelledby$=\"garmisch-classic-slopes\"] li.status-list__row",
-      "name": ["div.status-list__name", "text"],
-      "status": ["span.status-list__dot", "@class"],
-      "open": ["dot--open", "dot--limited"],
-      "closed": ["dot--closed"]
+      "name": [
+        "div.status-list__name",
+        "text"
+      ],
+      "status": [
+        "span.status-list__dot",
+        "@class"
+      ],
+      "open": [
+        "dot--open",
+        "dot--limited"
+      ],
+      "closed": [
+        "dot--closed"
+      ]
     }
   },
   "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)",

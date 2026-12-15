@@ -4,25 +4,50 @@
   "scope": "Tarvisiano, Friaul-Julisch Venetien, Italien — Monte Lussari, Priesnig, Duca d'Aosta, Florianca, Campi Scuola",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/601126670"],
+  "osmIDs": [
+    "way/601126670",
+    "relation/4602473"
+  ],
   "url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9"
+  },
   "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=1",
   "extract": {
     "lifts": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*=\"tablerowname\"] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"]
+      "name": [
+        "div[class*=\"tablerowname\"] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ]
     },
     "pistes": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*=\"tablerowname\"] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"]
+      "name": [
+        "div[class*=\"tablerowname\"] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ]
     }
   },
   "license": "Resort's own report — PromoTurismoFVG Infoneve (turismofvg.it)",

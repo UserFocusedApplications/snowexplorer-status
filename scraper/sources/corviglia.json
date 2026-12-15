@@ -4,7 +4,10 @@
   "scope": "St. Moritz, Engadin, Graubünden, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/9061197"],
+  "osmIDs": [
+    "relation/9061197",
+    "way/642474968"
+  ],
   "url": "https://www.mountains.ch/api/infosnow/facilities",
   "kind": "json",
   "headers": {
@@ -16,17 +19,56 @@
       "root": "41.lifts.items",
       "name": "name",
       "status": "state",
-      "open": ["1", "offen", "geöffnet", "in betrieb", "betrieb gemäss fahrplan", "aperto", "in funzione", "avert"],
-      "closed": ["7", "ausser betrieb", "geschlossen", "chiuso", "fuori servizio", "serrà"],
-      "unknown": ["0", "keine meldung", "senza info"]
+      "open": [
+        "1",
+        "offen",
+        "geöffnet",
+        "in betrieb",
+        "betrieb gemäss fahrplan",
+        "aperto",
+        "in funzione",
+        "avert"
+      ],
+      "closed": [
+        "7",
+        "ausser betrieb",
+        "geschlossen",
+        "chiuso",
+        "fuori servizio",
+        "serrà"
+      ],
+      "unknown": [
+        "0",
+        "keine meldung",
+        "senza info"
+      ]
     },
     "pistes": {
       "root": "41.slopes.items",
       "name": "name",
       "status": "state",
-      "open": ["1", "offen", "geöffnet", "in betrieb", "aperto", "in funzione", "avert"],
-      "closed": ["7", "ausser betrieb", "geschlossen", "chiuso", "fuori servizio", "serrà"],
-      "unknown": ["0", "keine meldung", "senza info"]
+      "open": [
+        "1",
+        "offen",
+        "geöffnet",
+        "in betrieb",
+        "aperto",
+        "in funzione",
+        "avert"
+      ],
+      "closed": [
+        "7",
+        "ausser betrieb",
+        "geschlossen",
+        "chiuso",
+        "fuori servizio",
+        "serrà"
+      ],
+      "unknown": [
+        "0",
+        "keine meldung",
+        "senza info"
+      ]
     }
   },
   "engine_needs": [

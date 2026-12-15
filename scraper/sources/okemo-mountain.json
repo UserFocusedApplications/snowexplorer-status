@@ -4,31 +4,69 @@
   "scope": "Vermont, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/1236284348"],
+  "osmIDs": [
+    "way/1236284348",
+    "node/4643393881"
+  ],
   "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
   "scroll": true,
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".sr-only", "text"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ]
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".trailStatus__trails__row--icon:nth-of-type(2)",
+        "@class",
+        "icon-status-([a-z]+)"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ]
     }
   },
   "engine_needs": [

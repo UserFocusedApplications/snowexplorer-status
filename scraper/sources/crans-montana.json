@@ -4,10 +4,15 @@
   "scope": "Wallis, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/3162703"],
+  "osmIDs": [
+    "relation/3162703",
+    "way/599002420"
+  ],
   "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
   "kind": "parts",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "html",
@@ -15,11 +20,23 @@
       "extract": {
         "lifts": {
           "rows": "#collapseSKI_ALPIN div.item_cma",
-          "name": [".tx_cma", "text"],
-          "status": [".badge", "text"],
-          "open": ["ouvert"],
-          "closed": ["fermé"],
-          "unknown": ["préparation"],
+          "name": [
+            ".tx_cma",
+            "text"
+          ],
+          "status": [
+            ".badge",
+            "text"
+          ],
+          "open": [
+            "ouvert"
+          ],
+          "closed": [
+            "fermé"
+          ],
+          "unknown": [
+            "préparation"
+          ],
           "skip": "^(Crans-Merbé-Cry d'Er|Montana - Arnouva|Barzettes-Marolires-Violettes|Funitel Violettes-Plaine-Morte)$"
         }
       }
@@ -32,10 +49,20 @@
           "root": "facilities[*].list",
           "name": "name",
           "status": "state",
-          "filter": { "type": ["slope"] },
-          "open": ["open"],
-          "closed": ["closed"],
-          "unknown": ["in-preparation"]
+          "filter": {
+            "type": [
+              "slope"
+            ]
+          },
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "in-preparation"
+          ]
         }
       }
     }

@@ -4,26 +4,59 @@
   "scope": "Krkonoše, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/17566470"],
+  "osmIDs": [
+    "relation/17566470",
+    "way/1321819074"
+  ],
   "url": "https://www.skiresort.cz/skiarealy/pec-pod-snezkou/pec-lanovky-a-vleky",
   "kind": "html",
-  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "lanovky a vleky" },
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-1"],
-      "closed": ["status-2", "status-3"]
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "lanovky a vleky"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-2",
+        "status-3"
+      ]
     },
     "pistes": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "sjezdovky" },
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "sjezdovky"
+      },
       "name": null,
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-2", "status-6"],
-      "closed": ["status-1", "status-3", "status-4", "status-5"]
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-2",
+        "status-6"
+      ],
+      "closed": [
+        "status-1",
+        "status-3",
+        "status-4",
+        "status-5"
+      ]
     }
   },
   "license": "SkiResort ČERNÁ HORA – PEC, provozní přehled",

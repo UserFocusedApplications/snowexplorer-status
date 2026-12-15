@@ -4,28 +4,67 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5763676"],
+  "osmIDs": [
+    "relation/5763676",
+    "way/599366280"
+  ],
   "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Remont"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ]
     },
     "pistes": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Pistes"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ]
     }
   },
   "license": "Portes du Soleil — état des pistes et remontées (SELCA / La Chapelle d'Abondance)",

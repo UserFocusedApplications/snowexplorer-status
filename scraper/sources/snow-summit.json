@@ -4,10 +4,15 @@
   "scope": "Big Bear Lake, Kalifornien, USA",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/4642556"],
+  "osmIDs": [
+    "relation/4642556",
+    "way/1554647623"
+  ],
   "url": "https://mtnpowder.com/feed/v3.json?bearer_token=5pGMqUcRBEG4kmDJyHBPJA9kcynwUrQoGKDxlOLfVdQ&resortId[]=58",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": "Resorts.0.SnowReport.LastUpdate",
@@ -16,9 +21,20 @@
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
     },
     "pistes": {
       "root": "Resorts.0.MountainAreas[*].Trails",
@@ -26,11 +42,29 @@
       "status": "StatusEnglish",
       "kind": "Difficulty",
       "filter": {
-        "Difficulty": ["Easier", "More Difficult", "Most Difficult", "Expert"]
+        "Difficulty": [
+          "Easier",
+          "More Difficult",
+          "Most Difficult",
+          "Expert"
+        ]
       },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["work_in_progress", "work in progress", "delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "work_in_progress",
+        "work in progress",
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ]
     }
   },
   "license": "Snow Summit's own Mountain Report (Big Bear Mountain Resort, mtnfeed v3 widget feed)",

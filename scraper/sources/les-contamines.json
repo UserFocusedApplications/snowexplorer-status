@@ -4,23 +4,40 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5993391"],
+  "osmIDs": [
+    "relation/5993391",
+    "way/599425823"
+  ],
   "url": "https://lescontamines.net/ouverture.html",
   "kind": "text",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "pattern": "<img[^>]*src='//cdn2\\.lescontamines\\.net/images/icons/(?P<status>[OPF]\\.png)'[^>]*rm=\"<h1><img[^>]*icons/(?:TC|TSD|TS|TK|TLC)\\.png'[^>]*/>\\s*(?P<name>[^<]+)</h1>\"",
-      "open": ["O.png"],
-      "closed": ["F.png"],
-      "unknown": ["P.png"]
+      "open": [
+        "O.png"
+      ],
+      "closed": [
+        "F.png"
+      ],
+      "unknown": [
+        "P.png"
+      ]
     },
     "pistes": {
       "pattern": "<img[^>]*src='//cdn2\\.lescontamines\\.net/images/icons/(?P<status>[OPF]\\.png)'[^>]*rm=\"<h1><img[^>]*icons/(?:V|B|R|N|S)\\.png'[^>]*/>\\s*(?P<name>[^<]+)</h1>\"",
-      "open": ["O.png"],
-      "closed": ["F.png"],
-      "unknown": ["P.png"]
+      "open": [
+        "O.png"
+      ],
+      "closed": [
+        "F.png"
+      ],
+      "unknown": [
+        "P.png"
+      ]
     }
   },
   "license": "Resort's own report (SECMH live map, Les Contamines-Montjoie / Hauteluce)",

@@ -4,10 +4,15 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5994157"],
+  "osmIDs": [
+    "relation/5994157",
+    "way/589003346"
+  ],
   "url": "https://ouvertures.la-plagne.com/",
   "kind": "parts",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "join",
@@ -29,15 +34,31 @@
       },
       "extract": {
         "lifts": {
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "OUT_OF_PERIOD"
+          ]
         },
         "pistes": {
-          "kind": ["TRAIL"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+          "kind": [
+            "TRAIL"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "OUT_OF_PERIOD"
+          ]
         }
       }
     },
@@ -61,16 +82,34 @@
       },
       "extract": {
         "lifts": {
-          "kind": ["SKI_LIFT"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+          "kind": [
+            "SKI_LIFT"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "OUT_OF_PERIOD"
+          ]
         },
         "pistes": {
-          "kind": ["DOWNHILL_SKIING"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED"],
-          "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+          "kind": [
+            "DOWNHILL_SKIING"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "OUT_OF_PERIOD"
+          ]
         }
       }
     }

@@ -4,7 +4,10 @@
   "scope": "Berner Oberland, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["way/599438589"],
+  "osmIDs": [
+    "way/599438589",
+    "relation/3412585"
+  ],
   "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
   "kind": "text",
   "headers": {
@@ -14,15 +17,27 @@
   "extract": {
     "lifts": {
       "pattern": "\"id\":\"muerren_schilthorn_lift_[^\"]*\",\"name\":\"(?P<name>[^\"]+)\",\"liftType\":\"(?P<kind>(?!AVALANCHE_INFO\")[A-Z_0-9]+)\",\"status\":\"(?P<status>[A-Z]+)\"",
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["UNAVAILABLE"]
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ]
     },
     "pistes": {
       "pattern": "\"id\":\"muerren_schilthorn_track_[^\"]*\",\"name\":\"(?P<name>[^\"]+)\",\"(?:difficulty\":\"[^\"]*\",)?\"trackType\":\"(?P<kind>PISTE_EASY|PISTE_MEDIUM|PISTE_HARD|PISTE_VARIANT|VALLEY_RUN)\",\"lengthInMeter\":[^,]*,(?:\"info\":\"(?:[^\"\\\\]|\\\\.)*\",)?\"status\":\"(?P<status>[A-Z]+)\"",
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["UNAVAILABLE"]
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ]
     },
     "updated": "lastUpdated"
   },

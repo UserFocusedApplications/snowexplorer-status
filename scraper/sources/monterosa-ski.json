@@ -4,7 +4,10 @@
   "scope": "Val d'Ayas, Valle di Gressoney, Valsesia — Champoluc-Frachey, Gressoney-La-Trinité, Alagna (Piemont/Aostatal, Italien)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/12402754"],
+  "osmIDs": [
+    "relation/12402754",
+    "way/45409596"
+  ],
   "url": "https://monterosaski.eu/bollettino-neve-e-piste/champoluc",
   "lifts_urls": [
     "https://monterosaski.eu/bollettino-neve-e-piste/champoluc",
@@ -13,24 +16,49 @@
   ],
   "pistes_url": "https://monterosaski.eu/in-tempo-reale/skirama/monterosa-ski-3-valli",
   "kind": "html",
-  "headers": { "Accept-Language": "it,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "it,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "tr.accordion__item__title",
-      "name": ["td.responsive-table__col-1", "text"],
-      "status": ["td.responsive-table__col-2", "text"],
-      "kind": ["td.responsive-table__col-3 img", "@title"],
-      "open": ["aperto"],
-      "closed": ["chiuso"],
-      "unknown": ["evaluating", "in apertura"]
+      "name": [
+        "td.responsive-table__col-1",
+        "text"
+      ],
+      "status": [
+        "td.responsive-table__col-2",
+        "text"
+      ],
+      "kind": [
+        "td.responsive-table__col-3 img",
+        "@title"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "unknown": [
+        "evaluating",
+        "in apertura"
+      ]
     },
     "pistes": {
       "rows": "div.skirama-icon[data-type='slope']",
       "name_attr": "title",
       "status_attr": "data-status",
-      "open": ["open"],
-      "closed": ["closed", "out_of_order"],
-      "unknown": ["evaluating"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "out_of_order"
+      ],
+      "unknown": [
+        "evaluating"
+      ]
     },
     "updated": {
       "selector": "p.text-right.xsmall-font",

@@ -4,10 +4,15 @@
   "scope": "Haute-Savoie, Frankreich — Flaine, Les Carroz, Morillon, Samoëns, Sixt",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5994258"],
+  "osmIDs": [
+    "relation/5994258",
+    "relation/13766277"
+  ],
   "url": "https://www.grand-massif.com/infos-ouverture-pistes/",
   "kind": "parts",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "html",
@@ -15,19 +20,47 @@
       "extract": {
         "lifts": {
           "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         },
         "pistes": {
           "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         }
       }
     },
@@ -38,20 +71,52 @@
       "extract": {
         "lifts": {
           "rows": "li.TracksInfosSectors-skiLifts--item",
-          "name": [".TracksInfosSectors-skiLifts--label", "text"],
-          "status": [".TracksInfosSectors-skiLifts--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfosSectors-skiLifts--label",
+            "text"
+          ],
+          "status": [
+            ".TracksInfosSectors-skiLifts--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         },
         "pistes": {
           "rows": "li.TracksInfosSectors-tracks--item",
-          "context": { "within": "ul.TracksInfosSectors-tracks", "selector": "h4.TracksInfosSectors-type", "equals": "pistes" },
-          "name": [".TracksInfosSectors-tracks--color", "text"],
-          "status": [".TracksInfosSectors-tracks--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "context": {
+            "within": "ul.TracksInfosSectors-tracks",
+            "selector": "h4.TracksInfosSectors-type",
+            "equals": "pistes"
+          },
+          "name": [
+            ".TracksInfosSectors-tracks--color",
+            "text"
+          ],
+          "status": [
+            ".TracksInfosSectors-tracks--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         }
       }
     },
@@ -61,19 +126,47 @@
       "extract": {
         "lifts": {
           "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         },
         "pistes": {
           "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         }
       }
     },
@@ -83,19 +176,47 @@
       "extract": {
         "lifts": {
           "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         },
         "pistes": {
           "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         }
       }
     },
@@ -105,19 +226,47 @@
       "extract": {
         "lifts": {
           "rows": "div.TracksInfos-list.lifts div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         },
         "pistes": {
           "rows": "div.TracksInfos-list.trails div.TracksInfos-item",
-          "name": [".TracksInfos-item--name", "text"],
-          "status": [".TracksInfos-item--status", "text"],
-          "open": ["Ouvert"],
-          "closed": ["Fermé"],
-          "unknown": ["Prévision", "Ouverture prévue", "Ouverture"]
+          "name": [
+            ".TracksInfos-item--name",
+            "text"
+          ],
+          "status": [
+            ".TracksInfos-item--status",
+            "text"
+          ],
+          "open": [
+            "Ouvert"
+          ],
+          "closed": [
+            "Fermé"
+          ],
+          "unknown": [
+            "Prévision",
+            "Ouverture prévue",
+            "Ouverture"
+          ]
         }
       }
     }

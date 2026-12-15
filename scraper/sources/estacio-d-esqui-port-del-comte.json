@@ -4,28 +4,64 @@
   "scope": "Port del Comte, Solsonès (Lleida), Catalonia, Spain",
   "country": "es",
   "timezone": "Europe/Madrid",
-  "osmIDs": ["way/738136889"],
+  "osmIDs": [
+    "way/738136889",
+    "node/2651570419"
+  ],
   "url": "https://portdelcomte.net/pistes/",
   "kind": "html",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "ca,es;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "ca,es;q=0.9,en;q=0.5"
+  },
   "extract": {
-    "updated": { "selector": "div.actualizacion-pistas", "pattern": "\\d{2}/\\d{2}/\\d{2}[^<]*" },
+    "updated": {
+      "selector": "div.actualizacion-pistas",
+      "pattern": "\\d{2}/\\d{2}/\\d{2}[^<]*"
+    },
     "lifts": {
       "rows": "div.remontes-contenedor div.remonte",
-      "name": ["div.remonte-nombre", "text"],
-      "status": ["div.remonte-estado span", "@class"],
-      "kind": ["div.remonte-tipo", "text", "T\\. Instalación:\\s*(.+)"],
-      "open": ["obert"],
-      "closed": ["tancat"]
+      "name": [
+        "div.remonte-nombre",
+        "text"
+      ],
+      "status": [
+        "div.remonte-estado span",
+        "@class"
+      ],
+      "kind": [
+        "div.remonte-tipo",
+        "text",
+        "T\\. Instalación:\\s*(.+)"
+      ],
+      "open": [
+        "obert"
+      ],
+      "closed": [
+        "tancat"
+      ]
     },
     "pistes": {
       "rows": "div.pistas-contenedor div.pista",
-      "name": ["div.pista-nombre", "text"],
-      "status": ["div.pista-estado span", "@class"],
-      "kind": ["div.pista-tipo", "text", "Tipus:\\s*(\\w+)"],
-      "open": ["obert"],
-      "closed": ["tancat"]
+      "name": [
+        "div.pista-nombre",
+        "text"
+      ],
+      "status": [
+        "div.pista-estado span",
+        "@class"
+      ],
+      "kind": [
+        "div.pista-tipo",
+        "text",
+        "Tipus:\\s*(\\w+)"
+      ],
+      "open": [
+        "obert"
+      ],
+      "closed": [
+        "tancat"
+      ]
     }
   },
   "engine_needs": [

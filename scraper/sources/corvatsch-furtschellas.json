@@ -4,27 +4,63 @@
   "scope": "Oberengadin, Graubünden, Schweiz — Corvatsch, Furtschellas, Surlej, Silvaplana",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/9056262"],
+  "osmIDs": [
+    "relation/9056262",
+    "way/642477210"
+  ],
   "url": "https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li#accordion-facilites-42 div.offer",
-      "name": ["p.margin-bottom-none", "text", "^(.+?)\\s+(?:LSB|SSB|Skl|SL|PB)\\b"],
-      "status": ["p.status", "text"],
-      "kind": ["p.margin-bottom-none span.description", "text"],
-      "open": ["Offen"],
-      "closed": ["Ausser Betrieb", "Geschlossen"],
-      "unknown": ["Keine Meldung"]
+      "name": [
+        "p.margin-bottom-none",
+        "text",
+        "^(.+?)\\s+(?:LSB|SSB|Skl|SL|PB)\\b"
+      ],
+      "status": [
+        "p.status",
+        "text"
+      ],
+      "kind": [
+        "p.margin-bottom-none span.description",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Ausser Betrieb",
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Keine Meldung"
+      ]
     },
     "pistes": {
       "rows": "li#accordion-slopes-42 tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td:nth-of-type(3) span.status", "text"],
-      "kind": ["td:nth-of-type(5) span.difficulty", "text"],
-      "open": ["Offen"],
-      "closed": ["Ausser Betrieb", "Geschlossen"],
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3) span.status",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(5) span.difficulty",
+        "text"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Ausser Betrieb",
+        "Geschlossen"
+      ],
       "skip": "^Name$"
     }
   },

@@ -4,27 +4,55 @@
   "scope": "Laurentides, Québec, Kanada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["way/397901813"],
+  "osmIDs": [
+    "way/397901813",
+    "relation/5365963"
+  ],
   "url": "https://www.sommets.com/fr/quoi-faire/ski-et-planche/conditions-des-pistes/?isNight=false",
   "kind": "browser",
   "wait_for": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"]",
-  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"][data-summary*=\"Sommet Saint-Sauveur\"] div[data-lift-content] div.group.grid",
-      "name": ["div.font-semibold", "text"],
-      "status": ["span.material-symbols-outlined", "text"],
-      "open": ["check_circle"],
-      "closed": ["do_not_disturb_on"]
+      "name": [
+        "div.font-semibold",
+        "text"
+      ],
+      "status": [
+        "span.material-symbols-outlined",
+        "text"
+      ],
+      "open": [
+        "check_circle"
+      ],
+      "closed": [
+        "do_not_disturb_on"
+      ]
     },
     "pistes": {
       "rows": "div[id^=\"desktop-\"] [data-component=\"sommets-app-conditions-winter-list\"][data-summary*=\"Sommet Saint-Sauveur\"] div[data-trail-content] div.group.grid",
-      "name": ["div.font-semibold", "text"],
-      "status": ["span.material-symbols-outlined", "text"],
-      "kind": ["img", "@alt"],
-      "open": ["check_circle"],
-      "closed": ["do_not_disturb_on"]
+      "name": [
+        "div.font-semibold",
+        "text"
+      ],
+      "status": [
+        "span.material-symbols-outlined",
+        "text"
+      ],
+      "kind": [
+        "img",
+        "@alt"
+      ],
+      "open": [
+        "check_circle"
+      ],
+      "closed": [
+        "do_not_disturb_on"
+      ]
     }
   },
   "license": "Sommet Saint-Sauveur — conditions des pistes et remontées, Les Sommets",
