@@ -871,6 +871,22 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
             body = decode_escaped_html(body)
         if kind == "json":
             return extract_json(json.loads(body), spec)
+        if kind == "json_script":
+            # Next.js and friends ship the whole page data tree as JSON inside a <script> block
+            # (__NEXT_DATA__ or type="application/json"). The page is HTML, the data is JSON:
+            # read the script node, parse it, then reuse the JSON extractor on it. A source can
+            # pick another block with "json_selector"; the default is Next.js's own.
+            if BeautifulSoup is None:
+                raise RuntimeError("beautifulsoup4 is not installed")
+            soup = BeautifulSoup(body, "lxml" if "lxml" in sys.modules else "html.parser")
+            node = soup.select_one(source.get("json_selector") or "script#__NEXT_DATA__")
+            if node is None:
+                return []
+            try:
+                payload = json.loads(node.string or node.get_text() or "")
+            except ValueError:
+                return []
+            return extract_json(payload, spec)
         if kind == "json_html":
             # Some operators answer with JSON whose payload is an HTML fragment, escaped into a
             # string (Zermatt's tab endpoint, Tignes' admin-ajax). Unwrap it, then read it as HTML.
