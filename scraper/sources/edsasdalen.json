@@ -1,0 +1,38 @@
+{
+ "id": "edsasdalen",
+ "name": "Edsåsdalen",
+ "osmIDs": [
+  "way/1443058618"
+ ],
+ "url": "https://edsasdalen.se/aktiviteter/oppna-backar-och-spar/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(4)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Stängd för säsongen.",
+    "Stängd för säsongen.."
+   ],
+   "skip": "Pist",
+   "rows": "table.avia-builder-el-15 tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Edsåsdalen — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://edsasdalen.se/aktiviteter/oppna-backar-och-spar/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 13 Statuszeilen, 8 Namensüberdeckung mit OSM.",
+ "allow_no_lifts": true
+}

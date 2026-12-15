@@ -1,0 +1,37 @@
+{
+ "id": "hockley-valley-resort",
+ "name": "Hockley Valley Resort",
+ "osmIDs": [
+  "way/1254864403"
+ ],
+ "url": "https://hockley.com/ski-snowboarding/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(3)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(6)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "skip": "Trail\\ Name",
+   "rows": "table#tablepress-2 tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Hockley Valley Resort — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://hockley.com/ski-snowboarding/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 7 Statuszeilen, 6 Namensüberdeckung mit OSM.",
+ "allow_no_lifts": true
+}

@@ -1,0 +1,36 @@
+{
+ "id": "fox-peak-ski-area",
+ "name": "Fox Peak Ski Area",
+ "osmIDs": [
+  "way/1304015654"
+ ],
+ "url": "https://www.foxpeak.co.nz/snow-report",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(3)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "rows": "body > div:nth-of-type(2) > section:nth-of-type(3) > div > div:nth-of-type(2) > table tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Fox Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.foxpeak.co.nz/snow-report (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 7 Statuszeilen, 5 Namensüberdeckung mit OSM.",
+ "allow_no_lifts": true
+}

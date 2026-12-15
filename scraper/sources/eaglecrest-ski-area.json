@@ -1,0 +1,37 @@
+{
+ "id": "eaglecrest-ski-area",
+ "name": "Eaglecrest Ski Area",
+ "osmIDs": [
+  "way/1010412985"
+ ],
+ "url": "https://skieaglecrest.com/conditions/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "pistes": {
+   "name": [
+    "td:nth-of-type(1)",
+    "text",
+    "(\\w.*)$"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "skip": "Trail",
+   "rows": "table#tablepress-15 tr"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Eaglecrest Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://skieaglecrest.com/conditions/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 39 Statuszeilen, 28 Namensüberdeckung mit OSM.",
+ "allow_no_lifts": true
+}
