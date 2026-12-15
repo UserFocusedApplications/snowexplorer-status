@@ -4,7 +4,9 @@
   "scope": "Isère, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/294826110"],
+  "osmIDs": [
+    "way/294826110"
+  ],
   "url": "https://infomontagne.les7laux.com/infos-pistes.php",
   "kind": "html",
   "headers": {
@@ -18,19 +20,69 @@
     },
     "lifts": {
       "rows": ".poi-group[data-kind='lifts'] tbody tr",
-      "name": ["span.poi-title", "text"],
-      "status": ["td[data-label='État']", "html"],
-      "open": ["state-open", "trail-open-sign", "panneau-ouvert", "ouvert"],
-      "closed": ["panneau-ferme", "trail-closed-sign", "state-closed", "state-close", "state-out_of_period", "hors période"],
-      "unknown": ["state-forecast", "state-delayed", "ouverture prévue", "prévision"]
+      "name": [
+        "span.poi-title",
+        "text"
+      ],
+      "status": [
+        "td[data-label='État']",
+        "html"
+      ],
+      "open": [
+        "state-open",
+        "trail-open-sign",
+        "panneau-ouvert",
+        "ouvert"
+      ],
+      "closed": [
+        "panneau-ferme",
+        "trail-closed-sign",
+        "state-closed",
+        "state-close",
+        "state-out_of_period",
+        "hors période"
+      ],
+      "unknown": [
+        "state-forecast",
+        "state-delayed",
+        "ouverture prévue",
+        "prévision"
+      ]
     },
     "pistes": {
       "rows": ".poi-group[data-kind='trails'] .sector[data-sector='205'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='208'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='209'] tbody tr, .poi-group[data-kind='trails'] .sector[data-sector='210'] tbody tr",
-      "name": ["span.poi-title", "text"],
-      "status": ["td[data-label='État']", "html"],
-      "open": ["state-open", "trail-open-sign", "panneau-ouvert", "ouvert"],
-      "closed": ["panneau-ferme", "trail-closed-sign", "state-closed", "state-close", "state-out_of_period", "hors période"],
-      "unknown": ["state-forecast", "state-delayed", "ouverture prévue", "prévision"]
+      "name": [
+        "span.poi-title",
+        "text"
+      ],
+      "status": [
+        "td[data-label='État']",
+        "html"
+      ],
+      "open": [
+        "state-open",
+        "trail-open-sign",
+        "panneau-ouvert",
+        "ouvert"
+      ],
+      "closed": [
+        "panneau-ferme",
+        "trail-closed-sign",
+        "state-closed",
+        "state-close",
+        "state-out_of_period",
+        "hors période"
+      ],
+      "unknown": [
+        "state-forecast",
+        "state-delayed",
+        "ouverture prévue",
+        "prévision"
+      ]
+    },
+    "snow": {
+      "mountain": "Haut du domaine\\s+\\d+\\s*m\\s*(\\d{1,3})\\s*cm",
+      "valley": "Bas du domaine\\s+\\d+\\s*m\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Les 7 Laux — report « En live des 7 Laux » (infomontagne.les7laux.com), embedded as an iframe on les7laux.com/hiver/ski-alpin-nordique-autres-glisses/ski/infos-pistes/",

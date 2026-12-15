@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Chicago",
-  "operatingDay": "2026-12-13",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-13T23:24:17+00:00",
-  "validUntil": "2026-12-20T23:24:17+00:00",
+  "fetchedAt": "2026-12-15T00:36:13+00:00",
+  "validUntil": "2026-12-22T00:36:13+00:00",
   "source": {
     "name": "Afton Alps",
     "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 5,
-    "closed": 14,
-    "unknown": 1,
+    "closed": 15,
+    "unknown": 0,
     "total": 20
   },
   "lifts": [
@@ -69,7 +69,7 @@
     {
       "id": "afton-alps-5",
       "name": "Magic Conveyor",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -439,5 +439,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 0,
+    "depthCm": 0
+  }
 }

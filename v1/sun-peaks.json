@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-15T00:42:45+00:00",
+  "validUntil": "2026-12-22T00:42:45+00:00",
   "source": {
     "name": "Sun Peaks Resort",
     "url": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/lifts-trail-status",
@@ -20,8 +20,8 @@
     "license": "Sun Peaks Resort — Lift & Trail Status"
   },
   "counts": {
-    "open": 8,
-    "closed": 5,
+    "open": 3,
+    "closed": 10,
     "unknown": 0,
     "total": 13
   },
@@ -29,7 +29,7 @@
     {
       "id": "sun-peaks-0",
       "name": "Burfield Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "sun-peaks-1",
       "name": "Crystal Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "sun-peaks-2",
       "name": "Elevation Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "sun-peaks-8",
       "name": "Sunburst Express Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,16 +125,16 @@
     {
       "id": "sun-peaks-12",
       "name": "West Bowl Express Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 53,
+    "open": 62,
     "closed": 95,
-    "unknown": 9,
+    "unknown": 0,
     "total": 157
   },
   "pistes": [
@@ -142,14 +142,14 @@
       "id": "sun-peaks-p0",
       "name": "5 Mile Lower",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p1",
       "name": "5 Mile Upper",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -170,7 +170,7 @@
       "id": "sun-peaks-p4",
       "name": "Cahilty",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -184,7 +184,7 @@
       "id": "sun-peaks-p6",
       "name": "Cowabunga",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -212,7 +212,7 @@
       "id": "sun-peaks-p10",
       "name": "Gentle Giant",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -254,7 +254,7 @@
       "id": "sun-peaks-p16",
       "name": "Moonbeam",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -282,7 +282,7 @@
       "id": "sun-peaks-p20",
       "name": "Sunbeam",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -982,7 +982,7 @@
       "id": "sun-peaks-p120",
       "name": "Sting",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1101,7 +1101,7 @@
       "id": "sun-peaks-p137",
       "name": "Terrain Park - Base Camp",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1237,5 +1237,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 5
+  }
 }

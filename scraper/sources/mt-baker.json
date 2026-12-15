@@ -4,19 +4,37 @@
   "scope": "Washington, USA — North Cascades, Whatcom County",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/19108017"],
+  "osmIDs": [
+    "relation/19108017"
+  ],
   "url": "https://www.mtbaker.us/2025-26-report-check/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.table-lifts tbody tr",
-      "name": ["span.chair-num, span.tow-num", "text"],
-      "status": ["td.lift-status span.sr-only", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
+      "name": [
+        "span.chair-num, span.tow-num",
+        "text"
+      ],
+      "status": [
+        "td.lift-status span.sr-only",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
       "skip": "Feature\\s*Zone|^FZ$"
+    },
+    "snow": {
+      "new": "24\\s*HR\\s+[\\d.]+\\s*\\S+\\s*(\\d{1,3})\\s*cm",
+      "mountain": "SNOWBASE\\s+HEATHER\\s+MEADOWS\\s+[\\d.]+\\s*\\S+\\s*(\\d{1,3})\\s*cm"
     }
   },
   "engine_needs": [

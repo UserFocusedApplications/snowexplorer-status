@@ -4,7 +4,9 @@
   "scope": "Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/5644297"],
+  "osmIDs": [
+    "relation/5644297"
+  ],
   "url": "https://www.serfaus-fiss-ladis.at/de/winterurlaub/skigebietsstatus-und-pistenplan",
   "kind": "html",
   "headers": {
@@ -13,21 +15,58 @@
   "extract": {
     "lifts": {
       "rows": "#nav-lift table tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(1)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["geöffnet", "offen", "in betrieb"],
-      "closed": ["geschlossen", "außer betrieb", "gesperrt"],
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen",
+        "in betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer betrieb",
+        "gesperrt"
+      ],
       "skip": "^Status$"
     },
     "pistes": {
       "rows": "#nav-slope table tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(1)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["geöffnet", "offen", "in betrieb"],
-      "closed": ["geschlossen", "außer betrieb", "gesperrt"],
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen",
+        "in betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer betrieb",
+        "gesperrt"
+      ],
       "skip": "^Status$"
+    },
+    "snow": {
+      "depth": "Schneehöhe\\s*:\\s*(\\d{1,3})\\s*cm"
     }
   },
   "license": "Resort's own report",

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-13",
+  "operatingDay": "2026-12-15",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-13T23:02:59+00:00",
-  "validUntil": "2026-12-20T23:02:59+00:00",
+  "fetchedAt": "2026-12-15T00:42:45+00:00",
+  "validUntil": "2026-12-22T00:42:45+00:00",
   "source": {
     "name": "Tarvisio",
     "url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4",
@@ -132,8 +132,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 12,
+    "open": 17,
+    "closed": 9,
     "unknown": 0,
     "total": 26
   },
@@ -177,7 +177,7 @@
       "id": "tarvisio-p5",
       "name": "3a Variante dell'Angelo",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -191,7 +191,7 @@
       "id": "tarvisio-p7",
       "name": "4a Variante \"B\"",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -289,7 +289,7 @@
       "id": "tarvisio-p21",
       "name": "b2 Skiweg Di Prampero-Tarvisio2",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -320,5 +320,9 @@
       "status": "open",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 5,
+    "mountainCm": 40
+  }
 }

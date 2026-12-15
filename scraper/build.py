@@ -586,11 +586,12 @@ SNOW_DEPTH_WORD = (
     r"snow\s*(?:depth|base|height)|base\s*depth|"
     r"hauteur\s+de\s+neige|enneigement|"
     r"altezza\s+(?:della\s+)?neve|spessore\s+neve|"
-    r"sneeuwdikte|snødybde|snodybde|snödjup|snodjup|śnieżność|wysokość\s+śniegu)"
+    r"sneeuwdikte|snødybde|snodybde|snødjup|snödjup|snodjup|śnieżność|wysokość\s+śniegu|"
+    r"neve\s+in\s+pista)"
 )
 SNOW_FRESH_WORD = (
     r"(?:neuschnee|neuer\s+schnee|fresh\s+snow|new\s+snow|"
-    r"neige\s+(?:fraîche|fraiche)|neve\s+fresca|nysnö|nysno|"
+    r"neige\s+(?:fraîche|fraiche)|neve\s+fresca|nysnö|nysno|snø\s+siste\s+døgn|"
     r"świeży\s+śnieg|snowfall|letzter\s+schneefall|last\s+snowfall)"
 )
 SNOW_VALLEY_WORD = r"\b(?:tal|ort|valley|village|base|bottom|dorf|station\s+de\s+base)\b"
@@ -648,9 +649,15 @@ def snow_from_text(text: str) -> dict | None:
         if 0 <= value <= 900 and field not in snow:
             snow[field] = value
 
-    for match in re.finditer(r"(\d{1,3})\s*cm\b", text, re.I):
+    for match in re.finditer(r"(\d{1,3})\s*cms?\b", text, re.I):
         value = int(match.group(1))
         window = text[max(0, match.start() - 60):match.start()]
+        # "5-40 cm" is a range from the valley to the mountain figure.
+        low = None
+        span = re.search(r"(\d{1,3})\s*[-–]\s*$", window)
+        if span:
+            low = int(span.group(1))
+            window = window[:span.start()]
         # Only what stands after the previous number belongs to this one; the label of an
         # earlier value must not decide this value's field.
         last_digit = max(window.rfind(digit) for digit in "0123456789")
@@ -661,8 +668,19 @@ def snow_from_text(text: str) -> dict | None:
                 if best is None or found.end() > best[0]:
                     best = (found.end(), field)
         if best is None:
+            # Some boards print the label after the number ("50–65 cm Schneehöhe").
+            tail = text[match.end():match.end() + 30]
+            for name, pattern in SNOW_LABELS:
+                if re.match(r".{0,20}?" + pattern, tail, re.I):
+                    best = (0, name)
+                    break
+        if best is None:
             continue
         field = best[1]
+        if low is not None and field in ("depth", "both"):
+            save("valley", min(low, value))
+            save("mountain", max(low, value))
+            continue
         pair = re.match(r"\s*(?:[/–-]|bis|und|to)?\s*(\d{1,3})\s*cm\b",
                         text[match.end():match.end() + 40], re.I)
         other = int(pair.group(1)) if pair else None
@@ -698,6 +716,7 @@ def snow_from_text(text: str) -> dict | None:
             save("valley", min(depths))
         elif "mountain" not in snow:
             save("mountain", max(depths))
+
 
     if not snow:
         return None
@@ -756,24 +775,39 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
         )
         if kind in ("html", "text", "join") and source.get("decode_escaped_html"):
             html = decode_escaped_html(html)
+        snow = None
+        if rule.get("snow") is not False:
+            snow = snow_from_text(page_text(html))
         return (
             extract_html(html, rule["lifts"]) if rule.get("lifts") else [],
             extract_html(html, rule["pistes"]) if rule.get("pistes") else [],
             None,
-            None,
+            snow,
         )
     if kind == "parts":
         # One resort, several operators with unrelated sources: Paradiski is Les Arcs (HTML) and
         # La Plagne (two joined JSON documents). Each part is read by the same engine, recursively.
         lifts_all: list[dict] = []
         pistes_all: list[dict] = []
+        snow_found = None
         for part in source.get("parts") or []:
             sub = {**source, **part}
             sub.pop("parts", None)
-            got_lifts, got_pistes, _, _ = read_source(sub)
+            got_lifts, got_pistes, _, got_snow = read_source(sub)
             lifts_all.extend(got_lifts)
             pistes_all.extend(got_pistes)
-        return lifts_all, pistes_all, None, None
+            # The first part that prints snow depths answers for the joined resort.
+            if snow_found is None:
+                snow_found = got_snow
+        if snow_found is None and rule.get("snow") is not False and source.get("url"):
+            # Whole-resort snow depths often sit on the overview page rather than on the part pages.
+            try:
+                call = {"headers": source.get("headers"), "method": source.get("method", "GET"),
+                        "body": source.get("body")}
+                snow_found = snow_from_text(page_text(fetch(source["url"], **call)))
+            except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError):
+                snow_found = None
+        return lifts_all, pistes_all, None, snow_found
     if kind == "join":
         # The joined list is built once and filtered twice, so each selection works on its own copy.
         joined = extract_join(source)
@@ -846,6 +880,17 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
         # A source whose page lays the numbers out its own way writes the patterns itself; they
         # run over the visible page text and take the first number the pattern names.
         snow = snow_from_spec(page_text(bodies[0]), snow_spec)
+        if snow is None:
+            # Some boards only carry the figure in an attribute (aria-label) the text lacks.
+            snow = snow_from_spec(bodies[0], snow_spec)
+        if snow is None:
+            # Andermatt prints the snow block on the piste page only.
+            for extra in piste_bodies:
+                if extra is bodies[0]:
+                    continue
+                snow = snow_from_spec(page_text(extra), snow_spec)
+                if snow:
+                    break
     elif snow_spec is not False and bodies and kind not in ("json", "json_html"):
         # The same page carrying the lift board usually carries the snow depths too. `"snow": false`
         # in a source switches a resort off where a page prints something that only looks like one.
@@ -853,6 +898,13 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
         if source.get("decode_escaped_html"):
             body = decode_escaped_html(body)
         snow = snow_from_text(page_text(body))
+        if snow is None:
+            for extra in piste_bodies:
+                if extra is bodies[0]:
+                    continue
+                snow = snow_from_text(page_text(extra))
+                if snow:
+                    break
 
     return lifts, pistes, stamp, snow
 
