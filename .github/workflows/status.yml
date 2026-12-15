@@ -88,3 +88,25 @@ jobs:
 
       - name: Commit what changed
         run: bash .github/push-v1.sh
+
+  publish:
+    # Belt and braces after both halves: rebuild index.json and bundle.json from whatever v1/
+    # holds on main. The browser half commits without a bundle (--no-index), so between its
+    # push and the refresh job's push the published bundle is a report behind — and if the
+    # refresh job dies after its commit, that gap would stay. This closes it either way.
+    needs: [refresh, browser]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Rebuild index and bundle from every report on disk
+        run: python scraper/build.py --rebuild --out v1
+
+      - name: Commit what changed
+        run: bash .github/push-v1.sh
