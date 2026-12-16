@@ -14,6 +14,7 @@ import re
 import socket
 import sys
 import unicodedata
+import collections
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -64,10 +65,14 @@ def css_path(el) -> str:
 
 def looks_like(name: str, names: set[str]) -> bool:
     n = norm(name)
-    if len(n) < 4:
-        return False
+    low = (name or "").strip().casefold()
     for x in names:
-        if n == x or (len(x) >= 4 and (x in n or n in x)):
+        if x.startswith("RAW:"):
+            r = x[4:]
+            if len(r) >= 2 and (r in low or low in r):
+                return True
+            continue
+        if len(n) >= 4 and (n == x or (len(x) >= 4 and (x in n or n in x))):
             return True
     return False
 
@@ -99,9 +104,102 @@ def scan_table(table, names: set[str]):
     return {"table": table, "st_col": st_col, "nm_col": nm_col, "rows": len(rows)}
 
 
+
+STATUS_STRIP_RE = re.compile(
+    r"(?i)^(.*?)[\s\-–:|]*(?:open|opened|closed|offen|geöffnet|geschlossen|aperto|aperta|chiuso|chiusa|"
+    r"ouvert|ouverte|ferme|fermee|abierto|abierta|cerrado|cerrada|otvorene|zatvorene|stangd|stangt|stengt|"
+    r"oppet|oppen|apen)\s*$"
+)
+CLASS_OPEN = ("open", "opened", "offen", "geoffnet", "aperto", "aperta", "ouvert", "ouverte", "abierto",
+              "abierta", "otvorene", "oppet", "oppen", "apen", "avoin", "green", "gruen")
+CLASS_CLOSED = ("closed", "close", "geschlossen", "chiuso", "chiusa", "ferme", "fermee", "cerrado", "cerrada",
+                "zatvorene", "stangd", "stangt", "stengt", "suljettu", "kiinni", "red", "rot")
+
+
+def class_status(cls: str) -> str:
+    """Nur echte Statustokens: open/closed oder ein Klassenname, der damit endet (-open, --closed)."""
+    for tok in (cls or "").split():
+        tl = tok.lower()
+        parts = tl.split("-")
+        for w in CLASS_CLOSED:
+            if tl == w or tl.endswith("-" + w) or w in parts:
+                return "closed"
+        for w in CLASS_OPEN:
+            if tl == w or tl.endswith("-" + w) or w in parts:
+                return "open"
+    return ""
+
+
+def scan_classes(soup, names: set[str]):
+    """CSS-Klassen statt Zelltext: Zeilen, deren Status als Klasse am Element oder Kind haengt."""
+    pairs = []
+    for el in soup.find_all(["li", "div", "tr", "span", "p", "a", "td"]):
+        cls = " ".join(el.get("class") or [])
+        if not cls or not class_status(cls):
+            continue
+        row = el
+        for _ in range(3):
+            txt = row.get_text(" ", strip=True)
+            if txt and len(txt) <= 140:
+                m = STATUS_STRIP_RE.match(txt)
+                cand = m.group(1) if m else txt
+                if looks_like(cand, names) or looks_like(txt, names):
+                    pairs.append((row, el))
+                    break
+            if row.parent is None:
+                break
+            row = row.parent
+    if not pairs:
+        return []
+    byrow = {}
+    for row, el in pairs:
+        byrow.setdefault(id(row), (row, el))
+    vals = list(byrow.values())
+    rows = [r for r, _ in vals]
+    sts = [e for _, e in vals]
+    tagc = collections.Counter(e.name for e in sts).most_common(1)[0][0]
+    common = set.intersection(*[set(e.get("class") or []) for e in sts]) if sts else set()
+    common = {c for c in common if not class_status(c)}
+    if common:
+        st_sel = tagc + "." + ".".join(sorted(common)[:2])
+    elif all(e.name == tagc for e in sts):
+        st_sel = tagc
+    else:
+        st_sel = ""
+    alt = "|".join(CLASS_OPEN + CLASS_CLOSED)
+    base = {"name": ["", "text"], "status": [st_sel, "@class"],
+            "open": list(CLASS_OPEN), "closed": list(CLASS_CLOSED)}
+    rules, seen = [], set()
+
+    def add(sel):
+        if sel and sel not in seen:
+            seen.add(sel)
+            rules.append(dict(base, rows=sel))
+
+    toks = []
+    for e in sts:
+        for t in (e.get("class") or []):
+            if class_status(t):
+                toks.append(t.lower())
+    for best, _ in collections.Counter(toks).most_common(4):
+        word = next((w for w in CLASS_CLOSED + CLASS_OPEN if best.endswith(w) and best != w), "")
+        if word and len(best) - len(word) >= 4:
+            add(f"{rows[0].name}[class*='{best[:-len(word)]}']")
+        else:
+            add(f"{rows[0].name}." + best)
+    rc = rows[0].get("class") or []
+    if rc:
+        add(rows[0].name + "." + ".".join(sorted(rc)[:3]))
+    parent = rows[0].parent
+    if parent is not None:
+        add(css_path(parent) + " > " + rows[0].name)
+    return rules
+
+
 def work(target):
     rid, name, slug, lifts, pistes, site = target
     names = {norm(x) for x in lifts + pistes if x and len(norm(x)) >= 4}
+    names |= {"RAW:" + x.strip().casefold() for x in lifts + pistes if x and len(norm(x)) < 4}
     urls = []
     try:
         html = build.fetch(site, timeout=12)
@@ -135,18 +233,34 @@ def work(target):
                     cands.append(c)
         except Exception:
             continue
-        if not cands:
-            continue
-        c = max(cands, key=lambda x: x["rows"])
-        sel = css_path(c["table"])
-        rule = {
-            "rows": sel + " tr",
-            "name": [f"td:nth-of-type({c['nm_col'] + 1})", "text"],
-            "status": [f"td:nth-of-type({c['st_col'] + 1})", "text"],
-        }
-        try:
-            out = build.extract_html(page, rule)
-        except Exception:
+        rule = None
+        if cands:
+            c = max(cands, key=lambda x: x["rows"])
+            sel = css_path(c["table"])
+            rule = {
+                "rows": sel + " tr",
+                "name": [f"td:nth-of-type({c['nm_col'] + 1})", "text"],
+                "status": [f"td:nth-of-type({c['st_col'] + 1})", "text"],
+            }
+            rules = [rule]
+        else:
+            try:
+                rules = scan_classes(s, names)
+            except Exception:
+                rules = []
+        rule = None
+        out = None
+        for cand in rules:
+            try:
+                o = build.extract_html(page, cand)
+            except Exception:
+                continue
+            g = [r for r in o if r["name"] and r["status"] in ("open", "closed")]
+            ov = sum(1 for r in o if looks_like(r["name"], names))
+            if len(g) >= 1 and ov >= 1:
+                rule, out = cand, o
+                break
+        if rule is None or out is None:
             continue
         good = [r for r in out if r["name"] and r["status"] in ("open", "closed")]
         overlap = sum(1 for r in out if looks_like(r["name"], names))
