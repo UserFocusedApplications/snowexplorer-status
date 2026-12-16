@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-15",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T14:31:32+00:00",
-  "validUntil": "2026-12-22T14:31:32+00:00",
+  "fetchedAt": "2026-12-16T08:34:59+00:00",
+  "validUntil": "2026-12-23T08:34:59+00:00",
   "source": {
     "name": "Les Contamines",
     "url": "https://lescontamines.net/ouverture.html",
@@ -21,9 +21,9 @@
     "license": "Resort's own report (SECMH live map, Les Contamines-Montjoie / Hauteluce)"
   },
   "counts": {
-    "open": 15,
-    "closed": 10,
-    "unknown": 0,
+    "open": 16,
+    "closed": 8,
+    "unknown": 1,
     "total": 25
   },
   "lifts": [
@@ -38,7 +38,7 @@
     {
       "id": "les-contamines-1",
       "name": "TSD DU COL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,14 +69,6 @@
     },
     {
       "id": "les-contamines-5",
-      "name": "TC DE MONTJOIE LAY",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-6",
       "name": "TC DE LA GORGE",
       "status": "open",
       "reportedAt": null,
@@ -84,7 +76,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-7",
+      "id": "les-contamines-6",
       "name": "TC DU SIGNAL",
       "status": "open",
       "reportedAt": null,
@@ -92,7 +84,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-8",
+      "id": "les-contamines-7",
       "name": "TSD DE MONTJOIE",
       "status": "open",
       "reportedAt": null,
@@ -100,7 +92,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-9",
+      "id": "les-contamines-8",
       "name": "TK DES FOYERES",
       "status": "open",
       "reportedAt": null,
@@ -108,41 +100,49 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-10",
+      "id": "les-contamines-9",
       "name": "TSD OLYMPIQUE",
-      "status": "open",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "les-contamines-10",
+      "name": "TSD BUCHE CROISEE",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-11",
-      "name": "TSD BUCHE CROISEE",
-      "status": "open",
+      "name": "TK DU SIGNAL",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-12",
-      "name": "TK DU SIGNAL",
-      "status": "open",
+      "name": "TK DE ROSELETTE",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-13",
-      "name": "TK DE ROSELETTE",
-      "status": "open",
+      "name": "TK PIERRE BLANCHE",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-14",
-      "name": "TK PIERRE BLANCHE",
-      "status": "open",
+      "name": "TSD DES TIERCES",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -150,29 +150,21 @@
     {
       "id": "les-contamines-15",
       "name": "TSD DES TIERCES",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-16",
-      "name": "TSD DE NANT ROUGE",
-      "status": "open",
+      "name": "TS DE JONCTION",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-17",
-      "name": "TS DE JONCTION",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-18",
       "name": "TS AIGUILLE CROCHE",
       "status": "closed",
       "reportedAt": null,
@@ -180,15 +172,15 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-19",
+      "id": "les-contamines-18",
       "name": "TK DU MONUMENT",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
-      "id": "les-contamines-20",
+      "id": "les-contamines-19",
       "name": "TK DE LA GREVETTAZ",
       "status": "closed",
       "reportedAt": null,
@@ -196,7 +188,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-21",
+      "id": "les-contamines-20",
       "name": "TK DU VELERAY",
       "status": "closed",
       "reportedAt": null,
@@ -204,7 +196,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-22",
+      "id": "les-contamines-21",
       "name": "TLC DES FEUX",
       "status": "closed",
       "reportedAt": null,
@@ -212,7 +204,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-23",
+      "id": "les-contamines-22",
       "name": "TK DES LOYERS",
       "status": "closed",
       "reportedAt": null,
@@ -220,7 +212,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-24",
+      "id": "les-contamines-23",
       "name": "TELEBABY",
       "status": "closed",
       "reportedAt": null,
@@ -229,8 +221,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 32,
-    "closed": 17,
+    "open": 33,
+    "closed": 16,
     "unknown": 0,
     "total": 49
   },
@@ -484,7 +476,7 @@
       "id": "les-contamines-p35",
       "name": "LES TIERCES",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
