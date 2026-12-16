@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T20:34:18+00:00",
-  "validUntil": "2026-12-23T20:34:18+00:00",
+  "fetchedAt": "2026-12-16T21:35:06+00:00",
+  "validUntil": "2026-12-23T21:35:06+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 4,
+    "open": 1,
     "closed": 8,
-    "unknown": 0,
+    "unknown": 3,
     "total": 12
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -93,7 +93,7 @@
     {
       "id": "stowe-mountain-resort-8",
       "name": "Adventure Triple",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -117,7 +117,7 @@
     {
       "id": "stowe-mountain-resort-11",
       "name": "Meadows Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
