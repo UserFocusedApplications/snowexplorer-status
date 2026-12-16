@@ -1,0 +1,28 @@
+{
+ "id": "blackhawk-ski-club",
+ "name": "Blackhawk Ski Club",
+ "osmIDs": [
+  "way/277483452"
+ ],
+ "url": "https://blackhawkskiclub.org/hours-conditions-maps",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > dl:nth-of-type(1) > dd:nth-of-type(2) > table:nth-of-type(1) tr",
+   "name": [
+    "td:nth-of-type(1)",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Blackhawk Ski Club — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://blackhawkskiclub.org/hours-conditions-maps. 7 Statuszeilen, 6 Namensueberdeckung."
+}

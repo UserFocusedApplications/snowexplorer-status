@@ -1,0 +1,28 @@
+{
+ "id": "discovery-ski-area",
+ "name": "Discovery Ski Area",
+ "osmIDs": [
+  "way/1263735248"
+ ],
+ "url": "https://www.skidiscovery.com/trail-report/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(5) tr",
+   "name": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(3)",
+    "text"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Discovery Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.skidiscovery.com/trail-report/. 22 Statuszeilen, 19 Namensueberdeckung."
+}

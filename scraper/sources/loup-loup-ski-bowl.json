@@ -1,0 +1,28 @@
+{
+ "id": "loup-loup-ski-bowl",
+ "name": "Loup Loup Ski Bowl",
+ "osmIDs": [
+  "way/266484152"
+ ],
+ "url": "https://skitheloup.org/mountain/conditions-weather/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > figure:nth-of-type(1) > table:nth-of-type(1) tr",
+   "name": [
+    "td:nth-of-type(1)",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(2)",
+    "text"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Loup Loup Ski Bowl — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://skitheloup.org/mountain/conditions-weather/. 3 Statuszeilen, 1 Namensueberdeckung."
+}

@@ -1,0 +1,28 @@
+{
+ "id": "mount-ashland",
+ "name": "Mount Ashland",
+ "osmIDs": [
+  "relation/4764744"
+ ],
+ "url": "https://www.mtashland.com/mountain-report/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(18) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+   "name": [
+    "td:nth-of-type(1)",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(3)",
+    "text"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Mount Ashland — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.mtashland.com/mountain-report/. 21 Statuszeilen, 19 Namensueberdeckung."
+}

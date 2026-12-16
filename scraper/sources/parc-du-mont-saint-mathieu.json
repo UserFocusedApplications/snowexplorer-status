@@ -1,0 +1,28 @@
+{
+ "id": "parc-du-mont-saint-mathieu",
+ "name": "Parc du Mont-Saint-Mathieu",
+ "osmIDs": [
+  "way/1580832634"
+ ],
+ "url": "https://montstmathieu.com/etat-des-pistes/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+   "name": [
+    "td:nth-of-type(2)",
+    "text"
+   ],
+   "status": [
+    "td:nth-of-type(1)",
+    "text"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Parc du Mont-Saint-Mathieu — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://montstmathieu.com/etat-des-pistes/. 1 Statuszeilen, 3 Namensueberdeckung."
+}
