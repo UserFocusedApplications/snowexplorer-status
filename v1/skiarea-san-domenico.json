@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "skiarea-san-domenico",
+    "name": "Skiarea San Domenico",
+    "scope": null,
+    "osmIDs": [
+      "relation/6814689"
+    ]
+  },
+  "timezone": "Europe/Vienna",
+  "operatingDay": "2026-12-16",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-16T15:51:40+00:00",
+  "validUntil": "2026-12-23T15:51:40+00:00",
+  "source": {
+    "name": "Skiarea San Domenico",
+    "url": "https://www.san-domenico.com/inverno/info-live/situazione-impianti/",
+    "provider": "snowexplorer-status",
+    "license": "Skiarea San Domenico — Betreiberbericht (automatisch erkannte Tabelle)"
+  },
+  "counts": {
+    "open": 0,
+    "closed": 1,
+    "unknown": 2,
+    "total": 3
+  },
+  "lifts": [
+    {
+      "id": "skiarea-san-domenico-0",
+      "name": "Impianti",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skiarea-san-domenico-1",
+      "name": "Piste",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skiarea-san-domenico-2",
+      "name": "Snowpark",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    }
+  ],
+  "pisteCounts": {
+    "open": 0,
+    "closed": 0,
+    "unknown": 0,
+    "total": 0
+  },
+  "pistes": []
+}
