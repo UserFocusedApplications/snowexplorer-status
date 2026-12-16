@@ -529,6 +529,33 @@ def extract_join(source: dict) -> list[dict]:
     return rows
 
 
+def expand_rows(rows: list[dict], rule: dict | None) -> list[dict]:
+    """Turn one board row into several report rows when it covers a whole lift group.
+
+    A board often has a single row for its lift group ("Heutal-Lifte" for Heutal I and II,
+    "Salach-Lifte (für Skifahrer)" for Salach I and II). The app matches one report name
+    against one OSM lift, and the alias table maps one board name to exactly one OSM name, so
+    a group row has to be split where the operator's grouping is known:
+
+        "expand": {"Heutal-Lifte": ["Heutal I", "Heutal II"]}
+
+    Unmatched rows pass through unchanged.
+    """
+    mapping = (rule or {}).get("expand") or {}
+    if not mapping:
+        return rows
+    out: list[dict] = []
+    for row in rows:
+        targets = mapping.get(row.get("name"))
+        if isinstance(targets, str):
+            targets = [targets]
+        if targets:
+            out.extend({**row, "name": target} for target in targets)
+        else:
+            out.append(row)
+    return out
+
+
 def select_rows(rows: list[dict], spec: dict) -> list[dict]:
     """Apply a kind filter and the status words to joined rows."""
     if not spec:
@@ -1148,6 +1175,10 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
                    snow: dict | None = None) -> dict:
     # The zone the operator printed its wall clock in. Every stamps is coerced to UTC with it.
     zone = source.get("timezone")
+    # A board row that names a whole lift group is split into its individual lifts before the
+    # document is written (see expand_rows).
+    lifts = expand_rows(lifts, (source.get("extract") or {}).get("lifts"))
+    pistes = expand_rows(pistes, (source.get("extract") or {}).get("pistes"))
     valid_until = (now + timedelta(days=STALE_AFTER_DAYS)).replace(microsecond=0)
     entries_lifts = [
         {

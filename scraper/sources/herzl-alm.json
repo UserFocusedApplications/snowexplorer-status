@@ -1,0 +1,42 @@
+{
+ "id": "herzl-alm",
+ "name": "Herz'l Alm (Salach-Lifte)",
+ "osmIDs": [
+  "cluster/herzl-alm"
+ ],
+ "url": "https://herzl-alm.de/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": ".alm-attr-item",
+   "name": [
+    ".alm-attr-title",
+    "text"
+   ],
+   "status": [
+    ".alm-dot",
+    "@class"
+   ],
+   "open": [
+    "online"
+   ],
+   "closed": [
+    "offline"
+   ],
+   "unknown": [],
+   "skip": "Rodler|Abenteuerland|Verleih|Rodel|Tube|Loipe|Hütte|Bar|Kind|Partner|Öffnungszeiten",
+   "expand": {
+    "Salach-Lifte (für Skifahrer)": [
+     "Salach I",
+     "Salach II"
+    ]
+   }
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Herz'l Alm — Betreiber-Statusboard (herzl-alm.de)",
+ "notes": "Status-Grid auf herzl-alm.de: .alm-attr-item mit .alm-attr-title (Name, Zusatz in Klammern) und .alm-dot online/offline. Zeile 'Salach-Lifte (für Skifahrer)' deckt Salach I und II ab (Alias in der App); 'Partner-Skilifte Heutal' wird übersprungen."
+}

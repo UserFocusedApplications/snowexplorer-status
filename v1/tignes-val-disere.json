@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T09:28:26+00:00",
-  "validUntil": "2026-12-23T09:28:26+00:00",
+  "fetchedAt": "2026-12-16T13:37:24+00:00",
+  "validUntil": "2026-12-23T13:37:24+00:00",
   "source": {
     "name": "Tignes - Val d'Isère",
     "url": "https://www.tignes.net/wp-admin/admin-ajax.php?action=get_lumiplan_data_pistes&saison=hiver&station=all&type=details&lang=fr_FR",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 1,
-    "unknown": 67,
+    "closed": 2,
+    "unknown": 66,
     "total": 68
   },
   "lifts": [
@@ -69,7 +69,7 @@
     {
       "id": "tignes-val-disere-5",
       "name": "TSD DE FRESSE - Télésiège débrayable",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -573,8 +573,8 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 22,
-    "unknown": 136,
+    "closed": 21,
+    "unknown": 137,
     "total": 158
   },
   "pistes": [
@@ -918,7 +918,7 @@
       "id": "tignes-val-disere-p48",
       "name": "AIRELLES - Ski Alpin",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
