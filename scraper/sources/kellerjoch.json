@@ -1,0 +1,66 @@
+{
+ "id": "kellerjoch",
+ "name": "Kellerjoch",
+ "osmIDs": [
+  "way/539201480"
+ ],
+ "url": "https://www.kellerjochbahn.at/winter/betriebszeiten-preise/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.kellt__body",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div[class*='kellt--']"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Kellerjoch — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.kellerjochbahn.at/winter/betriebszeiten-preise/. 8 Statuszeilen, 6 Namensueberdeckung."
+}

@@ -1,0 +1,66 @@
+{
+ "id": "happylift-semmering",
+ "name": "Happylift – Semmering",
+ "osmIDs": [
+  "way/1482337769"
+ ],
+ "url": "https://www.berghofsemmering.at/de/happylift/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "a",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "nav.fusion-main-menu"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Happylift – Semmering — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.berghofsemmering.at/de/happylift/. 2 Statuszeilen, 2 Namensueberdeckung."
+}

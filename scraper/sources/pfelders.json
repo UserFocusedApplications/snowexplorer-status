@@ -1,0 +1,66 @@
+{
+ "id": "pfelders",
+ "name": "Pfelders",
+ "osmIDs": [
+  "relation/9473247"
+ ],
+ "url": "https://www.pfelders.info/en/pfelders-ski-resort-winter-wonderland",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.Is.offenzu",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "span.field-content"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Pfelders — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.pfelders.info/en/pfelders-ski-resort-winter-wonderland. 13 Statuszeilen, 6 Namensueberdeckung."
+}

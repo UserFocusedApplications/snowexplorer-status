@@ -1,0 +1,66 @@
+{
+ "id": "way-936983347",
+ "name": "戸隠スキー場",
+ "osmIDs": [
+  "way/936983347"
+ ],
+ "url": "https://www.togakusi.com/ski/course/#status",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "td",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) > tbody"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "戸隠スキー場 — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.togakusi.com/ski/course/#status. 1 Statuszeilen, 1 Namensueberdeckung."
+}

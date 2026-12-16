@@ -1,0 +1,66 @@
+{
+ "id": "asahi",
+ "name": "Asahi自然観スノーパーク",
+ "osmIDs": [
+  "way/1458246304"
+ ],
+ "url": "https://www.shizenkan.jp/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "span.bg-gradient-to-r.font-bold",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div.flex.flex-wrap.gap-3"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Asahi自然観スノーパーク — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.shizenkan.jp/. 1 Statuszeilen, 1 Namensueberdeckung."
+}

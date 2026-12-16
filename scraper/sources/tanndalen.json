@@ -1,25 +1,48 @@
 {
-  "id": "tanndalen",
-  "name": "Tänndalen",
-  "scope": "Härjedalen, Jämtland, Sverige",
-  "country": "se",
-  "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1263733241"],
-  "url": "https://tanndalen.com/paa-plats/liftstatus",
-  "kind": "html",
-  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
-  "zero_open_ok": true,
-  "extract": {
-    "updated": { "selector": "div.date p", "pattern": "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}" },
-    "lifts": {
-      "rows": "div.bglight-blue",
-      "name": ["span", "text", "^(.+?):?$"],
-      "status": ["i", "@class"],
-      "kind": ["img.ico_lift", "@alt"],
-      "open": ["has-text-success", "fa-check"],
-      "closed": ["has-text-danger", "fa-times"]
-    }
+ "id": "tanndalen",
+ "name": "Tänndalen",
+ "scope": "Härjedalen, Jämtland, Sverige",
+ "country": "se",
+ "timezone": "Europe/Stockholm",
+ "osmIDs": [
+  "way/1263733241"
+ ],
+ "url": "https://tanndalen.com/paa-plats/liftstatus",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "sv-SE,sv;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "updated": {
+   "selector": "div.date p",
+   "pattern": "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}"
   },
-  "license": "Tänndalen – liftstatus (operatörens egen rapport)",
-  "notes": "The operator's own page /paa-plats/liftstatus ('Öppna liftar') is server-rendered and lists the alpine area's board as 18 cards — L1-L12, R1-R3 (rullband) and S1-S3 (stormlifts) — which matches the queue's 18 mapped lifts exactly. Each card is div.bglight-blue holding a span (lift symbol img.ico_lift + 'L1. Lången:') and an <i> status icon; the state is only in the icon's Font Awesome class, i.fa-check + has-text-success (open) versus i.fa-times + has-text-danger (closed), so the class list is read instead of the text, of which there is none. The name keeps the operator's map label and lift-symbol alt ('Ankarlift', 'Fyrstol', 'Knapplift', 'Sexstol', 'Rullband') as liftType; the trailing colon is cut with the third-element regex. Pistes are deliberately omitted: the operator publishes no piste table anywhere — /paa-plats/tdidag and /paa-plats/liftstatus carry only the aggregate 'Nedfarter: 4/57' counter (an Umbraco surface endpoint /umbraco/surface/weatherstation/GetJsonData over TanndalenSlaoFtp.json returns counts only) plus a hand-drawn 'Öppna nedfarter vecka 50' JPG that is replaced weekly and names no runs in text. There is no per-piste status to read, so inventing one would be worse than a lift-only report. The operator stamp 'Liftar uppdaterad: 2026-12-13 06:56:07' sits in div.date p and is read with 'updated'; it is local Swedish wall time and the engine normalises it as UTC. zero_open_ok is set because the lifts only run 09.00-15.00 (winter) / 09.00-16.00 (spring), so every lift is Stängd at night and the evening report is real, not a collapse — on 2026-12-13 06:56, before opening, 4 of 18 were flagged open (L9 Fäbodknappen, L11 Barnliften, L12 Vigelliften, R3 Rullbandet Hamra). The page also carries a free-text notice (e.g. 'Hamraliften stängd tillsvidare på grund av haveri') which is not read: it is prose, not a status field. Lift count on the page's own snow-report widget reads '/15' because it excludes the three rullband, while the status board itself lists all 18."
+  "lifts": {
+   "rows": "div.bglight-blue",
+   "name": [
+    "span",
+    "text",
+    "(?i)^(.+?):?$"
+   ],
+   "status": [
+    "i",
+    "@class"
+   ],
+   "kind": [
+    "img.ico_lift",
+    "@alt"
+   ],
+   "open": [
+    "has-text-success",
+    "fa-check"
+   ],
+   "closed": [
+    "has-text-danger",
+    "fa-times"
+   ]
+  }
+ },
+ "license": "Tänndalen – liftstatus (operatörens egen rapport)",
+ "notes": "The operator's own page /paa-plats/liftstatus ('Öppna liftar') is server-rendered and lists the alpine area's board as 18 cards — L1-L12, R1-R3 (rullband) and S1-S3 (stormlifts) — which matches the queue's 18 mapped lifts exactly. Each card is div.bglight-blue holding a span (lift symbol img.ico_lift + 'L1. Lången:') and an <i> status icon; the state is only in the icon's Font Awesome class, i.fa-check + has-text-success (open) versus i.fa-times + has-text-danger (closed), so the class list is read instead of the text, of which there is none. The name keeps the operator's map label and lift-symbol alt ('Ankarlift', 'Fyrstol', 'Knapplift', 'Sexstol', 'Rullband') as liftType; the trailing colon is cut with the third-element regex. Pistes are deliberately omitted: the operator publishes no piste table anywhere — /paa-plats/tdidag and /paa-plats/liftstatus carry only the aggregate 'Nedfarter: 4/57' counter (an Umbraco surface endpoint /umbraco/surface/weatherstation/GetJsonData over TanndalenSlaoFtp.json returns counts only) plus a hand-drawn 'Öppna nedfarter vecka 50' JPG that is replaced weekly and names no runs in text. There is no per-piste status to read, so inventing one would be worse than a lift-only report. The operator stamp 'Liftar uppdaterad: 2026-12-13 06:56:07' sits in div.date p and is read with 'updated'; it is local Swedish wall time and the engine normalises it as UTC. zero_open_ok is set because the lifts only run 09.00-15.00 (winter) / 09.00-16.00 (spring), so every lift is Stängd at night and the evening report is real, not a collapse — on 2026-12-13 06:56, before opening, 4 of 18 were flagged open (L9 Fäbodknappen, L11 Barnliften, L12 Vigelliften, R3 Rullbandet Hamra). The page also carries a free-text notice (e.g. 'Hamraliften stängd tillsvidare på grund av haveri') which is not read: it is prose, not a status field. Lift count on the page's own snow-report widget reads '/15' because it excludes the three rullband, while the status board itself lists all 18."
 }

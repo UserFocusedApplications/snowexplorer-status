@@ -1,0 +1,67 @@
+{
+ "id": "little-switzerland-ski-hill",
+ "name": "Little Switzerland Ski Hill",
+ "osmIDs": [
+  "way/534284011"
+ ],
+ "url": "https://www.littleswitz.com/mountain-info/snow-report",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text",
+    "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
+   ],
+   "status": [
+    "div.cell.h3",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div.Trail.ai-center.border-bottom"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Little Switzerland Ski Hill — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.littleswitz.com/mountain-info/snow-report. 16 Statuszeilen, 13 Namensueberdeckung."
+}

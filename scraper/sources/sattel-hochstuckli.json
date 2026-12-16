@@ -1,0 +1,66 @@
+{
+ "id": "sattel-hochstuckli",
+ "name": "Sattel-Hochstuckli",
+ "osmIDs": [
+  "way/1227118712"
+ ],
+ "url": "https://www.sattel-hochstuckli.ch/de/live/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div[class*='operating-list__element--']"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Sattel-Hochstuckli — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.sattel-hochstuckli.ch/de/live/. 27 Statuszeilen, 8 Namensueberdeckung."
+}

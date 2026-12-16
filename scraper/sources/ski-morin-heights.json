@@ -1,0 +1,66 @@
+{
+ "id": "ski-morin-heights",
+ "name": "Ski Morin Heights",
+ "osmIDs": [
+  "way/397906936"
+ ],
+ "url": "https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "span[class*='text-']"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Ski Morin Heights — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/. 73 Statuszeilen, 31 Namensueberdeckung."
+}

@@ -1,0 +1,66 @@
+{
+ "id": "hindelang-oberjoch",
+ "name": "Hindelang Oberjoch",
+ "osmIDs": [
+  "relation/10356629"
+ ],
+ "url": "https://www.bergbahnen-hindelang-oberjoch.de/winter/pistenangebot/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "span.status-icon",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "li.lift"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Hindelang Oberjoch — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.bergbahnen-hindelang-oberjoch.de/winter/pistenangebot/. 5 Statuszeilen, 5 Namensueberdeckung."
+}

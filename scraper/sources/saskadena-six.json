@@ -1,0 +1,67 @@
+{
+ "id": "saskadena-six",
+ "name": "Saskadena Six",
+ "osmIDs": [
+  "way/1079343060"
+ ],
+ "url": "https://www.saskadenasix.com/winter/conditions",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text",
+    "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
+   ],
+   "status": [
+    "div.cell.status",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "article.node.node--type-lift-trail.node--view-mode-row"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Saskadena Six — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.saskadenasix.com/winter/conditions. 34 Statuszeilen, 29 Namensueberdeckung."
+}

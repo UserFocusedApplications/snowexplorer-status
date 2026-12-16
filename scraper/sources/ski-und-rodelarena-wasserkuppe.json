@@ -1,0 +1,66 @@
+{
+ "id": "ski-und-rodelarena-wasserkuppe",
+ "name": "Ski- und Rodelarena Wasserkuppe",
+ "osmIDs": [
+  "relation/5900252"
+ ],
+ "url": "https://www.skilifte-wasserkuppe.de/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "a.link",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div.pt-3.teaserslider-content"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Ski- und Rodelarena Wasserkuppe — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.skilifte-wasserkuppe.de/. 17 Statuszeilen, 8 Namensueberdeckung."
+}

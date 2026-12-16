@@ -1,0 +1,67 @@
+{
+ "id": "appalachian-mountain-ski-area",
+ "name": "Appalachian Mountain Ski Area",
+ "osmIDs": [
+  "way/1311333299"
+ ],
+ "url": "https://appskimtn.com/slope-report",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text",
+    "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
+   ],
+   "status": [
+    "span.slope-report__status-status",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(4) > li"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Appalachian Mountain Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://appskimtn.com/slope-report. 13 Statuszeilen, 13 Namensueberdeckung."
+}

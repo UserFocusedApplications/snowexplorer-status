@@ -1,88 +1,88 @@
 {
-  "id": "mt-seymour",
-  "name": "Mt Seymour",
-  "scope": "British Columbia, Kanada",
-  "country": "ca",
-  "timezone": "America/Vancouver",
-  "osmIDs": [
-    "way/1052361696"
-  ],
-  "url": "https://mtseymour.ca/the-mountain/todays-conditions-hours",
-  "kind": "html",
-  "headers": {
-    "Accept-Language": "en-CA,en;q=0.9"
+ "id": "mt-seymour",
+ "name": "Mt Seymour",
+ "scope": "British Columbia, Kanada",
+ "country": "ca",
+ "timezone": "America/Vancouver",
+ "osmIDs": [
+  "way/1052361696"
+ ],
+ "url": "https://mtseymour.ca/the-mountain/todays-conditions-hours",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "en-CA,en;q=0.9"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "updated": {
+   "selector": "p.t-align-center.m-v-2",
+   "pattern": "Last Updated:\\s*(.+)"
   },
-  "zero_open_ok": true,
-  "extract": {
-    "updated": {
-      "selector": "p.t-align-center.m-v-2",
-      "pattern": "Last Updated:\\s*(.+)"
-    },
-    "lifts": {
-      "rows": "tr.accordion-heading",
-      "name": [
-        "th",
-        "text",
-        "^(.+?)\\s+(?:Run|Trail) Status$"
-      ],
-      "status": [
-        "td.no-wrap",
-        "text"
-      ],
-      "open": [
-        "Open"
-      ],
-      "closed": [
-        "Closed"
-      ],
-      "unknown": [
-        "Standby",
-        "Scheduled",
-        "Hold",
-        "Delayed",
-        "Opening Soon",
-        "Not Open"
-      ],
-      "skip": "^Snowshoe Trails$"
-    },
-    "pistes": {
-      "rows": "article.node--type-trail.term-30",
-      "name": [
-        ".cell.title",
-        "text",
-        "^Level:\\s*\\S+\\s+(.+)$"
-      ],
-      "status": [
-        "div.f-icon.status",
-        "@title"
-      ],
-      "kind": [
-        "div.f-icon.level",
-        "@title"
-      ],
-      "open": [
-        "Open"
-      ],
-      "closed": [
-        "Closed"
-      ],
-      "unknown": [
-        "Standby",
-        "Scheduled",
-        "Hold",
-        "Delayed",
-        "Opening Soon",
-        "Not Open"
-      ]
-    },
-    "snow": {
-      "valley": "(\\d{1,3})\\s*cm\\s+At The Base\\b",
-      "mountain": "(\\d{1,3})\\s*cm\\s+At The Summit\\b"
-    }
+  "lifts": {
+   "rows": "tr.accordion-heading",
+   "name": [
+    "th",
+    "text",
+    "(?i)^(.+?)\\s+(?:Run|Trail) Status$"
+   ],
+   "status": [
+    "td.no-wrap",
+    "text"
+   ],
+   "open": [
+    "Open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "unknown": [
+    "Standby",
+    "Scheduled",
+    "Hold",
+    "Delayed",
+    "Opening Soon",
+    "Not Open"
+   ],
+   "skip": "^Snowshoe Trails$"
   },
-  "engine_needs": [
-    "html: normalise_timestamp cannot read the operator's stamp 'Sun Dec 13 @ 12:58pm' (weekday, day-first month name, 12-hour clock, no year), so operatorUpdatedAt stays null even though the updated selector matches. A day-first '%a %b %d @ %I:%M%p' format would surface it."
-  ],
-  "license": "Mt Seymour — Today's Conditions & Hours (mtseymour.ca)",
-  "notes": "Mt Seymour Resorts (North Vancouver, BC), operator's own server-rendered Drupal conditions page — no JavaScript, XHR or API needed; mtseymour.ca is the live site (the OSM tag's mountseymour.com no longer resolves). The page prints snow depths, webcams and several status tables; the 'Lifts' table is one <tr class=\"accordion-heading\"> per lift with the state in its td.no-wrap ('Closed'/'Open'), each followed by an expandable block of the runs that lift serves (article.node--type-trail.term-30). Lift and trail names are loose text nodes beside a child element (the 'Run Status' button in the th, the difficulty icon in .cell.title), so each name is cut out of the combined cell text with a field-spec regex extraction. The 4 lifts are Lodge Chair, Mystery Peak Express, Brockton Chair and Goldie Magic Carpet, plus a fifth heading 'Snowshoe Trails' with the same row markup (its button says 'Trail Status') which the skip drops; the queue's 12 lifts are OSM-mapped line segments, not what the operator publishes. 42 alpine runs carry term-30 (term-31 is the separate snowshoe network, 11 trails, excluded); no duplicate run names. Every trail row has two status cells, Day first then Night — the rule reads the first (Day); at the time of writing (pre-season, opening planned 18 Dec 2026) every lift and run reads Closed, hence 0/4 lifts and 42 pistes. The page's own stamp reads 'Last Updated: Sun Dec 13 @ 12:58pm' (no year), which the engine cannot normalise; the rule still names it so it starts working when the engine parses that shape. zero_open_ok is set because the resort sells night skiing and legitimately reports every lift closed outside operating hours (9:30am-10pm). Difficulty (Beginner/Intermediate/Advanced) and the Day status are read from the icons' title attributes: the theme CSS only colours `status-closed` red (an open icon is the default green) and carries no `status-open` class, so a class-based state would be a guess — the title carries the operator's own word (Open/Closed). The page changes nothing about the status vocabulary: Open / Closed are the operator's own words; Standby/Scheduled/Hold/Delayed are mapped to unknown so a planned opening is never shown as an open lift."
+  "pistes": {
+   "rows": "article.node--type-trail.term-30",
+   "name": [
+    ".cell.title",
+    "text",
+    "^Level:\\s*\\S+\\s+(.+)$"
+   ],
+   "status": [
+    "div.f-icon.status",
+    "@title"
+   ],
+   "kind": [
+    "div.f-icon.level",
+    "@title"
+   ],
+   "open": [
+    "Open"
+   ],
+   "closed": [
+    "Closed"
+   ],
+   "unknown": [
+    "Standby",
+    "Scheduled",
+    "Hold",
+    "Delayed",
+    "Opening Soon",
+    "Not Open"
+   ]
+  },
+  "snow": {
+   "valley": "(\\d{1,3})\\s*cm\\s+At The Base\\b",
+   "mountain": "(\\d{1,3})\\s*cm\\s+At The Summit\\b"
+  }
+ },
+ "engine_needs": [
+  "html: normalise_timestamp cannot read the operator's stamp 'Sun Dec 13 @ 12:58pm' (weekday, day-first month name, 12-hour clock, no year), so operatorUpdatedAt stays null even though the updated selector matches. A day-first '%a %b %d @ %I:%M%p' format would surface it."
+ ],
+ "license": "Mt Seymour — Today's Conditions & Hours (mtseymour.ca)",
+ "notes": "Mt Seymour Resorts (North Vancouver, BC), operator's own server-rendered Drupal conditions page — no JavaScript, XHR or API needed; mtseymour.ca is the live site (the OSM tag's mountseymour.com no longer resolves). The page prints snow depths, webcams and several status tables; the 'Lifts' table is one <tr class=\"accordion-heading\"> per lift with the state in its td.no-wrap ('Closed'/'Open'), each followed by an expandable block of the runs that lift serves (article.node--type-trail.term-30). Lift and trail names are loose text nodes beside a child element (the 'Run Status' button in the th, the difficulty icon in .cell.title), so each name is cut out of the combined cell text with a field-spec regex extraction. The 4 lifts are Lodge Chair, Mystery Peak Express, Brockton Chair and Goldie Magic Carpet, plus a fifth heading 'Snowshoe Trails' with the same row markup (its button says 'Trail Status') which the skip drops; the queue's 12 lifts are OSM-mapped line segments, not what the operator publishes. 42 alpine runs carry term-30 (term-31 is the separate snowshoe network, 11 trails, excluded); no duplicate run names. Every trail row has two status cells, Day first then Night — the rule reads the first (Day); at the time of writing (pre-season, opening planned 18 Dec 2026) every lift and run reads Closed, hence 0/4 lifts and 42 pistes. The page's own stamp reads 'Last Updated: Sun Dec 13 @ 12:58pm' (no year), which the engine cannot normalise; the rule still names it so it starts working when the engine parses that shape. zero_open_ok is set because the resort sells night skiing and legitimately reports every lift closed outside operating hours (9:30am-10pm). Difficulty (Beginner/Intermediate/Advanced) and the Day status are read from the icons' title attributes: the theme CSS only colours `status-closed` red (an open icon is the default green) and carries no `status-open` class, so a class-based state would be a guess — the title carries the operator's own word (Open/Closed). The page changes nothing about the status vocabulary: Open / Closed are the operator's own words; Standby/Scheduled/Hold/Delayed are mapped to unknown so a planned opening is never shown as an open lift."
 }

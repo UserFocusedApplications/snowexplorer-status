@@ -1,0 +1,66 @@
+{
+ "id": "zinkenlifte-d-rrnberg-hallein",
+ "name": "Zinkenlifte – Dürrnberg (Hallein)",
+ "osmIDs": [
+  "way/599441045"
+ ],
+ "url": "https://www.duerrnberg.at",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.av-hotspot-fallback-tooltip",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div.av-close-on-click-tooltip"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Zinkenlifte – Dürrnberg (Hallein) — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.duerrnberg.at. 1 Statuszeilen, 4 Namensueberdeckung."
+}

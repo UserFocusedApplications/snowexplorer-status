@@ -1,0 +1,66 @@
+{
+ "id": "hochf-gen-zillertal",
+ "name": "Hochfügen - Zillertal",
+ "osmIDs": [
+  "way/1468673583"
+ ],
+ "url": "https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "span.wc-live__status",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "li.wc-live__item"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Hochfügen - Zillertal — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/. 87 Statuszeilen, 30 Namensueberdeckung."
+}

@@ -1,0 +1,66 @@
+{
+ "id": "red-lodge-mountain",
+ "name": "Red Lodge Mountain",
+ "osmIDs": [
+  "way/1266090145"
+ ],
+ "url": "https://www.redlodgemountain.com/mountain/snow-report/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.chair-status.col-xs-4",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "div.chair-header.row"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Red Lodge Mountain — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://www.redlodgemountain.com/mountain/snow-report/. 7 Statuszeilen, 7 Namensueberdeckung."
+}

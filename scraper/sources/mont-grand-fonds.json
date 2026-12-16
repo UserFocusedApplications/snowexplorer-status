@@ -1,0 +1,66 @@
+{
+ "id": "mont-grand-fonds",
+ "name": "Mont Grand-Fonds",
+ "osmIDs": [
+  "way/1029880737"
+ ],
+ "url": "https://montgrandfonds.com/fr/live#skiAlpin",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "span.mgf_opening",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot"
+   ],
+   "rows": "li.mgf_liveInfo_item"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Mont Grand-Fonds — Betreiberbericht (automatisch erkannte Tabelle)",
+ "notes": "Automatisch erkannt aus https://montgrandfonds.com/fr/live#skiAlpin. 67 Statuszeilen, 19 Namensueberdeckung."
+}
