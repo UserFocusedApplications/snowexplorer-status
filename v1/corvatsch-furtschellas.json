@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T09:28:26+00:00",
-  "validUntil": "2026-12-23T09:28:26+00:00",
+  "fetchedAt": "2026-12-16T13:37:24+00:00",
+  "validUntil": "2026-12-23T13:37:24+00:00",
   "source": {
     "name": "Corvatsch-Furtschellas",
     "url": "https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten",
@@ -22,8 +22,8 @@
   },
   "counts": {
     "open": 7,
-    "closed": 6,
-    "unknown": 1,
+    "closed": 3,
+    "unknown": 4,
     "total": 14
   },
   "lifts": [
@@ -94,7 +94,7 @@
     {
       "id": "corvatsch-furtschellas-8",
       "name": "Furtschellas",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "SSB 4"
@@ -118,7 +118,7 @@
     {
       "id": "corvatsch-furtschellas-11",
       "name": "Margun",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
@@ -134,16 +134,16 @@
     {
       "id": "corvatsch-furtschellas-13",
       "name": "Grialetsch",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 16,
-    "unknown": 0,
+    "open": 11,
+    "closed": 9,
+    "unknown": 6,
     "total": 26
   },
   "pistes": [
@@ -270,28 +270,28 @@
       "id": "corvatsch-furtschellas-p17",
       "name": "Valtellina",
       "kind": "Rot",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p18",
       "name": "Curtinella unten",
       "kind": "Rot",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p19",
       "name": "Furtschellas",
       "kind": "Blau",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p20",
       "name": "Furtschellas unten",
       "kind": "Blau",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -312,21 +312,21 @@
       "id": "corvatsch-furtschellas-p23",
       "name": "Chüderun",
       "kind": "Rot",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p24",
       "name": "Grialetsch",
       "kind": "Rot",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p25",
       "name": "Prasüra",
       "kind": "Rot",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     }
   ]
