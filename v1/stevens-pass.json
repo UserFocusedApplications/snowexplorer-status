@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-15",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T14:31:18+00:00",
-  "validUntil": "2026-12-22T14:31:18+00:00",
+  "fetchedAt": "2026-12-16T07:46:08+00:00",
+  "validUntil": "2026-12-23T07:46:08+00:00",
   "source": {
     "name": "Stevens Pass",
     "url": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 11,
-    "unknown": 3,
+    "closed": 14,
+    "unknown": 0,
     "total": 14
   },
   "lifts": [
     {
       "id": "stevens-pass-0",
       "name": "Brooks Express",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "stevens-pass-3",
       "name": "Skyline Express",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "stevens-pass-4",
       "name": "Daisy",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 49,
+    "open": 1,
+    "closed": 48,
     "unknown": 0,
     "total": 49
   },
@@ -402,7 +402,7 @@
       "id": "stevens-pass-p36",
       "name": "Training Grounds Park",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -491,7 +491,7 @@
     }
   ],
   "snow": {
-    "newCm": 17,
+    "newCm": 25,
     "depthCm": 114
   }
 }
