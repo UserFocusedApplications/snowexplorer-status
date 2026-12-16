@@ -67,6 +67,26 @@ STATUS_WORDS = {
     "unknown": "unknown",
     "n/a": "unknown",
     "-": "unknown",
+    # weitere Sprachen, ganze Zelle (folded vergleicht akzentfrei)
+    "ouvert": "open", "ouverte": "open", "ouverts": "open", "ouvertes": "open",
+    "aperto": "open", "aperta": "open", "aperti": "open", "aperte": "open",
+    "abierto": "open", "abierta": "open", "abiertos": "open", "abiertas": "open",
+    "otvorene": "open", "otvoreno": "open", "otvorena": "open", "otevreno": "open", "otevreny": "open",
+    "czynne": "open", "czynny": "open", "czynna": "open",
+    "apen": "open", "apent": "open", "oppen": "open", "oppet": "open", "oppna": "open",
+    "avoinna": "open", "avoin": "open", "v provozu": "open", "v prevadzke": "open", "i drift": "open",
+    "ferme": "closed", "fermee": "closed", "fermes": "closed", "fermees": "closed",
+    "chiuso": "closed", "chiusa": "closed", "chiusi": "closed", "chiuse": "closed",
+    "cerrado": "closed", "cerrada": "closed", "cerrados": "closed", "cerradas": "closed",
+    "zatvorene": "closed", "zatvoreno": "closed", "zatvorena": "closed", "uzavreno": "closed", "uzavreny": "closed",
+    "nieczynne": "closed", "nieczynny": "closed", "zamknieta": "closed", "zamkniety": "closed",
+    "stengt": "closed", "stangt": "closed", "stangd": "closed", "suljettu": "closed", "kiinni": "closed",
+    "mimo provoz": "closed", "nepremava": "closed", "netrava": "closed",
+    "ja": "open", "oui": "open", "si": "open", "ano": "open", "tak": "open",
+    "nein": "closed", "non": "closed", "nie": "closed", "nej": "closed", "ei": "closed",
+    # Symbole
+    "○": "open", "◯": "open", "◎": "open", "✓": "open", "✔": "open", "🟢": "open", "✅": "open",
+    "×": "closed", "✕": "closed", "✗": "closed", "✖": "closed", "❌": "closed", "⛔": "closed", "🔴": "closed",
 }
 
 
