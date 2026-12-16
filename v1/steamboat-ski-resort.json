@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": "2026-12-16T05:45:32-07:00",
-  "fetchedAt": "2026-12-16T20:34:17+00:00",
-  "validUntil": "2026-12-23T20:34:17+00:00",
+  "fetchedAt": "2026-12-16T21:35:18+00:00",
+  "validUntil": "2026-12-23T21:35:18+00:00",
   "source": {
     "name": "Steamboat Ski Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=6",
@@ -20,16 +20,16 @@
     "license": "Steamboat Ski Resort mountain report (mtnfeed/mtnpowder widget feed)"
   },
   "counts": {
-    "open": 14,
+    "open": 11,
     "closed": 10,
-    "unknown": 0,
+    "unknown": 3,
     "total": 24
   },
   "lifts": [
     {
       "id": "steamboat-ski-resort-0",
       "name": "Steamboat Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:45:32-07:00",
       "region": null,
       "liftType": "Gondola"
@@ -37,7 +37,7 @@
     {
       "id": "steamboat-ski-resort-1",
       "name": "Wild Blue Gondola I",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:45:32-07:00",
       "region": null,
       "liftType": "Gondola"
@@ -45,7 +45,7 @@
     {
       "id": "steamboat-ski-resort-2",
       "name": "Wild Blue Gondola II",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:45:32-07:00",
       "region": null,
       "liftType": "Gondola"
@@ -220,8 +220,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 40,
-    "closed": 144,
+    "open": 41,
+    "closed": 143,
     "unknown": 0,
     "total": 184
   },
@@ -1238,7 +1238,7 @@
       "id": "steamboat-ski-resort-p144",
       "name": "Sunshine Liftline Lower",
       "kind": "Intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-16T05:45:32-07:00"
     },
     {
