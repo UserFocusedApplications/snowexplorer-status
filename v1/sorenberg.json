@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-15",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T14:31:32+00:00",
-  "validUntil": "2026-12-22T14:31:32+00:00",
+  "fetchedAt": "2026-12-16T07:46:01+00:00",
+  "validUntil": "2026-12-23T07:46:01+00:00",
   "source": {
     "name": "Sörenberg",
     "url": "https://api.siscontrol.ch/api/webreport/soerenberg-winter",
@@ -126,8 +126,8 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 22,
-    "unknown": 0,
+    "closed": 12,
+    "unknown": 10,
     "total": 22
   },
   "pistes": [
@@ -135,21 +135,21 @@
       "id": "sorenberg-p0",
       "name": "Sonnenpiste Eisee",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sorenberg-p1",
       "name": "Eisee",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sorenberg-p2",
       "name": "Talabfahrt Rothorn",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -170,7 +170,7 @@
       "id": "sorenberg-p5",
       "name": "Hinterschwarzenegg - Steinetli (altes Trassee)",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -191,14 +191,14 @@
       "id": "sorenberg-p8",
       "name": "Schwand - Platz",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sorenberg-p9",
       "name": "Steinetli - Schwarzenegg",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -212,7 +212,7 @@
       "id": "sorenberg-p11",
       "name": "Rossweidli",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -240,7 +240,7 @@
       "id": "sorenberg-p15",
       "name": "Hundsknubel - Schwarzenegg",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -254,7 +254,7 @@
       "id": "sorenberg-p17",
       "name": "Schwarzenegg - AG 2",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -282,7 +282,7 @@
       "id": "sorenberg-p21",
       "name": "Rossweid - Steinetli",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     }
   ]
