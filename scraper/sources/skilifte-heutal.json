@@ -1,0 +1,45 @@
+{
+ "id": "skilifte-heutal",
+ "name": "Skilifte Heutal",
+ "osmIDs": [
+  "cluster/heutal"
+ ],
+ "url": "https://skilifte-heutal.de/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": ".status-row",
+   "name": [
+    "strong",
+    "text"
+   ],
+   "status": [
+    "span.status-light",
+    "@class"
+   ],
+   "open": [
+    "green"
+   ],
+   "closed": [
+    "red"
+   ],
+   "unknown": [
+    "yellow",
+    "gray"
+   ],
+   "skip": "Hütte|Schirm|Hüttle|Snowpark|Rodel|Verleih|Zipfelbob|Partner",
+   "expand": {
+    "Heutal-Lifte": [
+     "Heutal I",
+     "Heutal II"
+    ]
+   }
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Skilifte Heutal — Betreiber-Statusboard (skilifte-heutal.de)",
+ "notes": "Board 'Heute im Heutal' auf der Startseite: div.status-row, Name in strong, Ampel in span.status-light (red/green). Eine Zeile 'Heutal-Lifte' deckt Heutal I und II ab (Alais in der App)."
+}

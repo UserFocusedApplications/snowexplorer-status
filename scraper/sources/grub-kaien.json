@@ -1,0 +1,44 @@
+{
+ "id": "grub-kaien",
+ "name": "Grub-Kaien",
+ "osmIDs": [
+  "relation/9288674"
+ ],
+ "url": "https://skiliftgrub-kaien.ch/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de-CH,de;q=0.9,en;q=0.5"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "a.elementor-button",
+   "name": [
+    "span.elementor-button-text",
+    "text",
+    "^(.*?)\\s+(?:geschlossen|geöffnet|offen|in Betrieb|in Vorbereitung)"
+   ],
+   "status": [
+    "span.elementor-button-text",
+    "text"
+   ],
+   "open": [
+    "geöffnet",
+    "offen"
+   ],
+   "closed": [
+    "geschlossen"
+   ],
+   "unknown": [
+    "in Vorbereitung"
+   ],
+   "expand": {
+    "Skilift": [
+     "Skilift Grub-Kaien"
+    ]
+   }
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Skilift Grub-Kaien AG — Betreiberstatus auf der Startseite (skiliftgrub-kaien.ch)",
+ "notes": "Startseite, Elementor-Button: Text 'Skilift geschlossen' (bzw. 'Skilift geöffnet'). Name per Regex auf 'Skilift' gekuerzt und per expand auf den OSM-Namen 'Skilift Grub-Kaien' abgebildet; es gibt nur einen Lift."
+}
