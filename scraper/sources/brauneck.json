@@ -68,7 +68,11 @@
         "L Idealhang-Lift": [
           "Idealhang"
         ]
-      }
+      },
+      "plannedOpen": [
+        "In Vorbereitung",
+        "geplant"
+      ]
     },
     "pistes": {
       "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p>.{0,400}?<span>(?P<name>\\d+ [^<]+)</span></div><div class=\"[^\"]*Type_type[^\"]*\"><p class=\"[^\"]*\">(?P<kind>Schwer|Mittel|Leicht)</p>",

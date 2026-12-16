@@ -31,7 +31,11 @@
         "PREPARATION",
         "UNKNOWN"
       ],
-      "skip": "^(?:Taśma)$"
+      "skip": "^(?:Taśma)$",
+      "plannedOpen": [
+        "IN_PREPARATION",
+        "PREPARATION"
+      ]
     },
     "pistes": {
       "root": "runs",

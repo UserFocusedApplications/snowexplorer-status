@@ -35,7 +35,11 @@
         "Sunkid": [
           "Sun Kid"
         ]
-      }
+      },
+      "plannedOpen": [
+        "opening soon",
+        "scheduled"
+      ]
     },
     "pistes": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*(?!\\s*(?:Nordic|Uphill)\\s*\\|)[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",

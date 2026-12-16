@@ -408,6 +408,7 @@ def extract_html(html: str, rule: dict) -> list[dict]:
                 "rawStatus": raw_status,
                 "status": interpret(raw_status, rule.get("open") or [], rule.get("closed") or [], rule.get("unknown")),
                 "kind": kind,
+                **({"plannedOpen": True} if raw_status in (rule.get("plannedOpen") or []) else {}),
             }
         )
     return rows
@@ -493,18 +494,20 @@ def extract_json(payload, rule: dict) -> list[dict]:
         raw = dig_one(item, rule.get("status", "status"))
         if isinstance(raw, bool):
             raw = "1" if raw else "0"
+        raw_s = "" if raw is None else str(raw)
         rows.append(
             {
                 "name": name,
-                "rawStatus": "" if raw is None else str(raw),
+                "rawStatus": raw_s,
                 "status": interpret(
-                    "" if raw is None else str(raw),
+                    raw_s,
                     rule.get("open") or [],
                     rule.get("closed") or [],
                     rule.get("unknown"),
                 ),
                 "kind": (str(dig_one(item, rule["kind"])) if rule.get("kind") else None),
                 "region": (dig_one(item, rule["region"]) if rule.get("region") else None),
+                **({"plannedOpen": True} if raw_s in (rule.get("plannedOpen") or []) else {}),
             }
         )
     return rows
@@ -527,6 +530,7 @@ def extract_text(text: str, rule: dict) -> list[dict]:
                 "rawStatus": raw,
                 "status": interpret(raw, rule.get("open") or [], rule.get("closed") or [], rule.get("unknown")),
                 "kind": group.get("kind"),
+                **({"plannedOpen": True} if raw in (rule.get("plannedOpen") or []) else {}),
             }
         )
     return rows

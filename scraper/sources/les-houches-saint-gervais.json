@@ -69,7 +69,10 @@
         "TLC COL DE VOZA": [
           "Col de Voza"
         ]
-      }
+      },
+      "plannedOpen": [
+        "lp_runway_trail_scheduled"
+      ]
     },
     "pistes": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"LES HOUCHES\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",

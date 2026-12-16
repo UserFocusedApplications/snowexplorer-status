@@ -43,7 +43,11 @@
           "Mittelallalin 4",
           "Mittelallalin 5"
         ]
-      }
+      },
+      "plannedOpen": [
+        "geplant",
+        "vorbereitung"
+      ]
     },
     "pistes": {
       "pattern": "<div data-type=\"slope\"[^>]*>.*?<i class=\"[^\"]*\" title='(?P<kind>[^']*)'[^>]*>.*?<h6 class=\"text-b500\">\\s*(?P<name>[^<]+?)\\s*<div class=\"_operatingTimes_slopes\">.*?<div class=\"status-text\">\\s*(?P<status>[^<]+?)\\s*</div>",

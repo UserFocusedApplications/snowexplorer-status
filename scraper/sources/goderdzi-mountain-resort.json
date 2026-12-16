@@ -35,7 +35,11 @@
         "scheduled",
         "keine Meldung"
       ],
-      "skip": "^(?:Magic\\ Carpet)$"
+      "skip": "^(?:Magic\\ Carpet)$",
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
     },
     "pistes": {
       "root": "slopes",
