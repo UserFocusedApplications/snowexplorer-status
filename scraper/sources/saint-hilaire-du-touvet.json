@@ -1,0 +1,71 @@
+{
+ "id": "saint-hilaire-du-touvet",
+ "name": "Saint-Hilaire-du-Touvet",
+ "osmIDs": [
+  "way/549191825"
+ ],
+ "url": "https://www.station-ski-saint-hilaire.fr",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.equip-bar-fill",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "div.equip-row"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Saint-Hilaire-du-Touvet — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.station-ski-saint-hilaire.fr. 15 Statuszeilen, 14 Namensueberdeckung."
+}

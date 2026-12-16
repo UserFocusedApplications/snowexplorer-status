@@ -67,6 +67,12 @@ STATUS_WORDS = {
     "unknown": "unknown",
     "n/a": "unknown",
     "-": "unknown",
+    "in betrieb": "open", "in operation": "open", "開業": "open",
+    "営業中": "open", "営業": "open", "運行中": "open", "運行": "open", "滑走可": "open", "滑走可能": "open",
+    "オープン": "open", "運転中": "open",
+    "運休": "closed", "休業": "closed", "休業中": "closed", "クローズ": "closed", "営業終了": "closed",
+    "滑走不可": "closed", "閉鎖": "closed", "運転休止": "closed", "営業中止": "closed",
+    "準備中": "unknown", "調整中": "unknown", "点検中": "unknown", "予定": "unknown",
     # weitere Sprachen, ganze Zelle (folded vergleicht akzentfrei)
     "ouvert": "open", "ouverte": "open", "ouverts": "open", "ouvertes": "open",
     "aperto": "open", "aperta": "open", "aperti": "open", "aperte": "open",
@@ -144,7 +150,10 @@ def decode_payload(payload: bytes, charset: str | None = None) -> str:
     announced in the document's head, then windows-1252 (the superset of ISO-8859-1).
     """
     if charset:
-        return payload.decode(charset, errors="replace")
+        try:
+            return payload.decode(charset)
+        except (LookupError, UnicodeDecodeError):
+            pass  # falsches/kaputtes Charset deklariert -> Fallback-Kette unten
     try:
         return payload.decode("utf-8")
     except UnicodeDecodeError:
@@ -161,7 +170,8 @@ def decode_payload(payload: bytes, charset: str | None = None) -> str:
 
 
 def folded(text: str) -> str:
-    text = unicodedata.normalize("NFKD", (text or "").strip().casefold())
+    # NFKC first so fullwidth forms (２０２６, －) collapse; NFKD then drops accents for comparison.
+    text = unicodedata.normalize("NFKD", unicodedata.normalize("NFKC", text or "")).casefold()
     return "".join(ch for ch in text if not unicodedata.combining(ch))
 
 
@@ -183,15 +193,38 @@ def interpret(
     text = folded(value)
     if not text:
         return "unknown"
-    for word in unknown_words or []:
-        if folded(word) in text:
-            return "unknown"
-    for word in open_words or []:
-        if folded(word) in text:
-            return "open"
-    for word in closed_words or []:
-        if folded(word) in text:
+
+    def matched(words):
+        # Laengster Treffer gewinnt: "nicht in betrieb" (closed) schlaegt "in betrieb" (open),
+        # "nieczynne" schlaegt "czynne", "営業終了" schlaegt "営業". Kurze ASCII-Woerter nur als
+        # ganze Tokens ("zu" darf nicht in "geoeffnet" treffen).
+        best = 0
+        for word in words or []:
+            w = folded(word)
+            if not w:
+                continue
+            if len(w) <= 4 and w.isascii():
+                ok = re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", text) is not None
+            else:
+                ok = w in text
+            if ok and len(w) > best:
+                best = len(w)
+        return best
+
+    if matched(unknown_words):
+        return "unknown"
+    closed_hit = matched(closed_words)
+    open_hit = matched(open_words)
+    if closed_hit and open_hit:
+        if closed_hit > open_hit:
             return "closed"
+        if open_hit > closed_hit:
+            return "open"
+        return "unknown"
+    if closed_hit:
+        return "closed"
+    if open_hit:
+        return "open"
     # The fallback compares whole values. A substring match here read "thy_openingIcon-pending" as
     # open because "opening" contains "open".
     for word, status in STATUS_WORDS.items():
@@ -239,7 +272,10 @@ def pick(node, spec) -> str:
             if not match:
                 return ""
             # group(1) blows up when the pattern has no group, so fall back to the whole match.
-            return (match.group(1) if match.re.groups else match.group(0)).strip()
+            # A defined-but-not-participating optional group gives None -> treat as empty.
+            if match.re.groups:
+                return (match.group(1) or "").strip()
+            return match.group(0).strip()
         return value
     return ""
 

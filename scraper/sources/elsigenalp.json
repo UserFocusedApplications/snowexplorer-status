@@ -1,0 +1,71 @@
+{
+ "id": "elsigenalp",
+ "name": "Elsigenalp",
+ "osmIDs": [
+  "relation/14362069"
+ ],
+ "url": "https://elsigen-metsch.ch/schneeschuhe-wandern/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "li.ems__item",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "ul.ems__list"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Elsigenalp — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://elsigen-metsch.ch/schneeschuhe-wandern/. 1 Statuszeilen, 1 Namensueberdeckung."
+}

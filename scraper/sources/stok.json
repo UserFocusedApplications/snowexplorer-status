@@ -1,0 +1,74 @@
+{
+ "id": "stok",
+ "name": "Stok",
+ "osmIDs": [
+  "way/1560908745"
+ ],
+ "url": "https://www.stokstacjanarciarska.pl/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "aside[data-status]",
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "",
+    "@data-status"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "unknown": [
+    "unknown"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Stok — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.stokstacjanarciarska.pl/. 1 Statuszeilen, 1 Namensueberdeckung."
+}

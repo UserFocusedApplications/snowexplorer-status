@@ -1,0 +1,71 @@
+{
+ "id": "4-berge-skischaukel-schladming",
+ "name": "4-Berge-Skischaukel Schladming",
+ "osmIDs": [
+  "relation/22274035"
+ ],
+ "url": "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.facilities-status__indicator",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "div.facilities-status__item-name-wrapper"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "4-Berge-Skischaukel Schladming — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter. 11 Statuszeilen, 1 Namensueberdeckung."
+}

@@ -1,0 +1,71 @@
+{
+ "id": "prato-nevoso",
+ "name": "Prato Nevoso",
+ "osmIDs": [
+  "way/45147728"
+ ],
+ "url": "https://pratonevoso.com/inverno/live/aperture/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "span.pn-state",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "ul.pn-bulletin-list"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Prato Nevoso — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://pratonevoso.com/inverno/live/aperture/. 5 Statuszeilen, 2 Namensueberdeckung."
+}

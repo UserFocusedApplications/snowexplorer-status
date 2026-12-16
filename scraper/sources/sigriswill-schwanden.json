@@ -1,0 +1,71 @@
+{
+ "id": "sigriswill-schwanden",
+ "name": "Sigriswill-Schwanden",
+ "osmIDs": [
+  "relation/9196556"
+ ],
+ "url": "https://www.ski-schwanden-sigriswil.ch/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.dot",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "div.card-text"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Sigriswill-Schwanden — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.ski-schwanden-sigriswil.ch/. 6 Statuszeilen, 2 Namensueberdeckung."
+}

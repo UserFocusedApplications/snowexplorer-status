@@ -1,0 +1,71 @@
+{
+ "id": "saas-balen",
+ "name": "Saas-Balen",
+ "osmIDs": [
+  "way/1227361147"
+ ],
+ "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-grund-saas-balen",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "div._closed"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Saas-Balen — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.saas-fee.ch/de/offene-anlagen/saas-grund-saas-balen. 44 Statuszeilen, 3 Namensueberdeckung."
+}

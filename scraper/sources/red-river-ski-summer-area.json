@@ -1,0 +1,74 @@
+{
+ "id": "red-river-ski-summer-area",
+ "name": "Red River Ski & Summer Area",
+ "osmIDs": [
+  "sector/1835/-5271"
+ ],
+ "url": "https://www.redriverskiarea.com/winter/winter-mountain/snow-report/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "rows": "p[data-status]",
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "",
+    "@data-status"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "unknown": [
+    "unknown"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Red River Ski & Summer Area — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.redriverskiarea.com/winter/winter-mountain/snow-report/. 80 Statuszeilen, 71 Namensueberdeckung."
+}

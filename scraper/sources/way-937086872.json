@@ -1,0 +1,71 @@
+{
+ "id": "way-937086872",
+ "name": "妙高杉ノ原スキー場",
+ "osmIDs": [
+  "way/937086872"
+ ],
+ "url": "https://www.princehotels.co.jp/ski/myoko/winter/coursemap/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "div[class*='mfp-']"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "妙高杉ノ原スキー場 — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/myoko/winter/coursemap/. 24 Statuszeilen, 20 Namensueberdeckung."
+}

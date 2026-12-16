@@ -1,0 +1,71 @@
+{
+ "id": "grand-targhee-resort",
+ "name": "Grand Targhee Resort",
+ "osmIDs": [
+  "way/952802401"
+ ],
+ "url": "https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div.cell.f-icon",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "article.ai-center.border-bottom.d-flex"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Grand Targhee Resort — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report. 120 Statuszeilen, 106 Namensueberdeckung."
+}

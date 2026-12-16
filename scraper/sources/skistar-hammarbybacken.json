@@ -1,0 +1,71 @@
+{
+ "id": "skistar-hammarbybacken",
+ "name": "Skistar Hammarbybacken",
+ "osmIDs": [
+  "relation/14373170"
+ ],
+ "url": "https://www.skistar.com/sv/hammarbybacken/vinter-i-hammarbybacken/liftar-pister/",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "name": [
+    "",
+    "text"
+   ],
+   "status": [
+    "div",
+    "@class"
+   ],
+   "open": [
+    "open",
+    "opened",
+    "offen",
+    "geoffnet",
+    "aperto",
+    "aperta",
+    "ouvert",
+    "ouverte",
+    "abierto",
+    "abierta",
+    "otvorene",
+    "oppet",
+    "oppen",
+    "apen",
+    "avoin",
+    "green",
+    "gruen",
+    "verde",
+    "zielony"
+   ],
+   "closed": [
+    "closed",
+    "close",
+    "geschlossen",
+    "chiuso",
+    "chiusa",
+    "ferme",
+    "fermee",
+    "cerrado",
+    "cerrada",
+    "zatvorene",
+    "stangd",
+    "stangt",
+    "stengt",
+    "suljettu",
+    "kiinni",
+    "red",
+    "rot",
+    "rosso",
+    "rojo",
+    "czerwony"
+   ],
+   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > ul:nth-of-type(1) > li"
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Skistar Hammarbybacken — Betreiberbericht (automatisch erkannt)",
+ "notes": "Automatisch erkannt aus https://www.skistar.com/sv/hammarbybacken/vinter-i-hammarbybacken/liftar-pister/. 2 Statuszeilen, 2 Namensueberdeckung."
+}
