@@ -81,6 +81,11 @@
         "クローズ"
       ],
       "skip": "^\\s*$"
+    },
+    "snow": {
+      "valley": "横倉・大森エリア.*?(\\d{1,3})\\s*cm",
+      "mountain": "樹氷・山頂エリア.*?(\\d{1,3})\\s*cm",
+      "depth": "ユートピアエリア.*?(\\d{1,3})\\s*cm"
     }
   },
   "license": "Zao Onsen Ski Resort / Zao Ropeway Association daily slope report",

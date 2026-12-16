@@ -77,7 +77,9 @@
         "lp_runway_trail_delayed"
       ]
     },
-    "snow": false
+    "snow": {
+      "valley": "(\\d{1,3})\\s*cm"
+    }
   },
   "license": "Bulletin neige & ouverture, Les Angles (Lumiplan) — rapport officiel de l'exploitant",
   "notes": "Operator bulletin on the Lumiplan v3 service (station=thollon), same markup family as les-angles: server-rendered HTML, one div.meteo_card per sector with a div.POI_title row and div.POI_info rows, name in span.nom, status only in img[alt='statut ouverture']/@src, type in img.img_type. Row selectors from les-angles work unchanged (the piste rule keeps only DOWNHILL_SKIING_* icons). Checked 15/12/2026 09:10: the station opens on 19/12/2026, so the board currently carries 0 lift/piste rows (allow_no_lifts + zero_open_ok); an in-season Wayback snapshot of 20/01/2025 shows 15 lift rows and 15 alpine piste rows out of 23 \"Pistes et activités\" (luge, snowpark, raquettes, navette are dropped by the icon filter). Snow: the meteo cards currently show last season's stale values (170 cm / 150 cm, \"6 cm 29/03/2026\"), so extract.snow is false; snow_from_text also returns none on the live text. OSM: relation/5759134 name=Thollon-les-Mémises, site=piste.",

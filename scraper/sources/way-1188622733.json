@@ -59,6 +59,11 @@
       ],
       "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(2) > tr",
       "skip": "^(?:11/24より一時CLOSE)$"
+    },
+    "snow": {
+      "valley": "山 頂\\s*(\\d{1,3})\\s*㎝",
+      "mountain": "積 雪\\s*(\\d{1,3})\\s*㎝",
+      "new": "新 雪\\s*(\\d{1,3})\\s*cm"
     }
   },
   "zero_open_ok": true,

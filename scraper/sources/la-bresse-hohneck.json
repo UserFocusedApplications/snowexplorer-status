@@ -107,6 +107,11 @@
           "La Bascule"
         ]
       }
+    },
+    "snow": {
+      "valley": "\\b900\\s*m\\b[\\s\\S]{0,200}?(\\d{1,3})\\s*cm",
+      "mountain": "\\b1350\\s*m\\b[\\s\\S]{0,200}?(\\d{1,3})\\s*cm",
+      "new": "(\\d{1,3})\\s*cm\\s*Douce"
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – rapport de la station",

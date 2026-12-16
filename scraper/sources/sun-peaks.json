@@ -136,7 +136,10 @@
         ]
       }
     },
-    "snow": false
+    "snow": {
+      "new": "24 Hr Snow (\\d{1,3}) cm",
+      "depth": "7 Day Snow (\\d{1,3}) cm"
+    }
   },
   "license": "Sun Peaks Resort — Lift & Trail Status",
   "notes": "Jede Zeile ist ein article mit node-type-lift (13) oder node-type-trail (157). Der Name steht in div.row-cell.name span.field (die Notes-Spalte mit den Zeiten bleibt aussen vor). Der Status steckt nur in der CSS-Klasse des article: cat-126 = open, cat-127 = closed - nachgelesen aus dem Condition-Filter der Seite (option .cat-126 'Open', .cat-127 'Closed'). Der Kopf der Seite ist ein Filter-Dropdown, keine Statuszeile. Befund 14.12.2026: alle 13 Lifte cat-127 (closed), 52 von 157 Trails cat-126 - die Seite fuehrt also Pisten offen, obwohl kein Lift laeuft. Das ist die Angabe des Betreibers und wird so berichtet."

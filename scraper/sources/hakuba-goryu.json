@@ -58,5 +58,10 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 230 (HAKUBA VALLEY エイブル白馬五竜). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja ist noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter, die skiareaId ist das Gebiet. Abgleich 14/12/2026: API 10 Lifte / 12 Pisten, davon 4 Pisten OPEN und 4 Lifte TODAY_CLOSED (Vorsaison); die Yukiyama-Uebersicht nennt 12/16, die OSM-Zaehlung 13 Objekte. Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 230 (HAKUBA VALLEY エイブル白馬五竜). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja ist noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter, die skiareaId ist das Gebiet. Abgleich 14/12/2026: API 10 Lifte / 12 Pisten, davon 4 Pisten OPEN und 4 Lifte TODAY_CLOSED (Vorsaison); die Yukiyama-Uebersicht nennt 12/16, die OSM-Zaehlung 13 Objekte. Stand 14/12/2026.",
+  "extract": {
+    "snow": {
+      "depth": "(\\d{1,3})\\s*cm"
+    }
+  }
 }

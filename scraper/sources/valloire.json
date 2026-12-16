@@ -76,6 +76,10 @@
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
       ]
+    },
+    "snow": {
+      "new": "(\\d{1,3})\\s*cm\\s*Dure",
+      "depth": "(\\d{1,3})\\s*cm\\s*(?!Dure)"
     }
   },
   "license": "Bulletin neige & ouverture, Valloire (Lumiplan) — rapport officiel de l'exploitant",

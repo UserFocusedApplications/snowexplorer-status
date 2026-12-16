@@ -11,8 +11,8 @@
   "timezone": "Asia/Tokyo",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T23:10:21+00:00",
+  "validUntil": "2026-12-23T23:10:21+00:00",
   "source": {
     "name": "ニセコHANAZONOリゾート",
     "url": "https://yukiyama-web.com/skiarea/379",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 4,
-    "unknown": 0,
+    "closed": 0,
+    "unknown": 4,
     "total": 4
   },
   "lifts": [
     {
       "id": "hanazono-0",
       "name": "HANAZONOシンフォニーゴンドラ",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "hanazono-1",
       "name": "HANAZONO第1リフト フード付",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "hanazono-2",
       "name": "花園第2クワッド",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "hanazono-3",
       "name": "花園第3クワッド フード付",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -150,5 +150,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "depthCm": 120
+  }
 }

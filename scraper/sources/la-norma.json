@@ -176,6 +176,12 @@
     "updated": {
       "selector": "span.intro_maj",
       "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "snow": {
+      "valley": "1350 m.*?(\\d{1,3})\\s*cm",
+      "mountain": "2750 m.*?(\\d{1,3})\\s*cm",
+      "new": "(\\d{1,3})\\s*cm\\s*De culture",
+      "depth": "(\\d{1,3})\\s*cm\\s*Fraîche"
     }
   },
   "license": "Bulletin météo & d'ouverture du domaine, La Norma (Lumiplan)",

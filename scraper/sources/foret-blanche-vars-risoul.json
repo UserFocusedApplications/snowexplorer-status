@@ -259,6 +259,11 @@
           "Vautour"
         ]
       }
+    },
+    "snow": {
+      "valley": "(\\d{1,3})\\s*cm(?!\\s*Neige)",
+      "mountain": "(\\d{1,3})\\s*cm\\s*Neige damée",
+      "depth": "(\\d{1,3})\\s*cm"
     }
   },
   "zero_open_ok": true,

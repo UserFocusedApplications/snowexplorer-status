@@ -4,7 +4,9 @@
   "scope": "Krkonoše, Královéhradecký kraj, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/17574396"],
+  "osmIDs": [
+    "relation/17574396"
+  ],
   "url": "https://www.skimu.cz/zima/vleky-a-sjezdovky",
   "kind": "html",
   "headers": {
@@ -14,23 +16,58 @@
   "extract": {
     "lifts": {
       "rows": "table.table-slopes tbody tr",
-      "context": {"within": "section.lifts-slopes-list", "contains": "PROVOZ VLEKŮ"},
-      "name": ["td:nth-child(2)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "status": ["td.stav span", "@title"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
+      "context": {
+        "within": "section.lifts-slopes-list",
+        "contains": "PROVOZ VLEKŮ"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td.stav span",
+        "@title"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
       "skip": "^Celkem$"
     },
     "pistes": {
       "rows": "table.table-slopes tbody tr",
-      "context": {"within": "section.lifts-slopes-list", "contains": "PROVOZ SJEZDOVEK"},
-      "name": ["td:nth-child(3)", "text"],
-      "kind": ["td:nth-child(2) i", "@title"],
-      "status": ["td.stav span", "@title"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
+      "context": {
+        "within": "section.lifts-slopes-list",
+        "contains": "PROVOZ SJEZDOVEK"
+      },
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2) i",
+        "@title"
+      ],
+      "status": [
+        "td.stav span",
+        "@title"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
       "skip": "^Celkem$"
+    },
+    "snow": {
+      "depth": "(\\d{1,3})\\s*cm"
     }
   },
   "license": "SKiMU a.s. (skimu.cz) – provozní přehled vleků a sjezdovek",

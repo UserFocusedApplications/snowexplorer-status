@@ -163,6 +163,11 @@
     "updated": {
       "selector": "span.intro_maj",
       "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "snow": {
+      "valley": "Sauze 1400 - 1400 m (\\d+) cm",
+      "mountain": "Col de Fours - 2400 m (\\d+) cm",
+      "new": "(\\d+) cm\\s+\\d{2}/\\d{2}/\\d{4}"
     }
   },
   "zero_open_ok": true,
