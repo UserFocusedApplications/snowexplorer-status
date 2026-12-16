@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-15",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T14:31:32+00:00",
-  "validUntil": "2026-12-22T14:31:32+00:00",
+  "fetchedAt": "2026-12-16T07:46:01+00:00",
+  "validUntil": "2026-12-23T07:46:01+00:00",
   "source": {
     "name": "Mt. Hood Meadows",
     "url": "https://www.skihood.com/api/weather/poi?include=Lifts",
@@ -21,13 +21,21 @@
   },
   "counts": {
     "open": 0,
-    "closed": 7,
-    "unknown": 4,
+    "closed": 6,
+    "unknown": 5,
     "total": 11
   },
   "lifts": [
     {
       "id": "mt-hood-meadows-0",
+      "name": "Mt. Hood Express",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "DETACHABLE_CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-1",
       "name": "Buttercup",
       "status": "unknown",
       "reportedAt": null,
@@ -35,7 +43,7 @@
       "liftType": "CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-1",
+      "id": "mt-hood-meadows-2",
       "name": "Daisy",
       "status": "unknown",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": "CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-2",
+      "id": "mt-hood-meadows-3",
       "name": "Easy Rider",
       "status": "unknown",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-3",
+      "id": "mt-hood-meadows-4",
       "name": "Ballroom Carpet",
       "status": "unknown",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "MAGIC_CARPET"
     },
     {
-      "id": "mt-hood-meadows-4",
+      "id": "mt-hood-meadows-5",
       "name": "Cascade Express",
       "status": "closed",
       "reportedAt": null,
@@ -67,16 +75,8 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-5",
-      "name": "Hood River Express",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "DETACHABLE_CHAIRLIFT"
-    },
-    {
       "id": "mt-hood-meadows-6",
-      "name": "Mt. Hood Express",
+      "name": "Hood River Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -116,8 +116,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 42,
-    "closed": 145,
+    "open": 45,
+    "closed": 142,
     "unknown": 0,
     "total": 187
   },
@@ -378,14 +378,14 @@
       "id": "mt-hood-meadows-p36",
       "name": "3 Bowl",
       "kind": "BLACK_DIAMOND",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p37",
       "name": "4 Bowl",
       "kind": "BLACK_DIAMOND",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -994,7 +994,7 @@
       "id": "mt-hood-meadows-p124",
       "name": "Beavertail",
       "kind": "BLUE_SQUARE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
