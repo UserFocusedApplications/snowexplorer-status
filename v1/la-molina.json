@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Madrid",
-  "operatingDay": "2026-12-15",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-15T14:31:32+00:00",
-  "validUntil": "2026-12-22T14:31:32+00:00",
+  "fetchedAt": "2026-12-16T07:46:01+00:00",
+  "validUntil": "2026-12-23T07:46:01+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -28,38 +28,6 @@
   "lifts": [
     {
       "id": "la-molina-0",
-      "name": "TS Roc Blanc",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-1",
-      "name": "TSC Fontcanaleta",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-2",
-      "name": "TSC Pista Llarga",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-3",
-      "name": "TSC Trampolí",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-4",
       "name": "TSC Torrent Negre",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +35,7 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-5",
+      "id": "la-molina-1",
       "name": "TSC El Llac",
       "status": "closed",
       "reportedAt": null,
@@ -75,12 +43,44 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
+      "id": "la-molina-2",
+      "name": "TS Roc Blanc",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "boarding_chair_lift"
+    },
+    {
+      "id": "la-molina-3",
+      "name": "TSC Fontcanaleta",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "boarding_chair_lift"
+    },
+    {
+      "id": "la-molina-4",
+      "name": "TSC Pista Llarga",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "boarding_chair_lift"
+    },
+    {
+      "id": "la-molina-5",
+      "name": "TSC Trampolí",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "boarding_chair_lift"
+    },
+    {
       "id": "la-molina-6",
       "name": "CT Debutants",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "la-molina-7",
@@ -88,7 +88,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "la-molina-8",
@@ -108,19 +108,19 @@
     },
     {
       "id": "la-molina-10",
-      "name": "TSD Alabau",
-      "status": "closed",
+      "name": "TSD Cap de Comella",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Telecadira desembragable"
     },
     {
       "id": "la-molina-11",
-      "name": "TSD Cap de Comella",
-      "status": "open",
+      "name": "TSD Alabau",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "disengageable_chairlift"
     },
     {
       "id": "la-molina-12",
@@ -136,7 +136,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-14",
@@ -144,7 +144,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-15",
@@ -152,7 +152,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecabina"
+      "liftType": "gondola_lift"
     }
   ],
   "pisteCounts": {
