@@ -160,7 +160,16 @@
         "in revision",
         "revision"
       ],
-      "skip": "^(?:Otevírací\\ doba:\\ 9:00\\ \\-\\ 16:00)$"
+      "skip": "^(?:Otevírací\\ doba:\\ 9:00\\ \\-\\ 16:00)$",
+      "plannedOpen": [
+        "geplant",
+        "in vorbereitung",
+        "planned",
+        "preparation",
+        "preparing",
+        "voraussichtlich",
+        "vorbereitung"
+      ]
     }
   },
   "zero_open_ok": true,

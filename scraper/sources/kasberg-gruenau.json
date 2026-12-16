@@ -63,7 +63,11 @@
           "Gruppenumlaufbahn"
         ]
       },
-      "skip": "^(?:L\\ Zauberteppiche\\ \\-\\ Skikarussell)$"
+      "skip": "^(?:L\\ Zauberteppiche\\ \\-\\ Skikarussell)$",
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
     },
     "pistes": {
       "root": "slopes",

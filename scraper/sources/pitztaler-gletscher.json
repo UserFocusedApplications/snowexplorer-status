@@ -46,7 +46,11 @@
           "Brunnenkogellift"
         ]
       },
-      "skip": "^(?:Förderbänder)$"
+      "skip": "^(?:Förderbänder)$",
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
     },
     "pistes": {
       "root": "slopes",

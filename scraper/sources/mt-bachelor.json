@@ -57,7 +57,11 @@
         "Outback": [
           "Outback Express"
         ]
-      }
+      },
+      "plannedOpen": [
+        "coming soon",
+        "scheduled"
+      ]
     },
     "pistes": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*(?!\\s*(?:NORDIC \\+ SNOWSHOE|DOWNHILL BIKE PARK|HIKING|UPHILL ROUTES)\\s*\\|)[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",

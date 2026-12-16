@@ -44,7 +44,11 @@
         "Rugrat": [
           "Rug Rat"
         ]
-      }
+      },
+      "plannedOpen": [
+        "opening soon",
+        "scheduled"
+      ]
     },
     "pistes": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!\\s*Summer Hike Park\\b)(?!\\s*Rocky Mountain Coaster\\b)(?![^|\\n]*\\|\\s*(?:Mountain Biking|Hiking|Cross Country Skiing|Uphill Trails)\\s*\\|)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",

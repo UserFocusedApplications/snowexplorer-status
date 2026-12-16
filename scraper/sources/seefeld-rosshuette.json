@@ -32,7 +32,11 @@
         "Sportis Zauberteppich XL": [
           "Zauberteppich XL"
         ]
-      }
+      },
+      "plannedOpen": [
+        "Voraussichtlich",
+        "geplant"
+      ]
     },
     "pistes": {
       "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\\\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
