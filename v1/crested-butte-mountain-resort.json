@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:08+00:00",
-  "validUntil": "2026-12-23T13:37:08+00:00",
+  "fetchedAt": "2026-12-16T20:31:40+00:00",
+  "validUntil": "2026-12-23T20:31:40+00:00",
   "source": {
     "name": "Crested Butte Mountain Resort",
     "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,15 +20,15 @@
     "license": "Crested Butte Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 7,
     "closed": 8,
-    "unknown": 7,
+    "unknown": 0,
     "total": 15
   },
   "lifts": [
     {
       "id": "crested-butte-mountain-resort-0",
-      "name": "East River Express",
+      "name": "East River Express Lift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -36,8 +36,8 @@
     },
     {
       "id": "crested-butte-mountain-resort-1",
-      "name": "Paradise Express",
-      "status": "unknown",
+      "name": "Paradise Express Lift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,23 +45,23 @@
     {
       "id": "crested-butte-mountain-resort-2",
       "name": "Teocalli Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
     },
     {
       "id": "crested-butte-mountain-resort-3",
-      "name": "Red Lady Express",
-      "status": "unknown",
+      "name": "Red Lady Express Lift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
     },
     {
       "id": "crested-butte-mountain-resort-4",
-      "name": "Silver Queen Express",
-      "status": "unknown",
+      "name": "Silver Queen Express Lift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -77,7 +77,7 @@
     {
       "id": "crested-butte-mountain-resort-6",
       "name": "Aspen Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -100,7 +100,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-9",
-      "name": "High Lift T-Bar",
+      "name": "The High Lift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -109,14 +109,14 @@
     {
       "id": "crested-butte-mountain-resort-10",
       "name": "Peachtree Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
     },
     {
       "id": "crested-butte-mountain-resort-11",
-      "name": "North Face Lift T-Bar",
+      "name": "North Face Lift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -133,7 +133,7 @@
     {
       "id": "crested-butte-mountain-resort-13",
       "name": "Painter Boy Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -233,7 +233,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p11",
-      "name": "Houston's Access",
+      "name": "Houston Access",
       "kind": "intermediate",
       "status": "open",
       "reportedAt": null
@@ -548,7 +548,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p56",
-      "name": "Rollercoaster",
+      "name": "Roller Coaster",
       "kind": "beginner",
       "status": "closed",
       "reportedAt": null
@@ -877,7 +877,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p103",
-      "name": "Liar's Bench",
+      "name": "Liars Bench",
       "kind": "expert",
       "status": "closed",
       "reportedAt": null
@@ -940,7 +940,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p112",
-      "name": "Teo 2",
+      "name": "Teo 2 Traverse",
       "kind": "expert",
       "status": "closed",
       "reportedAt": null
@@ -1087,7 +1087,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p133",
-      "name": "Highlife",
+      "name": "High Life",
       "kind": "expert",
       "status": "closed",
       "reportedAt": null
@@ -1157,7 +1157,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p143",
-      "name": "Spellbound Glade",
+      "name": "Spellbound Glades",
       "kind": "expert",
       "status": "closed",
       "reportedAt": null
@@ -1220,7 +1220,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p152",
-      "name": "Gunsight Pass",
+      "name": "Gunsight Pass Road",
       "kind": "beginner",
       "status": "closed",
       "reportedAt": null
@@ -1241,7 +1241,7 @@
     },
     {
       "id": "crested-butte-mountain-resort-p155",
-      "name": "Splain's Gulch",
+      "name": "Splains Gulch",
       "kind": "beginner",
       "status": "open",
       "reportedAt": null
@@ -1290,14 +1290,14 @@
     },
     {
       "id": "crested-butte-mountain-resort-p162",
-      "name": "Homeowners",
+      "name": "Homeowner's",
       "kind": "intermediate",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "crested-butte-mountain-resort-p163",
-      "name": "Little Lizzy",
+      "name": "Little Lizzie",
       "kind": "intermediate",
       "status": "closed",
       "reportedAt": null

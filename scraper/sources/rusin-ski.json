@@ -30,7 +30,8 @@
         "IN_PREPARATION",
         "PREPARATION",
         "UNKNOWN"
-      ]
+      ],
+      "skip": "^(?:Taśma)$"
     },
     "pistes": {
       "root": "runs",
@@ -47,7 +48,21 @@
         "IN_PREPARATION",
         "PREPARATION",
         "UNKNOWN"
-      ]
+      ],
+      "expand": {
+        "Trasa A": [
+          "A"
+        ],
+        "Trasa B": [
+          "B"
+        ],
+        "Trasa C": [
+          "C"
+        ],
+        "Trasa E": [
+          "E"
+        ]
+      }
     }
   },
   "license": "Rusiń-Ski / Tatry Super Ski – Betreiber-Widget (widget.bergregions.pl, Skiportal API), eingebunden auf rusin-ski.pl",

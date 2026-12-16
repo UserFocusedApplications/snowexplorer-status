@@ -1,71 +1,79 @@
 {
- "id": "ly-a-sk-vlek-filip",
- "name": "Lyžařský vlek Filip",
- "osmIDs": [
-  "relation/17639374"
- ],
- "url": "https://skifilip.cz/aktualni-provoz",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.state-pill",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "div.ski-today-lift"
-  }
- },
- "zero_open_ok": true,
- "license": "Lyžařský vlek Filip — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://skifilip.cz/aktualni-provoz. 3 Statuszeilen, 2 Namensueberdeckung."
+  "id": "ly-a-sk-vlek-filip",
+  "name": "Lyžařský vlek Filip",
+  "osmIDs": [
+    "relation/17639374"
+  ],
+  "url": "https://skifilip.cz/aktualni-provoz",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.state-pill",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "div.ski-today-lift",
+      "expand": {
+        "Kotva Mimo provoz": [
+          "Kotva"
+        ],
+        "Poma Mimo provoz": [
+          "Poma"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Lyžařský vlek Filip — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://skifilip.cz/aktualni-provoz. 3 Statuszeilen, 2 Namensueberdeckung."
 }

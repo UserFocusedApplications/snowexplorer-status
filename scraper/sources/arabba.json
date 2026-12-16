@@ -4,7 +4,9 @@
   "scope": "Dolomiten, Italien — Veneto, Livinallongo del Col di Lana (Arabba: Porta Vescovo, Plan Boè, Cherz)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/10732925"],
+  "osmIDs": [
+    "relation/10732925"
+  ],
   "url": "https://www.dolomitisuperski.com/it/live-info/impianti/arabba-marmolada",
   "kind": "parts",
   "parts": [
@@ -14,12 +16,29 @@
       "extract": {
         "lifts": {
           "rows": "div.mt-med:not(.disableSwitchOpen) div.itemsNameContainer_winter table.itemsTableList tbody tr",
-          "name": ["td:nth-child(2) p.title", "text"],
-          "status": ["td:nth-child(4) p.status", "text"],
-          "kind": ["td:nth-child(3) p.type-lift", "text"],
-          "open": ["Aperto"],
-          "closed": ["Chiuso"],
-          "unknown": ["Apertura prevista", "Prevista apertura", "In apertura"]
+          "name": [
+            "td:nth-child(2) p.title",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(4) p.status",
+            "text"
+          ],
+          "kind": [
+            "td:nth-child(3) p.type-lift",
+            "text"
+          ],
+          "open": [
+            "Aperto"
+          ],
+          "closed": [
+            "Chiuso"
+          ],
+          "unknown": [
+            "Apertura prevista",
+            "Prevista apertura",
+            "In apertura"
+          ]
         }
       }
     },
@@ -29,12 +48,30 @@
       "extract": {
         "pistes": {
           "rows": "div.mt-med:not(.disableSwitchOpen) div.itemsNameContainer table.itemsTableList tbody tr",
-          "name": ["td:nth-child(2) p.title", "text"],
-          "status": ["td:nth-child(3) p.status", "text"],
-          "kind": ["td:nth-child(1) p.level", "text", "^\\s*\\d+\\s+(\\S+)"],
-          "open": ["Aperto"],
-          "closed": ["Chiuso"],
-          "unknown": ["Apertura prevista", "Prevista apertura", "In apertura"]
+          "name": [
+            "td:nth-child(2) p.title",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(3) p.status",
+            "text"
+          ],
+          "kind": [
+            "td:nth-child(1) p.level",
+            "text",
+            "^\\s*\\d+\\s+(\\S+)"
+          ],
+          "open": [
+            "Aperto"
+          ],
+          "closed": [
+            "Chiuso"
+          ],
+          "unknown": [
+            "Apertura prevista",
+            "Prevista apertura",
+            "In apertura"
+          ]
         }
       }
     }
@@ -43,5 +80,33 @@
   "notes": "Betreiber der Arabba-Anlagen ist die Funivie Arabba S.p.A. S.B. (funiviearabba.it). Deren eigene Website fuehrt KEINE Statustabelle: jede Liftseite verweist fuer den Live-Status auf Dolomiti Superski ('Scopri in tempo reale quali sono gli impianti aperti sul sito web di Dolomiti Superski'), und auch arabba.it/it/informazione/impianti bettet nur den DSS-Widget als iframe ein. Gelesen wird deshalb die Gebietsseite des Konsortiums fuer Arabba/Marmolada — nicht das Gesamtboard /it/live-info/impianti. dolomitisuperski.com beantwortet jeden einfachen HTTP-Client (urllib, curl, Browser-Header, IPv4/IPv6) mit 403 'Sorry, you have been blocked'; die Tabellen stehen aber serverseitig im HTML, sobald Cloudflare passiert ist, deshalb kind 'browser' (Playwright/Chromium, verifiziert am 14 Dec 2026 00:40). wait_for ist bewusst nicht gesetzt: die Tabellen starten mit visibility:hidden (Scroll-Animation 'vanimation'), Playwrights wait_for_selector wartet auf 'visible' und laeuft deshalb in einen 45-s-Timeout; ohne wait_for wartet render() auf networkidle (1,7 s) und die Zeilen stehen laengst im DOM. Aufbau: die Wintertabelle sitzt in div.itemsNameContainer_winter, die Sommertabelle (alles 'Chiuso', Punkteeinheiten) in div.itemsNameContainer_summer; darin trennt div.mt-med (Arabba) von div.mt-med.disableSwitchOpen (Marmolada). Der Zeilenselektor pinnt auf Winter + Arabba; ohne :not(.disableSwitchOpen) kaemen Marmolada-Zeilen (5 Lifte, 5 Pisten) mit, ohne itemsNameContainer_winter die Sommertabelle. Marmolada ist bewusst ausgeschlossen: die OSM-Relation/10732925 'Arabba' ist die Flaeche um Arabba (Nominatim: landuse=winter_sports, Livinallongo del Col di Lana, Belluno, Veneto; BBox 46.4632-46.5197 N, 11.8122-11.8998 E), die Lifte ab Malga Ciapela liegen ausserhalb. Pisten stehen auf einer zweiten Seite (/it/live-info/piste/arabba-marmolada) und werden ueber einen zweiten browser-Part gelesen: pistes_url wird vom Engine mit einem einfachen HTTP-Client geholt und liefe in dasselbe 403 (siehe engine_needs). Spalten: Lifte Nr | Nome | Tipo | Stato | Stagionalitaet | Orario, Stato ausschliesslich in p.status ('Aperto'/'Chiuso'); Pisten Nr+Schwierigkeit | Nome | Stato | Stagionalitaet, die Schwierigkeit (Facile/Medio/Difficile) wird per Regex aus der ersten Zelle als kind gelesen. Kein Betreiber-Zeitstempel auf beiden Seiten, operatorUpdatedAt bleibt null. Stand 14 Dec 2026 00:40: 16/18 Lifte offen (geschlossen Cherz 2 und Incisa) und 21/33 Pisten offen; die DSS-Kopfzeile nennt fuer Arabba+Marmolada 19/23 Lifte, also unsere 16 Arabba-Lifte plus 3 offene Marmolada-Lifte. Die Queue-Zahl 15 Lifte ist eine OSM-Katalogzahl (Relation ohne die 2025/26 ergaenzten Anlagen). zero_open_ok ist nicht gesetzt: DSS laesst 'Aperto' ueber Nacht stehen (00:40 noch 16 offen), das Board kippt also nicht stundenweise auf null; zum Saisonende greift dieselbe Plausibilitaetsgrenze wie bei dolomiti-superski.json. Wenn Cloudflare den Renderer doch blockt (z.B. Rechenzentrums-IP des GitHub-Runners), liefern beide Seiten keine Tabellen; der Build meldet dann 'no lifts extracted' (REJECT) und behaelt die vorige Datei, statt einen falschen Status zu schreiben — kein stiller Datenverlust, aber ein moeglicher Ausfall, der im Workflow-Log als REJECT arabba sichtbar wird.",
   "engine_needs": [
     "pistes_url is ignored under kind 'browser' — read_source renders source['url'] in Chromium and then fetches pistes_url with the plain urllib client, which this host answers with a Cloudflare 403. Reading a second page therefore needs a second browser render (kind 'parts' with two parts works, at the cost of launching Chromium twice per run); rendering pistes_url in the browser as well would halve that."
-  ]
+  ],
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Porta Vescovo": [
+          "Funifor Arabba - Portavescovo"
+        ],
+        "Fodom": [
+          "Fodom (Vauz - Pordoi)"
+        ],
+        "Alpenrose": [
+          "Alpenrose (Vauz - La Viza)"
+        ],
+        "Burz": [
+          "Arabba - Monte Burz"
+        ],
+        "Campolongo": [
+          "Campolongo - Bec de Roces"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Belvedere 1": [
+          "Belvedere I"
+        ]
+      }
+    }
+  }
 }

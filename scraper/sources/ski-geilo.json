@@ -4,26 +4,161 @@
   "scope": "Buskerud, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["relation/17004845"],
+  "osmIDs": [
+    "relation/17004845"
+  ],
   "url": "https://www.skigeilo.no/webkamera-og-vaer",
   "kind": "html",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "#lifts ul.list-group > li.list-group-item",
-      "name": ["", "text", "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"],
-      "status": ["span", "text"],
-      "open": ["åpen", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        "",
+        "text",
+        "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "A-Halstensgårdheisen": [
+          "Halstensgårdheisen"
+        ],
+        "B-Fugleleiken": [
+          "Fugleleiken"
+        ],
+        "D-Geiloheisen ekspress": [
+          "Geiloheisen Express"
+        ],
+        "G-Slaattaheisen": [
+          "Slaattaheisene"
+        ],
+        "G-Barneheisen": [
+          "Barnetrekket"
+        ],
+        "H-Korken": [
+          "Korken"
+        ],
+        "K-Arnetrekket": [
+          "Arnetrekkene"
+        ],
+        "L-Fjellheisen": [
+          "Fjellheisen"
+        ],
+        "M-Vestliaheisen ekspress": [
+          "Vestliheisen Express"
+        ],
+        "M-Bjødnaheisen": [
+          "Bjødnaheisen"
+        ],
+        "M-Trollheisen": [
+          "Trollheisen"
+        ],
+        "N-Trollklubben": [
+          "Trollklubben"
+        ],
+        "P-Hufseheisen": [
+          "Hufseheisen"
+        ],
+        "R-Toppheisen": [
+          "Toppheisen"
+        ],
+        "S-Kikutheisen ekspress": [
+          "Kikutheisen Express"
+        ]
+      },
+      "skip": "^(?:G\\-Slaatta\\ skibånd|N\\-Trollklubben\\ skibånd|P\\-Kikut\\ skibånd)$"
     },
     "pistes": {
       "rows": "#slopes ul.list-group > li.list-group-item",
-      "name": ["", "text", "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"],
-      "status": ["span", "text"],
-      "open": ["åpen", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        "",
+        "text",
+        "^(.*?)(?:\\s+(?:Delvis åpen|Delvis stengt|Åpen|Stengt|Open|Closed))?$"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "53-Vestlialøypa": [
+          "Vestlialøypa"
+        ],
+        "54-Randi-løypa": [
+          "Randiløypa"
+        ],
+        "55-Geiloparken": [
+          "Geiloparken"
+        ],
+        "58-Hallingen": [
+          "Hallingen"
+        ],
+        "59-Asle-løypa": [
+          "Asleløypa"
+        ],
+        "66-Eventyrløypa": [
+          "Eventyrløypa"
+        ],
+        "52-Eivaløypa": [
+          "Eivaløypa"
+        ],
+        "63-Davidløypa": [
+          "Davidløypa"
+        ],
+        "64-Guroløypa": [
+          "Guroløypa"
+        ],
+        "65-Toneløypa": [
+          "Toneløypa"
+        ],
+        "50-Bjødnastigen": [
+          "Bjødnastigen"
+        ],
+        "51-Bjødnaløypa": [
+          "Bjødnaløypa"
+        ],
+        "57-Trollbakken m/park": [
+          "Trollbakken"
+        ],
+        "61-Hufseløypa": [
+          "Hufseløypa"
+        ],
+        "68-Kikutløypa": [
+          "Kikutløypa"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

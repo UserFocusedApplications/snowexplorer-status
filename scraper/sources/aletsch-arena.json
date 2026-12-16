@@ -4,7 +4,9 @@
   "scope": "Riederalp, Bettmeralp, Fiesch — Wallis, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["way/1226018440"],
+  "osmIDs": [
+    "way/1226018440"
+  ],
   "url": "https://www.aletscharena.ch/hier-jetzt/live/statusbericht/statusbericht-winter",
   "kind": "html",
   "headers": {
@@ -17,21 +19,302 @@
     },
     "lifts": {
       "rows": "div.report-connector__tile[data-element-type='lifts']",
-      "name": ["div.report-connector__tile-title-text", "@data-title"],
-      "status": ["div.report-connector__tile-status-text", "text"],
-      "kind": ["div.report-connector__tile-title-icon", "@title"],
-      "open": ["offen"],
-      "closed": ["geschlossen", "ausser Betrieb"],
-      "unknown": ["in Vorbereitung", "Vorbereitung"]
+      "name": [
+        "div.report-connector__tile-title-text",
+        "@data-title"
+      ],
+      "status": [
+        "div.report-connector__tile-status-text",
+        "text"
+      ],
+      "kind": [
+        "div.report-connector__tile-title-icon",
+        "@title"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "Vorbereitung"
+      ],
+      "expand": {
+        "Riederfurka Riederalp": [
+          "Riederfurka"
+        ],
+        "Hohfluh Riederalp (View Point)": [
+          "Hohfluh"
+        ],
+        "Trainerlift Alpenrose I Riederalp": [
+          "Trainerlift Alpenrose I"
+        ],
+        "Trainerlift Alpenrose II Riederalp": [
+          "Trainerlift Alpenrose II"
+        ],
+        "Golmenegg Riederalp": [
+          "Golmenegg"
+        ],
+        "Schweibe Riederalp": [
+          "Schweibe"
+        ],
+        "Bettmeralp Talstation – Betten Dorf": [
+          "Betten Talstation - Betten Dorf"
+        ],
+        "Betten Dorf – Bettmeralp": [
+          "Betten Dorf - Bettmeralp"
+        ],
+        "Bettmeralp Talstation – Bettmeralp": [
+          "Betten - Bettmeralp"
+        ],
+        "Blausee Bettmeralp": [
+          "Blausee"
+        ],
+        "Läger I Bettmeralp": [
+          "Läger I"
+        ],
+        "Läger II Bettmeralp": [
+          "Läger II"
+        ],
+        "Alpmatten II Bettmeralp": [
+          "Alpmatten II"
+        ],
+        "Alpmatten I Bettmeralp": [
+          "Alpmatten I"
+        ],
+        "Tanzboden Bettmeralp": [
+          "Tanzboden"
+        ],
+        "Bettmeralp – Bettmerhorn (View Point)": [
+          "Bettmeralp - Bettmerhorn"
+        ],
+        "Schönbiel Bettmeralp": [
+          "Bettmeralp-Schönbiel"
+        ],
+        "Wurzenbord Bettmeralp": [
+          "Wurzenbord"
+        ],
+        "Bättmerhitta": [
+          "Bättmer-Hitta"
+        ],
+        "Laxeralp I": [
+          "Laxeralp 1"
+        ],
+        "Laxeralp II": [
+          "Laxeralp 2"
+        ],
+        "Trainerlift I Fiescheralp": [
+          "Trainerlift I"
+        ],
+        "Trainerlift II Fiescheralp": [
+          "Trainerlift II"
+        ],
+        "Flesch Fiescheralp": [
+          "Flesch"
+        ],
+        "Heimatt Fiescheralp": [
+          "Heimatt"
+        ],
+        "Fiescheralp – Eggishorn (View Point)": [
+          "Fiescheralp - Eggishorn"
+        ],
+        "Talegga Fiescheralp": [
+          "Talegga"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.report-connector__tile[data-element-type='slopes']",
-      "name": ["div.report-connector__tile-title-text", "text"],
-      "status": ["div.report-connector__tile-status-text", "text"],
-      "kind": ["div.report-connector__tile-meta-info-difficulty", "text"],
-      "open": ["offen"],
-      "closed": ["geschlossen", "ausser Betrieb"],
-      "unknown": ["in Vorbereitung", "Vorbereitung"]
+      "name": [
+        "div.report-connector__tile-title-text",
+        "text"
+      ],
+      "status": [
+        "div.report-connector__tile-status-text",
+        "text"
+      ],
+      "kind": [
+        "div.report-connector__tile-meta-info-difficulty",
+        "text"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb"
+      ],
+      "unknown": [
+        "in Vorbereitung",
+        "Vorbereitung"
+      ],
+      "expand": {
+        "83b Die Abfahrt": [
+          "Die Abfahrt"
+        ],
+        "1a Riederhoru": [
+          "Riederhoru"
+        ],
+        "2 Reitu": [
+          "Reitu"
+        ],
+        "4a Chiematte": [
+          "Chiematte"
+        ],
+        "7 Peterchumma": [
+          "Peterchumma"
+        ],
+        "8a Alpmuseum": [
+          "Alpmuseum"
+        ],
+        "9 Schwärischbodu": [
+          "Schwärischbodu"
+        ],
+        "13 Moosfluh": [
+          "Moosfluh"
+        ],
+        "14 Chlännerbodu": [
+          "Chlännerbodu"
+        ],
+        "15 Blauseehang": [
+          "Aletsch-Blauseehang"
+        ],
+        "16 Salzgäb": [
+          "Salzgäb"
+        ],
+        "17 Scheene Bodu": [
+          "Scheene Bodu"
+        ],
+        "21 Biel": [
+          "Biel"
+        ],
+        "21 Biel-Aletsch 2": [
+          "Aletsch 2"
+        ],
+        "43 Bettmersee": [
+          "Bettmersee"
+        ],
+        "47a Bättmerhitta": [
+          "Bättmerhitta"
+        ],
+        "48 NEU Salzgäb-Laxeralp": [
+          "48"
+        ],
+        "48a NEU Salzgäb-Laxeralp": [
+          "48a"
+        ],
+        "52 Bettmerhorn": [
+          "52"
+        ],
+        "54 Aletsch 2": [
+          "54"
+        ],
+        "55 Hohbalm-Panorama": [
+          "Hohbalm"
+        ],
+        "56 Derby": [
+          "Derby"
+        ],
+        "57 Skitunnel Abfahrtsrouten": [
+          "57"
+        ],
+        "57b Verbindung Panorama": [
+          "57b"
+        ],
+        "59 Bärgeralpa": [
+          "Bärgeralpa"
+        ],
+        "61 Demohang": [
+          "Demohang"
+        ],
+        "70 Eggishorn": [
+          "70a"
+        ],
+        "71 Panorama-Bärgeralpa": [
+          "71"
+        ],
+        "73 Konkordia": [
+          "Konkordia"
+        ],
+        "74 Jungfrau": [
+          "74"
+        ],
+        "75 Wartbiel": [
+          "75"
+        ],
+        "76 Laxeralp": [
+          "76a"
+        ],
+        "78 Heimatt": [
+          "78"
+        ],
+        "79 Abfahrt Lax ab Galvera Tal": [
+          "79 Abfahrtsroute Lax ab Galvera Tal"
+        ],
+        "82 Heimatt-Heidis Hütte": [
+          "Heimatt-Heidis Hütte"
+        ],
+        "84 Brunnegga": [
+          "Brunnegga"
+        ],
+        "85 Stafel": [
+          "85"
+        ],
+        "90 Verbindung Konkordia": [
+          "90"
+        ],
+        "92 Verbindung Laxeralp 1": [
+          "92"
+        ],
+        "93 Verbindung Laxeralp 2": [
+          "93"
+        ],
+        "83c Die Abfahrt": [
+          "Die Abfahrt"
+        ],
+        "1b Riederhoru": [
+          "Riederhoru"
+        ],
+        "3a Riederfurka": [
+          "Riederfurka"
+        ],
+        "4b Chiematte": [
+          "Chiematte"
+        ],
+        "6a Hohfluh": [
+          "Hohfluh"
+        ],
+        "8b Alpmuseum": [
+          "Alpmuseum"
+        ],
+        "12a Blausee": [
+          "Blausee"
+        ],
+        "22 Aletsch-Blauseehang": [
+          "Aletsch-Blauseehang"
+        ],
+        "43a Bettmersee": [
+          "Bettmersee"
+        ],
+        "55 Hohbalm": [
+          "Hohbalm"
+        ],
+        "57b Verbindung Tunnelpiste": [
+          "57b"
+        ],
+        "70a Flesch": [
+          "70a"
+        ],
+        "74a Verbindung Heimatt-Jungfrau": [
+          "Verbindung Heimatt-Jungfrau"
+        ],
+        "74b Silberschuss": [
+          "Silberschuss"
+        ]
+      }
     }
   },
   "license": "Aletsch Arena — Statusbericht Winter (Bergbahnen Aletsch Arena AG)",

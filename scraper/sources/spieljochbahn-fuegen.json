@@ -45,7 +45,22 @@
           "L_23646",
           "L_23647"
         ]
-      }
+      },
+      "expand": {
+        "I Spieljochbahn": [
+          "Spieljochbahn I"
+        ],
+        "II Spieljochbahn": [
+          "Spieljochbahn II"
+        ],
+        "Onkeljochbahn": [
+          "Onkeljochsesselbahn"
+        ],
+        "Arzjochbahn": [
+          "Arzjochsesselbahn"
+        ]
+      },
+      "skip": "^(?:Zauberteppich)$"
     },
     "pistes": {
       "root": "slopes",
@@ -84,6 +99,29 @@
       "skip_filter": {
         "popup.subtitle": [
           "Skirouten"
+        ]
+      },
+      "expand": {
+        "1 Onkeljoch": [
+          "1"
+        ],
+        "1a Moesl": [
+          "1a"
+        ],
+        "1b Rennstrecke": [
+          "1b"
+        ],
+        "2 Arzjoch": [
+          "2"
+        ],
+        "3 Geols": [
+          "3"
+        ],
+        "4 Mittelstation": [
+          "4"
+        ],
+        "5 Talabfahrt": [
+          "5"
         ]
       }
     }

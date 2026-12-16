@@ -16,12 +16,33 @@
   "extract": {
     "lifts": {
       "rows": "div.card-info",
-      "name": ["span", "text", "^Lift:\\s*(.+?)\\s*$"],
-      "status": ["i", "@class"],
-      "open": ["fa-check-circle"],
-      "closed": ["fa-window-close"],
-      "unknown": ["fa-spin"],
-      "skip": "^K8"
+      "name": [
+        "span",
+        "text",
+        "^Lift:\\s*(.+?)\\s*$"
+      ],
+      "status": [
+        "i",
+        "@class"
+      ],
+      "open": [
+        "fa-check-circle"
+      ],
+      "closed": [
+        "fa-window-close"
+      ],
+      "unknown": [
+        "fa-spin"
+      ],
+      "skip": "^K8",
+      "expand": {
+        "Viline Vode": [
+          "(K1) Vilina voda"
+        ],
+        "Ključ": [
+          "(K5) Ključ"
+        ]
+      }
     },
     "snow": {
       "depth": "\"visina_snijega\"\\s*:\\s*\"([1-9][0-9]*)\""

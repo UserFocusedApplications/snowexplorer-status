@@ -18,19 +18,79 @@
   "extract": {
     "lifts": {
       "rows": "table#lanovky_table tbody tr",
-      "name": ["td.name", "text"],
-      "status": ["td.stav img", "@alt"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
-      "unknown": ["Příprava", "V přípravě"]
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
+      "unknown": [
+        "Příprava",
+        "V přípravě"
+      ],
+      "expand": {
+        "Svatý Petr - Černá": [
+          "Svatý Petr – černá"
+        ],
+        "Svatý Petr - Hřiště": [
+          "Svatý Petr – hřiště"
+        ]
+      }
     },
     "pistes": {
       "rows": "table#zjazdovky_table tbody tr",
-      "name": ["td:nth-child(4)", "text"],
-      "status": ["td.stav img", "@alt"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
-      "unknown": ["Příprava", "V přípravě"]
+      "name": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
+      "unknown": [
+        "Příprava",
+        "V přípravě"
+      ],
+      "expand": {
+        "Hromovka I": [
+          "Hromovka I."
+        ],
+        "Malý hank": [
+          "Svatý Petr - Malý hank"
+        ],
+        "Hromovka II": [
+          "Hromovka II."
+        ],
+        "Červená FIS": [
+          "Svatý Petr - Červená FIS"
+        ],
+        "FIS World Cup": [
+          "Svatý Petr - FIS World Cup"
+        ],
+        "Stoh": [
+          "Svatý Petr - Stoh"
+        ],
+        "Hřiště": [
+          "Svatý Petr - Hřište"
+        ],
+        "Slovan": [
+          "Svatý Petr - Slovan"
+        ]
+      }
     }
   },
   "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek (Betreiberangabe)",

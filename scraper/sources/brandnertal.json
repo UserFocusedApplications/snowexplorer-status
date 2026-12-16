@@ -36,7 +36,22 @@
         "in_preparation",
         "scheduled",
         "keine Meldung"
-      ]
+      ],
+      "expand": {
+        "Panoramabahn": [
+          "Panoramabahn Burtschasattel"
+        ],
+        "Dorfbahn Brand": [
+          "Dorfbahn"
+        ],
+        "Palüdbahn Brand": [
+          "Palüdbahn"
+        ],
+        "Niggenkopfbahn": [
+          "Niggenkopfbahn II"
+        ]
+      },
+      "skip": "^(?:Förderband)$"
     },
     "pistes": {
       "root": "slopes",
@@ -63,6 +78,41 @@
       "skip_filter": {
         "subtitle": [
           "Skirouten"
+        ]
+      },
+      "expand": {
+        "10 Melkbodenlift Berg-Melkbodenlift Tal*": [
+          "10"
+        ],
+        "25 Faregglift Berg-Tannlegerlift Tal": [
+          "25"
+        ],
+        "28 Faregglift Berg-Faregglift Tal": [
+          "28"
+        ],
+        "7 Glattjochbahn Berg-Glattjochbahn Tal*": [
+          "7"
+        ],
+        "8 Glattjochbahn Berg - Niggenkopfbahn II Berg*": [
+          "8"
+        ],
+        "11 Palüdbahn Berg-Palüdbahn Tal*": [
+          "11"
+        ],
+        "2 Gulmabahn Berg - Eggen*": [
+          "2"
+        ],
+        "4 Eggen - Brand Tal*": [
+          "4"
+        ],
+        "5 Gulmabahn Tal - Glattjoch Tal*": [
+          "5"
+        ],
+        "18 Loischkopfbahn Berg – Loischkopfbahn Mittelstation": [
+          "18"
+        ],
+        "23 Loischkopfbahn Mittelstation – Loischkopfbahn Tal": [
+          "23"
         ]
       }
     }

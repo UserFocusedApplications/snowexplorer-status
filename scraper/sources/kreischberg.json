@@ -4,7 +4,9 @@
   "scope": "Kreischberg – St. Georgen am Kreischberg – Murau, Steiermark, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/340487306"],
+  "osmIDs": [
+    "way/340487306"
+  ],
   "url": "https://winter.intermaps.com/kreischberg/data?lang=de",
   "kind": "json",
   "headers": {
@@ -19,20 +21,176 @@
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
+      "expand": {
+        "E Tubing Lift": [
+          "Tubinglift"
+        ],
+        "A 10er Gondelbahn 1. Sektion": [
+          "Kreischberg 10er I"
+        ],
+        "B 10er Gondelbahn 2. Sektion": [
+          "Kreischberg 10er II"
+        ],
+        "C Vierersesselbahn Schopfart": [
+          "Vierersesselbahn Schopfart"
+        ],
+        "F Übungslift": [
+          "Übungslift"
+        ],
+        "G Schlepplift Kreischi": [
+          "Schlepplift \"Kreischi\""
+        ],
+        "H Schlepplift Sunshine I": [
+          "Sunshine I"
+        ],
+        "I Schlepplift Sunshine II": [
+          "Sunshine II"
+        ],
+        "J 8er-Bahn Rosenkranz": [
+          "Rosenkranz 8er"
+        ],
+        "K Schlepplift Rosenkranz": [
+          "Rosenkranzlift"
+        ],
+        "L 6er Sesselbahn Sixpack": [
+          "Sixpack"
+        ],
+        "M 10er Gondelbahn \"Riegleralm\"": [
+          "Riegleralm 10er"
+        ]
+      },
+      "skip": "^(?:4\\ Zauberteppich)$"
     },
     "pistes": {
       "root": "slopes",
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.additional-info.difficulty",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"],
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
       "skip_filter": {
-        "type": ["2631-difficult", "2631-medium", "2631-easy"]
+        "type": [
+          "2631-difficult",
+          "2631-medium",
+          "2631-easy"
+        ]
+      },
+      "expand": {
+        "Piste 1": [
+          "1"
+        ],
+        "Piste 2": [
+          "2"
+        ],
+        "Piste 3": [
+          "3"
+        ],
+        "Piste 4": [
+          "4"
+        ],
+        "Piste 5": [
+          "5"
+        ],
+        "Piste 6": [
+          "6"
+        ],
+        "Piste 7": [
+          "7"
+        ],
+        "Piste 8": [
+          "8"
+        ],
+        "Piste 9": [
+          "9"
+        ],
+        "Piste 10": [
+          "10"
+        ],
+        "Piste 11": [
+          "11"
+        ],
+        "Piste 12": [
+          "12"
+        ],
+        "Piste 13": [
+          "13"
+        ],
+        "Piste 14": [
+          "14"
+        ],
+        "Piste 15": [
+          "15"
+        ],
+        "Piste 18": [
+          "18"
+        ],
+        "Piste 4b": [
+          "4b"
+        ],
+        "Piste 10a": [
+          "10a"
+        ],
+        "Piste 12a": [
+          "12a"
+        ],
+        "Piste 16": [
+          "16"
+        ],
+        "Piste 17": [
+          "17"
+        ],
+        "Piste 17a": [
+          "17a"
+        ],
+        "Piste 19": [
+          "19"
+        ],
+        "Piste 1a": [
+          "1a"
+        ],
+        "Piste 1b": [
+          "1b"
+        ],
+        "Piste 2a": [
+          "2a"
+        ],
+        "Piste 4c": [
+          "4c"
+        ],
+        "Piste 5a": [
+          "5a"
+        ],
+        "Piste 7a": [
+          "7a"
+        ]
       }
     }
   },

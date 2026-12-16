@@ -4,10 +4,14 @@
   "scope": "New Hampshire, USA — Henniker",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/662615625"],
+  "osmIDs": [
+    "way/662615625"
+  ],
   "url": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
   "kind": "json",
-  "lifts_urls": ["https://r.jina.ai/https://wp-api.patspeak.com/api/SnowReport/Status?v=0"],
+  "lifts_urls": [
+    "https://r.jina.ai/https://wp-api.patspeak.com/api/SnowReport/Status?v=0"
+  ],
   "headers": {
     "Accept-Language": "en-US,en;q=0.9",
     "X-Return-Format": "text"
@@ -20,19 +24,70 @@
       "name": "Name",
       "status": "Status.Open",
       "kind": "LiftType",
-      "filter": { "Active": [true] },
-      "open": ["1"],
-      "closed": ["0"]
+      "filter": {
+        "Active": [
+          true
+        ]
+      },
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Hurricane Quad Chair": [
+          "Hurricane"
+        ],
+        "Turbulence Triple Chair": [
+          "Turbulence"
+        ],
+        "Cascade Basin Triple Chair": [
+          "Cascade Basin"
+        ],
+        "Peak Triple Chair": [
+          "Peak"
+        ],
+        "Vortex Double Chair": [
+          "Vortex"
+        ],
+        "Valley Double Chair": [
+          "Valley"
+        ],
+        "Gusty JBar": [
+          "Gusty J-Bar"
+        ]
+      }
     },
     "pistes": {
       "root": "Trails",
       "name": "Name",
       "status": "Status.Open",
       "kind": "TrailLevel",
-      "filter": { "Active": [true] },
-      "skip_filter": { "TrailLevel": ["Terrain Park"] },
-      "open": ["1"],
-      "closed": ["0"]
+      "filter": {
+        "Active": [
+          true
+        ]
+      },
+      "skip_filter": {
+        "TrailLevel": [
+          "Terrain Park"
+        ]
+      },
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "East Wind": [
+          "Eastwind"
+        ],
+        "FIS Race Trail": [
+          "F.I.S. Race Trail"
+        ]
+      }
     }
   },
   "license": "Pats Peak's own Snow Report (wp-api.patspeak.com SnowReport API)",

@@ -44,7 +44,30 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "La Casquette": [
+          "Casquette"
+        ],
+        "Chitelet 1": [
+          "Chitelet"
+        ],
+        "La Lande": [
+          "Lande"
+        ],
+        "Petit Artimont 1": [
+          "Petit Artimont"
+        ],
+        "Les Feignes": [
+          "Feignes"
+        ],
+        "Tapis Gretel": [
+          "Gretel"
+        ],
+        "Tapis Hansel": [
+          "Hansel"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -72,7 +95,15 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Belle Hutte": [
+          "Belle-Hutte"
+        ],
+        "Bascule": [
+          "La Bascule"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – rapport de la station",

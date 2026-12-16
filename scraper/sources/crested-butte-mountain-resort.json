@@ -4,31 +4,120 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/530521512"],
+  "osmIDs": [
+    "way/530521512"
+  ],
   "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
   "scroll": true,
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".sr-only", "text"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "East River Express": [
+          "East River Express Lift"
+        ],
+        "Paradise Express": [
+          "Paradise Express Lift"
+        ],
+        "Red Lady Express": [
+          "Red Lady Express Lift"
+        ],
+        "Silver Queen Express": [
+          "Silver Queen Express Lift"
+        ],
+        "High Lift T-Bar": [
+          "The High Lift"
+        ],
+        "North Face Lift T-Bar": [
+          "North Face Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".trailStatus__trails__row--icon:nth-of-type(2)",
+        "@class",
+        "icon-status-([a-z]+)"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Houston's Access": [
+          "Houston Access"
+        ],
+        "Rollercoaster": [
+          "Roller Coaster"
+        ],
+        "Liar's Bench": [
+          "Liars Bench"
+        ],
+        "Teo 2": [
+          "Teo 2 Traverse"
+        ],
+        "Highlife": [
+          "High Life"
+        ],
+        "Spellbound Glade": [
+          "Spellbound Glades"
+        ],
+        "Gunsight Pass": [
+          "Gunsight Pass Road"
+        ],
+        "Splain's Gulch": [
+          "Splains Gulch"
+        ],
+        "Homeowners": [
+          "Homeowner's"
+        ],
+        "Little Lizzy": [
+          "Little Lizzie"
+        ]
+      }
     }
   },
   "license": "Crested Butte Mountain Resort lift and terrain status",

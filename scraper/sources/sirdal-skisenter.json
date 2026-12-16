@@ -4,26 +4,63 @@
   "scope": "Sirdal, Agder, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["relation/12159133"],
+  "osmIDs": [
+    "relation/12159133"
+  ],
   "url": "https://fnugg.no/sirdal/",
   "kind": "html",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#lift-modal li",
-      "name": ["span", "text"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "name": [
+        "span",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "4 - Barnebåndet i Ålsheia": [
+          "Ålsheiå fjellheis"
+        ],
+        "9 - Hulderheimen": [
+          "Hulderheimen"
+        ]
+      },
+      "skip": "^(?:8\\ \\-\\ Stolheisen)$"
     },
     "pistes": {
       "rows": "#slope-modal li",
-      "name": ["span", "text"],
-      "kind": ["span", "@class", "slope-difficulty-([a-z]+)"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "name": [
+        "span",
+        "text"
+      ],
+      "kind": [
+        "span",
+        "@class",
+        "slope-difficulty-([a-z]+)"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
     }
   },
   "license": "Sirdal Fjellpark – dagens forhold (operatørens egen status, levert av fnugg.no)",

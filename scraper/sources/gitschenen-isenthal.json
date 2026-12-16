@@ -4,18 +4,33 @@
   "scope": "Isenthal, Uri, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["way/1227121146"],
+  "osmIDs": [
+    "way/1227121146"
+  ],
   "url": "https://skiliftgitschenen.ch/",
   "kind": "html",
-  "headers": { "Accept-Language": "de-CH,de;q=0.9,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.et_pb_section_0 div.et_pb_blurb",
-      "name": ["h4.et_pb_module_header span", "text"],
-      "status": ["div.et_pb_blurb_description p", "text"],
-      "open": ["Betrieb nach Fahrplan"],
-      "closed": ["kein Skibetrieb", "geschlossen"],
-      "skip": "^Schneeschuhpfad$"
+      "name": [
+        "h4.et_pb_module_header span",
+        "text"
+      ],
+      "status": [
+        "div.et_pb_blurb_description p",
+        "text"
+      ],
+      "open": [
+        "Betrieb nach Fahrplan"
+      ],
+      "closed": [
+        "kein Skibetrieb",
+        "geschlossen"
+      ],
+      "skip": "(?:^Schneeschuhpfad$)|^(?:Skilift)$"
     }
   },
   "license": "Luftseilbahn- und Skiliftgenossenschaft Gitschenen (skiliftgitschenen.ch)",

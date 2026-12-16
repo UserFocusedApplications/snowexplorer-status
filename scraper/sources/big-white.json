@@ -29,7 +29,36 @@
       "closed": [
         "closed_icon"
       ],
-      "skip": "^Open \\(|^Standby|^Closed \\("
+      "skip": "^Open \\(|^Standby|^Closed \\(",
+      "expand": {
+        "Lara’s Gondola (free access)": [
+          "Lara's Gondola"
+        ],
+        "Bullet Express Quad": [
+          "Bullet Express"
+        ],
+        "Ridge Rocket Express Quad": [
+          "Ridge Rocket Express"
+        ],
+        "Black Forest Express Quad": [
+          "Black Forest Express"
+        ],
+        "Plaza Quad Chair": [
+          "Plaza Chair"
+        ],
+        "Powder Quad Chair": [
+          "Powder Chair"
+        ],
+        "Snow Ghost Express 6 Pack": [
+          "Snow Ghost Express"
+        ],
+        "Gem Lake Express Quad": [
+          "Gem Lake Express"
+        ],
+        "Falcon Double Chair": [
+          "Falcon Chair"
+        ]
+      }
     },
     "snow": {
       "depth": "(\\d{1,3})CM\\s+\\d+CM\\s+Snow Base\\b",

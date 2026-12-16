@@ -4,28 +4,228 @@
   "scope": "Zell am See – Kaprun, Salzburg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/319914086"],
+  "osmIDs": [
+    "way/319914086"
+  ],
   "url": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "#tab-text-img tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td.state-icon-container i.icon", "@aria-description"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"],
-      "unknown": ["in Vorbereitung"],
-      "kind": ["td:nth-of-type(3) i", "@aria-description"]
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td.state-icon-container i.icon",
+        "@aria-description"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "in Vorbereitung"
+      ],
+      "kind": [
+        "td:nth-of-type(3) i",
+        "@aria-description"
+      ],
+      "expand": {
+        "7 Schmittenhöhebahn": [
+          "Schmittenhöhebahn"
+        ],
+        "15 trassXpress": [
+          "trassXpress"
+        ],
+        "1 areitXpress": [
+          "areitXpress"
+        ],
+        "4 cityXpress": [
+          "cityXpress"
+        ],
+        "29 zellamseeXpress Sektion I": [
+          "zellamseeXpress I"
+        ],
+        "28 zellamseeXpress Sektion II": [
+          "zellamseeXpress II"
+        ],
+        "9 Sonnkogelbahn": [
+          "Sonnkogelbahn"
+        ],
+        "5 Hirschkogel-Express": [
+          "Hirschkogel-Express"
+        ],
+        "6 Breiteckbahn": [
+          "Breiteckbahn"
+        ],
+        "10 Sonnengratbahn": [
+          "Sonnengratbahn"
+        ],
+        "12 Kettingbahn": [
+          "Kettingalmbahn"
+        ],
+        "13 Glocknerbahn": [
+          "Glocknerbahn"
+        ],
+        "16 Hahnkopflift": [
+          "Hahnkopflift"
+        ],
+        "17 Kapellenbahn": [
+          "Kapellenbahn"
+        ],
+        "20 Osthanglift": [
+          "Osthanglift"
+        ],
+        "22 Hochmaisbahn": [
+          "Hochmaisbahn"
+        ],
+        "24 Schmidolins Zauberteppich": [
+          "Schmidolins Zauberteppich"
+        ],
+        "8 Sonnenalmbahn": [
+          "Sonnenalmbahn"
+        ],
+        "2 Areitbahn II": [
+          "Areitbahn II"
+        ],
+        "3 Areitbahn III": [
+          "Areitbahn III"
+        ],
+        "11 Hochzellerbahn": [
+          "Hochzellerbahn"
+        ],
+        "19 Fallegglift": [
+          "Fallegglift"
+        ],
+        "21 Schmiedhoflift": [
+          "Schmiedhoflift"
+        ],
+        "25 Enzianlift": [
+          "Enzianlift"
+        ],
+        "26 Ebenbergbahn": [
+          "Ebenbergbahn"
+        ],
+        "27 Schmidolins Drachentunnel": [
+          "Schidolins Drachentunnel"
+        ]
+      }
     },
     "pistes": {
       "rows": "#tab-table tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td.state-icon-container i.icon", "@class"],
-      "unknown": ["blink"],
-      "open": ["offen"],
-      "closed": ["gesperrt"],
-      "kind": ["td:nth-of-type(2) i", "@aria-label"]
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td.state-icon-container i.icon",
+        "@class"
+      ],
+      "unknown": [
+        "blink"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt"
+      ],
+      "kind": [
+        "td:nth-of-type(2) i",
+        "@aria-label"
+      ],
+      "expand": {
+        "2 Hirschkogelpiste": [
+          "Hirschkogelpiste"
+        ],
+        "3 Glocknerwiese": [
+          "Glocknerwiese"
+        ],
+        "4 Schüttabfahrt": [
+          "Schüttabfahrt"
+        ],
+        "5a Skiweg Nord": [
+          "Skiweg Nord"
+        ],
+        "5 Nordabfahrt": [
+          "Nordabfahrt"
+        ],
+        "8 Kapellenpiste": [
+          "Kapellenpiste"
+        ],
+        "Hahnkopf-Piste": [
+          "Hahnkopf"
+        ],
+        "9 Kettingpiste": [
+          "Kettingpiste"
+        ],
+        "11 Skiweg Sonnengrat": [
+          "Skiweg Sonnengrat"
+        ],
+        "12 Sonnengratpiste": [
+          "Sonnengratpiste"
+        ],
+        "13 Standard Abfahrt": [
+          "Standardabfahrt"
+        ],
+        "14 Trass Abfahrt": [
+          "Trassabfahrt"
+        ],
+        "15 Sonnkogelpiste": [
+          "Sonnkogelpiste"
+        ],
+        "16 Alte Hochmaispiste": [
+          "Alte Hochmaispiste"
+        ],
+        "17 Osthangpiste": [
+          "Osthangpiste"
+        ],
+        "18 Schmiedhofpiste": [
+          "Schmiedhofpiste"
+        ],
+        "21 Tannwaldabfahrt": [
+          "Tannwaldabfahrt"
+        ],
+        "6 Rennstrecke": [
+          "Rennstrecke"
+        ],
+        "6 Slalomhang": [
+          "Slalomhang"
+        ],
+        "19 Neue Hochmaispiste": [
+          "Neue Hochmaispiste"
+        ],
+        "20 Südabfahrt": [
+          "Südabfahrt"
+        ],
+        "X2 Ketting Route": [
+          "Ketting Route"
+        ],
+        "X3 Sonnengrat Route": [
+          "Sonnengrat Route"
+        ],
+        "X4 Viehhofen-Abfahrt": [
+          "Viehhofen-Abfahrt (Skiroute)"
+        ],
+        "X5 Sonnkogel Route": [
+          "Sonnenkogel Route"
+        ],
+        "X6 Rodeo - Buckelpiste": [
+          "Rodeo Buckelpiste"
+        ],
+        "X7 Eiskanal Route": [
+          "Eiskanal Route"
+        ],
+        "X8 Kanonenrohr Route": [
+          "Kanonenrohr Route"
+        ]
+      }
     }
   },
   "license": "Schmittenhöhe Bergbahnen – schmitten.at, Öffnungszeiten der Anlagen & Pisten",

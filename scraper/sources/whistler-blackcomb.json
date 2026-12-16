@@ -4,29 +4,222 @@
   "scope": "British Columbia, Kanada",
   "country": "ca",
   "timezone": "America/Vancouver",
-  "osmIDs": ["way/474288286"],
+  "osmIDs": [
+    "way/474288286"
+  ],
   "url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
   "scroll": true,
-  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "kind": [".sr-only", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Blackcomb Gondola - Lower": [
+          "Blackcomb Gondola Lower"
+        ],
+        "Blackcomb Gondola - Upper": [
+          "Blackcomb Gondola Upper"
+        ],
+        "Excalibur Gondola - Upper": [
+          "Excalibur Gondola Upper"
+        ],
+        "Whistler Village Gondola - Lower": [
+          "Whistler Village Gondola Lower"
+        ],
+        "Whistler Village Gondola - Upper": [
+          "Whistler Village Gondola Upper"
+        ],
+        "Harmony 6 Express": [
+          "Harmony 6 Express Chairlift"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Mainline Lower": [
+          "Mainline - Lower"
+        ],
+        "Cruiser Grub": [
+          "Grub Stake"
+        ],
+        "Cruiser Lower": [
+          "Cruiser - Lower"
+        ],
+        "Gear Jammer Lower": [
+          "Gear Jammer - Lower"
+        ],
+        "Mainline Upper": [
+          "Mainline - Upper"
+        ],
+        "Come-a-long": [
+          "Come a Long"
+        ],
+        "Greenline Mid": [
+          "Green Line"
+        ],
+        "Greenline Upper": [
+          "Green Line - Upper"
+        ],
+        "Magic Castle": [
+          "Blackcomb Merlin's Magic Castle"
+        ],
+        "Ross' Gold": [
+          "Ross's Gold"
+        ],
+        "Stoker Rolls": [
+          "Stoker Bumps"
+        ],
+        "Gear Jammer Upper": [
+          "Gear Jammer - Upper"
+        ],
+        "Rock & Roll Lower": [
+          "Rock N'Roll - Lower"
+        ],
+        "Rock & Roll Upper": [
+          "Rock N'Roll - Upper"
+        ],
+        "Straight Shot Lower": [
+          "Lower Straight Shot"
+        ],
+        "Twist & Shout": [
+          "Twist and Shout"
+        ],
+        "Straight Shot Upper": [
+          "Upper Straight Shot"
+        ],
+        "Spankys Ladder": [
+          "Spanky's Ladder"
+        ],
+        "Sylvain": [
+          "Sylvain / Big Bang"
+        ],
+        "Olympic Lower": [
+          "Olympic - Lower"
+        ],
+        "Crabapple Lower": [
+          "Crabapple - Lower"
+        ],
+        "Crabapple Mid": [
+          "Crabapple - Middle"
+        ],
+        "Crabapple Upper": [
+          "Crabapple - Upper"
+        ],
+        "Olympic Upper": [
+          "Olympic - Upper"
+        ],
+        "Ratfink - Lower": [
+          "Lower Ratfink"
+        ],
+        "Whiskey Jack Lower": [
+          "Lower Whiskey Jack"
+        ],
+        "Whiskey Jack Upper": [
+          "Upper Whiskey Jack"
+        ],
+        "Seppo's Lower": [
+          "Seppo's - Lower"
+        ],
+        "Bear Cub Lower": [
+          "Bear Cub - Lower"
+        ],
+        "Bear Cub Upper": [
+          "Bear Cub - Upper"
+        ],
+        "Pony Trail Mid": [
+          "Pony Trail - Middle"
+        ],
+        "Pony Trail Upper": [
+          "Pony Trail - Upper"
+        ],
+        "Dave Murray Downhill Upper": [
+          "Dave Murray Downhill - Upper"
+        ],
+        "Crossroads": [
+          "Cross Roads"
+        ],
+        "Dave Murray Downhill Lower": [
+          "Dave Murray Downhill - Lower"
+        ],
+        "Krummholz": [
+          "Krummholtz"
+        ],
+        "McConkey's - Lower": [
+          "Lower McConkey's"
+        ],
+        "McKonkey's - Upper": [
+          "Upper McConkeys"
+        ],
+        "Mathews' Traverse": [
+          "Matthew's Traverse"
+        ],
+        "Peak to Creek Lower": [
+          "Peak to Creek - Lower"
+        ],
+        "Peak to Creek Upper": [
+          "Peak to Creek - Upper"
+        ],
+        "Grand Finale": [
+          "Grande Finale"
+        ],
+        "West Cirque": [
+          "West Cirque (CLOSED FOR 2027)"
+        ],
+        "Adagio Lower": [
+          "Adagio - Lower"
+        ],
+        "Adagio Mid": [
+          "Adagio - Middle"
+        ],
+        "Adagio Upper": [
+          "Adagio - Upper"
+        ]
+      }
     }
   },
   "license": "Whistler Blackcomb terrain and lift status",

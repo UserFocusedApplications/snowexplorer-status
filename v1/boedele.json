@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-16T20:31:15+00:00",
+  "validUntil": "2026-12-23T20:31:15+00:00",
   "source": {
     "name": "Skilifte Bödele",
     "url": "https://content.bergfex.at/lifte/630/",
@@ -21,87 +21,103 @@
   },
   "counts": {
     "open": 0,
-    "closed": 10,
-    "unknown": 0,
-    "total": 10
+    "closed": 0,
+    "unknown": 12,
+    "total": 12
   },
   "lifts": [
     {
       "id": "boedele-0",
       "name": "Hochälpele",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
     },
     {
       "id": "boedele-1",
-      "name": "Weißtanne 1+2",
-      "status": "closed",
+      "name": "Weißtanne 1",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tellerlift"
     },
     {
       "id": "boedele-2",
-      "name": "Seeblick",
-      "status": "closed",
+      "name": "Weißtanne 2",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "Schlepplift"
+      "liftType": "Tellerlift"
     },
     {
       "id": "boedele-3",
-      "name": "Alpenblick",
-      "status": "closed",
+      "name": "Seeblick",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
     },
     {
       "id": "boedele-4",
+      "name": "Alpenblick",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Schlepplift"
+    },
+    {
+      "id": "boedele-5",
       "name": "Lanklift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4-Sesselbahn"
     },
     {
-      "id": "boedele-5",
-      "name": "Oberlose 1+2",
-      "status": "closed",
+      "id": "boedele-6",
+      "name": "Oberlose 1",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tellerlift"
     },
     {
-      "id": "boedele-6",
-      "name": "Meiereilift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seillift"
-    },
-    {
       "id": "boedele-7",
-      "name": "Schanzenblick",
-      "status": "closed",
+      "name": "Oberlose 2",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tellerlift"
     },
     {
       "id": "boedele-8",
+      "name": "Meierei",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seillift"
+    },
+    {
+      "id": "boedele-9",
+      "name": "Schanzenblick",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tellerlift"
+    },
+    {
+      "id": "boedele-10",
       "name": "Haldenlift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
     },
     {
-      "id": "boedele-9",
+      "id": "boedele-11",
       "name": "Haglift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tellerlift"
@@ -109,107 +125,107 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 14,
-    "unknown": 0,
+    "closed": 0,
+    "unknown": 14,
     "total": 14
   },
   "pistes": [
     {
       "id": "boedele-p0",
-      "name": "Hochälpele / Weißtanne",
+      "name": "Hochälpele/Weißtanne",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p1",
-      "name": "Alpenblick Osthang",
+      "name": "2 Alpenblick Osthang",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p2",
       "name": "Bödele Rundfahrt",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p3",
       "name": "Kreuzwald",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p4",
-      "name": "Alpenblick Familienabfahrt",
+      "name": "5 Alpenblick Familienabfahrt",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p5",
       "name": "Lank Waldabfahrt",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p6",
       "name": "Lank Steilhang",
       "kind": "schwer",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p7",
       "name": "Lank Abfahrt",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p8",
       "name": "Halde Steilhang",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p9",
       "name": "FIS RTL Piste",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p10",
       "name": "Hag Halde Tal",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p11",
       "name": "Übungsgelände Weißtanne",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p12",
       "name": "Übungsgelände Oberlose",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "boedele-p13",
       "name": "Übungsgelände Hag",
       "kind": "leicht",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     }
   ]

@@ -4,30 +4,163 @@
   "scope": "Alpes-de-Haute-Provence, France — vallée de l'Ubaye (Enchastrayes)",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/19550313"],
+  "osmIDs": [
+    "relation/19550313"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sauze&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='LIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='MAGIC_CARPET'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "expand": {
+        "TK Fours": [
+          "Col de Fours"
+        ],
+        "TK Grand-Quartier": [
+          "Grand Quartier"
+        ],
+        "TK La Rente": [
+          "Rente"
+        ],
+        "TK Les Amoureux": [
+          "Amoureux"
+        ],
+        "TK Pré-Clos": [
+          "Pré Clos"
+        ],
+        "TSF de L'Alp": [
+          "Alp"
+        ],
+        "TK Le Dome": [
+          "Dôme"
+        ],
+        "TK Le Jouquet": [
+          "Jouquet"
+        ],
+        "TK Les Bergeres": [
+          "Bergères"
+        ],
+        "TSF Sauze": [
+          "Sauze"
+        ],
+        "TK Bologne": [
+          "Bologne"
+        ],
+        "TK Les Clots": [
+          "Clots"
+        ],
+        "TK Pré-Guérin": [
+          "Pré Guerin"
+        ],
+        "TK Savonnette I": [
+          "Savonnette 1"
+        ],
+        "TK Savonnette II": [
+          "Savonnette 2"
+        ],
+        "TSD6 Brec": [
+          "Brec"
+        ],
+        "TK Brec II": [
+          "Brec II"
+        ],
+        "TK Les Vallons": [
+          "Les Vallons"
+        ],
+        "TK Petit-Brec": [
+          "Petit Brec"
+        ],
+        "Tapis débutant Pré-L'Adroit": [
+          "Pré l'Adroit"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "expand": {
+        "Cote 2000": [
+          "Côte 2200"
+        ],
+        "H": [
+          "Piste H"
+        ],
+        "Les Amoureux": [
+          "Piste des Amoureux"
+        ],
+        "De Beaume": [
+          "De Baume"
+        ],
+        "Retour Rente": [
+          "Liaison La Rente"
+        ],
+        "Ticky": [
+          "La Ticky"
+        ],
+        "C": [
+          "Piste C"
+        ],
+        "B": [
+          "Piste B"
+        ]
+      }
     },
-    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
   },
   "zero_open_ok": true,
   "license": "Bulletin météo & d'ouverture du domaine du Sauze / Super-Sauze, Lumiplan",

@@ -4,7 +4,9 @@
   "scope": "Kittilä, Lappi, Finnland",
   "country": "fi",
   "timezone": "Europe/Helsinki",
-  "osmIDs": ["way/1107815765"],
+  "osmIDs": [
+    "way/1107815765"
+  ],
   "url": "https://levi-cloudprod-agent.frendsapp.com/api/amenities/v1/lifts",
   "pistes_url": "https://levi-cloudprod-agent.frendsapp.com/api/activities/v1/slopes",
   "kind": "json",
@@ -18,17 +20,49 @@
       "root": "data",
       "name": "name.fi",
       "status": "open.operating",
-      "open": ["avoin", "avoinna"],
-      "closed": ["kiinni", "suljettu"]
+      "open": [
+        "avoin",
+        "avoinna"
+      ],
+      "closed": [
+        "kiinni",
+        "suljettu"
+      ],
+      "expand": {
+        "Leevilandia – Family Park mattohissi 1": [
+          "Leevilandian mattohissi 1"
+        ],
+        "Leevilandia – Family Park mattohissi 2": [
+          "Leevilandian mattohissi 2"
+        ]
+      }
     },
     "pistes": {
       "root": "data",
       "name": "name.fi",
       "status": "open.operating",
       "kind": "difficulty",
-      "filter": { "dontCount": [0] },
-      "open": ["avoin", "avoinna"],
-      "closed": ["kiinni", "suljettu"]
+      "filter": {
+        "dontCount": [
+          0
+        ]
+      },
+      "open": [
+        "avoin",
+        "avoinna"
+      ],
+      "closed": [
+        "kiinni",
+        "suljettu"
+      ],
+      "expand": {
+        "G.2": [
+          "G2"
+        ],
+        "5.3 non-groomed": [
+          "5.3"
+        ]
+      }
     }
   },
   "license": "Levin Hiihtokeskus Oy – hissi- ja rinnetilanne (levi.fi)",

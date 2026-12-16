@@ -1,57 +1,71 @@
 {
- "id": "eschach",
- "name": "Skigebiet Eschach",
- "scope": "Allgäu, Bayern — Buchenberg/Eschach (Schwärzenlifte)",
- "country": "de",
- "timezone": "Europe/Berlin",
- "osmIDs": [
-  "way/1578153773"
- ],
- "url": "https://skimap-pro.com/schwaerzenlifte/",
- "kind": "browser",
- "allow_no_lifts": false,
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "rows": "section.sr-only h2:-soup-contains('Lifte') + ul li",
-   "name": [
-    "",
-    "text",
-    "^[A-Z] \\| (.+?):"
-   ],
-   "status": [
-    "",
-    "text",
-    ":\\s(.+)$"
-   ],
-   "open": [
-    "Offen"
-   ],
-   "closed": [
-    "Geschlossen"
-   ]
+  "id": "eschach",
+  "name": "Skigebiet Eschach",
+  "scope": "Allgäu, Bayern — Buchenberg/Eschach (Schwärzenlifte)",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1578153773"
+  ],
+  "url": "https://skimap-pro.com/schwaerzenlifte/",
+  "kind": "browser",
+  "allow_no_lifts": false,
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.sr-only h2:-soup-contains('Lifte') + ul li",
+      "name": [
+        "",
+        "text",
+        "^[A-Z] \\| (.+?):"
+      ],
+      "status": [
+        "",
+        "text",
+        ":\\s(.+)$"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "expand": {
+        "Eschachlift 1": [
+          "Eschachlift I"
+        ],
+        "Eschachlift 2": [
+          "Eschachlift II"
+        ],
+        "Schwärzenlift 1": [
+          "Schwärzenlift I"
+        ],
+        "Schwärzenlift 2": [
+          "Schwärzenlift II"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "section.sr-only h2:-soup-contains('Pisten') + ul li",
+      "name": [
+        "",
+        "text",
+        "(?i)^(.+?):"
+      ],
+      "status": [
+        "",
+        "text",
+        ":\\s(.+)$"
+      ],
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen"
+      ]
+    }
   },
-  "pistes": {
-   "rows": "section.sr-only h2:-soup-contains('Pisten') + ul li",
-   "name": [
-    "",
-    "text",
-    "(?i)^(.+?):"
-   ],
-   "status": [
-    "",
-    "text",
-    ":\\s(.+)$"
-   ],
-   "open": [
-    "Offen"
-   ],
-   "closed": [
-    "Geschlossen"
-   ]
-  }
- },
- "license": "Eschacher Liftbetriebe GmbH — Pistenplan & Live-Status (skimap-pro.com/schwaerzenlifte)",
- "notes": "Das Skigebiet Eschach (Schwärzenlifte) veröffentlicht seinen Lift- und Pistenstatus als eingebettete Karte: schwaerzenlifte.de/anlagen-pisten → iframe filesusr.com → iframe skimap-pro.com/schwaerzenlifte. Die Seite ist eine Next.js-App und lädt ihren Stand clientseitig, deshalb kind browser. Auslesbar ist der Stand über eine sr-only-Sektion, die dieselben Zeilen als Liste führt: h2 Lifte, darunter li mit 'A | Eschachlift 1: Geschlossen', dann h2 Pisten mit 'leichte Abfahrt: Offen'. Der Sektor-Buchstabe vor dem Pipe steht im Namen und wird abgeschnitten. Quelle ist skimap-pro, nicht der Betreiber selbst — dieselbe Firma betreibt auch andere Pistenpläne; der Status kommt dort aus dem Betreiber-CMS. Der Betreiber-Zeitstempel steht nicht hier, sondern auf schwaerzenlifte.de/schneebericht-eschach ('Zuletzt aktualisiert: 14.12.2026, 07:12 Uhr'), die Ich nicht mitlese, weil der Browser-Pfad pistes_url nur im Plain-Client holt; deshalb bleibt operatorUpdatedAt null. Das Gebietspolygon ist way/1578153773 (Schwärzenlifte Eschach, landuse=winter_sports) bei 47.709/10.197. Wichtig: Dieses Objekt steht NICHT im App-Bundle — wer im Suchindex nach Eschach sucht, findet nur die Lifte als Ski-Features (Eschachlift I way/901667759, Eschachlift II way/24691561, Schwärzenlifte way/901667760 und way/24691560). Deshalb gibt es kein Gebietsblatt mit Webseite, und der Bericht erreicht kein Resort, bis das Gebiet im App-Bundle aufgenommen ist.",
- "engine_needs": []
+  "license": "Eschacher Liftbetriebe GmbH — Pistenplan & Live-Status (skimap-pro.com/schwaerzenlifte)",
+  "notes": "Das Skigebiet Eschach (Schwärzenlifte) veröffentlicht seinen Lift- und Pistenstatus als eingebettete Karte: schwaerzenlifte.de/anlagen-pisten → iframe filesusr.com → iframe skimap-pro.com/schwaerzenlifte. Die Seite ist eine Next.js-App und lädt ihren Stand clientseitig, deshalb kind browser. Auslesbar ist der Stand über eine sr-only-Sektion, die dieselben Zeilen als Liste führt: h2 Lifte, darunter li mit 'A | Eschachlift 1: Geschlossen', dann h2 Pisten mit 'leichte Abfahrt: Offen'. Der Sektor-Buchstabe vor dem Pipe steht im Namen und wird abgeschnitten. Quelle ist skimap-pro, nicht der Betreiber selbst — dieselbe Firma betreibt auch andere Pistenpläne; der Status kommt dort aus dem Betreiber-CMS. Der Betreiber-Zeitstempel steht nicht hier, sondern auf schwaerzenlifte.de/schneebericht-eschach ('Zuletzt aktualisiert: 14.12.2026, 07:12 Uhr'), die Ich nicht mitlese, weil der Browser-Pfad pistes_url nur im Plain-Client holt; deshalb bleibt operatorUpdatedAt null. Das Gebietspolygon ist way/1578153773 (Schwärzenlifte Eschach, landuse=winter_sports) bei 47.709/10.197. Wichtig: Dieses Objekt steht NICHT im App-Bundle — wer im Suchindex nach Eschach sucht, findet nur die Lifte als Ski-Features (Eschachlift I way/901667759, Eschachlift II way/24691561, Schwärzenlifte way/901667760 und way/24691560). Deshalb gibt es kein Gebietsblatt mit Webseite, und der Bericht erreicht kein Resort, bis das Gebiet im App-Bundle aufgenommen ist.",
+  "engine_needs": []
 }

@@ -11,8 +11,8 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": "2026-12-15T14:16:09Z",
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:52:40+00:00",
+  "validUntil": "2026-12-23T20:52:40+00:00",
   "source": {
     "name": "Kreischberg",
     "url": "https://winter.intermaps.com/kreischberg/data?lang=de",
@@ -20,15 +20,15 @@
     "license": "Murtal Seilbahnen Betriebs GmbH — Live-Status des eigenen Pistenplans (kreischberg.at, intermaps-Karte)"
   },
   "counts": {
-    "open": 9,
+    "open": 8,
     "closed": 4,
     "unknown": 0,
-    "total": 13
+    "total": 12
   },
   "lifts": [
     {
       "id": "kreischberg-0",
-      "name": "E Tubing Lift",
+      "name": "Tubinglift",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
@@ -36,15 +36,15 @@
     },
     {
       "id": "kreischberg-1",
-      "name": "4 Zauberteppich",
+      "name": "Kreischberg 10er I",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
-      "liftType": "Zauberteppich"
+      "liftType": "Einseilumlaufbahn"
     },
     {
       "id": "kreischberg-2",
-      "name": "A 10er Gondelbahn 1. Sektion",
+      "name": "Kreischberg 10er II",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
@@ -52,23 +52,23 @@
     },
     {
       "id": "kreischberg-3",
-      "name": "B 10er Gondelbahn 2. Sektion",
-      "status": "open",
-      "reportedAt": "2026-12-15T14:16:09Z",
-      "region": null,
-      "liftType": "Einseilumlaufbahn"
-    },
-    {
-      "id": "kreischberg-4",
-      "name": "C Vierersesselbahn Schopfart",
+      "name": "Vierersesselbahn Schopfart",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
       "liftType": "4er Sesselbahn"
     },
     {
+      "id": "kreischberg-4",
+      "name": "Übungslift",
+      "status": "open",
+      "reportedAt": "2026-12-15T14:16:09Z",
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
       "id": "kreischberg-5",
-      "name": "F Übungslift",
+      "name": "Schlepplift \"Kreischi\"",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "kreischberg-6",
-      "name": "G Schlepplift Kreischi",
+      "name": "Sunshine I",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
@@ -84,47 +84,39 @@
     },
     {
       "id": "kreischberg-7",
-      "name": "H Schlepplift Sunshine I",
-      "status": "open",
+      "name": "Sunshine II",
+      "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "kreischberg-8",
-      "name": "I Schlepplift Sunshine II",
-      "status": "closed",
-      "reportedAt": "2026-12-15T14:16:09Z",
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
-      "id": "kreischberg-9",
-      "name": "J 8er-Bahn Rosenkranz",
+      "name": "Rosenkranz 8er",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
       "liftType": "8er Sesselbahn"
     },
     {
-      "id": "kreischberg-10",
-      "name": "K Schlepplift Rosenkranz",
+      "id": "kreischberg-9",
+      "name": "Rosenkranzlift",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
-      "id": "kreischberg-11",
-      "name": "L 6er Sesselbahn Sixpack",
+      "id": "kreischberg-10",
+      "name": "Sixpack",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
       "liftType": "6er Sesselbahn"
     },
     {
-      "id": "kreischberg-12",
-      "name": "M 10er Gondelbahn \"Riegleralm\"",
+      "id": "kreischberg-11",
+      "name": "Riegleralm 10er",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z",
       "region": null,
@@ -140,112 +132,112 @@
   "pistes": [
     {
       "id": "kreischberg-p0",
-      "name": "Piste 1",
+      "name": "1",
       "kind": "schwer",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p1",
-      "name": "Piste 2",
+      "name": "2",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p2",
-      "name": "Piste 3",
+      "name": "3",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p3",
-      "name": "Piste 4",
+      "name": "4",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p4",
-      "name": "Piste 5",
+      "name": "5",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p5",
-      "name": "Piste 6",
+      "name": "6",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p6",
-      "name": "Piste 7",
+      "name": "7",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p7",
-      "name": "Piste 8",
+      "name": "8",
       "kind": "schwer",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p8",
-      "name": "Piste 9",
+      "name": "9",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p9",
-      "name": "Piste 10",
+      "name": "10",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p10",
-      "name": "Piste 11",
+      "name": "11",
       "kind": "schwer",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p11",
-      "name": "Piste 12",
+      "name": "12",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p12",
-      "name": "Piste 13",
+      "name": "13",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p13",
-      "name": "Piste 14",
+      "name": "14",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p14",
-      "name": "Piste 15",
+      "name": "15",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p15",
-      "name": "Piste 18",
+      "name": "18",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
@@ -259,70 +251,70 @@
     },
     {
       "id": "kreischberg-p17",
-      "name": "Piste 4b",
+      "name": "4b",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p18",
-      "name": "Piste 10a",
+      "name": "10a",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p19",
-      "name": "Piste 12a",
+      "name": "12a",
       "kind": "mittel",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p20",
-      "name": "Piste 16",
+      "name": "16",
       "kind": "schwer",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p21",
-      "name": "Piste 17",
+      "name": "17",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p22",
-      "name": "Piste 17a",
+      "name": "17a",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p23",
-      "name": "Piste 19",
+      "name": "19",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p24",
-      "name": "Piste 1a",
+      "name": "1a",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p25",
-      "name": "Piste 1b",
+      "name": "1b",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p26",
-      "name": "Piste 2a",
+      "name": "2a",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
@@ -336,21 +328,21 @@
     },
     {
       "id": "kreischberg-p28",
-      "name": "Piste 4c",
+      "name": "4c",
       "kind": "leicht",
       "status": "open",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p29",
-      "name": "Piste 5a",
+      "name": "5a",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"
     },
     {
       "id": "kreischberg-p30",
-      "name": "Piste 7a",
+      "name": "7a",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": "2026-12-15T14:16:09Z"

@@ -4,7 +4,9 @@
   "scope": "Kuusamo, Nordösterbotten, Finnland",
   "country": "fi",
   "timezone": "Europe/Helsinki",
-  "osmIDs": ["way/1236288758"],
+  "osmIDs": [
+    "way/1236288758"
+  ],
   "url": "https://www.ruka.fi/fi/api/slopes_and_lifts?routes=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43&lifts=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23&season=winter",
   "kind": "json",
   "headers": {
@@ -17,16 +19,180 @@
       "name": "name",
       "status": "opening_hours.0.opens",
       "kind": "type",
-      "open": [":", "avoin", "avoinna", "auki"],
-      "closed": ["suljettu", "kiinni"]
+      "open": [
+        ":",
+        "avoin",
+        "avoinna",
+        "auki"
+      ],
+      "closed": [
+        "suljettu",
+        "kiinni"
+      ],
+      "expand": {
+        "Village Express (A)": [
+          "Village Express"
+        ],
+        "Village-2-Valley Maisemagondoli (B)": [
+          "Village-2-Valley Maisemagondoli"
+        ],
+        "Talvijärvi (C)": [
+          "Talvijärvi"
+        ],
+        "Kelo (E)": [
+          "Kelo"
+        ],
+        "Pessari (F)": [
+          "Pessari"
+        ],
+        "Saarua III (G)": [
+          "Saarua III"
+        ],
+        "Saarua Express (H)": [
+          "Saarua Express"
+        ],
+        "Saarua Ankkuri (I)": [
+          "Saarua Ankkuri"
+        ],
+        "Taikamatto 20m (D)": [
+          "Taikamatto 20m"
+        ],
+        "Taikamatto 30m (K)": [
+          "Taikamatto 30m"
+        ],
+        "Taikamatto 50m (T)": [
+          "Taikamatto 50m"
+        ],
+        "Taikamatto 115m (V)": [
+          "Taikamatto 115m"
+        ],
+        "Bistrohissi (J)": [
+          "Bistrohissi"
+        ],
+        "Vuosseli Ankkuri (M)": [
+          "Vuosseli Ankkuri"
+        ],
+        "Vuosseli Express (N)": [
+          "Vuosseli Express"
+        ],
+        "Kulmahissi (O)": [
+          "Kulmahissi"
+        ],
+        "Välihissi (P)": [
+          "Välihissi"
+        ],
+        "Masto Express (Q)": [
+          "Masto Express"
+        ],
+        "MastonAitio (S)": [
+          "MastonAitio"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
       "name": "name",
       "status": "opening_hours.0.opens",
       "kind": "difficulty.name",
-      "open": [":", "avoin", "avoinna", "auki"],
-      "closed": ["suljettu", "kiinni"]
+      "open": [
+        ":",
+        "avoin",
+        "avoinna",
+        "auki"
+      ],
+      "closed": [
+        "suljettu",
+        "kiinni"
+      ],
+      "expand": {
+        "1 Eturinne Ykkönen": [
+          "Eturinne Ykkönen"
+        ],
+        "2 Eturinne Kakkonen": [
+          "Eturinne Kakkonen"
+        ],
+        "3 Freestyle-kumparelaskualue": [
+          "Freestyle-kumparelaskualue"
+        ],
+        "4 FIS-rinne": [
+          "FIS-rinne"
+        ],
+        "4b Lumihauta": [
+          "Lumihauta"
+        ],
+        "5 Kuru": [
+          "Kuru"
+        ],
+        "7 Helppo reitti kylään": [
+          "Helppo reitti kylään"
+        ],
+        "9 Kelo hoitamaton": [
+          "Kelo hoitamaton"
+        ],
+        "11 Pessari jyrkkä": [
+          "Pessari jyrkkä"
+        ],
+        "11c Metsälaskualue": [
+          "Metsälaskualue"
+        ],
+        "12 Saarua": [
+          "Saarua"
+        ],
+        "14 Ruka Park Iso Linja": [
+          "Ruka Park Iso Linja"
+        ],
+        "15 Ruka Park Pieni Linja": [
+          "Ruka Park Pieni Linja"
+        ],
+        "16 Reitti Saaruaan": [
+          "Reitti Saaruaan"
+        ],
+        "18 Gondolirinne": [
+          "Gondolirinne"
+        ],
+        "21 Mini Ruka": [
+          "Mini Ruka"
+        ],
+        "23 Ruka Park Junior": [
+          "Ruka Park Junior"
+        ],
+        "24 Vuosseli": [
+          "Vuosseli"
+        ],
+        "25 Vuosselin sininen": [
+          "Vuosselin sininen"
+        ],
+        "26 Rudolf seikkailureitti": [
+          "Rudolf seikkailureitti"
+        ],
+        "27 Ahonlaita": [
+          "Ahonlaita"
+        ],
+        "30 Mastonkierros": [
+          "Mastonkierros"
+        ],
+        "33 Masto II": [
+          "Masto II"
+        ],
+        "34 Masto Fun Slope": [
+          "Masto Fun Slope"
+        ],
+        "35 Masto I": [
+          "Masto I"
+        ],
+        "36 Reitti Mastolta": [
+          "Reitti Mastolta"
+        ],
+        "37 Tykkylaakso": [
+          "Tykkylaakso"
+        ],
+        "38 Reitti Mastolle": [
+          "Reitti Mastolle"
+        ],
+        "8b Reitti Kelolle": [
+          "Reitti Kelolle"
+        ]
+      }
     }
   },
   "license": "Ruka Ski Resort (Ruka-Kuusamo Matkailu Oy) — eigener Lift- und Pistenstatus",

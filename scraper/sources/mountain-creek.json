@@ -4,28 +4,80 @@
   "scope": "New Jersey, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/972064114"],
+  "osmIDs": [
+    "way/972064114"
+  ],
   "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.pt tbody tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2) img", "@title"],
-      "open": ["open", "yes"],
-      "closed": ["closed"],
-      "context": { "selector": "thead", "contains": "Lift" }
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) img",
+        "@title"
+      ],
+      "open": [
+        "open",
+        "yes"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "context": {
+        "selector": "thead",
+        "contains": "Lift"
+      }
     },
     "pistes": {
       "rows": "table.pt tbody tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2) img", "@title"],
-      "kind": ["td:nth-child(3) img", "@title"],
-      "open": ["open", "yes"],
-      "closed": ["closed"],
-      "context": { "selector": "thead", "contains": "Trail" }
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) img",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(3) img",
+        "@title"
+      ],
+      "open": [
+        "open",
+        "yes"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "context": {
+        "selector": "thead",
+        "contains": "Trail"
+      },
+      "expand": {
+        "Zero-G": [
+          "Zero G"
+        ],
+        "Grand Prix": [
+          "GrandPrix"
+        ],
+        "Silver Fox": [
+          "Sliver Fox"
+        ],
+        "Bakersfield": [
+          "Bakers Field"
+        ],
+        "Bunks Bank": [
+          "Bunk's Bank"
+        ]
+      }
     }
   },
   "license": "Mountain Creek Resort snow and lift report",

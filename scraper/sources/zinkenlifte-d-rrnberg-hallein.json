@@ -1,66 +1,67 @@
 {
- "id": "zinkenlifte-d-rrnberg-hallein",
- "name": "Zinkenlifte – Dürrnberg (Hallein)",
- "osmIDs": [
-  "way/599441045"
- ],
- "url": "https://www.duerrnberg.at",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.av-hotspot-fallback-tooltip",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.av-close-on-click-tooltip"
-  }
- },
- "zero_open_ok": true,
- "license": "Zinkenlifte – Dürrnberg (Hallein) — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.duerrnberg.at. 1 Statuszeilen, 4 Namensueberdeckung."
+  "id": "zinkenlifte-d-rrnberg-hallein",
+  "name": "Zinkenlifte – Dürrnberg (Hallein)",
+  "osmIDs": [
+    "way/599441045"
+  ],
+  "url": "https://www.duerrnberg.at",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.av-hotspot-fallback-tooltip",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.av-close-on-click-tooltip",
+      "skip": "^(?:1\\ 2\\ 3\\ 4\\ 5\\ 6\\ 1\\ Zinkenstüberl\\ At\\ the\\ top\\ of\\ Dürrnberg,\\ you\\ will\\ be\\ rewarded\\ with\\ culinary\\ delights\\ and\\ a\\ breathtaking\\ view!|2\\ Parking\\ Area\\ Dürrnberg/Zinkenlifte\\ The\\ starting\\ point\\ for\\ chairlift\\ rides,\\ ski\\ tours,\\ or\\ hikes\\.|3\\ Doublechair\\ Lift\\ During\\ a\\ leisurely\\ mountain\\ ride,\\ you\\ can\\ admire\\ the\\ view\\ of\\ the\\ magnificent\\ mountain\\ scenery,\\ the\\ Salzachtal,\\ and\\ the\\ city\\ of\\ Hallein\\.|4\\ Zinki\\ Children’s\\ land\\ In\\ the\\ Zinki\\-Kinderland,\\ the\\ little\\ ones\\ can\\ practice\\ their\\ first\\ ski\\ turns\\ or\\ playfully\\ enjoy\\ the\\ snow\\ daily\\ from\\ 10:00\\ am\\ to\\ 3:00\\ pm\\.|5\\ Four\\ stunning\\ slopes\\ Here,\\ you\\ can\\ enjoy\\ skiing\\ pleasure\\ away\\ from\\ the\\ ski\\ crowds\\ and\\ carve\\ your\\ turns\\ on\\ perfectly\\ groomed\\ slopes\\.|6\\ Ski\\ School\\ and\\ Ski\\ Rental/Cash\\ Desk\\ Zinkenlifte\\ Both\\ young\\ and\\ adult\\ guests\\ can\\ make\\ their\\ first\\ ski\\ turns\\ or\\ improve\\ their\\ technique\\ during\\ ski\\ lessons\\.\\ The\\ appropriate\\ equipment\\ for\\ snowshoe\\ hiking\\ or\\ ski\\ days\\ can\\ be\\ obtained\\ from\\ the\\ ski\\ rental\\.)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Zinkenlifte – Dürrnberg (Hallein) — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.duerrnberg.at. 1 Statuszeilen, 4 Namensueberdeckung."
 }

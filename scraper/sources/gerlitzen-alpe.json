@@ -4,10 +4,15 @@
   "scope": "Gerlitzen – Annenheim – Kanzelhöhe – Klösterle – Arriach – Bodensdorf, Kärnten, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/340484713"],
+  "osmIDs": [
+    "way/340484713"
+  ],
   "url": "https://www.gerlitzen.com/api/intermaps",
   "kind": "json",
-  "headers": { "Accept": "application/json", "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": "items.0.lastUpdate",
@@ -15,20 +20,117 @@
       "root": "items[*].lifts.items",
       "name": "name.de",
       "status": "liveData.status.name.de",
-      "open": ["offen"],
-      "closed": ["geschlossen"],
-      "unknown": ["teilweise offen", "keine Meldung", "unbekannt"],
-      "kind": "tags.objectType.0.name.de"
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "teilweise offen",
+        "keine Meldung",
+        "unbekannt"
+      ],
+      "kind": "tags.objectType.0.name.de",
+      "expand": {
+        "B 10er Kanzelbahn II": [
+          "Kanzelbahn II"
+        ],
+        "Wörthersee 6er Family Jet": [
+          "Wörthersee 6er-Family-Jet"
+        ],
+        "Birkenhof": [
+          "Birkenhoflift"
+        ]
+      },
+      "skip": "^(?:Schneebärenland\\ Feuerberg|Schneebärenland\\ Kanzelhöhe|Schneebärenland\\ Klösterle)$"
     },
     "pistes": {
       "root": "items[*].slopes.items",
       "name": "name.de",
       "status": "liveData.status.name.de",
-      "open": ["offen"],
-      "closed": ["geschlossen"],
-      "unknown": ["teilweise offen", "keine Meldung", "unbekannt"],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "unknown": [
+        "teilweise offen",
+        "keine Meldung",
+        "unbekannt"
+      ],
       "kind": "tags.objectType.1.name.de",
-      "skip_filter": { "tags.objectType.0.name.de": ["Skirouten"] }
+      "skip_filter": {
+        "tags.objectType.0.name.de": [
+          "Skirouten"
+        ]
+      },
+      "expand": {
+        "1 Gipfelabfahrt": [
+          "Gipfelabfahrt 1"
+        ],
+        "2 Panoramaabfahrt": [
+          "Panoramaabfahrt 2"
+        ],
+        "4 Sonnenarenaabfahrt": [
+          "Sonnearenaabfahrt 4"
+        ],
+        "5a Moserabfahrt": [
+          "Moserabfahrt 5a"
+        ],
+        "7 Pacheinerabfahrt": [
+          "Pacheinerabfahrt 7"
+        ],
+        "8 Pacheiner Familienabfahrt": [
+          "Pacheiner Familienabfahrt 8"
+        ],
+        "10 Neugartenabfahrt": [
+          "Neugartenabfahrt 10"
+        ],
+        "11 Neugarten Hobbyrennstrecke": [
+          "Neugarten Hobbyrennstrecke 11"
+        ],
+        "13 Klösterleabfahrt II": [
+          "Klösterleabfahrt II"
+        ],
+        "16 Klösterleabfahrt I": [
+          "Klösterleabfahrt I"
+        ],
+        "17 Wörthersee Familienabfahrt": [
+          "Wörthersee Familienabfahrt 17"
+        ],
+        "20 Feuerbergabfahrt": [
+          "Feuerbergabfahrt 20"
+        ],
+        "24 Birkenhofabfahrt": [
+          "Birkenhofabfahrt 24"
+        ],
+        "21 Finsterbach- Naturschneeabfahrt": [
+          "Finsterbach Naturschneeabfahrt 21"
+        ],
+        "26 Lodron Beginners Area": [
+          "Lodron Beginners Area 26"
+        ],
+        "18 Wörtherseeabfahrt": [
+          "Wörtherseeabfahrt 18"
+        ],
+        "9 Gegendtalerabfahrt": [
+          "Gegentalerabfahrt 9"
+        ],
+        "14 Kanonenrohrabfahrt": [
+          "Kanonenrohrabfahrt 14"
+        ],
+        "12 Neugarten Speed Abfahrt": [
+          "Neugarten Speed Abfahrt 12"
+        ],
+        "28 Alpenroseabfahrt": [
+          "Alpenroseabfahrt 28"
+        ],
+        "3 Pöllingerabfahrt": [
+          "Pöllingerabfahrt 3"
+        ]
+      }
     }
   },
   "license": "Gerlitzen-Kanzelbahn-Touristik GmbH & Co. KG — Live-Status (Betreibermeldung)",

@@ -1,72 +1,83 @@
 {
- "id": "ramsau-am-dachstein",
- "name": "Ramsau am Dachstein",
- "scope": "Ramsau am Dachstein, Steiermark, Österreich",
- "country": "at",
- "timezone": "Europe/Vienna",
- "osmIDs": [
-  "way/660162742"
- ],
- "url": "https://winter.intermaps.com/ramsau_dachstein/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept": "application/json",
-  "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
- },
- "zero_open_ok": true,
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "ramsau-am-dachstein",
+  "name": "Ramsau am Dachstein",
+  "scope": "Ramsau am Dachstein, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/660162742"
+  ],
+  "url": "https://winter.intermaps.com/ramsau_dachstein/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
- "notes": "Ramsau am Dachstein (Steiermark) – intermaps-Feed winter.intermaps.com/ramsau_dachstein. lifts[] 9 Anlagen: 10er Gondelbahn Rittisberg, Rittislift, Kalilift, Zauberlift, Drachenlift 1, Drachenlift 2, Bergkristall-Lift, Schneemandl-Lift, Dachstein Gletscherbahn. slopes[] ist im Feed leer (keine Pistenzeilen veröffentlicht). Queue way/660162742 zählt 13 OSM-Objekte, der Betreiber führt 9 Anlagen. lastUpdate 2026-12-14T12:35:52. Stand 14.12.2026: 2 Lifte offen (Rittisberg-Gondel, Kalilift), 7 geschlossen. zero_open_ok."
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "Drachenlift 1": [
+          "Drachenlift I"
+        ],
+        "Drachenlift 2": [
+          "Drachenlift II"
+        ],
+        "Bergkristall-Lift": [
+          "Bergkristalllift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Ramsau am Dachstein (Steiermark) – intermaps-Feed winter.intermaps.com/ramsau_dachstein. lifts[] 9 Anlagen: 10er Gondelbahn Rittisberg, Rittislift, Kalilift, Zauberlift, Drachenlift 1, Drachenlift 2, Bergkristall-Lift, Schneemandl-Lift, Dachstein Gletscherbahn. slopes[] ist im Feed leer (keine Pistenzeilen veröffentlicht). Queue way/660162742 zählt 13 OSM-Objekte, der Betreiber führt 9 Anlagen. lastUpdate 2026-12-14T12:35:52. Stand 14.12.2026: 2 Lifte offen (Rittisberg-Gondel, Kalilift), 7 geschlossen. zero_open_ok."
 }

@@ -1,71 +1,126 @@
 {
- "id": "way-937086872",
- "name": "妙高杉ノ原スキー場",
- "osmIDs": [
-  "way/937086872"
- ],
- "url": "https://www.princehotels.co.jp/ski/myoko/winter/coursemap/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "div[class*='mfp-']"
-  }
- },
- "zero_open_ok": true,
- "license": "妙高杉ノ原スキー場 — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/myoko/winter/coursemap/. 24 Statuszeilen, 20 Namensueberdeckung."
+  "id": "way-937086872",
+  "name": "妙高杉ノ原スキー場",
+  "osmIDs": [
+    "way/937086872"
+  ],
+  "url": "https://www.princehotels.co.jp/ski/myoko/winter/coursemap/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "div[class*='mfp-']",
+      "expand": {
+        "A 杉ノ原ゴンドラ 営業時間 2025-26シーズン終了〜- 種類 8人乗り / 距離 3,074m 詳しく見る": [
+          "杉ノ原ゴンドラ"
+        ],
+        "B 杉ノ原第1ロマンスリフト（Up Only） 営業時間 2025-26シーズン終了〜― 種類 2人乗り / 距離 1,048m 詳しく見る": [
+          "杉ノ原第1ロマンスリフト"
+        ],
+        "E 三田原第3高速リフト（Up Only） 営業時間 2025-26シーズン終了〜- 種類 4人乗り / 距離 1,726m 詳しく見る": [
+          "三田原第3高速リフト"
+        ]
+      },
+      "skip": "^(?:よくある質問\\ お問げ|プリンスホテルズ\\&リゾーツ会員ログイン\\ あなたに最適な情報をお届けします\\ お客様番号（SPC会員番号）\\ ログインパスワード\\ ログインしたままにする\\ パスワードをお忘れの方\\ プリンスホテルズ\\&リゾーツ会員ページのご利⽤には、\\ SEIBU\\ PRINCE\\ CLUB\\ の会員登録が必要です。SEIBU\\ PRINCE\\ CLUB\\ にご入会後、会員情報登録がお済みのお客さまはご利⽤いただけます。\\ ※SEIBU\\ PRINCE\\ CLUBのWebお申込みは、お申込みと同時に「お客さま番号」を発番いたしますので、カードが届く前にメンバーページをご利用いただけます。\\ 会員制度・特典を見る|妙高\\ 杉ノ原スキー場\\ JP\\ 日本語\\ English\\ 簡体中文\\ 繁体中文\\ 한국어\\ コース・アクティビティ\\ コースマップ、コースオープン・リフト運行状況など\\ コース・アクティビティ\\ スキー場の安全\\ リフト料金・ご購入\\ リフト料金\\ リフト券のご購入\\ お得なクーポン\\ イベント\\ スクール\\ レンタル・便利なサービス\\ 施設・レストラン\\ 宿泊施設\\ レストラン\\ アクセス・周辺案内\\ 電話\\ お問げ\\ プリンススノーリゾーツ\\ トップページへ)$"
+    },
+    "pistes": {
+      "expand": {
+        "1 A2 杉ノ原連絡 初級 距離 341m / 最大斜度 15° / 平均斜度 5° 起点(Top)1485m 終点(Bottom)1455m 標高差(Vertical drop)30m": [
+          "A2"
+        ],
+        "2 D2 パーク連絡 初級 距離 695m / 最大斜度 15° / 平均斜度 6° 起点(Top)1445m 終点(Bottom)1365m 標高差(Vertical drop)80m": [
+          "D2"
+        ],
+        "3 D1 パノラマゲレンデ上部 初級 距離 1,925m / 最大斜度 16° / 平均斜度 12° 起点(Top)1495m 終点(Bottom)1080m 標高差(Vertical drop)415m": [
+          "D1"
+        ],
+        "4 B2 パノラマゲレンデ下部 初級 距離 2,124m / 最大斜度 14° / 平均斜度 8° 起点(Top)1075m 終点(Bottom)755m 標高差(Vertical drop)320m": [
+          "B2"
+        ],
+        "5 C1 ブナの木コースR 初級 距離 860m / 最大斜度 17° / 平均斜度 12° 起点(Top)1040m 終点(Bottom)855m 標高差(Vertical drop)185m": [
+          "C1"
+        ],
+        "6 A1 白樺コース 初級 距離 3,255m / 最大斜度 20° / 平均斜度 11° 起点(Top)1485m 終点(Bottom)815m 標高差(Vertical drop)670m": [
+          "A1"
+        ],
+        "7 B1 ファミリーRコース 初級 距離 1,048m / 最大斜度 20° / 平均斜度 7° 起点(Top)865m 終点(Bottom)735m 標高差(Vertical drop)130m": [
+          "B1"
+        ],
+        "9 E1 しゃくなげコース 中級 距離 1,753m / 最大斜度 26° / 平均斜度 12° 起点(Top)1855m 終点(Bottom)1490m 標高差(Vertical drop)365m": [
+          "E1"
+        ],
+        "10 A5 ダウンヒルコース 中級 距離 315m / 最大斜度 30° / 平均斜度 17° 起点(Top)1480m 終点(Bottom)1385m 標高差(Vertical drop)95m": [
+          "A5"
+        ],
+        "11 A3 ジャイアントコース 中級 距離 591m / 最大斜度 26° / 平均斜度 15° 起点(Top)1440m 終点(Bottom)1285m 標高差(Vertical drop)155m": [
+          "A3"
+        ],
+        "12 D4 ダイナミックコースA 中級 距離 508m / 最大斜度 17° / 平均斜度 13° 起点(Top)1490m 終点(Bottom)1375m 標高差(Vertical drop)115m": [
+          "D4"
+        ],
+        "13 D5 ダイナミックコースB 中級 距離 1,185m / 最大斜度 25° / 平均斜度 13° 起点(Top)1365m 終点(Bottom)1080m 標高差(Vertical drop)285m": [
+          "D5"
+        ],
+        "14 A4 しなの木コース 中級 距離 889m / 最大斜度 23° / 平均斜度 12° 起点(Top)1285m 終点(Bottom)1100m 標高差(Vertical drop)185m": [
+          "A4"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "妙高杉ノ原スキー場 — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/myoko/winter/coursemap/. 24 Statuszeilen, 20 Namensueberdeckung."
 }

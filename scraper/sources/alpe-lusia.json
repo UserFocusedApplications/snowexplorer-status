@@ -66,5 +66,23 @@
     }
   ],
   "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Alpe Lusia",
-  "notes": "Alpe Lusia über die Dolomiti-Superski-Open-Data-API (gleicher Endpunkt wie carezza.json), gefiltert auf Mapping.dss.skiresort_rid=67. Achtung: rid 67 trägt nur die Lifte von Alpe Lusia/Bellamonte (Campo–Lastè, Campo–Le Cune, Campo Scuola Valbona, Piavac, Ronchi–Valbona, Valbona–Le Cune) und 18 Pisten; das benachbarte Passo San Pellegrino/Falcade steht unter rid 62 und ist NICHT Teil dieser Quelle. Der rid-0-Eintrag 'Free Ski Shuttle Alpe Lusia-San Pellegrino' ist ein Shuttle, kein Lift, und wird durch den Filter ausgeschlossen. Die Queue zählt 10 OSM-Objekte für way/542227215, DSS führt 6 Anlagen. IsOpen ist ein Boolean, daher open [\"1\"], closed [\"0\"]. zero_open_ok für die Sommerpause."
+  "notes": "Alpe Lusia über die Dolomiti-Superski-Open-Data-API (gleicher Endpunkt wie carezza.json), gefiltert auf Mapping.dss.skiresort_rid=67. Achtung: rid 67 trägt nur die Lifte von Alpe Lusia/Bellamonte (Campo–Lastè, Campo–Le Cune, Campo Scuola Valbona, Piavac, Ronchi–Valbona, Valbona–Le Cune) und 18 Pisten; das benachbarte Passo San Pellegrino/Falcade steht unter rid 62 und ist NICHT Teil dieser Quelle. Der rid-0-Eintrag 'Free Ski Shuttle Alpe Lusia-San Pellegrino' ist ein Shuttle, kein Lift, und wird durch den Filter ausgeschlossen. Die Queue zählt 10 OSM-Objekte für way/542227215, DSS führt 6 Anlagen. IsOpen ist ein Boolean, daher open [\"1\"], closed [\"0\"]. zero_open_ok für die Sommerpause.",
+  "extract": {
+    "pistes": {
+      "expand": {
+        "Aquile Fun Slope": [
+          "Aquile Funslope"
+        ],
+        "Fiamme Oro 1": [
+          "Fiamme Oro I"
+        ],
+        "Fiamme Oro 2": [
+          "Fiamme Oro II"
+        ],
+        "Valbona - Piavac": [
+          "Raccordo Valbona - Piavac"
+        ]
+      }
+    }
+  }
 }

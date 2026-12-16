@@ -4,26 +4,192 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/531009607"],
+  "osmIDs": [
+    "way/531009607"
+  ],
   "url": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "Earl's Express #38": [
+          "Earl's Express Lift"
+        ],
+        "Pete's Express #39": [
+          "Pete's Express Lift"
+        ],
+        "Skyline Express #37": [
+          "Skyline Express Lift"
+        ],
+        "Orient Express #21": [
+          "Orient Express Lift"
+        ],
+        "Tea Cup Express #36": [
+          "Tea Cup Express Lift"
+        ],
+        "Wapiti Platter #24": [
+          "Wapiti"
+        ],
+        "Game Creek Express #7": [
+          "Game Creek Express Lift"
+        ],
+        "Highline Express #10": [
+          "Highline Express Lift"
+        ],
+        "Riva Bahn Express #6": [
+          "Riva Bahn Express Lift"
+        ],
+        "Gopher Hill #12": [
+          "Gopher Hill Lift"
+        ],
+        "Elvis Bahn #25": [
+          "Elvis Bahn"
+        ],
+        "Rip's Ride Carpet #29": [
+          "Rip's Ride Carpet"
+        ],
+        "Eagle Bahn Gondola #19": [
+          "Eagle Bahn Gondola"
+        ],
+        "Avanti Express #2": [
+          "Avanti Express Lift"
+        ],
+        "Born Free Express #8": [
+          "Born Free Express Lift"
+        ],
+        "Pride Express #26": [
+          "Pride Express Lift"
+        ],
+        "Cascade Village #20": [
+          "Cascade Village Lift"
+        ],
+        "Little Eagle #15": [
+          "Little Eagle"
+        ],
+        "Black Forest #27": [
+          "Black Forest"
+        ],
+        "Adventure Ridge Tubing #28": [
+          "Tubing Hill Lift"
+        ],
+        "Mountaintop Express #4": [
+          "Mountain Top Express Lift"
+        ],
+        "Wildwood Express #3": [
+          "Wildwood Express Lift"
+        ],
+        "Mongolia Platter #22": [
+          "Mongolia"
+        ],
+        "Northwoods Express #11": [
+          "Northwoods Express Lift"
+        ],
+        "Sourdough Express #14": [
+          "Sourdough Express Lift"
+        ],
+        "Sun Down Express #17": [
+          "Sun Down Express"
+        ],
+        "High Noon Express #5": [
+          "High Noon Express Lift"
+        ],
+        "Sun Up Express #9": [
+          "Sun Up Express Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "Lovers Leap": [
+          "Lover's Leap"
+        ],
+        "Poppy Fields East": [
+          "Poppyfields East"
+        ],
+        "Poppy Fields West": [
+          "Poppyfields West"
+        ],
+        "Dragons Teeth": [
+          "Dragon's Teeth"
+        ],
+        "Rasputins Revenge": [
+          "Rasputin's Revenge"
+        ],
+        "Wild Card": [
+          "Wildcard"
+        ],
+        "Mil Creek Road": [
+          "Mill Creek Road"
+        ],
+        "Minnie Ha Ha": [
+          "Minnie Haha"
+        ],
+        "Mid-Vail Express": [
+          "Mid Vail Express"
+        ],
+        "Inner Mongolia": [
+          "Inner Mongolia Bowl"
+        ],
+        "Outer Mongolia": [
+          "Outer Mongolia Bowl"
+        ],
+        "Choker Cutoff": [
+          "Choker Cut Off"
+        ],
+        "Rogers Run": [
+          "Roger's Run"
+        ],
+        "Sun Down Catwalk": [
+          "Sundown Catwalk"
+        ],
+        "Campbells": [
+          "Campbell's"
+        ],
+        "Milts Face": [
+          "Milt's Face"
+        ],
+        "Frontside Chutes": [
+          "Front Side Chutes"
+        ],
+        "Pumphouse": [
+          "The Pump House"
+        ]
+      }
     }
   },
   "license": "Vail Mountain terrain and lift status",

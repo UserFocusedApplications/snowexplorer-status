@@ -1,93 +1,133 @@
 {
- "id": "superbagneres",
- "name": "Luchon-Superbagnères",
- "scope": "Haute-Garonne, Frankreich (Pyrenäen)",
- "country": "fr",
- "timezone": "Europe/Paris",
- "osmIDs": [
-  "relation/2924626",
-  "node/350561628",
-  "way/1254210298"
- ],
- "kind": "mqtt",
- "host": "wss.mqtt.digibox.app",
- "port": 443,
- "path": "/mqtt",
- "topic": "poulpe/DigiSnow/luchon/assets/all",
- "auth": {
-  "user": "digiPoulpe",
-  "password": "WyumfcItTe2ZJ1HhOovJ"
- },
- "extract": {
-  "lifts": {
-   "root": "lifts[*]",
-   "name": "name",
-   "status": "openingStatus",
-   "kind": "type",
-   "region": "sector",
-   "open": [
-    "open",
-    "should-open"
-   ],
-   "closed": [
-    "closed",
-    "out-of-period",
-    "temporary-stop"
-   ],
-   "unknown": [
-    "should-close",
-    "risk-of-closure",
-    "reserved",
-    "maintenance",
-    "unknown"
-   ],
-   "filter": {
-    "sector": [
-     "TÉCHOUS",
-     "ACCÈS STATION",
-     "LAC",
-     "CÉCIRÉ",
-     "BOURG D'OUEIL"
-    ]
-   }
+  "id": "superbagneres",
+  "name": "Luchon-Superbagnères",
+  "scope": "Haute-Garonne, Frankreich (Pyrenäen)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/2924626",
+    "node/350561628",
+    "way/1254210298"
+  ],
+  "kind": "mqtt",
+  "host": "wss.mqtt.digibox.app",
+  "port": 443,
+  "path": "/mqtt",
+  "topic": "poulpe/DigiSnow/luchon/assets/all",
+  "auth": {
+    "user": "digiPoulpe",
+    "password": "WyumfcItTe2ZJ1HhOovJ"
   },
-  "pistes": {
-   "root": "slopes[*]",
-   "name": "name",
-   "status": "openingStatus",
-   "kind": "difficulty",
-   "region": "sector",
-   "filter": {
-    "sector": [
-     "TÉCHOUS",
-     "ACCÈS STATION",
-     "LAC",
-     "CÉCIRÉ",
-     "BOURG D'OUEIL"
-    ],
-    "type": [
-     "alpine"
-    ]
-   },
-   "open": [
-    "open",
-    "should-open"
-   ],
-   "closed": [
-    "closed",
-    "out-of-period",
-    "temporary-stop"
-   ],
-   "unknown": [
-    "should-close",
-    "risk-of-closure",
-    "reserved",
-    "maintenance",
-    "unknown"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Régie/Haute-Garonne Montagne, Live-Board über DigiSnow (Widget auf haute-garonne-montagne.com)",
- "notes": "DigiSnow über MQTT (kind=mqtt): retained Topic poulpe/DigiSnow/luchon/assets/all auf wss.mqtt.digibox.app; Zugangsdaten sind die des öffentlichen Widgets. Die Station Luchon führt unter demselben Topic auch Le Mourtis (Sektoren VERSANT NORD/VERSANT-SUD, eigene Quelle le-mourtis) — der Sektorfilter behält nur die Superbagnères-Sektoren TÉCHOUS, ACCÈS STATION, LAC, CÉCIRÉ und BOURG D'OUEIL (14 Lifte). Pistenfilter type=alpine hält 35 Alpinpisten. Board am 14/12/2026 in der Vorsaison komplett closed (lastUpdated 02/12/2026), daher zero_open_ok. Queue zählt 13 OSM-Objekte."
+  "extract": {
+    "lifts": {
+      "root": "lifts[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "type",
+      "region": "sector",
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ],
+      "filter": {
+        "sector": [
+          "TÉCHOUS",
+          "ACCÈS STATION",
+          "LAC",
+          "CÉCIRÉ",
+          "BOURG D'OUEIL"
+        ]
+      },
+      "expand": {
+        "TS CRABIOULES": [
+          "Crabioules"
+        ],
+        "TK TÉCHOUS": [
+          "Téchous"
+        ],
+        "TÉLÉCABINE CRÉMAILLÈRE EXPRESS": [
+          "Crémaillère Express"
+        ],
+        "TS ARBESQUENS": [
+          "Arbesquens"
+        ],
+        "TS LAC": [
+          "Lac"
+        ],
+        "TK BABY": [
+          "Baby"
+        ],
+        "TK RENARDS": [
+          "Renards"
+        ],
+        "TK RECORD": [
+          "Record"
+        ],
+        "TSD CÉCIRÉ EXPRESS": [
+          "Céciré Express"
+        ],
+        "TS HOUNT-ESTRETE": [
+          "Hount-Estrete"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes[*]",
+      "name": "name",
+      "status": "openingStatus",
+      "kind": "difficulty",
+      "region": "sector",
+      "filter": {
+        "sector": [
+          "TÉCHOUS",
+          "ACCÈS STATION",
+          "LAC",
+          "CÉCIRÉ",
+          "BOURG D'OUEIL"
+        ],
+        "type": [
+          "alpine"
+        ]
+      },
+      "open": [
+        "open",
+        "should-open"
+      ],
+      "closed": [
+        "closed",
+        "out-of-period",
+        "temporary-stop"
+      ],
+      "unknown": [
+        "should-close",
+        "risk-of-closure",
+        "reserved",
+        "maintenance",
+        "unknown"
+      ],
+      "expand": {
+        "RECORD": [
+          "La Record"
+        ],
+        "GOURRON": [
+          "Gouron"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Régie/Haute-Garonne Montagne, Live-Board über DigiSnow (Widget auf haute-garonne-montagne.com)",
+  "notes": "DigiSnow über MQTT (kind=mqtt): retained Topic poulpe/DigiSnow/luchon/assets/all auf wss.mqtt.digibox.app; Zugangsdaten sind die des öffentlichen Widgets. Die Station Luchon führt unter demselben Topic auch Le Mourtis (Sektoren VERSANT NORD/VERSANT-SUD, eigene Quelle le-mourtis) — der Sektorfilter behält nur die Superbagnères-Sektoren TÉCHOUS, ACCÈS STATION, LAC, CÉCIRÉ und BOURG D'OUEIL (14 Lifte). Pistenfilter type=alpine hält 35 Alpinpisten. Board am 14/12/2026 in der Vorsaison komplett closed (lastUpdated 02/12/2026), daher zero_open_ok. Queue zählt 13 OSM-Objekte."
 }

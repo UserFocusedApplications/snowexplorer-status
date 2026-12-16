@@ -1,68 +1,105 @@
 {
- "id": "ski-martock",
- "name": "Ski Martock",
- "osmIDs": [
-  "way/233886400"
- ],
- "url": "https://winter.intermaps.com/martock/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "ski-martock",
+  "name": "Ski Martock",
+  "osmIDs": [
+    "way/233886400"
+  ],
+  "url": "https://winter.intermaps.com/martock/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Ski Martock — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget winter.intermaps.com/martock/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 4 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "A-Quad Chair": [
+          "Quad Chair"
+        ],
+        "B -T-Bar": [
+          "T-Bar"
+        ],
+        "D- Magic Carpet": [
+          "Magic Carpet"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "6 Buttermilk": [
+          "Buttermilk"
+        ],
+        "7 Ski Bunny Hill": [
+          "Ski Bunny Hill"
+        ],
+        "8 Snowboard Bunny Hill": [
+          "Snowboard Bunny Hill"
+        ],
+        "1 Shane's Solution": [
+          "Shane's Solution"
+        ],
+        "2 Strawbery Jinx": [
+          "Strawberry Jinx"
+        ],
+        "3 Sundance": [
+          "Sundance"
+        ],
+        "4 Expressway": [
+          "Expressway"
+        ],
+        "5 Glades": [
+          "Glades"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski Martock — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget winter.intermaps.com/martock/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 4 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
 }

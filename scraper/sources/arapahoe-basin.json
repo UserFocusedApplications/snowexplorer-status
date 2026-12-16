@@ -1,59 +1,116 @@
 {
- "id": "arapahoe-basin",
- "name": "Arapahoe Basin",
- "osmIDs": [
-  "way/461239598"
- ],
- "url": "https://mtnpowder.com/feed/v3.json?bearer_token=He2N5dozq0AvQYBlSCHcYx5ZB3phsMfA2a6QbxJZ8qk&resortId[]=93",
- "kind": "json",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "updated": "LastUpdate",
-  "lifts": {
-   "root": "Resorts[*].MountainAreas[*].Lifts",
-   "name": "Name",
-   "status": "StatusEnglish",
-   "kind": "LiftType",
-   "open": [
-    "open",
-    "scheduled"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "delayed",
-    "on hold",
-    "hold",
-    "pending",
-    "opening soon"
-   ]
+  "id": "arapahoe-basin",
+  "name": "Arapahoe Basin",
+  "osmIDs": [
+    "way/461239598"
+  ],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=He2N5dozq0AvQYBlSCHcYx5ZB3phsMfA2a6QbxJZ8qk&resortId[]=93",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "root": "Resorts[*].MountainAreas[*].Trails",
-   "name": "Name",
-   "status": "StatusEnglish",
-   "kind": "Difficulty",
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "work in progress",
-    "delayed",
-    "on hold",
-    "hold",
-    "scheduled",
-    "pending",
-    "opening soon"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Arapahoe Basin — Snow & Weather Report (Betreiber-Feed mtnfeed/mtnpowder)",
- "notes": "Der Snow-Report von arapahoebasin.com lädt den mtnpowder-Feed v3; bearer_token und resortId (93) stammen aus der offiziellen Konfigdatei https://v4.mtnfeed.com/resorts/arapahoe-basin.json (Schlüssel dort öffentlich, wie bei big-bear-mountain-resort). Lifte und Pisten liegen unter Resorts[*].MountainAreas[*].Lifts|Trails (9 Lifte, 155 Pisten). Wichtig: Für A-Basin heißt 'scheduled' im Feed so viel wie 'läuft' — die Seite meldet 4/9 Lifte offen, und genau 4 Lifte stehen auf 'scheduled'; deshalb scheduled in open. Pisten: 8 offen, 147 zu, 155 gesamt (Seite schreibt 8/147 offene Pisten — die Differenz von 8 ist ungeklärt, evtl. zählt die Seite anders)."
+  "extract": {
+    "updated": "LastUpdate",
+    "lifts": {
+      "root": "Resorts[*].MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": [
+        "open",
+        "scheduled"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "delayed",
+        "on hold",
+        "hold",
+        "pending",
+        "opening soon"
+      ],
+      "expand": {
+        "Black Mountain Express Lift": [
+          "Black Mountain Express"
+        ],
+        "Lenawee Express Lift": [
+          "Lenawee Express"
+        ],
+        "Pika Place Carpet": [
+          "Pika Place"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "Resorts[*].MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "work in progress",
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ],
+      "expand": {
+        "Cabins Glades": [
+          "Cabin Glades"
+        ],
+        "Lower Chisholm Trail": [
+          "Chisholm Trail"
+        ],
+        "TB Glades": [
+          "TB Glade"
+        ],
+        "West Gully": [
+          "West Gullly"
+        ],
+        "1st Alley - David's Run": [
+          "1st Notch",
+          "David's Run"
+        ],
+        "4th Alley (West Alley)": [
+          "4th Alley"
+        ],
+        "Scudder": [
+          "Skudder"
+        ],
+        "Bailey Bros.": [
+          "Bailey Brothers"
+        ],
+        "The Last Waltz": [
+          "Last Waltz"
+        ],
+        "Elephant's Trunk - Lower": [
+          "Elephant's Trunk"
+        ],
+        "Steep Gullies Hike Back Trail": [
+          "Steep Gullies Hike-Back"
+        ],
+        "Tree Chutes 1-8": [
+          "1st Tree Chute",
+          "2nd Tree Chute",
+          "3rd Tree Chute",
+          "4th Tree Chute",
+          "5th Tree Chute",
+          "6th Tree Chute",
+          "7th Tree Chute",
+          "8th Tree Chute"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Arapahoe Basin — Snow & Weather Report (Betreiber-Feed mtnfeed/mtnpowder)",
+  "notes": "Der Snow-Report von arapahoebasin.com lädt den mtnpowder-Feed v3; bearer_token und resortId (93) stammen aus der offiziellen Konfigdatei https://v4.mtnfeed.com/resorts/arapahoe-basin.json (Schlüssel dort öffentlich, wie bei big-bear-mountain-resort). Lifte und Pisten liegen unter Resorts[*].MountainAreas[*].Lifts|Trails (9 Lifte, 155 Pisten). Wichtig: Für A-Basin heißt 'scheduled' im Feed so viel wie 'läuft' — die Seite meldet 4/9 Lifte offen, und genau 4 Lifte stehen auf 'scheduled'; deshalb scheduled in open. Pisten: 8 offen, 147 zu, 155 gesamt (Seite schreibt 8/147 offene Pisten — die Differenz von 8 ist ungeklärt, evtl. zählt die Seite anders)."
 }

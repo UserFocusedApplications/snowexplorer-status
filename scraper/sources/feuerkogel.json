@@ -35,7 +35,27 @@
       "unknown": [
         "kein status",
         "unknown"
-      ]
+      ],
+      "expand": {
+        "1 Pendelbahn Feuerkogel": [
+          "Feuerkogelseilbahn"
+        ],
+        "2 8 EUB Gsoll": [
+          "8er Kabinenbahn Gsoll"
+        ],
+        "3 6SBK Gruber": [
+          "6er Sesselbahn Gruber"
+        ],
+        "4 Schlepplift Heumahdgupf": [
+          "Schlepplift Heumahdgupf"
+        ],
+        "5 Schlepplift Edeltal": [
+          "Schlepplift Edeltal"
+        ],
+        "7 Schlepplift Steinkogel": [
+          "Schlepplift Steinkogel"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\\\\?\"name\\\\?\":\\\\?\"(?P<name>[^\"\\\\]+)\\\\?\",\\\\?\"typ\\\\?\":\\d+,\\\\?\"typkrz\\\\?\":\\\\?\"30_PI_[^\"\\\\]*\\\\?\",\\\\?\"typname\\\\?\":\\\\?\"Piste (?P<kind>[^\"\\\\]*)\\\\?\",\\\\?\"status\\\\?\":\\\\?\"(?P<status>[^\"\\\\]+)\\\\?\"",
@@ -53,7 +73,33 @@
       "unknown": [
         "kein status",
         "unknown"
-      ]
+      ],
+      "expand": {
+        "2 Gruber Familie": [
+          "Gruber Familie"
+        ],
+        "2a Gruber Spezial": [
+          "Gruber Spezial"
+        ],
+        "5 Steinkogel vorne": [
+          "Steinkogel vorne"
+        ],
+        "6 Steinkogel hinten": [
+          "Steinkogel hinten"
+        ],
+        "7 Edeltal OST": [
+          "Edeltal Ost"
+        ],
+        "8 Edeltal WEST": [
+          "Edeltal West"
+        ],
+        "9 Heumahdgupf OST": [
+          "Heumahdgupf Ost"
+        ],
+        "10 Heumahdgupf WEST": [
+          "Heumahdgupf Piste West"
+        ]
+      }
     }
   },
   "license": "Feratel-Skigebietsstatus der Feuerkogel Bergbahnen (feuerkogel.info)",

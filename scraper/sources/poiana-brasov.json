@@ -17,19 +17,84 @@
   "extract": {
     "lifts": {
       "rows": "div.installation-box",
-      "name": ["h3", "text"],
-      "status": ["p:-soup-contains('Stare teleferic')", "text"],
-      "kind": ["h3", "text", "(Telecabină|Telegondolă|Telescaun|Teleschi|Teleski)"],
-      "open": ["DESCHIS"],
-      "closed": ["INCHIS"]
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "p:-soup-contains('Stare teleferic')",
+        "text"
+      ],
+      "kind": [
+        "h3",
+        "text",
+        "(Telecabină|Telegondolă|Telescaun|Teleschi|Teleski)"
+      ],
+      "open": [
+        "DESCHIS"
+      ],
+      "closed": [
+        "INCHIS"
+      ],
+      "expand": {
+        "Capra Neagră Telecabină": [
+          "Capra Neagră"
+        ],
+        "Telescaun Ruia": [
+          "Ruia"
+        ],
+        "Telescaun Lupului": [
+          "Lupului (I)"
+        ],
+        "Stadion Teleski": [
+          "Stadion"
+        ],
+        "Subteleferic Teleski": [
+          "Subteleferic"
+        ],
+        "Kanzel Teleski": [
+          "Kanzel"
+        ],
+        "Postăvarul Expres Telegondolă": [
+          "Postăvarul Expres"
+        ],
+        "Teleski Bradul": [
+          "Bradul"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.slope-box",
-      "name": ["h3", "text"],
-      "status": ["p:-soup-contains('Starea p')", "text"],
-      "kind": ["p:-soup-contains('Grad de dificultate')", "text", "Grad de dificultate:\\s*(.+)$"],
-      "open": ["DESCHIS"],
-      "closed": ["INCHIS"]
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "p:-soup-contains('Starea p')",
+        "text"
+      ],
+      "kind": [
+        "p:-soup-contains('Grad de dificultate')",
+        "text",
+        "Grad de dificultate:\\s*(.+)$"
+      ],
+      "open": [
+        "DESCHIS"
+      ],
+      "closed": [
+        "INCHIS"
+      ],
+      "expand": {
+        "Pârtia Lupului Superior": [
+          "Lupului"
+        ],
+        "Pârtia Sulinar": [
+          "Sulinar"
+        ],
+        "Pârtia Drumul Roșu": [
+          "Drumul Roșu"
+        ]
+      }
     }
   },
   "license": "Ana Teleferic / Discover Poiana Brașov – starea instalațiilor și a pârtiilor",

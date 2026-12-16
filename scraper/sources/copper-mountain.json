@@ -4,27 +4,153 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/531005986"],
+  "osmIDs": [
+    "way/531005986"
+  ],
   "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
-  "lifts_urls": ["https://api.coppercolorado.com/api/v1/dor/agent-friendly/lifts"],
+  "lifts_urls": [
+    "https://api.coppercolorado.com/api/v1/dor/agent-friendly/lifts"
+  ],
   "pistes_url": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/trails",
   "kind": "text",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
       "flags": "m",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "scheduled", "opening soon", "hold", "tbd"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "scheduled",
+        "opening soon",
+        "hold",
+        "tbd"
+      ],
+      "expand": {
+        "Black Jack": [
+          "Blackjack"
+        ],
+        "Slingshot/Glide": [
+          "Slingshot"
+        ],
+        "Rugrat": [
+          "Rug Rat"
+        ]
+      }
     },
     "pistes": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!\\s*Summer Hike Park\\b)(?!\\s*Rocky Mountain Coaster\\b)(?![^|\\n]*\\|\\s*(?:Mountain Biking|Hiking|Cross Country Skiing|Uphill Trails)\\s*\\|)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|\\s*(?P<kind>[^|\\n]+?)\\s*\\|",
       "flags": "m",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "scheduled", "opening soon", "hold", "tbd"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "scheduled",
+        "opening soon",
+        "hold",
+        "tbd"
+      ],
+      "expand": {
+        "Free Fall Glade": [
+          "Freefall Glade"
+        ],
+        "Ore Deal": [
+          "Ore-Deal"
+        ],
+        "Green Acres Progression Park": [
+          "Green Acres"
+        ],
+        "Oh No (U)": [
+          "Oh No"
+        ],
+        "Andy's Encore (U)": [
+          "Andy's Encore"
+        ],
+        "Collage (U)": [
+          "Collage"
+        ],
+        "EZ Rider/Learning Area": [
+          "EZ Road"
+        ],
+        "Bouncer (U)": [
+          "Bouncer"
+        ],
+        "Marvin Garden": [
+          "Marvin Gardens"
+        ],
+        "Superpipe on Main Vein": [
+          "Main Vein"
+        ],
+        "Bittersweet (U)": [
+          "Bittersweet"
+        ],
+        "Leap Frog (U)": [
+          "Leap Frog"
+        ],
+        "Carefree (U)": [
+          "Carefree"
+        ],
+        "Central Park on Loverly": [
+          "Loverly"
+        ],
+        "Red's Backyard on Loverly Lane": [
+          "Loverly Lane"
+        ],
+        "Vein Glory (U)": [
+          "Vein Glory"
+        ],
+        "Snodeal": [
+          "Sno-Deal"
+        ],
+        "Sail Away Glades": [
+          "Sail Away Glade"
+        ],
+        "See and Ski": [
+          "See & Ski"
+        ],
+        "Family Cross on High Point": [
+          "High Point"
+        ],
+        "Peace Park on American Flyer Trail": [
+          "American Flyer"
+        ],
+        "Roundabout (U)": [
+          "Roundabout"
+        ],
+        "Revenge (L)": [
+          "Revenge"
+        ],
+        "Pinecone Alley": [
+          "Pine Cone Alley"
+        ],
+        "Lillie G Traverse": [
+          "Lillie G"
+        ],
+        "Slip Not": [
+          "Slip Knot"
+        ],
+        "Upper Looking Glass": [
+          "Looking Glass"
+        ],
+        "Lower Boulderado Hike Back": [
+          "Boulderado"
+        ],
+        "The Taco": [
+          "The Taco / Curecanti"
+        ]
+      }
     }
   },
   "license": "Copper Mountain's own lift and trail report",

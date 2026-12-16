@@ -4,19 +4,43 @@
   "scope": "Bardonecchia — Colomion/Campo Smith, Melezet mit Les Arnauds, Jafferau — Val di Susa, Piemont, Italien",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/45094811"],
+  "osmIDs": [
+    "way/45094811"
+  ],
   "url": "https://www.bardonecchiaski.com/it/live-info/impianti-invernali-aperti",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "table.pg-table tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:nth-of-type(2) img", "@src", "icon-([a-z-]+)\\.svg"],
-      "kind": ["td.td-icon img", "@src", "icon-([a-z-]+)\\.svg"],
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2) img",
+        "@src",
+        "icon-([a-z-]+)\\.svg"
+      ],
+      "kind": [
+        "td.td-icon img",
+        "@src",
+        "icon-([a-z-]+)\\.svg"
+      ],
       "skip": "^Nome impianto$",
-      "open": ["open"],
-      "closed": ["closed"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Sellette 4": [
+          "Chesal - Sellette 4"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Colomion S.p.A. / Bardonecchia Ski (bardonecchiaski.com), Seite «Impianti invernali aperti»",

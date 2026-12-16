@@ -44,7 +44,30 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "TSD Armoise": [
+          "Armoise"
+        ],
+        "TSD Grand Jeu": [
+          "Grand Jeu"
+        ],
+        "TS Eterlou": [
+          "Éterlou"
+        ],
+        "TS Fournache": [
+          "Fournache"
+        ],
+        "TK Charrière": [
+          "Charrière"
+        ],
+        "TK Mulinière": [
+          "Mulinière"
+        ],
+        "TK Plan Sec": [
+          "Plan Sec"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -72,7 +95,30 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "L'Eterlou": [
+          "Eterlou"
+        ],
+        "La Mulinière": [
+          "Mulinières"
+        ],
+        "Chamois": [
+          "Le Chamois"
+        ],
+        "La Toutoune": [
+          "Toutoune"
+        ],
+        "Le Paerot": [
+          "Paerot"
+        ],
+        "La Choulliére": [
+          "La Choulière"
+        ],
+        "La Roche": [
+          "roche"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – rapport de la station",

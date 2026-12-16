@@ -1,36 +1,60 @@
 {
- "id": "montage-mountain-ski-area",
- "name": "Montage Mountain Ski Area",
- "osmIDs": [
-  "way/45096232"
- ],
- "url": "https://www.montagemountainresorts.com/trails/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9,de;q=0.5"
- },
- "extract": {
-  "pistes": {
-   "rows": "table#tgtable tr",
-   "name": [
-    "td:nth-of-type(2)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "skip": "^TRAIL$"
-  }
- },
- "allow_no_lifts": true,
- "zero_open_ok": true,
- "license": "Montage Mountain — Trail Conditions (Betreiberbericht)",
- "notes": "montagemountainresorts.com/trails/ (Link 'trailconditions' von der Startseite): eine Tabelle #tgtable mit Spalten TRAIL/STATUS/GROOMED, 36 Zeilen, alles Closed (Dezember, Vorsaison). Lifttabelle gibt es auf der Seite nicht, deshalb allow_no_lifts. Erste Spalte leer (Icon), Name in td 2, Status in td 3."
+  "id": "montage-mountain-ski-area",
+  "name": "Montage Mountain Ski Area",
+  "osmIDs": [
+    "way/45096232"
+  ],
+  "url": "https://www.montagemountainresorts.com/trails/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9,de;q=0.5"
+  },
+  "extract": {
+    "pistes": {
+      "rows": "table#tgtable tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "^TRAIL$",
+      "expand": {
+        "Snake (Gladed/Natural Trail)": [
+          "Snake"
+        ],
+        "High Ball": [
+          "Highball"
+        ],
+        "Limited (Bunny)": [
+          "Limited"
+        ]
+      }
+    },
+    "lifts": {
+      "expand": {
+        "Magic Carpet": [
+          "Magic Carpet Lift"
+        ],
+        "Iron Horse": [
+          "Iron Horse Lift"
+        ],
+        "Shuttle": [
+          "Shuttle Lift"
+        ]
+      }
+    }
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "license": "Montage Mountain — Trail Conditions (Betreiberbericht)",
+  "notes": "montagemountainresorts.com/trails/ (Link 'trailconditions' von der Startseite): eine Tabelle #tgtable mit Spalten TRAIL/STATUS/GROOMED, 36 Zeilen, alles Closed (Dezember, Vorsaison). Lifttabelle gibt es auf der Seite nicht, deshalb allow_no_lifts. Erste Spalte leer (Icon), Name in td 2, Status in td 3."
 }

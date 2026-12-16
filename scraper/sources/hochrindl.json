@@ -1,68 +1,90 @@
 {
- "id": "hochrindl",
- "name": "Hochrindl",
- "osmIDs": [
-  "way/341904961"
- ],
- "url": "https://winter.intermaps.com/hochrindl/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "hochrindl",
+  "name": "Hochrindl",
+  "osmIDs": [
+    "way/341904961"
+  ],
+  "url": "https://winter.intermaps.com/hochrindl/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Hochrindl — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget unter winter.intermaps.com/hochrindl/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 8 Lifte, 11 Pisten, 6 Namensüberdeckung mit OSM."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "4er Sesselbahn Hochrindl": [
+          "4er Sesselbahn Sonnlift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "3 Sonnenabfahrt 1": [
+          "Sonnenabfahrt 1"
+        ],
+        "4 Sonnenabfahrt 2": [
+          "Sonnenabfahrt 2"
+        ],
+        "5 Sonnenabfahrt 3": [
+          "Sonnenabfahrt 3"
+        ],
+        "1 Kruckenabfahrt 1 (FIS Strecke)": [
+          "Kruckenabfahrt 1"
+        ],
+        "2 Kruckenabfahrt 2": [
+          "Kruckenabfahrt 2"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Hochrindl — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget unter winter.intermaps.com/hochrindl/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 8 Lifte, 11 Pisten, 6 Namensüberdeckung mit OSM."
 }

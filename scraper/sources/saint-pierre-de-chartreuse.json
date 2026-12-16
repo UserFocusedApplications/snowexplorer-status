@@ -4,27 +4,83 @@
   "scope": "Le Planolet, Saint-Pierre-de-Chartreuse, Isère, Frankreich — betriebener Sektor des OSM-Winter-Sport-Polygons; die stillgelegten Anlagen am Essarts/La Scia haben keine Tafel",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/549189984"],
+  "osmIDs": [
+    "way/549189984"
+  ],
   "url": "https://ski-planolet.fr/les-pistes-du-planolet/",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "#Tableau_Pistes div.UnePiste",
-      "name": ["div span:nth-child(2)", "text", "(?i)^(t[ée]l[ée].*)$"],
-      "status": ["span[class^='etat-']", "@class", "etat-([a-z]+)"],
-      "open": ["ouverte"],
-      "closed": ["fermee"],
-      "unknown": ["prevision"]
+      "name": [
+        "div span:nth-child(2)",
+        "text",
+        "(?i)^(t[ée]l[ée].*)$"
+      ],
+      "status": [
+        "span[class^='etat-']",
+        "@class",
+        "etat-([a-z]+)"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "fermee"
+      ],
+      "unknown": [
+        "prevision"
+      ],
+      "expand": {
+        "Téléski du Cucheron": [
+          "Cucheron"
+        ],
+        "Téléski du Gaz": [
+          "Gaz"
+        ],
+        "Téléski de la Sauterelle": [
+          "Sauterelle"
+        ],
+        "Téléski du Seuillet": [
+          "Seuillet"
+        ],
+        "Téléski de l'Ecureuil": [
+          "Écureuils"
+        ]
+      }
     },
     "pistes": {
       "rows": "#Tableau_Pistes div.UnePiste",
-      "name": ["div span:nth-child(2)", "text"],
-      "status": ["span[class^='etat-']", "@class", "etat-([a-z]+)"],
-      "open": ["ouverte"],
-      "closed": ["fermee"],
-      "unknown": ["prevision"],
-      "skip": "^t[ée]l[ée]"
+      "name": [
+        "div span:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span[class^='etat-']",
+        "@class",
+        "etat-([a-z]+)"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "fermee"
+      ],
+      "unknown": [
+        "prevision"
+      ],
+      "skip": "^t[ée]l[ée]",
+      "expand": {
+        "Chevreuil": [
+          "Chevreuils"
+        ],
+        "Le Col": [
+          "Col"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

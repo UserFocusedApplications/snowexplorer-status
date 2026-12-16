@@ -18,18 +18,66 @@
       "root": "resorts.[*].lifts",
       "name": "name",
       "status": "status",
-      "open": ["otwarty", "otwarta", "otwarte", "open"],
-      "closed": ["zamknięty", "zamknięta", "zamknięte", "closed"],
-      "unknown": ["w przygotowaniu", "planowane", "planowany"]
+      "open": [
+        "otwarty",
+        "otwarta",
+        "otwarte",
+        "open"
+      ],
+      "closed": [
+        "zamknięty",
+        "zamknięta",
+        "zamknięte",
+        "closed"
+      ],
+      "unknown": [
+        "w przygotowaniu",
+        "planowane",
+        "planowany"
+      ],
+      "expand": {
+        "Patyczak 2": [
+          "Patyczak II"
+        ],
+        "Patyczak 1": [
+          "Patyczak I"
+        ],
+        "Diament 2": [
+          "Diament II"
+        ],
+        "Diament 1": [
+          "Diament I"
+        ],
+        "Bartuś 2": [
+          "Bartuś II"
+        ],
+        "Bartuś 1": [
+          "Bartuś I"
+        ]
+      }
     },
     "pistes": {
       "root": "resorts.[*].lifts.[*].slopes",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["otwarty", "otwarta", "otwarte", "open"],
-      "closed": ["zamknięty", "zamknięta", "zamknięte", "closed"],
-      "unknown": ["w przygotowaniu", "planowane", "planowany"]
+      "open": [
+        "otwarty",
+        "otwarta",
+        "otwarte",
+        "open"
+      ],
+      "closed": [
+        "zamknięty",
+        "zamknięta",
+        "zamknięte",
+        "closed"
+      ],
+      "unknown": [
+        "w przygotowaniu",
+        "planowane",
+        "planowany"
+      ]
     },
     "updated": "updated_at"
   },

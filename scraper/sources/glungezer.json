@@ -1,51 +1,98 @@
 {
- "id": "glungezer",
- "name": "Glungezer",
- "osmIDs": [
-  "relation/6125772"
- ],
- "url": "https://www.glungezerbahn.at/winter/oeffnungszeiten/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "status": [
-    "td i",
-    "@class"
-   ],
-   "open": [
-    "fa-check"
-   ],
-   "closed": [
-    "fa-xmark"
-   ],
-   "rows": "table:has(th:-soup-contains(\"Anlagen\")) tr"
+  "id": "glungezer",
+  "name": "Glungezer",
+  "osmIDs": [
+    "relation/6125772"
+  ],
+  "url": "https://www.glungezerbahn.at/winter/oeffnungszeiten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
   },
-  "pistes": {
-   "name": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "status": [
-    "td i",
-    "@class"
-   ],
-   "open": [
-    "fa-check"
-   ],
-   "closed": [
-    "fa-xmark"
-   ],
-   "rows": "table:has(th:-soup-contains(\"Abfahrten\")) tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Glungezerbahn — Anlagen- und Pistenstatus (Betreiberbericht)",
- "notes": "glungezerbahn.at/winter/oeffnungszeiten: TYPO3-Tabellen mit Spalten Status/Typ/Anlagen|Abfahrten; Status ist ein Icon (<i class='fa-solid fa-check'> offen, fa-xmark zu), Name in der dritten Zelle. Weitere Tabellen (Gastronomie, Infrastruktur) werden ignoriert."
+  "extract": {
+    "lifts": {
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ],
+      "rows": "table:has(th:-soup-contains(\"Anlagen\")) tr",
+      "expand": {
+        "A 10 EUB- Glungezer I": [
+          "Glungezerbahn I"
+        ],
+        "B Kombibahn Glungezer Sektion 2": [
+          "Tulfein Express (Glungezerbahn II)"
+        ],
+        "C 6 SB Schartenkogel Express": [
+          "Schartenkogel-Express"
+        ],
+        "D Halsmarterlift": [
+          "Halsmarterlift"
+        ],
+        "F Halsmarter-Express": [
+          "Halsmarter-Express"
+        ]
+      },
+      "skip": "^(?:E\\ Zauberteppich\\ Halsmarter)$"
+    },
+    "pistes": {
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-xmark"
+      ],
+      "rows": "table:has(th:-soup-contains(\"Abfahrten\")) tr",
+      "expand": {
+        "1 Halsmarterabfahrt": [
+          "Halsmarterabfahrt"
+        ],
+        "1a Familienabfahrt": [
+          "Familienabfahrt"
+        ],
+        "1b Trichterabfahrt": [
+          "Trichterabfahrt"
+        ],
+        "2 FIS-Standardabfahrt": [
+          "FIS Standardabfahrt"
+        ],
+        "4 Tulfeinalm-Abfahrt": [
+          "Tulfeinalm Abfahrt"
+        ],
+        "4a Trainingsstrecke": [
+          "Trainingsstrecke"
+        ],
+        "5 Schäferhüttenabfahrt": [
+          "Schäferhüttenabfahrt"
+        ],
+        "6 Skiweg Schartenkogel": [
+          "Skiweg Schartenkogel"
+        ],
+        "7 Kanonenrohr & Verlängerung": [
+          "Kanonenrohr"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Glungezerbahn — Anlagen- und Pistenstatus (Betreiberbericht)",
+  "notes": "glungezerbahn.at/winter/oeffnungszeiten: TYPO3-Tabellen mit Spalten Status/Typ/Anlagen|Abfahrten; Status ist ein Icon (<i class='fa-solid fa-check'> offen, fa-xmark zu), Name in der dritten Zelle. Weitere Tabellen (Gastronomie, Infrastruktur) werden ignoriert."
 }

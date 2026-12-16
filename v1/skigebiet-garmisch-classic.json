@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:56:46+00:00",
+  "validUntil": "2026-12-23T20:56:46+00:00",
   "source": {
     "name": "Skigebiet Garmisch-Classic",
     "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
@@ -21,10 +21,10 @@
     "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)"
   },
   "counts": {
-    "open": 7,
+    "open": 6,
     "closed": 10,
     "unknown": 0,
-    "total": 17
+    "total": 16
   },
   "lifts": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-4",
-      "name": "Kreuzwankl (8er-Sesselbahn)",
+      "name": "Kreuzwankl Ski Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -77,7 +77,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-6",
-      "name": "Übungslift",
+      "name": "Rimmlermooslift 1",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -85,7 +85,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-7",
-      "name": "Rimmlermoos-Lift I",
+      "name": "Rimmlermooslift 2",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -93,7 +93,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-8",
-      "name": "Rimmlermoos-Lift II",
+      "name": "Kinderland",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -101,14 +101,6 @@
     },
     {
       "id": "skigebiet-garmisch-classic-9",
-      "name": "Zauberteppich Kinderland",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-garmisch-classic-10",
       "name": "Trögllift",
       "status": "open",
       "reportedAt": null,
@@ -116,8 +108,16 @@
       "liftType": null
     },
     {
+      "id": "skigebiet-garmisch-classic-10",
+      "name": "Kandahar-Express",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "skigebiet-garmisch-classic-11",
-      "name": "Kandahar-Express (4er-Sesselbahn)",
+      "name": "Hexenkesselbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -125,7 +125,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-12",
-      "name": "Hexenkesselbahn (2er-Sesselbahn)",
+      "name": "Kreuzeck-Zubringer",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -133,14 +133,6 @@
     },
     {
       "id": "skigebiet-garmisch-classic-13",
-      "name": "Kreuzeckzubringer",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-garmisch-classic-14",
       "name": "Bernadeinlift",
       "status": "closed",
       "reportedAt": null,
@@ -148,15 +140,15 @@
       "liftType": null
     },
     {
-      "id": "skigebiet-garmisch-classic-15",
-      "name": "Längenfelderbahn (2er-Sesselbahn)",
+      "id": "skigebiet-garmisch-classic-14",
+      "name": "Längenfelderbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
-      "id": "skigebiet-garmisch-classic-16",
+      "id": "skigebiet-garmisch-classic-15",
       "name": "Osterfelderkopflift",
       "status": "closed",
       "reportedAt": null,
@@ -194,7 +186,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-p3",
-      "name": "Skiroute Standard-Tonihütte",
+      "name": "Standard-Tonihütten Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -271,7 +263,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-p14",
-      "name": "Kreuzjoch-Hexenkessel Skiweg",
+      "name": "Kreuzjoch-Hexenkessel",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -292,7 +284,7 @@
     },
     {
       "id": "skigebiet-garmisch-classic-p17",
-      "name": "Rimmlermoos",
+      "name": "Rimmlermoos-Abfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -320,14 +312,14 @@
     },
     {
       "id": "skigebiet-garmisch-classic-p21",
-      "name": "Längenfelder-Abfahrt I",
+      "name": "Längenfelder Abfahrt I",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "skigebiet-garmisch-classic-p22",
-      "name": "Längenfelder-Abfahrt II",
+      "name": "Längenfelder Abfahrt II",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -342,6 +334,6 @@
   ],
   "snow": {
     "valleyCm": 0,
-    "mountainCm": 127
+    "mountainCm": 123
   }
 }

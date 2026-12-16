@@ -4,27 +4,103 @@
   "scope": "Südtirol, Italien — Alpin Arena Schnals (Kurzras, Schnalstaler Gletscher, Lazaun)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/542239467"],
+  "osmIDs": [
+    "way/542239467"
+  ],
   "url": "https://www.schnalstal.com/de/schnalstal-suedtirol/live/lifte",
   "pistes_url": "https://www.schnalstal.com/de/schnalstal-suedtirol/live/pisten",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div[data-tab=\"lifte\"] table.opening-hours tbody tr[data-expand-id]",
-      "name": ["th[data-cell-title=\"Lifte:\"]", "text"],
-      "status": ["td[data-cell-title=\"Status:\"]", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "th[data-cell-title=\"Lifte:\"]",
+        "text"
+      ],
+      "status": [
+        "td[data-cell-title=\"Status:\"]",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "Skilift Glocken 1": [
+          "Glocken 1"
+        ],
+        "Skilift Glocken 2": [
+          "Glocken 2"
+        ],
+        "Sessellift Roter Kofel": [
+          "Roter Kofel"
+        ],
+        "Sessellift Teufelsegg": [
+          "Teufelsegg"
+        ],
+        "Sessellift Grawand": [
+          "Grawand"
+        ],
+        "Skilift Finail 1": [
+          "Finail 1"
+        ],
+        "Skilift Finail 2": [
+          "Finail 2"
+        ],
+        "Sessellift Gletschersee 2": [
+          "Gletschersee 2"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-tab=\"pisten\"] table.pisten tbody tr[data-expand-id]",
-      "name": ["th[data-cell-title=\"Piste:\"]", "text"],
-      "status": ["td[data-cell-title=\"Status:\"]", "text"],
-      "kind": ["td[data-cell-title=\"Schwierigkeit:\"]", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "th[data-cell-title=\"Piste:\"]",
+        "text"
+      ],
+      "status": [
+        "td[data-cell-title=\"Status:\"]",
+        "text"
+      ],
+      "kind": [
+        "td[data-cell-title=\"Schwierigkeit:\"]",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "Piste Gletschersee 1": [
+          "S1 Gletschersee 1"
+        ],
+        "Piste Leo Gurschler": [
+          "S3 Leo Gurschler"
+        ],
+        "Piste Hintereis 1": [
+          "Hintereis 1"
+        ],
+        "Piste Hintereis 2": [
+          "Hintereis 2"
+        ],
+        "Talabfahrt - Transhumanz": [
+          "Transhumanz"
+        ],
+        "Piste Hasen-Abfahrt": [
+          "Hasen-Abfahrt"
+        ],
+        "Piste Teufelsegg 2": [
+          "Teufelsegg 2"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Alpin Arena Schnals (schnalstal.com)",

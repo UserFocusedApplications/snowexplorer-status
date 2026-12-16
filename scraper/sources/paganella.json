@@ -4,27 +4,112 @@
   "scope": "Paganella — Andalo, Fai della Paganella, Molveno, Cavedago — Trentino, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/336236243"],
+  "osmIDs": [
+    "way/336236243"
+  ],
   "url": "https://www.paganella.net/it/live/impianti-orari",
   "pistes_url": "https://www.paganella.net/it/live/piste-da-sci",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "table.pg-table > tr",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(4) img", "@src"],
-      "kind": ["td:nth-of-type(5)", "text"],
-      "open": ["icon-open"],
-      "closed": ["icon-closed"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-of-type(5)",
+        "text"
+      ],
+      "open": [
+        "icon-open"
+      ],
+      "closed": [
+        "icon-closed"
+      ],
+      "expand": {
+        "Dosson - Selletta": [
+          "Pian Dosson - Selletta"
+        ],
+        "Laghet - Doss (Campo Scuola Laghet)": [
+          "Laghet - Doss"
+        ],
+        "Teresat (Polo Primi Passi Eskimo)": [
+          "Teresat"
+        ],
+        "Prati di Gaggia - Paganella2": [
+          "Prati di Gaggia - Paganella 2"
+        ],
+        "S.Antonio": [
+          "Sant'Antonio"
+        ],
+        "Meriz (Campo Scuola Rolly Marchi)": [
+          "Meriz"
+        ],
+        "Rindole - Doss de Lava (Campo Scuola Rindole)": [
+          "Rindole - Dos de Leva"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.pg-table:has(td:nth-of-type(9)) > tr",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(4) img", "@src"],
-      "kind": ["td:nth-of-type(5) img", "@title"],
-      "open": ["icon-open"],
-      "closed": ["icon-closed"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-of-type(5) img",
+        "@title"
+      ],
+      "open": [
+        "icon-open"
+      ],
+      "closed": [
+        "icon-closed"
+      ],
+      "expand": {
+        "Skiweg La Rocca": [
+          "La Rocca"
+        ],
+        "Skiweg Dosso Larici": [
+          "Dosso Larici"
+        ],
+        "Malga Zambana (Traliccio)": [
+          "Traliccio"
+        ],
+        "San Antonio 2": [
+          "Sant'Antonio 2"
+        ],
+        "Jana Granda": [
+          "Jana Granda (N)"
+        ],
+        "Raccordo Gallo Cedrone": [
+          "Gallo Cedrone"
+        ],
+        "Raccordo Conca d'Argento": [
+          "Skiweg conca d'argento"
+        ],
+        "San Antonio 1": [
+          "Sant'Antonio 1"
+        ],
+        "Rindole Variante": [
+          "Rindole"
+        ],
+        "Skiweg Nuvola Rossa": [
+          "Nuvola Rossa"
+        ]
+      }
     }
   },
   "license": "Paganella ski area — stato impianti e piste (paganella.net)",

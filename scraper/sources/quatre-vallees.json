@@ -4,26 +4,158 @@
   "scope": "Wallis, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["way/660203241"],
+  "osmIDs": [
+    "way/660203241"
+  ],
   "url": "https://thyon4vallees.ch/en/live",
   "kind": "html",
-  "headers": { "Accept-Language": "en,de;q=0.8" },
+  "headers": {
+    "Accept-Language": "en,de;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".thy_openingSectorBlock_container[id^=thy_collapse-lifts-] .thy_openingItem",
-      "name": [".thy_openingItem_name", "text"],
-      "status": ["i.thy_openingIcon", "@class"],
-      "open": ["thy_openingIcon-open"],
-      "closed": ["thy_openingIcon-close"],
-      "unknown": ["pending"]
+      "name": [
+        ".thy_openingItem_name",
+        "text"
+      ],
+      "status": [
+        "i.thy_openingIcon",
+        "@class"
+      ],
+      "open": [
+        "thy_openingIcon-open"
+      ],
+      "closed": [
+        "thy_openingIcon-close"
+      ],
+      "unknown": [
+        "pending"
+      ],
+      "expand": {
+        "Le Châble-Verbier": [
+          "Châble - Verbier"
+        ],
+        "Barnes Line (Médran 4)": [
+          "Médran 4"
+        ],
+        "Mont Gelé": [
+          "Mont-Gelé"
+        ],
+        "Aviation": [
+          "L'Aviation"
+        ],
+        "Prarion - Plan du Fou": [
+          "Prarion-Plan-du-Fou"
+        ],
+        "Tortin-Col des Gentianes (Mont Fort 1)": [
+          "Tortin - Col des Gentianes"
+        ],
+        "Le Châble-Mayens de Bruson": [
+          "Châble - Mayens de Bruson"
+        ],
+        "Grand Tsai": [
+          "Grand-Tsai"
+        ],
+        "Piguet Galland (TMX Savoleyres)": [
+          "TMX Savoleyres"
+        ],
+        "La Tzoumaz-Savoleyres": [
+          "Tzoumaz",
+          "Savoleyres"
+        ],
+        "Établons": [
+          "Les Etablons"
+        ],
+        "Bambino I": [
+          "Bambino 1"
+        ],
+        "Bambino II": [
+          "Bambino 2"
+        ]
+      }
     },
     "pistes": {
       "rows": ".thy_openingSectorBlock_container[id^=thy_collapse-slops-] .thy_openingItem",
-      "name": [".thy_openingItem_name", "text"],
-      "status": ["i.thy_openingIcon", "@class"],
-      "open": ["thy_openingIcon-open"],
-      "closed": ["thy_openingIcon-close"],
-      "unknown": ["pending"]
+      "name": [
+        ".thy_openingItem_name",
+        "text"
+      ],
+      "status": [
+        "i.thy_openingIcon",
+        "@class"
+      ],
+      "open": [
+        "thy_openingIcon-open"
+      ],
+      "closed": [
+        "thy_openingIcon-close"
+      ],
+      "unknown": [
+        "pending"
+      ],
+      "expand": {
+        "Moulins": [
+          "Les Moulins"
+        ],
+        "Rouge": [
+          "Le Rouge"
+        ],
+        "Esserts": [
+          "Les Esserts"
+        ],
+        "Chaux": [
+          "La Chaux"
+        ],
+        "Route de Médran": [
+          "Rue de Médran"
+        ],
+        "Lacs": [
+          "Lac"
+        ],
+        "Piste des Profs": [
+          "Les Profs"
+        ],
+        "Mont Gelé-Tortin (Grande Journée)": [
+          "Grande Journée"
+        ],
+        "Mont Gelé-Chaux": [
+          "Mt-Gelé - Chaux"
+        ],
+        "Greppon Blanc 1 & 2, partie supérieure": [
+          "Greppon Blanc 1&2 sup."
+        ],
+        "Greppon Blanc 1 & 2, partie inférieure": [
+          "Greppon Blanc 1&2 inf."
+        ],
+        "L'Alpage": [
+          "Alpage"
+        ],
+        "Plan du Fou – Prarion": [
+          "Plan du Fou - Fontaines - Prarion"
+        ],
+        "Tortin-Siviez": [
+          "Tortin - Siviez"
+        ],
+        "Mont Fort": [
+          "Mont-Fort"
+        ],
+        "Ethérolla": [
+          "L'Etherolla"
+        ],
+        "JOC": [
+          "La Joc"
+        ],
+        "Pasay": [
+          "La Pasay"
+        ],
+        "Otanes": [
+          "Les Otanes"
+        ],
+        "Planards": [
+          "Les Planards"
+        ]
+      }
     }
   },
   "license": "Thyon 4 Vallées live bulletin",

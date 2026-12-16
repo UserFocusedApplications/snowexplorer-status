@@ -27,7 +27,31 @@
         "closed",
         "geschlossen",
         "außer Betrieb"
-      ]
+      ],
+      "expand": {
+        "Nasserein-Kinderpark (Übungslift)": [
+          "Übungslift-Nasserein-Kinderpark"
+        ],
+        "Maienseelift I + II": [
+          "Maienseelift I",
+          "Maienseelift II"
+        ],
+        "Bergbahn Lech-Oberlech": [
+          "Bergbahn Lech - Oberlech"
+        ],
+        "Wannenkopfbahn (Übungslift)": [
+          "Wannenkopfbahn"
+        ],
+        "Ski-Schaukel-Falken (Körbersee)": [
+          "Ski-Schaukel-Falken (Körbersee - Falkenkopf)"
+        ],
+        "Ski-Schaukel-Falken (Spielboden)": [
+          "Ski-Schaukel-Falken (Spielboden - Falkenkopf)"
+        ],
+        "Kitzeliftle (Übungslift)": [
+          "Kitzeliftle"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\"lynx-type\":\"slope\".{0,120}?\"title\":\"(?P<name>[^\"]+)\".{0,400}?\"status\":\"(?P<status>[a-z_]+)\"",
@@ -40,7 +64,504 @@
       "closed": [
         "closed",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "50 Zammermoos - St. Anton": [
+          "Zammermoos - St. Anton"
+        ],
+        "52 Kandahar Galzig": [
+          "Kandahar - Galzig"
+        ],
+        "56 Steissbachtal Zufahrt": [
+          "Steißbachtal Zufahrt"
+        ],
+        "53 Seichböden": [
+          "Seichböden"
+        ],
+        "59 Schwarze Wand": [
+          "Schwarze Wand"
+        ],
+        "58 Arlensattel": [
+          "Arlensattel"
+        ],
+        "76 Arlenmähder": [
+          "Arlenmähder"
+        ],
+        "77 Pfannenbach": [
+          "Pfannenbach"
+        ],
+        "92 Vallugagrat": [
+          "Vallugagrat"
+        ],
+        "51 Osthang": [
+          "51"
+        ],
+        "26 Stock": [
+          "Stock"
+        ],
+        "25 Hinterer Stock": [
+          "Hinterer Stock"
+        ],
+        "29 Grün - St. Anton": [
+          "Grün"
+        ],
+        "30 Platti Standard": [
+          "Platti Standard"
+        ],
+        "27 Hopplweg": [
+          "Hoppelweg"
+        ],
+        "28 Mattunbahn Zufahrt": [
+          "Mattunbahn zufahrt"
+        ],
+        "31 Stallmähder - Fang": [
+          "Stallmähder - Fang"
+        ],
+        "33 Nasserein": [
+          "Nasserein"
+        ],
+        "34 Fang": [
+          "Fang"
+        ],
+        "42 Kandahar - Kapall": [
+          "Kandahar-Kapall"
+        ],
+        "43 Fasch": [
+          "Fasch"
+        ],
+        "44 Gstans": [
+          "Gstans"
+        ],
+        "Piste Nasserein-Kinderpark": [
+          "Piste Nasserein - Kinderpark"
+        ],
+        "Piste Übungslifte Gampen I + II": [
+          "Piste Übungslift Gampen I + II"
+        ],
+        "32 Eisfall": [
+          "Skiroute - Eisfall (nur während Rennen präpariert)"
+        ],
+        "40 Mattun": [
+          "Skiroute - Mattun"
+        ],
+        "41 Kapall": [
+          "Skiroute - Kapall"
+        ],
+        "1 Rendl - Talabfahrt": [
+          "Rendl Talabfahrt"
+        ],
+        "2 Tobel": [
+          "Tobel"
+        ],
+        "6 Gampberg": [
+          "Gampberg"
+        ],
+        "5 Gampberg Direkte": [
+          "Gampberg Direkte"
+        ],
+        "9 Übungswiese": [
+          "Übungswiese"
+        ],
+        "11 Salzböden": [
+          "Salzböden"
+        ],
+        "12 Stanton Speed": [
+          "Stanton Speed"
+        ],
+        "14 Riffel 1": [
+          "Riffel"
+        ],
+        "15 Riffelkar": [
+          "Riffelkar"
+        ],
+        "13 Wasserloch": [
+          "Wasserloch"
+        ],
+        "3 Wannele": [
+          "Skiroute - Wannele"
+        ],
+        "7 Restauranthang": [
+          "Skiroute - Restauranthang"
+        ],
+        "10 Maass": [
+          "Skiroute - Maass"
+        ],
+        "16 Riffelscharte": [
+          "Skiroute - Riffelscharte"
+        ],
+        "103 Mittelstation–Rauz-Stuben": [
+          "Mittelstation - Rauz - Stuben"
+        ],
+        "102 Rauztobel": [
+          "Rauztobel"
+        ],
+        "104 Mittelstation - Passage - Stuben": [
+          "Mittelstation - Passage - Stuben"
+        ],
+        "105 Seelehang": [
+          "Seelehang"
+        ],
+        "107 Sonnleiten": [
+          "Sonnleiten"
+        ],
+        "106 Albona": [
+          "Albona Nord"
+        ],
+        "100 Valfagehr": [
+          "Valfagehr"
+        ],
+        "101 Pfannenköpfe": [
+          "Skiroute 101 - Pfannenköpfe"
+        ],
+        "55 Steissbachtal": [
+          "Steißbachtal"
+        ],
+        "57 Steissbachtal Arlenrain": [
+          "Steißbachtal Arlenrain"
+        ],
+        "63 Osthang Einfahrt": [
+          "Osthang Einfahrt"
+        ],
+        "61 Tanzböden": [
+          "Tanzböden"
+        ],
+        "62 Tanzböden Direkte": [
+          "Tanzböden Direkte"
+        ],
+        "64 St. Christoph": [
+          "St. Christoph"
+        ],
+        "65 Maiensee": [
+          "Maiensee"
+        ],
+        "60 Skiweg Tanzböden": [
+          "Skiweg Tanzböden"
+        ],
+        "78 Ulmerhütte": [
+          "Ulmer Hütte"
+        ],
+        "80 Innere Schweinströge": [
+          "Innere Schweinströge"
+        ],
+        "85 Valfagehrjoch": [
+          "Valfagehrjoch"
+        ],
+        "54 Oberloch": [
+          "Oberloch"
+        ],
+        "91 Knoppenkar": [
+          "Skiroute - Knoppenkar"
+        ],
+        "66 Arlbergpassroute": [
+          "Skiroute - Arlbergpassroute"
+        ],
+        "75 Arlbergfilmrinne": [
+          "Skiroute - Arlbergfilmrinne"
+        ],
+        "4 Tobelroute": [
+          "Skiroute - Tobelroute"
+        ],
+        "108 Direktzufahrt Albona": [
+          "Direktzufahrt Albona"
+        ],
+        "145 Muggengrat - Zürsersee": [
+          "Muggengrat - Zürsersee"
+        ],
+        "157 Seekopf Standard": [
+          "Seekopf Standard"
+        ],
+        "159 Madlochalm": [
+          "Madlochalm"
+        ],
+        "123 Familienabfahrt": [
+          "Familienabfahrt"
+        ],
+        "200 Kriegeralpe-Oberlech-Lech": [
+          "Kriegeralpe-Oberlech-Lech"
+        ],
+        "201 Schlegelkopf-Rud Alpe-Lech": [
+          "Schlegelkopf - Rudalpe - Lech"
+        ],
+        "239 zur Hasensprungbahn": [
+          "Zur Hasensprungbahn"
+        ],
+        "235 Mohnenmähder": [
+          "Mohnenmähder"
+        ],
+        "180 Monzabonsee": [
+          "Monzabonsee"
+        ],
+        "185 Schüttboden-Zürs": [
+          "Schüttboden - Zürs"
+        ],
+        "126 Obere Familienabfahrt": [
+          "Obere Familienabfahrt"
+        ],
+        "220 Furka-Steinmähder": [
+          "Furka-Steinmähder"
+        ],
+        "238 Hasensprung": [
+          "Hasenspung"
+        ],
+        "237 Seeli": [
+          "Seeli"
+        ],
+        "210 Grubenalpe-Oberlech-Lech": [
+          "Grubenalpe-Oberlech-Lech"
+        ],
+        "212 Schlosskopf-Lech": [
+          "Schlosskopf-Lech"
+        ],
+        "120 Hexenboden Standard": [
+          "Hexenboden Standard"
+        ],
+        "144 Muggengrat - Täli": [
+          "Muggengrat - Täli"
+        ],
+        "165 Madloch - Zürsersee": [
+          "Skiroute - Madloch - Zürsersee"
+        ],
+        "151 Jazzi": [
+          "Jazzi"
+        ],
+        "153 Mähder": [
+          "Mähder"
+        ],
+        "156 Linherabfahrt": [
+          "Linheraabfahrt"
+        ],
+        "158 Hohe Standard": [
+          "Hohe Standard"
+        ],
+        "121 Tonisböden": [
+          "Tonisböden"
+        ],
+        "122 Pazieltal": [
+          "Pazieltal"
+        ],
+        "208 Waldabfahrt-Oberlech": [
+          "Waldabfahrt-Oberlech"
+        ],
+        "236 Michischuss": [
+          "Michischuss"
+        ],
+        "125 Hexenboden Direkte": [
+          "Hexenboden Direkte"
+        ],
+        "223 Steinmähder": [
+          "Steinmähder"
+        ],
+        "227 Speed Sulzen": [
+          "Speed Sulzen"
+        ],
+        "228 Furkamähder": [
+          "Furkamähder"
+        ],
+        "134 Balmen": [
+          "Balmen"
+        ],
+        "137 Zwischenabfahrt": [
+          "Zwischenabfahrt"
+        ],
+        "154 Sonnenberg": [
+          "Sonnenberg"
+        ],
+        "171 Rinderhütte": [
+          "Skiroute - Rinderhütte"
+        ],
+        "170 Madloch - Zug": [
+          "Madloch - Zug"
+        ],
+        "209 Slalomhang": [
+          "Slalomhang"
+        ],
+        "215 Langerzug": [
+          "Langer Zug"
+        ],
+        "182 Rossgraben": [
+          "Skiroute - Rossgraben (grooming occasionally)"
+        ],
+        "216 Tannegg": [
+          "Tannegg - Kriegeralpe"
+        ],
+        "203 Osthang": [
+          "Skiroute - Osthang"
+        ],
+        "204 Nordhang": [
+          "Skiroute - Nordhang"
+        ],
+        "221 Liezen": [
+          "Skiroute - Liezen"
+        ],
+        "222 Furkawang": [
+          "Skiroute - Furkawang"
+        ],
+        "129 Tobelmähder": [
+          "Skiroute - Tobelmähder"
+        ],
+        "173 Madloch - Lech": [
+          "Madloch-Lech"
+        ],
+        "211 Schlosskopf": [
+          "Skiroute - Schlosskopf"
+        ],
+        "242 Muttamahd": [
+          "Skiroute - Muttamahd (grooming occasionally)"
+        ],
+        "139 Ochsenboden": [
+          "Skiroute - Ochsenboden"
+        ],
+        "155 Seekopf Run": [
+          "Skiroute - Seekopf Run"
+        ],
+        "241 Bergeralpe": [
+          "Skiroute - Bergeralpe (grooming occasionally)"
+        ],
+        "136 Skiweg Trittkopf": [
+          "Skiroute - Skiweg Trittkopf"
+        ],
+        "135 Hübner Hang": [
+          "Skiroute - Hübner Hang"
+        ],
+        "202 Südhang": [
+          "Südhang"
+        ],
+        "160 Wiesele": [
+          "Skiroute - Wiesele"
+        ],
+        "207 Hinterwies-Rud Alpe": [
+          "Hinterwies - Rudalpe"
+        ],
+        "243 Weibermahd": [
+          "Weibermahd"
+        ],
+        "183 Kurtschuss": [
+          "Kurtschuss"
+        ],
+        "184 Schüttboden": [
+          "Schüttboden"
+        ],
+        "127 Trittalp": [
+          "Trittalp"
+        ],
+        "128 Übungshang": [
+          "Übungshang"
+        ],
+        "138 Skiweg Ochsenboden": [
+          "Skiroute - Skiweg Ochsenboden"
+        ],
+        "181 Steinmännle": [
+          "Steinmännle"
+        ],
+        "218 Flühen": [
+          "Flühen"
+        ],
+        "226 Geißrück": [
+          "Skiroute - Geißrück (grooming occasionally)"
+        ],
+        "140 Balmen unten": [
+          "Balmen unten"
+        ],
+        "251 Salober": [
+          "Salober"
+        ],
+        "252 Flühli": [
+          "Flühli"
+        ],
+        "253 Ochsakopf": [
+          "Ochsakopf"
+        ],
+        "255 Körbersee": [
+          "Körbersee"
+        ],
+        "257 Spielboden": [
+          "Spielboden"
+        ],
+        "258 Auenfeld (Anschluss Lech Zürs)": [
+          "Auenfeld"
+        ],
+        "262 Gamssprung": [
+          "Gamssprung"
+        ],
+        "259 Sunnamahd": [
+          "Sunnamahd"
+        ],
+        "260 Kuchl": [
+          "Kuchl"
+        ],
+        "261 Kuchl + Körb": [
+          "Kuchl + Körb"
+        ],
+        "291 Bremstel": [
+          "Bremstel"
+        ],
+        "292 Karhorn": [
+          "Karhorn"
+        ],
+        "294 Hochalpe": [
+          "Hochalpe"
+        ],
+        "267 Wartherhorn": [
+          "Wartherhorn"
+        ],
+        "274 Rennstrecke Wartherhorn": [
+          "Rennstrecke Wartherhorn"
+        ],
+        "268 Graueggen": [
+          "Graueggen"
+        ],
+        "276 Steffisfall": [
+          "Steffisfall"
+        ],
+        "275 Kleinhörnle": [
+          "Kleinhörnle"
+        ],
+        "270 Luchere": [
+          "Luchere"
+        ],
+        "266 Wannenkopf": [
+          "Wannenkopf"
+        ],
+        "285 Stapf": [
+          "Stapf"
+        ],
+        "283 Walserschuss": [
+          "Walserschuss"
+        ],
+        "281 Holzboden": [
+          "Holzboden"
+        ],
+        "282 Jägeralpe": [
+          "Jägeralpe"
+        ],
+        "290 Abfahrt Warth": [
+          "Abfahrt Warth"
+        ],
+        "302 Walserstutz": [
+          "Skiroute - Walserstutz"
+        ],
+        "303 Wolfegg": [
+          "Skiroute - Wolfegg"
+        ],
+        "304 Bildegg": [
+          "Skiroute - Bildegg"
+        ],
+        "308 Falken": [
+          "Skiroute - Falken"
+        ],
+        "309 Älpele (Dorf Schröcken)": [
+          "Skiroute - Älpele (Dorfabfahrt Schröcken)"
+        ],
+        "269 Dorfabfahrt": [
+          "Dorfabfahrt"
+        ],
+        "310 Nesslegg - Schröcken": [
+          "Skiroute - Nesslegg - Schröcken"
+        ],
+        "67 Bachseite": [
+          "Bachseite"
+        ]
+      }
     }
   },
   "license": "Ski Arlberg live status (intermaps data feed behind the official skiarlberg.at live pages)",

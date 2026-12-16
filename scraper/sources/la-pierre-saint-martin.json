@@ -45,7 +45,24 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Arlas.": [
+          "Arlas"
+        ],
+        "Contrebandier": [
+          "Contrebandiers"
+        ],
+        "Sapins.": [
+          "Sapins"
+        ],
+        "Les Marmottes": [
+          "Marmottes"
+        ],
+        "Les Oursons": [
+          "Oursons"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -73,7 +90,45 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Colchiques": [
+          "Colchique"
+        ],
+        "Bd des Myrtilles": [
+          "Boulevard des Myrtilles"
+        ],
+        "Bd des Pyrenees": [
+          "Boulevard des Pyrénées"
+        ],
+        "Grand Tetras": [
+          "Le Grand Tétras"
+        ],
+        "Palombes": [
+          "Les Palombes"
+        ],
+        "Lagopedes": [
+          "Les Lagopèdes"
+        ],
+        "Noire": [
+          "La Noire"
+        ],
+        "Family Park": [
+          "FamilyPark"
+        ],
+        "Piou piou": [
+          "PiouPiou"
+        ],
+        "Pitchouns": [
+          "Pitchoun"
+        ],
+        "Sapins": [
+          "Les Sapins"
+        ],
+        "Youpiiste": [
+          "YouPiste"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – La Pierre Saint-Martin",

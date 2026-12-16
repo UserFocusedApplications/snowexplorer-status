@@ -30,7 +30,34 @@
       ],
       "closed": [
         "dot--closed"
-      ]
+      ],
+      "expand": {
+        "Kreuzwankl (8er-Sesselbahn)": [
+          "Kreuzwankl Ski Express"
+        ],
+        "Rimmlermoos-Lift I": [
+          "Rimmlermooslift 1"
+        ],
+        "Rimmlermoos-Lift II": [
+          "Rimmlermooslift 2"
+        ],
+        "Zauberteppich Kinderland": [
+          "Kinderland"
+        ],
+        "Kandahar-Express (4er-Sesselbahn)": [
+          "Kandahar-Express"
+        ],
+        "Hexenkesselbahn (2er-Sesselbahn)": [
+          "Hexenkesselbahn"
+        ],
+        "Kreuzeckzubringer": [
+          "Kreuzeck-Zubringer"
+        ],
+        "Längenfelderbahn (2er-Sesselbahn)": [
+          "Längenfelderbahn"
+        ]
+      },
+      "skip": "^(?:Übungslift)$"
     },
     "pistes": {
       "rows": "section[aria-labelledby$=\"garmisch-classic-slopes\"] li.status-list__row",
@@ -48,7 +75,24 @@
       ],
       "closed": [
         "dot--closed"
-      ]
+      ],
+      "expand": {
+        "Skiroute Standard-Tonihütte": [
+          "Standard-Tonihütten Abfahrt"
+        ],
+        "Kreuzjoch-Hexenkessel Skiweg": [
+          "Kreuzjoch-Hexenkessel"
+        ],
+        "Rimmlermoos": [
+          "Rimmlermoos-Abfahrt"
+        ],
+        "Längenfelder-Abfahrt I": [
+          "Längenfelder Abfahrt I"
+        ],
+        "Längenfelder-Abfahrt II": [
+          "Längenfelder Abfahrt II"
+        ]
+      }
     }
   },
   "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)",

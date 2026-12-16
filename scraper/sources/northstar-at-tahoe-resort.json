@@ -4,25 +4,71 @@
   "scope": "Kalifornien, USA",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/7095958"],
+  "osmIDs": [
+    "relation/7095958"
+  ],
   "url": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "The Big Easy Quad": [
+          "The Big Easy"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "The Camp Glade": [
+          "Camp Glade"
+        ],
+        "Axe Handle": [
+          "Ax Handle"
+        ],
+        "Spring Board": [
+          "Springboard"
+        ],
+        "Wood Cutter": [
+          "Woodcutter"
+        ],
+        "Upper Main St.": [
+          "Upper Main Street"
+        ]
+      }
     }
   },
   "license": "Northstar California lift and terrain status",

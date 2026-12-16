@@ -4,26 +4,348 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/3545276"],
+  "osmIDs": [
+    "relation/3545276"
+  ],
   "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".prl__accordion-body--padding-less .prl__state-table-body > .prl__state-table-item:nth-child(1) .prl__state-track-item",
-      "name": [".prl__state-track-label-container span", "text"],
-      "status": [".prl__state-track-tag .tag", "text"],
-      "open": ["ouvert"],
-      "closed": ["ferme", "hors saison"],
-      "unknown": ["prevision"]
+      "name": [
+        ".prl__state-track-label-container span",
+        "text"
+      ],
+      "status": [
+        ".prl__state-track-tag .tag",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "ferme",
+        "hors saison"
+      ],
+      "unknown": [
+        "prevision"
+      ],
+      "expand": {
+        "Altiport.": [
+          "Altiport"
+        ],
+        "Ariondaz.": [
+          "Ariondaz"
+        ],
+        "Bellecôte.": [
+          "Bellecôte"
+        ],
+        "Belvédère.": [
+          "Belvédère"
+        ],
+        "Biollay.": [
+          "Biollay"
+        ],
+        "Bouc Blanc.": [
+          "Bouc Blanc"
+        ],
+        "Chanrossa.": [
+          "Chanrossa"
+        ],
+        "Chapelets.": [
+          "Chapelets"
+        ],
+        "Chenus.": [
+          "Chenus"
+        ],
+        "Cospillot.": [
+          "Cospillot"
+        ],
+        "Dou des Lanches.": [
+          "Dou des Lanches"
+        ],
+        "Grandes Combes.": [
+          "Grandes Combes"
+        ],
+        "Granges.": [
+          "Granges"
+        ],
+        "Gros Murger": [
+          "TKD Gros Murger"
+        ],
+        "Jardin Alpin.": [
+          "Jardin Alpin"
+        ],
+        "Marmottes.": [
+          "Marmottes"
+        ],
+        "Petit Moriond.": [
+          "Petit Moriond"
+        ],
+        "Petite Bosse.": [
+          "Petite Bosse"
+        ],
+        "Plantrey.": [
+          "Plantrey"
+        ],
+        "Pralong.": [
+          "Pralong"
+        ],
+        "Roc Merlet.": [
+          "Roc Merlet"
+        ],
+        "Roc Mugnier.": [
+          "Roc Mugnier"
+        ],
+        "Signal.": [
+          "Signal"
+        ],
+        "Sources.": [
+          "Sources"
+        ],
+        "Stade Tania.": [
+          "Stade Tania"
+        ],
+        "Suisses.": [
+          "Suisses"
+        ],
+        "Tovets.": [
+          "Tovets"
+        ],
+        "Verdons.": [
+          "Verdons"
+        ],
+        "Aigle.": [
+          "Aigle"
+        ],
+        "Dent Burgin": [
+          "Dent de Burgin"
+        ],
+        "Doron..": [
+          "Doron"
+        ],
+        "Mûres Rouges.": [
+          "Mures Rouges"
+        ],
+        "Saulire 1": [
+          "Saulire Express 1"
+        ],
+        "Saulire 2": [
+          "Saulire Express 2"
+        ],
+        "JARDIN ENFANTS": [
+          "Jardin d'Enfants"
+        ],
+        "3 Vallées.": [
+          "3 Vallées"
+        ],
+        "Boismint.": [
+          "Boismint"
+        ],
+        "Bouchet.": [
+          "Bouchet"
+        ],
+        "Cairn.": [
+          "Cairn"
+        ],
+        "Campagnols.": [
+          "Campagnols"
+        ],
+        "Cascades.": [
+          "Cascades"
+        ],
+        "Lac Blanc.": [
+          "Lac Blanc"
+        ],
+        "Moraine.": [
+          "Moraine"
+        ],
+        "Moutière.": [
+          "Moutière"
+        ],
+        "Musaraigne.": [
+          "Musaraigne"
+        ],
+        "Orelle Caron": [
+          "Télécabine d'Orelle-Caron"
+        ],
+        "Peyron.": [
+          "Peyron"
+        ],
+        "Plan de l'Eau.": [
+          "Plan de l'Eau"
+        ],
+        "Plein Sud.": [
+          "Plein Sud"
+        ],
+        "Portette.": [
+          "Portette"
+        ],
+        "Péclet": [
+          "Funitel Péclet"
+        ]
+      }
     },
     "pistes": {
       "rows": ".prl__accordion-body--padding-less .prl__state-table-body > .prl__state-table-item:nth-child(2) .prl__state-track-item",
-      "name": [".prl__state-track-label-container span", "text"],
-      "status": [".prl__state-track-tag .tag", "text"],
-      "open": ["ouvert"],
-      "closed": ["ferme", "hors saison"],
-      "unknown": ["prevision"]
+      "name": [
+        ".prl__state-track-label-container span",
+        "text"
+      ],
+      "status": [
+        ".prl__state-track-tag .tag",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "ferme",
+        "hors saison"
+      ],
+      "unknown": [
+        "prevision"
+      ],
+      "expand": {
+        "Amoureux": [
+          "Boulevard des Amoureux"
+        ],
+        "Américain": [
+          "Américains"
+        ],
+        "Boix Vives": [
+          "Boix-Vives"
+        ],
+        "Combe Saulire": [
+          "Combe de la Saulire"
+        ],
+        "Eclipse": [
+          "L'Éclipse"
+        ],
+        "M": [
+          "Piste M"
+        ],
+        "Moriond - Natural Canyon": [
+          "Natural Canyon"
+        ],
+        "Moriond - Western Ski Park": [
+          "Western Ski Park"
+        ],
+        "Murette": [
+          "Murettes"
+        ],
+        "Petite Bosse": [
+          "Petites Bosses"
+        ],
+        "Saint Bon": [
+          "Saint-Bon"
+        ],
+        "Stade Emile Allais": [
+          "Stade de Slalom Emile Allais"
+        ],
+        "Vizelle-Creux": [
+          "Vizelle - Creux"
+        ],
+        "Boulevard Loze": [
+          "Boulevard de la Loze"
+        ],
+        "Bouvreuil Bleue": [
+          "Bouvreuil bleu"
+        ],
+        "Bumpy Run - Bump'N'Jump": [
+          "Bumpy Run"
+        ],
+        "Combe Tougnète": [
+          "Combe de Tougnète"
+        ],
+        "Couloir Tournier Vertical Xperience": [
+          "Couloir Tournier"
+        ],
+        "Little Himalaya": [
+          "Little Himalaya (Yeti Park)"
+        ],
+        "Snowpark - Boardercross": [
+          "Boardercross"
+        ],
+        "Speedy Run - Bump'N'Jump": [
+          "Speedy Run"
+        ],
+        "BD Guri": [
+          "Boulevard Gury"
+        ],
+        "BD Sunny": [
+          "Boulevard du Sunny"
+        ],
+        "Bd Becca": [
+          "Boulevard de la Becca"
+        ],
+        "Bd Doron": [
+          "Boulevard du Doron"
+        ],
+        "Bd Echauds": [
+          "Boulevard des Echauds"
+        ],
+        "Bd France": [
+          "Boulevard du France"
+        ],
+        "Bd Girauds": [
+          "Boulevard des Girauds"
+        ],
+        "Bd Lance": [
+          "Boulevard de la Lance"
+        ],
+        "Bd Masse": [
+          "Boulevard de la Masse"
+        ],
+        "Bd Tête": [
+          "Boulevard de la Tête"
+        ],
+        "Chemin Vallons": [
+          "Chemin des Vallons"
+        ],
+        "Fred Covili": [
+          "Fréderic Covili"
+        ],
+        "Lac Combes": [
+          "Lac des Combes"
+        ],
+        "Liberty Ride Riondaz": [
+          "Liberty Ride La Riondaz"
+        ],
+        "Arolle": [
+          "Arolles"
+        ],
+        "Bd Goitschel": [
+          "Boulevard Goitschel"
+        ],
+        "Bd Rosaël": [
+          "Boulevard Rosaël"
+        ],
+        "Bd Téléphérique": [
+          "Boulevard du Téléphérique"
+        ],
+        "Croix d'Antide": [
+          "La croix d'Antide"
+        ],
+        "Lauzes": [
+          "Boulevard Lauzes"
+        ],
+        "SkiCross Jean Fred Chapuis": [
+          "Skicross Jean-Fred Chapuis"
+        ],
+        "Traversée Montaulever VT": [
+          "Traversée de Montaulever"
+        ],
+        "Traversée des 2 Lacs": [
+          "Traversée Deux Lacs"
+        ],
+        "Val Tho": [
+          "La Val Tho"
+        ]
+      }
     }
   },
   "license": "Les 3 Vallées live opening page",

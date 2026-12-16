@@ -4,30 +4,99 @@
   "scope": "Abruzzo, Italien — Campo Imperatore (L'Aquila), Altopiano di Campo Imperatore, Parco Nazionale del Gran Sasso e Monti della Laga",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/1442304111"],
+  "osmIDs": [
+    "way/1442304111"
+  ],
   "url": "https://www.ilgransasso.it/piste-e-impianti/",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.gransassoimpianti tbody tr",
-      "name": ["td:first-child", "text"],
-      "status": ["td:last-child", "text"],
-      "kind": ["td:first-child", "@class", "\\b(funivia|seggiovia)\\b"],
-      "open": ["aperta", "aperto", "in funzione", "funzionante"],
-      "closed": ["chiusa", "chiuso", "sospesa", "sospeso", "inattiva", "inattivo"],
-      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "kind": [
+        "td:first-child",
+        "@class",
+        "\\b(funivia|seggiovia)\\b"
+      ],
+      "open": [
+        "aperta",
+        "aperto",
+        "in funzione",
+        "funzionante"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso",
+        "sospesa",
+        "sospeso",
+        "inattiva",
+        "inattivo"
+      ],
+      "unknown": [
+        "in apertura",
+        "in preparazione",
+        "prevista",
+        "da definire"
+      ],
+      "expand": {
+        "Funivia del Gran Sasso D’Italia": [
+          "Funivia del Gran Sasso d'Italia"
+        ],
+        "Seggiovia Esaposto Fontari": [
+          "Fontari"
+        ],
+        "Seggiovia Quadriposto Scindarella": [
+          "Scindarella"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.gransassopiste tbody tr",
-      "name": ["td:first-child", "text"],
-      "status": ["td:last-child", "text"],
-      "kind": ["td img", "@src", "difficult-([a-z]+)\\.png"],
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "kind": [
+        "td img",
+        "@src",
+        "difficult-([a-z]+)\\.png"
+      ],
       "skip": "snow ?park",
-      "open": ["aperta", "aperto", "in funzione", "funzionante"],
-      "closed": ["chiusa", "chiuso", "sospesa", "sospeso", "inattiva", "inattivo"],
-      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+      "open": [
+        "aperta",
+        "aperto",
+        "in funzione",
+        "funzionante"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso",
+        "sospesa",
+        "sospeso",
+        "inattiva",
+        "inattivo"
+      ],
+      "unknown": [
+        "in apertura",
+        "in preparazione",
+        "prevista",
+        "da definire"
+      ]
     }
   },
   "license": "Resort's own report — Centro Turistico del Gran Sasso S.p.A. (ilgransasso.it), pagina «Piste e impianti»",

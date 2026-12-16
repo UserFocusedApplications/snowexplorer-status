@@ -4,27 +4,110 @@
   "scope": "Krødsherad, Buskerud, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["relation/15436046"],
+  "osmIDs": [
+    "relation/15436046"
+  ],
   "url": "https://www.norefjell.com/skibakker",
   "kind": "html",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.row.w--lift-list > div.col-6",
-      "name": ["h4", "text"],
-      "status": ["span", "text"],
-      "open": ["åpen", "åpent", "åpne", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "åpent",
+        "åpne",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "Vinkelheisen (B)": [
+          "Vinkelheisen"
+        ],
+        "Turistheisen (C)": [
+          "Turistheisen"
+        ],
+        "Tilbringerheisen (D)": [
+          "Tilbringerheisen"
+        ],
+        "Fjellheisen (E)": [
+          "Fjellheisen"
+        ],
+        "Tosetern (F)": [
+          "Toseter"
+        ],
+        "Fjellekspressen (G)": [
+          "Fjellekspressen"
+        ],
+        "Ravnåsheisen (H)": [
+          "Ravnåsheisen"
+        ],
+        "Storebelte (I1)": [
+          "Storebelte"
+        ],
+        "Lillebelte (I2)": [
+          "Lillebelte"
+        ],
+        "Bøseterheisen (J)": [
+          "Bøseterheisen"
+        ],
+        "Olaheisen (K)": [
+          "Olaheisen"
+        ],
+        "Nedre Bøseterheis (L)": [
+          "Nedre Bøseterheis"
+        ],
+        "Hotellheisen (M)": [
+          "Hotellheisen"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.row.w--slope-list > div.col-6",
-      "name": ["h4", "text"],
-      "status": ["span", "text"],
-      "open": ["åpen", "åpent", "åpne", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        "span",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "åpent",
+        "åpne",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ]
     }
   },
   "license": "Norefjell Skisenter – skibakker og heiser (operatørens egen status, levert av fnugg.no)",

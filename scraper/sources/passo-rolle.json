@@ -1,28 +1,46 @@
 {
- "id": "passo-rolle",
- "name": "Passo Rolle",
- "osmIDs": [
-  "way/542230189"
- ],
- "url": "https://www.sanmartino.com/en/lifts-and-slopes-live-info/ski-slopes-open",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(3) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Passo Rolle — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.sanmartino.com/en/lifts-and-slopes-live-info/ski-slopes-open. 42 Statuszeilen, 13 Namensueberdeckung."
+  "id": "passo-rolle",
+  "name": "Passo Rolle",
+  "osmIDs": [
+    "way/542230189"
+  ],
+  "url": "https://www.sanmartino.com/en/lifts-and-slopes-live-info/ski-slopes-open",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(3) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "expand": {
+        "Ferrari II": [
+          "Ferrari"
+        ],
+        "Rolle I": [
+          "Rolle"
+        ],
+        "Castellazzo 3": [
+          "Castellazzo"
+        ],
+        "Fiamme Gialle": [
+          "Unnamed lift"
+        ],
+        "Paradiso I": [
+          "Paradiso"
+        ]
+      },
+      "skip": "^(?:Ski\\ slope)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Passo Rolle — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.sanmartino.com/en/lifts-and-slopes-live-info/ski-slopes-open. 42 Statuszeilen, 13 Namensueberdeckung."
 }

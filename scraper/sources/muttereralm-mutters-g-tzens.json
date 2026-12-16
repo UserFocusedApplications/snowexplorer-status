@@ -1,66 +1,67 @@
 {
- "id": "muttereralm-mutters-g-tzens",
- "name": "Muttereralm - Mutters/Götzens",
- "osmIDs": [
-  "way/539205777"
- ],
- "url": "https://www.muttereralm.at/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "a",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.row"
-  }
- },
- "zero_open_ok": true,
- "license": "Muttereralm - Mutters/Götzens — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.muttereralm.at/. 1 Statuszeilen, 2 Namensueberdeckung."
+  "id": "muttereralm-mutters-g-tzens",
+  "name": "Muttereralm - Mutters/Götzens",
+  "osmIDs": [
+    "way/539205777"
+  ],
+  "url": "https://www.muttereralm.at/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "a",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.row",
+      "skip": "^(?:ENTDECKEN\\ SIE\\ MEHR\\ GEBIETE\\ DER\\ TMR\\-FAMILIE\\ Muttereralm\\ \\(AT\\)\\ Muttereralm\\ \\(AT\\)\\ Špindl\\ \\(CZ\\)\\ Špindl\\ \\(CZ\\)\\ Ještěd\\ \\(CZ\\)\\ Ještěd\\ \\(CZ\\)\\ Vysoké\\ Tatry\\ \\(SK\\)\\ Vysoké\\ Tatry\\ \\(SK\\)\\ Jasná\\ \\(SK\\)\\ Jasná\\ \\(SK\\)\\ Szczyrk\\ \\(PL\\)\\ Szczyrk\\ Ostravice\\ \\(CZ\\)\\ Ostravice\\ \\(CZ\\)\\ Kaskáda\\ \\(CZ\\)\\ Kaskáda\\ \\(CZ\\)\\ Legendia\\ \\(PL\\)\\ Legendia\\ \\(PL\\)\\ Bešeňová\\ \\(SK\\)\\ Bešeňová\\ \\(SK\\)\\ Tatralandia\\ \\(SK\\)\\ Tatralandia\\ \\(SK\\)|Informationen\\ Webcams\\ Parken\\ Anreise\\ Öffnungszeiten\\ Winter\\ Winter\\ auf\\ der\\ Muttereralm\\ Preise\\ Snowpark\\ Skifahren\\ Events\\ Events\\ 2026/2027\\ Family\\ Winter\\ Day\\ Hochzeit\\ Gastronomie\\ Erlebnisrestaurant\\ ZuMutBar\\ Siglu\\ Sommer\\ Sommer\\ auf\\ der\\ Muttereralm\\ Familie\\ \\&\\ Spielplatz\\ Mountaincarts\\ Bikepark\\ Bikepark\\ INFORMATION\\ GRAVITY\\ CARD\\ BIKESCHULEN\\ \\&\\ GUIDES\\ BIKEVERLEIH\\ \\&\\ REPARATUREN\\ Gopass|MEHR\\ VON\\ DER\\ MUTTERERALM\\ JOBS\\ Rodeln\\ GOPASS|PISTENPLAN\\ PISTENPLAN|Preise\\ Preise|Social\\ Wall\\ @muttereralm\\ Innsbruck\\ Muttereralm|Social\\ Wall\\ @muttereralm\\ Innsbruck\\ Muttereralm\\ MUTTERERALM\\ INNSBRUCK\\ Nockhofweg\\ 40\\ 6162\\ Mutters\\ Tirol\\ \\-\\ Austria\\ Phone\\ \\+43\\ 512\\ 54\\ 83\\ 30\\ office@muttereralm\\.at|Winter\\ auf\\ der\\ Muttereralm\\ Winter\\ auf\\ der\\ Muttereralm|©\\ 2005\\ \\-\\ 2026\\ Tatry\\ mountain\\ resorts,\\ a\\.s\\.\\ Webdesign\\ ,\\ PPC\\ ›\\ Netsuccess\\.sk)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Muttereralm - Mutters/Götzens — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.muttereralm.at/. 1 Statuszeilen, 2 Namensueberdeckung."
 }

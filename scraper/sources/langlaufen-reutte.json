@@ -1,66 +1,118 @@
 {
- "id": "langlaufen-reutte",
- "name": "Langlaufen Reutte",
- "osmIDs": [
-  "relation/19391886"
- ],
- "url": "https://www.reutte.com/live-info",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.info",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.report-item"
-  }
- },
- "zero_open_ok": true,
- "license": "Langlaufen Reutte — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.reutte.com/live-info. 49 Statuszeilen, 16 Namensueberdeckung."
+  "id": "langlaufen-reutte",
+  "name": "Langlaufen Reutte",
+  "osmIDs": [
+    "relation/19391886"
+  ],
+  "url": "https://www.reutte.com/live-info",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.info",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.report-item",
+      "expand": {
+        "Waldrastlift Geschlossen zur Karte": [
+          "Waldrast"
+        ]
+      },
+      "skip": "^(?:Mittelstation\\ Hahnenkammbahn\\ Höfen\\ Geschlossen\\ •\\ öffnet\\ Donnerstag\\ 08:30\\ zur\\ Karte)$"
+    },
+    "pistes": {
+      "expand": {
+        "#01 Loipe Rundkurs Ranzental Gesperrt zur Karte": [
+          "Loipe Nr. 1 Rundkurs durch das Ranzental"
+        ],
+        "#04 Loipe Musau - Oberletzen Gesperrt zur Karte": [
+          "Loipe Musau – Oberletzen"
+        ],
+        "#05 Loipe Rundkurs Pinswang Gesperrt zur Karte": [
+          "Loipe Rundkurs Pinswang"
+        ],
+        "#06 Rundkurs Sonnenloipe Musteralpe Gesperrt zur Karte": [
+          "Rundkurs Sonnenloipe Musteralpe"
+        ],
+        "#07 Loipe Beleuchteter Rundkurs Waldrast Gesperrt zur Karte": [
+          "Beleuchter Rundkurs Waldrast"
+        ],
+        "#08 Loipe Pfannenrunde Gesperrt zur Karte": [
+          "Loipe Pfannenrunde"
+        ],
+        "#09 Loipe Rundkurs Ehenbichler Feld Gesperrt zur Karte": [
+          "Loipe Rundkurs Ehenbichler Feld"
+        ],
+        "#10 Verbindungsloipe Weißenbach - Rieden - Ehenbichl Gesperrt zur Karte": [
+          "Verbindungsloipe Weißenbach - Rieden - Ehenbichl"
+        ],
+        "#11 Loipe Rundkurs Weißenbach Lech Gesperrt zur Karte": [
+          "Loipe Rundkurs Weißenbach Lech"
+        ],
+        "#13 Verbindungsloipe Weißenbach - Höfen Gesperrt zur Karte": [
+          "Verbindungsloipe Weißenbach - Höfen"
+        ],
+        "#14 Loipe Rundkurs Höfener Feld Gesperrt zur Karte": [
+          "Loipe Rundkurs Höfener Feld"
+        ],
+        "#15 Verbindungsloipe Höfen - Wängle Gesperrt zur Karte": [
+          "Verbindungsloipe Höfen - Wängle"
+        ],
+        "#16 Loipe Rundkurs Wängler Feld Gesperrt zur Karte": [
+          "Loipe Rundkurs Wängler Feld"
+        ],
+        "#17 Loipe Rundkurs Lechaschauer Feld Gesperrt zur Karte": [
+          "Loipe Rundkurs Lechaschauer Feld"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Langlaufen Reutte — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.reutte.com/live-info. 49 Statuszeilen, 16 Namensueberdeckung."
 }

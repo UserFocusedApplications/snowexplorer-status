@@ -4,7 +4,9 @@
   "scope": "San Martín de los Andes, Neuquén, Argentinien",
   "country": "ar",
   "timezone": "America/Argentina/Buenos_Aires",
-  "osmIDs": ["way/934098320"],
+  "osmIDs": [
+    "way/934098320"
+  ],
   "url": "https://ws.busplus.com.ar/centrosesqui/partediario/estados?Centro=CH",
   "kind": "json",
   "headers": {
@@ -18,18 +20,121 @@
       "name": "Nombre",
       "status": "EstadoEsquiadores",
       "region": "SectorNombre",
-      "open": ["Abierto"],
-      "closed": ["Cerrado"],
-      "unknown": ["Condicional"]
+      "open": [
+        "Abierto"
+      ],
+      "closed": [
+        "Cerrado"
+      ],
+      "unknown": [
+        "Condicional"
+      ],
+      "expand": {
+        "TS3 - Villa Mahuida": [
+          "Villa Mahuida"
+        ],
+        "TCD10 - Telecabina": [
+          "Telecabina Chapelco"
+        ],
+        "TS2 - 63": [
+          "Silla 63"
+        ],
+        "TS4 - Graef": [
+          "Silla del Graeff"
+        ],
+        "TSD4 - Rancho Grande": [
+          "Rancho Grande"
+        ],
+        "TB2 - Del Palito": [
+          "Lift del Palito"
+        ],
+        "TK1 - Poma Del Filo": [
+          "Poma del Filo"
+        ],
+        "TS4 - Del Mallin": [
+          "Silla del Mallín"
+        ],
+        "TK1 - Lift Del Puente 1": [
+          "Lift Del Puente"
+        ],
+        "TK1 - Lift Del Puente 2": [
+          "Lift del Puente 2"
+        ],
+        "TS4 - Del Mocho": [
+          "Silla Del Mocho"
+        ]
+      }
     },
     "pistes": {
       "root": "[*].Pistas",
       "name": "Nombre",
       "status": "EstadoEsquiadores",
       "region": "SectorNombre",
-      "open": ["Abierta"],
-      "closed": ["Cerrada"],
-      "unknown": ["Condicional"]
+      "open": [
+        "Abierta"
+      ],
+      "closed": [
+        "Cerrada"
+      ],
+      "unknown": [
+        "Condicional"
+      ],
+      "expand": {
+        "Pista La Triple": [
+          "La Triple"
+        ],
+        "Pista La Silla": [
+          "La Silla"
+        ],
+        "Pista Del Bosque": [
+          "Del Bosque"
+        ],
+        "Pista Doña Berta": [
+          "Doña Berta"
+        ],
+        "Pista La Brava": [
+          "La Brava"
+        ],
+        "Pista Balcones": [
+          "Balcones"
+        ],
+        "Conexión Lift del Puente al Mallin": [
+          "Conexión Lift Puente Mallin"
+        ],
+        "Conexión 63": [
+          "Conexión A La 63"
+        ],
+        "Pista Del Filo": [
+          "Del Filo"
+        ],
+        "Pista Slalom": [
+          "Slalom"
+        ],
+        "Pista Directa": [
+          "Directa"
+        ],
+        "Pista Del T-Bar": [
+          "Del T-Bar"
+        ],
+        "Pista Panamericana": [
+          "Panamericana"
+        ],
+        "Pista Del Palito": [
+          "Del Palito"
+        ],
+        "Pista Norte": [
+          "Norte"
+        ],
+        "Pista Patrulla": [
+          "Patrulla"
+        ],
+        "Pista Del Mocho": [
+          "Del Mocho"
+        ],
+        "Pista Pradera": [
+          "Pradera"
+        ]
+      }
     }
   },
   "license": "Estado de medios y pistas, Cerro Chapelco (ws.busplus.com.ar / cerrochapelco.com.ar) — Betreiberbericht",

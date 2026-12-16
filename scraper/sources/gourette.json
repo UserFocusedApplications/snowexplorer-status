@@ -44,7 +44,21 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Sarriere.": [
+          "Sarrière"
+        ],
+        "Cinto.": [
+          "Cinto"
+        ],
+        "Bosses": [
+          "Les Bosses"
+        ],
+        "Pitchouns": [
+          "Pitchounes"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -72,7 +86,36 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Cotch bleue": [
+          "Cotch"
+        ],
+        "Haute Prehistoire": [
+          "Haut Préhistoire"
+        ],
+        "Prehistoire": [
+          "La Préhistoire"
+        ],
+        "Le Z Bas": [
+          "Le \"Z\" Bas"
+        ],
+        "Z Haut": [
+          "Le \"Z\" Haut"
+        ],
+        "Edelweiss": [
+          "L'Edelweiss"
+        ],
+        "Les Iris": [
+          "Iris"
+        ],
+        "Bleue Pitchouns": [
+          "Les Pitchouns"
+        ],
+        "Serpentin": [
+          "Le Serpentin"
+        ]
+      }
     },
     "snow": {
       "valley": "Pied de piste\\s*-\\s*\\d+\\s*m\\s*(\\d+)\\s*cm",

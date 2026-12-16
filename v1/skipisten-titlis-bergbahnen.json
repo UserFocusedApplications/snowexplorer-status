@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:09+00:00",
+  "validUntil": "2026-12-23T20:34:09+00:00",
   "source": {
     "name": "Titlis Bergbahnen",
     "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
@@ -28,7 +28,7 @@
   "lifts": [
     {
       "id": "skipisten-titlis-bergbahnen-0",
-      "name": "Trübsee Hopper",
+      "name": "Sessellift Trübsee-Hopper",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-2",
-      "name": "Jochstock Xpress",
+      "name": "Sessellift Jochstock-Xpress",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-4",
-      "name": "Älplerseil Untertrübsee – Trübsee",
+      "name": "Älplerseil (Luftseilbahn Untertrübsee-Trübsee)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-6",
-      "name": "TITLIS Xpress Engelberg – Trübsee",
+      "name": "Gondelbahn Trübsee-Stand (TITLIS-Xpress)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-8",
-      "name": "TITLIS Rotair Stand – Titlis",
+      "name": "Luftseilbahn Titlis-Rotair",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -108,7 +108,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-10",
-      "name": "Ice Flyer",
+      "name": "Sessellift Ice Flyer",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -124,7 +124,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-12",
-      "name": "Rindertitlis – Laubersgrat",
+      "name": "Sessellift Rindertitlis-Laubersgrat",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -132,7 +132,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-13",
-      "name": "Gerschnialplift",
+      "name": "Skilift Gerschnialp",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -140,7 +140,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-14",
-      "name": "Eggenlift",
+      "name": "Skilift Eggen",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -172,36 +172,36 @@
     }
   ],
   "pisteCounts": {
-    "open": 14,
+    "open": 10,
     "closed": 12,
-    "unknown": 0,
+    "unknown": 4,
     "total": 26
   },
   "pistes": [
     {
       "id": "skipisten-titlis-bergbahnen-p0",
-      "name": "1b Gletscher",
+      "name": "1 Gletscher",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p1",
       "name": "1a Ice Flyer",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p2",
-      "name": "1 Marco Odermatt-Piste Rotegg",
+      "name": "1 Marco-Odermatt-Piste Rotegg",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p3",
-      "name": "2a Stand - Rindertitlis",
+      "name": "2 Stand - Rindertitlis",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -222,7 +222,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-p6",
-      "name": "6 Kanonenrohr Trübsee - Engelberg",
+      "name": "6 Talabfahrt Kanonenrohr Trübsee - Engelberg",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -264,7 +264,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-p12",
-      "name": "24 Untertrübsee",
+      "name": "24 Untertrübse",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -292,14 +292,14 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-p16",
-      "name": "4a Erika: Laubersgrat - Rindertitlis",
+      "name": "4a Erika Laubersgrat - Rindertitlis",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p17",
-      "name": "4b Erika: Laubersgrat - Rindertitlis",
+      "name": "4b Erika Laubersgrat - Rindertitlis",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -334,7 +334,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-p22",
-      "name": "2c Laubersgrat - Stand",
+      "name": "2 Laubersgrat - Stand",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -343,7 +343,7 @@
       "id": "skipisten-titlis-bergbahnen-p23",
       "name": "1c Galti",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-p25",
-      "name": "2d Stand – Rindertitlis (Skiweg)",
+      "name": "Stand",
       "kind": null,
       "status": "open",
       "reportedAt": null

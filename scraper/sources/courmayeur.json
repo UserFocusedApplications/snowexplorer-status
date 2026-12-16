@@ -4,30 +4,163 @@
   "scope": "Valle d'Aosta, Italia — Courmayeur Mont Blanc (Checrouit, Val Veny, Dolonne, Skyway)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/447819146"],
+  "osmIDs": [
+    "way/447819146"
+  ],
   "url": "https://public.lumiplay.link/bulletin/v1/bulletin/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT",
   "kind": "json",
-  "headers": { "Accept": "application/json", "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "root": "sections[*].resorts[*].sectors[*].pois[*].items[*]",
       "name": "name",
       "status": "openingStatus",
       "kind": "liftType",
-      "filter": { "type": ["SKI_LIFT"] },
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["SCHEDULED", "UNKNOWN"]
+      "filter": {
+        "type": [
+          "SKI_LIFT"
+        ]
+      },
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "SCHEDULED",
+        "UNKNOWN"
+      ],
+      "expand": {
+        "Gabba": [
+          "Plan de la Gabba"
+        ],
+        "Tzaly": [
+          "Tizaly"
+        ]
+      }
     },
     "pistes": {
       "root": "sections[*].resorts[*].sectors[*].pois[*].items[*]",
       "name": "name",
       "status": "openingStatus",
       "kind": "trailLevel",
-      "filter": { "type": ["TRAIL"], "trailType": ["DOWNHILL_SKIING"] },
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["SCHEDULED", "UNKNOWN"]
+      "filter": {
+        "type": [
+          "TRAIL"
+        ],
+        "trailType": [
+          "DOWNHILL_SKIING"
+        ]
+      },
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "SCHEDULED",
+        "UNKNOWN"
+      ],
+      "expand": {
+        "1 - Gigante": [
+          "Gigante"
+        ],
+        "2 - Val Veny": [
+          "Val Veny"
+        ],
+        "3 - Chetif": [
+          "Chetif"
+        ],
+        "4 - Campetto Prato": [
+          "Campetto Prato"
+        ],
+        "5 - Pista dell'Orso": [
+          "Pista dell'orso"
+        ],
+        "6 - Pra Neyron": [
+          "Pra Neyron"
+        ],
+        "7 - Dzeleuna": [
+          "Dzeleuna"
+        ],
+        "8 - Diretta": [
+          "Diretta"
+        ],
+        "9 - Diagonale Peindeint": [
+          "Diagonale Peindent"
+        ],
+        "10 - Tzaly": [
+          "Tzaly"
+        ],
+        "11 - Le Greye": [
+          "Le Greye"
+        ],
+        "12 - Lavechon": [
+          "Lavechon"
+        ],
+        "13 - Checrouit": [
+          "Checrouit"
+        ],
+        "14 - F. Brignone": [
+          "Federica Brignone (ex Aretù)"
+        ],
+        "15 - Maison Vieille": [
+          "Maison Vieille"
+        ],
+        "16 - Stadio Slalom": [
+          "Stadio Slalom"
+        ],
+        "17 - Chiecco": [
+          "Chiecco"
+        ],
+        "18 - Internazionale": [
+          "Internazionale"
+        ],
+        "19 - Comba Moretta": [
+          "Comba Moretta"
+        ],
+        "19 –> 20 - Raccordo": [
+          "Raccordo"
+        ],
+        "20 - Lazey": [
+          "Lazey"
+        ],
+        "21 - Youla": [
+          "Youla"
+        ],
+        "22 - Courba": [
+          "Courba"
+        ],
+        "23 - Des Eves": [
+          "Des Eves"
+        ],
+        "24 - Rocce Bianche": [
+          "Rocce Bianche"
+        ],
+        "25 - Dolonne": [
+          "Dolonne"
+        ],
+        "27 - Lassy": [
+          "Lassy"
+        ],
+        "28 - Variante Verde": [
+          "Variante Verde"
+        ],
+        "29 - Pista del Cervo": [
+          "Pista del Cervo"
+        ],
+        "30 - Racc. piste Plan Checrouit": [
+          "Raccordo Piste Plan Checrouit"
+        ],
+        "31 - Canalino": [
+          "Canalino"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

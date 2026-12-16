@@ -4,25 +4,216 @@
   "scope": "Idre, Dalarna, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1241932808"],
+  "osmIDs": [
+    "way/1241932808"
+  ],
   "url": "https://www.idrefjall.se/om-oss/information/vader/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "tr.skiLift-info",
-      "name": ["td.icon", "text", "^([^🕘]*)"],
-      "status": ["td:nth-child(2)", "@class"],
-      "open": ["slope-open"],
-      "closed": ["slope-closed"]
+      "name": [
+        "td.icon",
+        "text",
+        "^([^🕘]*)"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "@class"
+      ],
+      "open": [
+        "slope-open"
+      ],
+      "closed": [
+        "slope-closed"
+      ],
+      "expand": {
+        "A - Nord 6:an": [
+          "Nord 6:an"
+        ],
+        "L - Talliften": [
+          "Talliften"
+        ],
+        "B - Nordknappen": [
+          "Nordknappen"
+        ],
+        "C - Askeliften": [
+          "Askeliften"
+        ],
+        "D - Ugglans rullband": [
+          "Ugglans rullband"
+        ],
+        "E - Björnens rullband": [
+          "Björnens rullband"
+        ],
+        "H - Väst 6:an": [
+          "Väst 6:an"
+        ],
+        "I - Tunnelliften": [
+          "Tunnelliften"
+        ],
+        "J - Västtransporten": [
+          "Västtransporten"
+        ],
+        "K - Familjeliften": [
+          "Familjeliften"
+        ],
+        "M - Sydgondolen": [
+          "Sydgondolen"
+        ],
+        "Q - Biejjeliften": [
+          "Biejjieliften"
+        ],
+        "R - Dalsliften": [
+          "Dalsliften"
+        ],
+        "S - Ostknappen": [
+          "Ostknappen"
+        ],
+        "T - Ost 6:an": [
+          "Ost 6:an"
+        ],
+        "U - Ost 4:an": [
+          "Ost 4an"
+        ],
+        "V - Chockentransporten": [
+          "Chockentransporten"
+        ],
+        "X - Toppliften": [
+          "Toppliften"
+        ]
+      }
     },
     "pistes": {
       "rows": "tr.slope-info",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2)", "@class"],
-      "open": ["slope-open"],
-      "closed": ["slope-closed"]
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "@class"
+      ],
+      "open": [
+        "slope-open"
+      ],
+      "closed": [
+        "slope-closed"
+      ],
+      "expand": {
+        "1 - Västbacken": [
+          "Västbacken"
+        ],
+        "4 - Ostpassagen (natursnöbacke)": [
+          "Ostpassagen"
+        ],
+        "5 - Toppbacken": [
+          "Toppbacken"
+        ],
+        "6 - Tunnelbacken": [
+          "Tunnelbacken"
+        ],
+        "7 - Snowpark röd": [
+          "Snowpark röd"
+        ],
+        "8 - Snowpark grön/blå": [
+          "Snowpark grön/blå"
+        ],
+        "9 - Askestigen": [
+          "Askestigen"
+        ],
+        "10 - Stugbybacken": [
+          "Stugbybacken"
+        ],
+        "11 - Dalsbranten": [
+          "Dalsbranten"
+        ],
+        "12 - Skicenter Syd": [
+          "Skicenter Syd"
+        ],
+        "13 - Dalarnas längsta": [
+          "Dalarnas längsta"
+        ],
+        "14 - Dalen 1 (natursnöbacke)": [
+          "Dalen 1"
+        ],
+        "15 - Dalen 2 (natursnöbacke)": [
+          "Dalen 2"
+        ],
+        "16 - Ostbacken": [
+          "Ostbacken"
+        ],
+        "17 - Ostkroken": [
+          "Ostkroken"
+        ],
+        "19 - Solbacken": [
+          "Solbacken"
+        ],
+        "20 - Rödingen": [
+          "Rödingen"
+        ],
+        "21 - Snobbrännan": [
+          "Snobbrännan"
+        ],
+        "22 - Djärven": [
+          "Djärven"
+        ],
+        "23 - Tävlingsbacken": [
+          "Tävlingsbacken"
+        ],
+        "24 - Chocken (extrem nedfart)": [
+          "Chocken"
+        ],
+        "25 - Svarten 1": [
+          "Svarten 1"
+        ],
+        "26 - Svarten 2": [
+          "Svarten 2"
+        ],
+        "27 - Specialen": [
+          "Specialen"
+        ],
+        "28 - Carvingsvängen": [
+          "Carvingsvängen"
+        ],
+        "29 - Mellanbacken": [
+          "Mellanbacken"
+        ],
+        "30 - Palmbacken": [
+          "Palmbacken"
+        ],
+        "31 - Turisten 1": [
+          "Turisten 1"
+        ],
+        "32 - Turisten 2": [
+          "Turisten 2"
+        ],
+        "33 - Gröngölingen 1 (natursnöbacke)": [
+          "Gröngölingen 1"
+        ],
+        "34 - Gröngölingen 2 (natursnöbacke)": [
+          "Gröngölingen 2"
+        ],
+        "35 - Blåbärsslingan": [
+          "Blåbärsslingan"
+        ],
+        "36 - Fäbodsvängen": [
+          "Fäbodsvängen"
+        ],
+        "37 - Ravinen (skicross)": [
+          "Ravinen (skicross)"
+        ],
+        "38 - Tallbacken": [
+          "Tallbacken"
+        ],
+        "41 - Pernillabacken": [
+          "Pernillabacken"
+        ]
+      }
     }
   },
   "license": "Idre Fjäll AB – driftrapport (liftar, backar och spår)",

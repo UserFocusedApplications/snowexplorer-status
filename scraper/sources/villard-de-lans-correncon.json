@@ -4,7 +4,9 @@
   "scope": "Vercors, Isère, France",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/1137880487"],
+  "osmIDs": [
+    "way/1137880487"
+  ],
   "url": "https://live.aten-altitude.com/villard/index.php?lang=fr",
   "kind": "html",
   "headers": {
@@ -17,19 +19,108 @@
     },
     "lifts": {
       "rows": "#zoneAll table[id^='tableREMONTEE'] tr",
-      "name": ["#name", "text"],
-      "status": ["#status img", "@src"],
-      "open": ["statuts/o.png"],
-      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/h.png"],
-      "unknown": ["statuts/p.png"]
+      "name": [
+        "#name",
+        "text"
+      ],
+      "status": [
+        "#status img",
+        "@src"
+      ],
+      "open": [
+        "statuts/o.png"
+      ],
+      "closed": [
+        "statuts/f.png",
+        "statuts/m.png",
+        "statuts/n.png",
+        "statuts/h.png"
+      ],
+      "unknown": [
+        "statuts/p.png"
+      ],
+      "expand": {
+        "TCD Cote 2000": [
+          "Côte 2000"
+        ],
+        "TK AROLLES": [
+          "Arolles"
+        ],
+        "TK Bamby": [
+          "Bamby"
+        ],
+        "TK FALAISE 1": [
+          "Falaise 1"
+        ],
+        "TK FALAISE 2": [
+          "Falaise 2"
+        ],
+        "TK Jaux": [
+          "Jaux 2"
+        ],
+        "TK Ourson": [
+          "Ourson"
+        ],
+        "TK RIBAMBELLE": [
+          "Ribambelle"
+        ],
+        "TK VILLAGE": [
+          "Village"
+        ],
+        "TMX CLOS DE LA BALME": [
+          "Clos de la Balme"
+        ],
+        "TP Murgers": [
+          "Murgers"
+        ],
+        "TSD Crêtes": [
+          "Crêtes"
+        ],
+        "TSD GRAND CANYON": [
+          "Grand Canyon"
+        ],
+        "TSF Belvedre": [
+          "Belvédère"
+        ],
+        "TSF GRAND BUISSON": [
+          "Grand Buisson"
+        ],
+        "TSF Glovettes": [
+          "Glovettes"
+        ]
+      },
+      "skip": "^(?:TELECORDE)$"
     },
     "pistes": {
       "rows": "#zoneAll table[id^='tablePISTE'] tr",
-      "name": ["#name", "text"],
-      "status": ["#status img", "@src"],
-      "open": ["statuts/o.png"],
-      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/h.png"],
-      "unknown": ["statuts/p.png"]
+      "name": [
+        "#name",
+        "text"
+      ],
+      "status": [
+        "#status img",
+        "@src"
+      ],
+      "open": [
+        "statuts/o.png"
+      ],
+      "closed": [
+        "statuts/f.png",
+        "statuts/m.png",
+        "statuts/n.png",
+        "statuts/h.png"
+      ],
+      "unknown": [
+        "statuts/p.png"
+      ],
+      "expand": {
+        "Perce Neige": [
+          "Perce-Neige"
+        ],
+        "E.Allais": [
+          "E. Allais"
+        ]
+      }
     }
   },
   "license": "Bulletin « Informations neige » de la SEVLC / Villard-Corrençon, servi par ATEN Live (live.aten-altitude.com)",

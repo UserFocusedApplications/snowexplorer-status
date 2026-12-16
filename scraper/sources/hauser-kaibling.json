@@ -4,29 +4,116 @@
   "scope": "Haus im Ennstal, Steiermark, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/341898611"],
+  "osmIDs": [
+    "way/341898611"
+  ],
   "url": "https://www.hauser-kaibling.at/de/info-service/bergbericht/hauser-kaibling_resort_6323",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "section.lift-status-area tr.table-area__table-row--facilities",
-      "name": ["div.table-area__lift-item-title", "text"],
-      "status": ["span.table-area__status-icon", "@class"],
-      "open": ["table-area__indicator--open"],
-      "closed": ["table-area__indicator--closed"],
-      "unknown": ["table-area__indicator--maintenance"],
-      "skip": "^Skischaukel"
+      "name": [
+        "div.table-area__lift-item-title",
+        "text"
+      ],
+      "status": [
+        "span.table-area__status-icon",
+        "@class"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "skip": "^Skischaukel",
+      "expand": {
+        "8er-Gondelbahn Hauser Kaibling": [
+          "Hauser Kaiblingbahn"
+        ],
+        "Tauern-Seilbahn": [
+          "Schladminger Tauern Seilbahn"
+        ],
+        "Senderbahn Hauser Kaibling": [
+          "Senderbahn"
+        ]
+      }
     },
     "pistes": {
       "rows": "section.slope-status-area tr.table-area__table-row",
-      "name": ["td:last-child", "text"],
-      "status": ["span.table-area__indicator", "@class"],
-      "kind": ["span.table-area__category", "@class", "table-area__category--([a-z]+)"],
-      "open": ["table-area__indicator--open"],
-      "closed": ["table-area__indicator--closed"],
-      "unknown": ["table-area__indicator--maintenance"]
+      "name": [
+        "td:last-child",
+        "text"
+      ],
+      "status": [
+        "span.table-area__indicator",
+        "@class"
+      ],
+      "kind": [
+        "span.table-area__category",
+        "@class",
+        "table-area__category--([a-z]+)"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "expand": {
+        "1 FIS-Abfahrt": [
+          "FIS-Abfahrt"
+        ],
+        "1B Skiweg Markt Haus": [
+          "Skiweg Markt Haus"
+        ],
+        "2 Ennslingalm-Abfahrt": [
+          "Ennslingalm-Abfahrt"
+        ],
+        "2A Prenner-Talabfahrt": [
+          "Prenner-Talabfahrt"
+        ],
+        "3 Höfi-Abfahrt": [
+          "Höfi-Abfahrt"
+        ],
+        "3A Skiweg Höfi-Express": [
+          "Skiweg Höfi-Express"
+        ],
+        "3B Skiweg Seilbahn": [
+          "Skiweg Seilbahn"
+        ],
+        "4 Weltcup-Abfahrt": [
+          "Weltcup-Abfahrt"
+        ],
+        "6 Die Schönste": [
+          "Die Schönste"
+        ],
+        "6A Skiweg Kaiblingalm": [
+          "Skiweg Kaiblingalm"
+        ],
+        "7 Panorama-Abfahrt": [
+          "Panorama-Abfahrt"
+        ],
+        "8 Kaiblingalm-Abfahrt": [
+          "Kaiblingalm-Abfahrt"
+        ],
+        "1A FIS-Talabfahrt": [
+          "FIS-Talabfahrt"
+        ],
+        "3C Skiweg Prenner-Talabfahrt": [
+          "Skiweg Prenner-Talabfahrt"
+        ]
+      }
     }
   },
   "license": "Hauser Kaibling / Ski amadé — Bergbericht (Betreibermeldung, hauser-kaibling.at)",

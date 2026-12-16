@@ -1,66 +1,71 @@
 {
- "id": "chicopee",
- "name": "Chicopee",
- "osmIDs": [
-  "relation/3252880"
- ],
- "url": "https://www.chicopee.ca/activity-report",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div"
-  }
- },
- "zero_open_ok": true,
- "license": "Chicopee — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.chicopee.ca/activity-report. 2 Statuszeilen, 1 Namensueberdeckung."
+  "id": "chicopee",
+  "name": "Chicopee",
+  "osmIDs": [
+    "relation/3252880"
+  ],
+  "url": "https://www.chicopee.ca/activity-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div",
+      "expand": {
+        "Surface Lift #1 Servicing:": [
+          "Surface Lift 1"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Chicopee — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.chicopee.ca/activity-report. 2 Statuszeilen, 1 Namensueberdeckung."
 }

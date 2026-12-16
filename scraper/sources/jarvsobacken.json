@@ -36,7 +36,18 @@
         "Öppnar",
         "Snötillverkning"
       ],
-      "skip": "^Rullband"
+      "skip": "^Rullband",
+      "expand": {
+        "Sydliften (sittlift)": [
+          "Sydliften"
+        ],
+        "Toppliften (6-stols expresslift)": [
+          "Toppliften"
+        ],
+        "Västexpressen (6-stols expresslift)": [
+          "Västexpressen"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:has(th:-soup-contains(\"Backe\")) tbody tr",
@@ -59,7 +70,15 @@
       "unknown": [
         "Öppnar",
         "Snötillverkning"
-      ]
+      ],
+      "expand": {
+        "Östbacken": [
+          "Östbacken / Parken"
+        ],
+        "Mittbrännan": [
+          "Mittrännan"
+        ]
+      }
     }
   },
   "license": "Järvsöbacken AB — Järvsöbacken just nu (Betreiberbericht)",

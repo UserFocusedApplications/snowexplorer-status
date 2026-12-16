@@ -16,18 +16,112 @@
   "extract": {
     "lifts": {
       "rows": "section.status--lifts div.accordion__panel",
-      "name": ["span.accordion__button-title span", "text"],
+      "name": [
+        "span.accordion__button-title span",
+        "text"
+      ],
       "status_attr": "data-status",
-      "open": ["open"],
-      "closed": ["closed"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Markudjik 2": [
+          "Маркуджик 2"
+        ],
+        "Drag lift \"Sitnyakovo\"": [
+          "Surface Lift Sitnyakovo"
+        ],
+        "Drag lift \"Markudjik 0\" - Closed for the summer": [
+          "Маркуджик 0"
+        ],
+        "Drag lift \"Markudjik 1\" - Closed for the summer": [
+          "Маркуджик 1"
+        ],
+        "Drag lift \"Markudjik 3\"": [
+          "Маркуджик 3"
+        ]
+      }
     },
     "pistes": {
       "rows": "section.status div.accordion__panel",
-      "name": ["span.accordion__button-title span", "text"],
+      "name": [
+        "span.accordion__button-title span",
+        "text"
+      ],
       "status_attr": "data-status",
-      "kind": ["div.accordion__body-content-name span", "text", "Difficulty level:\\s*(.+)"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "kind": [
+        "div.accordion__body-content-name span",
+        "text",
+        "Difficulty level:\\s*(.+)"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "1. Rila": [
+          "Rila"
+        ],
+        "2. Iglika": [
+          "Iglika"
+        ],
+        "3. Rotata": [
+          "Rotata"
+        ],
+        "4. Cherveno zname": [
+          "Cherveno zname"
+        ],
+        "6. Martinovi baraki 1": [
+          "Martinovi baraki 1"
+        ],
+        "7. Martinovi baraki 2": [
+          "Martinovi baraki 2"
+        ],
+        "8. Martinovi baraki 3": [
+          "Martinovi baraki 3"
+        ],
+        "9. Martinovi baraki 4": [
+          "Martinovi baraki 4"
+        ],
+        "10. Sitnyakovo 1": [
+          "Sitnyakovo 1"
+        ],
+        "11. Sitnyakovo 2": [
+          "Sitnyakovo 2"
+        ],
+        "12. Sitnyakovo 3": [
+          "Sitnyakovo 3"
+        ],
+        "13. Sitnyakovo royal residence ski way": [
+          "Sitnyakovo Royal Residence Ski Way"
+        ],
+        "16. Popangelov": [
+          "Popangelov"
+        ],
+        "17. Yastrebetz 3": [
+          "Yastrebetz 3"
+        ],
+        "18. Fonfon": [
+          "Fonfon"
+        ],
+        "19. Haramia": [
+          "Haramia"
+        ],
+        "20. Suhar": [
+          "Suhar"
+        ],
+        "21. Markudjik 1": [
+          "Markudjik 1"
+        ],
+        "24. Markudjik 3": [
+          "\"Маркуджик\" 3"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

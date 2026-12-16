@@ -4,30 +4,120 @@
   "scope": "Myoko, Niigata, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["way/937100227"],
+  "osmIDs": [
+    "way/937100227"
+  ],
   "url": "http://akakura-ski.com/gelande",
   "kind": "html",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.normal.main tr:has(td.title.lift)",
-      "name": ["td.title.lift", "text", "^\\d+\\)\\s*(.+)$"],
-      "status": ["td:nth-of-type(3)", "text"],
-      "kind": ["td.title.lift", "@class", "lift\\s+(?:pair|triple|quad|single)"],
-      "open": ["○", "〇", "運行中"],
-      "closed": ["×", "✕", "運休"],
-      "unknown": ["△", "--", "－"]
+      "name": [
+        "td.title.lift",
+        "text",
+        "^\\d+\\)\\s*(.+)$"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "kind": [
+        "td.title.lift",
+        "@class",
+        "lift\\s+(?:pair|triple|quad|single)"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "運行中"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "運休"
+      ],
+      "unknown": [
+        "△",
+        "--",
+        "－"
+      ]
     },
     "pistes": {
       "rows": "table.normal.main tr:has(td.title:not(.lift))",
-      "name": ["td.title", "text", "^\\d+\\)\\s*(.+)$"],
-      "status": ["td:nth-of-type(3)", "text"],
-      "kind": ["td:nth-of-type(2)", "@class"],
-      "open": ["○", "〇", "OPEN"],
-      "closed": ["×", "✕", "CLOSE"],
-      "unknown": ["△", "--", "－"],
-      "skip": "キッズスノーパーク"
+      "name": [
+        "td.title",
+        "text",
+        "^\\d+\\)\\s*(.+)$"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "@class"
+      ],
+      "open": [
+        "○",
+        "〇",
+        "OPEN"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "CLOSE"
+      ],
+      "unknown": [
+        "△",
+        "--",
+        "－"
+      ],
+      "skip": "キッズスノーパーク",
+      "expand": {
+        "パノラマコース": [
+          "Panorama Course"
+        ],
+        "シルバーコース": [
+          "Silver Course"
+        ],
+        "ラビットコース": [
+          "Rabbit Course"
+        ],
+        "ユートピアAコース": [
+          "Utopia A Course"
+        ],
+        "ユートピアBコース": [
+          "Utopia B Course"
+        ],
+        "スラロームコース": [
+          "Slalom Course"
+        ],
+        "ダウンヒル中央コース": [
+          "Downhill Chuo Course"
+        ],
+        "関見ゲレンデ": [
+          "Sekini Gelande"
+        ],
+        "アルペンコース": [
+          "Alpen Course"
+        ],
+        "エレガントコース": [
+          "Elegant Course"
+        ],
+        "銀嶺第1ゲレンデ": [
+          "Ginrei No. 1 Gelande"
+        ],
+        "銀嶺第2ゲレンデ": [
+          "Ginrei No. 2 Gelande"
+        ],
+        "銀嶺第5ゲレンデ": [
+          "Ginrei No. 5 Gelande"
+        ]
+      }
     }
   },
   "license": "赤倉温泉スキー場 (akakura-ski.com) — ゲレンデ リフト運行状況",

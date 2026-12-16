@@ -188,5 +188,45 @@
     }
   ],
   "license": "Scuol Bergbahnen / Infosnow Bulletin (xid=178) — Betreibermeldung",
-  "notes": "Scuol Motta Naluns über das Infosnow-Bulletin xid=178 ('Scuol Bergbahnen'; die Portal-Suche map-1/search liefert für 'Scuol' zusätzlich e=402 'Scuol', das nur die 5 Ortsanlagen führt, nicht die Bergbahnen). Gleiches Layout wie pizol/stoos/gruesch-danusa: drei Anlagen bzw. Pisten pro <tr> (9 Zellen), daher parts mit den Spaltenoffsets 1/3, 4/6 und 7/9. Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung, /0.gif keine Meldung (unknown). Kopfzeile am 14.12.2026: 'Installations (9 sur 12 Installations en service), Pistes (6 sur 26 Pistes ouvertes)' — 12 Lifte (Motta Naluns, Ftan, Naluns, Prui, Mot da Ri, Clünas, …) und 26 Pisten. Queue zählt 14 OSM-Liftobjekte, der Betreiber führt 12 Anlagen. zero_open_ok wegen Vorsaison/Betriebsschluss."
+  "notes": "Scuol Motta Naluns über das Infosnow-Bulletin xid=178 ('Scuol Bergbahnen'; die Portal-Suche map-1/search liefert für 'Scuol' zusätzlich e=402 'Scuol', das nur die 5 Ortsanlagen führt, nicht die Bergbahnen). Gleiches Layout wie pizol/stoos/gruesch-danusa: drei Anlagen bzw. Pisten pro <tr> (9 Zellen), daher parts mit den Spaltenoffsets 1/3, 4/6 und 7/9. Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung, /0.gif keine Meldung (unknown). Kopfzeile am 14.12.2026: 'Installations (9 sur 12 Installations en service), Pistes (6 sur 26 Pistes ouvertes)' — 12 Lifte (Motta Naluns, Ftan, Naluns, Prui, Mot da Ri, Clünas, …) und 26 Pisten. Queue zählt 14 OSM-Liftobjekte, der Betreiber führt 12 Anlagen. zero_open_ok wegen Vorsaison/Betriebsschluss.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Zauberteppich I": [
+          "Tapet magic I"
+        ],
+        "Zauberteppich II": [
+          "Tapet magic II"
+        ],
+        "Zauberteppich III": [
+          "Tapet magic III"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Derby/Talabfahrt Scuol": [
+          "1•Derby"
+        ],
+        "Nevin Galmarini": [
+          "7•Nevin Galmarini"
+        ],
+        "Mot": [
+          "17•Mot"
+        ],
+        "Costera FIS": [
+          "24•Costera FIS"
+        ],
+        "Isola Persa": [
+          "Isla Persa"
+        ],
+        "Val Ruschna": [
+          "21-Val Ruschna"
+        ],
+        "Mot da Ri": [
+          "25•Mot da Ri"
+        ]
+      }
+    }
+  }
 }

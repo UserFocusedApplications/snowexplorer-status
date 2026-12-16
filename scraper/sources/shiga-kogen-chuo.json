@@ -4,19 +4,51 @@
   "scope": "Nagano, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["overview/jp/shiga-kogen-central"],
+  "osmIDs": [
+    "overview/jp/shiga-kogen-central"
+  ],
   "url": "https://www.shigakogen-ski.or.jp/lift/index.php",
   "kind": "html",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".live-box:has(a[href=\"/lift/sunvalley/\"]) .live-list, .live-box:has(a[href=\"/lift/maruike/\"]) .live-list, .live-box:has(a[href=\"/lift/hasuike/\"]) .live-list, .live-box:has(a[href=\"/lift/giant/\"]) .live-list, .live-box:has(a[href=\"/lift/hoppobunadaira/\"]) .live-list, .live-box:has(a[href=\"/lift/nishitateyma/\"]) .live-list, .live-box:has(a[href=\"/lift/higashitateyama/\"]) .live-list, .live-box:has(a[href=\"/lift/terakoya/\"]) .live-list, .live-box:has(a[href=\"/lift/takamagahara/\"]) .live-list, .live-box:has(a[href=\"/lift/tannenomoriokojo/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinosefamily/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinosediamond/\"]) .live-list, .live-box:has(a[href=\"/lift/ichinoseyamanokami/\"]) .live-list",
-      "name": [".live-list-a", "text"],
-      "status": [".live-list-b > p:nth-of-type(1)", "text"],
-      "kind": [".live-list-b > p:nth-of-type(2)", "text"],
-      "open": ["運行中"],
-      "closed": ["運休中", "閉鎖中", "滑走不可"],
-      "unknown": ["準備中"]
+      "name": [
+        ".live-list-a",
+        "text"
+      ],
+      "status": [
+        ".live-list-b > p:nth-of-type(1)",
+        "text"
+      ],
+      "kind": [
+        ".live-list-b > p:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "運行中"
+      ],
+      "closed": [
+        "運休中",
+        "閉鎖中",
+        "滑走不可"
+      ],
+      "unknown": [
+        "準備中"
+      ],
+      "expand": {
+        "28 一の瀬第8クワッド Ichinose 8th Quad Lift": [
+          "一の瀬第8クワッド"
+        ],
+        "24 一の瀬第2ペアA線 Ichinose 2nd Pair A Lift": [
+          "一の瀬第2ペアA線"
+        ],
+        "25 一の瀬第2ペアB線 Ichinose 2nd Pair B Lift": [
+          "一の瀬第2ペアB線"
+        ]
+      }
     }
   },
   "license": "Shiga Kogen lift status page (一般社団法人志賀高原索道協会)",

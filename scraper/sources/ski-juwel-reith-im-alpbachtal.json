@@ -1,28 +1,35 @@
 {
- "id": "ski-juwel-reith-im-alpbachtal",
- "name": "Ski Juwel - Reith im Alpbachtal",
- "osmIDs": [
-  "way/642535055"
- ],
- "url": "https://www.skijuwel.com/en/winter/lifts-and-pistes",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Ski Juwel - Reith im Alpbachtal — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.skijuwel.com/en/winter/lifts-and-pistes. 1 Statuszeilen, 6 Namensueberdeckung."
+  "id": "ski-juwel-reith-im-alpbachtal",
+  "name": "Ski Juwel - Reith im Alpbachtal",
+  "osmIDs": [
+    "way/642535055"
+  ],
+  "url": "https://www.skijuwel.com/en/winter/lifts-and-pistes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ]
+    },
+    "pistes": {
+      "expand": {
+        "Familien Abfahrt Reitherkogel": [
+          "Familienabfahrt Reitherkoel"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski Juwel - Reith im Alpbachtal — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.skijuwel.com/en/winter/lifts-and-pistes. 1 Statuszeilen, 6 Namensueberdeckung."
 }

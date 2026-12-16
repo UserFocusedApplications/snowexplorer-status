@@ -12,8 +12,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:53:45+00:00",
+  "validUntil": "2026-12-23T20:53:45+00:00",
   "source": {
     "name": "Meran 2000",
     "url": "https://www.meran2000.com/de/infos/live-info/",
@@ -21,15 +21,15 @@
     "license": "Bergbahnen Meran 2000 AG — Lift- und Pistenstatus (Betreibermeldung, meran2000.com)"
   },
   "counts": {
-    "open": 7,
+    "open": 6,
     "closed": 1,
     "unknown": 0,
-    "total": 8
+    "total": 7
   },
   "lifts": [
     {
       "id": "meran-2000-0",
-      "name": "Bergbahn Meran 2000",
+      "name": "Bergbahn Meran 2000 - Funivia Merano 2000",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -37,7 +37,7 @@
     },
     {
       "id": "meran-2000-1",
-      "name": "Umlaufbahn Falzeben",
+      "name": "Umlaufbahn Falzeben - Cabinovia Falzeben",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -45,7 +45,7 @@
     },
     {
       "id": "meran-2000-2",
-      "name": "Sessellift Wallpach",
+      "name": "Wallpach",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -61,7 +61,7 @@
     },
     {
       "id": "meran-2000-4",
-      "name": "Sessellift St. Oswald",
+      "name": "St. Oswald - S. Osvaldo",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -69,7 +69,7 @@
     },
     {
       "id": "meran-2000-5",
-      "name": "Sessellift Mittager",
+      "name": "Mittager",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -77,31 +77,23 @@
     },
     {
       "id": "meran-2000-6",
-      "name": "Sessellift Kesselberg",
+      "name": "Kesselberg - Costa Valcanova",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sessellift"
-    },
-    {
-      "id": "meran-2000-7",
-      "name": "Zauberteppiche an der Bergstation",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Zauberteppiche"
     }
   ],
   "pisteCounts": {
-    "open": 8,
-    "closed": 3,
+    "open": 9,
+    "closed": 2,
     "unknown": 0,
     "total": 11
   },
   "pistes": [
     {
       "id": "meran-2000-p0",
-      "name": "Falzeben I",
+      "name": "Falzeben 1",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -124,7 +116,7 @@
       "id": "meran-2000-p3",
       "name": "Falzeben II - Steilhang",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -143,28 +135,28 @@
     },
     {
       "id": "meran-2000-p6",
-      "name": "Oswald I",
+      "name": "Oswald 1 - Osvaldo 1",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "meran-2000-p7",
-      "name": "Oswald II",
+      "name": "Oswald 2 - - Osvaldo 2",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "meran-2000-p8",
-      "name": "Kesselberg I",
+      "name": "Kesselberg 1 - Costa Valcanova 1",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "meran-2000-p9",
-      "name": "Kesselberg II",
+      "name": "Kesselberg 2 - Costa Valcanova 2",
       "kind": null,
       "status": "closed",
       "reportedAt": null

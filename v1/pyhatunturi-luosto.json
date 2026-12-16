@@ -11,8 +11,8 @@
   "timezone": "Europe/Helsinki",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:33:36+00:00",
+  "validUntil": "2026-12-23T20:33:36+00:00",
   "source": {
     "name": "Pyhä-Luosto",
     "url": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
@@ -20,16 +20,16 @@
     "license": "Pyhä Ski Resort & Luosto Ski Resort – operator's own lift and slope report (pyha.fi, luosto.fi)"
   },
   "counts": {
-    "open": 7,
+    "open": 0,
     "closed": 6,
-    "unknown": 0,
+    "unknown": 7,
     "total": 13
   },
   "lifts": [
     {
       "id": "pyhatunturi-luosto-0",
       "name": "PyhäExpress (A)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "6 hengen tuolihissi"
@@ -53,14 +53,14 @@
     {
       "id": "pyhatunturi-luosto-3",
       "name": "Perhehissi ankkuri (D)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Ankkurihissi"
     },
     {
       "id": "pyhatunturi-luosto-4",
-      "name": "Pohjoisrinteen ankkuri (E)",
+      "name": "Pohjoisrinteen hissi",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,8 +68,8 @@
     },
     {
       "id": "pyhatunturi-luosto-5",
-      "name": "Polar hissi (F)",
-      "status": "open",
+      "name": "Polarhissi",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sompahissi"
@@ -77,7 +77,7 @@
     {
       "id": "pyhatunturi-luosto-6",
       "name": "Huttumaan Taikamatto (G)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Taikamatto"
@@ -85,7 +85,7 @@
     {
       "id": "pyhatunturi-luosto-7",
       "name": "PohjoisExpress (H)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4 hengen tuolihissi"
@@ -109,7 +109,7 @@
     {
       "id": "pyhatunturi-luosto-10",
       "name": "Perhehissi (B)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sompahissi"
@@ -117,7 +117,7 @@
     {
       "id": "pyhatunturi-luosto-11",
       "name": "Taikamatto (C)",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Mattohissi"
@@ -132,9 +132,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 6,
+    "open": 0,
     "closed": 23,
-    "unknown": 0,
+    "unknown": 6,
     "total": 29
   },
   "pistes": [
@@ -154,9 +154,9 @@
     },
     {
       "id": "pyhatunturi-luosto-p2",
-      "name": "3 Piste Palander",
+      "name": "Piste Palander",
       "kind": "Vaikea",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -175,7 +175,7 @@
     },
     {
       "id": "pyhatunturi-luosto-p5",
-      "name": "6 Pohjoisrinne Sinipunainen",
+      "name": "Pohjoisrinne sinipunainen",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null
@@ -184,19 +184,19 @@
       "id": "pyhatunturi-luosto-p6",
       "name": "7 Pohjoisrinne Sininen",
       "kind": "Helppo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p7",
-      "name": "8 Huttuseikkailu",
+      "name": "Huttuseikkailu",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p8",
-      "name": "9 Metsäseikkailu",
+      "name": "Metsäseikkailu",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null
@@ -217,16 +217,16 @@
     },
     {
       "id": "pyhatunturi-luosto-p11",
-      "name": "13 Perherinne",
+      "name": "Perherinne",
       "kind": "Erittäin helppo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p12",
-      "name": "14 Skiway",
+      "name": "Skiway",
       "kind": "Erittäin helppo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -240,7 +240,7 @@
       "id": "pyhatunturi-luosto-p14",
       "name": "16 Huttumaan alkeisrinne",
       "kind": "Erittäin helppo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -259,7 +259,7 @@
     },
     {
       "id": "pyhatunturi-luosto-p17",
-      "name": "3 Lustirinne",
+      "name": "Lustirinne",
       "kind": "Vaikea",
       "status": "closed",
       "reportedAt": null
@@ -289,19 +289,19 @@
       "id": "pyhatunturi-luosto-p21",
       "name": "7 Perherinne",
       "kind": "Helppo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p22",
-      "name": "8 Kantarinne",
+      "name": "Kantarinne",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p23",
-      "name": "8b Kantakierto",
+      "name": "Kantakierto",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null
@@ -315,14 +315,14 @@
     },
     {
       "id": "pyhatunturi-luosto-p25",
-      "name": "10 Patakuru",
+      "name": "Patakuru",
       "kind": "Vaikea",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "pyhatunturi-luosto-p26",
-      "name": "11 Yläsiirtymä",
+      "name": "Yläsiirtymä",
       "kind": "Helppo",
       "status": "closed",
       "reportedAt": null

@@ -34,7 +34,30 @@
         ".facilities-accordion-grid__typ .icon",
         "@class",
         "icon-infr-([a-z0-9]+)"
-      ]
+      ],
+      "expand": {
+        "Sesselbahn Alblitt mit Haube": [
+          "Alblittbahn"
+        ],
+        "Sesselbahn Alblittkopf mit Haube": [
+          "Alblittkopfbahn"
+        ],
+        "Sesselbahn Gongall": [
+          "Gongallbahn"
+        ],
+        "Förderband Sunny II 90m": [
+          "Förderband Sunny II"
+        ],
+        "Förderband Sunny III mit Galerie 100m": [
+          "Förderband Sunny III"
+        ],
+        "Förderband Sunny I mit Galerie 200m": [
+          "Förderband Sunny I"
+        ],
+        "Förderband Sunny IV mit Galerie 24 m": [
+          "Förderband Sunny IV"
+        ]
+      }
     },
     "pistes": {
       "rows": ".accordion-item.facilities-accordion-item:has(.facilities-accordion-grid__ort:-soup-contains(\"Kappl\"))",

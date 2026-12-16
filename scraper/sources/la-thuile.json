@@ -46,7 +46,29 @@
       ],
       "unknown": [
         "IN_ANTICIPATION"
-      ]
+      ],
+      "expand": {
+        "Baby Nastro I": [
+          "Baby Nastro 1"
+        ],
+        "Baby Nastro II": [
+          "Baby Nastro 2"
+        ],
+        "Vedette": [
+          "Vedette 1",
+          "Vedette 2"
+        ],
+        "Chalet Express": [
+          "Chalets Express"
+        ],
+        "Chaz Dura Express": [
+          "Chaz Dura Express 1",
+          "Chaz Dura Express 2"
+        ],
+        "Piccolo San Bernardo Exp.": [
+          "Piccolo San Bernardo Express"
+        ]
+      }
     },
     "pistes": {
       "rows": "table tbody tr",
@@ -75,7 +97,114 @@
       ],
       "unknown": [
         "IN_ANTICIPATION"
-      ]
+      ],
+      "expand": {
+        "13 - Edelweiss": [
+          "Edelweiss"
+        ],
+        "36 - Golette": [
+          "Golette"
+        ],
+        "11 - Boulevard": [
+          "Boulevard"
+        ],
+        "12 - Piloni": [
+          "Piloni"
+        ],
+        "14 - Terres Noires": [
+          "Terre Noire"
+        ],
+        "15 - Chalet": [
+          "Chalets"
+        ],
+        "16 - Standard": [
+          "Standard"
+        ],
+        "19 - Fourclaz": [
+          "Fourclaz"
+        ],
+        "24 - Canalino": [
+          "Canalino"
+        ],
+        "4 - La Tour": [
+          "Tour"
+        ],
+        "4a - Combemar": [
+          "Combemar"
+        ],
+        "6 - La Nouva": [
+          "Nouva"
+        ],
+        "9 - Chaz Dura": [
+          "Chaz Dura"
+        ],
+        "10 - Gran Testa": [
+          "Gran Testa"
+        ],
+        "7 - San Bernardo Alta": [
+          "San Bernardo"
+        ],
+        "8 - Primavera": [
+          "Primavera"
+        ],
+        "18 - Ponteilles Alta": [
+          "Ponteilles"
+        ],
+        "22 - Longet": [
+          "Longet"
+        ],
+        "17 - Cerellaz": [
+          "Corellaz"
+        ],
+        "24a - Collet": [
+          "Collet"
+        ],
+        "30 - Leysé": [
+          "Leyse"
+        ],
+        "31 - Torrent": [
+          "Torrent"
+        ],
+        "34 - Argillien": [
+          "Argillien"
+        ],
+        "2 - Diretta": [
+          "Diretta"
+        ],
+        "3 - Franco Berthod": [
+          "Franco Berthod"
+        ],
+        "3 - Tre Media": [
+          "Tre Media"
+        ],
+        "3 - Tre Bassa": [
+          "Tre Bassa"
+        ],
+        "5 - Muret": [
+          "Muret"
+        ],
+        "35 - Le Teste": [
+          "Le Teste"
+        ],
+        "37 - Maison Blanche": [
+          "Maison Blanche"
+        ],
+        "9a - Chaz Dura Alta": [
+          "Chaz Dura Alta"
+        ],
+        "23 - Touriasse Alta": [
+          "Touriasse"
+        ],
+        "25 - Belvedere Alta": [
+          "Belvedere Alta"
+        ],
+        "25 - Belvedere Bassa": [
+          "Belvedere Bassa"
+        ],
+        "33 - Maisonnettes": [
+          "Maisonettes"
+        ]
+      }
     }
   },
   "notes": "Betreiber-Board lathuile.it: die Seite /it/impianti-di-risalita-e-aperture lädt ihre Tabellen per AJAX von /get-impianti?locale=it&location=LA_THUILE&page=1&seasons=WINTER. Antwort ist JSON mit dem fertigen Tabellen-HTML unter content (kind json_html). location=LA_THUILE scoped auf La Thuile; der Sektor La Rosière (location=LA_ROSIERE) liegt in derselben Seite und ist ausgeschlossen. Status nur in der Klasse div.slope-status: OPEN = offen, CLOSE und OUT_OF_PERIOD = geschlossen, IN_ANTICIPATION = geplante Öffnung (unknown). Lifte 18 Zeilen (Queue zählt 17 OSM-Objekte), Pisten 54 Zeilen; Typ/Kategorie aus dem title der ersten Zelle. Kein Betreiber-Zeitstempel in der Antwort. zero_open_ok, weil das Gebiet außerhalb der Betriebszeiten alles geschlossen führt."

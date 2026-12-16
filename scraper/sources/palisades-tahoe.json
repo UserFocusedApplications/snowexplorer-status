@@ -4,24 +4,124 @@
   "scope": "Kalifornien, USA",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["overview/us/palisades-tahoe"],
+  "osmIDs": [
+    "overview/us/palisades-tahoe"
+  ],
   "url": "https://mtnpowder.com/feed/v3.json?bearer_token=Y26uNVrzhDYinDaF3moN4v_IXa-H07iIlS8pWZHOVOY&resortId[]=61",
   "kind": "json",
-  "headers": { "Accept-Language": "en" },
+  "headers": {
+    "Accept-Language": "en"
+  },
   "extract": {
     "lifts": {
       "root": "Resorts.0.MountainAreas[*].Lifts",
       "name": "Name",
       "status": "Status",
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Funitel": [
+          "Gold Coast Funitel"
+        ],
+        "Red Dog": [
+          "Red Dog Express"
+        ],
+        "Base to Base Gondola to Alpine": [
+          "Base to Base Gondola"
+        ],
+        "KT-22 Express": [
+          "KT22 Express"
+        ],
+        "Alpine Bowl Chair": [
+          "Alpine Bowl"
+        ],
+        "Summit Express": [
+          "Summit Six"
+        ]
+      }
     },
     "pistes": {
       "root": "Resorts.0.MountainAreas[*].Trails",
       "name": "Name",
       "status": "Status",
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Light Towers": [
+          "Light Tower"
+        ],
+        "National": [
+          "National Chute"
+        ],
+        "Slot": [
+          "The Slot"
+        ],
+        "To Mountain Run": [
+          "Mountain Run"
+        ],
+        "Burkhart's": [
+          "Burkharts"
+        ],
+        "Powerline Face": [
+          "Powerline"
+        ],
+        "Atkinson's - 3rd Tree": [
+          "Atkinson's - 3rd"
+        ],
+        "Attic": [
+          "The Attic"
+        ],
+        "Hill's - 2nd Tree": [
+          "Hill's - 2nd"
+        ],
+        "Marillac's - 5th Tree": [
+          "Marillac's - 5th"
+        ],
+        "Reuter's - 6th Tree": [
+          "Reuter's 6th"
+        ],
+        "Standteiner's - 4th Tree": [
+          "Standteiner's - 4th"
+        ],
+        "Tomlinson's - 1st Tree": [
+          "Tomlinson's - 1st"
+        ],
+        "Champs Elysees": [
+          "Lower Champs Elysees"
+        ],
+        "Montezuma's": [
+          "Montezuma's Revenge"
+        ],
+        "Alt 75": [
+          "75 Chute"
+        ],
+        "Moseley's": [
+          "Moseley's (aka West Face)"
+        ],
+        "Saddle": [
+          "The Saddle"
+        ],
+        "Waterfall Gully": [
+          "Water Fall Gully"
+        ],
+        "Keyhole Slopes": [
+          "Keyhole Open Slopes"
+        ],
+        "S.P. Bowl": [
+          "SP Bowl"
+        ],
+        "Reily's Run": [
+          "Reilly's Run"
+        ]
+      }
     },
     "updated": "Resorts.0.SnowReport.LastUpdate"
   },

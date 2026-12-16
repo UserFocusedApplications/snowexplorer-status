@@ -15,21 +15,169 @@
   "extract": {
     "lifts": {
       "rows": "#facilities table.table--facilities tbody tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:nth-of-type(2) div.d-flex.align-items-center", "text"],
-      "open": ["geöffnet", "offen"],
-      "closed": ["geschlossen", "außer Betrieb"],
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2) div.d-flex.align-items-center",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb"
+      ],
       "kind": [],
-      "skip": "^Einrichtung$"
+      "skip": "^Einrichtung$",
+      "expand": {
+        "Kapell Lift": [
+          "Kapell Bahn"
+        ],
+        "Valisera Bahn I": [
+          "Valiserabahn I"
+        ],
+        "Valisera Bahn II": [
+          "Valiserabahn II"
+        ],
+        "Grasjoch Bahn": [
+          "Grasjochbahn"
+        ],
+        "Hochalpila Bahn": [
+          "Hochalpilabahn"
+        ],
+        "Madrisella Bahn": [
+          "Madrisella"
+        ],
+        "Garfrescha Bahn I": [
+          "Garfrescha I"
+        ],
+        "Platina Lift": [
+          "Platina Skilift"
+        ],
+        "Heimspitz Bahn": [
+          "Heimspitz"
+        ],
+        "Schwarzköpfle Bahn": [
+          "Schwarzköpfle"
+        ],
+        "Rinderhütten Bahn": [
+          "Rinderhütte"
+        ],
+        "Vermiel Bahn": [
+          "Vermiel"
+        ],
+        "Grandau Bahn": [
+          "Grandau"
+        ],
+        "Versettla Bahn I": [
+          "Versettla I"
+        ],
+        "Versettla Bahn II": [
+          "Versettla II"
+        ],
+        "Nova Bahn": [
+          "Nova"
+        ],
+        "Spatla Bahn": [
+          "Spatla"
+        ],
+        "Vallüla Lift": [
+          "Vallüla"
+        ],
+        "Burg Lift": [
+          "Burg"
+        ]
+      }
     },
     "pistes": {
       "rows": "#slopes table.table--facilities tbody tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:nth-of-type(3) div.d-flex.align-items-center", "text"],
-      "open": ["geöffnet", "offen"],
-      "closed": ["geschlossen", "außer Betrieb"],
-      "kind": ["td:nth-of-type(2) div.d-flex.align-items-center", "text"],
-      "skip": "^Piste$"
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3) div.d-flex.align-items-center",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "kind": [
+        "td:nth-of-type(2) div.d-flex.align-items-center",
+        "text"
+      ],
+      "skip": "^Piste$",
+      "expand": {
+        "1d - Talabfahrt Schruns": [
+          "1d"
+        ],
+        "R1e - Skiweg Silbertal": [
+          "Skiroute R1e"
+        ],
+        "3 Black Scorpion": [
+          "3"
+        ],
+        "5 Black Scorpion": [
+          "5"
+        ],
+        "R2": [
+          "R2 Kälbersee"
+        ],
+        "R4": [
+          "R4 Wang"
+        ],
+        "R5": [
+          "R5 Bargus"
+        ],
+        "20d - Talabfahrt": [
+          "20d"
+        ],
+        "20e - Talabfahrt Valisera": [
+          "20e"
+        ],
+        "20f - Talabfahrt Garfrescha": [
+          "20f"
+        ],
+        "42 unterer Abschnitt": [
+          "42"
+        ],
+        "44 Black Scorpion": [
+          "44"
+        ],
+        "54 Black Scorpion": [
+          "54"
+        ],
+        "60c - Talabfahrt Gaschurn": [
+          "60c Talabfahrt Gaschurn"
+        ],
+        "65 Black Scorpion": [
+          "65"
+        ],
+        "R45": [
+          "R45 Rinderhütte"
+        ],
+        "R60a": [
+          "Skiroute R60a Burg"
+        ],
+        "R60b": [
+          "Skiroute R60b Burg"
+        ],
+        "R60c": [
+          "R60c - Talabfahrt Gaschurn"
+        ],
+        "R66": [
+          "Skiroute 66 Zigjam"
+        ]
+      }
     }
   },
   "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)",

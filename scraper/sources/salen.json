@@ -4,32 +4,122 @@
   "scope": "Sälen, Dalarna, Sverige — Lindvallen, Högfjället, Tandådalen, Hundfjället",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["relation/16923474"],
+  "osmIDs": [
+    "relation/16923474"
+  ],
   "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/",
   "kind": "parts",
-  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
   "parts": [
-    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/lindvallen/SimpleView/", "kind": "html" },
-    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hogfjallet/SimpleView/", "kind": "html" },
-    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/tandadalen/SimpleView/", "kind": "html" },
-    { "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hundfjallet/SimpleView/", "kind": "html" }
+    {
+      "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/lindvallen/SimpleView/",
+      "kind": "html"
+    },
+    {
+      "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hogfjallet/SimpleView/",
+      "kind": "html"
+    },
+    {
+      "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/tandadalen/SimpleView/",
+      "kind": "html"
+    },
+    {
+      "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hundfjallet/SimpleView/",
+      "kind": "html"
+    }
   ],
   "extract": {
     "lifts": {
       "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
       "name": "div.c-lpv-list__item-name",
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ],
+      "expand": {
+        "Vråken 1": [
+          "Vråken"
+        ],
+        "Örnen 1": [
+          "Örnen"
+        ],
+        "Tjädern 1": [
+          "Tjädern"
+        ],
+        "Fasanen 1": [
+          "Fasanen"
+        ],
+        "Ugglan 1": [
+          "Ugglan"
+        ],
+        "Duvan 1": [
+          "Duvan"
+        ],
+        "Ripan 1": [
+          "Ripan"
+        ],
+        "Östliften 1": [
+          "Östliftarna 1"
+        ],
+        "Östliften 2": [
+          "Östliftarna 2"
+        ],
+        "Norrliften 1": [
+          "Norrliftarna"
+        ],
+        "Parliften 1": [
+          "Parliftarna"
+        ],
+        "Skidskoleliften 1": [
+          "Skidskoleliften"
+        ],
+        "Teknikliften 1": [
+          "Teknikliftarna"
+        ],
+        "Grytanliften": [
+          "Grytan"
+        ],
+        "Ravinliften 1": [
+          "Ravinliften"
+        ]
+      },
+      "skip": "^(?:Rullband\\ Hundfjällstorget|Rullband\\ Högfjället|Rullband\\ Korpen|Rullband\\ Skidskoleliften|Rullband\\ Sälfjällstorget|Rullband\\ Söderåstorget|Rullband\\ Tandådalen\\ Express|Rullband\\ Tandådalstorget|Rullband\\ Trollbäckstorget|Rullband\\ Valleberget\\ 1|Rullband\\ Valleberget\\ 2|Rullband\\ Valleberget\\ 3|Rullband\\ Östra\\ Tandådalen)$"
     },
     "pistes": {
       "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
       "name": "div.c-lpv-list__item-name",
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ],
+      "expand": {
+        "Barnområdet": [
+          "Barnområde"
+        ],
+        "Kröken/Fun Ride": [
+          "Kröken"
+        ]
+      }
     }
   },
   "license": "SkiStar Sälen – lift- och piststatus",

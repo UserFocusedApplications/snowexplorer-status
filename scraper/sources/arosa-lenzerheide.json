@@ -34,7 +34,24 @@
       "closed": [
         "geschlossen"
       ],
-      "skip": "^(Anlagen|Arosa|Lenzerheide)$"
+      "skip": "^(Anlagen|Arosa|Lenzerheide)$",
+      "expand": {
+        "Weisshorn 1. Sektion": [
+          "Weisshornbahn 1. Sektion"
+        ],
+        "Weisshorn 2. Sektion": [
+          "Weisshornbahn 2. Sektion"
+        ],
+        "Tschuggen West": [
+          "Tschuggen-West"
+        ],
+        "Fadail 1": [
+          "Fadail I"
+        ],
+        "Fadail 2": [
+          "Fadail II"
+        ]
+      }
     },
     "pistes": {
       "rows": "#slopes div.arrange.arrange--middle",
@@ -56,7 +73,354 @@
       "closed": [
         "geschlossen"
       ],
-      "skip": "^(Pisten|Arosa|Lenzerheide)$"
+      "skip": "^(Pisten|Arosa|Lenzerheide)$",
+      "expand": {
+        "2a Munggaegg": [
+          "Munggaegg"
+        ],
+        "5 Hörnli Traverse": [
+          "Hörnli Traverse"
+        ],
+        "5a Strada Oberer Teil": [
+          "Strada Oberer Teil"
+        ],
+        "5b Zufahrt SB Hörnli Talstation": [
+          "Zufahrt SB Hörnli Talstation"
+        ],
+        "5d SBP Tal - Carmenna Tal": [
+          "SBP Tal - Carmenna Tal"
+        ],
+        "6 SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal": [
+          "SBP Berg-Oberer Carmennahang-Unterer Carmennahang-Zufahrt SBP Tal"
+        ],
+        "6a Emsla": [
+          "Emsla"
+        ],
+        "9a Carmenna Mitte-Briggerhang Traverse-Ried Berg": [
+          "Carmenna Mitte-Briggerhang Traverse-Ried Berg"
+        ],
+        "10 Weisshorngipfel-Sattelhütte-LAW Mitte": [
+          "Weisshorngipfel-Sattelhütte-LAW Mitte"
+        ],
+        "13 Ried Berg-Gondelbahn Kulm Tal": [
+          "Ried Berg-Gondelbahn Kulm Tal"
+        ],
+        "13a Carmenna Tal - Hörnli-Express Tal": [
+          "Carmenna Tal - Hörnli-Express Tal"
+        ],
+        "14a Gondelbahn Kulm Berg - Ried Berg": [
+          "Gondelbahn Kulm Berg - Ried Berg"
+        ],
+        "15a LAW Mittelstation - Tomeli Tal - Vetter": [
+          "LAW Mittelstation - Tomeli Tal - Vetter"
+        ],
+        "1 Hintere Piste oberer Teil": [
+          "Hintere Piste oberer Teil"
+        ],
+        "1b Skibob Piste": [
+          "Skibob Piste"
+        ],
+        "2b Herrenbächli - Hundschopf - Alpenblick": [
+          "Herrenbächli - Hundschopf - Alpenblick"
+        ],
+        "2c Alpenblick - Hörnli-Express Tal": [
+          "Alpenblick - Hörnli-Express Tal"
+        ],
+        "3 Direttisima": [
+          "Direttisima"
+        ],
+        "3a Piste 3": [
+          "Piste 3"
+        ],
+        "4 Skiclub": [
+          "Skiclub Piste"
+        ],
+        "5c Strada Unterer Teil": [
+          "Strada Unterer Teil"
+        ],
+        "5e Klempen - Alpentobel": [
+          "Klempen - Alpentobel"
+        ],
+        "7 Obersässpiste": [
+          "Obersässpiste"
+        ],
+        "8 Weisshorn-Carmennaberg": [
+          "Weisshorn-Carmennaberg"
+        ],
+        "8a Carmennaberg-Carmennahütte": [
+          "Carmennaberg-Carmennahütte"
+        ],
+        "9 Carmenna Berg-Carmenna Mitte": [
+          "Carmenna Berg-Carmenna Mitte"
+        ],
+        "9b Carmenna Mitte-Emsla": [
+          "Carmenna Mitte-Emsla"
+        ],
+        "9c PGS": [
+          "PGS"
+        ],
+        "10a Traxloch-Kreuzung Hintere Hütte": [
+          "Traxloch-Kreuzung Hintere Hütte"
+        ],
+        "11 Leichte Maran Oberer Teil": [
+          "Leichte Maran Oberer Teil"
+        ],
+        "11a Leichte Maran Unterer Teil": [
+          "Leichte Maran Unterer Teil"
+        ],
+        "12 Diamond Slope": [
+          "Diamond Slope"
+        ],
+        "13b Kulmwiese": [
+          "Kulmwiese"
+        ],
+        "14 Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal": [
+          "Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal"
+        ],
+        "15 Tomelisteilhang": [
+          "Tomelisteilhang"
+        ],
+        "16 Prätschli Pisten": [
+          "Prätschli Pisten"
+        ],
+        "40a Sie & Er": [
+          "Sie & Er"
+        ],
+        "46 Skischul-Piste": [
+          "Skischul-Piste"
+        ],
+        "49 Fadail": [
+          "Fadail"
+        ],
+        "42 Plam da Bots": [
+          "Plam da Bots"
+        ],
+        "42a FIS": [
+          "FIS"
+        ],
+        "55a FIS Traverse": [
+          "FIS Traverse"
+        ],
+        "42b Ravugn": [
+          "Ravugn"
+        ],
+        "52 Nova ↦ Lavoz": [
+          "Nova-Lavoz"
+        ],
+        "61 Livia Piste": [
+          "Livia Piste"
+        ],
+        "55 Sisseala": [
+          "Sisseala"
+        ],
+        "60a Originale Lavoz Abschnitt 1": [
+          "Originale Lavoz Abschnitt 1"
+        ],
+        "65 Cresta": [
+          "Cresta"
+        ],
+        "65a Lavoz ↦ Stätz": [
+          "Lavoz ↦ Stätz"
+        ],
+        "68b Val Schameala": [
+          "Val Schameala"
+        ],
+        "75 Verbindung: Valbella ↦ Stätz": [
+          "Verbindung: Valbella ↦ Stätz"
+        ],
+        "76 Sartons ↦ Valbella": [
+          "Sartons/Valbella"
+        ],
+        "70c Proschieri Abschnitt 2": [
+          "Proschieri Abschnitt 2"
+        ],
+        "77 Obertor": [
+          "Obertor"
+        ],
+        "60 Stätzerhorn ↦ Lavoz": [
+          "Stätzerhorn - Lavoz"
+        ],
+        "70a Täli": [
+          "Täli"
+        ],
+        "73 Safari": [
+          "Safari"
+        ],
+        "74 Wasserböden": [
+          "Wasserböden"
+        ],
+        "70b Proschieri": [
+          "Proschieri"
+        ],
+        "78 Damiez": [
+          "Damiez"
+        ],
+        "20 Urdenfürggli": [
+          "Urdenfürggli"
+        ],
+        "20a Motta": [
+          "Motta"
+        ],
+        "20b Bischofsboden": [
+          "Bischofsboden"
+        ],
+        "23b Heimberg ↦ Speed": [
+          "Verbindung Heimberg/Speed"
+        ],
+        "28a Älpliweg / Schluocht": [
+          "Älpliweg / Schluocht"
+        ],
+        "84 Pradafenz": [
+          "Pradafenz"
+        ],
+        "46 Crestas": [
+          "Crestas"
+        ],
+        "44 Val Sporz": [
+          "Val Sporz"
+        ],
+        "45a Friedmann": [
+          "Friedman"
+        ],
+        "40 Schäfermulde": [
+          "Schäfermulde"
+        ],
+        "43 Alte FIS": [
+          "Alte FIS"
+        ],
+        "53 Pedra Grossa Abfahrt": [
+          "Pedra Grossa Abfahrt"
+        ],
+        "50a Jammeri": [
+          "Jammeri"
+        ],
+        "50 Nova": [
+          "Nova"
+        ],
+        "51 Danis": [
+          "Danis"
+        ],
+        "51a Danis ↦ Lavoz": [
+          "Verbindung Danis Lavoz"
+        ],
+        "54 Sissi": [
+          "Sissi"
+        ],
+        "62 Foppa": [
+          "Foppa"
+        ],
+        "63 Mulde": [
+          "Mulde"
+        ],
+        "64 Netzpiste": [
+          "Netzpiste"
+        ],
+        "66 Cumascheals Alter Rennhang": [
+          "Cumascheals Alter Rennhang"
+        ],
+        "67 Cumascheals blau": [
+          "Cumascheals blau"
+        ],
+        "68a Chumascheals rot": [
+          "Chumascheals rot"
+        ],
+        "68 Valetta": [
+          "Valetta"
+        ],
+        "52a Milchstrasse/Hochstand": [
+          "Milchstrasse/Hochstand"
+        ],
+        "72 Black Viper": [
+          "Black Viper"
+        ],
+        "71 Zündhölzli": [
+          "Zündhölzli"
+        ],
+        "70 Die Rote": [
+          "Die Rote"
+        ],
+        "74a Stallpiste": [
+          "Stallpiste"
+        ],
+        "73b Bananen Wald": [
+          "Bananen Wald"
+        ],
+        "73a Riedboden": [
+          "Riedboden"
+        ],
+        "78a Farbela ↦ Churwalden": [
+          "Farbela/Churwalden"
+        ],
+        "79 Proschieri ↦ Churwalden": [
+          "Proschieri/Churwalden"
+        ],
+        "21 Totälpli": [
+          "Totälpli"
+        ],
+        "21a Lunar Lane": [
+          "Lunar Lane"
+        ],
+        "21b Caracciola-Weg": [
+          "Caracciola-Weg"
+        ],
+        "22 Hansruedisträumli": [
+          "Hansruedisträumli"
+        ],
+        "22a Plams": [
+          "Plams"
+        ],
+        "20c Verbindung Motta - Caracciolaweg": [
+          "Verbindung Motta - Caracciolaweg"
+        ],
+        "23a Untere Leons": [
+          "Untere Leons"
+        ],
+        "25 Heimberg": [
+          "Heimberg"
+        ],
+        "25b Älpliweg": [
+          "Älpliweg"
+        ],
+        "25a Stierenstall": [
+          "Stierenstall"
+        ],
+        "27 Slalomhang Crappa Grossa": [
+          "Slalomhang Crappa Grossa"
+        ],
+        "28 Scharmoin": [
+          "Scharmoin"
+        ],
+        "29 Valbella": [
+          "Valbella"
+        ],
+        "21c Crapera": [
+          "Crapera"
+        ],
+        "30 Curtschin": [
+          "Curtschin"
+        ],
+        "31 Bossi-Hang": [
+          "Bossi Hang"
+        ],
+        "24 Weltcup-Strecke Silvano Beltrametti": [
+          "Weltcup-Strecke Silvano Beltrametti"
+        ],
+        "Globipiste": [
+          "Globi Piste"
+        ],
+        "43a Obere See Abfahrt": [
+          "Obere See Abfahrt"
+        ],
+        "80 Grünbühl": [
+          "Grünbühl"
+        ],
+        "81a Rot zur Alp": [
+          "Rot zur Alp"
+        ],
+        "82a Kill Bill": [
+          "Kill Bill"
+        ]
+      }
     }
   },
   "license": "Arosa Lenzerheide Wintersportbericht",

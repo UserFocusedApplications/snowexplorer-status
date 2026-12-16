@@ -38,7 +38,18 @@
         "außer betrieb",
         "gesperrt"
       ],
-      "skip": "^Status$"
+      "skip": "^Status$",
+      "expand": {
+        "12er-Bahn": [
+          "12-er Bahn"
+        ],
+        "4-SB Alpkopf": [
+          "Alpkopf"
+        ],
+        "Pedruslift Fiss": [
+          "Pedruslift"
+        ]
+      }
     },
     "pistes": {
       "rows": "#nav-slope table tr",
@@ -64,7 +75,285 @@
         "außer betrieb",
         "gesperrt"
       ],
-      "skip": "^Status$"
+      "skip": "^Status$",
+      "expand": {
+        "1 Ladisabfahrt": [
+          "Ladisabfahrt"
+        ],
+        "5 Poschiabfahrt": [
+          "Poschiabfahrt"
+        ],
+        "6 Winklabfahrt": [
+          "Winkelabfahrt"
+        ],
+        "7 Frommesabfahrt": [
+          "Frommesabfahrt"
+        ],
+        "18 Schöngampabfahrt": [
+          "Schöngampabfahrt"
+        ],
+        "19 Westhang": [
+          "Westhang"
+        ],
+        "20 Jöchlpiste": [
+          "Jöchlpiste"
+        ],
+        "21 Plazörabfahrt": [
+          "Plazörabfahrt"
+        ],
+        "22 Almabfahrt": [
+          "Almabfahrt"
+        ],
+        "23 Zirbenabfahrt": [
+          "Zirbenabfahrt"
+        ],
+        "26 12er Abfahrt": [
+          "Zwölferabfahrt"
+        ],
+        "27 12er Sportiv": [
+          "Zwölfer-Sportiv"
+        ],
+        "28 Urgabfahrt": [
+          "Urgabfahrt"
+        ],
+        "31 Gratabfahrt": [
+          "Gratabfahrt"
+        ],
+        "47 Kuhalmroute": [
+          "Kuhalmroute"
+        ],
+        "49 Langwieseabfahrt": [
+          "Langwieseabfahrt"
+        ],
+        "50 Zwischenholzabfahrt": [
+          "Zwischenholzabfahrt"
+        ],
+        "51 Wonneabfahrt": [
+          "Wonneabfahrt"
+        ],
+        "52 Schönjochabfahrt": [
+          "Schönjochabfahrt"
+        ],
+        "60 Kerbbodenabfahrt": [
+          "Kerbboden (Variante)"
+        ],
+        "62 Steinegg-Möseralm": [
+          "Steinegg-Möseralm"
+        ],
+        "64 Möseralmabfahrt": [
+          "Möseralmabfahrt"
+        ],
+        "65 Rastabfahrt": [
+          "Rastabfahrt"
+        ],
+        "70 Waldabfahrt Waldbahn": [
+          "Waldabfahrt"
+        ],
+        "72 Fissabfahrt": [
+          "Fissabfahrt"
+        ],
+        "73 Sattelabfahrt": [
+          "Sattelabfahrt"
+        ],
+        "74 Sattel-Süd Abfahrt": [
+          "Sattel-Süd Abfahrt"
+        ],
+        "80 Jochabfahrt": [
+          "Jochabfahrt"
+        ],
+        "85 Sattel-Süd-Serfaus": [
+          "Sattel-Süd-Serfaus"
+        ],
+        "89 Südabfahrt": [
+          "Südabfahrt"
+        ],
+        "90 Mittelabfahrt": [
+          "Mittelabfahrt"
+        ],
+        "96 Alpkopfabfahrt": [
+          "Albkopfabfahrt"
+        ],
+        "99 Gampenabfahrt": [
+          "Gampenabfahrt"
+        ],
+        "105 Zanbodenabfahrt": [
+          "Zanbodenabfahrt"
+        ],
+        "106 Plansegg-Direkt": [
+          "Plansegg-Direkt"
+        ],
+        "108 Planseggabfahrt": [
+          "Planseggabfahrt"
+        ],
+        "109 Malfristabfahrt": [
+          "Malfristabfahrt"
+        ],
+        "115 Skiweg Scheid-Laustal": [
+          "Skiweg Laustal"
+        ],
+        "121 Scheidabfahrt": [
+          "Scheidabfahrt"
+        ],
+        "122 Böderkopfabfahrt": [
+          "Böderkopfabfahrt"
+        ],
+        "123 Arzköpflabfahrt": [
+          "Arzköpflabfahrt"
+        ],
+        "131 Lawensabfahrt": [
+          "Lawensabfahrt"
+        ],
+        "132 Lawens-Direkt": [
+          "Lawens Direkt"
+        ],
+        "138 Moosabfahrt": [
+          "Moosabfahrt"
+        ],
+        "143 Pezid-Abfahrt": [
+          "Pezid-Abfahrt"
+        ],
+        "148 Arrez-Non-Stop": [
+          "Arrez-Non-Stop"
+        ],
+        "152 Arrezjochabfahrt": [
+          "Arrezjochabfahrt"
+        ],
+        "153 Masner-Alm-Abfahrt": [
+          "Masner-Alm-Abfahrt"
+        ],
+        "154 Masnerjochabfahrt": [
+          "Masnerjochabfahrt"
+        ],
+        "155 Masnerabfahrt": [
+          "Masnerabfahrt"
+        ],
+        "158 Hexenseeabfahrt": [
+          "Hexenseeabfahrt"
+        ],
+        "160 Masnerkopfabfahrt": [
+          "Masnerkopfabfahrt"
+        ],
+        "162 Mindersabfahrt": [
+          "Mindersabfahrt"
+        ],
+        "163 Mindersjochabfahrt": [
+          "Mindersjochabfahrt"
+        ],
+        "8 Lange Abfahrt": [
+          "Lange Abfahrt"
+        ],
+        "10 Skyline": [
+          "Skyline"
+        ],
+        "15 Naggalunabfahrt": [
+          "Naggalunabfahrt"
+        ],
+        "16 Genussabfahrt": [
+          "Genussabfahrt"
+        ],
+        "17 Sportabfahrt": [
+          "Sportabfahrt"
+        ],
+        "29 Adlerpiste": [
+          "Adlerpiste"
+        ],
+        "30 Adlerroute": [
+          "Adlerroute"
+        ],
+        "53 Schiltiroute": [
+          "Schiltiroute"
+        ],
+        "55 Schönjochabfahrt West": [
+          "Schönjochabfahrt West"
+        ],
+        "56 Direttissima": [
+          "Direttissima"
+        ],
+        "57 Kamikaze": [
+          "Kamikaze"
+        ],
+        "61 Kerbboden Süd": [
+          "Kerbboden Süd"
+        ],
+        "63 Möser-Wonnelift": [
+          "Möser-Wonne"
+        ],
+        "66 Powder Nose": [
+          "Powder Nose"
+        ],
+        "67 Gfallabfahrt": [
+          "Gfallabfahrt"
+        ],
+        "68 Gondeabfahrt": [
+          "Gondeabfahrt"
+        ],
+        "69 Old Sattel": [
+          "Old Sattel"
+        ],
+        "75 Puinzabfahrt": [
+          "Puinzabfahrt"
+        ],
+        "81 Harbalobabfahrt": [
+          "Harbalobabfahrt"
+        ],
+        "82 Edelbachroute": [
+          "Edelbachroute"
+        ],
+        "83 Gristabfahrt": [
+          "Gristabfahrt"
+        ],
+        "84 Königsleithe-Abfahrt": [
+          "Königsleithe-Abfahrt"
+        ],
+        "104 Seablesabfahrt": [
+          "Seableabfahrt"
+        ],
+        "107 Planseggroute": [
+          "Planseggroute"
+        ],
+        "116 Obere Scheidabfahrt": [
+          "Obere Scheidabfahrt"
+        ],
+        "117 Schleifplattenroute": [
+          "Schleifplattenroute"
+        ],
+        "118 Mittlere Scheidabfahrt": [
+          "Mittlere Scheidabfahrt"
+        ],
+        "124 Lazidabfahrt": [
+          "Lazidabfahrt"
+        ],
+        "125 Lazid-Nord-Abfahrt": [
+          "Lazid-Nord-Abfahrt"
+        ],
+        "126 Tscheinabfahrt": [
+          "Tscheinabfahrt"
+        ],
+        "127 Lazid x-dream": [
+          "Lazid x-dream"
+        ],
+        "128 Hohe-Pleis-Abfahrt": [
+          "Hohe-Pleis-Abfahrt"
+        ],
+        "129 Trujeabfahrt": [
+          "Trujeabfahrt"
+        ],
+        "130 Gampleabfahrt": [
+          "Gampleabfahrt"
+        ],
+        "133 Peischlkopfabfahrt": [
+          "Peischlkopfabfahrt"
+        ],
+        "137 Plötza Abfahrt": [
+          "Plötzaabfahrt"
+        ],
+        "144 Pezidroute": [
+          "Pezidroute"
+        ],
+        "145 Pezid-Vertikal": [
+          "Pezid-Vertikal"
+        ]
+      }
     },
     "snow": {
       "depth": "Schneehöhe\\s*:\\s*(\\d{1,3})\\s*cm"

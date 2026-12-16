@@ -4,25 +4,155 @@
   "scope": "Piancavallo, Friaul-Julisch Venetien, Italien — Campi Scuola Daini/Genzianella, Casere, Sauc, Busa Grande, Sole, Tremol, Nazionale, Salomon, Caprioli",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/1272728413"],
+  "osmIDs": [
+    "way/1272728413"
+  ],
   "url": "https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=4",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9"
+  },
   "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=1",
   "extract": {
     "lifts": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*=\"tablerowname\"] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"]
+      "name": [
+        "div[class*=\"tablerowname\"] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "expand": {
+        "101 Tappeto Daini": [
+          "Tappeto Daini"
+        ],
+        "102 Tappeto Genzianella": [
+          "Tappeto Genzianella"
+        ],
+        "103 Seggiovia Casere - 4 posti": [
+          "Seggiovia Casere"
+        ],
+        "104 Seggiovia Sauc - 4 posti": [
+          "Seggiovia Sauc"
+        ],
+        "105 Seggiovia Busa Grande - 4 posti": [
+          "Seggiovia Busa Grande"
+        ],
+        "106 Seggiovia Sole - 3 posti": [
+          "Seggiovia Sole"
+        ],
+        "107 Seggiovia Tremol 2 - 4 posti": [
+          "Seggiovia Tremol 2"
+        ],
+        "108 Seggiovia Tremol 1 - 4 posti": [
+          "Seggiovia Tremol 1"
+        ],
+        "109 Tappeto Caprioli": [
+          "Tappeto Caprioli"
+        ],
+        "110 Tappeto Bambi": [
+          "Tappeto Bambi"
+        ],
+        "111 Tappeto Busa": [
+          "Tappeto Busa"
+        ],
+        "112 Tappeto Tremol": [
+          "Tappeto Tremol"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*=\"tablerowname\"] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"]
+      "name": [
+        "div[class*=\"tablerowname\"] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "expand": {
+        "1 Campo Scuola Daini": [
+          "Campo Scuola Daini"
+        ],
+        "2 Genzianella": [
+          "Genzianella"
+        ],
+        "3a Casere": [
+          "Casere"
+        ],
+        "3b Casere 2": [
+          "Casere 2"
+        ],
+        "3c Casere 3": [
+          "Casere 3 (Skicross)"
+        ],
+        "3d Casere 4": [
+          "Casere 4"
+        ],
+        "4a Sauc Alto": [
+          "Sauc Alto"
+        ],
+        "4b Sauc Basso": [
+          "Sauc Basso"
+        ],
+        "5 Sauc 2": [
+          "Sauc 2"
+        ],
+        "6 Busa Grande": [
+          "Busa Grande"
+        ],
+        "7 Tublat": [
+          "Tublat"
+        ],
+        "8 Sole": [
+          "Sole"
+        ],
+        "9 Variante Sole": [
+          "Variante Sole"
+        ],
+        "10 Nazionale Alta": [
+          "Nazionale Alta"
+        ],
+        "11 Nazionale Bassa": [
+          "Nazionale Bassa"
+        ],
+        "12a Salomon Alta": [
+          "Salomon Alta"
+        ],
+        "12b Salomon Bassa": [
+          "Salomon Bassa"
+        ],
+        "13 Variante Salomon": [
+          "Variante Salomon"
+        ],
+        "14a Caprioli 1": [
+          "Caprioli 1"
+        ],
+        "14b Caprioli 2": [
+          "Caprioli 2"
+        ],
+        "14c Caprioli 3": [
+          "Caprioli 3"
+        ],
+        "a Skiweg Sauc": [
+          "Skiweg Sauc"
+        ]
+      }
     }
   },
   "license": "Resort's own report — PromoTurismoFVG Infoneve (turismofvg.it)",

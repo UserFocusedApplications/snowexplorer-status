@@ -1,71 +1,127 @@
 {
- "id": "gore-mountain",
- "name": "Gore Mountain",
- "scope": "Adirondacks, New York, USA",
- "country": "us",
- "timezone": "America/New_York",
- "osmIDs": [
-  "way/1238042221"
- ],
- "url": "https://www.goremountain.com/the-mountain/conditions",
- "kind": "browser",
- "wait_for": "div.conditions-data-row.lifts-row",
- "zero_open_ok": true,
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "rows": "div.conditions-data-row.lifts-row:not(:has(.no-icon))",
-   "name": [
-    ".lift-name",
-    "text"
-   ],
-   "status": [
-    ".lift-icon img",
-    "@src"
-   ],
-   "kind": [
-    ".lift-type img",
-    "@alt",
-    "Icon for (.+)"
-   ],
-   "open": [
-    "icon-open"
-   ],
-   "closed": [
-    "icon-closed"
-   ],
-   "unknown": [
-    "icon-on-hold"
-   ]
+  "id": "gore-mountain",
+  "name": "Gore Mountain",
+  "scope": "Adirondacks, New York, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1238042221"
+  ],
+  "url": "https://www.goremountain.com/the-mountain/conditions",
+  "kind": "browser",
+  "wait_for": "div.conditions-data-row.lifts-row",
+  "zero_open_ok": true,
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "rows": "div.conditions-data-row.trails-row:not(:has(img[src*='x-country-skiing']))",
-   "name": [
-    ".trail-name",
-    "text"
-   ],
-   "status": [
-    ".trail-icon img",
-    "@src"
-   ],
-   "kind": [
-    ".trail-type img",
-    "@alt",
-    "Icon for (.+)"
-   ],
-   "open": [
-    "icon-open"
-   ],
-   "closed": [
-    "icon-closed"
-   ],
-   "unknown": [
-    "icon-on-hold"
-   ]
-  }
- },
- "license": "Gore Mountain conditions report",
- "notes": "Gore Mountain (North Creek, Adirondacks, NY) – operator is ORDA (Olympic Regional Development Authority), site goremountain.com. The page answers plain HTTP clients with Cloudflare's 'Just a moment' challenge and is server-rendered by the WordPress plugin orda-conditions, so kind browser with wait_for on the first lifts-row. The board prints three lifts per table row on the /conditions/print variant (5 tr.lifts-row, 15 td.lift-name, 5 rows read as 5 lifts) — the interactive /the-mountain/conditions page is the one row per lift (div.conditions-data-row.lifts-row, 15 rows; the operator header says '0 of 14 lifts'). The 15th row is 'Uphill at The Ski Bowl' (class lift-type no-icon, an uphill route listed in the lift table, not a lift) and is excluded by the :not(:has(.no-icon)) row selector, leaving the operator's 14 lifts: The Snow Train, Greenway Conveyor, J-Bar, Northwoods Gondola, Topridge Quad, Bear Cub Quad, Sunway Chair, Adirondack Express II, Straight Brook Quad, North Quad, High Peaks Quad, Burnt Ridge Quad, Village Chair, Hudson Chair. Status is only the icon file name in .lift-icon img/@src (icon-open.svg / icon-closed.svg / icon-on-hold.svg from the page legend; 'On Hold' is listed as unknown, never open). Pistes: div.conditions-data-row.trails-row, 109 alpine trail rows after removing the 7 cross-country/snowshoe rows that carry img[src*='x-country-skiing'] (Beginner Loop, Stadium Run, Blueberry Patch, A-Climb, Three-Pin, Overlook Trail, Oslo); the header counter reads '0 of 108 trails' — one more alpine row than the counter (likely a terrain-park row the operator does not count) is reported as published. Difficulty comes from .trail-type img/@alt (Easier / More Difficult / Most Difficult / Expert Only); grooming/snowmaking/glades/freestyle icons sit in .trail-time and are not read. zero_open_ok is set: at capture (15 Dec 2026, 03:05 ET; the board's report stamp reads Monday 14 Dec 2026 08:30 am) all 14 lifts read closed and the page showed 0 of 14 lifts; the page notice said Gore would be closed Monday 14 and Tuesday 15 December to preserve snow and planned to reopen Wednesday, so the area had not opened for the season. The board prints snow depths in inches only ('Base Depth 6-12 in.', 'Season Total 6 in.'); the engine's snow reader expects cm, so no snow key is written. Queue way/1238042221 is tagged landuse=winter_sports, name Gore Mountain, website goremountain.com, and its centre 43.682159/-74.017869 falls in North Creek, Warren County, New York."
+  "extract": {
+    "lifts": {
+      "rows": "div.conditions-data-row.lifts-row:not(:has(.no-icon))",
+      "name": [
+        ".lift-name",
+        "text"
+      ],
+      "status": [
+        ".lift-icon img",
+        "@src"
+      ],
+      "kind": [
+        ".lift-type img",
+        "@alt",
+        "Icon for (.+)"
+      ],
+      "open": [
+        "icon-open"
+      ],
+      "closed": [
+        "icon-closed"
+      ],
+      "unknown": [
+        "icon-on-hold"
+      ],
+      "expand": {
+        "Greenway Conveyor": [
+          "Greenway"
+        ],
+        "Bear Cub Quad": [
+          "Bear Cub"
+        ],
+        "Sunway Chair": [
+          "Sunway"
+        ],
+        "Adirondack Express II": [
+          "Adirondack Express"
+        ],
+        "Straight Brook Quad": [
+          "Straigh Brook Quad"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.conditions-data-row.trails-row:not(:has(img[src*='x-country-skiing']))",
+      "name": [
+        ".trail-name",
+        "text"
+      ],
+      "status": [
+        ".trail-icon img",
+        "@src"
+      ],
+      "kind": [
+        ".trail-type img",
+        "@alt",
+        "Icon for (.+)"
+      ],
+      "open": [
+        "icon-open"
+      ],
+      "closed": [
+        "icon-closed"
+      ],
+      "unknown": [
+        "icon-on-hold"
+      ],
+      "expand": {
+        "Pete’s Paradise": [
+          "Pete's Paradise"
+        ],
+        "Lower Sleighride": [
+          "Lower Sleighride(Park)"
+        ],
+        "Pot Luck": [
+          "Potluck"
+        ],
+        "Santanoni": [
+          "Santinoni"
+        ],
+        "Mica": [
+          "Mica Park"
+        ],
+        "Half ‘n’ Half": [
+          "Half 'N' Half"
+        ],
+        "Dark Side Glades": [
+          "The Dark Side Glades"
+        ],
+        "MacIntyre Glades": [
+          "McIntyre Glades"
+        ],
+        "Chatiemac Glades": [
+          "Chatimac Glades"
+        ],
+        "High Pines Glades": [
+          "High Pines"
+        ],
+        "JJ’s Glades": [
+          "JJ's Glades"
+        ],
+        "Double Barrel": [
+          "Double Barrel(Left Barrell)",
+          "Double Barrell(Right Barrel)"
+        ]
+      }
+    }
+  },
+  "license": "Gore Mountain conditions report",
+  "notes": "Gore Mountain (North Creek, Adirondacks, NY) – operator is ORDA (Olympic Regional Development Authority), site goremountain.com. The page answers plain HTTP clients with Cloudflare's 'Just a moment' challenge and is server-rendered by the WordPress plugin orda-conditions, so kind browser with wait_for on the first lifts-row. The board prints three lifts per table row on the /conditions/print variant (5 tr.lifts-row, 15 td.lift-name, 5 rows read as 5 lifts) — the interactive /the-mountain/conditions page is the one row per lift (div.conditions-data-row.lifts-row, 15 rows; the operator header says '0 of 14 lifts'). The 15th row is 'Uphill at The Ski Bowl' (class lift-type no-icon, an uphill route listed in the lift table, not a lift) and is excluded by the :not(:has(.no-icon)) row selector, leaving the operator's 14 lifts: The Snow Train, Greenway Conveyor, J-Bar, Northwoods Gondola, Topridge Quad, Bear Cub Quad, Sunway Chair, Adirondack Express II, Straight Brook Quad, North Quad, High Peaks Quad, Burnt Ridge Quad, Village Chair, Hudson Chair. Status is only the icon file name in .lift-icon img/@src (icon-open.svg / icon-closed.svg / icon-on-hold.svg from the page legend; 'On Hold' is listed as unknown, never open). Pistes: div.conditions-data-row.trails-row, 109 alpine trail rows after removing the 7 cross-country/snowshoe rows that carry img[src*='x-country-skiing'] (Beginner Loop, Stadium Run, Blueberry Patch, A-Climb, Three-Pin, Overlook Trail, Oslo); the header counter reads '0 of 108 trails' — one more alpine row than the counter (likely a terrain-park row the operator does not count) is reported as published. Difficulty comes from .trail-type img/@alt (Easier / More Difficult / Most Difficult / Expert Only); grooming/snowmaking/glades/freestyle icons sit in .trail-time and are not read. zero_open_ok is set: at capture (15 Dec 2026, 03:05 ET; the board's report stamp reads Monday 14 Dec 2026 08:30 am) all 14 lifts read closed and the page showed 0 of 14 lifts; the page notice said Gore would be closed Monday 14 and Tuesday 15 December to preserve snow and planned to reopen Wednesday, so the area had not opened for the season. The board prints snow depths in inches only ('Base Depth 6-12 in.', 'Season Total 6 in.'); the engine's snow reader expects cm, so no snow key is written. Queue way/1238042221 is tagged landuse=winter_sports, name Gore Mountain, website goremountain.com, and its centre 43.682159/-74.017869 falls in North Creek, Warren County, New York."
 }

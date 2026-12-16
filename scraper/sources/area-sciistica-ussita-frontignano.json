@@ -4,27 +4,100 @@
   "scope": "Frontignano di Ussita, Monti Sibillini — Marche, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/403607285"],
+  "osmIDs": [
+    "way/403607285"
+  ],
   "url": "https://frontignano360.it/inverno/piste-impianti",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "ul.bo-ilist > li",
-      "name": ["b", "text"],
-      "status": ["span.bo-badge", "text"],
-      "open": ["aperto", "aperta", "aperti", "aperte", "in funzione"],
-      "closed": ["chiuso", "chiusa", "chiusi", "chiuse", "fuori servizio"],
-      "unknown": ["in preparazione", "in allestimento", "previsto"]
+      "name": [
+        "b",
+        "text"
+      ],
+      "status": [
+        "span.bo-badge",
+        "text"
+      ],
+      "open": [
+        "aperto",
+        "aperta",
+        "aperti",
+        "aperte",
+        "in funzione"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa",
+        "chiusi",
+        "chiuse",
+        "fuori servizio"
+      ],
+      "unknown": [
+        "in preparazione",
+        "in allestimento",
+        "previsto"
+      ],
+      "expand": {
+        "Seggiovia Schiancio Saliere": [
+          "Lo Schiancio - Saliere"
+        ],
+        "Seggiovia Belvedere": [
+          "Pian dell'Arco-Belvedere"
+        ],
+        "Tapis roulant Campo scuola": [
+          "Tapisruoulant Camposcuola"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.bo-piste tbody tr.bo-f-piste",
-      "name": ["th", "text"],
-      "status": ["td.bo-num span.bo-badge", "text"],
-      "open": ["aperto", "aperta", "aperti", "aperte", "in funzione"],
-      "closed": ["chiuso", "chiusa", "chiusi", "chiuse", "fuori servizio"],
-      "unknown": ["in preparazione", "in allestimento", "previsto"]
+      "name": [
+        "th",
+        "text"
+      ],
+      "status": [
+        "td.bo-num span.bo-badge",
+        "text"
+      ],
+      "open": [
+        "aperto",
+        "aperta",
+        "aperti",
+        "aperte",
+        "in funzione"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa",
+        "chiusi",
+        "chiuse",
+        "fuori servizio"
+      ],
+      "unknown": [
+        "in preparazione",
+        "in allestimento",
+        "previsto"
+      ],
+      "expand": {
+        "Campo scuola": [
+          "Camposcuola"
+        ],
+        "Piste Saliere": [
+          "Pista Saliere"
+        ],
+        "Pian dell’Arco": [
+          "Pian dell'Arco"
+        ],
+        "Trasferimento degli Innamorati": [
+          "Innamorati"
+        ]
+      }
     }
   },
   "license": "Frontignano360 (Funivie Bolognolaski) — stato piste e impianti",

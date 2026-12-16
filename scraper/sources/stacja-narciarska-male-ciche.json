@@ -40,7 +40,21 @@
         "glyphicon-remove",
         "text-danger"
       ],
-      "skip": "^(Pokrywa śniegu|Godziny otwarcia)"
+      "skip": "^(Pokrywa śniegu|Godziny otwarcia)",
+      "expand": {
+        "Kolej Zgorzelisko Express": [
+          "Zgorzelisko Express"
+        ],
+        "Kolej Małe Ciche": [
+          "Małe Ciche"
+        ],
+        "Wyciąg orczykowy Duży": [
+          "Duży"
+        ],
+        "Wyciąg orczykowy Zgorzelisko": [
+          "Zgorzelisko"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

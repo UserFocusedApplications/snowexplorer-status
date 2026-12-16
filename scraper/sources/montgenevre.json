@@ -4,10 +4,14 @@
   "scope": "Hautes-Alpes, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/45438172"],
+  "osmIDs": [
+    "way/45438172"
+  ],
   "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,21 +20,158 @@
     },
     "lifts": {
       "rows": "li.lift-infos",
-      "name": ["div.lift-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
-      "context": { "within": "details.sector-details", "contains": "MONTGENEVRE" }
+      "name": [
+        "div.lift-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "MONTGENEVRE"
+      },
+      "expand": {
+        "TK COL": [
+          "Col"
+        ],
+        "TSF4 BROUSSET": [
+          "Brousset"
+        ],
+        "TSD4 GONDRANS": [
+          "Gondrans"
+        ],
+        "TSF4 PRARIAL": [
+          "Prarial"
+        ],
+        "TSF4 MONTQUITAINE": [
+          "Montquitaine"
+        ],
+        "TK DURANCE": [
+          "Durance"
+        ],
+        "TK QUERELAY": [
+          "Querelay"
+        ],
+        "TSF4 CRETE": [
+          "Crête"
+        ],
+        "TSF4 TREMPLIN": [
+          "Tremplin"
+        ],
+        "TSF4 OBSERVATOIRE": [
+          "Observatoire"
+        ],
+        "TSF2 ROCHER ROUGE": [
+          "Rocher Rouge"
+        ],
+        "TK ALPET": [
+          "Alpet"
+        ],
+        "TK ALP": [
+          "Alp"
+        ],
+        "TC10 ROCHER DE L AIGLE": [
+          "Rocher de l'Aigle"
+        ],
+        "TK CLOT": [
+          "Clot"
+        ],
+        "TK OBELISQUE": [
+          "Obélisque"
+        ],
+        "TMX CHALMETTES": [
+          "Chalmettes"
+        ],
+        "TC10 CHALVET": [
+          "Chalvet"
+        ]
+      }
     },
     "pistes": {
       "rows": "li.slopes-infos",
-      "name": ["div.slope-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
-      "context": { "within": "details.sector-details", "contains": "MONTGENEVRE" }
+      "name": [
+        "div.slope-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "MONTGENEVRE"
+      },
+      "expand": {
+        "Bois": [
+          "Le Bois"
+        ],
+        "Sentier": [
+          "Le Sentier"
+        ],
+        "Poussins": [
+          "Les Poussins"
+        ],
+        "Traversee": [
+          "La Treversée"
+        ],
+        "Vallon": [
+          "La Vallon"
+        ],
+        "Querelay": [
+          "Le Querelay"
+        ],
+        "Sources": [
+          "Les Sources"
+        ],
+        "Doire": [
+          "La Doire"
+        ],
+        "Jauffret": [
+          "La Jauffret"
+        ],
+        "Chamois": [
+          "Les Chamois"
+        ],
+        "Pres": [
+          "Les Prés"
+        ],
+        "Soureou": [
+          "Souréous"
+        ],
+        "Rhodos": [
+          "Les Rhodos"
+        ],
+        "Observatoire": [
+          "L’Observatoire"
+        ],
+        "Reserve": [
+          "La Reserve"
+        ]
+      }
     }
   },
   "license": "Régie autonome des remontées mécaniques de Montgenèvre — page « Infos Neige » (montgenevre.com), données DigiSnow",

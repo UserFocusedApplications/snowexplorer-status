@@ -4,29 +4,86 @@
   "scope": "Monte Bondone — Vaneze, Vason und Palon bei Trento, Trentino, Italien",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/336234488"],
+  "osmIDs": [
+    "way/336234488"
+  ],
   "url": "https://www.skimontebondone.it/sciare-sul-monte-bondone-stato-piste-campi-scuola-e-snowpark/",
-  "lifts_urls": ["https://www.funiviecampiglio.it/impianti-piste/impianti-mb.php"],
+  "lifts_urls": [
+    "https://www.funiviecampiglio.it/impianti-piste/impianti-mb.php"
+  ],
   "pistes_url": "https://www.funiviecampiglio.it/impianti-piste/piste-mb.php",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "table:has(td:nth-of-type(5)) tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td:nth-of-type(3) img", "@src"],
-      "kind": ["td:nth-of-type(1) img", "@src", "img-situaz/([a-z]+)"],
-      "open": ["aperta", "aperto"],
-      "closed": ["chiusa", "chiuso"]
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-of-type(1) img",
+        "@src",
+        "img-situaz/([a-z]+)"
+      ],
+      "open": [
+        "aperta",
+        "aperto"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso"
+      ],
+      "expand": {
+        "3 - Tre": [
+          "3-Tre"
+        ],
+        "Rocce- Rosse": [
+          "Rocce-Rosse"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:has(td:nth-of-type(7)) tr:has(img)",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(4) img", "@src"],
-      "kind": ["td:nth-of-type(2) img", "@src", "img-situaz/([a-z]+)\\.png"],
-      "open": ["aperta", "aperto"],
-      "closed": ["chiusa", "chiuso"],
-      "skip": "Boardercross|SnowPark|SCI NOTTURNO|Palon Direttissima|Free Ride Palon|Canalon\\s*-\\s*Gran Pista|Freeride Gran Pista|3 - Tre Chiesetta"
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-of-type(2) img",
+        "@src",
+        "img-situaz/([a-z]+)\\.png"
+      ],
+      "open": [
+        "aperta",
+        "aperto"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso"
+      ],
+      "skip": "Boardercross|SnowPark|SCI NOTTURNO|Palon Direttissima|Free Ride Palon|Canalon\\s*-\\s*Gran Pista|Freeride Gran Pista|3 - Tre Chiesetta",
+      "expand": {
+        "Lavaman Gare": [
+          "Lavaman variante gare"
+        ],
+        "3 - Tre Panoramica": [
+          "3-Tre Panoramica"
+        ],
+        "3 - Tre Vaneze": [
+          "3-Tre Vaneze"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Trento Funivie S.p.A. (skimontebondone.it)",

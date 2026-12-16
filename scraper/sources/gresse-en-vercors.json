@@ -31,7 +31,35 @@
       "closed": [
         "ferme"
       ],
-      "skip": "^APPAREILS"
+      "expand": {
+        "TK Bessard I": [
+          "Bessards 1"
+        ],
+        "TK Bessard II": [
+          "Bessards 2"
+        ],
+        "TS Blanchon": [
+          "Blanchon"
+        ],
+        "TK Pras I": [
+          "Pras 1"
+        ],
+        "TK Pras II": [
+          "Pras 2"
+        ],
+        "TK Pierre Blanche": [
+          "Pierre Blanche"
+        ],
+        "TK Pré Levé": [
+          "Pré Levé"
+        ],
+        "TK Blavet": [
+          "Blavet"
+        ],
+        "TK Alleyrons": [
+          "Alleyrons"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:has(td:nth-of-type(4)) tr",
@@ -50,7 +78,27 @@
       "closed": [
         "ferme"
       ],
-      "skip": "^PISTE$"
+      "skip": "^PISTE$",
+      "expand": {
+        "Les Faisans": [
+          "Faisans"
+        ],
+        "Les Coteilles": [
+          "Les Cotilles"
+        ],
+        "L’Olagnière": [
+          "L'Olagnière"
+        ],
+        "Le Cerf": [
+          "Cerf"
+        ],
+        "Les marmottes": [
+          "Marmottes"
+        ],
+        "Le piochannet": [
+          "Piochanet"
+        ]
+      }
     },
     "snow": {
       "valley": "pied des pistes\\s*\\(\\d+\\)\\s*(\\d{1,3})\\s*cm",

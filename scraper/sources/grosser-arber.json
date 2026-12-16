@@ -19,26 +19,104 @@
     },
     "lifts": {
       "rows": "div.infra div.d-flex.align-items-center.gap2",
-      "name": ["div", "text"],
-      "status": ["img:nth-of-type(1)", "@src", "icons/(open|closed)\\.svg"],
-      "open": ["open"],
-      "closed": ["closed"],
+      "name": [
+        "div",
+        "text"
+      ],
+      "status": [
+        "img:nth-of-type(1)",
+        "@src",
+        "icons/(open|closed)\\.svg"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
       "context": {
         "within": "div.infra",
         "selector": "h5",
         "contains": "Anlagen"
+      },
+      "expand": {
+        "6 ArBär Kinderland mit 4 Förderbändern": [
+          "Förderband 1",
+          "Förderband 2",
+          "Förderband 3",
+          "Förderband 4"
+        ],
+        "6er Gondelbahn": [
+          "6er-Gondelbahn"
+        ],
+        "6er Sesselbahn Nordhang": [
+          "6er Sessellift Nordhang (Winter)"
+        ],
+        "6er Sesselbahn Sonnenhang": [
+          "6er Sessellift Sonnenhang (Winter)"
+        ],
+        "Schlepplifte Thurnhof": [
+          "Thurnhofhanglifte I",
+          "Thurnhofhanglifte II"
+        ],
+        "Schlepplift Osthang": [
+          "Osthanglift (Winter)"
+        ]
       }
     },
     "pistes": {
       "rows": "div.infra div.d-flex.align-items-center.gap2",
-      "name": ["div", "text"],
-      "status": ["img:nth-of-type(1)", "@src", "icons/(open|closed)\\.svg"],
-      "open": ["open"],
-      "closed": ["closed"],
+      "name": [
+        "div",
+        "text"
+      ],
+      "status": [
+        "img:nth-of-type(1)",
+        "@src",
+        "icons/(open|closed)\\.svg"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
       "context": {
         "within": "div.infra",
         "selector": "h5",
         "contains": "Pisten"
+      },
+      "expand": {
+        "A - Boehmerwaldstrecke": [
+          "Böhmerwaldstrecke (A)"
+        ],
+        "B - Bayerwaldstrecke": [
+          "Bayerwaldstrecke (B)"
+        ],
+        "C - Sonnenhang": [
+          "Sonnenhang (C)"
+        ],
+        "D - Damenstrecke": [
+          "Damenstrecke (D)"
+        ],
+        "E - Familienstrecke": [
+          "Familienstrecke (E)"
+        ],
+        "F - Schmugglerweg": [
+          "Schmugglerweg (F)"
+        ],
+        "G - Osthangstrecke": [
+          "Osthang (G)"
+        ],
+        "H - Thurnhofgang": [
+          "Thurnhofhang (H)"
+        ],
+        "I Weltcupstrecke": [
+          "Weltcupstrecke (I)"
+        ],
+        "J - Liftschneise 1": [
+          "Liftschneise (J)"
+        ]
       }
     }
   },

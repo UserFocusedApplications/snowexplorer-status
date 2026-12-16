@@ -4,26 +4,164 @@
   "scope": "Maurienne, Savoie, Frankreich — Valloire und Valmeinier",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5731035"],
+  "osmIDs": [
+    "relation/5731035"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=galibier-thabor&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "expand": {
+        "TSD BRIVE 2": [
+          "Brive 2"
+        ],
+        "TSF LAC VIEILLE": [
+          "Lac de la Vieille"
+        ],
+        "TK CHATEAU RIPAILLE": [
+          "Château Ripaille"
+        ],
+        "TK CRETE": [
+          "Crête"
+        ],
+        "TK GD PLATEAU": [
+          "TKD1 Grand Plateau"
+        ],
+        "TK SÉA": [
+          "Séa"
+        ],
+        "TC SETAZ": [
+          "TCD Sétaz"
+        ],
+        "TSD CORNAFOND": [
+          "Cornafond"
+        ],
+        "TSD VERNEYS": [
+          "Verneys"
+        ],
+        "TSF MOULIN BENJAMIN": [
+          "Moulin Benjamin"
+        ],
+        "TSF THIMEL": [
+          "Thimel"
+        ],
+        "TSD GRANDES DROZES": [
+          "Grandes Drozes"
+        ],
+        "TSF ARMERA": [
+          "Arméra"
+        ],
+        "TSF GIRODIERE": [
+          "Girodière"
+        ],
+        "TSF MONEUL": [
+          "Moneul"
+        ],
+        "TK PLAN PALAIS 1": [
+          "Plan Palais 1"
+        ],
+        "TK PRE VAREL": [
+          "Pré Varel"
+        ],
+        "TSD INVERSINS": [
+          "TSD4 Inversins"
+        ],
+        "TSD JEUX": [
+          "TSD6 Jeux"
+        ],
+        "TSF GROS CREY": [
+          "TSF4 Gros Crey"
+        ],
+        "TSF PRE AYNARD": [
+          "TSF4 Pré Aynard"
+        ],
+        "TSF ROI": [
+          "TSF4 Roi"
+        ],
+        "TK CASSES": [
+          "Casses"
+        ],
+        "TK SAUSSETTE": [
+          "Saucette"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']):not(:has(img.img_type[src*='YELLOW']))",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period", "trail_on_hold", "trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period",
+        "trail_on_hold",
+        "trail_delayed"
+      ],
+      "expand": {
+        "GENTIANES": [
+          "Gentiane"
+        ],
+        "MULOTS": [
+          "Mulot"
+        ],
+        "JOUBARBE": [
+          "Jourbarbe"
+        ],
+        "AIRELLES": [
+          "Les Airelles"
+        ],
+        "GENEVRIERS": [
+          "Genévrier"
+        ],
+        "LA MINE": [
+          "Mine"
+        ],
+        "LES ARCOSSES": [
+          "Arcosses"
+        ],
+        "CHAUDANNES": [
+          "Chaudanne"
+        ],
+        "CYCLAMENS": [
+          "Cyclamen"
+        ]
+      }
     },
-    "updated": { "selector": "span.intro_maj", "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)" }
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
   },
   "zero_open_ok": true,
   "license": "Bulletin météo & d'ouverture du domaine Galibier-Thabor (Valloire / Valmeinier), Lumiplan",

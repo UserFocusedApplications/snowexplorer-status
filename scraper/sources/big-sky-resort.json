@@ -4,10 +4,14 @@
   "scope": "Montana, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1254863688"],
+  "osmIDs": [
+    "way/1254863688"
+  ],
   "url": "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "updated": "liftsUpdated",
     "lifts": {
@@ -15,18 +19,170 @@
       "name": "name",
       "status": "status",
       "kind": "type",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "One&Only Gondola": [
+          "One and Only"
+        ],
+        "Explorer Gondola": [
+          "Explorer Gondola Lower",
+          "Explorer Gondola Upper"
+        ],
+        "Lone Moose 3": [
+          "Lone Moose Triple"
+        ],
+        "Bear Back": [
+          "Bear Back Poma"
+        ],
+        "Ramcharger 8": [
+          "Ramcharger 8 - High Speed"
+        ],
+        "Shedhorn 4": [
+          "Shedhorn 4 - High Speed"
+        ],
+        "Southern Comfort 4": [
+          "Southern Comfort"
+        ],
+        "Lewis and Clark 4": [
+          "Lewis and Clark 4 - High Speed"
+        ],
+        "Highlands 3": [
+          "Highlands"
+        ],
+        "Homer Poma": [
+          "Homer"
+        ],
+        "Pull-Up Tow": [
+          "Pull-Up"
+        ],
+        "Tweener Poma": [
+          "Tweener"
+        ],
+        "Stagecoach 2": [
+          "Stagecoach"
+        ],
+        "Thunder Wolf 4": [
+          "Thunder Wolf"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities.areas.area[*].trails.trail",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Parachute (A-Z Chutes)": [
+          "Parachute"
+        ],
+        "AZ Chutes": [
+          "A-Z Chutes"
+        ],
+        "White Tail": [
+          "Whitetail"
+        ],
+        "Whitewater (Class 4, 5, 6)": [
+          "Class 4"
+        ],
+        "Powder River (Upper)": [
+          "Powder River"
+        ],
+        "Dirt Bag Wall": [
+          "Dirtbag Wall"
+        ],
+        "The Gullies": [
+          "The Gullies Traverse"
+        ],
+        "Jack Rabbit": [
+          "Jackrabbit"
+        ],
+        "Meriwether Cutoff": [
+          "Meriwether Cuttoff"
+        ],
+        "PB & J Way (Upper)": [
+          "PB&J Way"
+        ],
+        "Marshal": [
+          "Marshall"
+        ],
+        "Timber Wolf": [
+          "Timberwolf"
+        ],
+        "White Bark": [
+          "Whitebark"
+        ],
+        "CommunityMatters": [
+          "Community Matters"
+        ],
+        "Snake Bite": [
+          "Snakebite"
+        ],
+        "Steep and Deep": [
+          "Steep & Deep"
+        ],
+        "Bear Back Line": [
+          "Bear Back"
+        ],
+        "Silverknife": [
+          "Silver Knife"
+        ],
+        "Cow Flats": [
+          "Old Cow Flats"
+        ],
+        "Bitterroot": [
+          "Bitteroot"
+        ],
+        "Pack Saddle": [
+          "Pack Saddle Glades"
+        ],
+        "Sugar n' Spice": [
+          "Sugar N Spice"
+        ],
+        "Take a Bough (Lower)": [
+          "Take a Bough"
+        ],
+        "Calamity Jane (Lower)": [
+          "Calamity Jane"
+        ],
+        "Bone Crusher": [
+          "Bone Crusher Hiking Area"
+        ],
+        "Bighorn": [
+          "Big Horn"
+        ],
+        "Elk Park Meadows Area": [
+          "Elk Park Meadows"
+        ],
+        "Marlboro Country Area": [
+          "Marlboro Country"
+        ],
+        "Rock Pocket Area": [
+          "Rock Pocket"
+        ]
+      }
     }
   },
   "license": "Big Sky Resort's own snow report (ReportPal feed)",

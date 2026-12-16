@@ -4,7 +4,9 @@
   "scope": "Haute-Maurienne Vanoise, Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/332881926"],
+  "osmIDs": [
+    "way/332881926"
+  ],
   "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
   "kind": "json",
   "headers": {
@@ -17,15 +19,58 @@
       "root": "data.feedContentElements",
       "name": "props.name",
       "status": "props.state",
-      "open": ["ouverture", "open"],
-      "closed": ["fermeture", "close"]
+      "open": [
+        "ouverture",
+        "open"
+      ],
+      "closed": [
+        "fermeture",
+        "close"
+      ],
+      "expand": {
+        "Saint Pierre": [
+          "Saint-Pierre"
+        ]
+      }
     },
     "pistes": {
       "root": "data.feedContentElements",
       "name": "props.name",
       "status": "props.state",
-      "open": ["ouverture", "open"],
-      "closed": ["fermeture", "close"]
+      "open": [
+        "ouverture",
+        "open"
+      ],
+      "closed": [
+        "fermeture",
+        "close"
+      ],
+      "expand": {
+        "Goulet": [
+          "Le Goulet"
+        ],
+        "Cupules": [
+          "Les Cupules"
+        ],
+        "Moraine": [
+          "La Moraine"
+        ],
+        "Ecureuil": [
+          "L'Écureuil"
+        ],
+        "Saint Genix": [
+          "MJ St.Genix"
+        ],
+        "Côte des Essarts": [
+          "Côte Essasarts"
+        ],
+        "Mollard": [
+          "Le Mollard"
+        ],
+        "Berche": [
+          "M.J. Berche"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture officiel Val Cenis (SkiOnLive)",

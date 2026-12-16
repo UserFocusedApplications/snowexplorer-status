@@ -1,66 +1,72 @@
 {
- "id": "fischenthal",
- "name": "Fischenthal",
- "osmIDs": [
-  "relation/9246415"
- ],
- "url": "https://www.skilift-fischenthal.ch",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.ampel__lampe.ist-an",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.lift"
-  }
- },
- "zero_open_ok": true,
- "license": "Fischenthal — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.skilift-fischenthal.ch. 2 Statuszeilen, 1 Namensueberdeckung."
+  "id": "fischenthal",
+  "name": "Fischenthal",
+  "osmIDs": [
+    "relation/9246415"
+  ],
+  "url": "https://www.skilift-fischenthal.ch",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.ampel__lampe.ist-an",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.lift",
+      "expand": {
+        "Skilift Oberegg nicht in Betrieb": [
+          "Oberegg"
+        ]
+      },
+      "skip": "^(?:Übungslift\\ nicht\\ in\\ Betrieb)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Fischenthal — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.skilift-fischenthal.ch. 2 Statuszeilen, 1 Namensueberdeckung."
 }

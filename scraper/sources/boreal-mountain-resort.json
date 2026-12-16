@@ -29,7 +29,24 @@
       "unknown": [
         "expected",
         "opening"
-      ]
+      ],
+      "expand": {
+        "Accelerator Express Quad Charilift": [
+          "Accelerator"
+        ],
+        "Castle Peak Quad Chairlift": [
+          "Castle Peak Quad"
+        ],
+        "California Cruiser Quad Chairlift": [
+          "California Cruiser"
+        ],
+        "Cedar Ridge Triple Chairlift": [
+          "Cedar Ridge"
+        ],
+        "49er Triple Chairlift": [
+          "49er"
+        ]
+      }
     },
     "pistes": {
       "pattern": "^(?!\\|[ ]*Name[ ]*\\|)\\|[ ]*(?P<name>[^|\\n]+?)[ ]*(?!\\|[ ]*Outdoor Parks\\b)\\|[ ]*[^|\\n]*?[ ]*\\|[ ]*(?P<status>[A-Za-z][^|\\n]*?)[ ]*\\|[ ]*(?P<kind>[^|\\n]*?)[ ]*\\|",
@@ -44,7 +61,24 @@
       "unknown": [
         "expected",
         "opening"
-      ]
+      ],
+      "expand": {
+        "Pacific Highline": [
+          "Pacific Highline Park"
+        ],
+        "Kangaroo Cornice": [
+          "Kangroo Cornice"
+        ],
+        "Sunrise Blvd": [
+          "Sunrise Blvd."
+        ],
+        "Ptarmigam": [
+          "Ptarmigan"
+        ],
+        "Sunset Blvd": [
+          "Sunset Blvd."
+        ]
+      }
     }
   },
   "license": "Boreal Mountain Resort's own lift & trail report (DOR agent-facing endpoints on api.rideboreal.com)",

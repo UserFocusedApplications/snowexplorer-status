@@ -1,66 +1,84 @@
 {
- "id": "arvieux",
- "name": "Arvieux",
- "osmIDs": [
-  "way/601133334"
- ],
- "url": "https://lequeyras.com/selon-ma-nature/addict-de/ski-alpin-village-station-alpes/domaine-arvieux/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.status",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "li.item"
-  }
- },
- "zero_open_ok": true,
- "license": "Arvieux — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://lequeyras.com/selon-ma-nature/addict-de/ski-alpin-village-station-alpes/domaine-arvieux/. 8 Statuszeilen, 2 Namensueberdeckung."
+  "id": "arvieux",
+  "name": "Arvieux",
+  "osmIDs": [
+    "way/601133334"
+  ],
+  "url": "https://lequeyras.com/selon-ma-nature/addict-de/ski-alpin-village-station-alpes/domaine-arvieux/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "li.item",
+      "expand": {
+        "TK Le Clot 09:40 - 16:40 Fermée": [
+          "Clot"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Piste verte Serre En préparation": [
+          "Le Serre"
+        ],
+        "Piste bleue Muande En préparation": [
+          "La Muande"
+        ],
+        "Piste rouge Pylones En préparation": [
+          "Les Pylônes"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Arvieux — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://lequeyras.com/selon-ma-nature/addict-de/ski-alpin-village-station-alpes/domaine-arvieux/. 8 Statuszeilen, 2 Namensueberdeckung."
 }

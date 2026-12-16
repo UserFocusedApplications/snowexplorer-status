@@ -4,7 +4,9 @@
   "scope": "Vercors, Isère, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/331655170"],
+  "osmIDs": [
+    "way/331655170"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=lans-en-vercors&lang=fr&isSoir=false",
   "kind": "html",
   "headers": {
@@ -17,21 +19,168 @@
     },
     "lifts": {
       "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "expand": {
+        "LA SAPINIERE": [
+          "Sapinière"
+        ],
+        "LE GRAND JASSINET": [
+          "Grand Jassinet 3"
+        ],
+        "LE GRAND JASSINET BIS": [
+          "Grand Jassinet 3 bis"
+        ],
+        "LE PETIT JASSINET": [
+          "Petit Jassinet 4"
+        ],
+        "LE PETIT JASSINET BIS": [
+          "Petit Jassinet 4 bis"
+        ],
+        "LA SIERRE": [
+          "Sierre"
+        ],
+        "LES MARTAGONS": [
+          "Martagons"
+        ],
+        "LES VIRETS": [
+          "Virets"
+        ],
+        "LES BACHASSONS": [
+          "Bachassons"
+        ],
+        "LES TROIS BUISSONS": [
+          "Trois Buissons"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "expand": {
+        "L'EDELWEISS": [
+          "Edelweiss"
+        ],
+        "LE FAON": [
+          "Faon"
+        ],
+        "LES FURETS": [
+          "Furets"
+        ],
+        "LES GELINOTTES": [
+          "Gelinottes"
+        ],
+        "LES MARMOTTES": [
+          "Marmottes"
+        ],
+        "LES SORBIERS": [
+          "Sorbiers"
+        ],
+        "LES MELEZES": [
+          "Mélèze"
+        ],
+        "LE LIEVRE": [
+          "Lièvre"
+        ],
+        "LA COMBE FANGEAT": [
+          "Combe Fangeat"
+        ],
+        "LES ECUREUILS": [
+          "Écureuils"
+        ],
+        "LES MARTAGONS": [
+          "Martagnons"
+        ],
+        "LE BELVEDERE": [
+          "Belvédère"
+        ],
+        "LES CHAMOIS": [
+          "Chamois"
+        ],
+        "LES CHEVREUILS": [
+          "Chevreuils"
+        ],
+        "LES ETERLOUS": [
+          "Éterlou"
+        ],
+        "LES PERDRIX": [
+          "Perdrix"
+        ],
+        "LES GENTIANES": [
+          "Gentianes"
+        ],
+        "L'HIRONDELLE": [
+          "Hirondelles"
+        ],
+        "LES BARTAVELLES": [
+          "Bartavelles"
+        ],
+        "L'OURS": [
+          "Ours"
+        ],
+        "L'OURSONNE": [
+          "Oursonne"
+        ],
+        "LES OURSONS": [
+          "Oursons"
+        ],
+        "LES TETRAS": [
+          "Tétras"
+        ],
+        "LA COMBE OURSIERE": [
+          "Combe Oursière"
+        ],
+        "LE COQ DE BRUYERE": [
+          "Coq de Bruyère"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

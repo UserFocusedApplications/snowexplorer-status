@@ -32,7 +32,21 @@
         "scheduled",
         "pending",
         "projected"
-      ]
+      ],
+      "expand": {
+        "Southern Comfort": [
+          "Southern Comfort Express"
+        ],
+        "Voyageur": [
+          "Voyageur Quad"
+        ],
+        "Graduate": [
+          "Graduate Triple"
+        ],
+        "Silver Bullet": [
+          "Silver Bullet Express"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
@@ -66,6 +80,17 @@
         ],
         "Nordic": [
           "Yes"
+        ]
+      },
+      "expand": {
+        "Founders": [
+          "Founder"
+        ],
+        "Rabbits Run": [
+          "Rabbit's Run"
+        ],
+        "Senator / Larway": [
+          "Senator/Laraway"
         ]
       }
     }

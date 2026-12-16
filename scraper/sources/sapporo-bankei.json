@@ -58,5 +58,47 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 404 (さっぽろばんけい, Hokkaido). latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig, mit lang=en sind Namen ausserhalb von Niseko leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Abgleich: API 5 Lifte (センターリフト, オレンジＰ, グリーンＰ, ウエストＰ, イーストＰ) und 32 Pistenzeilen; die Yukiyama-Seite skiarea/404 nennt 4 Lifte / 17 Pisten (der Datensatz fuehrt zusaetzliche Bahnen und Verbindungslaeufe). osmID way/1080141945 ist das landuse=winter_sports-Polygon さっぽろばんけいスキー場 (Operator 札幌ばんけい), Koordinaten 43.02795/141.27794 decken sich mit Yukiyama (43.027954/141.277941). Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 404 (さっぽろばんけい, Hokkaido). latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig, mit lang=en sind Namen ausserhalb von Niseko leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Abgleich: API 5 Lifte (センターリフト, オレンジＰ, グリーンＰ, ウエストＰ, イーストＰ) und 32 Pistenzeilen; die Yukiyama-Seite skiarea/404 nennt 4 Lifte / 17 Pisten (der Datensatz fuehrt zusaetzliche Bahnen und Verbindungslaeufe). osmID way/1080141945 ist das landuse=winter_sports-Polygon さっぽろばんけいスキー場 (Operator 札幌ばんけい), Koordinaten 43.02795/141.27794 decken sich mit Yukiyama (43.027954/141.277941). Stand 14/12/2026.",
+  "extract": {
+    "pistes": {
+      "expand": {
+        "センターAコース": [
+          "Center A"
+        ],
+        "センターBコース": [
+          "Center B"
+        ],
+        "センターCコース": [
+          "Center C"
+        ],
+        "イーストAコース": [
+          "East A"
+        ],
+        "オレンジ連絡コース": [
+          "Orange Connection"
+        ],
+        "FIS公認　ハーフパイプ": [
+          "Half Pipe"
+        ],
+        "FIS公認　モーグルコース": [
+          "Mogul"
+        ],
+        "スラロームバーン": [
+          "Slalom"
+        ],
+        "ウエスト林間コース": [
+          "West forest"
+        ],
+        "ウエストAコース": [
+          "West A"
+        ],
+        "くるみコース": [
+          "Kurumi"
+        ],
+        "どんぐりコース": [
+          "Donguri"
+        ]
+      }
+    }
+  }
 }

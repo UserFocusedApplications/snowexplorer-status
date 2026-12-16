@@ -4,29 +4,84 @@
   "scope": "Maryland, USA — McHenry (Deep Creek Lake)",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/980981935"],
+  "osmIDs": [
+    "way/980981935"
+  ],
   "url": "https://www.wispresort.com/mountain-report-cams/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "section#lifts table.table tbody tr",
-      "name": ["td[data-title=\"Lift Name\"]", "text"],
-      "status": ["td[data-title=\"Status\"]", "@class"],
-      "open": ["open"],
-      "closed": ["closed", "closed for season"],
-      "unknown": ["opening soon", "coming soon", "scheduled"]
+      "name": [
+        "td[data-title=\"Lift Name\"]",
+        "text"
+      ],
+      "status": [
+        "td[data-title=\"Status\"]",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "closed for season"
+      ],
+      "unknown": [
+        "opening soon",
+        "coming soon",
+        "scheduled"
+      ]
     },
     "pistes": {
       "rows": "section#slopes table.table tbody tr",
-      "name": ["td[data-title=\"Run Name\"]", "text"],
-      "status": ["td[data-title=\"Status\"]", "@class"],
-      "kind": ["td:nth-child(1) img", "@data-lazy-src", "images/(green|blue|black|park)\\.svg"],
+      "name": [
+        "td[data-title=\"Run Name\"]",
+        "text"
+      ],
+      "status": [
+        "td[data-title=\"Status\"]",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(1) img",
+        "@data-lazy-src",
+        "images/(green|blue|black|park)\\.svg"
+      ],
       "skip": "^Central Park Terrain$|^Mountain Coaster$|^Snow Tubing$",
-      "open": ["open"],
-      "closed": ["closed", "closed for season"],
-      "unknown": ["opening soon", "coming soon", "scheduled"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "closed for season"
+      ],
+      "unknown": [
+        "opening soon",
+        "coming soon",
+        "scheduled"
+      ],
+      "expand": {
+        "Sunset Boulevard": [
+          "Sunset Blvd."
+        ],
+        "Long View": [
+          "Longview"
+        ],
+        "Randall's Run": [
+          "Randal's Run"
+        ],
+        "Roadrunner": [
+          "Road Runner"
+        ],
+        "Central Park": [
+          "Central Park Terrain Park"
+        ]
+      }
     }
   },
   "license": "Wisp Resort's own Mountain Report",

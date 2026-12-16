@@ -16,21 +16,86 @@
   "extract": {
     "lifts": {
       "rows": "#accLift div.grid-item",
-      "name": ["", "text"],
-      "status": ["img.status-icon", "@src"],
-      "open": ["Open.png"],
-      "closed": ["Closed.png"],
-      "unknown": ["Scheduled", "Hold", "Pending"]
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "img.status-icon",
+        "@src"
+      ],
+      "open": [
+        "Open.png"
+      ],
+      "closed": [
+        "Closed.png"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Pending"
+      ],
+      "expand": {
+        "Mardi Gras 6": [
+          "Mardi Gras Six Xpress"
+        ],
+        "Yodeler Express Quad": [
+          "Yodeler Quad"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.grid-item",
-      "context": {"within": "div.section-box", "contains": "OPEN TRAILS"},
-      "name": ["", "text"],
-      "status": ["img.status-icon", "@src"],
-      "open": ["Open.png"],
-      "closed": ["Closed.png"],
-      "unknown": ["Scheduled", "Hold", "Pending"],
-      "skip": "Cross Country|Walking Trail|Rail Park|Moonshadow Park|Fiddler.{0,3}s Park|Punch Bowl/Tannenbaum/Northwind|Frostline/Fiddler"
+      "context": {
+        "within": "div.section-box",
+        "contains": "OPEN TRAILS"
+      },
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "img.status-icon",
+        "@src"
+      ],
+      "open": [
+        "Open.png"
+      ],
+      "closed": [
+        "Closed.png"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Pending"
+      ],
+      "skip": "Cross Country|Walking Trail|Rail Park|Moonshadow Park|Fiddler.{0,3}s Park|Punch Bowl/Tannenbaum/Northwind|Frostline/Fiddler",
+      "expand": {
+        "Easy Way": [
+          "EZ Way"
+        ],
+        "Punch Bowl": [
+          "Punchbowl"
+        ],
+        "Woodstock Lower": [
+          "Lower Woodstock"
+        ],
+        "Bob Sled": [
+          "Boblsed"
+        ],
+        "Firelane": [
+          "Fire Lane"
+        ],
+        "Mistletoe": [
+          "Mistletow"
+        ],
+        "Foxfire": [
+          "Fox Fire"
+        ],
+        "Devils Glen": [
+          "Devil's Glen"
+        ]
+      }
     }
   },
   "license": "Holiday Valley Snow Report (holidayvalley.com)",

@@ -4,26 +4,137 @@
   "scope": "Allgäu / Kleinwalsertal — OK Bergbahnen",
   "country": "de",
   "timezone": "Europe/Berlin",
-  "osmIDs": ["relation/18841519"],
+  "osmIDs": [
+    "relation/18841519"
+  ],
   "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#okb-status-panel-fellhorn-fhb li.okb-status__panel-row, #okb-status-panel-fellhorn-kwb li.okb-status__panel-row",
-      "context": {"within": ".okb-status__panel-group", "contains": "Lifte"},
-      "name": ["span.okb-status__panel-name", "text"],
-      "status": ["span.okb-status__tag", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "context": {
+        "within": ".okb-status__panel-group",
+        "contains": "Lifte"
+      },
+      "name": [
+        "span.okb-status__panel-name",
+        "text"
+      ],
+      "status": [
+        "span.okb-status__tag",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "Fellhornbahn II": [
+          "Fellhornbahn II Lower",
+          "Fellhornbahn II Upper"
+        ],
+        "See-Eck Bahn": [
+          "See-Eckbahn"
+        ],
+        "Scheidtobel": [
+          "Scheidtobelbahn"
+        ]
+      }
     },
     "pistes": {
       "rows": "#okb-status-panel-fellhorn-fhb li.okb-status__panel-row, #okb-status-panel-fellhorn-kwb li.okb-status__panel-row",
-      "context": {"within": ".okb-status__panel-group", "contains": "Pisten"},
-      "name": ["span.okb-status__panel-name", "text"],
-      "status": ["span.okb-status__tag", "text"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "context": {
+        "within": ".okb-status__panel-group",
+        "contains": "Pisten"
+      },
+      "name": [
+        "span.okb-status__panel-name",
+        "text"
+      ],
+      "status": [
+        "span.okb-status__tag",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "7 Heubichl-Piste": [
+          "Heubichl-Piste"
+        ],
+        "8 Möser-Piste": [
+          "Möser-Piste"
+        ],
+        "8a Damenabfahrt": [
+          "Damen-Abfahrt"
+        ],
+        "10 Obere Geren-Piste": [
+          "Obere Geren-Piste"
+        ],
+        "11 Walsergund-Piste": [
+          "Walsergund-Piste"
+        ],
+        "13 Standard-Piste": [
+          "Standard-Piste"
+        ],
+        "7a Bierenwangpiste": [
+          "Bierenwangpiste"
+        ],
+        "1 Faistenoy-Abfahrt": [
+          "Faistenoy-Abfahrt"
+        ],
+        "2 Schlappold-Abfahrt": [
+          "Schlappold-Abfahrt"
+        ],
+        "5 Stieralp-Piste": [
+          "Stieralp-Piste"
+        ],
+        "6 Branntwein-Piste": [
+          "Branntwein-Piste"
+        ],
+        "9 Katzenkopf-Piste": [
+          "Katzenkopf-Piste"
+        ],
+        "c Möserroute": [
+          "Möserroute"
+        ],
+        "d Route Katzenkopf": [
+          "Route Katzenkopf"
+        ],
+        "2a Fellhorn-Steilhang": [
+          "Fellhorn-Steilhang"
+        ],
+        "6a Lifttrasse": [
+          "Lifttrasse"
+        ],
+        "12 2-Länder-Piste": [
+          "2-Länder-Piste"
+        ],
+        "14 Zwerenalp-Piste": [
+          "Zwerenalp-Piste"
+        ],
+        "15 Kanzelwand Talabfahrt": [
+          "Talabfahrt Kanzelwand"
+        ],
+        "16 Kessler-Hang": [
+          "Kessler-Hang"
+        ],
+        "18 Ideallift-Abfahrt": [
+          "Ideallift-Abfahrt"
+        ],
+        "e Buckelpiste Zweiländerbahn": [
+          "Route Buckelpiste Zweiländer"
+        ],
+        "17 Schwandlift-Piste": [
+          "Schwandlift-Piste"
+        ]
+      }
     }
   },
   "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal",

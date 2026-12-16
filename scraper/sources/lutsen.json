@@ -1,68 +1,86 @@
 {
- "id": "lutsen",
- "name": "Lutsen Mountains",
- "scope": "Lutsen, Minnesota, USA",
- "country": "us",
- "timezone": "America/Chicago",
- "osmIDs": [
-  "relation/20342475"
- ],
- "url": "https://www.lutsen.com/mountain-info/mountain-report",
- "kind": "html",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "rows": "div.node--type-lift",
-   "name": [
-    ".cell.title",
-    "text",
-    "(?i)^(.+?)(?:\\s*\\([0-9:]+[ap]m-[0-9:]+[ap]m\\))?$"
-   ],
-   "status": [
-    ".cell.status .f-icon",
-    "@title"
-   ],
-   "kind": [
-    ".cell.status .f-icon",
-    "@class",
-    "icon-([a-z]+)"
-   ],
-   "open": [
-    "Open"
-   ],
-   "closed": [
-    "Closed"
-   ]
+  "id": "lutsen",
+  "name": "Lutsen Mountains",
+  "scope": "Lutsen, Minnesota, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": [
+    "relation/20342475"
+  ],
+  "url": "https://www.lutsen.com/mountain-info/mountain-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "rows": "div.node--type-trail",
-   "name": [
-    ".cell.title",
-    "text",
-    "^(?:Beginner|Intermediate|Advanced|Expert)\\s+(.+)$"
-   ],
-   "status": [
-    ".cell.status .f-icon",
-    "@title"
-   ],
-   "kind": [
-    ".cell.title .level",
-    "@title"
-   ],
-   "open": [
-    "Open"
-   ],
-   "closed": [
-    "Closed"
-   ]
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.node--type-lift",
+      "name": [
+        ".cell.title",
+        "text",
+        "(?i)^(.+?)(?:\\s*\\([0-9:]+[ap]m-[0-9:]+[ap]m\\))?$"
+      ],
+      "status": [
+        ".cell.status .f-icon",
+        "@title"
+      ],
+      "kind": [
+        ".cell.status .f-icon",
+        "@class",
+        "icon-([a-z]+)"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.node--type-trail",
+      "name": [
+        ".cell.title",
+        "text",
+        "^(?:Beginner|Intermediate|Advanced|Expert)\\s+(.+)$"
+      ],
+      "status": [
+        ".cell.status .f-icon",
+        "@title"
+      ],
+      "kind": [
+        ".cell.title .level",
+        "@title"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Shortshot": [
+          "Short Shot"
+        ],
+        "Chris' Couloir": [
+          "Chris's Couloir"
+        ],
+        "Dipsy Doodle": [
+          "Dipsey Doodle"
+        ],
+        "Bull Run": [
+          "Lower Bull Run",
+          "Upper Bull Run"
+        ],
+        "Crosscut": [
+          "Cross Cut"
+        ]
+      }
+    },
+    "snow": {
+      "new": "24\\s*Hours\\s+\\d+\\s*in\\s+(\\d{1,3})\\s*cm"
+    }
   },
-  "snow": {
-   "new": "24\\s*Hours\\s+\\d+\\s*in\\s+(\\d{1,3})\\s*cm"
-  }
- },
- "license": "Mountain Report, Lutsen Mountains (Betreiberbericht)",
- "notes": "Drupal-Board lutsen.com/mountain-info/mountain-report, serverseitig gerendert (curl). Lifte = div.node--type-lift (9 Zeilen inkl. 'Ullr (Nordic)' am Nordic Center, Status als @title des .f-icon: Open/Closed); Pisten = div.node--type-trail (87 Zeilen ueber Ullr/Eagle/Moose/Mystery/Nordic, Schwierigkeit aus @title des .level-Icons, Name ohne Schwierigkeitswort). Betreiber zaehlt 6/9 Lifte offen, Pistenliste 87 Zeilen (inkl. Sidecountry/Nordic). Queue zaehlt 10 OSM-Liftobjekte. zero_open_ok wegen Betriebsschluss am Abend."
+  "license": "Mountain Report, Lutsen Mountains (Betreiberbericht)",
+  "notes": "Drupal-Board lutsen.com/mountain-info/mountain-report, serverseitig gerendert (curl). Lifte = div.node--type-lift (9 Zeilen inkl. 'Ullr (Nordic)' am Nordic Center, Status als @title des .f-icon: Open/Closed); Pisten = div.node--type-trail (87 Zeilen ueber Ullr/Eagle/Moose/Mystery/Nordic, Schwierigkeit aus @title des .level-Icons, Name ohne Schwierigkeitswort). Betreiber zaehlt 6/9 Lifte offen, Pistenliste 87 Zeilen (inkl. Sidecountry/Nordic). Queue zaehlt 10 OSM-Liftobjekte. zero_open_ok wegen Betriebsschluss am Abend."
 }

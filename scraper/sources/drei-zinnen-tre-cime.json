@@ -4,25 +4,138 @@
   "scope": "Dolomiten, Italien — Südtirol (Sexten, Innichen, Toblach, Niederdorf, Prags, Kreuzbergpass) und Belluno (Padola)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/7751878"],
+  "osmIDs": [
+    "relation/7751878"
+  ],
   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&rawfilter=or(eq(Mapping.dss.regionId,%227%22),eq(Mapping.dss.skiresort_pid,%22152%22))&language=de&fields=Id,Shortname,IsOpen",
   "pistes_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&rawfilter=or(eq(Mapping.dss.regionId,%227%22),eq(Mapping.dss.skiresort_pid,%22152%22))&language=de&fields=Id,Shortname,IsOpen",
   "kind": "json",
-  "headers": { "Accept": "application/json" },
+  "headers": {
+    "Accept": "application/json"
+  },
   "extract": {
     "lifts": {
       "root": "Items",
       "name": "Shortname",
       "status": "IsOpen",
-      "open": ["1", "true"],
-      "closed": ["0", "false"]
+      "open": [
+        "1",
+        "true"
+      ],
+      "closed": [
+        "0",
+        "false"
+      ],
+      "expand": {
+        "Brugger": [
+          "Bruggerleite"
+        ],
+        "Hasenkoepfl": [
+          "Hasenköpfl"
+        ],
+        "Helmjet": [
+          "Helmjet Sexten"
+        ],
+        "Laerchen": [
+          "Lärchen"
+        ],
+        "Rienza": [
+          "Rienz - Rienza"
+        ],
+        "Rotwand": [
+          "Rotwand - Croda Rossa"
+        ],
+        "Stiergarten": [
+          "Stiergarten - Orto del Toro"
+        ],
+        "Uebungslift": [
+          "Übungslift"
+        ]
+      }
     },
     "pistes": {
       "root": "Items",
       "name": "Shortname",
       "status": "IsOpen",
-      "open": ["1", "true"],
-      "closed": ["0", "false"]
+      "open": [
+        "1",
+        "true"
+      ],
+      "closed": [
+        "0",
+        "false"
+      ],
+      "expand": {
+        "Brugger": [
+          "7 - Bruggerleite"
+        ],
+        "Doris": [
+          "20 - Doris"
+        ],
+        "Drei Zinnen": [
+          "Drei Zinnen - Tre Cime"
+        ],
+        "Erschbaum": [
+          "23 - Erschbaum"
+        ],
+        "Hahnspiel": [
+          "12 - Hahnspiel  -  12 - Gallo"
+        ],
+        "Hahnspieleck - Sexten": [
+          "11- Helm Sexten  -  11 - Elmo Sesto"
+        ],
+        "Hahnspiel-Eck Variante": [
+          "11b - Hahnspieleck Var."
+        ],
+        "Haunold": [
+          "19 - Haunold"
+        ],
+        "Haunold West": [
+          "19a - Haunold West"
+        ],
+        "Helm - Vierschach": [
+          "13 - Helm Vierschach - 13 - Elmo Versciaco"
+        ],
+        "Kristlerhang - Sexten": [
+          "11 - Kristlerhang"
+        ],
+        "Laerchen": [
+          "22 - Lärchen"
+        ],
+        "Mandoriese": [
+          "19b - Mandoriese"
+        ],
+        "Mittelstation": [
+          "14 - Mittelstation"
+        ],
+        "Moos-Sexten": [
+          "Moos-Sexten 41c"
+        ],
+        "Raut Vierschach": [
+          "13b - Raut Vierschach"
+        ],
+        "Skiweg Raut": [
+          "18a - Skiweg Raut"
+        ],
+        "Skiweg UNESCO": [
+          "I - Skiweg Unesco"
+        ],
+        "Trainingspiste Hahnspiel": [
+          "12a - Training Hahnspiel"
+        ],
+        "Uebungshang Raut": [
+          "18 - Übungshang Raut"
+        ],
+        "Uebungslift": [
+          "15 - Übungslift - 15 - Esercizio di sollevamento"
+        ],
+        "Untertal": [
+          "21 - Untertal"
+        ],
+        "Variante \"S\" Vierschach": [
+          "Variante \"S\" Versciaco"
+        ]
+      }
     }
   },
   "engine_needs": [

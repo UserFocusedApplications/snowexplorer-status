@@ -1,71 +1,128 @@
 {
- "id": "prato-nevoso",
- "name": "Prato Nevoso",
- "osmIDs": [
-  "way/45147728"
- ],
- "url": "https://pratonevoso.com/inverno/live/aperture/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.pn-state",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "ul.pn-bulletin-list"
-  }
- },
- "zero_open_ok": true,
- "license": "Prato Nevoso — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://pratonevoso.com/inverno/live/aperture/. 5 Statuszeilen, 2 Namensueberdeckung."
+  "id": "prato-nevoso",
+  "name": "Prato Nevoso",
+  "osmIDs": [
+    "way/45147728"
+  ],
+  "url": "https://pratonevoso.com/inverno/live/aperture/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.pn-state",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "ul.pn-bulletin-list",
+      "expand": {
+        "P3 Blu 8 Tipologia non disponibile Aperto": [
+          "Blu"
+        ],
+        "P4 Caudano Seggiovia 6 posti Aperto": [
+          "Caudano"
+        ],
+        "P5 La Rossa Panoramica Telecabina Aperto": [
+          "Telecabina “La Rossa”"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "1 1 Prel Facile Aperta": [
+          "1 Prel"
+        ],
+        "1b 1b Plateau Facile Aperta": [
+          "1bis Plateau"
+        ],
+        "2 2 Arfel Media Aperta": [
+          "2 Arfel"
+        ],
+        "3 3 Caudano Media Aperta": [
+          "3 Caudano"
+        ],
+        "3b 3b Tre bis Difficile Chiusa": [
+          "3b Tre bis"
+        ],
+        "3t 3t Training Media Chiusa": [
+          "3ter Training"
+        ],
+        "4 4 Genzianella Facile Aperta": [
+          "4 Genzianella"
+        ],
+        "5 5 Azzurra Facile Chiusa": [
+          "5 Azzurra"
+        ],
+        "6 6 Easy Media Aperta": [
+          "6"
+        ],
+        "6b 6b Balma Facile Chiusa": [
+          "6b"
+        ],
+        "6t 6t Ontano Facile Chiusa": [
+          "6ter Ontano"
+        ],
+        "7 7 Seirasso Difficile Chiusa": [
+          "7 Seirasso"
+        ],
+        "7bis 7bis Variante Seirasso Difficile Chiusa": [
+          "7bis"
+        ],
+        "11 11 Alpet bis Media Chiusa": [
+          "11 Alpet bis"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Prato Nevoso — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://pratonevoso.com/inverno/live/aperture/. 5 Statuszeilen, 2 Namensueberdeckung."
 }

@@ -4,7 +4,9 @@
   "scope": "Zreče, Štajerska, Slowenien",
   "country": "si",
   "timezone": "Europe/Ljubljana",
-  "osmIDs": ["way/1577841752"],
+  "osmIDs": [
+    "way/1577841752"
+  ],
   "url": "https://api.unitur.eu/Front/SnowConditions/GetConditions/rogla",
   "kind": "json",
   "headers": {
@@ -19,17 +21,56 @@
       "root": "items[*].devices",
       "name": "name",
       "status": "dailyOperation",
-      "filter": { "categoryName": ["Naprave"] },
-      "open": ["1"],
-      "closed": ["0"]
+      "filter": {
+        "categoryName": [
+          "Naprave"
+        ]
+      },
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "6-sedežnica Mašinžaga": [
+          "Mašinžaga"
+        ],
+        "4-sedežnica Planja": [
+          "Planja"
+        ],
+        "Jurgovo 2": [
+          "Jurgovo II"
+        ],
+        "Jurgovo 3": [
+          "Jurgovo III"
+        ]
+      },
+      "skip": "^(?:Pokrit\\ otroški\\ tekoči\\ trak)$"
     },
     "pistes": {
       "root": "items[*].devices",
       "name": "name",
       "status": "dailyOperation",
-      "filter": { "categoryName": ["Proge"] },
-      "open": ["1"],
-      "closed": ["0"]
+      "filter": {
+        "categoryName": [
+          "Proge"
+        ]
+      },
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Mašinžaga": [
+          "Mašin žaga"
+        ],
+        "Jurgovo 1": [
+          "Jurgovo I"
+        ]
+      }
     }
   },
   "license": "Naprave in proge / SnowConditions, Rogla — Unitur (api.unitur.eu)",

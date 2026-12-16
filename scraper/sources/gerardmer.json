@@ -26,7 +26,21 @@
       "unknown": [
         "préparation",
         "prévue"
-      ]
+      ],
+      "expand": {
+        "Grouvelin": [
+          "Tête de Grouvelin"
+        ],
+        "Les Hêtres 1": [
+          "Hêtres 1"
+        ],
+        "Les Hêtres 2": [
+          "Hêtres 2"
+        ],
+        "Les Chaumes": [
+          "Chaumes"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div class=\"logo\"><img src=\"/images/picto/piste(?P<kind>vert|bleu|rouge|noir)\\.png\" /></div><div class=\"nom\"><strong>(?P<name>[^<]+)</strong></div><div class=\"etat [a-z]+\">(?P<status>[^<]+)</div>",
@@ -40,7 +54,12 @@
       "unknown": [
         "préparation",
         "prévue"
-      ]
+      ],
+      "expand": {
+        "Le Cabri (Snowpark)": [
+          "Le Cabri"
+        ]
+      }
     }
   },
   "license": "Enneigement et skiabilité, Domaine skiable de Gérardmer (Betreiberbericht)",

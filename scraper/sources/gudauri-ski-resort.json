@@ -4,7 +4,9 @@
   "scope": "Mtskheta-Mtianeti, Georgien — Gudauri und Kobi",
   "country": "ge",
   "timezone": "Asia/Tbilisi",
-  "osmIDs": ["way/1259783841"],
+  "osmIDs": [
+    "way/1259783841"
+  ],
   "url": "https://mta.ski/api/operations-inventory?slug=gudauri-kobi&locale=en",
   "kind": "json",
   "zero_open_ok": true,
@@ -19,20 +21,59 @@
       "name": "name",
       "status": "effectiveStatus",
       "kind": "liftType",
-      "filter": { "type": ["lift"] },
-      "open": ["open", "operational"],
-      "closed": ["closed", "maintenance", "suspended"],
-      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+      "filter": {
+        "type": [
+          "lift"
+        ]
+      },
+      "open": [
+        "open",
+        "operational"
+      ],
+      "closed": [
+        "closed",
+        "maintenance",
+        "suspended"
+      ],
+      "unknown": [
+        "pending_confirmation",
+        "unconfirmed",
+        "pending",
+        "unknown",
+        "disrupted"
+      ]
     },
     "pistes": {
       "root": "assets",
       "name": "name",
       "status": "effectiveStatus",
       "kind": "difficulty",
-      "filter": { "type": ["trail"] },
-      "open": ["open", "operational"],
-      "closed": ["closed", "maintenance", "suspended"],
-      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+      "filter": {
+        "type": [
+          "trail"
+        ]
+      },
+      "open": [
+        "open",
+        "operational"
+      ],
+      "closed": [
+        "closed",
+        "maintenance",
+        "suspended"
+      ],
+      "unknown": [
+        "pending_confirmation",
+        "unconfirmed",
+        "pending",
+        "unknown",
+        "disrupted"
+      ],
+      "expand": {
+        "Kobi 2": [
+          "Kobi"
+        ]
+      }
     }
   },
   "license": "MTA — Mountain Resorts Development Company (mta.ski), live operations data for Gudauri and Kobi",

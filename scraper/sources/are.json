@@ -4,10 +4,14 @@
   "scope": "Jämtland, Schweden",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["relation/17228758"],
+  "osmIDs": [
+    "relation/17228758"
+  ],
   "url": "https://www.skistar.com/sv/vara-skidorter/are/vinter-i-are/vader-och-backar/",
   "kind": "parts",
-  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
   "parts": [
     {
       "kind": "html",
@@ -29,17 +33,182 @@
   "extract": {
     "lifts": {
       "rows": ".lpvliftlistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
-      "name": [".c-lpv-list__item-name", "text"],
-      "status": [".c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        ".c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        ".c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "expand": {
+        "VM8:an": [
+          "Å22 - VM 8:an"
+        ],
+        "Stjärnliften": [
+          "Å30 - Stjärnliften"
+        ],
+        "VM6:an": [
+          "Å31 - VM6:an"
+        ],
+        "Hummelliften": [
+          "Å32 - Hummelliften"
+        ],
+        "Fjällgårdsexpressen": [
+          "Å34 - Fjällgårdsexpressen"
+        ],
+        "Ullådalsliften 1": [
+          "Å14 - Ullådalsliften 1"
+        ],
+        "Ullådalsliften 2": [
+          "Å14 - Ullådalsliften 2"
+        ],
+        "Rödkulleliften 1": [
+          "Å19 - Rödkulleliften 1"
+        ],
+        "Rödkulleliften 2": [
+          "Å19 - Rödkulleliften 2"
+        ],
+        "Bräckeliften": [
+          "Å21 - Bräckeliften"
+        ],
+        "Tottliften": [
+          "Å35 - Tottliften"
+        ],
+        "Rödhakeliften": [
+          "Å16 - Rödhakeliften"
+        ],
+        "Ripanliften 1": [
+          "Å17 - Ripanliften 1"
+        ],
+        "Ripanliften 2": [
+          "Å17 - Ripanliften 2"
+        ],
+        "Kabinbanan": [
+          "Å29 - Kabinbanan"
+        ],
+        "Gondolen": [
+          "H23 - Gondolen"
+        ],
+        "Stendalsliften": [
+          "H24 - Stendalsliften"
+        ],
+        "Nedre Tväråvalvsliften 2": [
+          "H25 - Nedre Tväråvalvsliften 2"
+        ],
+        "Nedre Tväråvalvsliften 1": [
+          "H25 - Nedre Tväråvalvsliften 1"
+        ],
+        "Övre Tväråvalvsliften": [
+          "H27 - Övre Tväråvalvsliften"
+        ],
+        "Sadelexpressen": [
+          "B37 - Sadelexpressen"
+        ],
+        "Högåsliften": [
+          "B36 - Högåsliften"
+        ],
+        "Hermelinenliften": [
+          "B38 - Hermelinenliften"
+        ],
+        "Björnenliften": [
+          "B40 - Björnenliften"
+        ],
+        "Järvenliften": [
+          "B44 - Järvenliften"
+        ],
+        "Vikliften": [
+          "B47 - Vikliften"
+        ],
+        "Getvalsliften": [
+          "B48 - Getvalsliften"
+        ],
+        "Lokattliften": [
+          "B41 - Lokattsliften"
+        ],
+        "Vargenliften": [
+          "B42 - Vargenliften"
+        ],
+        "Mårdenliften": [
+          "B43 - Mårdenliften"
+        ],
+        "Nalleliften": [
+          "B45 - Nalleliften"
+        ],
+        "Copperhill liften": [
+          "B46 - Copperhill-liften"
+        ],
+        "Duveds Linbana": [
+          "D3 - Duveds Linbana"
+        ],
+        "Tegeliften": [
+          "D9 - Tegeliften"
+        ],
+        "Hamreliften": [
+          "D2 - Hamreliften"
+        ],
+        "Leråliften": [
+          "D5 - Leråliften"
+        ],
+        "Englandsliften": [
+          "D6 - Englandsliften"
+        ],
+        "Gunnilliften": [
+          "D7 - Gunnilliften"
+        ],
+        "Fjällvallsliften": [
+          "D10 - Fjällvallsliften"
+        ],
+        "Byliften": [
+          "D1 - Byliften"
+        ],
+        "Torpliften": [
+          "D4 - Torpliften"
+        ],
+        "Mini Tege": [
+          "D8 - Mini Tege"
+        ]
+      }
     },
     "pistes": {
       "rows": ".lpvslopelistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
-      "name": [".c-lpv-list__item-name", "text"],
-      "status": [".c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        ".c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        ".c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "expand": {
+        "Röde orm": [
+          "Rödeorm"
+        ],
+        "VMStörtloppet": [
+          "VM-störtloppet"
+        ],
+        "Tusenmetersbacken": [
+          "Tusenmetern"
+        ],
+        "Vargenbacken": [
+          "Vargbacken"
+        ],
+        "Vildmarksstigen": [
+          "Vildmarsstigen"
+        ]
+      }
     }
   },
   "license": "Skistar's own lift and slope report",

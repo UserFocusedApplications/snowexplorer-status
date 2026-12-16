@@ -4,27 +4,125 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/528965906"],
+  "osmIDs": [
+    "way/528965906"
+  ],
   "url": "https://tellurideskiresort.com/mountain/snow-report",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": "#tsr-report-app-lift-table tbody tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(1) span", "@class"],
-      "open": ["tsr-report-app-icon-open"],
-      "closed": ["tsr-report-app-icon-closed"],
-      "unknown": ["tsr-report-app-icon-hold"]
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) span",
+        "@class"
+      ],
+      "open": [
+        "tsr-report-app-icon-open"
+      ],
+      "closed": [
+        "tsr-report-app-icon-closed"
+      ],
+      "unknown": [
+        "tsr-report-app-icon-hold"
+      ],
+      "expand": {
+        "Free Gondola – Town to MV": [
+          "Free Intercept Gondola"
+        ]
+      }
     },
     "pistes": {
       "rows": "p.tsr-report-app-trail-list-trail",
-      "name": ["span.tsr-report-app-level + span", "text"],
-      "status": ["span[class^='tsr-report-app-icon-']", "@class"],
-      "kind": ["span.tsr-report-app-level", "@data-level"],
-      "open": ["tsr-report-app-icon-open"],
-      "closed": ["tsr-report-app-icon-closed"],
-      "unknown": ["tsr-report-app-icon-hold"]
+      "name": [
+        "span.tsr-report-app-level + span",
+        "text"
+      ],
+      "status": [
+        "span[class^='tsr-report-app-icon-']",
+        "@class"
+      ],
+      "kind": [
+        "span.tsr-report-app-level",
+        "@data-level"
+      ],
+      "open": [
+        "tsr-report-app-icon-open"
+      ],
+      "closed": [
+        "tsr-report-app-icon-closed"
+      ],
+      "unknown": [
+        "tsr-report-app-icon-hold"
+      ],
+      "expand": {
+        "Humboldt Draw": [
+          "Humbolt Draw"
+        ],
+        "Village Bypass – Lower": [
+          "Lower Village Bypass"
+        ],
+        "Pick ‘n Gad": [
+          "Pick'N Gad"
+        ],
+        "Henry’s – South": [
+          "Henry's South"
+        ],
+        "Henry’s – North": [
+          "Henry's North"
+        ],
+        "Silver Tip": [
+          "Silvertip"
+        ],
+        "Sully’s": [
+          "Sully's"
+        ],
+        "Woozley’s Way": [
+          "Woozley's Way"
+        ],
+        "Kids Hill": [
+          "Kid's Hill"
+        ],
+        "O’Riley’s": [
+          "O'Reilly's"
+        ],
+        "Bail Out": [
+          "Bailout"
+        ],
+        "Log Pile": [
+          "Logpile"
+        ],
+        "Captain Jack’s": [
+          "Captain Jack's"
+        ],
+        "Plunge – Lower": [
+          "Lower Plunge"
+        ],
+        "Plunge": [
+          "The Plunge"
+        ],
+        "Teddy’s Way": [
+          "Teddy's Way"
+        ],
+        "Jello’s Bowl": [
+          "Jello's Bowl"
+        ],
+        "Senior’s": [
+          "Senior's"
+        ],
+        "Andy’s Gold": [
+          "Andy's Gold"
+        ],
+        "Bee’s Run": [
+          "Bee's Run"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

@@ -4,29 +4,81 @@
   "scope": "Wisconsin, USA — Portage (Baraboo Bluffs)",
   "country": "us",
   "timezone": "America/Chicago",
-  "osmIDs": ["way/552426422"],
+  "osmIDs": [
+    "way/552426422"
+  ],
   "url": "https://www.cascademountain.com/snow-report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.snow_table:not(.trailsTable) table tbody tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening later", "scheduled", "opens", "tbd"]
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening later",
+        "scheduled",
+        "opens",
+        "tbd"
+      ]
     },
     "pistes": {
       "rows": "div.snow_table.trailsTable div.table-row:has(div.easierIcon, div.moreicon, div.moreicon1)",
-      "name": ["div.clsSnowColOne", "text"],
-      "status": ["div.clsSnowColFour", "text"],
-      "kind": ["div.clsSnowColOne", "@class", "fixed-col (easierIcon|moreicon1?) clsSnowColOne"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening later", "scheduled", "opens", "tbd"],
-      "skip": "^NAMES$"
+      "name": [
+        "div.clsSnowColOne",
+        "text"
+      ],
+      "status": [
+        "div.clsSnowColFour",
+        "text"
+      ],
+      "kind": [
+        "div.clsSnowColOne",
+        "@class",
+        "fixed-col (easierIcon|moreicon1?) clsSnowColOne"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening later",
+        "scheduled",
+        "opens",
+        "tbd"
+      ],
+      "skip": "^NAMES$",
+      "expand": {
+        "Badger Pass": [
+          "Badger's Pass"
+        ],
+        "J.J.": [
+          "JJ"
+        ],
+        "Walzy Way": [
+          "Waltzy Way"
+        ],
+        "Racer's Edge": [
+          "Racers Edge"
+        ]
+      }
     }
   },
   "license": "Cascade Mountain's own Snow Report (cascademountain.com/snow-report/)",

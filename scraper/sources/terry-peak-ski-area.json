@@ -1,66 +1,162 @@
 {
- "id": "terry-peak-ski-area",
- "name": "Terry Peak Ski Area",
- "osmIDs": [
-  "way/1214147821"
- ],
- "url": "https://terrypeak.com/trails-lifts",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.dor-status-display__badge",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.dor-status-display__item"
-  }
- },
- "zero_open_ok": true,
- "license": "Terry Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://terrypeak.com/trails-lifts. 34 Statuszeilen, 31 Namensueberdeckung."
+  "id": "terry-peak-ski-area",
+  "name": "Terry Peak Ski Area",
+  "osmIDs": [
+    "way/1214147821"
+  ],
+  "url": "https://terrypeak.com/trails-lifts",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.dor-status-display__badge",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.dor-status-display__item",
+      "expand": {
+        "Open Stewart Lift": [
+          "Stewart Lift"
+        ],
+        "Open Snow Carpet": [
+          "Snow Carpet"
+        ],
+        "Open Surprise Express": [
+          "Surprise Express"
+        ],
+        "Closed Kussy Express": [
+          "Kussy Express"
+        ],
+        "Closed Coeur Wharf Express": [
+          "Coeur Wharf Express"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Open Stewart Slope": [
+          "Stewart Slope"
+        ],
+        "Closed Upper Stewart": [
+          "Upper Stewart"
+        ],
+        "Open Little Phil": [
+          "Little Phil"
+        ],
+        "Open Snowstorm": [
+          "Snow Storm"
+        ],
+        "Closed Millsite": [
+          "Millsite"
+        ],
+        "Closed Gold Run": [
+          "Gold Run"
+        ],
+        "Open Welcome": [
+          "Welcome"
+        ],
+        "Open Surprise": [
+          "Surprise"
+        ],
+        "Closed Black Moon": [
+          "Black Moon"
+        ],
+        "Closed Mini Moon": [
+          "Minni Moon"
+        ],
+        "Closed Missing Link": [
+          "Missing Link"
+        ],
+        "Closed Kussy": [
+          "Kussy"
+        ],
+        "Closed Homestake": [
+          "Homestake"
+        ],
+        "Closed Hobo Queen": [
+          "Hobo Queen"
+        ],
+        "Closed Terry Cut-across": [
+          "Terry Cut Across"
+        ],
+        "Closed Empress": [
+          "Empress"
+        ],
+        "Closed The Falls": [
+          "The Falls"
+        ],
+        "Closed Old Falls": [
+          "Old Falls"
+        ],
+        "Closed Avalanche": [
+          "Avalanche"
+        ],
+        "Closed Blizzard": [
+          "Blizzard"
+        ],
+        "Closed Maringo": [
+          "Maringo"
+        ],
+        "Closed Holy Terror": [
+          "Holy Terror"
+        ],
+        "Closed Ben Hur": [
+          "Ben-Hur"
+        ],
+        "Closed Inferno": [
+          "Inferno"
+        ],
+        "Closed Little Hope": [
+          "Little Hope"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Terry Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://terrypeak.com/trails-lifts. 34 Statuszeilen, 31 Namensueberdeckung."
 }

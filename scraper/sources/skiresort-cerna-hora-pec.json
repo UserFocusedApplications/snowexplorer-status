@@ -4,26 +4,260 @@
   "scope": "Krkonoše, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/17566471"],
+  "osmIDs": [
+    "relation/17566471"
+  ],
   "url": "https://skiresort.cz/informace/lanovky-a-vleky",
   "kind": "html",
-  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "lanovky a vleky" },
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-1"],
-      "closed": ["status-2", "status-3"]
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "lanovky a vleky"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-2",
+        "status-3"
+      ],
+      "expand": {
+        "A1 Černohorský Express": [
+          "Černohorský Express"
+        ],
+        "A2 Protěž": [
+          "Protěž"
+        ],
+        "A3 Anděl": [
+          "Anděl"
+        ],
+        "A4 Hofmanky Express": [
+          "Hofmanky Express"
+        ],
+        "A5 Sport 1": [
+          "Sport 1"
+        ],
+        "A6 Sport 2": [
+          "Sport 2"
+        ],
+        "A7 Formánek 1": [
+          "Sport Formánek 1"
+        ],
+        "A8 Formánek 2 - pojízdný pás": [
+          "Formánek 2 - pojízdný pás"
+        ],
+        "A9 Formánek 3": [
+          "Sport Formánek 3"
+        ],
+        "A10 Idyla": [
+          "Idyla"
+        ],
+        "A11 Košťálka 1": [
+          "Koštálka 1"
+        ],
+        "A12 Košťálka 2": [
+          "Koštálka 2"
+        ],
+        "B1 Javor 1": [
+          "Javor 1"
+        ],
+        "B2 Javor 2": [
+          "Javor 2"
+        ],
+        "B3 Hnědý vrch": [
+          "Hnědý vrch"
+        ],
+        "B4 Smrk": [
+          "Smrk"
+        ],
+        "B5 Zahrádky Express": [
+          "Zahrádky Express"
+        ],
+        "B6 Zahrádky 2": [
+          "Zahrádky II"
+        ],
+        "B7 Klondike": [
+          "Klondike"
+        ],
+        "B8 U lesa": [
+          "U Lesa"
+        ],
+        "B9 Mulda": [
+          "Mulda"
+        ],
+        "B10 Eso": [
+          "Eso"
+        ],
+        "B13 Javořák": [
+          "Javořák"
+        ],
+        "B15 Slovan": [
+          "Slovan"
+        ],
+        "C1 Family Express": [
+          "Family Express"
+        ],
+        "C2 Saxner": [
+          "Saxner"
+        ],
+        "C4 Bönischovy Boudy": [
+          "Bönischovy Boudy"
+        ],
+        "C5 LIVE park -Veronika": [
+          "Veronika"
+        ],
+        "D1 Portášky": [
+          "Lanová dráha Portášky"
+        ],
+        "D2 Hofer": [
+          "Hofer"
+        ],
+        "D3 Modřín": [
+          "Vlek Modřín"
+        ],
+        "D4 Sagasserovy boudy": [
+          "Sagasserovy boudy"
+        ],
+        "E1 Duncan": [
+          "Duncan"
+        ],
+        "E2 U lesa 1": [
+          "U Lesa 1"
+        ],
+        "E3 U lesa 2": [
+          "U Lesa 2"
+        ],
+        "D Trautenberk": [
+          "Trautenberk"
+        ],
+        "E Kolbenka": [
+          "Kolbenka"
+        ],
+        "F Rennerovka": [
+          "Rennerovka"
+        ],
+        "G U Kostela 1000": [
+          "U Kostela 1000"
+        ],
+        "H U Kostela 400": [
+          "U Kostela 400"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "sjezdovky" },
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "sjezdovky"
+      },
       "name": null,
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-2", "status-6"],
-      "closed": ["status-1", "status-3", "status-4", "status-5"]
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-2",
+        "status-6"
+      ],
+      "closed": [
+        "status-1",
+        "status-3",
+        "status-4",
+        "status-5"
+      ],
+      "expand": {
+        "1a1 Ford Černohorská 1600m": [
+          "Ford Černohorská"
+        ],
+        "4a Pod kabinou 2600m": [
+          "Pod kabinou"
+        ],
+        "5a Hofmanky 1400m": [
+          "Hofmanky"
+        ],
+        "6a Zalomená 1100m": [
+          "Zalomená"
+        ],
+        "9a Sport 3 250m": [
+          "Sport 3"
+        ],
+        "10a Formánek 1+2 300m": [
+          "10a"
+        ],
+        "11a Formánek 3 250m": [
+          "11a"
+        ],
+        "13a Košťálka 600m": [
+          "13a"
+        ],
+        "14a Spojka 300m": [
+          "Spojka"
+        ],
+        "15a Přejezdová 500m": [
+          "Přejezdová"
+        ],
+        "16a Freeride 900m": [
+          "Freeride"
+        ],
+        "17a SkiTour 2500m": [
+          "SkiTour"
+        ],
+        "3b Javor 3 800m": [
+          "Javor 3"
+        ],
+        "4b Javor - Funpark 300m": [
+          "4b"
+        ],
+        "8b Hnědý vrch 500m": [
+          "Hnědý vrch - černá"
+        ],
+        "10b Zahrádky 1100m": [
+          "Zahrádky"
+        ],
+        "12b Klondike 1 400m": [
+          "Klondike 1"
+        ],
+        "13b Klondike 2 400m": [
+          "Klondike 2"
+        ],
+        "3c U lomu 1 1200m": [
+          "U lomu 1 3c"
+        ],
+        "8c LIVE park 130m": [
+          "LivePark Pec"
+        ],
+        "11c Propojovací cesta 200m": [
+          "Propojovací sjezdovka"
+        ],
+        "1d Portášky 1600m": [
+          "1d"
+        ],
+        "2d Modřín 550m": [
+          "2d"
+        ],
+        "1e Duncan 1 350m": [
+          "1e"
+        ],
+        "2e Duncan 2 350m": [
+          "2e"
+        ],
+        "3e U lesa 350m": [
+          "3e"
+        ]
+      }
     }
   },
   "license": "SkiResort ČERNÁ HORA – PEC, provozní přehled",

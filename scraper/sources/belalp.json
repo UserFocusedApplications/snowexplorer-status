@@ -4,7 +4,9 @@
   "scope": "Blatten-Belalp, Naters, Wallis, Schweiz — Belalp, Sparrhorn, Hohstock, Bruchegg",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/15310559"],
+  "osmIDs": [
+    "relation/15310559"
+  ],
   "url": "https://www.belalp.ch/de/pisten-status",
   "kind": "html",
   "headers": {
@@ -17,21 +19,152 @@
     },
     "lifts": {
       "rows": "div.season-report__tile[data-element-type='facility']",
-      "name": ["div.season-report__tile-title-text", "text"],
-      "status": ["div.season-report__tile-status-text", "text"],
-      "kind": ["", "@data-type-icon"],
-      "open": ["offen", "in Betrieb"],
-      "closed": ["ausser Betrieb", "geschlossen"],
-      "unknown": ["in Vorbereitung"]
+      "name": [
+        "div.season-report__tile-title-text",
+        "text"
+      ],
+      "status": [
+        "div.season-report__tile-status-text",
+        "text"
+      ],
+      "kind": [
+        "",
+        "@data-type-icon"
+      ],
+      "open": [
+        "offen",
+        "in Betrieb"
+      ],
+      "closed": [
+        "ausser Betrieb",
+        "geschlossen"
+      ],
+      "unknown": [
+        "in Vorbereitung"
+      ],
+      "expand": {
+        "2326 Sparrhorn": [
+          "Sparrhorn"
+        ],
+        "2325 Blatten-Belalp": [
+          "Luftseilbahn Blatten - Belalp"
+        ],
+        "Stafellift": [
+          "Stafel"
+        ],
+        "2324 Blatten-Chiematte": [
+          "Gondelbahn Blatten - Chiematte"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.season-report__tile[data-element-type='slope']",
-      "name": ["div.season-report__tile-title-text", "text"],
-      "status": ["div.season-report__tile-status-text", "text"],
-      "kind": ["div.season-report__tile-meta-info-difficulty", "text"],
-      "open": ["offen", "in Betrieb"],
-      "closed": ["ausser Betrieb", "geschlossen"],
-      "unknown": ["in Vorbereitung"]
+      "name": [
+        "div.season-report__tile-title-text",
+        "text"
+      ],
+      "status": [
+        "div.season-report__tile-status-text",
+        "text"
+      ],
+      "kind": [
+        "div.season-report__tile-meta-info-difficulty",
+        "text"
+      ],
+      "open": [
+        "offen",
+        "in Betrieb"
+      ],
+      "closed": [
+        "ausser Betrieb",
+        "geschlossen"
+      ],
+      "unknown": [
+        "in Vorbereitung"
+      ],
+      "expand": {
+        "1 Tunnel Westseite": [
+          "Tunnel Westseite"
+        ],
+        "2 Hülsen": [
+          "Hülsen"
+        ],
+        "3 Häx oben": [
+          "Häx oben"
+        ],
+        "4 Häx unten": [
+          "Häx unten"
+        ],
+        "5 Grat": [
+          "Grat"
+        ],
+        "6 JO-Piste": [
+          "JO-Piste"
+        ],
+        "7 Tola oben": [
+          "Tola oben"
+        ],
+        "8 Tola unten": [
+          "Tola unten"
+        ],
+        "9 Gletscher": [
+          "Gletscher"
+        ],
+        "9a Aussichtspunkt": [
+          "Aussichtspunkt"
+        ],
+        "10 Aletsch": [
+          "Aletsch"
+        ],
+        "11 Färrichpista": [
+          "Färichpista"
+        ],
+        "12 Kanonenrohr": [
+          "Kanonenrohr"
+        ],
+        "13 Tyndall": [
+          "Tyndall"
+        ],
+        "14 Aletschbord": [
+          "Aletschbord"
+        ],
+        "15 Rennpiste": [
+          "Rennpiste"
+        ],
+        "16 Lägni": [
+          "Längi"
+        ],
+        "17 Piste Nord": [
+          "Nord"
+        ],
+        "18 Bruchji": [
+          "Bruchji"
+        ],
+        "19 Loch": [
+          "Loch"
+        ],
+        "20 Sattlen": [
+          "Sattlen"
+        ],
+        "21 Tälli": [
+          "Tälli"
+        ],
+        "24 Tschuggen-Blatten": [
+          "Tschuggen - Blatten"
+        ],
+        "25 Belalp-Tschuggen": [
+          "Belalp - Tschuggen"
+        ],
+        "52 Bromat": [
+          "Bromat"
+        ],
+        "53 Fülmoos": [
+          "Fülmoos"
+        ],
+        "55 Schwiibiel": [
+          "Schwiibiel"
+        ]
+      }
     }
   },
   "license": "Belalp Bergbahnen AG — Pisten- und Statusbericht (belalp.ch)",

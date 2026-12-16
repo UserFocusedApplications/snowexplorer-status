@@ -15,18 +15,99 @@
   "extract": {
     "lifts": {
       "rows": "div.lifts-bydalen-section-container div.lifts-item, div.lifts-graftavallen-section-container div.lifts-item",
-      "name": ["p", "text"],
-      "status": ["img", "@src", "([^/]+)\\.svg"],
-      "open": ["check"],
-      "closed": ["x-mark"]
+      "name": [
+        "p",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@src",
+        "([^/]+)\\.svg"
+      ],
+      "open": [
+        "check"
+      ],
+      "closed": [
+        "x-mark"
+      ],
+      "expand": {
+        "Dromliften (Belyst)": [
+          "C - Dromliften"
+        ],
+        "Hovdeliften": [
+          "A - Hovdeliften"
+        ],
+        "Fäboliften": [
+          "P - Fäboliften"
+        ],
+        "Trädgränsliften 1": [
+          "F - Trädgränsliftarna 1"
+        ],
+        "Trädgränsliften 2": [
+          "F - Trädgränsliftarna 2"
+        ],
+        "Barnliften Bydalen": [
+          "Barnliften"
+        ],
+        "Toppliften": [
+          "B - Toppliften"
+        ],
+        "Paradliften": [
+          "D - Paradliften"
+        ],
+        "Långravinliften": [
+          "E - Långravinliften"
+        ],
+        "Högfjällsliften": [
+          "G - Högfjällsliften"
+        ],
+        "Lill-Arnes": [
+          "I - Lill Arnes"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.pists-bydalen-section-container div.lifts-item, div.pists-graftavallen-section-container div.lifts-item",
-      "name": ["p", "text"],
-      "status": ["img", "@src", "([^/]+)\\.svg"],
-      "kind": ["img[src*=piste_]", "@src", "piste_([a-z]+)\\.svg"],
-      "open": ["check"],
-      "closed": ["x-mark"]
+      "name": [
+        "p",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@src",
+        "([^/]+)\\.svg"
+      ],
+      "kind": [
+        "img[src*=piste_]",
+        "@src",
+        "piste_([a-z]+)\\.svg"
+      ],
+      "open": [
+        "check"
+      ],
+      "closed": [
+        "x-mark"
+      ],
+      "expand": {
+        "Fäboleden": [
+          "Fäbodleden"
+        ],
+        "Fäbobacken": [
+          "Fäbodbacken"
+        ],
+        "Busvängen": [
+          "Bussvängen"
+        ],
+        "Paralellbacken": [
+          "Parallellbacken"
+        ],
+        "Vargrännan": [
+          "Vargrännnan"
+        ],
+        "Ostkroken": [
+          "Ost Kroken"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

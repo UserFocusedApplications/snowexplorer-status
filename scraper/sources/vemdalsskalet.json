@@ -4,27 +4,56 @@
   "scope": "Vemdalen, Härjedalen, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1021886212"],
+  "osmIDs": [
+    "way/1021886212"
+  ],
   "url": "https://www.skistar.com/sv/vara-skidorter/vemdalen/vinter-i-vemdalen/vader-och-backar/vemdalsskalet/SimpleView/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
-      "name": ["div.c-lpv-list__item-name", "text"],
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ],
+      "skip": "^(?:Rullband\\ Barnområdet\\ 1|Rullband\\ Barnområdet\\ 2)$"
     },
     "pistes": {
       "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
-      "name": ["div.c-lpv-list__item-name", "text"],
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ]
     }
   },
   "license": "SkiStar Vemdalen – lift- och piststatus",

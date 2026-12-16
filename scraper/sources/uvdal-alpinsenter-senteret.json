@@ -1,71 +1,86 @@
 {
- "id": "uvdal-alpinsenter-senteret",
- "name": "Uvdal alpinsenter (Senteret)",
- "osmIDs": [
-  "relation/10881200"
- ],
- "url": "https://www.skimore.no/uvdal/status",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "li.af-sp__rad",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "ul.af-sp__liste.af-sp__liste--to"
-  }
- },
- "zero_open_ok": true,
- "license": "Uvdal alpinsenter (Senteret) — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.skimore.no/uvdal/status. 1 Statuszeilen, 1 Namensueberdeckung."
+  "id": "uvdal-alpinsenter-senteret",
+  "name": "Uvdal alpinsenter (Senteret)",
+  "osmIDs": [
+    "relation/10881200"
+  ],
+  "url": "https://www.skimore.no/uvdal/status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "li.af-sp__rad",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "ul.af-sp__liste.af-sp__liste--to",
+      "expand": {
+        "Barneheisen Åpen": [
+          "Barneheisen"
+        ],
+        "Fjellheisen Stengt": [
+          "Fjellheisen"
+        ],
+        "Stolheisen Stengt": [
+          "Stolheisen"
+        ],
+        "Vesleheisen Åpen": [
+          "Vesleheisen"
+        ]
+      },
+      "skip": "^(?:Alpinparken\\ Stengt)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Uvdal alpinsenter (Senteret) — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.skimore.no/uvdal/status. 1 Statuszeilen, 1 Namensueberdeckung."
 }

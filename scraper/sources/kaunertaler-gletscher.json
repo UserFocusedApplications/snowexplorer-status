@@ -38,7 +38,18 @@
         "td.type i",
         "@class",
         "icon-([a-z]+)"
-      ]
+      ],
+      "expand": {
+        "Nörderjoch": [
+          "Nörderjoch I"
+        ],
+        "Ochsenalmbahn I": [
+          "Ochsenalmbahn 1"
+        ],
+        "Ochsenalmbahn II": [
+          "Ochsenalmbahn 2"
+        ]
+      }
     },
     "pistes": {
       "rows": "#pistenStatus table.ktgTable tbody tr",
@@ -61,7 +72,21 @@
         "td.classification",
         "text"
       ],
-      "skip": "Rodelbahn|Funslope|Snowpark|Tubingbahn|Gletscherstra(ß|ss)e"
+      "skip": "Rodelbahn|Funslope|Snowpark|Tubingbahn|Gletscherstra(ß|ss)e",
+      "expand": {
+        "Murml": [
+          "Murmel"
+        ],
+        "Weißseegenuss": [
+          "Weissseegenuss"
+        ],
+        "Weißseeclassic": [
+          "Weissseeclasic"
+        ],
+        "Südtirolerweg": [
+          "Südtiroler Weg"
+        ]
+      }
     }
   },
   "engine_needs": [

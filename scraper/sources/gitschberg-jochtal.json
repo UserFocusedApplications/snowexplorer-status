@@ -4,10 +4,14 @@
   "scope": "Eisacktal/Wipptal, Südtirol, Italien — Meransen, Vals, Mühlbach (Skigebiete Gitschberg und Jochtal)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540697973"],
+  "osmIDs": [
+    "way/540697973"
+  ],
   "url": "https://www.gitschberg-jochtal.com/winter/das-skigebiet",
   "kind": "parts",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "zero_open_ok": true,
   "parts": [
     {
@@ -16,30 +20,85 @@
       "extract": {
         "lifts": {
           "rows": "div.DNA-module__item[data-type=\"lifts\"] tr",
-          "name": ["td[data-name=\"title\"] b", "text"],
-          "status": ["td[data-name=\"state\"]", "text"],
-          "kind": ["td[data-name=\"title\"] span", "text"],
-          "open": ["Offen"],
-          "closed": ["Geschlossen"]
+          "name": [
+            "td[data-name=\"title\"] b",
+            "text"
+          ],
+          "status": [
+            "td[data-name=\"state\"]",
+            "text"
+          ],
+          "kind": [
+            "td[data-name=\"title\"] span",
+            "text"
+          ],
+          "open": [
+            "Offen"
+          ],
+          "closed": [
+            "Geschlossen"
+          ]
         }
       }
     },
     {
       "kind": "json",
       "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=de&fields=Id,Shortname,IsOpen,Mapping&rawfilter=eq(Mapping.dss.skiresort_rid,%2270%22)",
-      "headers": { "Accept": "application/json" },
+      "headers": {
+        "Accept": "application/json"
+      },
       "extract": {
         "pistes": {
           "root": "Items",
           "name": "Shortname",
           "status": "IsOpen",
-          "open": ["1"],
-          "closed": ["0"],
-          "filter": { "Mapping.dss.skiresort_rid": ["70"] }
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ],
+          "filter": {
+            "Mapping.dss.skiresort_rid": [
+              "70"
+            ]
+          }
         }
       }
     }
   ],
   "license": "Gitschberg Jochtal AG — Lifte (Betreibermeldung); Pisten: Dolomiti Superski / Open Data Hub Südtirol (CC0)",
-  "notes": "Betreiber ist die Gitschberg Jochtal AG (Bergbahnen Meransen/Vals). Offizielle Statusseite: https://www.gitschberg-jochtal.com/winter/das-skigebiet (englisch /en/winter/gitschberg-jochtal-ski-resort) — 'Folgende Pisten und Lifte sind aktuell geöffnet'. Die Seite ist bnamic-CMS und rendert den Status NICHT serverseitig: im HTML steht nur ein Loader, den ein Inline-Skript per fetch aus demselben CMS nachlädt. Die eigentliche Quelle ist der server-gerenderte HTML-Fragment-Endpunkt /bn/gettemplate?name=Templates/Modules/LiftsSlopes/Async/DSS (das ist genau das data-template des Moduls id=LiftsSlopes auf der Seite). Er liefert drei Tabellen als div.DNA-module__item: data-type='lifts' (Lifte), 'tobogganing' (Rodelbahnen) und 'cross_country' (Langlaufen); der Zeilen-Selektor ist auf die Lifttabelle eingegrenzt. Name steht in td[data-name='title'] b, der Anlagentyp im span derselben Zelle, der Status als Text 'Offen'/'Geschlossen' in td[data-name='state'] (alternativ data-state 1/0). Stand 14.12.2026 02:00 CET: 14 Lifte, 12 offen / 2 geschlossen (Mitterwiese, Tasa) — identisch mit der Kurzanzeige der Seite ('12 / 14 Lifte geöffnet') und mit dem DSS-Datensatz. Die Seite bewirbt 15 Aufstiegsanlagen, die Live-Tabelle und der Pistenplan führen 14; die OSM-Zählung von 15 enthält eine zusätzliche Anlage/Teilstrecke. Der Betreiber veröffentlicht derzeit KEINE Pistentabelle: das Partial Partials/Async/DSS/OpenSlopes antwortet '0 / 0 Pisten geöffnet', und das LiftsSlopes-Fragment enthält kein data-type='slopes' (in einem 2023 gecachten Stand war eine Pistentabelle mit Nr./Name/Status/Saisonzeiten/Schwierigkeit noch enthalten, heute nicht mehr). Pisten kommen deshalb aus dem offiziellen Dolomiti-Superski-Datensatz im Open Data Hub Südtirol (CC0), gefiltert auf Mapping.dss.skiresort_rid='70' — das ist Gitschberg Jochtal innerhalb der DSS-Region 10 (Brixen/Rio Pusteria); die DSS-Region enthält auch Plose (skiresort_rid 69) und die Nachbarorte, die der Filter ausschließt. 31 Pistenzeilen, 20 offen / 11 geschlossen am 14.12.2026 — genau die 31 Zeilen, die auch dolomitisuperski.com/de/live-info/offene-pisten/jitschberg-jochtal-brixen und brixen-suedtirol.com/en/slopes (Abschnitt 'Rio Pusteria') für Gitschberg Jochtal listen (inkl. Connection Slope und Fun-/Trainingspisten, die der Betreiber in seinem Pistenplan führt). Die HTML-Seite von Dolomiti Superski ist hinter Cloudflare und antwortet einem einfachen Client mit 403, daher der Open-Data-Hub-Endpunkt (Quelle dss, Felder Shortname/IsOpen). Kein Betreiber-Zeitstempel auf der Seite und im Feed; 'updated' daher weggelassen. zero_open_ok, weil die Bahnen täglich 08:30–16:30 fahren und ein Abruf nach Betriebsschluss alle 14 Lifte als geschlossen sieht. OSM-Gegenprobe: way/540697973 ist landuse=winter_sports, name 'Gitschberg Jochtal', website gitschberg-jochtal.com, bbox 46.8097–46.8597 / 11.5915–11.6905; der Queue-Punkt 46.839032, 11.649779 liegt darin."
+  "notes": "Betreiber ist die Gitschberg Jochtal AG (Bergbahnen Meransen/Vals). Offizielle Statusseite: https://www.gitschberg-jochtal.com/winter/das-skigebiet (englisch /en/winter/gitschberg-jochtal-ski-resort) — 'Folgende Pisten und Lifte sind aktuell geöffnet'. Die Seite ist bnamic-CMS und rendert den Status NICHT serverseitig: im HTML steht nur ein Loader, den ein Inline-Skript per fetch aus demselben CMS nachlädt. Die eigentliche Quelle ist der server-gerenderte HTML-Fragment-Endpunkt /bn/gettemplate?name=Templates/Modules/LiftsSlopes/Async/DSS (das ist genau das data-template des Moduls id=LiftsSlopes auf der Seite). Er liefert drei Tabellen als div.DNA-module__item: data-type='lifts' (Lifte), 'tobogganing' (Rodelbahnen) und 'cross_country' (Langlaufen); der Zeilen-Selektor ist auf die Lifttabelle eingegrenzt. Name steht in td[data-name='title'] b, der Anlagentyp im span derselben Zelle, der Status als Text 'Offen'/'Geschlossen' in td[data-name='state'] (alternativ data-state 1/0). Stand 14.12.2026 02:00 CET: 14 Lifte, 12 offen / 2 geschlossen (Mitterwiese, Tasa) — identisch mit der Kurzanzeige der Seite ('12 / 14 Lifte geöffnet') und mit dem DSS-Datensatz. Die Seite bewirbt 15 Aufstiegsanlagen, die Live-Tabelle und der Pistenplan führen 14; die OSM-Zählung von 15 enthält eine zusätzliche Anlage/Teilstrecke. Der Betreiber veröffentlicht derzeit KEINE Pistentabelle: das Partial Partials/Async/DSS/OpenSlopes antwortet '0 / 0 Pisten geöffnet', und das LiftsSlopes-Fragment enthält kein data-type='slopes' (in einem 2023 gecachten Stand war eine Pistentabelle mit Nr./Name/Status/Saisonzeiten/Schwierigkeit noch enthalten, heute nicht mehr). Pisten kommen deshalb aus dem offiziellen Dolomiti-Superski-Datensatz im Open Data Hub Südtirol (CC0), gefiltert auf Mapping.dss.skiresort_rid='70' — das ist Gitschberg Jochtal innerhalb der DSS-Region 10 (Brixen/Rio Pusteria); die DSS-Region enthält auch Plose (skiresort_rid 69) und die Nachbarorte, die der Filter ausschließt. 31 Pistenzeilen, 20 offen / 11 geschlossen am 14.12.2026 — genau die 31 Zeilen, die auch dolomitisuperski.com/de/live-info/offene-pisten/jitschberg-jochtal-brixen und brixen-suedtirol.com/en/slopes (Abschnitt 'Rio Pusteria') für Gitschberg Jochtal listen (inkl. Connection Slope und Fun-/Trainingspisten, die der Betreiber in seinem Pistenplan führt). Die HTML-Seite von Dolomiti Superski ist hinter Cloudflare und antwortet einem einfachen Client mit 403, daher der Open-Data-Hub-Endpunkt (Quelle dss, Felder Shortname/IsOpen). Kein Betreiber-Zeitstempel auf der Seite und im Feed; 'updated' daher weggelassen. zero_open_ok, weil die Bahnen täglich 08:30–16:30 fahren und ein Abruf nach Betriebsschluss alle 14 Lifte als geschlossen sieht. OSM-Gegenprobe: way/540697973 ist landuse=winter_sports, name 'Gitschberg Jochtal', website gitschberg-jochtal.com, bbox 46.8097–46.8597 / 11.5915–11.6905; der Queue-Punkt 46.839032, 11.649779 liegt darin.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Ski Express": [
+          "Ski Express I",
+          "Ski Express II"
+        ],
+        "Gitschberg": [
+          "Gitschberg - Monte Cuzzo"
+        ],
+        "Jochtal": [
+          "Jochtalbahn"
+        ],
+        "Manovia Restaurantlift": [
+          "Manovia Restaurant"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Joechl": [
+          "Jöchl"
+        ],
+        "Sergerwiese": [
+          "Segerwiese"
+        ],
+        "Talabfahrt": [
+          "Jochtal Talabfahrt"
+        ]
+      }
+    }
+  }
 }

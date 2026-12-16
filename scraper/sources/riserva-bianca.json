@@ -4,26 +4,95 @@
   "scope": "Limone Piemonte (Limone Sole, Limone 1400, Limonetto, Panice, Colle di Tenda) — Piemonte, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/3545224"],
+  "osmIDs": [
+    "relation/3545224"
+  ],
   "url": "https://riservabianca.it/impianti-piste",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "article.impianto",
-      "name": [".toggle-title", "text"],
-      "status": ["img.stato", "@src", "([a-z]+)\\.jpg"],
-      "kind": ["img[src*='/img/icons/impianti-']", "@src", "impianti-([a-z_]+)\\.png"],
-      "open": ["aperto"],
-      "closed": ["chiuso"]
+      "name": [
+        ".toggle-title",
+        "text"
+      ],
+      "status": [
+        "img.stato",
+        "@src",
+        "([a-z]+)\\.jpg"
+      ],
+      "kind": [
+        "img[src*='/img/icons/impianti-']",
+        "@src",
+        "impianti-([a-z_]+)\\.png"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "expand": {
+        "Pian del Leone - Pancani": [
+          "Pian del Leone Pancani"
+        ],
+        "Tapis Roulant 1400 (riservato scuole sci)": [
+          "Tapis Roulant 1400"
+        ],
+        "Limonetto Pernante": [
+          "Limonetto - Pernante"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.pista",
-      "name": ["h3", "text"],
-      "status": ["img.stato", "@src", "([a-z]+)\\.jpg"],
-      "kind": ["div.toggle-header label", "text"],
-      "open": ["aperto", "aperta"],
-      "closed": ["chiuso", "chiusa"]
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "img.stato",
+        "@src",
+        "([a-z]+)\\.jpg"
+      ],
+      "kind": [
+        "div.toggle-header label",
+        "text"
+      ],
+      "open": [
+        "aperto",
+        "aperta"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "expand": {
+        "Seggiovia del Sole": [
+          "Seggiovia Sole"
+        ],
+        "Lagone - Belvedere": [
+          "Lagone Belvedere"
+        ],
+        "Panice/Snowpark": [
+          "Panice"
+        ],
+        "Pancani": [
+          "Pancani - Pian del leone"
+        ],
+        "Pancani Cabanaira": [
+          "Cabanaira"
+        ],
+        "Cresta": [
+          "Cabanaira Cresta"
+        ],
+        "Stradina Gorba": [
+          "Gorba"
+        ]
+      }
     }
   },
   "license": "Riserva Bianca — stato impianti e piste (riservabianca.it)",

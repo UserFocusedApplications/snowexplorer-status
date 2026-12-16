@@ -1,78 +1,98 @@
 {
- "id": "grosseck-speiereck",
- "name": "Großeck-Speiereck",
- "scope": "Skigebiet Großeck-Speiereck — Mauterndorf und St. Michael im Lungau, Salzburg, Österreich",
- "country": "at",
- "timezone": "Europe/Vienna",
- "osmIDs": [
-  "way/540209109"
- ],
- "url": "https://speiereck.at/live",
- "kind": "browser",
- "wait_for": "table.live-list-table",
- "headers": {
-  "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "rows": "table.live-list-table tbody tr:has(span.icon-signs)",
-   "name": [
-    "td:nth-child(2)",
-    "text",
-    "(?i)^(.+?)(?=\\s+(?:Mo - So\\s+)?\\d{2}:\\d{2}|\\s*$)"
-   ],
-   "status": [
-    "td:nth-child(3)",
-    "text"
-   ],
-   "open": [
-    "geöffnet",
-    "offen"
-   ],
-   "closed": [
-    "zu",
-    "geschlossen"
-   ],
-   "unknown": [
-    "kein Betrieb",
-    "keine Meldung",
-    "not available"
-   ]
+  "id": "grosseck-speiereck",
+  "name": "Großeck-Speiereck",
+  "scope": "Skigebiet Großeck-Speiereck — Mauterndorf und St. Michael im Lungau, Salzburg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/540209109"
+  ],
+  "url": "https://speiereck.at/live",
+  "kind": "browser",
+  "wait_for": "table.live-list-table",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
   },
-  "pistes": {
-   "rows": "table.live-list-table tbody tr:not(:has(span.icon-signs))",
-   "name": [
-    "td:nth-child(2)",
-    "text"
-   ],
-   "status": [
-    "td:nth-child(3)",
-    "text"
-   ],
-   "kind": [
-    "td:nth-child(4)",
-    "text",
-    "^(leicht|mittel|schwer)"
-   ],
-   "open": [
-    "geöffnet",
-    "offen"
-   ],
-   "closed": [
-    "zu",
-    "geschlossen"
-   ],
-   "unknown": [
-    "kein Betrieb",
-    "keine Meldung",
-    "not available"
-   ]
-  }
- },
- "license": "Bergbahnen Lungau GmbH & Co KG — Lift- und Pistenstatus des eigenen Live-Berichts auf speiereck.at",
- "engine_needs": [
-  "Der Betreiber trennt Namen und Status auf zwei Dokumente: die Lifte/Pisten samt dataId stehen im GraphQL-Feld siteSettings.acfSiteSettings (POST https://api.speiereck.at/graphql), der Status steht als CSV-Zeile '<dataId>;<state>;<flag>' in https://live.speiereck.at/states.csv (state 2 = offen, 1 = geschlossen). Die Engine kann das nicht verbinden: kind 'join' parst beide Seiten mit json.loads, eine CSV-Seite scheitert daran, und es gibt keine text/csv-Regel als Join-Seite. Ein Join, dessen Seite statt JSON auch eine Delimited-Text-Regel (id/name/status per Trennzeichen) lesen kann, würde diesen Browser-Render überflüssig machen."
- ],
- "notes": "Betreiber: Bergbahnen Lungau GmbH & Co KG, Skigebiet Grosseck-Speiereck, Markt 485, A-5570 Mauterndorf (Impressum /impressum, FN 176596a, office@speiereck.at). Die OSM-Website https://www.grosseck-speiereck.at/ leitet per 301 auf https://speiereck.at/ um; die eigene Statusseite ist 'Live am Eck' unter https://speiereck.at/live (Navigation 'Live', Abschnitte 'Seilbahnen & Lifte' und 'Pisten'). Die Seite ist eine Vite/JavaScript-App: das HTML ist eine 1,2-KB-Hülle ohne Zeilen, die Tabellen entstehen erst im Browser (deshalb kind=browser, wait_for=table.live-list-table; Render dauert ~4 s). Die App lädt die Namen per GraphQL (siteSettings.acfSiteSettings.lifts/slopes, je dataId 0..9 bzw. 10..29) und den Status aus https://live.speiereck.at/states.csv; ohne dataId-Zuordnung ist die CSV allein wertlos. Gerendert stehen zwei Tabellen mit identischer Klasse table.live-list-table und identischen Ahnen (beide in div.bg-off-white); unterschieden werden sie am Zeileninhalt: Liftzeilen tragen das Typ-Icon span.icon-signs, Pistenzeilen nicht (ihre erste Zelle ist die Nummer 1a/1b/...). Liftstatus steht als Text in td:nth-child(3) ('geöffnet'/'zu', daneben nur ein farbiger Punkt ohne Text), Pistenstatus ebenso. Die Lift-Namenszelle td:nth-child(2) enthält zusätzlich ein verstecktes div.table-cell mit den Öffnungszeiten ('09:00 - 16:30' bzw. 'Mo - So 09:00 - 16:00'), das Namens-Regex schneidet es ab; die Piste hat dort nur den Namen. Pisten-Schwierigkeit steht in td:nth-child(4) als 'leicht'/'mittel'/'schwer'. Zählung 13.12.2026: 10 Lifte (8 offen, 2 zu: Speiereck-Gipfelbahn, Übungslift Mauterndorf I) und 19 Pisten (12 offen, 7 zu) — deckt sich mit den Betreiberzählern '8/10 Lifte' und '12/19 Pisten' auf /live sowie lungau.at und skiresort.de. Die 11 Lifte im Queue-Eintrag sind der OSM-Bestand (way/540209109 umfasst auch Liftwege, die das Statusbrett nicht als eigene Zeile führt); das Brett des Betreibers listet 10. Koordinaten gegen OSM geprüft: Mittelpunkt way/540209109 = 47.123173, 13.652497 (Queue: 47.122636, 13.652345), Mauterndorf/St. Michael im Lungau. Kein Betreiber-Zeitstempel auf der Seite; reportedAt bleibt null."
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.live-list-table tbody tr:has(span.icon-signs)",
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "(?i)^(.+?)(?=\\s+(?:Mo - So\\s+)?\\d{2}:\\d{2}|\\s*$)"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "zu",
+        "geschlossen"
+      ],
+      "unknown": [
+        "kein Betrieb",
+        "keine Meldung",
+        "not available"
+      ],
+      "expand": {
+        "8er Grosseckbahn": [
+          "Großeckbahn"
+        ],
+        "8er Sonnenbahn": [
+          "Sonnenbahn"
+        ],
+        "Grosseckbahn II": [
+          "Großeckbahn II"
+        ],
+        "Speiereck - Gipfelbahn": [
+          "Speiereck-Gipfelbahn"
+        ],
+        "Sonnenalmbahn": [
+          "Sonnenalm"
+        ],
+        "Übungslift Stockerboden": [
+          "Stockerboden"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "table.live-list-table tbody tr:not(:has(span.icon-signs))",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(4)",
+        "text",
+        "^(leicht|mittel|schwer)"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "zu",
+        "geschlossen"
+      ],
+      "unknown": [
+        "kein Betrieb",
+        "keine Meldung",
+        "not available"
+      ]
+    }
+  },
+  "license": "Bergbahnen Lungau GmbH & Co KG — Lift- und Pistenstatus des eigenen Live-Berichts auf speiereck.at",
+  "engine_needs": [
+    "Der Betreiber trennt Namen und Status auf zwei Dokumente: die Lifte/Pisten samt dataId stehen im GraphQL-Feld siteSettings.acfSiteSettings (POST https://api.speiereck.at/graphql), der Status steht als CSV-Zeile '<dataId>;<state>;<flag>' in https://live.speiereck.at/states.csv (state 2 = offen, 1 = geschlossen). Die Engine kann das nicht verbinden: kind 'join' parst beide Seiten mit json.loads, eine CSV-Seite scheitert daran, und es gibt keine text/csv-Regel als Join-Seite. Ein Join, dessen Seite statt JSON auch eine Delimited-Text-Regel (id/name/status per Trennzeichen) lesen kann, würde diesen Browser-Render überflüssig machen."
+  ],
+  "notes": "Betreiber: Bergbahnen Lungau GmbH & Co KG, Skigebiet Grosseck-Speiereck, Markt 485, A-5570 Mauterndorf (Impressum /impressum, FN 176596a, office@speiereck.at). Die OSM-Website https://www.grosseck-speiereck.at/ leitet per 301 auf https://speiereck.at/ um; die eigene Statusseite ist 'Live am Eck' unter https://speiereck.at/live (Navigation 'Live', Abschnitte 'Seilbahnen & Lifte' und 'Pisten'). Die Seite ist eine Vite/JavaScript-App: das HTML ist eine 1,2-KB-Hülle ohne Zeilen, die Tabellen entstehen erst im Browser (deshalb kind=browser, wait_for=table.live-list-table; Render dauert ~4 s). Die App lädt die Namen per GraphQL (siteSettings.acfSiteSettings.lifts/slopes, je dataId 0..9 bzw. 10..29) und den Status aus https://live.speiereck.at/states.csv; ohne dataId-Zuordnung ist die CSV allein wertlos. Gerendert stehen zwei Tabellen mit identischer Klasse table.live-list-table und identischen Ahnen (beide in div.bg-off-white); unterschieden werden sie am Zeileninhalt: Liftzeilen tragen das Typ-Icon span.icon-signs, Pistenzeilen nicht (ihre erste Zelle ist die Nummer 1a/1b/...). Liftstatus steht als Text in td:nth-child(3) ('geöffnet'/'zu', daneben nur ein farbiger Punkt ohne Text), Pistenstatus ebenso. Die Lift-Namenszelle td:nth-child(2) enthält zusätzlich ein verstecktes div.table-cell mit den Öffnungszeiten ('09:00 - 16:30' bzw. 'Mo - So 09:00 - 16:00'), das Namens-Regex schneidet es ab; die Piste hat dort nur den Namen. Pisten-Schwierigkeit steht in td:nth-child(4) als 'leicht'/'mittel'/'schwer'. Zählung 13.12.2026: 10 Lifte (8 offen, 2 zu: Speiereck-Gipfelbahn, Übungslift Mauterndorf I) und 19 Pisten (12 offen, 7 zu) — deckt sich mit den Betreiberzählern '8/10 Lifte' und '12/19 Pisten' auf /live sowie lungau.at und skiresort.de. Die 11 Lifte im Queue-Eintrag sind der OSM-Bestand (way/540209109 umfasst auch Liftwege, die das Statusbrett nicht als eigene Zeile führt); das Brett des Betreibers listet 10. Koordinaten gegen OSM geprüft: Mittelpunkt way/540209109 = 47.123173, 13.652497 (Queue: 47.122636, 13.652345), Mauterndorf/St. Michael im Lungau. Kein Betreiber-Zeitstempel auf der Seite; reportedAt bleibt null."
 }

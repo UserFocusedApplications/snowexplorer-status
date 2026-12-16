@@ -36,7 +36,8 @@
         "Opening",
         "Scheduled",
         "Coming"
-      ]
+      ],
+      "skip": "^(?:Mattohissi\\ \\(\\ carpet\\ lift\\ \\))$"
     },
     "pistes": {
       "rows": "table.slopes-table tr.single-slope",
@@ -65,7 +66,15 @@
         "Opening",
         "Scheduled",
         "Coming"
-      ]
+      ],
+      "expand": {
+        "Auringonlasku": [
+          "Aurinkolasku"
+        ],
+        "Pollenpotku (luonnonlumella)": [
+          "Pollenpotku"
+        ]
+      }
     }
   },
   "license": "Tahko Ski Resort — Lift- und Pistenstatus (tahko.com)",

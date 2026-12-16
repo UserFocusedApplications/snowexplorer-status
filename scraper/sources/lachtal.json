@@ -4,7 +4,9 @@
   "scope": "Lachtal – Oberwölz, Wölzer Tauern, Steiermark, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/340487785"],
+  "osmIDs": [
+    "way/340487785"
+  ],
   "url": "https://winter.intermaps.com/lachtal/data?lang=de",
   "kind": "json",
   "headers": {
@@ -19,19 +21,134 @@
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
+      "expand": {
+        "B Schönberg-Schaukel": [
+          "Schönberg Schaukel"
+        ],
+        "C Hebert 1": [
+          "Hebert 1"
+        ],
+        "D Hebert 2": [
+          "Hebertlift 2"
+        ],
+        "E Zinkenlift": [
+          "Zinkenlift"
+        ],
+        "F Schönberg-Lift": [
+          "Schönberglift"
+        ],
+        "G Tanzstatt-Lift": [
+          "Tanzstattlift"
+        ],
+        "H Dietrichalm-Lift": [
+          "Dietrichalmlift"
+        ],
+        "I Zauberteppich": [
+          "Zauberteppich"
+        ],
+        "J Teddy Seillift": [
+          "Teddy-Seillift"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.additional-info.difficulty",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"],
-      "skip": "Skiroute"
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
+      "skip": "Skiroute",
+      "expand": {
+        "1 Nici-Hang": [
+          "Nici-Hang"
+        ],
+        "1a Skiweg Schönberg-Lachtal": [
+          "Skiweg Lachtal"
+        ],
+        "2 Kanonenrohr": [
+          "Kanonenrohr"
+        ],
+        "2a Lärchenschuss": [
+          "Lärchenschuss"
+        ],
+        "3 Hebert-Abfahrt": [
+          "Hebert Abfahrt"
+        ],
+        "3a Hebertweg": [
+          "Hebertweg"
+        ],
+        "4 Sepp‘n-Leit‘n": [
+          "Sepp'n-Leit'n"
+        ],
+        "5 Paulipiste": [
+          "Paulipiste"
+        ],
+        "5a Kleinlachtalweg": [
+          "Kleinlachtalweg"
+        ],
+        "6 Karli Haas Piste": [
+          "Karli Haas Piste"
+        ],
+        "6a Panorama-Abfahrt": [
+          "Panorama Abfahrt"
+        ],
+        "6b Haltersteig": [
+          "Haltersteig"
+        ],
+        "7 Kircherlhang": [
+          "Kircherlhang"
+        ],
+        "8 Almrausch": [
+          "Almrausch"
+        ],
+        "8a Windkanal": [
+          "Windkanal"
+        ],
+        "9 Sonnenhang": [
+          "Sonnenhang"
+        ],
+        "10 Rennstrecke Schönberg": [
+          "Rennstrecke Schönberg"
+        ],
+        "11 Kamelbuckel": [
+          "Kamelbuckel"
+        ],
+        "12 Himmelreich": [
+          "Himmelreich"
+        ],
+        "13 Hirzmann": [
+          "Hirzmannn"
+        ]
+      }
     }
   },
   "license": "Lachtal-Lifte u. Seilbahnen GmbH — Live-Status des eigenen Pistenplans (lachtal.at, intermaps-Karte)",

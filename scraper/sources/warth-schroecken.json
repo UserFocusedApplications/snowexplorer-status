@@ -4,7 +4,9 @@
   "scope": "Vorarlberg, Österreich (Ski Arlberg)",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/3509387"],
+  "osmIDs": [
+    "relation/3509387"
+  ],
   "url": "https://www.warth-schroecken.at/de/winter/skigebiet/bahnen-lifte.html",
   "pistes_url": "https://www.warth-schroecken.at/de/winter/skigebiet/pisten-skirouten.html",
   "kind": "html",
@@ -14,23 +16,76 @@
   "extract": {
     "lifts": {
       "rows": "div[data-state][class*=\"facilityItem\"]",
-      "name": ["[class*=\"title\"] span", "text"],
-      "status": ["[class*=\"state\"] p", "text"],
+      "name": [
+        "[class*=\"title\"] span",
+        "text"
+      ],
+      "status": [
+        "[class*=\"state\"] p",
+        "text"
+      ],
       "status_attr": "data-state",
       "kind": [],
-      "open": ["Geöffnet", "offen", "in Betrieb", "open"],
-      "closed": ["Geschlossen", "außer Betrieb", "closed"],
-      "skip": "^\\s*(Status|Titel|Bahn)\\s*$"
+      "open": [
+        "Geöffnet",
+        "offen",
+        "in Betrieb",
+        "open"
+      ],
+      "closed": [
+        "Geschlossen",
+        "außer Betrieb",
+        "closed"
+      ],
+      "skip": "^\\s*(Status|Titel|Bahn)\\s*$",
+      "expand": {
+        "Skischaukel Falken-Körbersee": [
+          "Ski-Schaukel-Falken (Körbersee - Falkenkopf)"
+        ],
+        "Skischaukel Falken-Spielboden": [
+          "Ski-Schaukel-Falken (Spielboden - Falkenkopf)"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-state][class*=\"facilityItem\"]",
-      "name": ["[class*=\"title\"] span", "text"],
-      "status": ["[class*=\"state\"] p", "text"],
+      "name": [
+        "[class*=\"title\"] span",
+        "text"
+      ],
+      "status": [
+        "[class*=\"state\"] p",
+        "text"
+      ],
       "status_attr": "data-state",
-      "kind": ["[data-type]", "@data-type"],
-      "open": ["Geöffnet", "offen", "in Betrieb", "open"],
-      "closed": ["Geschlossen", "außer Betrieb", "closed"],
-      "skip": "^\\s*(Status|Titel|Bahn)\\s*$"
+      "kind": [
+        "[data-type]",
+        "@data-type"
+      ],
+      "open": [
+        "Geöffnet",
+        "offen",
+        "in Betrieb",
+        "open"
+      ],
+      "closed": [
+        "Geschlossen",
+        "außer Betrieb",
+        "closed"
+      ],
+      "skip": "^\\s*(Status|Titel|Bahn)\\s*$",
+      "expand": {
+        "Auenfeld (Anschluss Lech Zürs)": [
+          "Auenfeld"
+        ],
+        "Kuchl + Körb": [
+          "Kuchl",
+          "Kuchl + Körb"
+        ],
+        "Nesslegg - Schröcken": [
+          "Skiroute - Nesslegg - Schröcken"
+        ]
+      }
     }
   },
   "engine_needs": [

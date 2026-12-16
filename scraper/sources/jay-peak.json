@@ -36,7 +36,24 @@
         "on hold",
         "not operating"
       ],
-      "skip": "^(lifts?|status)$"
+      "skip": "^(lifts?|status)$",
+      "expand": {
+        "Flyer Quad": [
+          "Flyer Express Quad"
+        ],
+        "Jet Triple": [
+          "Jet Triple Chair"
+        ],
+        "Stateside Carpet": [
+          "Stateside Moving Carpet"
+        ],
+        "Tramside Carpet": [
+          "Tramside Moving Carpet"
+        ],
+        "Village Double": [
+          "Village Double Chair"
+        ]
+      }
     },
     "pistes": {
       "rows": "article.SnowReport-Trail",
@@ -58,7 +75,39 @@
         "not operating"
       ],
       "skip": "^(trails?|status)$",
-      "kind": []
+      "kind": [],
+      "expand": {
+        "Chalet Meadow": [
+          "Chalet Meadows"
+        ],
+        "Perry Merril Ave": [
+          "Perry Merrill Ave"
+        ],
+        "Subway": [
+          "The Subway"
+        ],
+        "Cat Walk": [
+          "Catwalk"
+        ],
+        "Purgatory": [
+          "Purgutory"
+        ],
+        "Lower Northwest Passage": [
+          "Northwest Passage"
+        ],
+        "The Jet Lower": [
+          "Lower Jet"
+        ],
+        "Beaver Pond": [
+          "Beaver Pond Glade"
+        ],
+        "Canyon Land": [
+          "Canyonland"
+        ],
+        "The Face Chutes": [
+          "Face Chutes"
+        ]
+      }
     }
   }
 }

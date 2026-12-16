@@ -1,51 +1,61 @@
 {
- "id": "catamount-mountain-resort",
- "name": "Catamount Mountain Resort",
- "osmIDs": [
-  "way/1176086204"
- ],
- "url": "https://catamountski.com/lift-status",
- "kind": "html",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "rows": "div.accordion-item:has(h2.accordion-header:-soup-contains(\"Lifts\")) div.col-03",
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "i",
-    "@class"
-   ],
-   "open": [
-    "fa-check"
-   ],
-   "closed": [
-    "fa-remove"
-   ]
+  "id": "catamount-mountain-resort",
+  "name": "Catamount Mountain Resort",
+  "osmIDs": [
+    "way/1176086204"
+  ],
+  "url": "https://catamountski.com/lift-status",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "rows": "div.accordion-item:has(h2.accordion-header:-soup-contains(\"Trails\")) div.col-06",
-   "name": [
-    "div.col-6",
-    "text"
-   ],
-   "status": [
-    "div.col-1 i",
-    "@class"
-   ],
-   "open": [
-    "fa-check"
-   ],
-   "closed": [
-    "fa-remove"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Catamount Mountain Resort — Lift Status (Betreiberbericht)",
- "notes": "catamountski.com/lift-status ist server-gerendert (kein JS nötig, die Statusklassen stehen im HTML): Akkordeon-Blöcke div.accordion-item mit h2.accordion-header ('Lifts', 'Trails With Snow Making', 'Trails Natural Snow Only', 'Parks Winter'). Lifte: div.col-03 mit <i class='fas fa-remove'> (=zu) bzw. fa-check (=offen). Pisten: div.col-06 mit Status-Icon in div.col-1 i, Name in div.col-6. Beide Statuslisten werden über :-soup-contains('Lifts') bzw. :-soup-contains('Trails') gepinnt; der Parks-Block bleibt außen vor. Seite meldet 0/8 Lifte, 0/43 Trails — stimmt mit der Extraktion."
+  "extract": {
+    "lifts": {
+      "rows": "div.accordion-item:has(h2.accordion-header:-soup-contains(\"Lifts\")) div.col-03",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-remove"
+      ],
+      "expand": {
+        "Glade Triple": [
+          "Glades Triple"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.accordion-item:has(h2.accordion-header:-soup-contains(\"Trails\")) div.col-06",
+      "name": [
+        "div.col-6",
+        "text"
+      ],
+      "status": [
+        "div.col-1 i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-remove"
+      ],
+      "expand": {
+        "Birch Cathedral": [
+          "Birch Cathederal"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Catamount Mountain Resort — Lift Status (Betreiberbericht)",
+  "notes": "catamountski.com/lift-status ist server-gerendert (kein JS nötig, die Statusklassen stehen im HTML): Akkordeon-Blöcke div.accordion-item mit h2.accordion-header ('Lifts', 'Trails With Snow Making', 'Trails Natural Snow Only', 'Parks Winter'). Lifte: div.col-03 mit <i class='fas fa-remove'> (=zu) bzw. fa-check (=offen). Pisten: div.col-06 mit Status-Icon in div.col-1 i, Name in div.col-6. Beide Statuslisten werden über :-soup-contains('Lifts') bzw. :-soup-contains('Trails') gepinnt; der Parks-Block bleibt außen vor. Seite meldet 0/8 Lifte, 0/43 Trails — stimmt mit der Extraktion."
 }

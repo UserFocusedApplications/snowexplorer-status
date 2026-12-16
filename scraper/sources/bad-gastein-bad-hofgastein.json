@@ -33,7 +33,8 @@
       ],
       "closed": [
         "geschlossen"
-      ]
+      ],
+      "skip": "^(?:Förderbänder\\ Angertal)$"
     },
     "pistes": {
       "rows": "div.sloperesortwrap.resort-SAS table.lifttable tr",
@@ -56,7 +57,15 @@
       ],
       "closed": [
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "Hohe Scharte-Nord": [
+          "Hohe Scharte Nord"
+        ],
+        "Familienabfahrt": [
+          "Familien"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

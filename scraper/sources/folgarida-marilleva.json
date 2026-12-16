@@ -4,29 +4,85 @@
   "scope": "Folgarida, Marilleva 900/1400 und Daolasa, Val di Sole, Trentino, Italien — Teil der SkiArea Madonna di Campiglio Pinzolo Folgarida Marilleva",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540714398"],
+  "osmIDs": [
+    "way/540714398"
+  ],
   "url": "https://www.ski.it/it/live/impianti-aperti",
   "pistes_url": "https://www.ski.it/it/live/piste",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div[data-locality=\"R_FM\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Malghet Aut 1": [
+          "Malghet Aut - 1"
+        ],
+        "Malghet Aut 2": [
+          "Malghet Aut - 2"
+        ],
+        "Albare'": [
+          "Albaré"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-locality=\"R_FM\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Malghet Aut 1-2": [
+          "Malghet Aut 1",
+          "Malghet Aut 2"
+        ],
+        "Skiweg Albare'": [
+          "Skiweg Albarè"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Funivie Folgarida Marilleva S.p.A. / SkiArea Madonna di Campiglio Pinzolo Folgarida Marilleva (ski.it)",

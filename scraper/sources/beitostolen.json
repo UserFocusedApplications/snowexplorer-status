@@ -16,17 +16,62 @@
   "extract": {
     "lifts": {
       "rows": "#lift-modal li",
-      "name": ["", "text"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Barne heisen": [
+          "Barneheisen"
+        ],
+        "Bitihorn-Expressen": [
+          "Bitihorn Express"
+        ],
+        "Ola-Expressen": [
+          "Ola-Ekspressen"
+        ]
+      }
     },
     "pistes": {
       "rows": "#slope-modal li",
-      "name": ["", "text"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Knauseløypa Midtre": [
+          "Midtre Knauseløypa"
+        ],
+        "Knauseløypa Nordre": [
+          "Nordre Knauseløypa"
+        ],
+        "Knauseløypa Søndre": [
+          "Søndre Knauseløypa"
+        ],
+        "Tverrløypa i Knausen": [
+          "Tverrløypa"
+        ]
+      }
     }
   },
   "license": "fnugg.no — Beitostølen heiser og løyper",

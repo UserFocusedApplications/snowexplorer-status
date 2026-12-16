@@ -1,37 +1,48 @@
 {
- "id": "montana-snowbowl",
- "name": "Montana Snowbowl",
- "osmIDs": [
-  "way/1335348646"
- ],
- "url": "https://www.montanasnowbowl.com/trails-report/index.php",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "td:nth-of-type(1)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(2)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "Closed"
-   ],
-   "skip": "Run",
-   "rows": "body > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Montana Snowbowl — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus der Betreiberseite https://www.montanasnowbowl.com/trails-report/index.php. Tabelle mit 15 Statuszeilen; 11 von 15 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
- "allow_no_lifts": true
+  "id": "montana-snowbowl",
+  "name": "Montana Snowbowl",
+  "osmIDs": [
+    "way/1335348646"
+  ],
+  "url": "https://www.montanasnowbowl.com/trails-report/index.php",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "pistes": {
+      "name": [
+        "td:nth-of-type(1)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "skip": "Run",
+      "rows": "body > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > table tr",
+      "expand": {
+        "Upper Grizzly": [
+          "Grizzly"
+        ],
+        "Il Cesso\"Outhouse\"": [
+          "Il Cesso"
+        ],
+        "Go Big\"": [
+          "Go Big"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Montana Snowbowl — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus der Betreiberseite https://www.montanasnowbowl.com/trails-report/index.php. Tabelle mit 15 Statuszeilen; 11 von 15 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+  "allow_no_lifts": true
 }

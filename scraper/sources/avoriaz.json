@@ -4,28 +4,220 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/20949263"],
+  "osmIDs": [
+    "relation/20949263"
+  ],
   "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Remont"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ],
+      "expand": {
+        "Td4 choucas": [
+          "Choucas"
+        ],
+        "Td6 fornet": [
+          "Fornet"
+        ],
+        "Ts3 cubore montriond": [
+          "Cuboré"
+        ],
+        "Tk chavanette 1": [
+          "Chavanette 1"
+        ],
+        "Tk chavanette 2": [
+          "Chavanette 2"
+        ],
+        "Tlc ardent": [
+          "Ardent"
+        ],
+        "Td4 lindarets": [
+          "Lindarets"
+        ],
+        "Td4 mossettes": [
+          "Mossettes"
+        ],
+        "Td6 brochaux": [
+          "Brochaux"
+        ],
+        "Td6 cases": [
+          "Cases"
+        ],
+        "Td6 chaux fleurie": [
+          "Chaux Fleurie"
+        ],
+        "Td6 lechere": [
+          "Léchère"
+        ],
+        "Td6 prolays": [
+          "Prolays"
+        ],
+        "Tk barmettes": [
+          "Barmettes"
+        ],
+        "Td6 proclou": [
+          "Proclou"
+        ],
+        "Td6 seraussaix": [
+          "Séraussaix"
+        ],
+        "Tk baron": [
+          "Baron"
+        ],
+        "Ts3 plateau": [
+          "Plateau"
+        ],
+        "Ts6 tour": [
+          "Tour"
+        ],
+        "Tk chapelle": [
+          "Chapelle"
+        ],
+        "Tk des trashers": [
+          "Trashers"
+        ],
+        "Tk dromonts 1": [
+          "Dromonts 1"
+        ],
+        "Tk dromonts 2": [
+          "Dromonts 2"
+        ],
+        "Tk ecoles 1": [
+          "Écoles 1"
+        ],
+        "Tk ecoles 2": [
+          "Écoles 2"
+        ],
+        "Tk prodains": [
+          "Prodains"
+        ],
+        "Tph prodains 3s": [
+          "Prodains Express 3S"
+        ],
+        "Td6 lac-intrets": [
+          "Lac-Intrêts"
+        ],
+        "Td6 grandes combes": [
+          "Grandes Combes"
+        ],
+        "Tsd stade": [
+          "Stade"
+        ],
+        "Tk arare 2": [
+          "Arare 2"
+        ],
+        "Tk arare1": [
+          "Arare 1"
+        ]
+      }
     },
     "pistes": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Pistes"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ],
+      "expand": {
+        "Blanchots": [
+          "Blanchot"
+        ],
+        "Bleue chavanette": [
+          "Bleue de Chavanette"
+        ],
+        "Marmotte snowcross": [
+          "Snowcross Marmottes"
+        ],
+        "Lanches": [
+          "Les Lanches"
+        ],
+        "Pschott snowcross": [
+          "Snowcross Pschott"
+        ],
+        "Barmettes": [
+          "Les Barmettes"
+        ],
+        "Lecherette": [
+          "La Lécherette"
+        ],
+        "La crete": [
+          "Crête"
+        ],
+        "Tannes": [
+          "Les Tannes"
+        ],
+        "Frontaliere snowcross": [
+          "Snowcross La Frontalière"
+        ],
+        "Snowpark stash": [
+          "The Stash"
+        ],
+        "1 glisse": [
+          "Proclou 1re Glisse"
+        ],
+        "Le q'mont": [
+          "Q'mont"
+        ],
+        "Snowpark lil stash": [
+          "Lil' Stash"
+        ],
+        "Boulevard skieurs": [
+          "Boulevard des Skieurs"
+        ],
+        "Le crot": [
+          "Le Crôt Variante"
+        ],
+        "Stade tete aux boeufs": [
+          "Stade Tête au Boeuf"
+        ],
+        "Crozats snowcross": [
+          "Snowcross Crosats"
+        ]
+      }
     }
   },
   "license": "Portes du Soleil / SERMA live openings",

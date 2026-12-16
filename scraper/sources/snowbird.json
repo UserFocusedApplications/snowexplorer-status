@@ -4,25 +4,81 @@
   "scope": "Utah, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1023308078"],
+  "osmIDs": [
+    "way/1023308078"
+  ],
   "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
   "pistes_url": "https://api.snowbird.com/api/v1/dor/agent-friendly/trails",
   "kind": "text",
-  "headers": { "Accept-Language": "en" },
+  "headers": {
+    "Accept-Language": "en"
+  },
   "extract": {
     "lifts": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|",
       "flags": "m",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "opening soon",
+        "hold",
+        "tbd"
+      ],
+      "expand": {
+        "Chickadee": [
+          "Chickadee Lift"
+        ],
+        "Mid-Gad": [
+          "Mid-Gad Lift"
+        ]
+      }
     },
     "pistes": {
       "pattern": "^\\|\\s*(?!\\s*Name\\b)(?!.*cross_country_trail)(?P<name>[^|\\n]+?)\\s*\\|\\s*[^|\\n]*\\|\\s*(?P<status>[A-Za-z][A-Za-z _-]*?)\\s*\\|",
       "flags": "m",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "opening soon", "hold", "tbd"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "opening soon",
+        "hold",
+        "tbd"
+      ],
+      "expand": {
+        "Alimony Chutes": [
+          "Almony Chutes"
+        ],
+        "Mt. Baldy Trail": [
+          "Mount Baldy Trail"
+        ],
+        "W. 2nd Short": [
+          "West 2nd Short"
+        ],
+        "W. 2nd S. On-Ramp": [
+          "West 2nd South On-Ramp"
+        ],
+        "Gad Gully": [
+          "Gad Gulley"
+        ],
+        "Fields Cutoff": [
+          "Fields Cut-Off"
+        ],
+        "Whodunnit": [
+          "Who Dunnit"
+        ],
+        "W. 2nd Long": [
+          "West 2nd South Long"
+        ]
+      }
     }
   },
   "license": "Resort's own lift and trail report",

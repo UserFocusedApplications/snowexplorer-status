@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:45+00:00",
-  "validUntil": "2026-12-21T19:36:45+00:00",
+  "fetchedAt": "2026-12-16T20:34:42+00:00",
+  "validUntil": "2026-12-23T20:34:42+00:00",
   "source": {
     "name": "Whistler Blackcomb",
     "url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,15 +20,15 @@
     "license": "Whistler Blackcomb terrain and lift status"
   },
   "counts": {
-    "open": 15,
+    "open": 16,
     "closed": 2,
     "unknown": 0,
-    "total": 17
+    "total": 18
   },
   "lifts": [
     {
       "id": "whistler-blackcomb-0",
-      "name": "Blackcomb Gondola - Lower",
+      "name": "Blackcomb Gondola Lower",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "whistler-blackcomb-1",
-      "name": "Blackcomb Gondola - Upper",
+      "name": "Blackcomb Gondola Upper",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "whistler-blackcomb-3",
-      "name": "Excalibur Gondola - Upper",
+      "name": "Excalibur Gondola Upper",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,6 +76,14 @@
     },
     {
       "id": "whistler-blackcomb-6",
+      "name": "Glacier Express",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "quad"
+    },
+    {
+      "id": "whistler-blackcomb-7",
       "name": "Jersey Cream Express",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "six"
     },
     {
-      "id": "whistler-blackcomb-7",
+      "id": "whistler-blackcomb-8",
       "name": "Creekside Gondola",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": "gondola"
     },
     {
-      "id": "whistler-blackcomb-8",
+      "id": "whistler-blackcomb-9",
       "name": "PEAK 2 PEAK Gondola",
       "status": "open",
       "reportedAt": null,
@@ -99,16 +107,8 @@
       "liftType": "gondola"
     },
     {
-      "id": "whistler-blackcomb-9",
-      "name": "Whistler Village Gondola - Lower",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "gondola"
-    },
-    {
       "id": "whistler-blackcomb-10",
-      "name": "Whistler Village Gondola - Upper",
+      "name": "Whistler Village Gondola Lower",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -116,6 +116,14 @@
     },
     {
       "id": "whistler-blackcomb-11",
+      "name": "Whistler Village Gondola Upper",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "gondola"
+    },
+    {
+      "id": "whistler-blackcomb-12",
       "name": "Big Red Express",
       "status": "open",
       "reportedAt": null,
@@ -123,7 +131,7 @@
       "liftType": "six"
     },
     {
-      "id": "whistler-blackcomb-12",
+      "id": "whistler-blackcomb-13",
       "name": "Emerald 6 Express",
       "status": "open",
       "reportedAt": null,
@@ -131,15 +139,15 @@
       "liftType": "six"
     },
     {
-      "id": "whistler-blackcomb-13",
-      "name": "Harmony 6 Express",
-      "status": "closed",
+      "id": "whistler-blackcomb-14",
+      "name": "Harmony 6 Express Chairlift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
     },
     {
-      "id": "whistler-blackcomb-14",
+      "id": "whistler-blackcomb-15",
       "name": "Peak Express",
       "status": "closed",
       "reportedAt": null,
@@ -147,7 +155,7 @@
       "liftType": "quad"
     },
     {
-      "id": "whistler-blackcomb-15",
+      "id": "whistler-blackcomb-16",
       "name": "Franz's Chair",
       "status": "open",
       "reportedAt": null,
@@ -155,7 +163,7 @@
       "liftType": "triple"
     },
     {
-      "id": "whistler-blackcomb-16",
+      "id": "whistler-blackcomb-17",
       "name": "Super Carpet - Whistler - Olympic Zone",
       "status": "open",
       "reportedAt": null,
@@ -164,8 +172,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 116,
-    "closed": 180,
+    "open": 144,
+    "closed": 152,
     "unknown": 0,
     "total": 296
   },
@@ -186,7 +194,7 @@
     },
     {
       "id": "whistler-blackcomb-p2",
-      "name": "Mainline Lower",
+      "name": "Mainline - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -214,21 +222,21 @@
     },
     {
       "id": "whistler-blackcomb-p6",
-      "name": "Cruiser Grub",
+      "name": "Grub Stake",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p7",
-      "name": "Cruiser Lower",
+      "name": "Cruiser - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p8",
-      "name": "Gear Jammer Lower",
+      "name": "Gear Jammer - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -242,7 +250,7 @@
     },
     {
       "id": "whistler-blackcomb-p10",
-      "name": "Mainline Upper",
+      "name": "Mainline - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -277,7 +285,7 @@
     },
     {
       "id": "whistler-blackcomb-p15",
-      "name": "Come-a-long",
+      "name": "Come a Long",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -312,21 +320,21 @@
     },
     {
       "id": "whistler-blackcomb-p20",
-      "name": "Greenline Mid",
+      "name": "Green Line",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p21",
-      "name": "Greenline Upper",
+      "name": "Green Line - Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p22",
-      "name": "Magic Castle",
+      "name": "Blackcomb Merlin's Magic Castle",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -426,14 +434,14 @@
       "id": "whistler-blackcomb-p36",
       "name": "Jackpot",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p37",
       "name": "Magic Castle Blue",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -445,7 +453,7 @@
     },
     {
       "id": "whistler-blackcomb-p39",
-      "name": "Ross' Gold",
+      "name": "Ross's Gold",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -487,7 +495,7 @@
     },
     {
       "id": "whistler-blackcomb-p45",
-      "name": "Stoker Rolls",
+      "name": "Stoker Bumps",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -524,7 +532,7 @@
       "id": "whistler-blackcomb-p50",
       "name": "Bark Sandwich",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -557,7 +565,7 @@
     },
     {
       "id": "whistler-blackcomb-p55",
-      "name": "Gear Jammer Upper",
+      "name": "Gear Jammer - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -636,7 +644,7 @@
       "id": "whistler-blackcomb-p66",
       "name": "Choker Park",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -706,7 +714,7 @@
       "id": "whistler-blackcomb-p76",
       "name": "Blowdown",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -720,21 +728,21 @@
       "id": "whistler-blackcomb-p78",
       "name": "Staircase",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p79",
       "name": "The Bite",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p80",
       "name": "Crystal Road",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -748,14 +756,14 @@
       "id": "whistler-blackcomb-p82",
       "name": "Crystal Glide",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p83",
       "name": "Glacier Road Lower",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -776,26 +784,26 @@
       "id": "whistler-blackcomb-p86",
       "name": "Ridge Runner Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p87",
-      "name": "Rock & Roll Lower",
+      "name": "Rock N'Roll - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p88",
-      "name": "Rock & Roll Upper",
+      "name": "Rock N'Roll - Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p89",
-      "name": "Straight Shot Lower",
+      "name": "Lower Straight Shot",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -811,12 +819,12 @@
       "id": "whistler-blackcomb-p91",
       "name": "Trapline Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p92",
-      "name": "Twist & Shout",
+      "name": "Twist and Shout",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -865,7 +873,7 @@
     },
     {
       "id": "whistler-blackcomb-p99",
-      "name": "Straight Shot Upper",
+      "name": "Upper Straight Shot",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1007,21 +1015,21 @@
       "id": "whistler-blackcomb-p119",
       "name": "Blue Line",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p120",
       "name": "Crystal Traverse",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p121",
       "name": "Rock Alley",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1035,14 +1043,14 @@
       "id": "whistler-blackcomb-p123",
       "name": "Brownlie Basin",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p124",
       "name": "Dakine",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1056,7 +1064,7 @@
       "id": "whistler-blackcomb-p126",
       "name": "Davies Dervish",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1070,7 +1078,7 @@
       "id": "whistler-blackcomb-p128",
       "name": "Entrance to Grey Zone",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1084,21 +1092,21 @@
       "id": "whistler-blackcomb-p130",
       "name": "Glacier Drive Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p131",
       "name": "Grey Zone",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p132",
       "name": "Overbite",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1112,14 +1120,14 @@
       "id": "whistler-blackcomb-p134",
       "name": "Secret Bassin",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p135",
       "name": "Secret Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1189,7 +1197,7 @@
       "id": "whistler-blackcomb-p145",
       "name": "Pakalolo",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1215,14 +1223,14 @@
     },
     {
       "id": "whistler-blackcomb-p149",
-      "name": "Spankys Ladder",
+      "name": "Spanky's Ladder",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p150",
-      "name": "Sylvain",
+      "name": "Sylvain / Big Bang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1236,28 +1244,28 @@
     },
     {
       "id": "whistler-blackcomb-p152",
-      "name": "Olympic Lower",
+      "name": "Olympic - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p153",
-      "name": "Crabapple Lower",
+      "name": "Crabapple - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p154",
-      "name": "Crabapple Mid",
+      "name": "Crabapple - Middle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p155",
-      "name": "Crabapple Upper",
+      "name": "Crabapple - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1292,7 +1300,7 @@
     },
     {
       "id": "whistler-blackcomb-p160",
-      "name": "Olympic Upper",
+      "name": "Olympic - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1306,7 +1314,7 @@
     },
     {
       "id": "whistler-blackcomb-p162",
-      "name": "Ratfink - Lower",
+      "name": "Lower Ratfink",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1320,14 +1328,14 @@
     },
     {
       "id": "whistler-blackcomb-p164",
-      "name": "Whiskey Jack Lower",
+      "name": "Lower Whiskey Jack",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p165",
-      "name": "Whiskey Jack Upper",
+      "name": "Upper Whiskey Jack",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1420,12 +1428,12 @@
       "id": "whistler-blackcomb-p178",
       "name": "School Yard",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p179",
-      "name": "Seppo's Lower",
+      "name": "Seppo's - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1502,14 +1510,14 @@
     },
     {
       "id": "whistler-blackcomb-p190",
-      "name": "Bear Cub Lower",
+      "name": "Bear Cub - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p191",
-      "name": "Bear Cub Upper",
+      "name": "Bear Cub - Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1518,7 +1526,7 @@
       "id": "whistler-blackcomb-p192",
       "name": "Expressway",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1544,14 +1552,14 @@
     },
     {
       "id": "whistler-blackcomb-p196",
-      "name": "Pony Trail Mid",
+      "name": "Pony Trail - Middle",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p197",
-      "name": "Pony Trail Upper",
+      "name": "Pony Trail - Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1588,7 +1596,7 @@
       "id": "whistler-blackcomb-p202",
       "name": "Franz's Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1642,7 +1650,7 @@
     },
     {
       "id": "whistler-blackcomb-p210",
-      "name": "Dave Murray Downhill Upper",
+      "name": "Dave Murray Downhill - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1691,7 +1699,7 @@
     },
     {
       "id": "whistler-blackcomb-p217",
-      "name": "Crossroads",
+      "name": "Cross Roads",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1733,7 +1741,7 @@
     },
     {
       "id": "whistler-blackcomb-p223",
-      "name": "Dave Murray Downhill Lower",
+      "name": "Dave Murray Downhill - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1782,7 +1790,7 @@
     },
     {
       "id": "whistler-blackcomb-p230",
-      "name": "Krummholz",
+      "name": "Krummholtz",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1866,14 +1874,14 @@
     },
     {
       "id": "whistler-blackcomb-p242",
-      "name": "McConkey's - Lower",
+      "name": "Lower McConkey's",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p243",
-      "name": "McKonkey's - Upper",
+      "name": "Upper McConkeys",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1894,7 +1902,7 @@
     },
     {
       "id": "whistler-blackcomb-p246",
-      "name": "Mathews' Traverse",
+      "name": "Matthew's Traverse",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1936,14 +1944,14 @@
     },
     {
       "id": "whistler-blackcomb-p252",
-      "name": "Peak to Creek Lower",
+      "name": "Peak to Creek - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p253",
-      "name": "Peak to Creek Upper",
+      "name": "Peak to Creek - Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1959,7 +1967,7 @@
       "id": "whistler-blackcomb-p255",
       "name": "T-Bar Run",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2006,7 +2014,7 @@
     },
     {
       "id": "whistler-blackcomb-p262",
-      "name": "Grand Finale",
+      "name": "Grande Finale",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -2097,7 +2105,7 @@
     },
     {
       "id": "whistler-blackcomb-p275",
-      "name": "West Cirque",
+      "name": "West Cirque (CLOSED FOR 2027)",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -2118,21 +2126,21 @@
     },
     {
       "id": "whistler-blackcomb-p278",
-      "name": "Adagio Lower",
+      "name": "Adagio - Lower",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p279",
-      "name": "Adagio Mid",
+      "name": "Adagio - Middle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whistler-blackcomb-p280",
-      "name": "Adagio Upper",
+      "name": "Adagio - Upper",
       "kind": null,
       "status": "closed",
       "reportedAt": null

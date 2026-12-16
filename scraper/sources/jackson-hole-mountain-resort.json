@@ -4,10 +4,14 @@
   "scope": "Wyoming, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1074335726"],
+  "osmIDs": [
+    "way/1074335726"
+  ],
   "url": "https://jacksonhole-prod.zaneray.com/api/all.json",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "updated": "lastModified",
     "lifts": {
@@ -15,19 +19,110 @@
       "name": "name",
       "status": "openingStatus",
       "kind": "liftType",
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["HOLD", "SCHEDULED", "EXPECTED"]
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "HOLD",
+        "SCHEDULED",
+        "EXPECTED"
+      ],
+      "expand": {
+        "Teton Quad": [
+          "Teton Lift"
+        ],
+        "Eagle's Rest Quad": [
+          "Eagle's Rest"
+        ],
+        "Sweetwater Gondola": [
+          "Sweetwater Gondola Lower",
+          "Sweetwater Gondola Upper"
+        ],
+        "Apres Vous Quad": [
+          "Apres Vous High Speed Quad"
+        ],
+        "Teewinot Quad": [
+          "Teewinot High Speed Quad"
+        ],
+        "Casper Quad": [
+          "Casper Bowl High Speed Quad"
+        ],
+        "Sublette Quad": [
+          "Sublette Quad Chair"
+        ],
+        "Thunder Quad": [
+          "Thunder Quad Chair"
+        ]
+      }
     },
     "pistes": {
       "root": "trails[*]",
       "name": "name",
       "status": "openingStatus",
       "kind": "trailLevel",
-      "filter": { "trailType": ["DOWNHILL_SKIING"] },
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["HOLD", "SCHEDULED", "EXPECTED"]
+      "filter": {
+        "trailType": [
+          "DOWNHILL_SKIING"
+        ]
+      },
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "HOLD",
+        "SCHEDULED",
+        "EXPECTED"
+      ],
+      "expand": {
+        "Sundance (Upper)": [
+          "Upper Sundance"
+        ],
+        "Teewinot (Lower)": [
+          "Lower Teewinot"
+        ],
+        "Sundance (Lower)": [
+          "Lower Sundance"
+        ],
+        "Amphitheater Traverse (Upper)": [
+          "Amphitheater Traverse"
+        ],
+        "Saratoga Bowl": [
+          "Saratoga Bowl Traverse"
+        ],
+        "Teewinot (Upper)": [
+          "Teewinot"
+        ],
+        "Rawlin's Bowl": [
+          "Rawlins Bowl"
+        ],
+        "St. John's": [
+          "St John's"
+        ],
+        "Dick's Ditch (Upper)": [
+          "Dicks Ditch"
+        ],
+        "The Crags": [
+          "Crags Run"
+        ],
+        "Two in the Bush": [
+          "Two In The Bush (Table Rock)"
+        ],
+        "Hanna (Upper)": [
+          "Upper Hanna"
+        ],
+        "Werner (Lower)": [
+          "Lower Werner"
+        ],
+        "Werner (Upper)": [
+          "Upper Werner"
+        ]
+      }
     }
   },
   "license": "Jackson Hole Mountain Resort's own mountain report (Zaneray feed)",

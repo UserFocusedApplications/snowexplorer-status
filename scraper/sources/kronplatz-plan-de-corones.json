@@ -4,30 +4,92 @@
   "scope": "Dolomiten, Italien — Südtirol (Bruneck, Olang, St. Vigil, Piculin, Gsies, Terenten)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/474258174"],
+  "osmIDs": [
+    "way/474258174"
+  ],
   "url": "https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes/ski-lifts-winter",
   "pistes_url": "https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes/ski-slopes",
   "kind": "html",
-  "headers": { "Accept-Language": "en,de;q=0.8" },
+  "headers": {
+    "Accept-Language": "en,de;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table.live-table__table tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["open", "geöffnet", "offen", "in betrieb"],
-      "closed": ["closed", "geschlossen", "außer betrieb"],
-      "unknown": ["in preparation", "in vorbereitung", "planned", "geplant"],
-      "skip": "Sponata|Train"
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "open",
+        "geöffnet",
+        "offen",
+        "in betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer betrieb"
+      ],
+      "unknown": [
+        "in preparation",
+        "in vorbereitung",
+        "planned",
+        "geplant"
+      ],
+      "skip": "Sponata|Train",
+      "expand": {
+        "Kronplatz 2": [
+          "Kronplatz II"
+        ],
+        "Olang 1°": [
+          "Olang I"
+        ],
+        "Kronplatz 1": [
+          "Kronplatz I - Plan de Corones I"
+        ],
+        "Olang 2°": [
+          "Olang II"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.live-table__table tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["open", "geöffnet", "offen"],
-      "closed": ["closed", "geschlossen"],
-      "unknown": ["in preparation", "in vorbereitung", "planned", "geplant"]
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "open",
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen"
+      ],
+      "unknown": [
+        "in preparation",
+        "in vorbereitung",
+        "planned",
+        "geplant"
+      ]
     }
   },
   "engine_needs": [

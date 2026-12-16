@@ -4,26 +4,159 @@
   "scope": "Kalifornien/Nevada, USA",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/12152028"],
+  "osmIDs": [
+    "relation/12152028"
+  ],
   "url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "The Tram": [
+          "Aerial Tramway"
+        ],
+        "Canyon": [
+          "Canyon Express"
+        ],
+        "Gunbarrel": [
+          "Gunbarrel Express"
+        ],
+        "Powderbowl": [
+          "Powderbowl Express"
+        ],
+        "Sky": [
+          "Sky Express"
+        ],
+        "Comet": [
+          "Comet Express"
+        ],
+        "Dipper": [
+          "Dipper Express"
+        ],
+        "North Bowl": [
+          "North Bowl Express"
+        ],
+        "Olympic": [
+          "Olympic Express"
+        ],
+        "Stagecoach": [
+          "Stagecoach Express"
+        ],
+        "Mott": [
+          "Mott Canyon"
+        ],
+        "Gondola": [
+          "Heavenly Gondola"
+        ],
+        "Tamarack": [
+          "Tamarack Express"
+        ],
+        "Tube Lift": [
+          "Tubing Hill"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "California Trail Lower": [
+          "California Trail"
+        ],
+        "Canyonland Left": [
+          "Canyonland"
+        ],
+        "Liz's Lower": [
+          "Liz's"
+        ],
+        "Mombo Lower": [
+          "Mombo"
+        ],
+        "Ridge Run Lower": [
+          "Ridge Run"
+        ],
+        "Stein's Way": [
+          "Steins Way"
+        ],
+        "Gunbarrel Lower": [
+          "Gunbarrel"
+        ],
+        "Ski Way Glades": [
+          "Ski Ways Glades"
+        ],
+        "Groove Terrain Park": [
+          "Groove Park"
+        ],
+        "Cloud Nine": [
+          "Cloud 9"
+        ],
+        "Comstock Lower": [
+          "Comstock"
+        ],
+        "Dipper Return Lower": [
+          "Lower Dipper Return"
+        ],
+        "Dipper Return Upper": [
+          "Upper Dipper Return"
+        ],
+        "Mineshaft Lower": [
+          "Mineshaft"
+        ],
+        "North Bowl Upper": [
+          "North Bowl"
+        ],
+        "Olympic Down Hill Lower": [
+          "Olympic Downhill"
+        ],
+        "Stagecoach Lower": [
+          "Stagecoach"
+        ],
+        "Mott Canyon": [
+          "Mott Canyon Trail"
+        ],
+        "Von Schmidt Lower": [
+          "Von Schmidt"
+        ],
+        "49er": [
+          "49'er"
+        ]
+      }
     }
   },
   "license": "Heavenly Mountain Resort terrain and lift status",

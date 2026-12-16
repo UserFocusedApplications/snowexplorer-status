@@ -4,28 +4,85 @@
   "scope": "Pennsylvania, USA — Poconos (Tannersville)",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/52067284"],
+  "osmIDs": [
+    "way/52067284"
+  ],
   "url": "https://conditions.camelbackresort.com/conditions/snow-report/printable-report",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "article.SnowReport-Lift",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
-      "kind": ["span.SnowReport-item-type .SnowReport-sr-label", "text"],
-      "open": ["open"],
-      "closed": ["closed", "on hold"],
-      "unknown": ["scheduled", "opening later"]
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        "span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "kind": [
+        "span.SnowReport-item-type .SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "on hold"
+      ],
+      "unknown": [
+        "scheduled",
+        "opening later"
+      ]
     },
     "pistes": {
       "rows": "article.SnowReport-Trail",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening later", "scheduled"]
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        "span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening later",
+        "scheduled"
+      ],
+      "expand": {
+        "Coolmoor": [
+          "Cool Moor"
+        ],
+        "Julius Caesar": [
+          "Julius Caeser"
+        ],
+        "Little Caesar": [
+          "Little Ceasar"
+        ],
+        "Oak Grove": [
+          "Oak Groove"
+        ],
+        "Bactrian": [
+          "Bactrain"
+        ],
+        "Old Main Line": [
+          "Old Main Lane"
+        ],
+        "Basilisk": [
+          "Basalisk"
+        ]
+      }
     },
     "updated": {
       "selector": "dl.date-info dd",

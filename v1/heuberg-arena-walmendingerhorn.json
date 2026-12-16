@@ -11,8 +11,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:32:11+00:00",
+  "validUntil": "2026-12-23T20:32:11+00:00",
   "source": {
     "name": "Skigebiet Heuberg Arena/Walmendingerhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -20,8 +20,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus"
   },
   "counts": {
-    "open": 8,
-    "closed": 11,
+    "open": 9,
+    "closed": 10,
     "unknown": 0,
     "total": 19
   },
@@ -36,7 +36,7 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-1",
-      "name": "Skikuli Parsenn",
+      "name": "Ski-Kuli Parsenn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-3",
-      "name": "Schöntallift",
+      "name": "Heubergmuldenlift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,6 +60,14 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-4",
+      "name": "Schöntallift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-5",
       "name": "Hubertuslift",
       "status": "closed",
       "reportedAt": null,
@@ -67,16 +75,8 @@
       "liftType": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-5",
-      "name": "Schlößlelift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "heuberg-arena-walmendingerhorn-6",
-      "name": "Heubergmuldelift",
+      "name": "Schlösslellift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -180,78 +180,78 @@
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 34,
+    "open": 11,
+    "closed": 33,
     "unknown": 0,
     "total": 44
   },
   "pistes": [
     {
       "id": "heuberg-arena-walmendingerhorn-p0",
-      "name": "H1 Parsenn-Abfahrt",
+      "name": "Parsenn-Abfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p1",
-      "name": "H6 Schöntal-Piste",
+      "name": "Heubergmulde Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p2",
-      "name": "H7 Heuberg-Parsenn-Piste",
+      "name": "Schöntal Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p3",
-      "name": "H8 Parsenn-Heuberg-Piste",
+      "name": "Heuberg-Parsenn Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p4",
-      "name": "Skikulipiste",
+      "name": "Skiweg Parsenn Heuberg",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p5",
+      "name": "Skikulipiste",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p6",
       "name": "Zaferna Waldabfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p6",
-      "name": "H2 Sonnenhang-Piste",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "heuberg-arena-walmendingerhorn-p7",
-      "name": "H3 Hubertus-Piste",
+      "name": "Sonnenhang Piste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p8",
-      "name": "H4 Heuberg-Abfahrt",
+      "name": "Hubertus-Piste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p9",
-      "name": "H5 Heubergmulde-Piste",
+      "name": "Heuberg-Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -279,7 +279,7 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p13",
-      "name": "H12 Luggi-Leitner-Abfahrt",
+      "name": "Luggi-Leitner-Piste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -384,49 +384,49 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p28",
-      "name": "W1a Walmendingerhorn-Abfahrt",
+      "name": "Walmendingerhorn Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p29",
-      "name": "W1b Talabfahrt Walmendingerhorn",
+      "name": "Talabfahrt Walmendingerhorn",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p30",
-      "name": "W2 Doppelsessellift-Abfahrt",
+      "name": "Doppelsessellift Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p31",
-      "name": "W3 Muttelberg-Abfahrt",
+      "name": "Muttelberg Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p32",
-      "name": "W3a Route Muttelberg",
+      "name": "Route Muttelberg",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p33",
-      "name": "W3b Route Steilhang",
+      "name": "Route Steilhang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p34",
-      "name": "W3c Route Lüchlemulde",
+      "name": "Route Lüchlemulde",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -440,7 +440,7 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p36",
-      "name": "W4 Route Bühlalpe - Heudohle",
+      "name": "Route Bühlalpe - Heudohle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -496,6 +496,6 @@
     }
   ],
   "snow": {
-    "depthCm": 163
+    "depthCm": 161
   }
 }

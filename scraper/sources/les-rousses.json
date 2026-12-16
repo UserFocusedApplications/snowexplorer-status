@@ -102,5 +102,30 @@
     "A join rule can filter and emit only ONE kind path, so the lift type and the piste difficulty cannot both be read: liftType comes out as the POI class 'LIFT' (as in espace-diamant) and piste difficulty (staticPoiData data.trailLevel = GREEN/BLUE/RED/BLACK) is lost entirely. A second dotted `kind` path for output, or a per-rule field transform, would expose both.",
     "A per-part `region` from the feed's own sectors (staticPoiData resorts[0].sectors[].itemIds groups the same ids into 'Dôle / Tuffes', 'Serra', 'Bois d'Amont / Orbe', 'Darbella / Frasse / Massacre') — the join rule has no way to map an item id back to its sector name.",
     "The feed carries no document-level timestamp (dynamicPoiData items hold only id, openingStatus and operating), so this source publishes no operatorUpdatedAt; a `updated` path over the rows would need to reach a field that does not exist here."
-  ]
+  ],
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Dappes/Tuffes": [
+          "Dappes - Tuffes"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Balcons de la Dôle": [
+          "Balcon de la Dôle"
+        ],
+        "La Franco-Suisse": [
+          "Franco-Suisse"
+        ],
+        "Reculet-Dessus": [
+          "Reculets-Dessus"
+        ],
+        "Vincent Gauthier": [
+          "Vincent Gauthier-Manuel"
+        ]
+      }
+    }
+  }
 }

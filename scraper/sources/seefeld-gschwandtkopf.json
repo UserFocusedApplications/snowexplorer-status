@@ -27,7 +27,33 @@
         "Voraussichtlich",
         "geplant",
         "Keine Angabe"
-      ]
+      ],
+      "expand": {
+        "Pfarrhuegel Zauberteppich": [
+          "Zauberteppich Pfarrhügel"
+        ],
+        "Schlepplift Brennerköpfl": [
+          "Brennerköpfl"
+        ],
+        "Schlepplift Brunnental": [
+          "Brunnental"
+        ],
+        "Schlepplift Olympia": [
+          "Olympia"
+        ],
+        "Schlepplift Seewald I": [
+          "Seewald I"
+        ],
+        "Schlepplift Seewald II": [
+          "Seewald II"
+        ],
+        "Sportalm Zauberteppich": [
+          "Zauberteppich Sportalm"
+        ],
+        "Vierersessel Gschwandtkopf": [
+          "Gschwandtkopf"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
@@ -42,7 +68,30 @@
         "Voraussichtlich",
         "geplant",
         "Keine Angabe"
-      ]
+      ],
+      "expand": {
+        "Familienabfahrt Gschwandtkopf": [
+          "Gschwandtkopf-Abfahrt"
+        ],
+        "Abfahrt Olympia": [
+          "Olympia-Abfahrt"
+        ],
+        "Abfahrt zum Brunnental": [
+          "Brunnental-Abfahrt"
+        ],
+        "Abfahrt Seewald I": [
+          "Seewald I-Abfahrt"
+        ],
+        "Abfahrt Seewald II": [
+          "Seewald II-Abfahrt"
+        ],
+        "Abfahrt Happy Schleppi": [
+          "Happy Schleppi-Abfahrt"
+        ],
+        "Sportalmabfahrt": [
+          "Sportalm-Abfahrt"
+        ]
+      }
     },
     "updated": {
       "selector": "div.CeBJnq_footer",

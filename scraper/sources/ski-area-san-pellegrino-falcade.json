@@ -4,27 +4,76 @@
   "scope": "Passo San Pellegrino (Moena, TN) – Falcade (BL) – Col Margherita, Dolomiti, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/542227211"],
+  "osmIDs": [
+    "way/542227211"
+  ],
   "url": "https://www.skiareasanpellegrino.it/piste-e-impianti/",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "table.tab_impianti_gestione tr.riga_impianto",
-      "name": ["span.lblImpianto", "text", "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"],
-      "status": ["span.icoStato", "@class"],
-      "open": ["statoAperto"],
-      "closed": ["statoChiuso"],
-      "unknown": ["statoND"],
-      "skip": "^Collegamento S\\. Pellegrino"
+      "name": [
+        "span.lblImpianto",
+        "text",
+        "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"
+      ],
+      "status": [
+        "span.icoStato",
+        "@class"
+      ],
+      "open": [
+        "statoAperto"
+      ],
+      "closed": [
+        "statoChiuso"
+      ],
+      "unknown": [
+        "statoND"
+      ],
+      "skip": "^Collegamento S\\. Pellegrino",
+      "expand": {
+        "Saline - Laresei": [
+          "Saline-Laresei"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.tab_impianti_gestione tr:not(.riga_impianto):not(.tab_impianti_intestazione)",
-      "name": ["span.lblPista", "text", "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"],
-      "status": ["span.icoStato", "@class"],
-      "open": ["statoAperto"],
-      "closed": ["statoChiuso"],
-      "unknown": ["statoND"]
+      "name": [
+        "span.lblPista",
+        "text",
+        "^\\s*(?:\\d+[a-zA-Z]?\\s+)?(.+)$"
+      ],
+      "status": [
+        "span.icoStato",
+        "@class"
+      ],
+      "open": [
+        "statoAperto"
+      ],
+      "closed": [
+        "statoChiuso"
+      ],
+      "unknown": [
+        "statoND"
+      ],
+      "expand": {
+        "Martinet": [
+          "Matinet"
+        ],
+        "Raccordo Costabella - Ciadin": [
+          "Raccordo Costabella"
+        ],
+        "Raccordo Ciadin - Costabella": [
+          "Raccordo Ciadin"
+        ],
+        "Raccordo Zingari - Lago Cavia": [
+          "Raccordo Pradazzo - Zingari"
+        ]
+      }
     }
   },
   "engine_needs": [

@@ -44,7 +44,18 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Volcán": [
+          "El Volcán"
+        ],
+        "Volcán Express": [
+          "El Volcán Express"
+        ],
+        "Cruce": [
+          "El Cruce"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
@@ -72,7 +83,21 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Liebre Este": [
+          "Liebres Este"
+        ],
+        "Liebre Oeste": [
+          "Liebres Oeste"
+        ],
+        "Nueva Bandurrias": [
+          "Nueva Bandurria"
+        ],
+        "Zorros Bajos": [
+          "Zorros Bajo"
+        ]
+      }
     }
   },
   "license": "Bulletin neige & ouvertures, Corralco (Lumiplan) — rapport officiel de l'exploitant",

@@ -4,29 +4,85 @@
   "scope": "Utah, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1124250244"],
+  "osmIDs": [
+    "way/1124250244"
+  ],
   "url": "https://powdermountain.com/powderhaven-conditions",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "[class*=\"status_lift\"]",
-      "name": ["[class*=\"status_liftName\"]", "text"],
-      "status": ["[class*=\"status_tag\"]", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "on hold", "hold", "scheduled", "tbd"],
-      "context": { "within": "[class*=\"status_card\"]", "contains": "Lift Status" }
+      "name": [
+        "[class*=\"status_liftName\"]",
+        "text"
+      ],
+      "status": [
+        "[class*=\"status_tag\"]",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "tbd"
+      ],
+      "context": {
+        "within": "[class*=\"status_card\"]",
+        "contains": "Lift Status"
+      },
+      "expand": {
+        "Mary's": [
+          "Mary's Quad"
+        ],
+        "Village": [
+          "Village Quad"
+        ],
+        "Foxtrot Express": [
+          "Foxtrot"
+        ],
+        "Sundown Express": [
+          "Sundown"
+        ]
+      }
     },
     "pistes": {
       "rows": "[class*=\"status_trail__\"]",
-      "name": ["[class*=\"status_trailName\"]", "text"],
-      "status": ["[class*=\"status_tag\"]", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "on hold", "hold", "scheduled", "tbd"],
-      "context": { "within": "[class*=\"status_card\"]", "contains": "Lift Status" }
+      "name": [
+        "[class*=\"status_trailName\"]",
+        "text"
+      ],
+      "status": [
+        "[class*=\"status_tag\"]",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "tbd"
+      ],
+      "context": {
+        "within": "[class*=\"status_card\"]",
+        "contains": "Lift Status"
+      }
     }
   },
   "license": "Powder Mountain's own Mountain Report (powdermountain.com)",

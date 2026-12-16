@@ -33,7 +33,26 @@
       ],
       "closed": [
         "icon-statut-ferme"
-      ]
+      ],
+      "expand": {
+        "POLETTA": [
+          "Poletta 1",
+          "Poletta 2"
+        ],
+        "LES LUTINS": [
+          "Lutins"
+        ],
+        "BELLECOMBE 1 bis": [
+          "Bellecombe 1"
+        ],
+        "MONT-VALAISAN": [
+          "Mont Valaisan Express"
+        ],
+        "MOULINS": [
+          "Moulins Express"
+        ]
+      },
+      "skip": "^(?:BABY\\ NASTRO\\ 1|BABY\\ NASTRO\\ 2|NASTRO\\ GALLERY)$"
     },
     "pistes": {
       "rows": "li.piste",
@@ -55,7 +74,15 @@
       ],
       "closed": [
         "icon-statut-ferme"
-      ]
+      ],
+      "expand": {
+        "FUNCROSS": [
+          "Funcross du Petit Saint-Bernard"
+        ],
+        "2800": [
+          "La 2800"
+        ]
+      }
     },
     "updated": {
       "selector": "div.intro",

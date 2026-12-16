@@ -1,66 +1,67 @@
 {
- "id": "ski-morin-heights",
- "name": "Ski Morin Heights",
- "osmIDs": [
-  "way/397906936"
- ],
- "url": "https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "span[class*='text-']"
-  }
- },
- "zero_open_ok": true,
- "license": "Ski Morin Heights — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/. 73 Statuszeilen, 31 Namensueberdeckung."
+  "id": "ski-morin-heights",
+  "name": "Ski Morin Heights",
+  "osmIDs": [
+    "way/397906936"
+  ],
+  "url": "https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "span[class*='text-']",
+      "skip": "^(?:\\*Purchase\\ on\\ site\\ with\\ presentation\\ of\\ Season\\ Pass\\ and\\ for\\ personal\\ use\\ only\\.|2025\\-2026\\ Sommet\\ Saint\\-Sauveur\\ GoPass\\ Winners|A\\ total\\ of\\ 6\\ mountains,\\ that\\ offer\\ activities\\ and\\ attractions\\ in\\ the\\ region\\.\\ Endless\\ fun,\\ an\\ inexhaustible\\ source\\ of\\ happiness\\ for\\ families\\ and\\ friends\\.\\ Discover\\ les\\ Sommets!|Advantages\\ 2026\\-2027|Be\\ the\\ first\\ to\\ be\\ informed\\ of\\ news,\\ events\\ and\\ promotions|Benefits|Combined|Discount\\ or\\ free\\ access\\ upon\\ presentation\\ of\\ membership\\ card\\ on\\ site\\.\\ For\\ personal\\ use\\ only\\.|Discover\\ les\\ Sommets|Evening\\ Pass|GoPasse\\ Club|Les\\ Sommets\\ unlimited|Members|Number\\ of\\ days\\ during\\ the\\ season:\\ Lena\\ Jean\\ with\\ 167\\ days\\.|Number\\ of\\ runs\\ during\\ the\\ season:\\ Lena\\ Jean\\ with\\ 7022\\ runs\\ \\.|Perfect\\ Pass|Plan\\ Your\\ Visit|Season\\ Pass\\ Combined|Season\\ Pass\\ Sommet\\ Edelweiss|Season\\ Pass\\ Sommet\\ Gabriel|Season\\ Pass\\ les\\ Sommets|Season\\ Pass\\ weekday\\ \\+\\ evening|Season\\ Passes|Snow\\ School|Snow\\ School\\ Pass\\ and\\ Parent\\ Pass|Sommet\\ Edelweiss|Sommet\\ Edelweiss\\ unlimited|Sommet\\ Gabriel|Sommet\\ Gabriel\\ unlimited|Sommet\\ Saint\\-Sauveur\\ and\\ versant\\ Avila|The\\ GoPasse\\ Club\\ keeps\\ track\\ of\\ your\\ runs\\ and\\ is\\ a\\ great\\ way\\ to\\ motivate\\ people\\ to\\ come\\ and\\ ski\\ or\\ snowboard\\.\\ Should\\ the\\ gates\\ at\\ the\\ lifts\\ be\\ out\\ of\\ order,\\ your\\ runs\\ will\\ not\\ be\\ counted\\.\\ Thank\\ you\\ for\\ your\\ understanding\\.|Validity\\ 2026\\-2027|We're\\ delighted\\ you're\\ interested\\ in\\ contacting\\ us\\.|We've\\ got\\ it\\ all|We've\\ got\\ it\\ all\\ covered|What\\ To\\ Do|Whether\\ it's\\ to\\ discuss\\ our\\ products,|You\\ must\\ pick\\-up\\ the\\ Season\\ Pass\\ at\\ the\\ guest\\ Services\\ counter\\ of\\ one\\ of\\ these\\ two\\ stations\\.|covered|les\\ Sommets\\?|of\\ our\\ 2026\\ summer\\ Season\\ Passes|or\\ to\\ share\\ your\\ comments,|we're\\ here\\ for\\ you\\.)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski Morin Heights — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.sommets.com/en/what-to-do/skiing-snowboarding/members-benefits/. 73 Statuszeilen, 31 Namensueberdeckung."
 }

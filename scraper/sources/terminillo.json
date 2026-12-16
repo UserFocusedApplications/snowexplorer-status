@@ -1,41 +1,49 @@
 {
- "id": "terminillo",
- "name": "Terminillo",
- "scope": "Monte Terminillo — Rieti, Lazio, Italia",
- "country": "it",
- "timezone": "Europe/Rome",
- "osmIDs": [
-  "way/1577879602"
- ],
- "url": "https://www.asmrieti.it/index.php/trasporto-urbano/738-impianti-di-risalita-monte-terminillo",
- "kind": "html",
- "headers": {
-  "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
- },
- "extract": {
-  "lifts": {
-   "rows": "div[itemprop='articleBody'] p",
-   "name": [
-    "span",
-    "text",
-    "(?i)^(.+?)\\s+(?:CHIUSO|CHIUSA|APERTO|APERTA)$"
-   ],
-   "status": [
-    "span",
-    "text",
-    "(CHIUSO|CHIUSA|APERTO|APERTA)$"
-   ],
-   "open": [
-    "aperto",
-    "aperta"
-   ],
-   "closed": [
-    "chiuso",
-    "chiusa"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Resort's own report — ASM Rieti S.p.A. (asmrieti.it), «Impianti di risalita Monte Terminillo»",
- "notes": "Betreiber ist ASM Rieti S.p.A.; die Seite /index.php/trasporto-urbano/738-impianti-di-risalita-monte-terminillo ist ein serverseitig gerendertes Joomla-Artikel-Statusblatt ohne Zeitstempel. Jede Zeile ist ein <p> mit einem <span> 'Name ... CHIUSO/CHIUSA' (bzw. APERTO/APERTA); Kopf- und Oeffnungszeilen ('Situazione piste', 'Orario d'esercizio', 'Apertura ore 9,00', ...) fallen heraus, weil der Namens-Regex nur Zeilen mit Statuswort trifft. Veroeffentlicht werden 3 Anlagen: Tappeto Togo, Seggiovia Carbonaie (2 posti), Seggiovia Terminilluccio (4 posti). Die Queue zaehlt 14 OSM-Objekte rund um das Polygon way/1577879602 — darin stecken die stillgelegte Funivia Terminilluccio (disused=yes), die Sesselbahn Cardito Sud, die Sesselbahn Rubbio weiter noerdlich sowie Bahnhofs- und Pylonknoten; der Betreiber fuehrt live nur die drei genannten Anlagen, deshalb bewusst keine kuenstliche Aufstockung. Keine Pistenzeilen auf der Statusseite. Keine Schneehoehen auf der Betreiberseite (kein 'altezza neve' / 'neve fresca'); die Heuristik findet nichts. Stand 15.12.2026: alle drei CHIUSO/CHIUSA (Vorsaison; Presse berichtet von Wartung an der Biposto und Ausfall der Quadriposto in dieser Saison). zero_open_ok gesetzt, weil das Gebiet ausserhalb der Saison und der Betriebszeiten komplett geschlossen ist."
+  "id": "terminillo",
+  "name": "Terminillo",
+  "scope": "Monte Terminillo — Rieti, Lazio, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/1577879602"
+  ],
+  "url": "https://www.asmrieti.it/index.php/trasporto-urbano/738-impianti-di-risalita-monte-terminillo",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div[itemprop='articleBody'] p",
+      "name": [
+        "span",
+        "text",
+        "(?i)^(.+?)\\s+(?:CHIUSO|CHIUSA|APERTO|APERTA)$"
+      ],
+      "status": [
+        "span",
+        "text",
+        "(CHIUSO|CHIUSA|APERTO|APERTA)$"
+      ],
+      "open": [
+        "aperto",
+        "aperta"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "expand": {
+        "Seggiovia Carbonaie (2 posti)": [
+          "Carbonaie"
+        ],
+        "Seggiovia Terminilluccio (4 posti)": [
+          "Terminilluccio"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report — ASM Rieti S.p.A. (asmrieti.it), «Impianti di risalita Monte Terminillo»",
+  "notes": "Betreiber ist ASM Rieti S.p.A.; die Seite /index.php/trasporto-urbano/738-impianti-di-risalita-monte-terminillo ist ein serverseitig gerendertes Joomla-Artikel-Statusblatt ohne Zeitstempel. Jede Zeile ist ein <p> mit einem <span> 'Name ... CHIUSO/CHIUSA' (bzw. APERTO/APERTA); Kopf- und Oeffnungszeilen ('Situazione piste', 'Orario d'esercizio', 'Apertura ore 9,00', ...) fallen heraus, weil der Namens-Regex nur Zeilen mit Statuswort trifft. Veroeffentlicht werden 3 Anlagen: Tappeto Togo, Seggiovia Carbonaie (2 posti), Seggiovia Terminilluccio (4 posti). Die Queue zaehlt 14 OSM-Objekte rund um das Polygon way/1577879602 — darin stecken die stillgelegte Funivia Terminilluccio (disused=yes), die Sesselbahn Cardito Sud, die Sesselbahn Rubbio weiter noerdlich sowie Bahnhofs- und Pylonknoten; der Betreiber fuehrt live nur die drei genannten Anlagen, deshalb bewusst keine kuenstliche Aufstockung. Keine Pistenzeilen auf der Statusseite. Keine Schneehoehen auf der Betreiberseite (kein 'altezza neve' / 'neve fresca'); die Heuristik findet nichts. Stand 15.12.2026: alle drei CHIUSO/CHIUSA (Vorsaison; Presse berichtet von Wartung an der Biposto und Ausfall der Quadriposto in dieser Saison). zero_open_ok gesetzt, weil das Gebiet ausserhalb der Saison und der Betriebszeiten komplett geschlossen ist."
 }

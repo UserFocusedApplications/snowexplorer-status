@@ -40,7 +40,63 @@
         "img.img_type",
         "@src",
         "image/type/([A-Z_]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "TMX Fontettes": [
+          "Fontettes"
+        ],
+        "TK Chaumattes": [
+          "Chaumattes"
+        ],
+        "TK du Roc": [
+          "Roc"
+        ],
+        "TK Lauziere": [
+          "Lauzière"
+        ],
+        "TK Loup": [
+          "Loup"
+        ],
+        "TK Serre-Lacroix": [
+          "Serre-Lacroix"
+        ],
+        "Tapis D-Izzy Land": [
+          "D'Izzy Land"
+        ],
+        "TSD Festoure": [
+          "Festoure"
+        ],
+        "TSD Sommarel": [
+          "Sommarel"
+        ],
+        "TSF Génépy": [
+          "Génépy"
+        ],
+        "TK Clos des Martins": [
+          "Clos des Martins"
+        ],
+        "TK Pied du Mur": [
+          "Pied du Mur"
+        ],
+        "TK Veaux": [
+          "Veaux"
+        ],
+        "TC Jas": [
+          "Jas"
+        ],
+        "TSD Pelourenq": [
+          "Pelourenq"
+        ],
+        "TK Combillon": [
+          "Combillon"
+        ],
+        "TK Cros": [
+          "Cros"
+        ],
+        "TK Pre du Renard": [
+          "Pré du Renard"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -68,7 +124,15 @@
         "img.img_type",
         "@src",
         "DOWNHILL_SKIING_([A-Z]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Casses": [
+          "Les Casses"
+        ],
+        "Bartavelle": [
+          "Bartavelles"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

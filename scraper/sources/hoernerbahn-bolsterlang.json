@@ -1,79 +1,120 @@
 {
- "id": "hoernerbahn-bolsterlang",
- "name": "Hörnerbahn Bolsterlang",
- "scope": "Bolsterlang, Allgäu, Bayern, Deutschland",
- "country": "de",
- "timezone": "Europe/Berlin",
- "osmIDs": [
-  "way/1481209581"
- ],
- "url": "https://winter.intermaps.com/hoernerbahn/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept": "application/json",
-  "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
- },
- "zero_open_ok": true,
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "hoernerbahn-bolsterlang",
+  "name": "Hörnerbahn Bolsterlang",
+  "scope": "Bolsterlang, Allgäu, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1481209581"
+  ],
+  "url": "https://winter.intermaps.com/hoernerbahn/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ],
-   "skip_filter": {
-    "subtitle": [
-     "Skirouten",
-     "Skirouten, schwer",
-     "Skirouten, schwer, Talabfahrt"
-    ]
-   }
-  }
- },
- "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
- "notes": "Hörnerbahn Bolsterlang (Allgäu) – intermaps-JSON-Feed der Betreiberkarte winter.intermaps.com/hoernerbahn (hoernerbahn.de bettet sie ein). lifts[] 5 Zeilen: Hörnerbahn (A), Stuibeneckbahn (B), Weiherkopfbahn (C), Dorflift (D), Hörni-Tellerlift (E). slopes[] 14 Zeilen, davon 6 Skirouten-Einträge (subtitle 'Skirouten', 'Skirouten, schwer', 'Skirouten, schwer, Talabfahrt') per skip_filter entfernt -> 8 Pisten. Die Queue way/1481209581 zählt 13 OSM-Objekte, der Betreiber führt 5 Anlagen. lastUpdate ist der Betreiberstempel. zero_open_ok, weil außerhalb der Betriebszeiten 0 offene Anlagen möglich sind. Stand 14.12.2026: alle Lifte geschlossen (Vorsaison), 2 Pisten offen."
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "A Hörnerbahn": [
+          "Hörnerbahn I",
+          "Hörnerbahn II"
+        ],
+        "B Stuibeneckbahn": [
+          "Stuibeneckbahn"
+        ],
+        "C Weiherkopfbahn": [
+          "Weiherkopfbahn"
+        ],
+        "D Dorflift": [
+          "Dorflift"
+        ],
+        "E Hörni - Tellerlift": [
+          "Hörnis Übungslift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip_filter": {
+        "subtitle": [
+          "Skirouten",
+          "Skirouten, schwer",
+          "Skirouten, schwer, Talabfahrt"
+        ]
+      },
+      "expand": {
+        "1b Weiherkopf Alter Hof": [
+          "Weiherkopf Alter Hof"
+        ],
+        "2 Weiherkopfabfahrt": [
+          "Weiherkopfabfahrt"
+        ],
+        "3 Knobel FIS-Slalomstrecke": [
+          "Knobel FIS Slalomstrecke"
+        ],
+        "4 Horngratabfahrt": [
+          "Horngratabfahrt"
+        ],
+        "6 Stuibenabfahrt": [
+          "Stuibenabfahrt"
+        ],
+        "8 Dorfliftabfahrten": [
+          "Dorfliftabfahrten"
+        ],
+        "11 Talabfahrt": [
+          "Talabfahrt"
+        ]
+      }
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Hörnerbahn Bolsterlang (Allgäu) – intermaps-JSON-Feed der Betreiberkarte winter.intermaps.com/hoernerbahn (hoernerbahn.de bettet sie ein). lifts[] 5 Zeilen: Hörnerbahn (A), Stuibeneckbahn (B), Weiherkopfbahn (C), Dorflift (D), Hörni-Tellerlift (E). slopes[] 14 Zeilen, davon 6 Skirouten-Einträge (subtitle 'Skirouten', 'Skirouten, schwer', 'Skirouten, schwer, Talabfahrt') per skip_filter entfernt -> 8 Pisten. Die Queue way/1481209581 zählt 13 OSM-Objekte, der Betreiber führt 5 Anlagen. lastUpdate ist der Betreiberstempel. zero_open_ok, weil außerhalb der Betriebszeiten 0 offene Anlagen möglich sind. Stand 14.12.2026: alle Lifte geschlossen (Vorsaison), 2 Pisten offen."
 }

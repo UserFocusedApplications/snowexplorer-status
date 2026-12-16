@@ -1,68 +1,105 @@
 {
- "id": "koralpe",
- "name": "Koralpe",
- "osmIDs": [
-  "way/1288775326"
- ],
- "url": "https://winter.intermaps.com/koralpe/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "koralpe",
+  "name": "Koralpe",
+  "osmIDs": [
+    "way/1288775326"
+  ],
+  "url": "https://winter.intermaps.com/koralpe/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Koralpe — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget unter winter.intermaps.com/koralpe/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 7 Lifte, 22 Pisten, 3 Namensüberdeckung mit OSM."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "Burgstallofenbahn": [
+          "Burgstallofenlift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "3 FIS-Slalomstrecke": [
+          "FIS-Slalomstrecke"
+        ],
+        "4 Familienabfahrt": [
+          "Familienabfahrt"
+        ],
+        "5 Frantschacher Abfahrt": [
+          "Frantschacher-Abfahrt"
+        ],
+        "6 Raiffeisenabfahrt": [
+          "Raiffeisen-abfahrt"
+        ],
+        "7 Steinschneiderabfahrt": [
+          "Steinschneiderabfahrt"
+        ],
+        "8a Trafo-Abfahrt": [
+          "Trafo-abfahrt"
+        ],
+        "9 Wasserhangabfahrt II": [
+          "Wasserhang Abfahrt II"
+        ],
+        "2b Hipfabfahrt III": [
+          "Hipfabfahrt III"
+        ],
+        "11 Verbindung Burgstallofen-Wasserhang": [
+          "Verbindung Burgstallofen-Wasserhang"
+        ],
+        "8d Märchenwiese": [
+          "Märchenwiese"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Koralpe — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget unter winter.intermaps.com/koralpe/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 7 Lifte, 22 Pisten, 3 Namensüberdeckung mit OSM."
 }

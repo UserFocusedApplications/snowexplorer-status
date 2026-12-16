@@ -1,66 +1,67 @@
 {
- "id": "mouthe",
- "name": "Mouthe",
- "osmIDs": [
-  "way/758348884"
- ],
- "url": "https://espacesourcedudoubs.com/la-station",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.align-items-center.d-flex",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div[class*='text-']"
-  }
- },
- "zero_open_ok": true,
- "license": "Mouthe — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://espacesourcedudoubs.com/la-station. 11 Statuszeilen, 11 Namensueberdeckung."
+  "id": "mouthe",
+  "name": "Mouthe",
+  "osmIDs": [
+    "way/758348884"
+  ],
+  "url": "https://espacesourcedudoubs.com/la-station",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.align-items-center.d-flex",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div[class*='text-']",
+      "skip": "^(?:1/2\\ journée\\ \\(3h\\)|Adultes|Adultes\\ \\(dès\\ 15\\ ans\\)|Enfants|Enfants\\ 0\\-6\\ ans|Enfants\\ 7\\-14\\ ans|Familles|Journée|Pack\\ Raquettes|Pack\\ Ski\\ Alpin|Pack\\ Ski\\ de\\ Fond|Plusieurs\\ jours|Saison|Semaine)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mouthe — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://espacesourcedudoubs.com/la-station. 11 Statuszeilen, 11 Namensueberdeckung."
 }

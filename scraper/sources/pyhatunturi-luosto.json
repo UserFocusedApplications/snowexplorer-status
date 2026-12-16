@@ -4,7 +4,9 @@
   "scope": "Pelkosenniemi & Sodankylä, Lappi, Finnland",
   "country": "fi",
   "timezone": "Europe/Helsinki",
-  "osmIDs": ["way/404378976"],
+  "osmIDs": [
+    "way/404378976"
+  ],
   "url": "https://www.pyha.fi/fi/hiihtokeskus/rinteet",
   "kind": "parts",
   "headers": {
@@ -21,16 +23,30 @@
           "name": "name",
           "status": "opening_hours.0.opens",
           "kind": "type",
-          "open": [":", "avoin", "auki"],
-          "closed": ["suljettu", "kiinni"]
+          "open": [
+            ":",
+            "avoin",
+            "auki"
+          ],
+          "closed": [
+            "suljettu",
+            "kiinni"
+          ]
         },
         "pistes": {
           "root": "slopes",
           "name": "name",
           "status": "opening_hours.0.opens",
           "kind": "difficulty.name",
-          "open": [":", "avoin", "auki"],
-          "closed": ["suljettu", "kiinni"]
+          "open": [
+            ":",
+            "avoin",
+            "auki"
+          ],
+          "closed": [
+            "suljettu",
+            "kiinni"
+          ]
         }
       }
     },
@@ -43,16 +59,30 @@
           "name": "name",
           "status": "opening_hours.0.opens",
           "kind": "type",
-          "open": [":", "avoin", "auki"],
-          "closed": ["suljettu", "kiinni"]
+          "open": [
+            ":",
+            "avoin",
+            "auki"
+          ],
+          "closed": [
+            "suljettu",
+            "kiinni"
+          ]
         },
         "pistes": {
           "root": "slopes",
           "name": "name",
           "status": "opening_hours.0.opens",
           "kind": "difficulty.name",
-          "open": [":", "avoin", "auki"],
-          "closed": ["suljettu", "kiinni"]
+          "open": [
+            ":",
+            "avoin",
+            "auki"
+          ],
+          "closed": [
+            "suljettu",
+            "kiinni"
+          ]
         }
       }
     }
@@ -61,5 +91,54 @@
   "engine_needs": [
     "json: the rendered lift status is `info ?? open_today` in SlopesAndLifts.bundle.js — a non-empty `info` replaces the status line entirely. The engine reads a single dotted path, so an override/coalesce field cannot be expressed; the file follows opening_hours.0.opens, which is open_today for today's row. Today the two info notes ('14.-16.12 FIS-kisat. Avaus klo 12.00', 'Avattu 13.12.') agree with open_today, but a future 'suljettu …' info note would be missed."
   ],
-  "notes": "Pyhä-Luosto is one OSM landuse polygon (way/404378976, landuse=winter_sports, name 'Pyhätunturi - Luosto'; bbox 66.979–67.207 N / 26.774–27.337 E, centre 67.09856 N 26.98934 E = the queue coordinate) covering two ski areas 19 km apart, so the file is a two-part source. Human pages: https://www.pyha.fi/fi/hiihtokeskus/rinteet (EN /en/skiresort/slopes) and https://www.luosto.fi/fi/ski-resort-luosto. Both sites run the same Drupal 'Ski Valley' platform as Ruka (theme ski_valley_pyha, module rp_react_apps): the tables are React blocks (SlopesAndLifts.bundle.js) fed by the site's own endpoint <site>/fi/api/slopes_and_lifts, which returns JSON {slopes, lifts, exceptions} with cache-control no-cache. The HTML also contains a visually-hidden server-rendered copy of the table, but it is stale (it still listed Thursday as today on Monday 14 Dec 2026); the API is the live source. Pyhä ids come from drupalSettings.slopes_and_lifts_selected_routes (1-18) and _selected_lifts (1-9), season winter; a lift added by the operator needs the id list extended, exactly as in rukatunturi.json. Pyhä answers 15 slopes and 9 lifts, matching the operator's '15 rinnettä, 9 hissiä'. Luosto answers 4 lifts and 14 slopes without id parameters: 10 numbered pistes, 8b Kantakierto (a variant the operator folds into Kantarinne in its '10 rinnettä' count) and 3 siirtymäreitti (11 Yläsiirtymä, 12 Keskisiirtymä, 13 Alasiirtymä); the live widget itself heads that tab '14 RINTEET', so no row is dropped, just as Pyhä's 15 include the '14 Skiway' transfer. Lifts: 9 + 4 = 13; pistes 15 + 14 = 29 (the operator's small print says '15 rinnettä, 9 hissiä' for Pyhä and '10 rinnettä, 3 siirtymäreittiä' for Luosto); the queue's OSM count is 12 lifts inside the polygon, the operator publishes 13. opening_hours[0] is today (first and last of the 8 entries carry the current weekday, Mon on 14 Dec 2026); the value is either a time range ('12:00-17:00', '10:00- 17:00') or 'Suljettu', hence ':' in the open list and suljettu/kiinni in the closed list — the same shape as Ruka. Names are read as published (lift type in parentheses, piste number prefix); lift kind from type, piste kind from difficulty.name. Neither payload nor either page carries an operator timestamp, so 'updated' is omitted. Cross-check on 14 Dec 2026 03:25 CET: 7/13 lifts and 6/29 pistes open, matching the operator pages' own rendered widgets (Pyhä 5/9 lifts + 5/15 slopes, Luosto 2/4 lifts + 1/14 slopes); the ski.fi aggregate for Pyhä showed 2 lifts and 2 pistes open on 30 Nov 2026, earlier in the season."
+  "notes": "Pyhä-Luosto is one OSM landuse polygon (way/404378976, landuse=winter_sports, name 'Pyhätunturi - Luosto'; bbox 66.979–67.207 N / 26.774–27.337 E, centre 67.09856 N 26.98934 E = the queue coordinate) covering two ski areas 19 km apart, so the file is a two-part source. Human pages: https://www.pyha.fi/fi/hiihtokeskus/rinteet (EN /en/skiresort/slopes) and https://www.luosto.fi/fi/ski-resort-luosto. Both sites run the same Drupal 'Ski Valley' platform as Ruka (theme ski_valley_pyha, module rp_react_apps): the tables are React blocks (SlopesAndLifts.bundle.js) fed by the site's own endpoint <site>/fi/api/slopes_and_lifts, which returns JSON {slopes, lifts, exceptions} with cache-control no-cache. The HTML also contains a visually-hidden server-rendered copy of the table, but it is stale (it still listed Thursday as today on Monday 14 Dec 2026); the API is the live source. Pyhä ids come from drupalSettings.slopes_and_lifts_selected_routes (1-18) and _selected_lifts (1-9), season winter; a lift added by the operator needs the id list extended, exactly as in rukatunturi.json. Pyhä answers 15 slopes and 9 lifts, matching the operator's '15 rinnettä, 9 hissiä'. Luosto answers 4 lifts and 14 slopes without id parameters: 10 numbered pistes, 8b Kantakierto (a variant the operator folds into Kantarinne in its '10 rinnettä' count) and 3 siirtymäreitti (11 Yläsiirtymä, 12 Keskisiirtymä, 13 Alasiirtymä); the live widget itself heads that tab '14 RINTEET', so no row is dropped, just as Pyhä's 15 include the '14 Skiway' transfer. Lifts: 9 + 4 = 13; pistes 15 + 14 = 29 (the operator's small print says '15 rinnettä, 9 hissiä' for Pyhä and '10 rinnettä, 3 siirtymäreittiä' for Luosto); the queue's OSM count is 12 lifts inside the polygon, the operator publishes 13. opening_hours[0] is today (first and last of the 8 entries carry the current weekday, Mon on 14 Dec 2026); the value is either a time range ('12:00-17:00', '10:00- 17:00') or 'Suljettu', hence ':' in the open list and suljettu/kiinni in the closed list — the same shape as Ruka. Names are read as published (lift type in parentheses, piste number prefix); lift kind from type, piste kind from difficulty.name. Neither payload nor either page carries an operator timestamp, so 'updated' is omitted. Cross-check on 14 Dec 2026 03:25 CET: 7/13 lifts and 6/29 pistes open, matching the operator pages' own rendered widgets (Pyhä 5/9 lifts + 5/15 slopes, Luosto 2/4 lifts + 1/14 slopes); the ski.fi aggregate for Pyhä showed 2 lifts and 2 pistes open on 30 Nov 2026, earlier in the season.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Pohjoisrinteen ankkuri (E)": [
+          "Pohjoisrinteen hissi"
+        ],
+        "Polar hissi (F)": [
+          "Polarhissi"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "3 Piste Palander": [
+          "Piste Palander"
+        ],
+        "6 Pohjoisrinne Sinipunainen": [
+          "Pohjoisrinne sinipunainen"
+        ],
+        "8 Huttuseikkailu": [
+          "Huttuseikkailu"
+        ],
+        "9 Metsäseikkailu": [
+          "Metsäseikkailu"
+        ],
+        "13 Perherinne": [
+          "Perherinne"
+        ],
+        "14 Skiway": [
+          "Skiway"
+        ],
+        "3 Lustirinne": [
+          "Lustirinne"
+        ],
+        "8 Kantarinne": [
+          "Kantarinne"
+        ],
+        "8b Kantakierto": [
+          "Kantakierto"
+        ],
+        "10 Patakuru": [
+          "Patakuru"
+        ],
+        "11 Yläsiirtymä": [
+          "Yläsiirtymä"
+        ]
+      }
+    }
+  }
 }

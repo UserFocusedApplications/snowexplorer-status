@@ -45,7 +45,31 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "TC Arrondaz": [
+          "Arrondaz"
+        ],
+        "TS Charmasson": [
+          "Charmasson"
+        ],
+        "TK Chalets": [
+          "Chalets"
+        ],
+        "TK Challe": [
+          "Challe"
+        ],
+        "TK Pigniers": [
+          "Pigniers"
+        ],
+        "TSD Punta Bagna": [
+          "Punta Bagna"
+        ],
+        "TS Envers Col": [
+          "Envers du Col"
+        ]
+      },
+      "skip": "^(?:Tapis)$"
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",

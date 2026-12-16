@@ -1,66 +1,67 @@
 {
- "id": "karkogel-abtenau",
- "name": "Karkogel - Abtenau",
- "osmIDs": [
-  "relation/14439729"
- ],
- "url": "https://abtenau-info.at/winter/schnee-loipenbericht/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.is-closed"
-  }
- },
- "zero_open_ok": true,
- "license": "Karkogel - Abtenau — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://abtenau-info.at/winter/schnee-loipenbericht/. 8 Statuszeilen, 2 Namensueberdeckung."
+  "id": "karkogel-abtenau",
+  "name": "Karkogel - Abtenau",
+  "osmIDs": [
+    "relation/14439729"
+  ],
+  "url": "https://abtenau-info.at/winter/schnee-loipenbericht/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.is-closed",
+      "skip": "^(?:Zauberteppich\\ ⛔)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Karkogel - Abtenau — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://abtenau-info.at/winter/schnee-loipenbericht/. 8 Statuszeilen, 2 Namensueberdeckung."
 }

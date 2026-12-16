@@ -4,7 +4,9 @@
   "scope": "Pennsylvania, USA — Vail Resorts",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/256580493"],
+  "osmIDs": [
+    "way/256580493"
+  ],
   "url": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
@@ -12,19 +14,157 @@
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Avalanche": [
+          "Avalanche Lift"
+        ],
+        "Blitzen": [
+          "Blitzen Lift"
+        ],
+        "Cortina": [
+          "Cortina Lift"
+        ],
+        "Southwind": [
+          "Soutwind Lift"
+        ],
+        "Tyrol": [
+          "Tyrol Lift"
+        ],
+        "Gunnar": [
+          "Gunnar Lift"
+        ],
+        "Giant Steps": [
+          "Giant Steps Lift"
+        ],
+        "North Face": [
+          "North Face Lift"
+        ],
+        "North Pole": [
+          "North Pole Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Alpine Pass": [
+          "Alpine Pass Trail"
+        ],
+        "Boomerang": [
+          "Boomerang Trail"
+        ],
+        "Deer Pass": [
+          "Deer Pass Trail"
+        ],
+        "Fawn Lane": [
+          "Fawn Lane Trail"
+        ],
+        "Philips Run": [
+          "Phillip's Run"
+        ],
+        "Alpine Meadows": [
+          "Alpine Meadows Slope"
+        ],
+        "Blitzen": [
+          "Blitzen Slope"
+        ],
+        "Sunbowl": [
+          "Sunbowl Trail"
+        ],
+        "Wagner": [
+          "Wagner Slope"
+        ],
+        "Avalanche": [
+          "Avalanche Slope"
+        ],
+        "Goosebumps": [
+          "Goosebumps Slope"
+        ],
+        "Arctic Blast": [
+          "Arctic Blast Children's Park"
+        ],
+        "Santa's Beard": [
+          "Santa's Beard Terrain Park"
+        ],
+        "The Foggy Bowl": [
+          "Foggy Bowl"
+        ],
+        "Lost Girl": [
+          "Lost Girl Trail"
+        ],
+        "Yodeler Bypass": [
+          "Yodeler By Pass"
+        ],
+        "Giant Boulder": [
+          "Giant Boulder Slope"
+        ],
+        "Little Boulder": [
+          "Little Boulder Trail"
+        ],
+        "Little North Face": [
+          "Little North Face Slope"
+        ],
+        "North Face Bypass": [
+          "North Face Bypass Trail"
+        ],
+        "Northwest Passage": [
+          "Northwest Passage Trail"
+        ],
+        "Sunset": [
+          "Sunset Slope"
+        ],
+        "Giant Steps": [
+          "Giant Steps Slope"
+        ],
+        "Gunnar": [
+          "Gunnar Slope"
+        ],
+        "Gunnar Chair Line Glades": [
+          "Gunnar Chair Line Slope"
+        ],
+        "North Face": [
+          "North Face Slope"
+        ],
+        "Yodeler": [
+          "Yodeler Trail"
+        ]
+      }
     }
   },
   "license": "Seven Springs (Vail Resorts) — Lift and Terrain Status",

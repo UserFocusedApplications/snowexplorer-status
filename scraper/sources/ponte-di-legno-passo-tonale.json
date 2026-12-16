@@ -4,25 +4,81 @@
   "scope": "Ponte di Legno, Temù, Passo Tonale e Ghiacciaio Presena — Lombardia/Trentino, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/542235880"],
+  "osmIDs": [
+    "way/542235880"
+  ],
   "url": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/impianti/",
   "pistes_url": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/piste/",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "tr.pagina-live-overview__row",
-      "name": ["td[data-label='Nome']", "text"],
-      "status": ["", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        "td[data-label='Nome']",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "expand": {
+        "Corno d'Aola-Angelo": [
+          "Corno d'Aola",
+          "Angelo"
+        ],
+        "Ponte di Legno - Stazione intermedia (Colonia Vigili)": [
+          "Ponte di Legno - Colonia Vigili"
+        ],
+        "Stazione intermedia (Colonia Vigili) - Tonale": [
+          "Colonia Vigili - Tonale"
+        ]
+      }
     },
     "pistes": {
       "rows": "tr.pagina-live-overview__row",
-      "name": ["td[data-label='Nome']", "text"],
-      "status": ["", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"]
+      "name": [
+        "td[data-label='Nome']",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "expand": {
+        "Campo Scuola Cida": [
+          "(16) Campo Scuola Cida"
+        ],
+        "Giuliana": [
+          "Guiliana"
+        ],
+        "Tre Larici": [
+          "(23) Tre Larici"
+        ],
+        "Serodine II": [
+          "Sarodine II"
+        ],
+        "Scoiattolo": [
+          "Scoiatollo"
+        ],
+        "Alpe Alta": [
+          "(31) Alpe Alta"
+        ]
+      }
     }
   },
   "license": "Pontedilegno-Tonale — stato impianti e piste (pontedilegnotonale.com)",

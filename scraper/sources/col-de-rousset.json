@@ -48,7 +48,12 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Petits Skieurs": [
+          "Skieurs"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -80,7 +85,18 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Echelette": [
+          "Echelettes"
+        ],
+        "Bordercross": [
+          "Border Cross"
+        ],
+        "Forêt": [
+          "La Forêt"
+        ]
+      }
     }
   },
   "license": "Bulletin neige & ouverture, Station du Col de Rousset (Lumiplan) — rapport officiel de l'exploitant",

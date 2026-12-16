@@ -1,51 +1,103 @@
 {
- "id": "annaberg",
- "name": "Annaberg",
- "osmIDs": [
-  "way/335644325"
- ],
- "url": "https://www.annaberg.info/liftstatus",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de-AT,de;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "rows": "div.winterDataTable--detail-lifts div.winterDataTable__row",
-   "name": [
-    "div.cell:nth-of-type(2)",
-    "text"
-   ],
-   "status": [
-    "span.status-icon",
-    "@class"
-   ],
-   "open": [
-    "status-icon--open"
-   ],
-   "closed": [
-    "status-icon--closed"
-   ]
+  "id": "annaberg",
+  "name": "Annaberg",
+  "osmIDs": [
+    "way/335644325"
+  ],
+  "url": "https://www.annaberg.info/liftstatus",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
   },
-  "pistes": {
-   "rows": "div.winterDataTable--detail-slopes div.winterDataTable__row",
-   "name": [
-    "div.cell:nth-of-type(2)",
-    "text"
-   ],
-   "status": [
-    "span.status-icon",
-    "@class"
-   ],
-   "open": [
-    "status-icon--open"
-   ],
-   "closed": [
-    "status-icon--closed"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Annaberg (NÖ) — Liftstatus/Schneebericht (Betreiberbericht)",
- "notes": "annaberg.info/liftstatus: div.winterDataTable--detail-lifts (6 Zeilen: Status-Icon span.status-icon--open|closed, Name in Zelle 2, Typ in Zelle 3) und --detail-slopes (13 Zeilen, Zelle 3 = Schwierigkeit). Status über @class des Icons."
+  "extract": {
+    "lifts": {
+      "rows": "div.winterDataTable--detail-lifts div.winterDataTable__row",
+      "name": [
+        "div.cell:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "span.status-icon",
+        "@class"
+      ],
+      "open": [
+        "status-icon--open"
+      ],
+      "closed": [
+        "status-icon--closed"
+      ],
+      "expand": {
+        "Überdachtes-Förderband": [
+          "Förderband"
+        ],
+        "SF4 Hennesteck": [
+          "4er Sesselbahn Hennesteck"
+        ],
+        "4CLF Söllnreith": [
+          "4er Sesselbahn Söllnreith"
+        ],
+        "SL Almboden": [
+          "Almboden"
+        ],
+        "SL Reidl IV": [
+          "Reidl-Lift IV"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.winterDataTable--detail-slopes div.winterDataTable__row",
+      "name": [
+        "div.cell:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "span.status-icon",
+        "@class"
+      ],
+      "open": [
+        "status-icon--open"
+      ],
+      "closed": [
+        "status-icon--closed"
+      ],
+      "expand": {
+        "Skiweg Hennesteck": [
+          "1- Schiweg Hennesteck"
+        ],
+        "FIS-Abfahrt": [
+          "1a - FIS-Abfahrt"
+        ],
+        "Hennest-Abfahrt": [
+          "1b - Hennest-Abfahrt"
+        ],
+        "Zdarsky-Piste": [
+          "2a - Zdarsky-Piste"
+        ],
+        "Söllnreith-Abfahrt": [
+          "2 - Söllnreith-Abfahrt"
+        ],
+        "Reidlwiese": [
+          "3 - Reidlwiese"
+        ],
+        "Gassneralm": [
+          "4 - Gassneralm"
+        ],
+        "Almboden": [
+          "5 - Almboden"
+        ],
+        "Übungshang": [
+          "6 - Übungshang"
+        ],
+        "Anna-Land": [
+          "7 - Anna Land"
+        ],
+        "Abfahrt Reidl IV": [
+          "8 - Abfahrt Reidl IV"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Annaberg (NÖ) — Liftstatus/Schneebericht (Betreiberbericht)",
+  "notes": "annaberg.info/liftstatus: div.winterDataTable--detail-lifts (6 Zeilen: Status-Icon span.status-icon--open|closed, Name in Zelle 2, Typ in Zelle 3) und --detail-slopes (13 Zeilen, Zelle 3 = Schwierigkeit). Status über @class des Icons."
 }

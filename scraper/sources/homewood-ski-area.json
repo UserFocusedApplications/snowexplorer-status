@@ -4,28 +4,79 @@
   "scope": "Kalifornien, USA — West Shore, Lake Tahoe (Homewood, Placer County)",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["relation/8391726"],
+  "osmIDs": [
+    "relation/8391726"
+  ],
   "url": "https://skihomewood.com/snowreport/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.elementor-widget-toggle div.elementor-toggle-item",
-      "name": ["a.elementor-toggle-title", "text", "^([^|]+?)\\s*\\|"],
-      "status": ["a.elementor-toggle-title", "text", "\\|\\s*(Closed|Open|On Hold|Hold|Scheduled|Forecast)\\s*\\|"],
-      "kind": ["a.elementor-toggle-title", "text", "^[^|]+\\|\\s*([^|]+?)\\s*\\|"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["forecast", "hold", "scheduled"]
+      "name": [
+        "a.elementor-toggle-title",
+        "text",
+        "^([^|]+?)\\s*\\|"
+      ],
+      "status": [
+        "a.elementor-toggle-title",
+        "text",
+        "\\|\\s*(Closed|Open|On Hold|Hold|Scheduled|Forecast)\\s*\\|"
+      ],
+      "kind": [
+        "a.elementor-toggle-title",
+        "text",
+        "^[^|]+\\|\\s*([^|]+?)\\s*\\|"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "forecast",
+        "hold",
+        "scheduled"
+      ]
     },
     "pistes": {
       "rows": "div[data-status]",
-      "name": ["div > span:nth-child(2) > span:nth-child(1)", "text"],
+      "name": [
+        "div > span:nth-child(2) > span:nth-child(1)",
+        "text"
+      ],
       "status_attr": "data-status",
-      "kind": ["", "@data-level"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "kind": [
+        "",
+        "@data-level"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "55' Chutes": [
+          "'55' Chutes"
+        ],
+        "Gilbert's Gulch": [
+          "Gilbert's Gluch"
+        ],
+        "Jug Handle": [
+          "Jughandle"
+        ],
+        "Short Cut": [
+          "Shortcut"
+        ],
+        "Drain Pipe": [
+          "Drainpipe"
+        ]
+      }
     }
   },
   "engine_needs": [

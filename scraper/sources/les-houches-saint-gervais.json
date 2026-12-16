@@ -4,29 +4,111 @@
   "scope": "Vallée de Chamonix / Pays du Mont-Blanc, Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5993393"],
+  "osmIDs": [
+    "relation/5993393"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
   "kind": "html",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"LES HOUCHES\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "expand": {
+        "TSD MELEZES": [
+          "Mélèzes"
+        ],
+        "TS CROZAT": [
+          "Crozat"
+        ],
+        "TS ECOLE": [
+          "École"
+        ],
+        "TS SCHUSS DES DAMES": [
+          "Schuss des Dames"
+        ],
+        "TS VOZA-PRARION": [
+          "Voza-Prarion"
+        ],
+        "TK GRANDS BOIS": [
+          "Grands Bois"
+        ],
+        "TK MONT-BLANC": [
+          "Mont Blanc"
+        ],
+        "TK PLANCERTS": [
+          "Plancerts"
+        ],
+        "TLC COL DE VOZA": [
+          "Col de Voza"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"LES HOUCHES\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "expand": {
+        "CHAMOIS.": [
+          "Chamois"
+        ],
+        "FONTAINE": [
+          "Fontaines"
+        ],
+        "MUR EPINES SUPERIEUR": [
+          "Mur des Épines Supérieur"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

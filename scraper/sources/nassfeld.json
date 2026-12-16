@@ -4,27 +4,178 @@
   "scope": "Nassfeld-Pressegger See, Kärnten, Österreich — Hermagor, Tröpolach, Sonnleitn, Nassfeld",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/29463355"],
+  "osmIDs": [
+    "way/29463355"
+  ],
   "url": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Anlagen",
   "pistes_url": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Pisten",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,it;q=0.7,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,it;q=0.7,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "#allLift tr:has(span.table-facilities__lift-icon)",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:nth-child(5) span.status", "@class"],
-      "open": ["status-open"],
-      "closed": ["status-closed"],
-      "skip": "^Weissensee"
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(5) span.status",
+        "@class"
+      ],
+      "open": [
+        "status-open"
+      ],
+      "closed": [
+        "status-closed"
+      ],
+      "skip": "^Weissensee",
+      "expand": {
+        "4er-SB FIS-Bahn": [
+          "4er-SB FIS"
+        ],
+        "6er-SB Garnitzenbahn I 'La Prima'": [
+          "6er-SB Garnitzen I \"La Prima\""
+        ],
+        "6er-SB Garnitzenbahn II 'La Perla'": [
+          "6er-SB Garnitzen II \"La Perla\""
+        ],
+        "6er-SB Mössernbahn 'Warm up'": [
+          "6er Mössernbahn"
+        ],
+        "6er-SB Rudnigsattelbahn": [
+          "Rudnigsattelbahn"
+        ],
+        "4er-SB Sonnleitnbahn": [
+          "Sonnleitn-4er-Sesselbahn"
+        ],
+        "6er-SB Tröglbahn": [
+          "Trögl-6er-Sesselbahn"
+        ],
+        "Skischullift Tressdorfer Alm (nur für Skischulbetrieb)": [
+          "Skischullift Tressdorfer Alm"
+        ],
+        "6er-SB Madritschenbahn": [
+          "Madritschen"
+        ]
+      }
     },
     "pistes": {
       "rows": "#allSlopes tr:has(td:nth-child(6))",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:nth-child(5) span.status", "@class"],
-      "kind": ["td:nth-child(1) span.status", "@aria-label"],
-      "open": ["status-open"],
-      "closed": ["status-closed"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(5) span.status",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(1) span.status",
+        "@aria-label"
+      ],
+      "open": [
+        "status-open"
+      ],
+      "closed": [
+        "status-closed"
+      ],
+      "expand": {
+        "FIS-Abfahrt (1)": [
+          "FIS-Abfahrt"
+        ],
+        "Wulfenia-Abfahrt (2)": [
+          "Wulfenia-Abfahrt"
+        ],
+        "Märchenwiesen Abfahrt (2a)": [
+          "Märchenwiese-Abfahrt"
+        ],
+        "Watschiger-Alm-Abfahrt (3)": [
+          "Watschiger-Alm-Abfahrt"
+        ],
+        "Familien-Abfahrt (4)": [
+          "Familien-Abfahrt"
+        ],
+        "Felsenköpfel-Abfahrt (6)": [
+          "Felsenköpfel-Abfahrt"
+        ],
+        "Garnitzen-Alm-Abfahrt (7)": [
+          "Garnitzen-Alm-Abfahrt"
+        ],
+        "Pontebbana (8)": [
+          "Pontebbana"
+        ],
+        "Krone-Abfahrt (9)": [
+          "Krone-Abfahrt"
+        ],
+        "Kanonenrohr-Abfahrt (21)": [
+          "Kanonenrohr-Abfahrt"
+        ],
+        "Lärchenboden-Abfahrt (23)": [
+          "Lärchenboden-Abfahrt"
+        ],
+        "Verbindungsabfahrt-Lärchenboden (24)": [
+          "Verbindungsabfahrt-Lärchenboden"
+        ],
+        "Schwefelbodenabfahrt (25)": [
+          "Schwefelbodenabfahrt"
+        ],
+        "Dreierliftabfahrt (27)": [
+          "Dreierliftabfahrt"
+        ],
+        "Strohsack-Abfahrt (28)": [
+          "Strohsack-Abfahrt"
+        ],
+        "Tröglabfahrt (40)": [
+          "Tröglabfahrt"
+        ],
+        "Millennium-Abfahrt (45)": [
+          "Millennium-Abfahrt"
+        ],
+        "Skiweg-Tressdorfer Alm (46)": [
+          "Bobo-Skiweg Tressdorfer Alm"
+        ],
+        "Tressdorfer-Alm-Abfahrt (50)": [
+          "Tressdorfer Alm-Abfahrt"
+        ],
+        "Leitern-Abfahrt (51)": [
+          "Leitern-Abfahrt"
+        ],
+        "Tressdorfer-Alm-Übungswiese (55)": [
+          "Tressdorfer-Alm-Übungswiese"
+        ],
+        "Übungsgelände Tressdorfer Alm (57)": [
+          "Tressdorfer-Alm-Übungsgelände"
+        ],
+        "Kammabfahrt (60)": [
+          "Kammabfahrt"
+        ],
+        "Scheibelbodenabfahrt (63)": [
+          "Scheibelbodenabfahrt"
+        ],
+        "Skiweg Lockstanalm (64)": [
+          "Bobo-Skiweg Lockstanalm"
+        ],
+        "Sattelabfahrt (65)": [
+          "Sattelabfahrt"
+        ],
+        "Schnittlauchkofel-Abfahrt (70)": [
+          "Schnittlauchkofel-Abfahrt"
+        ],
+        "Skiweg Rastl (71)": [
+          "Bobo-Skiweg Rastl"
+        ],
+        "Trogkofelabfahrt (75)": [
+          "Trogkofelabfahrt"
+        ],
+        "Zweikofel-Abfahrt (77)": [
+          "Zweikofel-Abfahrt"
+        ],
+        "Skiweg Zweikofel (78)": [
+          "Bobo-Skiweg Zweikofel"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Nassfeld Bergbahnen GmbH (nassfeld.at)",

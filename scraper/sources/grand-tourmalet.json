@@ -27,7 +27,87 @@
       ],
       "unknown": [
         "in_prevision"
-      ]
+      ],
+      "expand": {
+        "TC Tournaboup": [
+          "Tournaboup"
+        ],
+        "TSD Caoubère": [
+          "Caoubère"
+        ],
+        "TSD Tourmalet": [
+          "Tourmalet"
+        ],
+        "TS Castillon": [
+          "Castillon"
+        ],
+        "TS Piquette": [
+          "Piquette"
+        ],
+        "TK Campana": [
+          "Campana"
+        ],
+        "TK Etoile 1 - 2": [
+          "Étoile 1",
+          "Étoile 2"
+        ],
+        "TK Toue": [
+          "Toue"
+        ],
+        "Tapis Laquette": [
+          "Laquette"
+        ],
+        "TPH Pic du Midi": [
+          "Pic du Midi 1",
+          "Pic du Midi 2"
+        ],
+        "TSD Espade": [
+          "Espade"
+        ],
+        "TSD Pourteilh": [
+          "Pourteilh"
+        ],
+        "TS 4 Termes": [
+          "Quatre Termes"
+        ],
+        "TS Adour": [
+          "Adour"
+        ],
+        "TS Béarnais": [
+          "Béarnais"
+        ],
+        "TS Chapelle": [
+          "Chapelle"
+        ],
+        "TS Panoramic": [
+          "Panoramic"
+        ],
+        "TS Sapins": [
+          "Sapins"
+        ],
+        "TS Sud": [
+          "Sud"
+        ],
+        "TK Baby": [
+          "Baby 1",
+          "Baby 2"
+        ],
+        "TK Carrières": [
+          "Carrières"
+        ],
+        "TK Cortail": [
+          "Cortail"
+        ],
+        "TK Turon 1": [
+          "Turon 1"
+        ],
+        "Tapis Tremplin": [
+          "Tremplin"
+        ],
+        "Tapis Turon 2": [
+          "Turon 2"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"sector\\\\\":\\\\\"[^\\\\\"]*\\\\\",\\\\\"status\\\\\":\\\\\"(?P<status>[A-Z_]+)\\\\\",\\\\\"difficulty\\\\\":\\\\\"(?P<kind>[A-Z]+)\\\\\",\\\\\"type\\\\\":\\\\\"DOWNHILL\\\\\"",
@@ -41,7 +121,12 @@
       ],
       "unknown": [
         "in_prevision"
-      ]
+      ],
+      "expand": {
+        "Vallée des Indiens": [
+          "Valleé des Indianes"
+        ]
+      }
     },
     "updated": {
       "selector": "div.relative.w-full.z-10 span.whitespace-nowrap",

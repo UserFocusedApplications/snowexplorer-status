@@ -4,27 +4,156 @@
   "scope": "Branäs, Värmland, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1274870476"],
+  "osmIDs": [
+    "way/1274870476"
+  ],
   "url": "https://www.branas.se/skidakning-i-branas/backar-och-vader/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": "table.slopes-table--lifts tr[data-openess]",
       "name": ".bold-text",
-      "status": ["td:last-child", "text"],
-      "kind": ["td.slopes-table--description", "text"],
-      "open": ["Öppen"],
-      "closed": ["Stängd", "Tekniskt fel"],
-      "unknown": ["Prognos", "Öppnar"]
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "kind": [
+        "td.slopes-table--description",
+        "text"
+      ],
+      "open": [
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd",
+        "Tekniskt fel"
+      ],
+      "unknown": [
+        "Prognos",
+        "Öppnar"
+      ],
+      "expand": {
+        "A. Parkliften": [
+          "Parkliften"
+        ],
+        "B. Motvinden": [
+          "Motvinden"
+        ],
+        "C. Medvinden": [
+          "Medvinden"
+        ],
+        "D. Solliften": [
+          "Solliften"
+        ],
+        "E1. Loliften 1": [
+          "Loliften 1"
+        ],
+        "E2. Loliften 2": [
+          "Loliften 2"
+        ],
+        "F. Björnbusen": [
+          "Björnbusen"
+        ],
+        "G1. Björnbusan 1": [
+          "Björnbusan 1"
+        ],
+        "G2. Björnbusan 2": [
+          "Björnbusan 2"
+        ],
+        "H1. Björnliften 1": [
+          "Björnliften 1"
+        ],
+        "H2. Björnliften 2": [
+          "Björnliften 2"
+        ],
+        "I. Lilla Björn": [
+          "Lilla Björn"
+        ],
+        "J. Stora Knappen": [
+          "Stora Knappen"
+        ],
+        "K. Sjöexpressen": [
+          "Sjöexpressen"
+        ],
+        "L. Västersjöliften": [
+          "Västersjöliften"
+        ],
+        "M. Istappen": [
+          "Istappen"
+        ],
+        "N. Snöflingan": [
+          "Snöflingan"
+        ],
+        "O. Pingvinen": [
+          "Pingvinen"
+        ],
+        "P. Gondolen": [
+          "Gondolen"
+        ],
+        "Q. Kotten": [
+          "Kotten"
+        ],
+        "R. Amundsliften": [
+          "Amundsliften"
+        ],
+        "S. Toppexpressen": [
+          "Toppexpressen"
+        ],
+        "T. Snöelvan": [
+          "Snöelvan"
+        ],
+        "U. Strömmen": [
+          "Strömmen"
+        ],
+        "V. Nötknappen 1": [
+          "Nötknappen 1"
+        ],
+        "W. Nötknappen 2": [
+          "Nötknappen 2"
+        ],
+        "X1. Korpliften": [
+          "Korpliften"
+        ],
+        "X2. Bäverbandet": [
+          "Bäverbandet"
+        ],
+        "X3. Solbandet": [
+          "Solbandet"
+        ],
+        "X4. Lobandet": [
+          "Lobandet"
+        ],
+        "X5. Rävbandet": [
+          "Rävenbandet"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.slopes-table--slopes tr[data-openess]",
       "name": ".bold-text",
-      "status": ["td:last-child", "text"],
-      "open": ["Öppen"],
-      "closed": ["Stängd", "Tekniskt fel"],
-      "unknown": ["Prognos", "Öppnar"]
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "open": [
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd",
+        "Tekniskt fel"
+      ],
+      "unknown": [
+        "Prognos",
+        "Öppnar"
+      ],
+      "expand": {
+        "Ovansjöbacken": [
+          "Ovansjöbacken (SIA Funslope)"
+        ]
+      }
     }
   },
   "license": "Branäs – lift- och backstatus",

@@ -66,5 +66,118 @@
     }
   ],
   "license": "Skiliftkarussell Winterberg, Lift- und Pisteninfo (Betreibermeldung über intermaps)",
-  "notes": "Zwei Quellen desselben Betreibers. Lifte: die eigene Lift- und Pisteninfo, serverseitig vom TYPO3-Plugin npt3intermaps aus den intermaps-Daten gerendert — kein JavaScript nötig. Eine Zeile je Anlage (tr.npt3intermaps-lift-table__lift), Status als Icon-Text 'Lift in Betrieb' / 'Lift nicht in Betrieb' in Spalte 6, Name im <strong> der Spalte 2 (der Text daneben ist eine Betreibernotiz wie 'Samstag und Sonntag geöffnet!' und darf nicht mitgelesen werden). Die Gebietsüberschriften (Winterberg, Neuastenberg, Altastenberg, Sahnehang, Ruhrquelle) tragen die Klasse nicht und fallen heraus; zwei Shuttelbus-Zeilen (data-type lift-type-bus) fliegen per skip raus. Die Liste führt auch Rodellifte, Förderbänder und den Alpin Coaster, weil der Betreiber sie dort führt — daher 46 Zeilen gegen 36 Lifte aus der OSM-Zuordnung; nicht korrigiert, es ist die Betreiberliste. Pisten: nur die Karte veröffentlicht Einzelstatus, die Seite selbst nennt bloss die Summe ('17,35 km Offene Pisten'). Der intermaps-Feed /winterberg/data (den die Panoramakarte selbst lädt) liefert 66 Abfahrten mit open/closed und der Schwierigkeit in popup.difficulty. Er enthält 43 der 46 Lifte — es fehlen der Alpin Coaster und die beiden Anlagen im Ruhrquelle-Areal (Zauberteppich, Sessellift) —, deshalb kommen die Lifte aus der Seite und nur die Pisten aus dem Feed. Weil der Lifte-die-Pisten-Status in derselben Saison auseinanderlaufen können, ist die Pistenliste als eigener Teil geführt. Einschränkung: kind=parts verwirft den Betreiber-Zeitstempel, obwohl der HTML-Teil 'Stand: TT.MM.JJJJ HH:MM Uhr' liest."
+  "notes": "Zwei Quellen desselben Betreibers. Lifte: die eigene Lift- und Pisteninfo, serverseitig vom TYPO3-Plugin npt3intermaps aus den intermaps-Daten gerendert — kein JavaScript nötig. Eine Zeile je Anlage (tr.npt3intermaps-lift-table__lift), Status als Icon-Text 'Lift in Betrieb' / 'Lift nicht in Betrieb' in Spalte 6, Name im <strong> der Spalte 2 (der Text daneben ist eine Betreibernotiz wie 'Samstag und Sonntag geöffnet!' und darf nicht mitgelesen werden). Die Gebietsüberschriften (Winterberg, Neuastenberg, Altastenberg, Sahnehang, Ruhrquelle) tragen die Klasse nicht und fallen heraus; zwei Shuttelbus-Zeilen (data-type lift-type-bus) fliegen per skip raus. Die Liste führt auch Rodellifte, Förderbänder und den Alpin Coaster, weil der Betreiber sie dort führt — daher 46 Zeilen gegen 36 Lifte aus der OSM-Zuordnung; nicht korrigiert, es ist die Betreiberliste. Pisten: nur die Karte veröffentlicht Einzelstatus, die Seite selbst nennt bloss die Summe ('17,35 km Offene Pisten'). Der intermaps-Feed /winterberg/data (den die Panoramakarte selbst lädt) liefert 66 Abfahrten mit open/closed und der Schwierigkeit in popup.difficulty. Er enthält 43 der 46 Lifte — es fehlen der Alpin Coaster und die beiden Anlagen im Ruhrquelle-Areal (Zauberteppich, Sessellift) —, deshalb kommen die Lifte aus der Seite und nur die Pisten aus dem Feed. Weil der Lifte-die-Pisten-Status in derselben Saison auseinanderlaufen können, ist die Pistenliste als eigener Teil geführt. Einschränkung: kind=parts verwirft den Betreiber-Zeitstempel, obwohl der HTML-Teil 'Stand: TT.MM.JJJJ HH:MM Uhr' liest.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Poppenberg I": [
+          "Poppenberg 1"
+        ],
+        "Brembergkopf I": [
+          "Brembergkopf 1"
+        ],
+        "Förderband Poppenberg II": [
+          "Poppenberg 2"
+        ],
+        "Förderb. Schneewittchen": [
+          "Förderband Schneewittchen"
+        ],
+        "St. Georg Schanze": [
+          "St Georg Schanze"
+        ],
+        "Brembergkopf II": [
+          "Brembergkopf 2"
+        ],
+        "Nordhang": [
+          "13 - Nordhanglift"
+        ],
+        "Übungslifte Herrloh II": [
+          "Übungslift Herrloh II"
+        ],
+        "Übungslifte Herrloh III": [
+          "Übungslift Herrloh III"
+        ],
+        "Osthang Sesselbahn": [
+          "Panorama-Sesselbahn Osthang"
+        ],
+        "Kapellenhang": [
+          "Kapellenbahn"
+        ],
+        "Zauberteppich Sahnehang": [
+          "Sahnehang"
+        ]
+      },
+      "skip": "^(?:Sessellift)$"
+    },
+    "pistes": {
+      "expand": {
+        "St. Georg Schanze I": [
+          "St. Georg Schanze"
+        ],
+        "St. Georg Schanze II": [
+          "St.-Georg-Schanze"
+        ],
+        "Käppchen": [
+          "Käppchenhang"
+        ],
+        "Schneewittchen": [
+          "Schneewittchenhang"
+        ],
+        "00 Funpark": [
+          "Funpark"
+        ],
+        "Osthang - Kanonenrohr": [
+          "1 - Osthang Kanonenrohr"
+        ],
+        "Westfalenhang I": [
+          "2 - Westfalenhang I"
+        ],
+        "Westhang": [
+          "11 - Westhang"
+        ],
+        "Westhang - Dorfabfahrt": [
+          "12 - Westhang Dorfabfahrt"
+        ],
+        "Tenne - Steilhang": [
+          "13 - Tenne Steilhang"
+        ],
+        "Tenne - Kinder-Übungshang": [
+          "14 - Tenne Übungshang"
+        ],
+        "Osthang - Steilhang": [
+          "2 - Osthang Steilabfahrt"
+        ],
+        "Talabfahrt": [
+          "11 - Talabfahrt"
+        ],
+        "FIS-Slalom-Abfahrt": [
+          "3 - FIS-Slalom-Abfahrt"
+        ],
+        "Osthang": [
+          "1 - Osthang"
+        ],
+        "Westfalenhang II": [
+          "5 - Westfalenhang II"
+        ],
+        "Schanzenhang": [
+          "5 - Osthang - Schanzenhang"
+        ],
+        "Brüchetalhang": [
+          "6a - Brüchetalhang"
+        ],
+        "Obere Postwiese": [
+          "7 - Obere Postwiese"
+        ],
+        "Kapellenhang": [
+          "8 - Kapellenhang"
+        ],
+        "Steilhang": [
+          "9 - Steilhang"
+        ],
+        "Untere Postwiese": [
+          "9 - Untere Postwiese"
+        ]
+      }
+    }
+  }
 }

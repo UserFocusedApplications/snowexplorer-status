@@ -1,28 +1,35 @@
 {
- "id": "les-breuleux",
- "name": "Les Breuleux",
- "osmIDs": [
-  "relation/19435956"
- ],
- "url": "https://telebreuleux.ch/?lang=de",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(1)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(2)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Les Breuleux — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://telebreuleux.ch/?lang=de. 3 Statuszeilen, 1 Namensueberdeckung."
+  "id": "les-breuleux",
+  "name": "Les Breuleux",
+  "osmIDs": [
+    "relation/19435956"
+  ],
+  "url": "https://telebreuleux.ch/?lang=de",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "expand": {
+        "Babylift & Télébob": [
+          "Babylift",
+          "Télébob"
+        ]
+      },
+      "skip": "^(?:Skilift)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Les Breuleux — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://telebreuleux.ch/?lang=de. 3 Statuszeilen, 1 Namensueberdeckung."
 }

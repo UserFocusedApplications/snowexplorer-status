@@ -1,68 +1,114 @@
 {
- "id": "sulden",
- "name": "Sulden",
- "osmIDs": [
-  "relation/11683931"
- ],
- "url": "https://winter.intermaps.com/sulden/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "sulden",
+  "name": "Sulden",
+  "osmIDs": [
+    "relation/11683931"
+  ],
+  "url": "https://winter.intermaps.com/sulden/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Sulden — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget unter winter.intermaps.com/sulden/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 11 Lifte, 22 Pisten, 2 Namensüberdeckung mit OSM."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "Madritsch": [
+          "Madritsch - Madriccio"
+        ],
+        "Seilbahn Sekt. II": [
+          "Seilbahn Sulden - Funivia Solda II"
+        ],
+        "Seilbahn Sekt. I": [
+          "Seilbahn Sulden - Funivia Solda I"
+        ],
+        "Schöntauf I": [
+          "Schöntauf I - Beltovo I"
+        ],
+        "Schöntauf II": [
+          "Schöntauf II - Beltovo II"
+        ],
+        "Sessellift Langenstein": [
+          "Langenstein - Orso"
+        ],
+        "Kabinenbahn Kanzel": [
+          "Kanzel - Pulpito"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "1a Madritsch": [
+          "1a"
+        ],
+        "1 Madritsch": [
+          "1"
+        ],
+        "2 Madritsch": [
+          "2"
+        ],
+        "1b Talabfahrt": [
+          "1b"
+        ],
+        "13 Zayabfahrt": [
+          "Zayabfahrt"
+        ],
+        "10 Langenstein": [
+          "10"
+        ],
+        "14 Des Alpes 1": [
+          "14"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Sulden — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget unter winter.intermaps.com/sulden/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 11 Lifte, 22 Pisten, 2 Namensüberdeckung mit OSM."
 }

@@ -1,34 +1,45 @@
 {
- "id": "brunni-holzegg-rotenflue",
- "name": "Brunni-Holzegg-Rotenflue",
- "osmIDs": [
-  "way/601236124"
- ],
- "url": "https://www.mythenregion.ch/winter/info/anlagenbericht/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de-CH,de;q=0.9,en;q=0.5"
- },
- "extract": {
-  "lifts": {
-   "rows": "table.report:has(td.icon-gondola) tr",
-   "name": [
-    "td",
-    "text"
-   ],
-   "status": [
-    "td",
-    "@class"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Mythenregion — Anlagen- & Pistenbericht (Betreiberbericht)",
- "notes": "mythenregion.ch/winter/info/anlagenbericht: Tabelle table.report mit 17 Anlagen-Zeilen, Status als Klasse der td (open/closed) plus Icon-Klasse (icon-gondola, icon-ropeway ...). Die vielen weiteren report-Tabellen (Park, Schlittelweg, Langlauf, Wandern, Gastronomie, Skischule) werden bewusst nicht gelesen; die Anlagentabelle wird über td.icon-gondola erkannt. Keine Pistentabelle auf der Seite (Pistenstatus nur als Summe '7 von 17 offen'). Status ueber status=['', '@class'] (status_attr='class' liefert eine AttributeValueList und wuerde brechen)."
+  "id": "brunni-holzegg-rotenflue",
+  "name": "Brunni-Holzegg-Rotenflue",
+  "osmIDs": [
+    "way/601236124"
+  ],
+  "url": "https://www.mythenregion.ch/winter/info/anlagenbericht/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "table.report:has(td.icon-gondola) tr",
+      "name": [
+        "td",
+        "text"
+      ],
+      "status": [
+        "td",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Rotenfluebahn (Rickenbach – Rotenflue)": [
+          "Rotenfluebahn"
+        ],
+        "Luftseilbahn Brunni – Holzegg": [
+          "Brunni-Holzegg"
+        ],
+        "Stägleren – Rotenflue": [
+          "Stägleren-Rotenfluh"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mythenregion — Anlagen- & Pistenbericht (Betreiberbericht)",
+  "notes": "mythenregion.ch/winter/info/anlagenbericht: Tabelle table.report mit 17 Anlagen-Zeilen, Status als Klasse der td (open/closed) plus Icon-Klasse (icon-gondola, icon-ropeway ...). Die vielen weiteren report-Tabellen (Park, Schlittelweg, Langlauf, Wandern, Gastronomie, Skischule) werden bewusst nicht gelesen; die Anlagentabelle wird über td.icon-gondola erkannt. Keine Pistentabelle auf der Seite (Pistenstatus nur als Summe '7 von 17 offen'). Status ueber status=['', '@class'] (status_attr='class' liefert eine AttributeValueList und wuerde brechen)."
 }

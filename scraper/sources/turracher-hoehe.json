@@ -4,26 +4,143 @@
   "scope": "Steiermark/Kärnten, Österreich — Turracher Höhe Seilbahnen",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/341903564"],
+  "osmIDs": [
+    "way/341903564"
+  ],
   "url": "https://turracherhoehe.at/de/winter/bahnen-und-pisten",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table tr",
-      "context": {"selector": "h2", "contains": "Bahnen & Lifte"},
-      "name": ["td:first-child span:last-child", "text"],
-      "status": ["td:last-child", "text"],
-      "open": ["offen"],
-      "closed": ["geschlossen"]
+      "context": {
+        "selector": "h2",
+        "contains": "Bahnen & Lifte"
+      },
+      "name": [
+        "td:first-child span:last-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
     },
     "pistes": {
       "rows": "table tr",
-      "context": {"selector": "h2", "contains": "Skipisten"},
-      "name": ["td:first-child span:last-child", "text"],
-      "status": ["td:last-child", "text"],
-      "open": ["offen"],
-      "closed": ["geschlossen"]
+      "context": {
+        "selector": "h2",
+        "contains": "Skipisten"
+      },
+      "name": [
+        "td:first-child span:last-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child",
+        "text"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "1 Kornockabfahrt": [
+          "1 - Kornock"
+        ],
+        "2 Hirschkogelabfahrt": [
+          "2 - Hirschkogel"
+        ],
+        "3 Pauliabfahrt": [
+          "3 - Pauli"
+        ],
+        "4 MAPAKI Familienabfahrt": [
+          "4- Mapaki"
+        ],
+        "5 Engländerabfahrt": [
+          "5 - Engländer"
+        ],
+        "8 Alibi - für Panoramabahn": [
+          "8 - Alibi"
+        ],
+        "9 Abfahrt Hüttenexpress": [
+          "9 - Abfahrt Hüttenexpress"
+        ],
+        "10 Kornock Steilhang - Skiroute": [
+          "10 - Kornock Steilhang - Skiroute"
+        ],
+        "11 Kornock Schuss": [
+          "11 - Kornock-schuss"
+        ],
+        "12 Panoramaabfahrt": [
+          "12 - Panoramaabfahrt"
+        ],
+        "13 Ländereckabfahrt": [
+          "13 - Landereck"
+        ],
+        "14 Schafalmabfahrt": [
+          "14 - Schafalm"
+        ],
+        "15 Schafnase": [
+          "Schafnase"
+        ],
+        "17 Lampelabfahrt": [
+          "17 - Lampelabfahrt"
+        ],
+        "18 Märchenwaldabfahrt": [
+          "18 - Märchenwald"
+        ],
+        "19 Zirbenwaldabfahrt": [
+          "19 - Zirbenwald"
+        ],
+        "20 FIS - Abfahrt": [
+          "20 - FIS"
+        ],
+        "21 Eisenhutabfahrt": [
+          "21 - Eisenhut"
+        ],
+        "22 Seitensprung": [
+          "Seitensprung"
+        ],
+        "23 Schwarzseeabfahrt": [
+          "23 - Schwarzseeabfahrt"
+        ],
+        "24 Weitentalabfahrt": [
+          "24 - Weitentalabfahrt"
+        ],
+        "25 Abfahrt Sonnenbahn": [
+          "25 - Abfahrt Sonnenbahn"
+        ],
+        "26 Wildkopfabfahrt": [
+          "26 - Wildkopf"
+        ],
+        "27 Skiweg zum Wildkopflift": [
+          "27 - Skiweg zum Wildkopflift"
+        ],
+        "31 Skiweg zur Turrachbahn": [
+          "31 - Skiweg zur Turrachbahn"
+        ],
+        "32 Skiweg zur Sonnenbahn": [
+          "32 - Skiweg zur Sonnenbahn"
+        ],
+        "34 Adrenalin - Skiroute": [
+          "Adrenalin"
+        ],
+        "35 Direttissima": [
+          "35 - Direttissima"
+        ],
+        "36 Alibi für Seitensprung": [
+          "36 - Alibi"
+        ]
+      }
     }
   },
   "license": "Turracher Höhe Seilbahnen — Bahnen & Pisten (tagesaktuell)",

@@ -4,18 +4,48 @@
   "scope": "Wisconsin, USA — Elkhorn (Walworth County)",
   "country": "us",
   "timezone": "America/Chicago",
-  "osmIDs": ["way/758644690"],
+  "osmIDs": [
+    "way/758644690"
+  ],
   "url": "https://www.alpinevalleyresort.com/snow-report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": "p.slope-access-name",
-      "name": ["strong", "text", "^(.*?):?$"],
-      "status": ["", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "opens",
+        "scheduled",
+        "on hold",
+        "delayed",
+        "tbd"
+      ],
+      "expand": {
+        "EZ Rider": [
+          "E-Z Rider"
+        ],
+        "First Adventure": [
+          "First Adventure Chair"
+        ]
+      }
     }
   },
   "license": "Alpine Valley Resort's own Snow Report",

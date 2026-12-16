@@ -4,30 +4,170 @@
   "scope": "Hautes-Alpes, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/1137686002"],
+  "osmIDs": [
+    "way/1137686002"
+  ],
   "url": "https://pass.orcieres.com/fr/ouverture",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".m_ListLift .m_InfoLiveList_line",
-      "name": [".a_ContentDigisnowAsset_name", "text"],
-      "status": [".a_OpeningStatusIcon", "@class"],
-      "open": ["openingstatusicon-open"],
-      "closed": ["openingstatusicon-close"],
-      "unknown": ["openingstatusicon-pending"],
-      "context": { "within": ".o_DomainInfoLive", "contains": "ORCIERES MERLETTE" }
+      "name": [
+        ".a_ContentDigisnowAsset_name",
+        "text"
+      ],
+      "status": [
+        ".a_OpeningStatusIcon",
+        "@class"
+      ],
+      "open": [
+        "openingstatusicon-open"
+      ],
+      "closed": [
+        "openingstatusicon-close"
+      ],
+      "unknown": [
+        "openingstatusicon-pending"
+      ],
+      "context": {
+        "within": ".o_DomainInfoLive",
+        "contains": "ORCIERES MERLETTE"
+      },
+      "expand": {
+        "TAPIS ESF": [
+          "ESF"
+        ],
+        "TAPIS DU CLOT": [
+          "Clot"
+        ],
+        "TK SNOW PARK": [
+          "Snowpark"
+        ],
+        "TSD DE LA MUANDE": [
+          "Muande"
+        ],
+        "TS DU SOLEIL": [
+          "Soleil"
+        ],
+        "TK DES MARCHES": [
+          "Les Marches"
+        ],
+        "TS GNOUROU": [
+          "Gnourou"
+        ],
+        "TSD DES ESTARIS": [
+          "Estaris"
+        ],
+        "TK DU TORRENT": [
+          "Torrent"
+        ],
+        "TMX DROUVET 1": [
+          "Drouvet 1"
+        ],
+        "TMX DROUVET 2": [
+          "Drouvet 2"
+        ],
+        "TK CHARPENET": [
+          "Charpenet"
+        ],
+        "TAPIS ETOILE": [
+          "Tapis de l'Étoile"
+        ],
+        "TK SCHUSSEIS 1": [
+          "Schusseis 1"
+        ],
+        "TK SCHUSSEIS 2": [
+          "Schusseis 2"
+        ],
+        "TK DE MEOLLION 1": [
+          "Meollion 1"
+        ],
+        "TK DE MEOLLION 2": [
+          "Meollion 2"
+        ],
+        "TK BOTTE CROZE": [
+          "Botte Croze"
+        ],
+        "TK TRAIT D' UNION": [
+          "Trait d'Union"
+        ],
+        "TMX ROCHEROUSSE": [
+          "Telemix de Rocherousse"
+        ],
+        "TS CROZE DES HOMMES": [
+          "Croze des Hommes"
+        ],
+        "TK DE MANROUSE": [
+          "Manrouse"
+        ],
+        "TAPIS LUTIN": [
+          "Lutins"
+        ],
+        "TK ROCHER": [
+          "Rocher"
+        ]
+      }
     },
     "pistes": {
       "rows": ".m_ListSlope .m_InfoLiveList_line",
-      "name": [".a_ContentDigisnowAsset_name", "text"],
-      "status": [".a_OpeningStatusIcon", "@class"],
-      "kind": [".a_DifficultyIcon", "@title"],
-      "open": ["openingstatusicon-open"],
-      "closed": ["openingstatusicon-close"],
-      "unknown": ["openingstatusicon-pending"],
+      "name": [
+        ".a_ContentDigisnowAsset_name",
+        "text"
+      ],
+      "status": [
+        ".a_OpeningStatusIcon",
+        "@class"
+      ],
+      "kind": [
+        ".a_DifficultyIcon",
+        "@title"
+      ],
+      "open": [
+        "openingstatusicon-open"
+      ],
+      "closed": [
+        "openingstatusicon-close"
+      ],
+      "unknown": [
+        "openingstatusicon-pending"
+      ],
       "skip": "^(LUGE .*|JARDIN|PIOUPIOU|SNOW PARK XS|ZONE BLEUE S MOYEN|ZONE ROUGE M DIFFICILE|BOARDERCROSS XS)$",
-      "context": { "within": ".o_DomainInfoLive", "contains": "ORCIERES MERLETTE" }
+      "context": {
+        "within": ".o_DomainInfoLive",
+        "contains": "ORCIERES MERLETTE"
+      },
+      "expand": {
+        "CAMILE RICOU": [
+          "Camille Ricou"
+        ],
+        "JARTOUX": [
+          "Les Vallons Jartoux"
+        ],
+        "GNOUROU": [
+          "Piste du Gnourou"
+        ],
+        "JALABRES": [
+          "Les Jalabres"
+        ],
+        "PY MARTY": [
+          "Py-Marty"
+        ],
+        "MEOLLION": [
+          "Le Méollion"
+        ],
+        "MARMOTTE": [
+          "La Marmotte"
+        ],
+        "LES BANIOLS": [
+          "Baniols"
+        ],
+        "MANROUSE": [
+          "Manrousse"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

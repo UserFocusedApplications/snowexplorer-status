@@ -4,17 +4,77 @@
   "scope": "Dolomiten, Italien — Südtirol (Corvara, Colfosco, La Villa, San Cassiano, Badia)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/12342024"],
+  "osmIDs": [
+    "relation/12342024"
+  ],
   "url": "https://www.altabadia.org/it/mappa-piste-alta-badia/impianti-alta-badia",
   "kind": "parts",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "pistes": {
       "rows": "tr.f_entity-element",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(1) svg", "@class"],
-      "open": ["icon-checked-circle"],
-      "closed": ["icon-not-checked-circle"]
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) svg",
+        "@class"
+      ],
+      "open": [
+        "icon-checked-circle"
+      ],
+      "closed": [
+        "icon-not-checked-circle"
+      ],
+      "expand": {
+        "Col Alt 4 1/2": [
+          "Col Alt 4½"
+        ],
+        "Crep de Munt - Boé": [
+          "Crep de Mont - Boè"
+        ],
+        "La Brancia - n.15": [
+          "La Brancia 15"
+        ],
+        "Arlara": [
+          "Arlara 1"
+        ],
+        "Seggiovia Pralongiá (Rif. Marmotta - Planac)": [
+          "Seggiovia Pralongià"
+        ],
+        "Seggiovia Pralongiá - Pralongiá II": [
+          "Collegamento Pralongià II - Pralongià I"
+        ],
+        "Collegamento Capanna Nera": [
+          "Capanna Nera"
+        ],
+        "Braia Fraida intermedia - Roby": [
+          "Braia Fraida - Roby"
+        ],
+        "Frara variante dx": [
+          "Frara Variante"
+        ],
+        "Cherz 1": [
+          "Cherz I"
+        ],
+        "Cherz 2": [
+          "Cherz II"
+        ]
+      }
+    },
+    "lifts": {
+      "expand": {
+        "Cherz 1": [
+          "Cherz I"
+        ],
+        "Cherz 2": [
+          "Cherz II"
+        ]
+      },
+      "skip": "^(?:Baby\\ La\\ Crusc\\ facile\\ 51\\ 28\\.11\\.2026\\ \\-\\ 04\\.04\\.2027\\ Baby\\ La\\ Crusc\\ \\-\\ La\\ Crusc\\ 1\\ facile\\ 51\\ 28\\.11\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Crusc\\ 1\\ facile\\ 52\\ 28\\.11\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Crusc\\ 1\\ variante\\ medio\\ 52\\ A\\ 07\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Crusc\\ 1\\ \\-\\ Baby\\ La\\ Crusc\\ facile\\ 52\\ 28\\.11\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Crusc\\ 2\\ facile\\ 53\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ Pradat\\ difficile\\ 45\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Colfosco\\ 1\\ medio\\ 46\\ 09\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Colfosco\\ 2\\ facile\\ 46\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Sodlisia\\ \\-\\ Frara\\ facile\\ 36\\ A\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Forcelles\\ medio\\ 50\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Frara\\ facile\\ 40\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più|Cherz\\ 2\\ medio\\ 31\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Incisa\\ facile\\ 33\\ Variante\\ Sole\\ facile\\ 35\\ Pista\\ del\\ Sole\\ facile\\ 34\\ 17\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Vizza\\ medio\\ 32\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027|Ciampai\\ facile\\ 28\\ 05\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Ciampai\\ \\-\\ La\\ Fraina\\ facile\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Ciampai\\ \\-\\ n\\.\\ 10\\ A\\ facile\\ 10\\ A\\ La\\ Para\\ facile\\ 29\\ 09\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Bordercross\\ La\\ Para\\ facile\\ Pralongiá\\ \\-\\ San\\ Cassiano\\ facile\\ 9\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Armentarola\\ \\-\\ Piz\\ Sorega\\ facile\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Piz\\ Sorega\\ A\\ medio\\ 12\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Piz\\ Sorega\\ B\\ facile\\ 11\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Roby\\ \\-\\ Bamby\\ facile\\ 15\\ 08\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Piz\\ Sorega\\ B\\ \\-\\ Armentarola\\ facile\\ 9\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Codes\\ facile\\ 30\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più|Costes\\ da\\ l'Ega\\ facile\\ 8\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ Alt\\ 4\\ 1/2\\ facile\\ 4\\ 1/2\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ Alt\\ \\-\\ Braia\\ Fraida\\ facile\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ Alt\\ 4\\ medio\\ 4\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Crep\\ De\\ Mont\\ facile\\ 2\\ 09\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Costoratta\\ medio\\ 22\\ A\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Baita\\ \\-\\ Pralongiá\\ valle\\ facile\\ 8\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Brancia\\ \\-\\ Pralongiá\\ II\\ facile\\ 6\\ Pralongiá\\ I\\ facile\\ 31\\ Pralongiá\\ I\\ \\-\\ Arlara\\ medio\\ 5A\\ 21\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Pralongiá\\ II\\ facile\\ 8\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Pralongiá\\ \\-\\ Punta\\ Trieste\\ facile\\ 21B\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più|Crep\\ de\\ Munt\\ \\-\\ Boé\\ facile\\ 35\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Boé\\ \\-\\ Costes\\ da\\ l'Ega\\ facile\\ 25\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Collegamento\\ Piz\\ Arlara\\ \\-\\ Costes\\ da\\ l'Ega\\ facile\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Altin\\ medio\\ 17\\ 05\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Bamby\\ medio\\ 16A\\ 05\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Bamby\\ 2\\ medio\\ 16B\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Braia\\ Fraida\\ \\-\\ Roby\\ facile\\ 20\\ 16\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ d'Altin\\ 1\\ facile\\ Col\\ d'Altin\\ 2\\ facile\\ Doninz\\ \\-\\ Colz\\ facile\\ 25\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Colz\\ \\-\\ Doninz\\ facile\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Doninz\\ facile\\ 26\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più|Frara\\ \\-\\ Sodlisia\\ facile\\ 40\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Frara\\ \\-\\ Val\\ Setus\\ medio\\ 41\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Pezzei\\ facile\\ 37\\ 18\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Frara\\ variante\\ dx\\ facile\\ 40\\ A\\ Sodlisia\\ facile\\ 36\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Stella\\ Alpina\\ facile\\ 49\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Gardena\\ medio\\ 41\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Variante\\ Col\\ Pradat\\ facile\\ 45A\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Stella\\ Alpina\\ variante\\ facile\\ 49\\ A\\ Val\\ Setus\\ medio\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Val\\ Setus\\ \\-\\ Cir\\ facile\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Cherz\\ 1\\ facile\\ 30\\ Carica\\ di\\ più|Gardenaccia\\ B\\ facile\\ 25\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Gardenaccia\\ A\\ medio\\ 26\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Gran\\ Risa\\ Chiusa\\ dal\\ 14/12/2026\\ per\\ Audi\\ Fis\\ Ski\\ World\\ cup\\ difficile\\ 17\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Brancia\\ \\-\\ n\\.15\\ facile\\ 15\\ A\\ 08\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Fraina\\ medio\\ 23\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Pre\\ Dai\\ Corf\\ facile\\ 18\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Roby\\ facile\\ 19\\ Pista\\ di\\ collegamento\\ Bamby\\ \\-\\ Altin\\ facile\\ 24\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Sponata\\ medio\\ 27\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Braia\\ Fraida\\ intermedia\\ \\-\\ Roby\\ facile\\ 20\\ 16\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Biok\\ facile\\ 13\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Biok\\ \\-\\ Saraghes\\ facile\\ 10\\ Carica\\ di\\ più|Seggiovia\\ Pralongiá\\ \\(Rif\\.\\ Marmotta\\ \\-\\ Planac\\)\\ facile\\ 21\\ B\\ Seggiovia\\ Pralongiá\\ \\-\\ Pralongiá\\ II\\ facile\\ 8B\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Vallon\\ difficile\\ 1\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Boé\\ \\-\\ Campolongo\\ medio\\ 22\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ La\\ Brancia\\ 14\\ facile\\ 14\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Punta\\ Trieste\\ \\-\\ La\\ Baita\\ facile\\ 8\\ A\\ Boé\\ variante\\ facile\\ 1\\ A\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Col\\ Alt\\ 5\\ facile\\ 5\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Seggiovia\\ Pralongiá\\ medio\\ 21\\ A\\ P\\.ta\\ Trieste\\ \\-\\ Rif\\.\\ Marmotta\\ medio\\ 21\\ B\\ Borest\\ \\-\\ Costes\\ da\\ l'Ega\\ facile\\ 35\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Collegamento\\ Capanna\\ Nera\\ facile\\ 35\\ 06\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più|Stato\\ Nome\\ Tipo\\ Nr\\.\\ Stagionalità\\ Armentarola\\ medio\\ 1\\ Lagazuoi\\ medio\\ 2\\ Abrusé\\ facile\\ 35\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Arlara\\ facile\\ 5\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Arlara\\ \\-\\ Pralongiá\\ II\\ facile\\ 6A\\ Biok\\ \\-\\ Pralongiá\\ II\\ facile\\ 7\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Boé\\ medio\\ 1\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Boé\\ \\-\\ Costoratta\\ medio\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Boé\\ \\-\\ Crep\\ de\\ Mont\\ medio\\ 2\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Braia\\ Fraida\\ facile\\ 5\\ B\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Braia\\ Fraida\\ \\-\\ Arlara\\ facile\\ 5\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Capanna\\ Nera\\ facile\\ 8\\ 04\\.12\\.2026\\ \\-\\ 04\\.04\\.2027\\ Carica\\ di\\ più)$"
     }
   },
   "parts": [
@@ -31,10 +91,20 @@
       "extract": {
         "lifts": {
           "rows": "tr.f_entity-element",
-          "name": ["td:nth-child(2)", "text"],
-          "status": ["td:nth-child(1) svg", "@class"],
-          "open": ["icon-checked-circle"],
-          "closed": ["icon-not-checked-circle"]
+          "name": [
+            "td:nth-child(2)",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(1) svg",
+            "@class"
+          ],
+          "open": [
+            "icon-checked-circle"
+          ],
+          "closed": [
+            "icon-not-checked-circle"
+          ]
         }
       }
     },

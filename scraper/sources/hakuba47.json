@@ -58,5 +58,26 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 252 (HAKUBA VALLEY Hakuba47 マウンテンリゾート). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 5 Lifte / 23 Pistenzeilen; der Betreiber teilt Kurse in Ober-/Unterteile und fuehrt zusaetzlich mit * markierte Varianten sowie Tree-Riding-Zonen als eigene Pistenzeilen, daher mehr Zeilen als die 8 Kurse der Yukiyama-Uebersicht (6 Lifte); OSM 15 Objekte. Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 252 (HAKUBA VALLEY Hakuba47 マウンテンリゾート). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 5 Lifte / 23 Pistenzeilen; der Betreiber teilt Kurse in Ober-/Unterteile und fuehrt zusaetzlich mit * markierte Varianten sowie Tree-Riding-Zonen als eigene Pistenzeilen, daher mehr Zeilen als die 8 Kurse der Yukiyama-Uebersicht (6 Lifte); OSM 15 Objekte. Stand 14/12/2026.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "ゴンドラLine-8": [
+          "ゴンドラリフトLine8"
+        ],
+        "ペアリフトLine-A.B": [
+          "ペアリフト Line A,B"
+        ],
+        "クワットリフトLine-C": [
+          "クワッドリフト Line C"
+        ],
+        "ペアリフトLine-D": [
+          "ペアリフト Line D"
+        ],
+        "高速ペアリフトLine-E": [
+          "高速ペアリフト Line E"
+        ]
+      }
+    }
+  }
 }

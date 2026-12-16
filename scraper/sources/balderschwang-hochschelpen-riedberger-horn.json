@@ -16,18 +16,110 @@
   "extract": {
     "lifts": {
       "rows": "div.container-lifte table tr",
-      "name": ["td:nth-child(2)", "text", "^(?:\\([^)]*\\)\\s*)?(.+)$"],
-      "status": ["td:nth-child(5)", "text"],
-      "open": ["Geöffnet"],
-      "closed": ["Geschlossen"]
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(?:\\([^)]*\\)\\s*)?(.+)$"
+      ],
+      "status": [
+        "td:nth-child(5)",
+        "text"
+      ],
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "expand": {
+        "A Schelpenbahn": [
+          "Schelpenbahn"
+        ],
+        "B Hochschelpenbahn": [
+          "Hochschelpenbahn"
+        ],
+        "C Schwarzenberglift": [
+          "Schwarzenberglift"
+        ],
+        "D Gelbhansekopflift": [
+          "Gelbhansekopflift"
+        ],
+        "E Riedbergerhornbahn": [
+          "Riedbergerhornbahn"
+        ],
+        "F Höflealplift": [
+          "Höflealplift"
+        ],
+        "G Gschwendlift 1": [
+          "Gschwendlift I"
+        ],
+        "H Gschwendlift 2": [
+          "Gschwendlift II"
+        ],
+        "I Raubachlift": [
+          "Rauhbachlift"
+        ],
+        "J Angerlift": [
+          "Angerlift"
+        ],
+        "K Schwabenhoflift": [
+          "Schwabenhoflift"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.container-pisten table tr",
-      "name": ["td:nth-child(2)", "text", "^(?:\\([^)]*\\)\\s*)?(.+)$"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["Geöffnet"],
-      "closed": ["Geschlossen"]
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^(?:\\([^)]*\\)\\s*)?(.+)$"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "expand": {
+        "1 FIS Standard Strecke": [
+          "1 FIS Standardstrecke"
+        ],
+        "2 Alte Standard - Rennstrecke": [
+          "2 Alte Standard-Rennstrecke"
+        ],
+        "2a Alte Standard - Rennstrecke: Alternative": [
+          "2a Alte Standard-Rennstrecke"
+        ],
+        "5a Familienabfahrt - Gelbhansekreuzabfahrt": [
+          "5a Familienabfahrt"
+        ],
+        "5c Familienabfahrt - Käshüttenabfahrt": [
+          "5c Familienabfahrt"
+        ],
+        "5d Familienabfahrt - Fuchshang": [
+          "5d Familienabfahrt"
+        ],
+        "7 Fuchshang - Rennstrecke": [
+          "7 Fuchshang-Rennstrecke"
+        ],
+        "9 Sonnwiesabfahrt": [
+          "9 Sommwiesabfahrt"
+        ],
+        "11 Schwarzenberg-Abfahrt": [
+          "11 Schwarzenbergabfahrt"
+        ],
+        "14 Skiroute - Offpiste": [
+          "14 Skiroute"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

@@ -66,5 +66,74 @@
     }
   ],
   "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Carezza",
-  "notes": "Carezza (Karersee) über die Dolomiti-Superski-Open-Data-API, derselbe Endpunkt wie gitschberg-jochtal.json. Der Katalog 'ODHActivityPoi?source=dss&tagfilter=and(lifts)|and(slopes)' wird geladen und in der Quelle über Mapping.dss.skiresort_rid=30 auf Carezza gefiltert (Feld Mapping muss dafür in fields stehen). rid 30 enthält die Carezza-Anlagen (Koenig Laurin 1/2, Paolina, Tschein, Franzin, Golf I/II, Hubertus, Nani, Le Pope, Pra di Tori, Tiers, Welschnofen–Frommer Alm) und 30 Skipisten (inkl. Carezza Snowpark und Skiweg Latmoralm, die DSS als slopes führt). IsOpen ist ein Boolean (true/false), daher open [\"1\"], closed [\"0\"]. Am 14/12/2026: 11 von 13 Liften, 24 von 30 Pisten offen. Queue zählt 14 OSM-Objekte, DSS führt 13 Lifte. zero_open_ok für die Sommerpause."
+  "notes": "Carezza (Karersee) über die Dolomiti-Superski-Open-Data-API, derselbe Endpunkt wie gitschberg-jochtal.json. Der Katalog 'ODHActivityPoi?source=dss&tagfilter=and(lifts)|and(slopes)' wird geladen und in der Quelle über Mapping.dss.skiresort_rid=30 auf Carezza gefiltert (Feld Mapping muss dafür in fields stehen). rid 30 enthält die Carezza-Anlagen (Koenig Laurin 1/2, Paolina, Tschein, Franzin, Golf I/II, Hubertus, Nani, Le Pope, Pra di Tori, Tiers, Welschnofen–Frommer Alm) und 30 Skipisten (inkl. Carezza Snowpark und Skiweg Latmoralm, die DSS als slopes führt). IsOpen ist ein Boolean (true/false), daher open [\"1\"], closed [\"0\"]. Am 14/12/2026: 11 von 13 Liften, 24 von 30 Pisten offen. Queue zählt 14 OSM-Objekte, DSS führt 13 Lifte. zero_open_ok für die Sommerpause.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Koenig Laurin 1": [
+          "König Laurin I - Re Laurino I"
+        ],
+        "Koenig Laurin 2": [
+          "König Laurin II - Re Laurino II"
+        ],
+        "Nani": [
+          "Nani Lift"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Franzin": [
+          "40 Franzin"
+        ],
+        "Frommer": [
+          "22 Frommer"
+        ],
+        "Golf": [
+          "43 Golf I",
+          "43A Golf I",
+          "43B Golf II"
+        ],
+        "Hubertus": [
+          "53 Hubertus"
+        ],
+        "König Laurin": [
+          "20 König Laurin"
+        ],
+        "König Laurin - Tierser Seite": [
+          "20 König Laurin - 20 Re Laurino"
+        ],
+        "Latemarwiesen": [
+          "55 Latemarwiesen - 55 Prati di Latemar"
+        ],
+        "Le Pope": [
+          "56 Le Pope"
+        ],
+        "Masarè - Rosengarten": [
+          "44 Masarè"
+        ],
+        "Nani Fun Slope": [
+          "Naniland"
+        ],
+        "Paolina": [
+          "45 Paolina"
+        ],
+        "Pra di Tori": [
+          "54 Pra di Tori"
+        ],
+        "Tschein": [
+          "30 Tschein"
+        ],
+        "Variante Frommer": [
+          "22 Variante Frommer"
+        ],
+        "Variante Tschein": [
+          "30A Verbindung Tschein"
+        ],
+        "Welschnofen Talabfahrt": [
+          "42 Rosengarten"
+        ]
+      }
+    }
+  }
 }

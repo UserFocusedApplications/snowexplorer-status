@@ -4,7 +4,9 @@
   "scope": "Engelberg – Titlis, Obwalden/Bern, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/9202820"],
+  "osmIDs": [
+    "relation/9202820"
+  ],
   "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
   "kind": "json",
   "headers": {
@@ -16,19 +18,102 @@
       "root": "tenants.0.lifts",
       "name": "name.de",
       "status": "status",
-      "open": ["2"],
-      "closed": ["1"],
-      "unknown": ["3", "0"],
-      "skip_filter": { "status": [0] }
+      "open": [
+        "2"
+      ],
+      "closed": [
+        "1"
+      ],
+      "unknown": [
+        "3",
+        "0"
+      ],
+      "skip_filter": {
+        "status": [
+          0
+        ]
+      },
+      "expand": {
+        "Trübsee Hopper": [
+          "Sessellift Trübsee-Hopper"
+        ],
+        "Jochstock Xpress": [
+          "Sessellift Jochstock-Xpress"
+        ],
+        "Älplerseil Untertrübsee – Trübsee": [
+          "Älplerseil (Luftseilbahn Untertrübsee-Trübsee)"
+        ],
+        "TITLIS Xpress Engelberg – Trübsee": [
+          "Gondelbahn Trübsee-Stand (TITLIS-Xpress)"
+        ],
+        "TITLIS Rotair Stand – Titlis": [
+          "Luftseilbahn Titlis-Rotair"
+        ],
+        "Ice Flyer": [
+          "Sessellift Ice Flyer"
+        ],
+        "Rindertitlis – Laubersgrat": [
+          "Sessellift Rindertitlis-Laubersgrat"
+        ],
+        "Gerschnialplift": [
+          "Skilift Gerschnialp"
+        ],
+        "Eggenlift": [
+          "Skilift Eggen"
+        ]
+      }
     },
     "pistes": {
       "root": "tenants.0.slopes",
       "name": "name.de",
       "status": "status",
-      "open": ["2"],
-      "closed": ["1"],
-      "unknown": ["3", "0"],
-      "filter": { "type": [1, 2, 3, 8] }
+      "open": [
+        "2"
+      ],
+      "closed": [
+        "1"
+      ],
+      "unknown": [
+        "3",
+        "0"
+      ],
+      "filter": {
+        "type": [
+          1,
+          2,
+          3,
+          8
+        ]
+      },
+      "expand": {
+        "1b Gletscher": [
+          "1 Gletscher"
+        ],
+        "1 Marco Odermatt-Piste Rotegg": [
+          "1 Marco-Odermatt-Piste Rotegg"
+        ],
+        "2a Stand - Rindertitlis": [
+          "2 Stand - Rindertitlis"
+        ],
+        "6 Kanonenrohr Trübsee - Engelberg": [
+          "6 Talabfahrt Kanonenrohr Trübsee - Engelberg"
+        ],
+        "24 Untertrübsee": [
+          "24 Untertrübse"
+        ],
+        "4a Erika: Laubersgrat - Rindertitlis": [
+          "4a Erika Laubersgrat - Rindertitlis"
+        ],
+        "4b Erika: Laubersgrat - Rindertitlis": [
+          "4b Erika Laubersgrat - Rindertitlis"
+        ],
+        "2c Laubersgrat - Stand": [
+          "2 Laubersgrat - Stand"
+        ],
+        "2d Stand – Rindertitlis (Skiweg)": [
+          "Stand"
+        ]
+      }
     }
   },
   "engine_needs": [

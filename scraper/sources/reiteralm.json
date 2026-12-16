@@ -4,28 +4,152 @@
   "scope": "Reiteralm – Pichl-Preunegg – Gleiming, Schladming-Dachstein, Steiermark, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/341898617"],
+  "osmIDs": [
+    "way/341898617"
+  ],
   "url": "https://www.reiteralm.at/de/info-und-service/bergbericht/reiteralm_resort_6326",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": ".lift-status-area tr.table-area__table-row--facilities",
-      "name": ["div.table-area__lift-item-title", "text"],
-      "status": ["span.table-area__status-icon", "@class"],
-      "open": ["table-area__indicator--open"],
-      "closed": ["table-area__indicator--closed"],
-      "unknown": ["table-area__indicator--maintenance"]
+      "name": [
+        "div.table-area__lift-item-title",
+        "text"
+      ],
+      "status": [
+        "span.table-area__status-icon",
+        "@class"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "expand": {
+        "DSL Reiteralm I": [
+          "Reiteralm I"
+        ],
+        "Gasselhöhebahn II, 6er SB mit Bubbles": [
+          "Gasselhöhe II"
+        ],
+        "Sepp'n Jet, 4er SB mit Bubbles": [
+          "Sepp'n Jet Reiteralm II"
+        ],
+        "Silver Jet, 8er Seilbahn": [
+          "Silver Jet"
+        ],
+        "Übungslift Reiteralm": [
+          "Übungslift"
+        ],
+        "Preunegg Jet, 8er Gondelbahn": [
+          "Preunegg Jet"
+        ]
+      },
+      "skip": "^(?:Übungswiese)$"
     },
     "pistes": {
       "rows": ".slope-status-area tr.table-area__table-row",
-      "name": ["td:last-child", "text"],
-      "status": ["span.table-area__indicator", "@class"],
-      "kind": ["span.table-area__category", "@class", "table-area__category--([a-z]+)"],
-      "open": ["table-area__indicator--open"],
-      "closed": ["table-area__indicator--closed"],
-      "unknown": ["table-area__indicator--maintenance"]
+      "name": [
+        "td:last-child",
+        "text"
+      ],
+      "status": [
+        "span.table-area__indicator",
+        "@class"
+      ],
+      "kind": [
+        "span.table-area__category",
+        "@class",
+        "table-area__category--([a-z]+)"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "expand": {
+        "1 Gasselhöhe Abfahrt, Weltcupstrecke": [
+          "Gasselhöhe, Weltcupstrecke"
+        ],
+        "12 Almweg": [
+          "Almanger"
+        ],
+        "2 Reiteralm-Abfahrt": [
+          "Reiteralm-Abfahrt"
+        ],
+        "24a Rauner Skiweg": [
+          "Skiweg Rauner"
+        ],
+        "2a Pichl Talabfahrt": [
+          "Reiteralm Talabfahrt (Pichl)"
+        ],
+        "3 Muldenlift-Abfahrt": [
+          "Muldenliftabfahrt"
+        ],
+        "3a Gasselhöhe Steilhang": [
+          "Gasselhöhe-Abfahrt 3a - Black Power"
+        ],
+        "4 Finale Grande - Talabfahrt": [
+          "Finale Grande - Talabfahrt"
+        ],
+        "4 Finale Grande über Schnepfen": [
+          "Schnepfn-Abfahrt"
+        ],
+        "4 Skiweg Finale Grande": [
+          "Skiweg Finale Grande"
+        ],
+        "5 Holzer Abfahrt": [
+          "Holzerabfahrt"
+        ],
+        "6 Schober Abfahrt": [
+          "Schoberbahn (Almanger)"
+        ],
+        "7 Haseckpiste": [
+          "Haseckpiste"
+        ],
+        "8 Übungsgelände": [
+          "Kinderland-Piste - Übungswiese"
+        ],
+        "S Skiweg Holzerabfahrt zu Seppn Jet": [
+          "Skiweg Holzerabfahrt zu Seppn Jet Tal"
+        ],
+        "S Skiweg Reiteralmabfahrt zur Weltcupstrecke Gasselhöhe": [
+          "Skiweg Reiteralmabfahrt zu Weltcuppiste Gasselhöhe"
+        ],
+        "2a Pichl Talabfahrt - Mitte": [
+          "Reiteralm Talabfahrt (Mitte)"
+        ],
+        "1a Gleiming-Talabfahrt": [
+          "Gleiming - Talabfahrt"
+        ],
+        "2 Hahn'l Steilhang": [
+          "Hahnl Piste - Black Rose"
+        ],
+        "25 Preunegg Abfahrt": [
+          "Preunegg Abfahrt"
+        ],
+        "25a Skiweg Bänklinger zu Preunegg Jet Talstation": [
+          "Skiweg Bänklinger zu Preunegg Jet Tal"
+        ],
+        "4 Finale Grande Steilhang": [
+          "Finale Grande - Black Queen"
+        ],
+        "S Skiweg zum Preunegg Jet ab Pichl Talabfahrt": [
+          "Skiweg zum Preunegg Jet ab Reiteralm Talabfahrt"
+        ]
+      }
     }
   },
   "license": "Reiteralm Bergbahnen GmbH & Co KG — Bergbericht (Betreibermeldung)",

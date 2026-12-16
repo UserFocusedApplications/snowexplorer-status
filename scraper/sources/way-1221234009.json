@@ -1,66 +1,94 @@
 {
- "id": "way-1221234009",
- "name": "めいほうスキー場",
- "osmIDs": [
-  "way/1221234009"
- ],
- "url": "https://www.meihoski.co.jp/winter/gelande/#link_lifttimetable",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.p-gelandeCourse__status",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "li.p-gelandeCourse__item"
-  }
- },
- "zero_open_ok": true,
- "license": "めいほうスキー場 — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.meihoski.co.jp/winter/gelande/#link_lifttimetable. 21 Statuszeilen, 14 Namensueberdeckung."
+  "id": "way-1221234009",
+  "name": "めいほうスキー場",
+  "osmIDs": [
+    "way/1221234009"
+  ],
+  "url": "https://www.meihoski.co.jp/winter/gelande/#link_lifttimetable",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.p-gelandeCourse__status",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "li.p-gelandeCourse__item"
+    },
+    "pistes": {
+      "expand": {
+        "CLOSE 初心者 α5000 滑走距離 5,000m 最大斜度 15度 平均斜度 8度 ビギナーからエキスパートまでを魅了する変化に富んだ西日本最長クラス、5000ｍのコースです。コースに点在する6カ所の地形パークも魅力のひとつ！": [
+          "α5000"
+        ],
+        "CLOSE 初心者 α1400 滑走距離 1,400m 最大斜度 17度 平均斜度 13度 1400ｍの林間コース。静かなコースなので、のんびり滑りたいカップルやファミリーに最適！": [
+          "α1400"
+        ],
+        "CLOSE 初心者 α1100 滑走距離 1,100m 最大斜度 14度 平均斜度 11度 最大幅200m、全長1,100mのめいほう最大のゲレンデ！適度な斜度があり、ビギナーからエキスパートまで安心して楽しむことができます。": [
+          "α1100"
+        ],
+        "CLOSE 初心者 α350 滑走距離 350m 最大斜度 16度 平均斜度 13度 第3クワッド沿いに有る初級コース。スキーセンターから近く初めての方も安心！": [
+          "α350"
+        ],
+        "CLOSE 中級者 β1000 滑走距離 1,000m 最大斜度 24度 平均斜度 15度 第４クワッドリフト沿いにあるかっ飛べる中級コースです。リフトの効率も良くガンガン滑りたい方はここで決まり！比較的空いてることが多いです。": [
+          "β1000"
+        ],
+        "CLOSE 中級者 β500 滑走距離 500m 最大斜度 19度 平均斜度 13度 γ900が終わると一息つける中級コース。ペアリフトの終点からもつながっていて比較的斜度の緩い中級コースなので、ステップアップを目指す方に最適なコース！": [
+          "β500"
+        ],
+        "CLOSE 中級者 β300 滑走距離 300m 最大斜度 26度 平均斜度 19度 第４クワッド沿いに有る中級コースでは唯一のコブ斜面。コブの練習には最適です！コブの形が悪いと圧雪する場合が有りますのでご了承下さい！": [
+          "β300"
+        ],
+        "CLOSE 上級者 γ800 滑走距離 800m 最大斜度 38度 平均斜度 20度 めいほうで１番斜度がキツイバーンです。前半は足慣らしに最適な尾根コースですが、急に強烈な壁が現れます。われこそはと思うテクニシャンが集まる上級コースです。": [
+          "γ800"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "めいほうスキー場 — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.meihoski.co.jp/winter/gelande/#link_lifttimetable. 21 Statuszeilen, 14 Namensueberdeckung."
 }

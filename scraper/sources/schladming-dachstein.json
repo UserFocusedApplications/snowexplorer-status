@@ -40,7 +40,12 @@
       "closed": [
         "indicator--closed"
       ],
-      "skip": "^Skischaukel"
+      "skip": "(?:^Skischaukel)|^(?:Übungslift)$",
+      "expand": {
+        "Planai West": [
+          "Planai West II"
+        ]
+      }
     },
     "pistes": {
       "rows": "section.slope-status-area tr.table-area__table-row",
@@ -57,7 +62,12 @@
       ],
       "closed": [
         "indicator--closed"
-      ]
+      ],
+      "expand": {
+        "Märchenwieseabfahrt": [
+          "Märchenwiesenabfahrt"
+        ]
+      }
     }
   },
   "license": "Planai-Hochwurzen-Bahnen und Hauser Kaibling Bergbahnen, Betriebsstatus über das Regionsportal schladming-dachstein.at",

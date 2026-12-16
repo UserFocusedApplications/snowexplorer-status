@@ -4,7 +4,9 @@
   "scope": "Laurentides, Québec, Kanada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["way/671144531"],
+  "osmIDs": [
+    "way/671144531"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=4",
   "kind": "json",
   "headers": {
@@ -16,18 +18,105 @@
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open", "ouvert"],
-      "closed": ["closed", "hold", "fermé"],
-      "unknown": ["opening", "scheduled", "pending", "prévision", "prevision"]
+      "open": [
+        "open",
+        "ouvert"
+      ],
+      "closed": [
+        "closed",
+        "hold",
+        "fermé"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "prévision",
+        "prevision"
+      ],
+      "expand": {
+        "Flying Mile": [
+          "Flying Mile Express"
+        ],
+        "Tapis Magique Onésime": [
+          "Onésime"
+        ],
+        "Tapis Magique Équilibre 1": [
+          "Équilibre I"
+        ],
+        "Tapis Magique Équilibre 2": [
+          "Équilibre II"
+        ],
+        "Télécabine Casino Express": [
+          "Casino Express"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "Difficulty",
-      "open": ["open", "ouvert"],
-      "closed": ["closed", "hold", "fermé"],
-      "unknown": ["opening", "scheduled", "pending", "prévision", "prevision"]
+      "open": [
+        "open",
+        "ouvert"
+      ],
+      "closed": [
+        "closed",
+        "hold",
+        "fermé"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending",
+        "prévision",
+        "prevision"
+      ],
+      "expand": {
+        "Flying Mile Bas": [
+          "Flying Mile"
+        ],
+        "Parc Adrénaline": [
+          "Adrénaline"
+        ],
+        "Parc Progression": [
+          "Progression"
+        ],
+        "St-Bernard": [
+          "Saint-Bernard"
+        ],
+        "TAM-TAM": [
+          "Tam Tam"
+        ],
+        "Zig-Zag": [
+          "Zig Zag"
+        ],
+        "Devil's River": [
+          "Devils River"
+        ],
+        "LTE": [
+          "L.T.E."
+        ],
+        "Parc Mitik": [
+          "Mitik"
+        ],
+        "Short Cut": [
+          "Shortcut"
+        ],
+        "Algonquin": [
+          "L'Algonquin"
+        ],
+        "La Carriole": [
+          "Carriole"
+        ],
+        "Nansen (Ascension)": [
+          "Nansen"
+        ],
+        "Vertigo Bas": [
+          "Vertigo"
+        ]
+      }
     },
     "updated": "SnowReport.LastUpdate"
   },

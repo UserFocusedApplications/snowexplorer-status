@@ -4,10 +4,14 @@
   "scope": "Montana, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1228627171"],
+  "osmIDs": [
+    "way/1228627171"
+  ],
   "url": "https://bridgerbowl.com/weather/snow-report",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "updated": {
       "selector": "script#__NUXT_DATA__",
@@ -15,11 +19,33 @@
     },
     "lifts": {
       "rows": "section:has(> h3:-soup-contains(\"Lift Status\")) li",
-      "name": ["div > span.font-bold", "text"],
-      "status": ["div > span:last-child", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening soon", "opens soon", "not yet open", "on hold", "scheduled", "pending"]
+      "name": [
+        "div > span.font-bold",
+        "text"
+      ],
+      "status": [
+        "div > span:last-child",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "opens soon",
+        "not yet open",
+        "on hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Snowflake": [
+          "Snow Flake"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

@@ -16,11 +16,29 @@
   "extract": {
     "lifts": {
       "rows": "table tbody tr",
-      "name": ["td:first-child", "text"],
-      "status": ["td:last-child span.sr-only", "text"],
-      "open": ["Öppen"],
-      "closed": ["Stängd"],
-      "unknown": ["Stänger", "Öppnar"]
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child span.sr-only",
+        "text"
+      ],
+      "open": [
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd"
+      ],
+      "unknown": [
+        "Stänger",
+        "Öppnar"
+      ],
+      "expand": {
+        "Osthangbanan": [
+          "Osthangsbanan"
+        ]
+      }
     }
   },
   "license": "Liftstatus vinter, Ramundberget (Betreiberbericht)",

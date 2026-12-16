@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:32:45+00:00",
+  "validUntil": "2026-12-23T20:32:45+00:00",
   "source": {
     "name": "Les Gets - Morzine",
     "url": "https://www.lesgets.com/live/",
@@ -20,23 +20,23 @@
     "license": "Les Gets live snow report"
   },
   "counts": {
-    "open": 3,
-    "closed": 22,
-    "unknown": 0,
-    "total": 25
+    "open": 0,
+    "closed": 21,
+    "unknown": 3,
+    "total": 24
   },
   "lifts": [
     {
       "id": "les-gets-morzine-0",
-      "name": "Tc chavannes",
-      "status": "open",
+      "name": "Chavannes",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-gets-morzine-1",
-      "name": "Fil-neige ebauds",
+      "name": "Ébauds",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "les-gets-morzine-3",
-      "name": "Tsd chavannes express",
+      "name": "Chavannes Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -60,15 +60,15 @@
     },
     {
       "id": "les-gets-morzine-4",
-      "name": "Ts croix",
-      "status": "open",
+      "name": "Croix",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-gets-morzine-5",
-      "name": "Ts folliets du golf",
+      "name": "Folliets du Golf",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "les-gets-morzine-6",
-      "name": "Tk boule de gomme",
+      "name": "Boule de Gomme",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "les-gets-morzine-7",
-      "name": "Tk grand cry",
+      "name": "Grand Cry",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "les-gets-morzine-8",
-      "name": "Tk mouille au roi",
+      "name": "Mouille au Roy",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "les-gets-morzine-9",
-      "name": "Tk tete des crets",
+      "name": "Tête des Crêts",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -108,7 +108,7 @@
     },
     {
       "id": "les-gets-morzine-10",
-      "name": "Tk vieux chene",
+      "name": "Vieux Chêne",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -116,7 +116,7 @@
     },
     {
       "id": "les-gets-morzine-11",
-      "name": "Tk stade",
+      "name": "Stade",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -125,7 +125,7 @@
     {
       "id": "les-gets-morzine-12",
       "name": "Tapis chavannes",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,7 +140,7 @@
     },
     {
       "id": "les-gets-morzine-14",
-      "name": "Tsd perrieres express",
+      "name": "Perrières Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -156,7 +156,7 @@
     },
     {
       "id": "les-gets-morzine-16",
-      "name": "Tk turche",
+      "name": "Turche",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -164,7 +164,7 @@
     },
     {
       "id": "les-gets-morzine-17",
-      "name": "Tsd nauchets express",
+      "name": "Nauchets Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -172,7 +172,7 @@
     },
     {
       "id": "les-gets-morzine-18",
-      "name": "Tsd ranfoilly express",
+      "name": "Ranfoilly Express",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -188,7 +188,7 @@
     },
     {
       "id": "les-gets-morzine-20",
-      "name": "Ts chery nord",
+      "name": "Chéry Nord",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -196,7 +196,7 @@
     },
     {
       "id": "les-gets-morzine-21",
-      "name": "Ts planeys",
+      "name": "Planeys",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -204,7 +204,7 @@
     },
     {
       "id": "les-gets-morzine-22",
-      "name": "Tsf pointe",
+      "name": "Ts pointe",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -212,15 +212,7 @@
     },
     {
       "id": "les-gets-morzine-23",
-      "name": "Tsd pointe express",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-gets-morzine-24",
-      "name": "Tsd la pointe",
+      "name": "La Pointe",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -228,8 +220,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 3,
-    "closed": 33,
+    "open": 2,
+    "closed": 34,
     "unknown": 0,
     "total": 36
   },
@@ -273,7 +265,7 @@
       "id": "les-gets-morzine-p5",
       "name": "Fougere",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -390,7 +382,7 @@
     },
     {
       "id": "les-gets-morzine-p22",
-      "name": "Ambresalles",
+      "name": "Ambresalle",
       "kind": null,
       "status": "closed",
       "reportedAt": null

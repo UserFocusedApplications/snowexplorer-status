@@ -11,8 +11,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:12+00:00",
+  "validUntil": "2026-12-23T20:34:12+00:00",
   "source": {
     "name": "Skigebiet Söllereck",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -20,15 +20,15 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus"
   },
   "counts": {
-    "open": 6,
+    "open": 7,
     "closed": 1,
     "unknown": 0,
-    "total": 7
+    "total": 8
   },
   "lifts": [
     {
       "id": "soellereck-0",
-      "name": "Söllereckbahn",
+      "name": "Söllereckbahn I",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "soellereck-1",
-      "name": "Höllwieslift",
+      "name": "Söllereckbahn II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "soellereck-2",
-      "name": "Schrattenwangbahn",
+      "name": "Höllwieslift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "soellereck-3",
-      "name": "Ochsenhöflelift",
+      "name": "Schrattenwangbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "soellereck-4",
-      "name": "Söllis Winterwelt 1",
+      "name": "Ochsenhöflelift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "soellereck-5",
-      "name": "Söllis Winterwelt 2",
+      "name": "Söllis Winterwelt 1",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,6 +76,14 @@
     },
     {
       "id": "soellereck-6",
+      "name": "Söllis Winterwelt 2",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "soellereck-7",
       "name": "Wannenköpflelift",
       "status": "closed",
       "reportedAt": null,
@@ -141,7 +149,7 @@
     },
     {
       "id": "soellereck-p7",
-      "name": "8 Zauberwald",
+      "name": "Zauberwald",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -155,7 +163,7 @@
     },
     {
       "id": "soellereck-p9",
-      "name": "4a Ochsenhöfle",
+      "name": "Ochsenhöfle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -183,6 +191,6 @@
     }
   ],
   "snow": {
-    "depthCm": 163
+    "depthCm": 161
   }
 }

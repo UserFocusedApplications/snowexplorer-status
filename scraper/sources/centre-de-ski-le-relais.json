@@ -1,28 +1,74 @@
 {
- "id": "centre-de-ski-le-relais",
- "name": "Centre de Ski Le Relais",
- "osmIDs": [
-  "way/422839115"
- ],
- "url": "https://www.skirelais.com/hiver/pistes-conditions-de-neige/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(2)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(1)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Centre de Ski Le Relais — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.skirelais.com/hiver/pistes-conditions-de-neige/. 1 Statuszeilen, 38 Namensueberdeckung."
+  "id": "centre-de-ski-le-relais",
+  "name": "Centre de Ski Le Relais",
+  "osmIDs": [
+    "way/422839115"
+  ],
+  "url": "https://www.skirelais.com/hiver/pistes-conditions-de-neige/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1)",
+        "text"
+      ]
+    },
+    "pistes": {
+      "expand": {
+        "L’Alpi": [
+          "L'Alpi"
+        ],
+        "La débutante (Parc d’apprentissage)": [
+          "La Débutante"
+        ],
+        "Laurent-Bernier": [
+          "Laurent Bernier"
+        ],
+        "L’expert sous-bois": [
+          "L'expert sous-bois"
+        ],
+        "La pente école": [
+          "La Pente-École"
+        ],
+        "Conrad-Delisle (Parc débutant-Intermédiaire)": [
+          "Conrad-Delisle"
+        ],
+        "Gaby-Pleau": [
+          "Gaby Pleau"
+        ],
+        "Docteur Pouliot (Parc de la 8)": [
+          "Docteur Pouliot"
+        ],
+        "Audrey-Robichaud": [
+          "Audrey Robichaud"
+        ],
+        "Guy-A.-Paquet": [
+          "Guy-A-Paquet"
+        ],
+        "Jean-Claude-Tremblay": [
+          "Jean-Claude Tremblay"
+        ],
+        "Suzanne-Proteau-Blais": [
+          "Suzanne Proteau-Blais"
+        ],
+        "La fougerole": [
+          "La Fougerolle"
+        ],
+        "Le hameau (Parc des Papoutes)": [
+          "Le Hameau"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Centre de Ski Le Relais — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.skirelais.com/hiver/pistes-conditions-de-neige/. 1 Statuszeilen, 38 Namensueberdeckung."
 }

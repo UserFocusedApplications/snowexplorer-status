@@ -4,27 +4,92 @@
   "scope": "Comprensorio del Cimone — Cimoncino, Lago della Ninfa, Le Polle, Passo del Lupo, Montecreto, Sestola — Emilia-Romagna, Italia",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/4005633"],
+  "osmIDs": [
+    "relation/4005633"
+  ],
   "url": "https://www.cimonesci.it/impianti-aperti/",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "#impianti_risalita table.single-contenitore tr.standard-row",
-      "name": ["td.text-start", "text", "^\\s*\\d+\\.\\s*(.+?)(?:\\s+-\\s+(?:Seggiovia|Tappeto|Pista Bob|BUS|Orari)\\b|\\s+(?:BUS|Orari|pausa)\\b|$)"],
-      "status": ["td.text-end", "text"],
-      "kind": ["td.text-start", "text", "\\s-\\s(Seggiovia[^-]*|Tappeto di risalita[^-]*|Pista Bob|BUS)"],
-      "open": ["aperto"],
-      "closed": ["chiuso"]
+      "name": [
+        "td.text-start",
+        "text",
+        "^\\s*\\d+\\.\\s*(.+?)(?:\\s+-\\s+(?:Seggiovia|Tappeto|Pista Bob|BUS|Orari)\\b|\\s+(?:BUS|Orari|pausa)\\b|$)"
+      ],
+      "status": [
+        "td.text-end",
+        "text"
+      ],
+      "kind": [
+        "td.text-start",
+        "text",
+        "\\s-\\s(Seggiovia[^-]*|Tappeto di risalita[^-]*|Pista Bob|BUS)"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "expand": {
+        "Cimoncino1 tronco": [
+          "Cimoncino (1° Tronco)"
+        ],
+        "Tappeto Lago della Ninfa": [
+          "Tappeto Lago Ninfa"
+        ],
+        "Pollicino C. Scuola": [
+          "Pollicino - Campo Scuola (coperto)"
+        ],
+        "Seggiovia Stellaro": [
+          "Stellaro"
+        ],
+        "Faggio Bianco": [
+          "Faggio Bianco - Campo Scuola"
+        ],
+        "Sestola Pian del Falco": [
+          "Sestola - Pian del Falco"
+        ]
+      }
     },
     "pistes": {
       "rows": "#piste table.single-contenitore tr.standard-row",
-      "name": ["td.piste-text div.text", "text", "^\\s*\\d+\\.\\s*[“\"]?(.+?)[”\"]?\\s*$"],
-      "status": ["td.text-end", "text"],
-      "kind": ["td.piste-text div[class^=\"pallino\"]", "@class", "pallino_(\\w+)"],
+      "name": [
+        "td.piste-text div.text",
+        "text",
+        "^\\s*\\d+\\.\\s*[“\"]?(.+?)[”\"]?\\s*$"
+      ],
+      "status": [
+        "td.text-end",
+        "text"
+      ],
+      "kind": [
+        "td.piste-text div[class^=\"pallino\"]",
+        "@class",
+        "pallino_(\\w+)"
+      ],
       "skip": "PISTA DA BOB",
-      "open": ["aperto"],
-      "closed": ["chiuso"]
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "expand": {
+        "Baggiolara 2": [
+          "Baggiolara II"
+        ],
+        "Betulla": [
+          "Betulla - Campo Scuola"
+        ],
+        "Stadio Slalom Romolo Pelloni": [
+          "Stadio Slalom R. Pelloni"
+        ]
+      }
     },
     "updated": {
       "selector": "div.aggiornato-il-content .etichetta:nth-of-type(2)",

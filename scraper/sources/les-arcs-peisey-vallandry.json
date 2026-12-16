@@ -4,27 +4,75 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/589005175"],
+  "osmIDs": [
+    "way/589005175"
+  ],
   "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.LiveSkiLiftItem[data-item-type=lift]",
-      "name": [".LiveSkiLiftItem-name", "text"],
-      "status": [".LiveSkiLiftItem-status", "@data-status"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["forecast"]
+      "name": [
+        ".LiveSkiLiftItem-name",
+        "text"
+      ],
+      "status": [
+        ".LiveSkiLiftItem-status",
+        "@data-status"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "forecast"
+      ],
+      "expand": {
+        "Pre St Esprit": [
+          "Pré-Saint-Esprit"
+        ]
+      },
+      "skip": "^(?:Snowpark)$"
     },
     "pistes": {
       "rows": "li.LiveSkiLiftItem[data-item-type=trail][data-trail-type=DOWNHILL_SKIING]",
-      "name": [".LiveSkiLiftItem-name", "text"],
-      "status": [".LiveSkiLiftItem-status", "@data-status"],
-      "kind": ["", "@data-trail-color"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["forecast"]
+      "name": [
+        ".LiveSkiLiftItem-name",
+        "text"
+      ],
+      "status": [
+        ".LiveSkiLiftItem-status",
+        "@data-status"
+      ],
+      "kind": [
+        "",
+        "@data-trail-color"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "forecast"
+      ],
+      "expand": {
+        "Mont Blanc": [
+          "Mont-Blanc"
+        ],
+        "Piste À Stef": [
+          "Piste à Steph"
+        ],
+        "Plan Vert": [
+          "Plan-Vert"
+        ]
+      }
     },
     "updated": {
       "selector": ".BlockHeaderLiveData-dates span",

@@ -4,7 +4,10 @@
   "scope": "Hautes-Alpes, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/599436073", "relation/3160540"],
+  "osmIDs": [
+    "way/599436073",
+    "relation/3160540"
+  ],
   "url": "https://serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs",
   "kind": "parts",
   "headers": {
@@ -34,12 +37,28 @@
       "extract": {
         "lifts": {
           "rows": "div.ws-snowreport--block",
-          "name": ["dl.ws-snowreport--name dd.value", "text"],
-          "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
-          "kind": ["dl.ws-snowreport--poi-type dd.value span.description", "text"],
-          "open": ["open"],
-          "closed": ["closed"],
-          "unknown": ["should-open", "out-of-period"]
+          "name": [
+            "dl.ws-snowreport--name dd.value",
+            "text"
+          ],
+          "status": [
+            "dl.ws-snowreport--opening-status",
+            "@data-opening-status"
+          ],
+          "kind": [
+            "dl.ws-snowreport--poi-type dd.value span.description",
+            "text"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "should-open",
+            "out-of-period"
+          ]
         }
       }
     },
@@ -62,16 +81,213 @@
       "extract": {
         "pistes": {
           "rows": "div.ws-snowreport--block",
-          "name": ["dl.ws-snowreport--name dd.value", "text"],
-          "status": ["dl.ws-snowreport--opening-status", "@data-opening-status"],
-          "kind": ["dl.ws-snowreport--difficulty dd.value span.description", "text"],
-          "open": ["open"],
-          "closed": ["closed"],
-          "unknown": ["should-open", "out-of-period"]
+          "name": [
+            "dl.ws-snowreport--name dd.value",
+            "text"
+          ],
+          "status": [
+            "dl.ws-snowreport--opening-status",
+            "@data-opening-status"
+          ],
+          "kind": [
+            "dl.ws-snowreport--difficulty dd.value span.description",
+            "text"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "closed"
+          ],
+          "unknown": [
+            "should-open",
+            "out-of-period"
+          ]
         }
       }
     }
   ],
   "license": "Serre-Chevalier's own snow report (Websenso widget on serre-chevalier.com)",
-  "notes": "The official piste map (serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs) renders client-side from the Websenso widget (api.websenso.com/dist/domains/serre-chevalier.com/main.js); the data comes from a POST to api.websenso.com/api/snowreport/onecall/serre-chevalier.com. The body names a cluster and filterBy is a JSON string inside the JSON, not an object; the answer maps each cluster key to an HTML fragment, so each part posts its own single cluster and unwraps content.c1. The state is the data-opening-status attribute of dl.ws-snowreport--opening-status: open / closed / should-open (Prévision ouverture) / out-of-period (Hors exploitation). The operator states on its own page that outside the 9:00-16:15 operating window every lift and piste reads 'prévision d'ouverture', so the evening report is legitimately 0 open — hence zero_open_ok. should-open and out-of-period stay unknown: a planned opening is neither open nor closed, and 'hors exploitation' is not the operator's Fermé either. Rows: 57 lifts, checked against the union of the page's nine sector clusters (BRIANCON-PRA-LONG/SOMMET, CHANTEMERLE-GRAND-ALPE/PROREL/RATIER, MONETIER-BACHAS/SOMMET, VILLENEUVE-ARAVET/FREJUS), which returns exactly the same 57 names — the single cluster loses nothing. The queue's 20 lifts are the OSM mapping of way/599436073, not a shorter operator list. 82 alpine pistes, the operator's own alpine count. Lift type and piste colour sit in the block's description spans and are published as liftType / kind. osmIDs: the queue's way/599436073 (landuse=winter_sports, the 20-lift resort record) plus relation/3160540 (the site=piste relation, the 71-lift record); the app's bundled LiftRadar report fr-serre-chevalier.json lists both ids, and one document can serve both because the app matches lifts by name and leaves the rest unknown."
+  "notes": "The official piste map (serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs) renders client-side from the Websenso widget (api.websenso.com/dist/domains/serre-chevalier.com/main.js); the data comes from a POST to api.websenso.com/api/snowreport/onecall/serre-chevalier.com. The body names a cluster and filterBy is a JSON string inside the JSON, not an object; the answer maps each cluster key to an HTML fragment, so each part posts its own single cluster and unwraps content.c1. The state is the data-opening-status attribute of dl.ws-snowreport--opening-status: open / closed / should-open (Prévision ouverture) / out-of-period (Hors exploitation). The operator states on its own page that outside the 9:00-16:15 operating window every lift and piste reads 'prévision d'ouverture', so the evening report is legitimately 0 open — hence zero_open_ok. should-open and out-of-period stay unknown: a planned opening is neither open nor closed, and 'hors exploitation' is not the operator's Fermé either. Rows: 57 lifts, checked against the union of the page's nine sector clusters (BRIANCON-PRA-LONG/SOMMET, CHANTEMERLE-GRAND-ALPE/PROREL/RATIER, MONETIER-BACHAS/SOMMET, VILLENEUVE-ARAVET/FREJUS), which returns exactly the same 57 names — the single cluster loses nothing. The queue's 20 lifts are the OSM mapping of way/599436073, not a shorter operator list. 82 alpine pistes, the operator's own alpine count. Lift type and piste colour sit in the block's description spans and are published as liftType / kind. osmIDs: the queue's way/599436073 (landuse=winter_sports, the 20-lift resort record) plus relation/3160540 (the site=piste relation, the 71-lift record); the app's bundled LiftRadar report fr-serre-chevalier.json lists both ids, and one document can serve both because the app matches lifts by name and leaves the rest unknown.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Tapis ARAVET 1": [
+          "Aravet 1"
+        ],
+        "Tapis ARAVET 2": [
+          "Aravet 2"
+        ],
+        "Tapis CHARMETTES": [
+          "Charmettes"
+        ],
+        "Tapis MEA": [
+          "TKD1 Méa"
+        ],
+        "Tapis RATIER": [
+          "Ratier"
+        ],
+        "Télécabine ARAVET": [
+          "TCD4 Aravet"
+        ],
+        "Télécabine PONTILLAS": [
+          "TCD10 Pontillas"
+        ],
+        "Télécabine PROREL 1": [
+          "Prorel 1"
+        ],
+        "Télécabine PROREL 2": [
+          "Prorel 2"
+        ],
+        "Télécabine RATIER": [
+          "TCD10 Ratier"
+        ],
+        "Télécorde PRA LONG": [
+          "Pralong"
+        ],
+        "Téléphérique SERRE CHEVALIER": [
+          "Serre Chevalier"
+        ],
+        "Télésiège AIGUILLETTE": [
+          "Aiguillette"
+        ],
+        "Télésiège AYA": [
+          "Aya"
+        ],
+        "Télésiège BACHAS": [
+          "Bachas"
+        ],
+        "Télésiège BLETONET": [
+          "TSD6 Blétonet"
+        ],
+        "Télésiège CASSE DU BOEUF": [
+          "Casse du Bœuf"
+        ],
+        "Télésiège CIBOUIT": [
+          "Cibouït"
+        ],
+        "Télésiège CLOT GAUTHIER": [
+          "Clot Gauthier"
+        ],
+        "Télésiège COMBES": [
+          "Combes"
+        ],
+        "Télésiège COTE CHEVALIER": [
+          "TSD6 Côte Chevalier"
+        ],
+        "Télésiège CROIX LA NORE": [
+          "Croix Nore"
+        ],
+        "Télésiège CUCUMELLE": [
+          "Cucumelle"
+        ],
+        "Télésiège EYCHAUDA": [
+          "Eychauda"
+        ],
+        "Télésiège FORET": [
+          "Forêt"
+        ],
+        "Télésiège GRAND SERRE": [
+          "Grand Serre"
+        ],
+        "Télésiège LAUZIERES": [
+          "Lauzières"
+        ],
+        "Télésiège OREE DU BOIS": [
+          "TSD4 Orée du Bois"
+        ],
+        "Télésiège PROREL": [
+          "Prorel"
+        ],
+        "Télésiège ROCHER BLANC": [
+          "Rocher Blanc"
+        ],
+        "Télésiège VALLONS": [
+          "Vallons"
+        ],
+        "Télésiège YRET": [
+          "Yret"
+        ],
+        "Téléski AICHE": [
+          "TKF Aïche"
+        ],
+        "Téléski ALPAGE": [
+          "TKE1Alpage"
+        ],
+        "Téléski BARRES": [
+          "TKD1 Barres"
+        ],
+        "Téléski BEZ": [
+          "TK Bez"
+        ],
+        "Téléski BOIS DES COQS 1": [
+          "Bois des Coqs 1"
+        ],
+        "Téléski BOIS DES COQS 2": [
+          "Bois des Coqs 2"
+        ],
+        "Téléski CHAMPCELLA": [
+          "TKD1 Champcella"
+        ],
+        "Téléski CHANTELOUBE": [
+          "TKF Chanteloube 1"
+        ],
+        "Téléski CHAZELAY": [
+          "TKD Chazelay"
+        ],
+        "Téléski CLOT": [
+          "TKD1 Clot"
+        ],
+        "Téléski ECOLE": [
+          "École de Fréjus"
+        ],
+        "Téléski ETOILE": [
+          "Clot de l'Étoile"
+        ],
+        "Téléski GRAND ALPE": [
+          "Grand Alpe"
+        ],
+        "Téléski MICKEY": [
+          "TKE Mickey"
+        ],
+        "Téléski PITCHOUNETS": [
+          "Pitchounets"
+        ],
+        "Téléski PRE CHABERT": [
+          "TKD1 Pré Chabert"
+        ],
+        "Téléski PRE DE JEANNE": [
+          "Pré Jeanne"
+        ],
+        "Téléski PRE RATIER 1": [
+          "TKF Exercice Ratier 1"
+        ],
+        "Téléski PRE RATIER 2": [
+          "TKF Exercice Ratier 2"
+        ],
+        "Téléski REPLAT": [
+          "Replat"
+        ],
+        "Téléski STADE": [
+          "Stade"
+        ],
+        "Téléski TOURON": [
+          "Touron"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "PAS DE L ANE": [
+          "Pas de l'Âne"
+        ],
+        "ROCHER DE L ENFER": [
+          "Rocher de l'Enfer"
+        ],
+        "ROUTE ARAVET": [
+          "Aravet"
+        ]
+      }
+    }
+  }
 }

@@ -1,77 +1,114 @@
 {
- "id": "queyras-ceillac",
- "name": "Queyras - Ceillac",
- "osmIDs": [
-  "relation/6352206"
- ],
- "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=queyras-ceillac&lang=fr&isSoir=false",
- "kind": "html",
- "headers": {
-  "Accept-Language": "fr-FR,fr;q=0.9"
- },
- "extract": {
-  "updated": {
-   "selector": "span.intro_maj",
-   "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+  "id": "queyras-ceillac",
+  "name": "Queyras - Ceillac",
+  "osmIDs": [
+    "relation/6352206"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=queyras-ceillac&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9"
   },
-  "lifts": {
-   "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
-   "name": [
-    "span.nom",
-    "text"
-   ],
-   "status": [
-    "img[alt='statut ouverture']",
-    "@src"
-   ],
-   "kind": [
-    "img.img_type",
-    "@src",
-    "image/type/([A-Z_]+)\\.svg"
-   ],
-   "open": [
-    "lp_runway_trail_opened"
-   ],
-   "closed": [
-    "lp_runway_trail_closed",
-    "lp_runway_trail_out_period",
-    "lp_runway_trail_on_hold"
-   ],
-   "unknown": [
-    "lp_runway_trail_scheduled",
-    "lp_runway_trail_delayed"
-   ]
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "TSD Pré GIRARDIN": [
+          "Pré Girardin"
+        ],
+        "TK La Cascade": [
+          "Cascade"
+        ],
+        "TK Mélézet": [
+          "Mélézet"
+        ],
+        "TK Praloupet": [
+          "Praloupet"
+        ],
+        "TK Sainte Anne": [
+          "Sainte-Anne"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "Garniers": [
+          "Les Garniers"
+        ],
+        "Gorges": [
+          "Les Gorges"
+        ],
+        "Saint Claude": [
+          "Saint-Claude"
+        ],
+        "Crousas": [
+          "Le Crousas"
+        ],
+        "Fontinets": [
+          "Les Fontinets"
+        ],
+        "Rial": [
+          "Le Rial"
+        ]
+      }
+    }
   },
-  "pistes": {
-   "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-   "name": [
-    "span.nom",
-    "text"
-   ],
-   "status": [
-    "img[alt='statut ouverture']",
-    "@src"
-   ],
-   "kind": [
-    "img.img_type",
-    "@src",
-    "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
-   ],
-   "open": [
-    "lp_runway_trail_opened"
-   ],
-   "closed": [
-    "lp_runway_trail_closed",
-    "lp_runway_trail_out_period",
-    "lp_runway_trail_on_hold"
-   ],
-   "unknown": [
-    "lp_runway_trail_scheduled",
-    "lp_runway_trail_delayed"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Queyras - Ceillac — Lumiplan-Bulletin (Betreiber-Widget)",
- "notes": "Lumiplan-Bulletin bulletinv3.lumiplan.pro/bulletin.php?station=queyras-ceillac&lang=fr — gleiche Struktur wie foret-blanche-vars-risoul (div.liaisons/div.POI_info, span.nom, img[alt='statut ouverture'] mit lp_runway_trail_opened/closed; Lifttyp aus img.img_type). Station-Slug automatisch aus dem Gebietsnamen gefunden."
+  "zero_open_ok": true,
+  "license": "Queyras - Ceillac — Lumiplan-Bulletin (Betreiber-Widget)",
+  "notes": "Lumiplan-Bulletin bulletinv3.lumiplan.pro/bulletin.php?station=queyras-ceillac&lang=fr — gleiche Struktur wie foret-blanche-vars-risoul (div.liaisons/div.POI_info, span.nom, img[alt='statut ouverture'] mit lp_runway_trail_opened/closed; Lifttyp aus img.img_type). Station-Slug automatisch aus dem Gebietsnamen gefunden."
 }

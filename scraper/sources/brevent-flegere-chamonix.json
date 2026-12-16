@@ -4,29 +4,123 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/642247840"],
+  "osmIDs": [
+    "way/642247840"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=fr&isSoir=false",
   "kind": "html",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"BREVENT\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info, div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"FLEGERE\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "expand": {
+        "TC PLANPRAZ": [
+          "Planpraz"
+        ],
+        "TK ALTITUDE 2000": [
+          "Altitude 2000"
+        ],
+        "TPH BREVENT": [
+          "Brévent"
+        ],
+        "TS CHARLANON": [
+          "Charlanon"
+        ],
+        "TS PARSA": [
+          "Parsa"
+        ],
+        "TS SOURCES": [
+          "Sources"
+        ],
+        "TSD COL CORNU": [
+          "Col Cornu"
+        ],
+        "TAPIS SAVOY": [
+          "Savoy"
+        ],
+        "TK SAMARAN": [
+          "Samaran"
+        ],
+        "TC FLEGERE": [
+          "Flégère"
+        ],
+        "TSD INDEX": [
+          "Index"
+        ],
+        "TK FLORIA": [
+          "Floria"
+        ],
+        "TS EVETTES": [
+          "Évettes"
+        ],
+        "TS CHAVANNE": [
+          "Chavanne"
+        ],
+        "TS TRAPPE": [
+          "Trappe"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"BREVENT\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']), div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"FLEGERE\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
-      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "expand": {
+        "RETOUR PLAN PRAZ VERTE": [
+          "Retour Planpraz Verte"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

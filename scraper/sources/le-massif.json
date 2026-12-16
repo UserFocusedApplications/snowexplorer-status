@@ -4,26 +4,114 @@
   "scope": "Petite-Rivière-Saint-François, Charlevoix, Québec, Kanada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["relation/8027590"],
+  "osmIDs": [
+    "relation/8027590"
+  ],
   "url": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
   "kind": "html",
-  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.4" },
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.4"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "article.node--type-lift",
-      "name": ["div.cell.title .m-t-0", "text"],
-      "status": ["div.cell.status", "@class"],
-      "open": ["status ouvert"],
-      "closed": ["status ferm"]
+      "name": [
+        "div.cell.title .m-t-0",
+        "text"
+      ],
+      "status": [
+        "div.cell.status",
+        "@class"
+      ],
+      "open": [
+        "status ouvert"
+      ],
+      "closed": [
+        "status ferm"
+      ],
+      "expand": {
+        "Tapis magique base": [
+          "Tapis Magique"
+        ],
+        "Massif Express (Télécabine)": [
+          "Massif Express"
+        ]
+      }
     },
     "pistes": {
       "rows": "article.node--type-trail",
-      "name": ["div.cell.title .m-t-0", "text"],
-      "status": ["div.cell.status", "@class"],
-      "open": ["status ouvert"],
-      "closed": ["status ferm"],
-      "skip": "Hors-piste|Off-piste|Moussaillon"
+      "name": [
+        "div.cell.title .m-t-0",
+        "text"
+      ],
+      "status": [
+        "div.cell.status",
+        "@class"
+      ],
+      "open": [
+        "status ouvert"
+      ],
+      "closed": [
+        "status ferm"
+      ],
+      "skip": "Hors-piste|Off-piste|Moussaillon",
+      "expand": {
+        "La Combe (Haut)": [
+          "La Combe"
+        ],
+        "La Desjardins (Bas)": [
+          "La Desjardins"
+        ],
+        "La Rigolette (Sous-bois)": [
+          "La Rigolette"
+        ],
+        "La Simard ( Bretelle)": [
+          "La Simard"
+        ],
+        "La Dominique-Maltais (Sous-bois)": [
+          "La Dominique Maltais"
+        ],
+        "La Fortin (Sous-bois)": [
+          "La Fortin"
+        ],
+        "La Misaine (Haut)": [
+          "La Misaine"
+        ],
+        "La Petite-Rivière (haut)": [
+          "La Petite-Rivière"
+        ],
+        "L'Estran (Sous-bois)": [
+          "L'Estran"
+        ],
+        "La Cale-Sèche (sous-bois)": [
+          "La Cale-Sèche"
+        ],
+        "La Coursive (Sous-bois)": [
+          "La Coursive"
+        ],
+        "La Tourelle (Sous-bois)": [
+          "La Tourelle"
+        ],
+        "La Vieille-Côte (Sous-bois)": [
+          "La Vieille-Côte"
+        ],
+        "La Chaudière (Sous-bois)": [
+          "La Chaudière"
+        ],
+        "La Charlevoix accès D (Bas)": [
+          "La Charlevoix (Bas)"
+        ],
+        "L'Artimon (Sous-bois)": [
+          "L'Artimon"
+        ],
+        "La 42 (Bas)": [
+          "La 42"
+        ],
+        "La Charlevoix accès C (Haut)": [
+          "La Charlevoix (Haut)"
+        ]
+      }
     }
   },
   "license": "Remontées, pistes et damage, Le Massif de Charlevoix (lemassif.com) — Betreiberbericht",

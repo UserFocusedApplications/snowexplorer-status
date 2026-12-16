@@ -58,5 +58,22 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 229 (白馬八方尾根). Der Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig: mit lang=en sind die Namen ausserhalb von Niseko leer. Statuswoerter Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft); Pisten OPEN/CLOSED. Kein Sektorfilter noetig, die skiareaId ist das Gebiet. Abgleich: Yukiyama-Webseite skiarea/229 nennt 20 Lifte / 16 Pisten, die API liefert 21 Lift- und 15 Pistenzeilen (Differenz sind zusaetzliche Bahnen bzw. Kinder-/Verbindungslaeufe im Datensatz des Betreibers). Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 229 (白馬八方尾根). Der Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig: mit lang=en sind die Namen ausserhalb von Niseko leer. Statuswoerter Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft); Pisten OPEN/CLOSED. Kein Sektorfilter noetig, die skiareaId ist das Gebiet. Abgleich: Yukiyama-Webseite skiarea/229 nennt 20 Lifte / 16 Pisten, die API liefert 21 Lift- und 15 Pistenzeilen (Differenz sind zusaetzliche Bahnen bzw. Kinder-/Verbindungslaeufe im Datensatz des Betreibers). Stand 14/12/2026.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "国際第3ペア": [
+          "国際第3ペア(A線)",
+          "国際第3ペア(B線)"
+        ],
+        "名木山第3トリプル": [
+          "名木山第3トリプルリフトA線",
+          "名木山第3トリプルリフトB線"
+        ],
+        "名木山第2ペア": [
+          "名木山第2ペアリフトA線"
+        ]
+      }
+    }
+  }
 }

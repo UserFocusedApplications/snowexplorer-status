@@ -4,18 +4,38 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/531005985"],
+  "osmIDs": [
+    "way/531005985"
+  ],
   "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "Peak 8 SuperConnect": [
+          "Peak 8 SuperConnect Lower",
+          "Peak 8 SuperConnect Upper"
+        ]
+      }
     }
   },
   "license": "Breckenridge terrain and lift status",

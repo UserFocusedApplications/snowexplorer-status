@@ -1,66 +1,72 @@
 {
- "id": "alpincenter-bottrop",
- "name": "alpincenter Bottrop",
- "osmIDs": [
-  "way/1578567707"
- ],
- "url": "https://alpincenter.com/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.nav-item.nav-item--sub",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div[class*='sub-navigation-']"
-  }
- },
- "zero_open_ok": true,
- "license": "alpincenter Bottrop — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://alpincenter.com/. 2 Statuszeilen, 5 Namensueberdeckung."
+  "id": "alpincenter-bottrop",
+  "name": "alpincenter Bottrop",
+  "osmIDs": [
+    "way/1578567707"
+  ],
+  "url": "https://alpincenter.com/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.nav-item.nav-item--sub",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div[class*='sub-navigation-']",
+      "skip": "(?:^(?:Feiern|Firmen\\-\\ \\&\\ Gruppenausflüge|Gruppen\\ \\&\\ Events|Skischule)$)|^(?:Deutsch\\ English\\ Niederländisch|Freizeit|Sportshop|Zurück|Zurück\\ Bottrop\\ Skihalle\\ Skihalle\\ Skihalle\\ Dein\\ Besuch\\ Öffnungszeiten\\ \\&\\ Preise\\ Anfahrt\\ \\&\\ Parken\\ Pistenregeln\\ FAQ\\ Jobs\\ Skischule\\ Skischule\\ Skischule\\ Gruppenkurs\\ für\\ Anfänger\\ Skikindergarten\\ \\(4\\-6\\ Jahre\\)\\ Privatkurs\\ Intensivkurs\\ Wochenendkurse\\ Kinderferienkurse\\ Fit\\ für\\ die\\ Berge\\ Jobs\\ Sportshop\\ Sportshop\\ Sportshop\\ Angebot\\ vor\\ Ort\\ Skiservice\\ Urlaubsverleih\\ Gruppen\\ \\&\\ Events\\ Gruppen\\ \\&\\ Events\\ Gruppen\\ \\&\\ Events\\ Firmenausflug\\ Gruppenrabatt\\ Junggesellenenabschied\\ Kindergeburtstag\\ \"im\\ Schnee\"\\ Schulpaket\\ \"Sport\\ im\\ Schnee\"\\ Jugendfahrt\\ Weihnachtsfeier\\ Exklusiv\\-Anmietung\\ Biergarten\\ Übernachten\\ Jobs\\ Kontakt|Zurück\\ Wittenburg\\ Skihalle\\ Skihalle\\ Skihalle\\ Öffnungszeiten\\ \\&\\ Preise\\ Skischule\\ Skischule\\ Skischule\\ Privat\\-\\ \\&\\ Gruppenkurse\\ Kidscamps\\ Fit\\ for\\ the\\ mountain\\ Schulklassen\\ Racecenter\\ Tubing\\ FAQ\\ Pistenregeln\\ Wissenswertes\\ Restaurant\\ \\&\\ Bars\\ Übernachtung\\ Freizeit\\ Freizeit\\ Freizeit\\ Bowling\\ Tonis\\ Abenteuerwelt\\ E\\-Chopper\\ Wasserskilift\\ Zachun\\ Wasserskilift\\ Zachun\\ Wasserskilift\\ Zachun\\ Öffnungszeiten\\ \\&\\ Preise\\ Kurse\\ Gruppenausflüge\\ Obstacles\\ Restaurant\\ Badebereich\\ Camping\\ Kartbahn\\ Firmen\\-\\ \\&\\ Gruppenausflüge\\ Firmen\\-\\ \\&\\ Gruppenausflüge\\ Firmen\\-\\ \\&\\ Gruppenausflüge\\ Feiern\\ Feiern\\ Feiern\\ Abschlussfeier\\ \\&\\ Abiball\\ Hochzeitsfeier\\ Kindergeburtstag\\ Oktoberfest\\ Private\\ Feiern\\ Weihnachtsfeier\\ Teambuilding\\ Öffnungszeiten\\ Karriere\\ Kontakt)$",
+      "expand": {
+        "Skihalle": [
+          "Skilift"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "alpincenter Bottrop — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://alpincenter.com/. 2 Statuszeilen, 5 Namensueberdeckung."
 }

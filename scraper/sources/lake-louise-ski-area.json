@@ -12,18 +12,96 @@
   "extract": {
     "lifts": {
       "rows": "areas lift",
-      "name": ["", "@name"],
-      "status": ["", "@status"],
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "name": [
+        "",
+        "@name"
+      ],
+      "status": [
+        "",
+        "@status"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Grizzly Gondola": [
+          "Grizzly Express Gondola"
+        ],
+        "Top of the World": [
+          "Top of the World Express"
+        ],
+        "Summit Chair": [
+          "Summit"
+        ],
+        "Pipestone Express Chair": [
+          "Pipestone Express"
+        ]
+      }
     },
     "pistes": {
       "rows": "areas trail",
-      "name": ["", "@name"],
-      "status": ["", "@status"],
-      "kind": ["", "@difficulty"],
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "name": [
+        "",
+        "@name"
+      ],
+      "status": [
+        "",
+        "@status"
+      ],
+      "kind": [
+        "",
+        "@difficulty"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Eagle Flight": [
+          "Eagles Flight"
+        ],
+        "Eagle's Beak": [
+          "Eagles Beak"
+        ],
+        "Pinecone Way": [
+          "Pine Cone Way"
+        ],
+        "Tickety Chutes": [
+          "Tickety Chute"
+        ],
+        "Ptarmigan Cat Track": [
+          "\"007\" Ptarmigan Cat Track"
+        ],
+        "2/3 Shoulder": [
+          "Two Thirds Shoulder"
+        ],
+        "Read's Way": [
+          "Reads' Way"
+        ],
+        "Kiddie's Corner": [
+          "Kiddies' Corner"
+        ],
+        "Fourth Gate": [
+          "Forth Gate"
+        ],
+        "Instructors Bowl": [
+          "Instructor's Bowl"
+        ],
+        "Instructors Gully": [
+          "Instructor's Gully"
+        ],
+        "Doughnut Plains": [
+          "166 Doughnut Plains"
+        ],
+        "Maintenance Gully": [
+          "Maitenance Gully"
+        ]
+      }
     }
   },
   "engine_needs": [

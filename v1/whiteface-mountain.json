@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:08+00:00",
-  "validUntil": "2026-12-23T13:37:08+00:00",
+  "fetchedAt": "2026-12-16T20:34:43+00:00",
+  "validUntil": "2026-12-23T20:34:43+00:00",
   "source": {
     "name": "Whiteface Mountain",
     "url": "https://whiteface.com/mountain/conditions/",
@@ -20,9 +20,9 @@
     "license": "Whiteface Mountain conditions report"
   },
   "counts": {
-    "open": 3,
-    "closed": 8,
-    "unknown": 0,
+    "open": 0,
+    "closed": 9,
+    "unknown": 2,
     "total": 11
   },
   "lifts": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "whiteface-mountain-4",
-      "name": "Lookout Mountain",
+      "name": "Lookout Mountain Triple",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -77,7 +77,7 @@
     {
       "id": "whiteface-mountain-6",
       "name": "Face Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -85,7 +85,7 @@
     {
       "id": "whiteface-mountain-7",
       "name": "Summit Quad",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -109,15 +109,15 @@
     {
       "id": "whiteface-mountain-10",
       "name": "Cloudsplitter Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 90,
+    "open": 7,
+    "closed": 93,
     "unknown": 0,
     "total": 100
   },
@@ -126,7 +126,7 @@
       "id": "whiteface-mountain-p0",
       "name": "Boreen",
       "kind": "Easier",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -140,7 +140,7 @@
       "id": "whiteface-mountain-p2",
       "name": "Broadway",
       "kind": "More Difficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -152,14 +152,14 @@
     },
     {
       "id": "whiteface-mountain-p4",
-      "name": "Burton’s Cutoff",
+      "name": "Burton's",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whiteface-mountain-p5",
-      "name": "Danny’s Bridge",
+      "name": "Danny's Bridge",
       "kind": "Easier",
       "status": "closed",
       "reportedAt": null
@@ -194,7 +194,7 @@
     },
     {
       "id": "whiteface-mountain-p10",
-      "name": "Lower Valley",
+      "name": "L. Valley",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -229,7 +229,7 @@
     },
     {
       "id": "whiteface-mountain-p15",
-      "name": "Upper Valley",
+      "name": "U. Valley",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -320,7 +320,7 @@
     },
     {
       "id": "whiteface-mountain-p28",
-      "name": "Bobcat Chute",
+      "name": "Bobcat Shoot",
       "kind": "Easier",
       "status": "closed",
       "reportedAt": null
@@ -376,14 +376,14 @@
     },
     {
       "id": "whiteface-mountain-p36",
-      "name": "1900 Road",
+      "name": "1,900 Road",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whiteface-mountain-p37",
-      "name": "2200 Road",
+      "name": "2,200 Road",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -404,7 +404,7 @@
     },
     {
       "id": "whiteface-mountain-p40",
-      "name": "Draper’s Drop",
+      "name": "Draper's Drop",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -420,7 +420,7 @@
       "id": "whiteface-mountain-p42",
       "name": "Essex",
       "kind": "Most Difficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -572,7 +572,7 @@
     },
     {
       "id": "whiteface-mountain-p64",
-      "name": "Hoyt’s High",
+      "name": "Hoyt's High",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -593,14 +593,14 @@
     },
     {
       "id": "whiteface-mountain-p67",
-      "name": "Wilmington Trail",
+      "name": "The Wilmington Trail",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whiteface-mountain-p68",
-      "name": "Blazer’s Bluff",
+      "name": "Blazer's Bluff",
       "kind": "Expert Only",
       "status": "closed",
       "reportedAt": null
@@ -649,7 +649,7 @@
     },
     {
       "id": "whiteface-mountain-p75",
-      "name": "John’s Bypass",
+      "name": "John's Bypass",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -677,7 +677,7 @@
     },
     {
       "id": "whiteface-mountain-p79",
-      "name": "Paron’s Run",
+      "name": "Paron's Run",
       "kind": "More Difficult",
       "status": "open",
       "reportedAt": null
@@ -726,7 +726,7 @@
     },
     {
       "id": "whiteface-mountain-p86",
-      "name": "Weber’s Way",
+      "name": "Weber's Way",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -768,7 +768,7 @@
     },
     {
       "id": "whiteface-mountain-p92",
-      "name": "Rand’s Last Stand",
+      "name": "Rand's Last Stand",
       "kind": "Expert Only",
       "status": "closed",
       "reportedAt": null
@@ -810,7 +810,7 @@
     },
     {
       "id": "whiteface-mountain-p98",
-      "name": "10th Mountain Division Glades",
+      "name": "10th Mt. Division Glades",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null

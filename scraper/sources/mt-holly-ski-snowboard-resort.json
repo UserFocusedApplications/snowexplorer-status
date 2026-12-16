@@ -35,7 +35,39 @@
         "coming soon",
         "scheduled"
       ],
-      "skip": "^(lifts?|status)$"
+      "skip": "^(lifts?|status)$",
+      "expand": {
+        "Chair Lift #1": [
+          "Chair 1"
+        ],
+        "Chair Lift #2": [
+          "Chair 2"
+        ],
+        "Chair Lift #4": [
+          "Chair 4"
+        ],
+        "Chair Lift #5": [
+          "Chair 5"
+        ],
+        "Chair Lift #6 Lightning Exp": [
+          "Lightning Express"
+        ],
+        "Chair Lift #7": [
+          "Chair 7"
+        ],
+        "Rope Tow #1": [
+          "Rope 1"
+        ],
+        "Rope Tow #2": [
+          "Rope 2"
+        ],
+        "Rope Tow #3": [
+          "Rope 3"
+        ],
+        "Rope Tow #4": [
+          "Rope 4"
+        ]
+      }
     },
     "pistes": {
       "rows": "p.trail-access-name, p.terrain-park-access-name",
@@ -64,7 +96,12 @@
         "coming soon",
         "scheduled"
       ],
-      "skip": "^(trails?|status)$"
+      "skip": "^(trails?|status)$",
+      "expand": {
+        "Glacer Gap": [
+          "Glacier Gap"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

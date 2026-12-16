@@ -4,29 +4,99 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/530998526"],
+  "osmIDs": [
+    "way/530998526"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=6",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "MountainAreas[*].Lifts",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Wild Blue Gondola Lower": [
+          "Wild Blue Gondola I"
+        ],
+        "Wild Blue Gondola Upper": [
+          "Wild Blue Gondola II"
+        ],
+        "Bar-UE": [
+          "Bar UE"
+        ],
+        "Morningside": [
+          "Morningside Lift"
+        ],
+        "Buckaroo Carpet": [
+          "Buckaroo"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "Difficulty",
-      "filter": { "MountainAreaName": ["Steamboat"] },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "filter": {
+        "MountainAreaName": [
+          "Steamboat"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "BC Lift Line": [
+          "BC Liftline"
+        ],
+        "Bugs' Run": [
+          "Bug's Run"
+        ],
+        "Eagles Nest": [
+          "Eagle's Nest"
+        ],
+        "Highline": [
+          "High Line"
+        ],
+        "Jess' Cut-Off": [
+          "Jess' Cut Off"
+        ],
+        "Legends Trees": [
+          "Legend's Trees"
+        ],
+        "North St. Pats": [
+          "North St Pats"
+        ],
+        "Skidaddle": [
+          "Ski Daddle"
+        ],
+        "Sunshine Lift Line Lower": [
+          "Sunshine Liftline Lower"
+        ]
+      }
     },
     "updated": "SnowReport.LastUpdate"
   },

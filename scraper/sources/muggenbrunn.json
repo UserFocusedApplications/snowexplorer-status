@@ -19,11 +19,26 @@
     },
     "lifts": {
       "rows": ".elementor-widget-icon-box",
-      "name": [".elementor-icon-box-title", "text"],
-      "status": ["i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-times"],
-      "skip": "^(Flutlicht|Snowpark)$"
+      "name": [
+        ".elementor-icon-box-title",
+        "text"
+      ],
+      "status": [
+        "i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-times"
+      ],
+      "skip": "^(Flutlicht|Snowpark)$",
+      "expand": {
+        "Köpfle": [
+          "Köpflelift"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

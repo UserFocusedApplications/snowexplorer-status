@@ -4,10 +4,14 @@
   "scope": "Jizerské hory – Tanvaldský Špičák (Tanvald) und Severák (Hrabětice u Janova nad Nisou), Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/18543248"],
+  "osmIDs": [
+    "relation/18543248"
+  ],
   "url": "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-tanvaldsky-spicak",
   "kind": "html",
-  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8"
+  },
   "zero_open_ok": true,
   "lifts_urls": [
     "https://www.skijizerky.cz/cz/zima/skiarena/skiareal-tanvaldsky-spicak",
@@ -20,23 +24,93 @@
   "extract": {
     "lifts": {
       "rows": "div.tabGen table tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td.tg-stav", "text"],
-      "kind": ["td:nth-child(5)", "text"],
-      "open": ["v provozu", "Otevřena"],
-      "closed": ["mimo provoz", "Zavřena"],
-      "unknown": ["v přípravě", "připravujeme", "plánováno"],
-      "context": { "within": "div.tabGen", "contains": "Kapacita" }
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td.tg-stav",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(5)",
+        "text"
+      ],
+      "open": [
+        "v provozu",
+        "Otevřena"
+      ],
+      "closed": [
+        "mimo provoz",
+        "Zavřena"
+      ],
+      "unknown": [
+        "v přípravě",
+        "připravujeme",
+        "plánováno"
+      ],
+      "context": {
+        "within": "div.tabGen",
+        "contains": "Kapacita"
+      },
+      "expand": {
+        "Špičák I - Lanová dráha": [
+          "Špičák 1 - lanová dráha"
+        ],
+        "Špičák II - Zalomený": [
+          "Zalomený"
+        ],
+        "U Arniky I - Poma F10": [
+          "U Arniky I"
+        ],
+        "U Arniky II - Poma F10": [
+          "U Arniky II"
+        ],
+        "Jih - Kotva VL500": [
+          "Jih"
+        ]
+      },
+      "skip": "^(?:Špičák\\ II\\ \\-\\ Pohyblivý\\ pás)$"
     },
     "pistes": {
       "rows": "div.tabGen table tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td.tg-stav", "text"],
-      "kind": ["td:nth-child(4)", "text"],
-      "open": ["Otevřena", "v provozu"],
-      "closed": ["Zavřena", "mimo provoz"],
-      "unknown": ["v přípravě", "připravujeme", "plánováno"],
-      "context": { "within": "div.tabGen", "contains": "Převýšení" }
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td.tg-stav",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "open": [
+        "Otevřena",
+        "v provozu"
+      ],
+      "closed": [
+        "Zavřena",
+        "mimo provoz"
+      ],
+      "unknown": [
+        "v přípravě",
+        "připravujeme",
+        "plánováno"
+      ],
+      "context": {
+        "within": "div.tabGen",
+        "contains": "Převýšení"
+      },
+      "expand": {
+        "Slalomák do Rukávu": [
+          "Slalomák"
+        ],
+        "Přemostěná": [
+          "Přemostění"
+        ]
+      }
     }
   },
   "license": "SKI bižu s.r.o. – provozní přehled areálů Tanvaldský Špičák a Severák (skijizerky.cz)",

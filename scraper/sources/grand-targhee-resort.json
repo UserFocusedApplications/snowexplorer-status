@@ -1,71 +1,386 @@
 {
- "id": "grand-targhee-resort",
- "name": "Grand Targhee Resort",
- "osmIDs": [
-  "way/952802401"
- ],
- "url": "https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.cell.f-icon",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "article.ai-center.border-bottom.d-flex"
-  }
- },
- "zero_open_ok": true,
- "license": "Grand Targhee Resort — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report. 120 Statuszeilen, 106 Namensueberdeckung."
+  "id": "grand-targhee-resort",
+  "name": "Grand Targhee Resort",
+  "osmIDs": [
+    "way/952802401"
+  ],
+  "url": "https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.cell.f-icon",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "article.ai-center.border-bottom.d-flex",
+      "expand": {
+        "Blackfoot 9:00am - 3:30pm Open": [
+          "Blackfoot"
+        ],
+        "Colter 9:00am - 3:30pm Open": [
+          "Colter Lift"
+        ],
+        "Dreamcatcher 9:00am - 4:00pm Open": [
+          "Dreamcatcher"
+        ],
+        "Sacajawea 9:00am - 3:45pm Open": [
+          "Sacajawea"
+        ],
+        "Shoshone 9:00am - 4:00pm Open": [
+          "Shoshone"
+        ],
+        "Huckleberry 9:00am - 4:00pm Open": [
+          "Huckleberry Conveyor"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Intermediate Blackfoot Traverse Groomed (AM) Open": [
+          "Blackfoot Traverse"
+        ],
+        "Intermediate Chief Joseph Bowl Groomed (AM) Open": [
+          "Chief Joe Bowl"
+        ],
+        "Intermediate Chief Joseph Traverse Groomed (AM) Open": [
+          "Chief Joseph Traverse"
+        ],
+        "Intermediate Floyd's Fantasy Open": [
+          "Floyd's Fantasy"
+        ],
+        "Intermediate Funnel Open": [
+          "Funnel"
+        ],
+        "Intermediate North Boundary Traverse Groomed (AM) Open": [
+          "North Boundary Traverse"
+        ],
+        "Intermediate Steamvent Open": [
+          "Steamvent"
+        ],
+        "Intermediate Williamson Bowl Groomed (AM) Open": [
+          "Williamson Bowl"
+        ],
+        "Advanced Arrowhead Open": [
+          "Arrowhead"
+        ],
+        "Advanced Fallen Timber Open": [
+          "Fallen Timber"
+        ],
+        "Advanced Lost Warrior Open": [
+          "Lost Warrior"
+        ],
+        "Advanced Powder Cache Open": [
+          "Powder Cache"
+        ],
+        "Advanced Raven Wood Open": [
+          "Raven Wood"
+        ],
+        "Intermediate Ermine Groomed (PM) Open": [
+          "Ermine"
+        ],
+        "Intermediate Goat Path Groomed (PM) Open": [
+          "Goat Path"
+        ],
+        "Intermediate Jack Straw Lower Open": [
+          "Jack Straw"
+        ],
+        "Intermediate Paintbrush Groomed (PM) Open": [
+          "Paintbrush"
+        ],
+        "Intermediate Poudrerie Open": [
+          "Poudrerie"
+        ],
+        "Intermediate Rendezvous Lower Groomed (PM) Open": [
+          "Redezvous"
+        ],
+        "Intermediate Rolling Thunder Lower Groomed (PM) Open": [
+          "Rolling Thunder"
+        ],
+        "Advanced Beaver Dick's Lower Open": [
+          "Beaver Dick's"
+        ],
+        "Advanced Eleanor Open": [
+          "Eleanor"
+        ],
+        "Advanced Pierre's Hole Lower Open": [
+          "Pierre's Hole"
+        ],
+        "Advanced Silver Jae Lower Open": [
+          "Silver Jae"
+        ],
+        "Advanced Tanglefoot Open": [
+          "Tanglewood"
+        ],
+        "Expert Bobcat Closed": [
+          "Bobcat"
+        ],
+        "Expert Cornice Interruptus Closed": [
+          "Cornice Interruptus"
+        ],
+        "Expert Das Boat Closed": [
+          "Das Boat"
+        ],
+        "Expert Otter Dog Closed": [
+          "Otter Dog"
+        ],
+        "Expert Reliable Closed": [
+          "Reliable"
+        ],
+        "Expert Toilet Bowl Closed": [
+          "Toilet Bowl"
+        ],
+        "Beginner Teton Vista Traverse Groomed (PM) Open": [
+          "Teton Vista Traverse"
+        ],
+        "Intermediate Big Thunder Groomed (PM) Open": [
+          "Big Thunder"
+        ],
+        "Intermediate Crazy Horse Groomed (PM) Open": [
+          "Crazy Horse"
+        ],
+        "Intermediate Headwall Traverse Groomed (AM) Open": [
+          "Headwall Traverse"
+        ],
+        "Intermediate Lost Groomers Groomed (PM) Open": [
+          "Lost Groomer"
+        ],
+        "Intermediate Midway Traverse Groomed (AM) Open": [
+          "Midway Traverse"
+        ],
+        "Intermediate Painted Pony Open": [
+          "Painted Pony"
+        ],
+        "Intermediate Powder Reserve Traverse Groomed (PM) Open": [
+          "Powder Reserve Traverse"
+        ],
+        "Intermediate Rock Garden Groomed (PM) Open": [
+          "Rock Garden"
+        ],
+        "Intermediate Sitting Bull Ridge Groomed (PM) Open": [
+          "Sitting Bull"
+        ],
+        "Intermediate Six Shooter Open": [
+          "Six Shooter"
+        ],
+        "Intermediate Slim's Shot Groomed (PM) Open": [
+          "Slim's Shot"
+        ],
+        "Intermediate Sweetwater Open": [
+          "Sweetwater"
+        ],
+        "Intermediate Wandering Moose Open": [
+          "Wandering Moose"
+        ],
+        "Intermediate Wild Turkey Groomed (PM) Open": [
+          "Wild Turkey"
+        ],
+        "Intermediate Wild Willie Open": [
+          "Wild Willie"
+        ],
+        "Advanced Crazy Horse Woods Open": [
+          "Croazy Horse Woods"
+        ],
+        "Advanced East Woods Open": [
+          "East Woods"
+        ],
+        "Advanced Happy Hunting Grounds Open": [
+          "Happy Hunting Grounds"
+        ],
+        "Advanced Headwall Open": [
+          "Headwall"
+        ],
+        "Advanced Instructor Chute Open": [
+          "Instructor's Chute"
+        ],
+        "Advanced Ladies Waist Open": [
+          "Ladies Waist"
+        ],
+        "Advanced Lightning Trees Open": [
+          "Lightning Trees"
+        ],
+        "Advanced Middle Earth Open": [
+          "Middle Earth"
+        ],
+        "Advanced Nasty Gash Open": [
+          "Nasty Gash"
+        ],
+        "Advanced Patrol Chute Open": [
+          "Patrol Chute"
+        ],
+        "Advanced The Bad Open": [
+          "The Bad"
+        ],
+        "Advanced The Face Groomed (AM) Open": [
+          "The Face"
+        ],
+        "Advanced The Good Open": [
+          "The Good"
+        ],
+        "Advanced The Ugly Open": [
+          "The Ugly"
+        ],
+        "Advanced Waterfall Open": [
+          "Waterfall"
+        ],
+        "Intermediate Bird Woman Open": [
+          "Bird Woman"
+        ],
+        "Intermediate Dreamweaver Lower Groomed (PM) Open": [
+          "Dreamweaver"
+        ],
+        "Intermediate Medicine Bowl Open": [
+          "Medicine Bowl"
+        ],
+        "Intermediate Mill Creek Traverse Groomed (PM) Open": [
+          "Millcreek Traverse"
+        ],
+        "Intermediate Powwow Open": [
+          "Powwow"
+        ],
+        "Intermediate Screaming Cheetah Open": [
+          "Screaming Cheatah"
+        ],
+        "Intermediate Shadow Woman Open": [
+          "Shadow Woman"
+        ],
+        "Intermediate Shaman Open": [
+          "Shaman"
+        ],
+        "Intermediate Snowdancer Lower Groomed (PM) Open": [
+          "Snowdancer"
+        ],
+        "Intermediate Wampum Open": [
+          "Wampum"
+        ],
+        "Intermediate Wolverine Groomed (PM) Open": [
+          "Wolverine"
+        ],
+        "Advanced Northern Lights Open": [
+          "Northern Lights"
+        ],
+        "Advanced Quiver Open": [
+          "Quiver."
+        ],
+        "Advanced Wachabe Woods Open": [
+          "Watchabe Woods"
+        ],
+        "Beginner Alley Oop Alley Groomed (AM) Open": [
+          "Alley Oop Alley"
+        ],
+        "Beginner Big Horn Groomed (PM) Open": [
+          "Big Horn"
+        ],
+        "Beginner Bobsled Groomed (AM) Open": [
+          "Bobsled"
+        ],
+        "Beginner Fred's Chute Groomed (AM) Open": [
+          "Fred's Chute"
+        ],
+        "Beginner Huckleberry Groomed (AM) Open": [
+          "Huckleberry"
+        ],
+        "Beginner Little Beaver Traverse Groomed (AM) Open": [
+          "Little Beaver Traverse"
+        ],
+        "Beginner Little Big Horn Groomed (AM) Open": [
+          "Little Bighorn"
+        ],
+        "Beginner Lower Exhibition Open": [
+          "Lower Exhibition"
+        ],
+        "Beginner Mark's Meadow Groomed (AM) Open": [
+          "Mark's Meadow"
+        ],
+        "Beginner Outback Groomed (AM) Open": [
+          "Outback"
+        ],
+        "Beginner Palmer's Raceway Groomed (PM) Closed": [
+          "Palmer's Raceway"
+        ],
+        "Beginner Pie Highway Groomed (AM) Open": [
+          "Pie Highway"
+        ],
+        "Beginner Rainbow Road Groomed (AM) Open": [
+          "Rainbow Road"
+        ],
+        "Beginner Upper Exhibition Groomed (AM) Open": [
+          "Upper Exhibition"
+        ],
+        "Terrain Park North Pole Terrain Park Groomed (PM) Open": [
+          "North Pole"
+        ],
+        "Advanced K1 Open": [
+          "K-1"
+        ],
+        "Advanced Mary's Nipple Open": [
+          "Mary's Nipple Traverse"
+        ],
+        "Beginner Hamster Loop Groomed (AM) Open": [
+          "Hamster"
+        ],
+        "Beginner Snowdrift Loop Closed": [
+          "Snowdrift"
+        ],
+        "Intermediate Nordic Connector Closed": [
+          "Nordic Connector"
+        ],
+        "Intermediate Rick's Basin Loop Closed": [
+          "Rick's Basin"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Grand Targhee Resort — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.grandtarghee.com/mountain/reports-hours/lifts-trails-report. 120 Statuszeilen, 106 Namensueberdeckung."
 }

@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:33:44+00:00",
+  "validUntil": "2026-12-23T20:33:44+00:00",
   "source": {
     "name": "Saas-Fee",
     "url": "https://www.saas-fee.ch/de/offene-anlagen/saas-fee",
@@ -21,10 +21,10 @@
     "license": "Saastal Bergbahnen AG — Offene Anlagen (saas-fee.ch)"
   },
   "counts": {
-    "open": 16,
+    "open": 17,
     "closed": 7,
     "unknown": 0,
-    "total": 23
+    "total": 24
   },
   "lifts": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "id": "saas-fee-7",
-      "name": "Spielboden",
+      "name": "Spielbodenbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -117,7 +117,7 @@
     },
     {
       "id": "saas-fee-11",
-      "name": "Allalin 2",
+      "name": "Mittelallalin 2",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -125,7 +125,7 @@
     },
     {
       "id": "saas-fee-12",
-      "name": "Allalin 3",
+      "name": "Mittelallalin 3",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -133,7 +133,7 @@
     },
     {
       "id": "saas-fee-13",
-      "name": "Allalin 4/5",
+      "name": "Mittelallalin 4",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -141,7 +141,7 @@
     },
     {
       "id": "saas-fee-14",
-      "name": "Allalin 5",
+      "name": "Mittelallalin 5",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -149,6 +149,14 @@
     },
     {
       "id": "saas-fee-15",
+      "name": "Allalin 5",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "saas-fee-16",
       "name": "Bifig/Kalbermatten 1",
       "status": "closed",
       "reportedAt": null,
@@ -156,7 +164,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-16",
+      "id": "saas-fee-17",
       "name": "Bifig/Kalbermatten 2",
       "status": "open",
       "reportedAt": null,
@@ -164,7 +172,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-17",
+      "id": "saas-fee-18",
       "name": "Egginerjoch",
       "status": "open",
       "reportedAt": null,
@@ -172,7 +180,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-18",
+      "id": "saas-fee-19",
       "name": "Leeboden",
       "status": "closed",
       "reportedAt": null,
@@ -180,7 +188,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-19",
+      "id": "saas-fee-20",
       "name": "Mittaghorn",
       "status": "closed",
       "reportedAt": null,
@@ -188,7 +196,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-20",
+      "id": "saas-fee-21",
       "name": "Panoramalift",
       "status": "open",
       "reportedAt": null,
@@ -196,7 +204,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-21",
+      "id": "saas-fee-22",
       "name": "Stafelwald 1",
       "status": "closed",
       "reportedAt": null,
@@ -204,7 +212,7 @@
       "liftType": null
     },
     {
-      "id": "saas-fee-22",
+      "id": "saas-fee-23",
       "name": "Stafelwald 2",
       "status": "closed",
       "reportedAt": null,
@@ -221,21 +229,21 @@
   "pistes": [
     {
       "id": "saas-fee-p0",
-      "name": "01 Plattjen",
+      "name": "Plattjen",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p1",
-      "name": "01a National",
+      "name": "National",
       "kind": "Skiroute / ski route",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p2",
-      "name": "02 Galen (rot)",
+      "name": "Galen",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
@@ -249,7 +257,7 @@
     },
     {
       "id": "saas-fee-p4",
-      "name": "02a Wang",
+      "name": "Wang",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
@@ -263,14 +271,14 @@
     },
     {
       "id": "saas-fee-p6",
-      "name": "03 Waldweg",
+      "name": "Waldweg",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p7",
-      "name": "04 Egginer (2)",
+      "name": "Egginer",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
@@ -284,182 +292,182 @@
     },
     {
       "id": "saas-fee-p9",
-      "name": "04a Ritzi",
+      "name": "Ritzi",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p10",
-      "name": "04b Gletschergrotte",
+      "name": "Gletschergrotte",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p11",
-      "name": "04c Skiweg",
+      "name": "Skiweg Ritzi",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p12",
-      "name": "05 Felskinn",
+      "name": "Felskinn",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p13",
-      "name": "05a Eiskristall",
+      "name": "Eiskristall",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p14",
-      "name": "06 Moräne",
+      "name": "Morenia",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p15",
-      "name": "06a Kanonenrohr",
+      "name": "Kanonenrohr",
       "kind": "Skiroute / ski route",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p16",
-      "name": "06b Sperwerzucht",
+      "name": "Sperwerzucht",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p17",
-      "name": "07 Altes Kanonenrohr",
+      "name": "Altes Kanonenrohr",
       "kind": "Skiroute / ski route",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p18",
-      "name": "08 Mittaghorn",
+      "name": "Mittaghorn",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p19",
-      "name": "09 Egginerjoch",
+      "name": "Egginerjoch",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p20",
-      "name": "10 Weisse Meile",
+      "name": "Weisse Meile",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p21",
-      "name": "10a Feechatz-Piste",
+      "name": "Feechatz",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p22",
-      "name": "10b Gletscherband",
+      "name": "Gletscherband",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p23",
-      "name": "11 Längfluh",
+      "name": "Längfluh",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p24",
-      "name": "11a Spielboden",
+      "name": "Spielboden",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p25",
-      "name": "11b Oberer Spielboden",
+      "name": "Oberer Spielboden",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p26",
-      "name": "13 Weisse Perle",
+      "name": "Weisse Perle",
       "kind": "Skiroute / ski route",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p27",
-      "name": "15a Felsental",
+      "name": "Felsental",
       "kind": "Skiroute / ski route",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p28",
-      "name": "17a Gletscherpromenade",
+      "name": "Gletscherpromenade",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p29",
-      "name": "18 Metro",
+      "name": "Metro",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p30",
-      "name": "18a Ski Star",
+      "name": "SkiStar",
       "kind": "Rennstrecke / Race track",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p31",
-      "name": "19 Allalin",
+      "name": "Allalin (Sommer)",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p32",
-      "name": "19b Derbyschuss",
+      "name": "Derbyschuss",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p33",
-      "name": "20 Stafelwald",
+      "name": "Stafelwald",
       "kind": "Skipiste / slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "saas-fee-p34",
-      "name": "21 Kalbermatten",
+      "name": "Kalbermatten",
       "kind": "Skipiste / slope",
       "status": "open",
       "reportedAt": null

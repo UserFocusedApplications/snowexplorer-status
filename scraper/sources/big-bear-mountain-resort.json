@@ -34,7 +34,12 @@
         "scheduled",
         "pending",
         "opening soon"
-      ]
+      ],
+      "expand": {
+        "MC 1": [
+          "MC1"
+        ]
+      }
     },
     "pistes": {
       "root": "Resorts[*].MountainAreas[*].Trails",
@@ -63,7 +68,30 @@
         "scheduled",
         "pending",
         "opening soon"
-      ]
+      ],
+      "expand": {
+        "Surprise Run": [
+          "Suprise Run"
+        ],
+        "7 Down": [
+          "7-Down"
+        ],
+        "Log Chute (Lower)": [
+          "Log Chute"
+        ],
+        "Miracle Mile (Lower)": [
+          "Miracle Mile"
+        ],
+        "Summit Run (Lower)": [
+          "Summit Run"
+        ],
+        "Timber Ridge (Lower)": [
+          "Timber Ridge"
+        ],
+        "Park Run (Face)": [
+          "Park Run"
+        ]
+      }
     }
   },
   "engine_needs": [

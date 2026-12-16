@@ -155,5 +155,208 @@
   "engine_needs": [
     "A row filter for the JSON reader: keep only rows whose field equals one of a list of values (here obstacles: trailType = DOWNHILL_SKIING), so the same document does not have to be fetched twice through the join reader.",
     "A second kind field per row: the join reader carries only one (used for trailType), so a piste's difficulty (trailLevel) and its type cannot both be published."
-  ]
+  ],
+  "extract": {
+    "lifts": {
+      "expand": {
+        "TSD DU FRENE": [
+          "Frêne"
+        ],
+        "TSD LUNE BLEUE": [
+          "Lune Bleue"
+        ],
+        "TS MOLLARET": [
+          "Mollaret"
+        ],
+        "TS SOLEIL ROUGE": [
+          "Soleil Rouge"
+        ],
+        "TK COTE 2305": [
+          "Cote 2305"
+        ],
+        "TK ROCHER BLANC": [
+          "Rocher Blanc"
+        ],
+        "TK SLALOM 1-2": [
+          "Slalom 1",
+          "Slalom 2"
+        ],
+        "TAPIS CROUES": [
+          "Tapis du Crouès"
+        ],
+        "TS DE LA LAUZIERE": [
+          "Lauzière"
+        ],
+        "TSD MARQUIS": [
+          "Marquis"
+        ],
+        "TS DES CLOCHETTES": [
+          "Clochettes"
+        ],
+        "FIL DES NEIGES DES FEES": [
+          "Téléski des fées"
+        ],
+        "TK SAPIN": [
+          "Sapin"
+        ],
+        "TK SCHUSS": [
+          "Schuss"
+        ],
+        "TC PLANCHAMP": [
+          "Planchamp"
+        ],
+        "TSD BIOLLENE": [
+          "Biollène"
+        ],
+        "TSD DU MOREL": [
+          "Morel"
+        ],
+        "TC CELLIERS": [
+          "Celliers"
+        ],
+        "TSD COMBELOUVIERE": [
+          "Combelouvière"
+        ],
+        "TSF LANCHETTES": [
+          "Lanchettes"
+        ],
+        "TK GELAZ": [
+          "Gelaz"
+        ],
+        "TK MONTOLIVET": [
+          "Montolivet"
+        ],
+        "TK ROCHETTE": [
+          "Rochette"
+        ],
+        "TSD MADELEINE": [
+          "Madeleine"
+        ],
+        "TSF DU ROSET": [
+          "Roset"
+        ],
+        "TK DE LA VALETTE": [
+          "Valette"
+        ],
+        "TK DES SOURCES": [
+          "Sources"
+        ],
+        "TC DE PIERRAFORT": [
+          "Pierrafort"
+        ],
+        "TSD DU MOTTET": [
+          "Mottet"
+        ],
+        "TK CHEVAL BLANC": [
+          "Cheval Blanc"
+        ],
+        "TK DE COTE SOLEIL": [
+          "Côte Soleil"
+        ],
+        "TK DU BLANCHOT": [
+          "Blanchot"
+        ],
+        "TK DU GOLLET": [
+          "Gollet"
+        ],
+        "TK DU PRARIOND": [
+          "Prariond"
+        ],
+        "TK DU RIONDET": [
+          "Riondet"
+        ],
+        "TK DU ROCHER": [
+          "Rocher"
+        ],
+        "TK MALATRAI": [
+          "Malatrai"
+        ],
+        "LES PELEVES": [
+          "Pélèves"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "La Bartavelle": [
+          "Bartavelle"
+        ],
+        "Le Lac Blanc": [
+          "Lac Blanc"
+        ],
+        "Le Samourai": [
+          "Samouraï"
+        ],
+        "Route du Tour": [
+          "la Route du Tour"
+        ],
+        "Perelle": [
+          "La Perelle"
+        ],
+        "Colombe": [
+          "La Colombe"
+        ],
+        "Rimollard": [
+          "Le Rimolard"
+        ],
+        "ESPACE DEBUTANT BEAUDIN": [
+          "Zone débutant Beaudin"
+        ],
+        "LA COMBE DU MOREL": [
+          "Combe du Morel"
+        ],
+        "CHEMIN DES CASCADES": [
+          "Le Chemin des Cascades"
+        ],
+        "PASSAGE CASCADE": [
+          "Passage de la Cascade"
+        ],
+        "LES CHARMETTES": [
+          "Charmettes"
+        ],
+        "LE MUCILLON": [
+          "Mucillon"
+        ],
+        "L EAU ROUSSE": [
+          "L'eau Rousse"
+        ],
+        "FREERIDE DE LA PROCUREUSE": [
+          "Free Ride de la Procureuse"
+        ],
+        "LE PRAZ DU PRE": [
+          "La Praz du Pré"
+        ],
+        "LE ROCHER": [
+          "LeRocher"
+        ],
+        "MALATRAI 1": [
+          "Malatrai I"
+        ],
+        "MALATRAI 2": [
+          "Malatrai II"
+        ],
+        "L ORATOIRE": [
+          "L'Oratoire"
+        ],
+        "L ORATOIRE  MOREL": [
+          "Oratoire au Morel"
+        ],
+        "LA FULLY": [
+          "Fuly"
+        ],
+        "LE PLAN DU FAVRE": [
+          "Plan du Favre"
+        ],
+        "FREERIDE DU GOLLET": [
+          "Free ride du Gollet"
+        ],
+        "CREVE TETE": [
+          "Crêve-tête"
+        ],
+        "FREERIDE DU RIONDET": [
+          "Free ride du Riondet"
+        ]
+      }
+    }
+  }
 }

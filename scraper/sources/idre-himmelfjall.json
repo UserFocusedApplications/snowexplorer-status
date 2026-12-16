@@ -44,7 +44,13 @@
         "Stänger",
         "Preliminär",
         "Inställd"
-      ]
+      ],
+      "expand": {
+        "Valhallia Express": [
+          "Valhalia express"
+        ]
+      },
+      "skip": "^(?:Rullband\\ \\-\\ Flingas\\ barnland|Rullband\\ sydtransporten)$"
     },
     "pistes": {
       "rows": "div.uk-accordion-content.slopes li:not(.uk-text-right)",
@@ -68,7 +74,18 @@
         "Stänger",
         "Preliminär",
         "Inställd"
-      ]
+      ],
+      "expand": {
+        "Bergstoppvätten": [
+          "Bergstoppsvätten"
+        ],
+        "Frida Race Arena": [
+          "Frida race areana"
+        ],
+        "Odingen": [
+          "Odlingen"
+        ]
+      }
     }
   },
   "license": "Idre Himmelfjäll — Aktuellt på fjället (Betreiberbericht)",

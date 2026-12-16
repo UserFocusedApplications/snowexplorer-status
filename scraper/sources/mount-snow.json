@@ -4,28 +4,134 @@
   "scope": "Vermont, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/860260235"],
+  "osmIDs": [
+    "way/860260235"
+  ],
   "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".sr-only", "text"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Nitro Express": [
+          "Nitro Express #2"
+        ],
+        "Heavy Metal": [
+          "Heavy Metal #3"
+        ],
+        "Grommet": [
+          "Grommet #1"
+        ],
+        "Bluebird Express": [
+          "Bluebird Express #17"
+        ],
+        "Canyon Express": [
+          "Canyon Express #9"
+        ],
+        "Grand Summit Express": [
+          "Grand Summit Express #11"
+        ],
+        "Sundance Express": [
+          "Sundance Express #7"
+        ],
+        "Discovery Shuttle": [
+          "Discovery Shuttle #28"
+        ],
+        "Seasons": [
+          "Seasons #16"
+        ],
+        "Apollo": [
+          "Apollo #27"
+        ],
+        "Covered Bridge": [
+          "Covered Bridge #4"
+        ],
+        "Gemini": [
+          "Gemini #25"
+        ],
+        "Mercury": [
+          "Mercury #5"
+        ],
+        "Voyager": [
+          "Voyager #24"
+        ],
+        "Challenger": [
+          "Challenger #18"
+        ],
+        "Outpost": [
+          "Outpost #10"
+        ],
+        "Sunbrook Express": [
+          "Sunbrook Express #19"
+        ],
+        "Bear Trap": [
+          "Beartrap #14"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Junkyard": [
+          "The Junkyard"
+        ],
+        "Cut-Off": [
+          "Cut Off"
+        ],
+        "Moonbeam": [
+          "Moon Beam"
+        ],
+        "Moonwalk": [
+          "Moon Walk"
+        ],
+        "Bear Trap": [
+          "Beartrap"
+        ]
+      }
     }
   },
   "license": "Mount Snow lift and terrain status",

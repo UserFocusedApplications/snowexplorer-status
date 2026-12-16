@@ -1,32 +1,62 @@
 {
- "id": "bristol-mountain",
- "name": "Bristol Mountain",
- "scope": "Bristol Valley, Ontario County, New York, USA",
- "country": "us",
- "timezone": "America/New_York",
- "osmIDs": ["way/320434895"],
- "url": "https://www.bristolmountain.com/conditions/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "rows": "table:has(th:-soup-contains(\"Lift\")) tbody tr:not(.avia-heading-row)",
-   "name": ["td:nth-of-type(1)", "text"],
-   "status": ["td:nth-of-type(2)", "text"],
-   "open": ["OPEN"],
-   "closed": ["CLOSED"]
+  "id": "bristol-mountain",
+  "name": "Bristol Mountain",
+  "scope": "Bristol Valley, Ontario County, New York, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/320434895"
+  ],
+  "url": "https://www.bristolmountain.com/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "rows": "table:has(th:-soup-contains(\"Trail\")) tbody tr:not(.avia-heading-row)",
-   "name": ["td:nth-of-type(1)", "text"],
-   "status": ["td:nth-of-type(2)", "text"],
-   "open": ["OPEN"],
-   "closed": ["CLOSED"]
-  }
- },
- "zero_open_ok": true,
- "license": "Bristol Mountain — Snow, Trail & Lift Conditions Report (Betreiberbericht)",
- "notes": "bristolmountain.com/conditions/ (WordPress/Enfold, serverseitig gerendert) führt sieben Tabellen mit Kopfzeile in der tbody (tr.avia-heading-row, deshalb :not(.avia-heading-row)): eine Lift-Tabelle (7 Lifte) und sechs Trail-Tabellen (Easier/More Difficult/Most Difficult/Extremely Difficult, Terrain Parks, Nordic). Die Regel trennt über die Kopfzelle th 'Lift' bzw. 'Trail'. Alle 44 Trail-Zeilen werden als Pisten geführt, auch die zwei Terrain Parks und die zwei Nordic-Loops — sie stehen im OSM-Bestand des Gebiets ebenfalls als Pisten. Statuswerte: OPEN/CLOSED; am Tag der Abfrage alles CLOSED (Saison beendet, die Seite schreibt es selbst). Der OSM-Way führt 6 Lifte (Lunar Launch einmal) und 43 Pisten; die Seite nennt 'Lunar Launch Surface Lift #1/#2' und 'Launching Pad North/South'."
+  "extract": {
+    "lifts": {
+      "rows": "table:has(th:-soup-contains(\"Lift\")) tbody tr:not(.avia-heading-row)",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ]
+    },
+    "pistes": {
+      "rows": "table:has(th:-soup-contains(\"Trail\")) tbody tr:not(.avia-heading-row)",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "expand": {
+        "Halley’s Run": [
+          "Halley's Run"
+        ],
+        "Orion’s Belt": [
+          "Orion's Belt"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bristol Mountain — Snow, Trail & Lift Conditions Report (Betreiberbericht)",
+  "notes": "bristolmountain.com/conditions/ (WordPress/Enfold, serverseitig gerendert) führt sieben Tabellen mit Kopfzeile in der tbody (tr.avia-heading-row, deshalb :not(.avia-heading-row)): eine Lift-Tabelle (7 Lifte) und sechs Trail-Tabellen (Easier/More Difficult/Most Difficult/Extremely Difficult, Terrain Parks, Nordic). Die Regel trennt über die Kopfzelle th 'Lift' bzw. 'Trail'. Alle 44 Trail-Zeilen werden als Pisten geführt, auch die zwei Terrain Parks und die zwei Nordic-Loops — sie stehen im OSM-Bestand des Gebiets ebenfalls als Pisten. Statuswerte: OPEN/CLOSED; am Tag der Abfrage alles CLOSED (Saison beendet, die Seite schreibt es selbst). Der OSM-Way führt 6 Lifte (Lunar Launch einmal) und 43 Pisten; die Seite nennt 'Lunar Launch Surface Lift #1/#2' und 'Launching Pad North/South'."
 }

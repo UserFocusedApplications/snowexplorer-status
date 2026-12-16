@@ -4,7 +4,9 @@
   "scope": "Polsa und San Valentino, Brentonico, Trentino, Italien",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/336062441"],
+  "osmIDs": [
+    "way/336062441"
+  ],
   "url": "https://www.brentonicoski.com/it/facilities/index",
   "pistes_url": "https://www.brentonicoski.com/it/skislopes/index",
   "kind": "html",
@@ -12,21 +14,81 @@
   "extract": {
     "lifts": {
       "rows": "a.facility-item",
-      "name": ["h1.facility-title", "text"],
-      "status": ["span.isopen", "text"],
-      "kind": ["h2.facility-type", "text"],
-      "open": ["Aperto", "Aperta"],
-      "closed": ["Chiuso", "Chiusa"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "h1.facility-title",
+        "text"
+      ],
+      "status": [
+        "span.isopen",
+        "text"
+      ],
+      "kind": [
+        "h2.facility-type",
+        "text"
+      ],
+      "open": [
+        "Aperto",
+        "Aperta"
+      ],
+      "closed": [
+        "Chiuso",
+        "Chiusa"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Seggiovia Bucaneve Postemon": [
+          "Bucaneve"
+        ],
+        "Seggiovia Rosa del Sole Polsa - Postemon": [
+          "Rosa del Sole"
+        ],
+        "Seggiovia Montagnola Polsa": [
+          "Montagnola"
+        ]
+      },
+      "skip": "^(?:Campo\\ Scuola\\ Polsa|Campo\\ Scuola\\ San\\ Valentino\\ Mosee)$"
     },
     "pistes": {
       "rows": "a.slope-item",
-      "name": ["h1.slope-title", "text"],
-      "status": ["span.isopen", "text"],
-      "kind": ["i.fa-circle", "@class", "\\b(blu|rossa|nera)\\b"],
-      "open": ["Aperto", "Aperta"],
-      "closed": ["Chiuso", "Chiusa"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "h1.slope-title",
+        "text"
+      ],
+      "status": [
+        "span.isopen",
+        "text"
+      ],
+      "kind": [
+        "i.fa-circle",
+        "@class",
+        "\\b(blu|rossa|nera)\\b"
+      ],
+      "open": [
+        "Aperto",
+        "Aperta"
+      ],
+      "closed": [
+        "Chiuso",
+        "Chiusa"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Variante Polsa 1": [
+          "Polsa 1"
+        ],
+        "Collegamento San Valentino - Polsa": [
+          "Collegamento San Valentino Polsa"
+        ],
+        "Variante Diretta Postemon": [
+          "Diretta Postemon"
+        ]
+      }
     }
   },
   "license": "Brentonico Ski — Stato impianti e piste (brentonicoski.com)",

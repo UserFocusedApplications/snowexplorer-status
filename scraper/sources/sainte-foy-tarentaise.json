@@ -1,77 +1,144 @@
 {
- "id": "sainte-foy-tarentaise",
- "name": "Sainte-Foy Tarentaise",
- "osmIDs": [
-  "relation/5502698"
- ],
- "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr&isSoir=false",
- "kind": "html",
- "headers": {
-  "Accept-Language": "fr-FR,fr;q=0.9"
- },
- "extract": {
-  "updated": {
-   "selector": "span.intro_maj",
-   "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+  "id": "sainte-foy-tarentaise",
+  "name": "Sainte-Foy Tarentaise",
+  "osmIDs": [
+    "relation/5502698"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9"
   },
-  "lifts": {
-   "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
-   "name": [
-    "span.nom",
-    "text"
-   ],
-   "status": [
-    "img[alt='statut ouverture']",
-    "@src"
-   ],
-   "kind": [
-    "img.img_type",
-    "@src",
-    "image/type/([A-Z_]+)\\.svg"
-   ],
-   "open": [
-    "lp_runway_trail_opened"
-   ],
-   "closed": [
-    "lp_runway_trail_closed",
-    "lp_runway_trail_out_period",
-    "lp_runway_trail_on_hold"
-   ],
-   "unknown": [
-    "lp_runway_trail_scheduled",
-    "lp_runway_trail_delayed"
-   ]
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "TSFAiguille": [
+          "Aiguille"
+        ],
+        "TSD6 Arpettaz": [
+          "Arpettaz"
+        ],
+        "TSD Grand Plan": [
+          "Grand Plan"
+        ],
+        "TSD Marquise": [
+          "Marquise"
+        ],
+        "Tapis Galopins": [
+          "Galopins"
+        ],
+        "Tapis Marmottes": [
+          "Marmottes"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "Aiguille": [
+          "L'Aiguille"
+        ],
+        "Natur Shappers Paradise": [
+          "Natur’ Shaper's Paradise"
+        ],
+        "Combes": [
+          "Les Combes"
+        ],
+        "Arpettaz": [
+          "L'Arpettaz"
+        ],
+        "BigBosses": [
+          "The Big Bosses"
+        ],
+        "Charmettes": [
+          "Les Charmettes"
+        ],
+        "Natur’ Renard": [
+          "Natur'Renard"
+        ],
+        "Plan-bois": [
+          "Plan Bois"
+        ],
+        "Retour Batailletaz": [
+          "Retour Bataillettaz"
+        ],
+        "Savonettes": [
+          "La Savonnette"
+        ],
+        "Chapelle": [
+          "La Chapelle"
+        ],
+        "Grand Solliet": [
+          "Grand Soliet"
+        ],
+        "Camp Filluel": [
+          "Camp Filleuil"
+        ],
+        "Combes des Veaux": [
+          "Combe des Veaux"
+        ],
+        "Toboggan": [
+          "Le Toboggan"
+        ]
+      }
+    }
   },
-  "pistes": {
-   "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-   "name": [
-    "span.nom",
-    "text"
-   ],
-   "status": [
-    "img[alt='statut ouverture']",
-    "@src"
-   ],
-   "kind": [
-    "img.img_type",
-    "@src",
-    "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
-   ],
-   "open": [
-    "lp_runway_trail_opened"
-   ],
-   "closed": [
-    "lp_runway_trail_closed",
-    "lp_runway_trail_out_period",
-    "lp_runway_trail_on_hold"
-   ],
-   "unknown": [
-    "lp_runway_trail_scheduled",
-    "lp_runway_trail_delayed"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Sainte-Foy Tarentaise — Lumiplan-Bulletin (Betreiber-Widget)",
- "notes": "Lumiplan-Bulletin bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr — gleiche Struktur wie foret-blanche-vars-risoul (div.liaisons/div.POI_info, span.nom, img[alt='statut ouverture'] mit lp_runway_trail_opened/closed; Lifttyp aus img.img_type). Station-Slug automatisch aus dem Gebietsnamen gefunden."
+  "zero_open_ok": true,
+  "license": "Sainte-Foy Tarentaise — Lumiplan-Bulletin (Betreiber-Widget)",
+  "notes": "Lumiplan-Bulletin bulletinv3.lumiplan.pro/bulletin.php?station=sainte-foy-tarentaise&lang=fr — gleiche Struktur wie foret-blanche-vars-risoul (div.liaisons/div.POI_info, span.nom, img[alt='statut ouverture'] mit lp_runway_trail_opened/closed; Lifttyp aus img.img_type). Station-Slug automatisch aus dem Gebietsnamen gefunden."
 }

@@ -15,17 +15,252 @@
   "extract": {
     "lifts": {
       "rows": "#lifte .info-row.fz20",
-      "name": ["div.col-xs-10", "text"],
-      "status": ["span.state", "@aria-label"],
-      "open": ["offen"],
-      "closed": ["geschlossen"]
+      "name": [
+        "div.col-xs-10",
+        "text"
+      ],
+      "status": [
+        "span.state",
+        "@aria-label"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "D1 Reiterkogel I": [
+          "Reiterkogelbahn I"
+        ],
+        "I1 Schönleitenbahn I": [
+          "Schönleitenbahn I"
+        ],
+        "G1 Bernkogelbahn I": [
+          "Bernkogelbahn"
+        ],
+        "F1 Streuböden I": [
+          "Streuböden I"
+        ],
+        "D1b Reiterkogel II": [
+          "Reiterkogelbahn II"
+        ],
+        "B1 12er KOGEL I": [
+          "12er KOGELbahn 1"
+        ],
+        "H1 Kohlmaisbahn I": [
+          "Kohlmaisbahn I"
+        ],
+        "A1 Schattberg X-press I": [
+          "Schattberg X-Press I"
+        ],
+        "E1 Reckmoos Nord I": [
+          "Reckmoos Nord I"
+        ],
+        "C1 Hochalmbahn": [
+          "Hochalmbahn"
+        ],
+        "L1 Asitzbahn I": [
+          "Asitzbahn I"
+        ],
+        "L2 Asitzbahn II": [
+          "Asitzbahn II"
+        ],
+        "I2 Schönleitenbahn II": [
+          "Schönleitenbahn II"
+        ],
+        "B2 12er KOGEL II": [
+          "12er KOGELbahn 2"
+        ],
+        "H2 Kohlmaisbahn II": [
+          "Kohlmaisbahn II"
+        ],
+        "A2 Schattberg X-press II": [
+          "Schattberg X-Press II"
+        ],
+        "E2 Reckmoos Nord II": [
+          "Reckmoos Nord II"
+        ],
+        "B3 12er Express": [
+          "12er Express"
+        ],
+        "A3 Westgipfelbahn I": [
+          "Westgipfelbahn I"
+        ],
+        "L3 Steinbergbahn I": [
+          "Steinbergbahn I"
+        ],
+        "F3 Doischberg": [
+          "Doischberg"
+        ],
+        "E4 Reckmoos Süd": [
+          "Reckmoos Süd"
+        ],
+        "B4 12er NORD": [
+          "12er NORD"
+        ],
+        "A4 Westgipfelbahn II": [
+          "Westgipfelbahn II"
+        ],
+        "L4 Steinbergbahn II": [
+          "Steinbergbahn II"
+        ],
+        "E5 TirolS I": [
+          "TirolS I"
+        ],
+        "A6 Schattberg Sprinter": [
+          "Schattberg Sprinter"
+        ],
+        "E6 TirolS II": [
+          "TirolS II"
+        ],
+        "A9 Unterschwarzachbahn": [
+          "Unterschwarzachbahn"
+        ],
+        "F2 Streuböden II": [
+          "Streuböden II"
+        ],
+        "G2 Bernkogel 6er": [
+          "Bernkogel 6er"
+        ],
+        "C2 Spieleck 6er": [
+          "Spieleck 6er"
+        ],
+        "D2 Hasenauer 8er": [
+          "Hasenauerbahn"
+        ],
+        "E3 Hochhörndl 4er": [
+          "Hochhörndl 4er"
+        ],
+        "D3 Rosswald 6er": [
+          "Rosswaldbahn"
+        ],
+        "G3 Wetterkreuz 6er": [
+          "Wetterkreuz 6er"
+        ],
+        "C3 Hochalm 6er": [
+          "Hochalm 6er"
+        ],
+        "I3 Schönleiten 6er": [
+          "Schönleiten 6er"
+        ],
+        "H3 Turm 6er": [
+          "Turm 6er"
+        ],
+        "F4 Lärchfilzen 4er": [
+          "Lärchfilzen 4er"
+        ],
+        "I4 Polten 8er": [
+          "Polten 8er"
+        ],
+        "H4 Panorama 6er": [
+          "Panorama 6er"
+        ],
+        "L5 Asitzgipfelbahn 8er": [
+          "Asitzgipfelbahn 8er"
+        ],
+        "H5 Magic 6er": [
+          "Magic 6er (Bergeralm)"
+        ],
+        "D5 Sunliner 4er": [
+          "Sunliner 4er"
+        ],
+        "A5 Limberg 8er": [
+          "Limberg 8er"
+        ],
+        "B5 Zehner 6er": [
+          "Zehner 6er"
+        ],
+        "L6 Muldenbahn 8er": [
+          "Muldenbahn 8er"
+        ],
+        "D6 Reiter-Ost 6er": [
+          "Reiter-Ost 6er"
+        ],
+        "L7 Asitzkogelbahn 8er": [
+          "Asitzkogelbahn"
+        ],
+        "L8 Almbahn 4er": [
+          "Almbahn"
+        ],
+        "F8 Maiskopf 6er": [
+          "Maiskopflift"
+        ],
+        "I5 Übungslift Vorderglemm": [
+          "Babylift Vorderglemm"
+        ],
+        "F5 Obingleitnlift": [
+          "Obingleitnlift"
+        ],
+        "F6 Zillstattlift": [
+          "Zillstattlift"
+        ],
+        "A7 Oberschwarzachlifte": [
+          "Oberschwarzachlift I",
+          "Oberschwarzachlift II"
+        ],
+        "A8 Funparklift": [
+          "Funparklift"
+        ],
+        "L9 Übungslift Asitz": [
+          "Übungslift Asitz"
+        ],
+        "A10 Bergfriedlift": [
+          "Bergfriedlift"
+        ],
+        "A11 Wieshoflift": [
+          "Wieshoflift"
+        ],
+        "A12 Mitteregglift": [
+          "Mitteregglift"
+        ],
+        "L12 Schanteilift": [
+          "Schanteilift"
+        ],
+        "D4 Filzenlift": [
+          "Filzenlift"
+        ],
+        "B6 Seekarlift": [
+          "Seekarlift"
+        ],
+        "I6 Übungslift Viehhofen": [
+          "Babylift Viehhofen"
+        ],
+        "H6 Übungslift Kreuzkapelle": [
+          "Übungslift Kreuzkapelle"
+        ],
+        "F7 Gatterllift": [
+          "Gatterlift"
+        ],
+        "L10 Riederfeldlift": [
+          "Riederfeldlift"
+        ],
+        "L11 Übungslift Kraller": [
+          "Übungslift Kraller"
+        ]
+      }
     },
     "pistes": {
       "rows": "#pisten > div.mb70:nth-of-type(1) .info-row.fz20",
-      "name": ["div.col-xs-8", "text"],
-      "status": ["span.state", "@aria-label"],
-      "open": ["offen"],
-      "closed": ["geschlossen"]
+      "name": [
+        "div.col-xs-8",
+        "text"
+      ],
+      "status": [
+        "span.state",
+        "@aria-label"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "40a": [
+          "40a Zwölferkogel - Nordabfahrt"
+        ]
+      }
     }
   },
   "license": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn, Betriebsstatus (saalbach.com)",

@@ -37,7 +37,21 @@
         "Race in Progress",
         "Scheduled",
         "Hold"
-      ]
+      ],
+      "expand": {
+        "Village Gondola": [
+          "Village"
+        ],
+        "Discovery Quad": [
+          "Discovery"
+        ],
+        "Toby Chair": [
+          "Toby"
+        ],
+        "Sunbird Chair": [
+          "Sunbird"
+        ]
+      }
     },
     "pistes": {
       "rows": "#trails-info tbody tr:not(.strong)",
@@ -67,7 +81,51 @@
         "Scheduled",
         "Hold"
       ],
-      "skip": "^(Jib Park|Stringer Park|Powder Trail Park)$"
+      "skip": "^(Jib Park|Stringer Park|Powder Trail Park)$",
+      "expand": {
+        "Showoff Green": [
+          "Showoff"
+        ],
+        "Powder Trail Green": [
+          "Powder Trail"
+        ],
+        "Campbell's Canyon": [
+          "Cambell's Canyon"
+        ],
+        "Trapper’s Lynx": [
+          "Trapper's Lynx"
+        ],
+        "Hoggs Flats": [
+          "Hoggsflats"
+        ],
+        "Heaven Can Wait - Upper": [
+          "Heaven Can Wait"
+        ],
+        "Little Dipper - Upper": [
+          "Little Dipper"
+        ],
+        "Millennium Blue": [
+          "Millennium"
+        ],
+        "Canadian Way - Upper": [
+          "Canadian Way"
+        ],
+        "C.F.I.": [
+          "CFI"
+        ],
+        "Village Way - Lower": [
+          "Lower Village Way"
+        ],
+        "Gun Barrel": [
+          "Gunbarrel"
+        ],
+        "Schober's Dream - Lower": [
+          "Schober's Dream"
+        ],
+        "Get Out!": [
+          "Get Out"
+        ]
+      }
     },
     "snow": {
       "valley": "Snow Depth\\s+(\\d{1,3})\\s*cm\\s+Village",

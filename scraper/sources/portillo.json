@@ -16,15 +16,44 @@
   "extract": {
     "lifts": {
       "rows": "table tr",
-      "name": ["td:first-child", "text", "^(.*?)\\s*:\\s*$"],
-      "status": ["td:nth-child(2)", "@class"],
+      "name": [
+        "td:first-child",
+        "text",
+        "^(.*?)\\s*:\\s*$"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "@class"
+      ],
       "context": {
         "selector": "h2",
         "contains": "Estado andariveles"
       },
-      "open": ["abierto"],
-      "closed": ["cerrado"],
-      "unknown": ["por abrir", "por cerrar", "suspendido"]
+      "open": [
+        "abierto"
+      ],
+      "closed": [
+        "cerrado"
+      ],
+      "unknown": [
+        "por abrir",
+        "por cerrar",
+        "suspendido"
+      ],
+      "expand": {
+        "Corralito": [
+          "El Corralito"
+        ],
+        "La Princesa": [
+          "Princesa"
+        ],
+        "Vizcachas": [
+          "Las Vizcachas"
+        ],
+        "Caracara": [
+          "Cara Cara"
+        ]
+      }
     }
   },
   "license": "Ski Portillo (skiportillo.com) — Informe de nieve, Estado andariveles",

@@ -4,10 +4,14 @@
   "scope": "Montérégie, Québec, Kanada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["way/1244097962"],
+  "osmIDs": [
+    "way/1244097962"
+  ],
   "url": "https://www.bromontmontagne.com/conditions-detaillees/",
   "kind": "html",
-  "headers": { "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,21 +20,120 @@
     },
     "lifts": {
       "rows": "#recap-remontes div.liste.remonte",
-      "name": ["span.nom", "text"],
-      "status": ["div.statut", "text"],
-      "kind": ["span.nom", "text", "Tapis [Mm]agique|Télésiège|Télécabine"],
-      "open": ["Ouvert"],
-      "closed": ["Fermé"],
-      "unknown": ["prévision", "ouverture", "retard"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "div.statut",
+        "text"
+      ],
+      "kind": [
+        "span.nom",
+        "text",
+        "Tapis [Mm]agique|Télésiège|Télécabine"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "prévision",
+        "ouverture",
+        "retard"
+      ],
+      "expand": {
+        "#3 Télésiège quadruple - La Directe": [
+          "3 (La Directe)"
+        ],
+        "#4 Télésiège sextuple et télécabines - L'Express du Village": [
+          "4 (L'Express du Village)"
+        ],
+        "#5 Télésiège quadruple - L'Express du Lac": [
+          "5 (L'Express du Lac)"
+        ],
+        "#6 Télésiège quadruple - L’Express des Épinettes": [
+          "6 (Express des Épinettes)"
+        ],
+        "#1A Tapis Magique": [
+          "1a (Tapis Magique)"
+        ],
+        "#1B Tapis Magique": [
+          "1b (Tapis Magique)"
+        ],
+        "#1C Tapis Magique": [
+          "1c (Tapis Magique)"
+        ],
+        "#2 Télésiège quadruple du Mont Soleil": [
+          "2 (Mt Soleil)"
+        ],
+        "#9 Télésiège quadruple des Cantons": [
+          "9 (Versant des Cantons)"
+        ],
+        "#7 Télésiège quadruple du Midi": [
+          "7 (Versant du Midi)"
+        ],
+        "#8 Télésiège double de la Côte Ouest": [
+          "8 (Versant de la Côte Ouest)"
+        ]
+      }
     },
     "pistes": {
       "rows": "#recap-pistes div.liste, #recap-pistes-ssbois div.liste",
-      "name": ["span.nom", "text"],
-      "status": ["span.jour", "text"],
-      "kind": ["span.legende i", "@class", "ico-([a-z]+)"],
-      "open": ["Ouvert", "Partiellement ouvert"],
-      "closed": ["Fermé"],
-      "unknown": ["prévision"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "span.jour",
+        "text"
+      ],
+      "kind": [
+        "span.legende i",
+        "@class",
+        "ico-([a-z]+)"
+      ],
+      "open": [
+        "Ouvert",
+        "Partiellement ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "prévision"
+      ],
+      "expand": {
+        "Max Parrot": [
+          "Max Perrot"
+        ],
+        "Pittsburgh": [
+          "Pittsburg"
+        ],
+        "St-Louis": [
+          "St. Louis"
+        ],
+        "Hawkesbury": [
+          "Hawksbury"
+        ],
+        "Pente-École": [
+          "Pente École"
+        ],
+        "St-Lambert": [
+          "Saint-Lambert"
+        ],
+        "Laval": [
+          "Lavel"
+        ],
+        "St-Tite": [
+          "Saint-Tite"
+        ],
+        "Kelowna": [
+          "Kewlona"
+        ]
+      }
     }
   },
   "license": "Bromont, montagne d'expériences — conditions détaillées (remontées et pistes), bromontmontagne.com",

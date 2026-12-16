@@ -4,7 +4,9 @@
   "scope": "Waadt, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["way/660210948"],
+  "osmIDs": [
+    "way/660210948"
+  ],
   "url": "https://lifts-trails.s-trevissick.workers.dev/all/html/fragment?season=wi&lang=fr",
   "kind": "html",
   "headers": {
@@ -13,21 +15,199 @@
   "extract": {
     "lifts": {
       "rows": "div.sector-content div.list > div.item",
-      "name": ["span.title", "text"],
-      "status": ["div.status-badge", "@class"],
-      "open": ["status-badge open"],
-      "closed": ["status-badge closed", "status-badge onhold"],
-      "unknown": ["status-badge prep"],
-      "context": { "within": "details", "contains": "Remontées" }
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "div.status-badge",
+        "@class"
+      ],
+      "open": [
+        "status-badge open"
+      ],
+      "closed": [
+        "status-badge closed",
+        "status-badge onhold"
+      ],
+      "unknown": [
+        "status-badge prep"
+      ],
+      "context": {
+        "within": "details",
+        "contains": "Remontées"
+      },
+      "expand": {
+        "BVB Col de Soud - Bretaye": [
+          "Lac Noir - Bretaye"
+        ],
+        "BVB Villars - Col de Soud": [
+          "Lac Noir - Chaux Ronde"
+        ],
+        "BVB Villars-Bretaye": [
+          "Villars - Roc d'Orsay"
+        ],
+        "Rasse-Chaux Ronde": [
+          "La Rasse - Chaux Ronde"
+        ],
+        "Bretaye-Orsay": [
+          "Bretaye - Orsay"
+        ],
+        "Chaux Ronde I & II": [
+          "Chaux Ronde 1",
+          "Chaux Ronde 2"
+        ],
+        "Barboleuse-Les Chaux": [
+          "Barboleuse - Les Chaux"
+        ],
+        "Sodoleuvre-La Croix": [
+          "Sodoleuvre - La Croix"
+        ],
+        "La Gryonne": [
+          "Gryonne"
+        ],
+        "Tapis Frience": [
+          "Frience"
+        ],
+        "Conche - Mi Louissalet": [
+          "Conche - Mi Laouissalet"
+        ],
+        "Laouissalet-Meilleret": [
+          "Laouissalet - Meilleret"
+        ],
+        "Pony - Diablerets": [
+          "Pony-Diablerets"
+        ],
+        "Vers l'Eglise": [
+          "Vers-l'Église"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.sector-content div.list > div.item",
-      "name": ["span.title", "text"],
-      "status": ["div.status-badge", "@class"],
-      "open": ["status-badge open"],
-      "closed": ["status-badge closed", "status-badge onhold"],
-      "unknown": ["status-badge prep"],
-      "context": { "within": "details", "contains": "Pistes" }
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "div.status-badge",
+        "@class"
+      ],
+      "open": [
+        "status-badge open"
+      ],
+      "closed": [
+        "status-badge closed",
+        "status-badge onhold"
+      ],
+      "unknown": [
+        "status-badge prep"
+      ],
+      "context": {
+        "within": "details",
+        "contains": "Pistes"
+      },
+      "expand": {
+        "Bretaye-Orsay": [
+          "08 Bretaye-Orsay"
+        ],
+        "Chaux Ronde Bleu": [
+          "Chaux Ronde Bleue"
+        ],
+        "La Rasse": [
+          "24 La Rasse"
+        ],
+        "Lac de Bretaye": [
+          "15 Lac de Bretaye"
+        ],
+        "Lac Noir Bleu": [
+          "16 Lac Noir"
+        ],
+        "Populaire Bretaye-Col de Soud": [
+          "Populaire-Bretaye"
+        ],
+        "Aigle": [
+          "13 Aigle"
+        ],
+        "Chamossaire-Nord": [
+          "10 Chamossaire Nord"
+        ],
+        "Chamossaire-Sud": [
+          "11 Chamossaire Sud"
+        ],
+        "Combe d'Orsay": [
+          "09 Combe d'Orsay"
+        ],
+        "Golette": [
+          "03 Golette"
+        ],
+        "La Traverse": [
+          "19 La Traverse"
+        ],
+        "Les Vernes": [
+          "21 Les Vernes"
+        ],
+        "Chamois": [
+          "14 Chamois"
+        ],
+        "Les Rochers": [
+          "20 Les Rochers"
+        ],
+        "Bouquetins": [
+          "07 Bouqetins (Roc-Villars)"
+        ],
+        "Ecureil": [
+          "L'Ecureuil"
+        ],
+        "Le Crot": [
+          "22 Le Crot"
+        ],
+        "Loveresse": [
+          "06 Loveresse (Col de Soud-Gare)"
+        ],
+        "Montjoie": [
+          "03 Montjoie (Eurotel)"
+        ],
+        "Parc": [
+          "05 Parc"
+        ],
+        "Fracherets": [
+          "41 Fracherets"
+        ],
+        "Gryonne": [
+          "50 Gryonne"
+        ],
+        "La Croix bleu": [
+          "42 La Croix Rouge"
+        ],
+        "Populaire Gryon": [
+          "40 Populaire Gryon"
+        ],
+        "Couelle": [
+          "46 Cuelle"
+        ],
+        "Fracherets Rouge": [
+          "44 Leurins Rouge (Fracherets)"
+        ],
+        "Sodoleuvre rouge": [
+          "48 Sodoleuvre Rouge"
+        ],
+        "La Croix Noir": [
+          "43 La Croix Noire"
+        ],
+        "Meilleret bleu": [
+          "Chemin de la Ruvine"
+        ],
+        "Pony": [
+          "Lapins"
+        ],
+        "Ruvine": [
+          "Ruvines"
+        ],
+        "Vers l'Eglise": [
+          "Route de Telecabine"
+        ]
+      }
     },
     "updated": {
       "selector": "div.meta",

@@ -114,5 +114,229 @@
   ],
   "license": "Ski Arlberg live-info (skiarlberg.at region tables, fed by the intermaps data feed)",
   "notes": "The ski-arlberg.json intermaps rule cannot be reused for this OSM id: the feed carries all 85 lifts of St. Anton, Lech/Zürs and Warth in one list and has no sub-area field (`clients-sub-id` is the lift-type group — Funitel, 6er-Sesselbahn, Skilift — not the area), so that rule would report 85 lifts for a 40-lift resort. This file instead reads the operator's own region table for regionId=164 ('St. Anton – St. Christoph – Stuben'): https://www.skiarlberg.at/de/st-anton/live-infos/anlagen server-renders 10 rows and expands through /de/live-info/table/lifts, which answers GET with 405 and POST with JSON {success, html}; loadMore=1 returns the full region (38 lifts, 81 pistes). The JSON-in-HTML shape is handled by kind json_html with html_root 'html'. Rows come in pairs — a desktop row plus a d-md-none mobile duplicate — so the rows selector excludes .d-md-none. The state cell holds only the status word ('offen'/'geschlossen', 'geöffnet'/'geschlossen' for pistes), the parent span only an icon class; the type column gives liftType and the difficulty column the piste difficulty. Two Stuben lifts, Flexenbahn and Zugerbergbahn, are published by the operator in the Lech region table (regionId=4) although they belong to this area — the queue's 40 lifts are these 38 plus those 2 — so a second part reads region 4 and keeps exactly those two names. Pistes: the operator names 81 pistes and ski routes here; the queue's 274 is the app/OSM catalog of piste segments, not rows this page publishes.",
-  "snow_url": "https://www.skiarlberg.at/de/st-anton/winter/skifahren-snowboarden"
+  "snow_url": "https://www.skiarlberg.at/de/st-anton/winter/skifahren-snowboarden",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Nasserein-Kinderpark (Übungslift)": [
+          "Übungslift-Nasserein-Kinderpark"
+        ],
+        "Maienseelift I + II": [
+          "Maienseelift I",
+          "Maienseelift II"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "1 Rendl - Talabfahrt": [
+          "Rendl Talabfahrt"
+        ],
+        "3 Wannele": [
+          "Skiroute - Wannele"
+        ],
+        "5 Gampberg Direkte": [
+          "Gampberg Direkte"
+        ],
+        "6 Gampberg": [
+          "Gampberg"
+        ],
+        "7 Restauranthang": [
+          "Skiroute - Restauranthang"
+        ],
+        "9 Übungswiese": [
+          "Übungswiese"
+        ],
+        "10 Maass": [
+          "Skiroute - Maass"
+        ],
+        "11 Salzböden": [
+          "Salzböden"
+        ],
+        "13 Wasserloch": [
+          "Wasserloch"
+        ],
+        "14 Riffel 1": [
+          "Riffel"
+        ],
+        "15 Riffelkar": [
+          "Riffelkar"
+        ],
+        "25 Hinterer Stock": [
+          "Hinterer Stock"
+        ],
+        "26 Stock": [
+          "Stock"
+        ],
+        "27 Hopplweg": [
+          "Hoppelweg"
+        ],
+        "28 Mattunbahn Zufahrt": [
+          "Mattunbahn zufahrt"
+        ],
+        "29 Grün - St. Anton": [
+          "Grün"
+        ],
+        "33 Nasserein": [
+          "Nasserein"
+        ],
+        "43 Fasch": [
+          "Fasch"
+        ],
+        "44 Gstans": [
+          "Gstans"
+        ],
+        "50 Zammermoos - St. Anton": [
+          "Zammermoos - St. Anton"
+        ],
+        "51 Osthang": [
+          "Skiroute 51 - Osthang"
+        ],
+        "52 Kandahar Galzig": [
+          "Kandahar-Galzig"
+        ],
+        "53 Seichböden": [
+          "Seichböden"
+        ],
+        "54 Oberloch": [
+          "Oberloch"
+        ],
+        "55 Steissbachtal": [
+          "Steißbachtal"
+        ],
+        "56 Steissbachtal Zufahrt": [
+          "Steißbachtal Zufahrt"
+        ],
+        "57 Steissbachtal Arlenrain": [
+          "Steißbachtal Arlenrain"
+        ],
+        "58 Arlensattel": [
+          "Arlensattel"
+        ],
+        "59 Schwarze Wand": [
+          "Schwarze Wand"
+        ],
+        "60 Skiweg Tanzböden": [
+          "Skiweg Tanzböden"
+        ],
+        "61 Tanzböden": [
+          "Tanzböden"
+        ],
+        "63 Osthang Einfahrt": [
+          "Osthang Einfahrt"
+        ],
+        "64 St. Christoph": [
+          "St. Christoph"
+        ],
+        "65 Maiensee": [
+          "Maiensee"
+        ],
+        "66 Arlbergpassroute": [
+          "Skiroute - Arlbergpassroute"
+        ],
+        "75 Arlbergfilmrinne": [
+          "Skiroute - Arlbergfilmrinne"
+        ],
+        "76 Arlenmähder": [
+          "Arlenmähder"
+        ],
+        "78 Ulmerhütte": [
+          "Ulmer Hütte"
+        ],
+        "80 Innere Schweinströge": [
+          "Innere Schweinströge"
+        ],
+        "85 Valfagehrjoch": [
+          "Valfagehrjoch"
+        ],
+        "86 Schindlerkar": [
+          "Skiroute - Schindlerkar"
+        ],
+        "100 Valfagehr": [
+          "Valfagehr"
+        ],
+        "102 Rauztobel": [
+          "Rauztobel"
+        ],
+        "103 Mittelstation–Rauz-Stuben": [
+          "Mittelstation - Rauz - Stuben"
+        ],
+        "2 Tobel": [
+          "Tobel"
+        ],
+        "4 Tobelroute": [
+          "Skiroute - Tobelroute"
+        ],
+        "12 Stanton Speed": [
+          "Stanton Speed"
+        ],
+        "16 Riffelscharte": [
+          "Skiroute - Riffelscharte"
+        ],
+        "30 Platti Standard": [
+          "Platti Standard"
+        ],
+        "31 Stallmähder - Fang": [
+          "Stallmähder - Fang"
+        ],
+        "32 Eisfall": [
+          "Skiroute - Eisfall (nur während Rennen präpariert)"
+        ],
+        "34 Fang": [
+          "Fang"
+        ],
+        "40 Mattun": [
+          "Skiroute - Mattun"
+        ],
+        "41 Kapall": [
+          "Skiroute - Kapall"
+        ],
+        "42 Kandahar - Kapall": [
+          "Kandahar-Kapall"
+        ],
+        "62 Tanzböden Direkte": [
+          "Tanzböden Direkte"
+        ],
+        "77 Pfannenbach": [
+          "Pfannenbach"
+        ],
+        "79 Schindlerhänge": [
+          "Skiroute - Schindlerhänge"
+        ],
+        "87 Schindlerkar Steilhang": [
+          "Skiroute - Schindlerkar Steilhang"
+        ],
+        "88 Untere Schweinströge": [
+          "Skiroute - Untere Schweinströge"
+        ],
+        "90 Mattunjoch": [
+          "Skiroute - Mattunjoch"
+        ],
+        "91 Knoppenkar": [
+          "Skiroute - Knoppenkar"
+        ],
+        "92 Vallugagrat": [
+          "Vallugagrat"
+        ],
+        "101 Pfannenköpfe": [
+          "Skiroute 101 - Pfannenköpfe"
+        ],
+        "104 Mittelstation - Passage - Stuben": [
+          "Mittelstation - Passage - Stuben"
+        ],
+        "105 Seelehang": [
+          "Seelehang"
+        ],
+        "107 Sonnleiten": [
+          "Sonnleiten"
+        ],
+        "Piste Nasserein-Kinderpark": [
+          "Piste Nasserein - Kinderpark"
+        ],
+        "108 Direktzufahrt Albona": [
+          "Direktzufahrt Albona"
+        ]
+      }
+    }
+  }
 }

@@ -4,7 +4,9 @@
   "scope": "Pamporovo und Mechi Chal (Chepelare), Rhodopen, Bulgarien",
   "country": "bg",
   "timezone": "Europe/Sofia",
-  "osmIDs": ["way/98508528"],
+  "osmIDs": [
+    "way/98508528"
+  ],
   "url": "https://pamporovo.me/en/winter/show/lifts",
   "pistes_url": "https://pamporovo.me/en/winter/show/slopes",
   "kind": "html",
@@ -16,19 +18,63 @@
   "extract": {
     "lifts": {
       "rows": "div.liftsContainer div.row.opensans-medium",
-      "name": ["div.col-md-6.pl-2", "text"],
-      "status": [".liftStatus", "@class"],
-      "kind": ["div.col-4 img", "@src", "/([^/]+)\\.svg$"],
-      "open": ["opened"],
-      "closed": ["closed"]
+      "name": [
+        "div.col-md-6.pl-2",
+        "text"
+      ],
+      "status": [
+        ".liftStatus",
+        "@class"
+      ],
+      "kind": [
+        "div.col-4 img",
+        "@src",
+        "/([^/]+)\\.svg$"
+      ],
+      "open": [
+        "opened"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Ski center 1 - Studenets": [
+          "Ски център 1 - Студенец"
+        ],
+        "Arch. Peter Petrov - Snezhanka peak": [
+          "Арх. Петър Петров - връх Снежанка"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.slopesContainer div.row.opensans-medium",
-      "name": ["div.col-md-5.pl-md-0 + div.col-md-5", "text"],
-      "status": [".liftStatus", "@class"],
-      "kind": ["div.slope_type", "@class", "slope_([a-z]+)"],
-      "open": ["opened"],
-      "closed": ["closed"]
+      "name": [
+        "div.col-md-5.pl-md-0 + div.col-md-5",
+        "text"
+      ],
+      "status": [
+        ".liftStatus",
+        "@class"
+      ],
+      "kind": [
+        "div.slope_type",
+        "@class",
+        "slope_([a-z]+)"
+      ],
+      "open": [
+        "opened"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Arch. Peter Petrov - European": [
+          "Арх. Петър Петров (Евроейска)"
+        ],
+        "Ski route Pamporovo - Tourist": [
+          "Ски път Пампорово (Туристическа писта)"
+        ]
+      }
     }
   },
   "license": "Pamporovo.me — Open lifts / Open slopes (Betreiberbericht)",

@@ -4,10 +4,15 @@
   "scope": "Furano, Hokkaido, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["way/598421263"],
+  "osmIDs": [
+    "way/598421263"
+  ],
   "url": "https://furapuri.com/ski/data.json",
   "kind": "json",
-  "headers": { "Accept-Language": "ja,en;q=0.8", "Referer": "https://furapuri.com/ski/" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Referer": "https://furapuri.com/ski/"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
@@ -15,9 +20,17 @@
       "name": "name",
       "status": "status",
       "kind": "zone",
-      "open": ["0"],
-      "closed": ["1", "2", "3", "-1"],
-      "unknown": []
+      "open": [
+        "0"
+      ],
+      "closed": [
+        "1",
+        "2",
+        "3",
+        "-1"
+      ],
+      "unknown": [],
+      "skip": "^(?:スノーエスカレーター)$"
     }
   },
   "license": "富良野スキー場 リアルタイム運行状況 (furapuri.com)",

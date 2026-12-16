@@ -4,7 +4,9 @@
   "scope": "Savoie, Frankreich — Valmorel, Doucy, Celliers",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/20046699"],
+  "osmIDs": [
+    "relation/20046699"
+  ],
   "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
   "kind": "json",
   "headers": {
@@ -18,11 +20,109 @@
       "status": "openingStatus",
       "kind": "liftType",
       "filter": {
-        "liftType": ["GONDOLA", "DETACHABLE_CHAIRLIFT", "CHAIRLIFT", "SURFACE_LIFT", "ROPE_TOW", "MAGIC_CARPET"]
+        "liftType": [
+          "GONDOLA",
+          "DETACHABLE_CHAIRLIFT",
+          "CHAIRLIFT",
+          "SURFACE_LIFT",
+          "ROPE_TOW",
+          "MAGIC_CARPET"
+        ]
       },
-      "open": ["OPEN", "FORECAST"],
-      "closed": ["CLOSED", "OUT_OF_PERIOD"],
-      "unknown": ["DELAYED", "STOPPED", "UNDEF"]
+      "open": [
+        "OPEN",
+        "FORECAST"
+      ],
+      "closed": [
+        "CLOSED",
+        "OUT_OF_PERIOD"
+      ],
+      "unknown": [
+        "DELAYED",
+        "STOPPED",
+        "UNDEF"
+      ],
+      "expand": {
+        "TC PLANCHAMP": [
+          "Planchamp"
+        ],
+        "TSD BIOLLENE": [
+          "Biollène"
+        ],
+        "TSD DU MOREL": [
+          "Morel"
+        ],
+        "TC CELLIERS": [
+          "Celliers"
+        ],
+        "TSD COMBELOUVIERE": [
+          "Combelouvière"
+        ],
+        "TSF LANCHETTES": [
+          "Lanchettes"
+        ],
+        "TK GELAZ": [
+          "Gelaz"
+        ],
+        "TK MONTOLIVET": [
+          "Montolivet"
+        ],
+        "TK ROCHETTE": [
+          "Rochette"
+        ],
+        "TSD MADELEINE": [
+          "Madeleine"
+        ],
+        "TSF DU ROSET": [
+          "Roset"
+        ],
+        "TK DE LA VALETTE": [
+          "Valette"
+        ],
+        "TK DES SOURCES": [
+          "Sources"
+        ],
+        "TC DE PIERRAFORT": [
+          "Pierrafort"
+        ],
+        "TSD DU MOTTET": [
+          "Mottet"
+        ],
+        "TK CHEVAL BLANC": [
+          "Cheval Blanc"
+        ],
+        "TK DE COTE SOLEIL": [
+          "Côte Soleil"
+        ],
+        "TK DU BLANCHOT": [
+          "Blanchot"
+        ],
+        "TK DU GOLLET": [
+          "Gollet"
+        ],
+        "TK DU PRARIOND": [
+          "Prariond"
+        ],
+        "TK DU RIONDET": [
+          "Riondet"
+        ],
+        "TK DU ROCHER": [
+          "Rocher"
+        ],
+        "TK MALATRAI": [
+          "Malatrai"
+        ],
+        "TAPIS BOIS CROIX": [
+          "Bois de la Croix"
+        ],
+        "TAPIS R. BLANCHES": [
+          "Roches Blanches"
+        ],
+        "LES PELEVES": [
+          "Pélèves"
+        ]
+      },
+      "skip": "^(?:ESPACE\\ DEBUTANT\\ BEAUDIN)$"
     },
     "pistes": {
       "root": "[*].trails",
@@ -30,11 +130,82 @@
       "status": "openingStatus",
       "kind": "trailType",
       "filter": {
-        "trailType": ["DOWNHILL_SKIING"]
+        "trailType": [
+          "DOWNHILL_SKIING"
+        ]
       },
-      "open": ["OPEN", "FORECAST"],
-      "closed": ["CLOSED", "OUT_OF_PERIOD"],
-      "unknown": ["DELAYED", "STOPPED", "UNDEF"]
+      "open": [
+        "OPEN",
+        "FORECAST"
+      ],
+      "closed": [
+        "CLOSED",
+        "OUT_OF_PERIOD"
+      ],
+      "unknown": [
+        "DELAYED",
+        "STOPPED",
+        "UNDEF"
+      ],
+      "expand": {
+        "ESPACE DEBUTANT BEAUDIN": [
+          "Zone débutant Beaudin"
+        ],
+        "LA COMBE DU MOREL": [
+          "Combe du Morel"
+        ],
+        "PASSAGE CASCADE": [
+          "Passage de la Cascade"
+        ],
+        "LES CHARMETTES": [
+          "Charmettes"
+        ],
+        "LE MUCILLON": [
+          "Mucillon"
+        ],
+        "L EAU ROUSSE": [
+          "L'eau Rousse"
+        ],
+        "FREERIDE DE LA PROCUREUSE": [
+          "Free Ride de la Procureuse"
+        ],
+        "LE PRAZ DU PRE": [
+          "La Praz du Pré"
+        ],
+        "LE ROCHER": [
+          "LeRocher"
+        ],
+        "MALATRAI 1": [
+          "Malatrai I"
+        ],
+        "MALATRAI 2": [
+          "Malatrai II"
+        ],
+        "L ORATOIRE": [
+          "L'Oratoire"
+        ],
+        "L ORATOIRE  MOREL": [
+          "Oratoire au Morel"
+        ],
+        "LA FULLY": [
+          "Fuly"
+        ],
+        "LE PLAN DU FAVRE": [
+          "Plan du Favre"
+        ],
+        "FREERIDE DU GOLLET": [
+          "Free ride du Gollet"
+        ],
+        "CREVE TETE": [
+          "Crêve-tête"
+        ],
+        "FREERIDE DU MOTTET": [
+          "Free Ride du Mottet"
+        ],
+        "FREERIDE DU RIONDET": [
+          "Free ride du Riondet"
+        ]
+      }
     }
   },
   "license": "Domaine Skiable de Valmorel, données Lumiplan",

@@ -58,5 +58,36 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 227 (栂池高原). Der Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig: mit lang=en sind die Namen ausserhalb von Niseko leer. Statuswoerter Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft); Pisten OPEN/CLOSED. Kein Sektorfilter noetig, die skiareaId ist das Gebiet. Abgleich: Yukiyama-Webseite skiarea/227 nennt 18 Lifte / 11 Pisten, die API liefert 21 Lift- und 13 Pistenzeilen (Differenz sind zusaetzliche Bahnen bzw. Kinder-/Verbindungslaeufe im Datensatz des Betreibers). Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 227 (栂池高原). Der Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig: mit lang=en sind die Namen ausserhalb von Niseko leer. Statuswoerter Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft); Pisten OPEN/CLOSED. Kein Sektorfilter noetig, die skiareaId ist das Gebiet. Abgleich: Yukiyama-Webseite skiarea/227 nennt 18 Lifte / 11 Pisten, die API liefert 21 Lift- und 13 Pistenzeilen (Differenz sind zusaetzliche Bahnen bzw. Kinder-/Verbindungslaeufe im Datensatz des Betreibers). Stand 14/12/2026.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "つが第1ペアリフト": [
+          "Tsuga No.1 Pair"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "しらかばゲレンデ": [
+          "Shirakaba Slope"
+        ],
+        "チャンピオンゲレンデ": [
+          "Champion Slope"
+        ],
+        "栂の森ゲレンデ": [
+          "Tsuga-no-mori Slope"
+        ],
+        "馬の背コース": [
+          "Uma-no-se Course"
+        ],
+        "親の原ゲレンデ": [
+          "Oya-no-hara Slope"
+        ],
+        "からまつゲレンデ": [
+          "Karamatsu Slope"
+        ]
+      }
+    }
+  }
 }

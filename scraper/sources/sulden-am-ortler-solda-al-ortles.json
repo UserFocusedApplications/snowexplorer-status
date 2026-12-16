@@ -1,28 +1,33 @@
 {
- "id": "sulden-am-ortler-solda-al-ortles",
- "name": "Sulden am Ortler - Solda al Ortles",
- "osmIDs": [
-  "way/542234714"
- ],
- "url": "https://seilbahnensulden.it/lifte-pisten/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(2)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(1)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Sulden am Ortler - Solda al Ortles — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://seilbahnensulden.it/lifte-pisten/. 1 Statuszeilen, 3 Namensueberdeckung."
+  "id": "sulden-am-ortler-solda-al-ortles",
+  "name": "Sulden am Ortler - Solda al Ortles",
+  "osmIDs": [
+    "way/542234714"
+  ],
+  "url": "https://seilbahnensulden.it/lifte-pisten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "expand": {
+        "Rosim": [
+          "Kabinenbahn Rosim - Cabinovia Rosim"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Sulden am Ortler - Solda al Ortles — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://seilbahnensulden.it/lifte-pisten/. 1 Statuszeilen, 3 Namensueberdeckung."
 }

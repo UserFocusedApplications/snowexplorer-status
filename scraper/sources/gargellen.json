@@ -1,68 +1,138 @@
 {
- "id": "gargellen",
- "name": "Gargellen",
- "osmIDs": [
-  "way/539422692"
- ],
- "url": "https://winter.intermaps.com/gargellen/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "gargellen",
+  "name": "Gargellen",
+  "osmIDs": [
+    "way/539422692"
+  ],
+  "url": "https://winter.intermaps.com/gargellen/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Gargellen — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget winter.intermaps.com/gargellen/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 8 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "H Schmuggi Luggi": [
+          "Schmuggi Luggi"
+        ],
+        "G Valzifenz": [
+          "Valzifenz"
+        ],
+        "B Gargellen Alpe - Schafberg": [
+          "Gargellner Alpe - Schafberg"
+        ],
+        "E Madrisa": [
+          "Madrisa"
+        ],
+        "A Gargellen Schafberg": [
+          "Schafbergbahn"
+        ],
+        "D Kristallbahn": [
+          "Kristallbahn"
+        ],
+        "F Vergalden": [
+          "Vergalden"
+        ],
+        "C Gargellner Köpfe": [
+          "Gargellner Köpfe"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "2b Birkenegg": [
+          "Birkenegg"
+        ],
+        "7 Schlüachteck": [
+          "Schlüachteck"
+        ],
+        "9a Trainingsstrecke": [
+          "9a"
+        ],
+        "1a Lange Seite": [
+          "1a"
+        ],
+        "9 Einkehrschwung": [
+          "9"
+        ],
+        "3a Steehüsli": [
+          "3a"
+        ],
+        "4 Schmuggi Luggi": [
+          "4"
+        ],
+        "6a Schwefeltobel": [
+          "6a"
+        ],
+        "5a Gandasee": [
+          "5a"
+        ],
+        "2 Verbindung Schnapfenwald": [
+          "Verbindung Schnapfenwald"
+        ],
+        "11 Standard": [
+          "Standard"
+        ],
+        "1b Verbindung Schwefeltobel": [
+          "Verbindung Schwefeltobel"
+        ],
+        "2c Verbindung Vergalden": [
+          "2c"
+        ],
+        "10 Kristallabfahrt": [
+          "Kristallabfahrt"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Gargellen — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget winter.intermaps.com/gargellen/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 8 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
 }

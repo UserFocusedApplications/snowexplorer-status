@@ -11,8 +11,8 @@
   "timezone": "Europe/Stockholm",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:18+00:00",
+  "validUntil": "2026-12-23T20:34:18+00:00",
   "source": {
     "name": "Stöten i Sälen",
     "url": "https://www.stoten.se/wp-json/wp/v3/slopesinfo",
@@ -20,8 +20,8 @@
     "license": "Stöten i Sälen AB – lift- och piststatus"
   },
   "counts": {
-    "open": 8,
-    "closed": 18,
+    "open": 0,
+    "closed": 26,
     "unknown": 0,
     "total": 26
   },
@@ -44,7 +44,7 @@
     },
     {
       "id": "stoten-i-salen-2",
-      "name": "Solliften",
+      "name": "Sollitften",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -53,7 +53,7 @@
     {
       "id": "stoten-i-salen-3",
       "name": "Vargliften 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "stoten-i-salen-7",
       "name": "Långknappen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "stoten-i-salen-8",
       "name": "Kortknappen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "stoten-i-salen-9",
       "name": "Vargys Tunnelbana",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "stoten-i-salen-11",
       "name": "World Cup Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "stoten-i-salen-12",
       "name": "Lillknappen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "stoten-i-salen-13",
       "name": "Trippelliften 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "stoten-i-salen-14",
       "name": "Trippelliften 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -440,21 +440,21 @@
     },
     {
       "id": "stoten-i-salen-p28",
-      "name": "Räven",
+      "name": "18 Räven",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stoten-i-salen-p29",
-      "name": "Haren",
+      "name": "19 Haren",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stoten-i-salen-p30",
-      "name": "Skidvägen",
+      "name": "20 Skidvägen",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -489,14 +489,14 @@
     },
     {
       "id": "stoten-i-salen-p35",
-      "name": "Dvärgen (Stöten SnowPark)",
+      "name": "Dvärgen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stoten-i-salen-p36",
-      "name": "World Cup",
+      "name": "World Cup-backen",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -601,7 +601,7 @@
     },
     {
       "id": "stoten-i-salen-p51",
-      "name": "Kronvägen",
+      "name": "Kronovägen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -615,14 +615,14 @@
     },
     {
       "id": "stoten-i-salen-p53",
-      "name": "Tunneln",
+      "name": "36 Tunneln",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stoten-i-salen-p54",
-      "name": "Harvägen",
+      "name": "37 Harvägen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -678,7 +678,7 @@
     },
     {
       "id": "stoten-i-salen-p62",
-      "name": "Lill-Haren",
+      "name": "Lill Haren",
       "kind": null,
       "status": "closed",
       "reportedAt": null

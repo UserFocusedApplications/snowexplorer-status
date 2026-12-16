@@ -4,28 +4,104 @@
   "scope": "Michigan, USA — Clarkston",
   "country": "us",
   "timezone": "America/Detroit",
-  "osmIDs": ["way/278929769"],
+  "osmIDs": [
+    "way/278929769"
+  ],
   "url": "https://skipineknob.com/snow-report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "p.slope-access-name",
-      "name": ["strong", "text", "^(.*?):?$"],
-      "status": ["", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "opens",
+        "scheduled",
+        "on hold",
+        "delayed",
+        "tbd"
+      ],
+      "expand": {
+        "Wonder Carpet #1": [
+          "Wonder Carpet 1"
+        ],
+        "Wonder Carpet #2": [
+          "Wonder Carpet 2"
+        ],
+        "Chair Lift #1": [
+          "Chair 1"
+        ],
+        "Chair Lift #2": [
+          "Chair 2"
+        ],
+        "Chair Lift #3": [
+          "Chair 3"
+        ],
+        "Chair Lift #5": [
+          "Chair 5"
+        ],
+        "Chair Lift #6": [
+          "Chair 6"
+        ],
+        "Rope Tow #1": [
+          "Rope 1"
+        ],
+        "Rope Tow #2": [
+          "Rope 2"
+        ],
+        "Rope Tow #3": [
+          "Rope 3"
+        ]
+      }
     },
     "pistes": {
       "rows": "p.trail-access-name",
-      "name": ["strong", "text", "^(.*?):?$"],
-      "status": ["", "text"],
-      "kind": ["img:not(.status-icon)", "@src", "images/([a-z-]+)\\.png"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening soon", "opens", "scheduled", "on hold", "delayed", "tbd"]
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "kind": [
+        "img:not(.status-icon)",
+        "@src",
+        "images/([a-z-]+)\\.png"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening soon",
+        "opens",
+        "scheduled",
+        "on hold",
+        "delayed",
+        "tbd"
+      ]
     }
   },
   "license": "Pine Knob Ski & Snowboard Resort's own Snow Report (skipineknob.com)",

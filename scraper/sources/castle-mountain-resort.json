@@ -34,7 +34,24 @@
         "Expected",
         "On Hold",
         "Delayed"
-      ]
+      ],
+      "expand": {
+        "Huckleberry Chair": [
+          "Huckleberry Triple Chair"
+        ],
+        "Stagecoach Express Chair": [
+          "Stagecoach Express"
+        ],
+        "Sundance (Blue) Chair": [
+          "Sundance Triple Chair"
+        ],
+        "T-Rex": [
+          "T-Rex T-Bar"
+        ],
+        "Tamarack (Red) Chair": [
+          "Tamarack Chair"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:has(th:-soup-contains('Trail Name')) tr:has(td)",
@@ -60,7 +77,45 @@
         "Expected",
         "On Hold",
         "Delayed"
-      ]
+      ],
+      "expand": {
+        "Cinch Traverse": [
+          "Clinch Traverse"
+        ],
+        "Haavy’s Dream": [
+          "Havey's Dream"
+        ],
+        "Minus One": [
+          "Minus 1"
+        ],
+        "Minus Two": [
+          "Minus 2"
+        ],
+        "Murphy’s Law": [
+          "Murphy's Law"
+        ],
+        "Rabbit Flat": [
+          "Rabbit Flats"
+        ],
+        "Ski Daddle Traverse": [
+          "Ski-Daddle Trail"
+        ],
+        "Bear's Paw": [
+          "Bears Paw"
+        ],
+        "Rock-It": [
+          "Rock It"
+        ],
+        "9 to 5": [
+          "9-5"
+        ],
+        "Last 100 Turns": [
+          "100 last Turns"
+        ],
+        "Lower Chinook": [
+          "Chinook Lower"
+        ]
+      }
     },
     "updated": {
       "selector": "span.cml-updated",

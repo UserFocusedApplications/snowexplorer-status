@@ -1,67 +1,152 @@
 {
- "id": "saskadena-six",
- "name": "Saskadena Six",
- "osmIDs": [
-  "way/1079343060"
- ],
- "url": "https://www.saskadenasix.com/winter/conditions",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text",
-    "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
-   ],
-   "status": [
-    "div.cell.status",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "article.node.node--type-lift-trail.node--view-mode-row"
-  }
- },
- "zero_open_ok": true,
- "license": "Saskadena Six — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.saskadenasix.com/winter/conditions. 34 Statuszeilen, 29 Namensueberdeckung."
+  "id": "saskadena-six",
+  "name": "Saskadena Six",
+  "osmIDs": [
+    "way/1079343060"
+  ],
+  "url": "https://www.saskadenasix.com/winter/conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text",
+        "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
+      ],
+      "status": [
+        "div.cell.status",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "article.node.node--type-lift-trail.node--view-mode-row",
+      "expand": {
+        "Chair 1": [
+          "2000' Quad Chair 1"
+        ]
+      },
+      "skip": "^(?:Conveyor\\ Lift)$"
+    },
+    "pistes": {
+      "expand": {
+        "Easy Easy Mile": [
+          "Easy Mile"
+        ],
+        "Easy Milky Way": [
+          "Milky Way"
+        ],
+        "Easy Pearson's Path": [
+          "Pearson's Path"
+        ],
+        "Easy Standard": [
+          "Standard"
+        ],
+        "Intermediate Back Door": [
+          "Backdoor"
+        ],
+        "Intermediate Bee Line": [
+          "Bee Line"
+        ],
+        "Intermediate Bourdon's Bowl": [
+          "Bourdon's Bowl"
+        ],
+        "Intermediate Bunny's Boulevard": [
+          "Bunny's Boulevard"
+        ],
+        "Intermediate Chimney": [
+          "Chimney"
+        ],
+        "Intermediate Double Dip": [
+          "Double Dip"
+        ],
+        "Intermediate Duane's Drop": [
+          "Duane's Drop"
+        ],
+        "Intermediate Lasky Lot": [
+          "Lasky Lot"
+        ],
+        "Intermediate Perley's Peril": [
+          "Perley's Peril"
+        ],
+        "Intermediate Skyline": [
+          "Skyline"
+        ],
+        "Intermediate The Chute": [
+          "The Chute"
+        ],
+        "Intermediate The Gully": [
+          "The Gully"
+        ],
+        "Advanced Crystal": [
+          "Crystal"
+        ],
+        "Advanced Jug Handle": [
+          "Jug Handle"
+        ],
+        "Advanced Showoff": [
+          "Showoff"
+        ],
+        "Advanced The Face": [
+          "The Face"
+        ],
+        "Expert Back Scratcher": [
+          "Back Scratcher"
+        ],
+        "Expert Mid Face": [
+          "Mid Face"
+        ],
+        "Expert Pomfret Plunge": [
+          "Pomfret Plunge"
+        ],
+        "Expert Porcupine": [
+          "Porcupine"
+        ],
+        "Expert The Glade": [
+          "The Glade"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Saskadena Six — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.saskadenasix.com/winter/conditions. 34 Statuszeilen, 29 Namensueberdeckung."
 }

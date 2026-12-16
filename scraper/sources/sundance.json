@@ -1,68 +1,114 @@
 {
- "id": "sundance",
- "name": "Sundance Mountain Resort",
- "scope": "Utah, USA",
- "country": "us",
- "timezone": "America/Denver",
- "osmIDs": [
-  "way/1117698962"
- ],
- "url": "https://www.sundanceresort.com/api/mountain-information/",
- "kind": "json",
- "headers": {
-  "Accept": "application/json",
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "root": "lift-status[*]",
-   "name": "Lifts",
-   "status": "status_value",
-   "kind": "type",
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "scheduled",
-    "opening soon",
-    "on hold",
-    "hold",
-    "pending"
-   ]
+  "id": "sundance",
+  "name": "Sundance Mountain Resort",
+  "scope": "Utah, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "way/1117698962"
+  ],
+  "url": "https://www.sundanceresort.com/api/mountain-information/",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "root": "grooming[*]",
-   "name": "Trails",
-   "status": "status_value",
-   "kind": "difficulty",
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "scheduled",
-    "opening soon",
-    "on hold",
-    "hold",
-    "pending"
-   ],
-   "skip_filter": {
-    "type": [
-     "Biking",
-     "Hiking",
-     "Multi-use"
-    ],
-    "display": [
-     "no"
-    ]
-   }
-  }
- },
- "license": "Sundance Mountain Resort's own mountain report",
- "notes": "The mountain-report page (https://www.sundanceresort.com/mountain-report/) fills its lift and trail tables client-side from /api/mountain-information/ (trailing slash required; the no-slash URL answers 301), which returns plain JSON with no token. Lifts live in the top-level array lift-status: item 0 is the operator's own counter (open/total, 5/10 today) and carries no Lifts field, so it is skipped by the empty-name rule; the remaining 10 items carry Lifts and status_value (open/closed) plus type. Pistes live in grooming, whose 87 ski-trail rows carry Trails and difficulty; 18 mountain-bike and 6 hiking rows plus the display=no Summer Road are dropped by skip_filter, leaving 86 named ski runs. The operator's own grooming counter reads 85 total, a one-row difference the feed itself does not explain (the feed lists 86 named ski runs); open count agrees (10 open). The queue's 15 lifts is an OSM overcount of Sundance's published 10-lift fleet (Outlaw Express, Jake's, Wildwood, Stairway, Electric Horseman, Red's, Flathead and three Magic Carpets)."
+  "extract": {
+    "lifts": {
+      "root": "lift-status[*]",
+      "name": "Lifts",
+      "status": "status_value",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "opening soon",
+        "on hold",
+        "hold",
+        "pending"
+      ],
+      "expand": {
+        "Jake's": [
+          "Jake's Lift"
+        ],
+        "Wildwood": [
+          "Wildwood Lift"
+        ],
+        "Stairway": [
+          "Stairway Lift"
+        ],
+        "Electric Horseman": [
+          "Electric Horseman Express"
+        ],
+        "Red's": [
+          "Red's Lift"
+        ],
+        "Flathead": [
+          "Flathead Lift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "grooming[*]",
+      "name": "Trails",
+      "status": "status_value",
+      "kind": "difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "opening soon",
+        "on hold",
+        "hold",
+        "pending"
+      ],
+      "skip_filter": {
+        "type": [
+          "Biking",
+          "Hiking",
+          "Multi-use"
+        ],
+        "display": [
+          "no"
+        ]
+      },
+      "expand": {
+        "Center Isle": [
+          "Center Aisle"
+        ],
+        "Red Canyon": [
+          "Red's Canyon"
+        ],
+        "The Rollers": [
+          "Rollers"
+        ],
+        "Warren Miller's Beyond The Edge": [
+          "Beyond the Edge"
+        ],
+        "Sunnyside": [
+          "Sunnyside Cat Track"
+        ],
+        "Diamond Back": [
+          "DiamondBack"
+        ],
+        "Wildflower": [
+          "Wild Flower"
+        ],
+        "Jamie's Run": [
+          "Jaime's"
+        ]
+      }
+    }
+  },
+  "license": "Sundance Mountain Resort's own mountain report",
+  "notes": "The mountain-report page (https://www.sundanceresort.com/mountain-report/) fills its lift and trail tables client-side from /api/mountain-information/ (trailing slash required; the no-slash URL answers 301), which returns plain JSON with no token. Lifts live in the top-level array lift-status: item 0 is the operator's own counter (open/total, 5/10 today) and carries no Lifts field, so it is skipped by the empty-name rule; the remaining 10 items carry Lifts and status_value (open/closed) plus type. Pistes live in grooming, whose 87 ski-trail rows carry Trails and difficulty; 18 mountain-bike and 6 hiking rows plus the display=no Summer Road are dropped by skip_filter, leaving 86 named ski runs. The operator's own grooming counter reads 85 total, a one-row difference the feed itself does not explain (the feed lists 86 named ski runs); open count agrees (10 open). The queue's 15 lifts is an OSM overcount of Sundance's published 10-lift fleet (Outlaw Express, Jake's, Wildwood, Stairway, Electric Horseman, Red's, Flathead and three Magic Carpets)."
 }

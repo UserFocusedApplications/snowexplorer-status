@@ -4,28 +4,92 @@
   "scope": "Nízke Tatry, Slovensko",
   "country": "sk",
   "timezone": "Europe/Bratislava",
-  "osmIDs": ["way/1134776178"],
+  "osmIDs": [
+    "way/1134776178"
+  ],
   "url": "https://gopass.travel/api/shop/resort/homepage-data?resortSlug=jasna&language=sk",
   "kind": "json",
-  "headers": { "Accept-Language": "sk,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sk,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "root": "lifts",
       "name": "name",
       "status": "status",
       "kind": "type",
-      "open": ["OPEN", "v prevádzke", "otvorené"],
-      "closed": ["CLOSED", "mimo prevádzky", "zatvorené"],
-      "unknown": ["UNKNOWN", "príprava", "priprava", "v príprave"]
+      "open": [
+        "OPEN",
+        "v prevádzke",
+        "otvorené"
+      ],
+      "closed": [
+        "CLOSED",
+        "mimo prevádzky",
+        "zatvorené"
+      ],
+      "unknown": [
+        "UNKNOWN",
+        "príprava",
+        "priprava",
+        "v príprave"
+      ],
+      "expand": {
+        "Záhradky - Rovná Hoľa (NORTHFINDER LINE)": [
+          "Záhradky - Rovná Hoľa"
+        ],
+        "Záhradky - Priehyba (KOFOLANOVKA)": [
+          "Záhradky - Priehyba"
+        ],
+        "Grand - Brhliská (T5G SUPERJET)": [
+          "Grand - Brhliská"
+        ],
+        "Priehyba - Chopok": [
+          "Funitel Priehyba - Chopok"
+        ],
+        "Koliesko - Priehyba": [
+          "Biela Púť - Priehyba"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["OPEN", "v prevádzke", "otvorené"],
-      "closed": ["CLOSED", "mimo prevádzky", "zatvorené"],
-      "unknown": ["UNKNOWN", "príprava", "priprava", "v príprave"]
+      "open": [
+        "OPEN",
+        "v prevádzke",
+        "otvorené"
+      ],
+      "closed": [
+        "CLOSED",
+        "mimo prevádzky",
+        "zatvorené"
+      ],
+      "unknown": [
+        "UNKNOWN",
+        "príprava",
+        "priprava",
+        "v príprave"
+      ],
+      "expand": {
+        "Turistická Rovná Hoľa - Záhradky": [
+          "FIS Rovná Hoľa - Záhradky"
+        ],
+        "Panoráma Predné Dereše – Kosodrevina": [
+          "Panoráma Predné Dereše - Kosodrevina"
+        ],
+        "Vrcholová  Chopok - Západ - bez úpravy": [
+          "Vrcholová Chopok - západ"
+        ],
+        "Zjazdárska Chopok - Predné Dereše": [
+          "Panoráma Chopok – Predné Dereše"
+        ],
+        "Chaletová (Vrchol zábavy)": [
+          "Chaletová"
+        ]
+      }
     }
   },
   "license": "TMR / GOPASS – live resort info pre Jasnú",

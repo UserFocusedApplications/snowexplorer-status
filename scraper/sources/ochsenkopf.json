@@ -44,7 +44,15 @@
         "expected",
         "scheduled"
       ],
-      "skip": "Alpine Coaster|Rodelhang"
+      "skip": "Alpine Coaster|Rodelhang",
+      "expand": {
+        "Anfängerlift Tal Nord Bischofsgrün": [
+          "Anfängerlift"
+        ],
+        "Kabinenseilbahn Süd Fleckl": [
+          "Fleckllift"
+        ]
+      }
     },
     "pistes": {
       "rows": "article.pisten-zustand .row:has(p.name)",

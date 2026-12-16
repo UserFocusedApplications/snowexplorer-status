@@ -4,25 +4,131 @@
   "scope": "Dolomiten, Italien — Südtirol, Trentino, Veneto (12 Skigebiete)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/13798382"],
+  "osmIDs": [
+    "relation/13798382"
+  ],
   "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
   "pistes_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(slopes)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
   "kind": "json",
-  "headers": { "Accept": "application/json" },
+  "headers": {
+    "Accept": "application/json"
+  },
   "extract": {
     "lifts": {
       "root": "Items",
       "name": "Shortname",
       "status": "IsOpen",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Comici 1": [
+          "Comici I"
+        ],
+        "Comici 2": [
+          "Comici II"
+        ],
+        "Langkofelscharte": [
+          "Furcela de Saslonch - Langkofelschartenbahn - Forcella del Sassolungo"
+        ],
+        "Mont de Seura": [
+          "Monte Seura"
+        ],
+        "Piz Seteur/Sole": [
+          "Piz Seteur 2"
+        ],
+        "Pralongiá": [
+          "Pralongià II"
+        ],
+        "Risaccia 1": [
+          "Risaccia I"
+        ],
+        "Risaccia 2": [
+          "Risaccia II"
+        ],
+        "Sochers/Ciampinoi": [
+          "Sochers - Ciampinoi"
+        ],
+        "Sonne": [
+          "Sole"
+        ],
+        "St. Cristina - Monte Pana": [
+          "Santa Cristina - Monte Pana"
+        ],
+        "St. Ulrich - Furnes": [
+          "Ortisei - Furnes"
+        ],
+        "Tambres": [
+          "Tramans"
+        ]
+      }
     },
     "pistes": {
       "root": "Items",
       "name": "Shortname",
       "status": "IsOpen",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Cir-Ria": [
+          "Cir - Ria"
+        ],
+        "Collegamento Armentarola - Piz Sorega": [
+          "Armentarola - Piz Sorega"
+        ],
+        "Col Raiser - Plan Da Tieja": [
+          "Col Raiser - Plan de Tieja"
+        ],
+        "Fermeda - St.Cristina": [
+          "Fermeda - S. Cristina"
+        ],
+        "Paprika - Comici1": [
+          "Paprika - Comici I"
+        ],
+        "Piza Pranseies - Ciampinoi": [
+          "Ciampinoi - Piza Pranseies"
+        ],
+        "Piz Sorega - Bioch": [
+          "Piz Sorega - Biok"
+        ],
+        "Plan Da Tieja": [
+          "Plan de Tieja"
+        ],
+        "Raccordo Ciampai - La Fraina": [
+          "Ciampai - La Fraina"
+        ],
+        "Raccordo Ciampai - n. 10": [
+          "Ciampai - n.10"
+        ],
+        "Raccordo Piz Sorega B - Armentarola": [
+          "Piz Sorega B - Armentarola"
+        ],
+        "Schiappen - Sella": [
+          "Schiappen-Sella"
+        ],
+        "Sorega": [
+          "Piz Sorega"
+        ],
+        "Verbindung - risaccia dantercepies": [
+          "Dantercepies - Risaccia"
+        ],
+        "Verbindung Saslong - Piste B": [
+          "Collegamento Saslong B"
+        ],
+        "Verbindung Saslong - Sochers": [
+          "Verbindung Saslong-Sesselbahn Monte Pana"
+        ],
+        "Verbindungspiste Gran Paradiso - Sotsasslong": [
+          "Gran Paradiso - Sotsaslong"
+        ]
+      }
     }
   },
   "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dolomitisuperski.com)",

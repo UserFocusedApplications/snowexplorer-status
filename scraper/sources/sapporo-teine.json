@@ -1,47 +1,52 @@
 {
- "id": "sapporo-teine",
- "name": "Sapporo Teine",
- "scope": "Hokkaido, Japan (Teine Highland & Olympia)",
- "country": "jp",
- "timezone": "Asia/Tokyo",
- "osmIDs": [
-  "way/1083658291"
- ],
- "url": "https://sapporo-teine.com/snow/lang/en/trailstatus/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "en,ja;q=0.8"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "rows": ".c-tab__content-item.lift li.list-label__item",
-   "name": [
-    ".list-label__title",
-    "text"
-   ],
-   "status": [
-    ".list-label__status",
-    "text"
-   ],
-   "open": [
-    "Operating"
-   ],
-   "closed": [
-    "Suspended",
-    "Temporally Suspended"
-   ],
-   "unknown": [
-    "Stand-by",
-    "Weather Investigation"
-   ]
+  "id": "sapporo-teine",
+  "name": "Sapporo Teine",
+  "scope": "Hokkaido, Japan (Teine Highland & Olympia)",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1083658291"
+  ],
+  "url": "https://sapporo-teine.com/snow/lang/en/trailstatus/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en,ja;q=0.8"
   },
-  "snow": {
-   "mountain": "(\\d{1,3})cm\\s+Peak-depth",
-   "valley": "(\\d{1,3})cm\\s+Base-depth",
-   "new": "(\\d{1,3})cm\\s+24\\s*hour\\s+snowfall"
-  }
- },
- "license": "Sapporo Teine (Kamori Kanko Group) — offizielle Trail-Status-Seite",
- "notes": "Offizielle englische Trail-Status-Seite (sapporo-teine.com/snow/lang/en/trailstatus/), serverseitig gerendert. Der Lift-Tab fuehrt 10 li.list-label__item mit Name (p.list-label__title) und Status (p.list-label__status): Operating = offen; Suspended und 'Temporally Suspended' = geschlossen; Stand-by (geplante/beretsgestellte Anlage) und Weather Investigation = unbekannt. Die Pisten stehen nur als SVG-Karte (HZ/OZ-Nummern ohne Namen im HTML) und werden daher nicht gemeldet. Queue zaehlt 15 OSM-Objekte (Stationen/Doppelwege), der Betreiber fuehrt 10 Lifte. Board am 14.12.2026: 2 offen, 8 geschlossen/Stand-by."
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".c-tab__content-item.lift li.list-label__item",
+      "name": [
+        ".list-label__title",
+        "text"
+      ],
+      "status": [
+        ".list-label__status",
+        "text"
+      ],
+      "open": [
+        "Operating"
+      ],
+      "closed": [
+        "Suspended",
+        "Temporally Suspended"
+      ],
+      "unknown": [
+        "Stand-by",
+        "Weather Investigation"
+      ],
+      "expand": {
+        "SHIRAKABA No.3": [
+          "白樺第3リフト"
+        ]
+      }
+    },
+    "snow": {
+      "mountain": "(\\d{1,3})cm\\s+Peak-depth",
+      "valley": "(\\d{1,3})cm\\s+Base-depth",
+      "new": "(\\d{1,3})cm\\s+24\\s*hour\\s+snowfall"
+    }
+  },
+  "license": "Sapporo Teine (Kamori Kanko Group) — offizielle Trail-Status-Seite",
+  "notes": "Offizielle englische Trail-Status-Seite (sapporo-teine.com/snow/lang/en/trailstatus/), serverseitig gerendert. Der Lift-Tab fuehrt 10 li.list-label__item mit Name (p.list-label__title) und Status (p.list-label__status): Operating = offen; Suspended und 'Temporally Suspended' = geschlossen; Stand-by (geplante/beretsgestellte Anlage) und Weather Investigation = unbekannt. Die Pisten stehen nur als SVG-Karte (HZ/OZ-Nummern ohne Namen im HTML) und werden daher nicht gemeldet. Queue zaehlt 15 OSM-Objekte (Stationen/Doppelwege), der Betreiber fuehrt 10 Lifte. Board am 14.12.2026: 2 offen, 8 geschlossen/Stand-by."
 }

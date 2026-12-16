@@ -4,18 +4,37 @@
   "scope": "Kjalarnes, Höfuðborgarsvæðið, Ísland",
   "country": "is",
   "timezone": "Atlantic/Reykjavik",
-  "osmIDs": ["way/997385950"],
+  "osmIDs": [
+    "way/997385950"
+  ],
   "url": "https://skidasvaedi.is/skalafell/svaedi/",
   "kind": "html",
-  "headers": { "Accept-Language": "is,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "is,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.skidalyftur ul.list-opnanir li",
-      "name": ["", "text"],
+      "name": [
+        "",
+        "text"
+      ],
       "status_attr": "class",
-      "context": { "within": "div.skidalyftur", "contains": "Lyftur" },
-      "open": ["open"],
-      "closed": ["closed"]
+      "context": {
+        "within": "div.skidalyftur",
+        "contains": "Lyftur"
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Stólalyfta, 2 sæta": [
+          "Stólalyfta"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

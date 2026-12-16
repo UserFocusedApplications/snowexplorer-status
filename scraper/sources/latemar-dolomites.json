@@ -4,28 +4,67 @@
   "scope": "Obereggen (Val d'Ega, Alto Adige), Pampeago und Predazzo (Val di Fiemme, Trentino) — Dolomiti Superski",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/542223677"],
+  "osmIDs": [
+    "way/542223677"
+  ],
   "url": "https://www.obereggen.com/it/funivie_impianti_risalita/inverno/impianti_piste_aperti",
   "kind": "html",
-  "headers": { "Accept-Language": "it,it-IT;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it,it-IT;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "table.table__table:has(th:nth-child(7)) tbody tr",
-      "name": ["td:nth-child(3) strong", "text"],
-      "status": ["td:nth-child(2) i", "@class"],
-      "kind": ["td:nth-child(4) img", "@alt"],
-      "open": ["open"],
-      "closed": ["close"],
-      "unknown": ["half"]
+      "name": [
+        "td:nth-child(3) strong",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) i",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(4) img",
+        "@alt"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ],
+      "unknown": [
+        "half"
+      ]
     },
     "pistes": {
       "rows": "table.table__table:has(th:nth-child(6)):not(:has(th:nth-child(7))) tbody tr",
-      "name": ["td:nth-child(3) strong", "text"],
-      "status": ["td:nth-child(2) i", "@class"],
-      "kind": ["td:nth-child(4)", "text"],
-      "open": ["open"],
-      "closed": ["close"],
-      "unknown": ["half"]
+      "name": [
+        "td:nth-child(3) strong",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2) i",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ],
+      "unknown": [
+        "half"
+      ],
+      "expand": {
+        "Variante Naturale Allenamento": [
+          "Naturale Allenamento"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Obereggen Latemar SpA, obereggen.com",

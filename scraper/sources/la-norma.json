@@ -40,7 +40,48 @@
         "img.img_type",
         "@src",
         "image/type/([A-Z_]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "TC Le Mélezet": [
+          "Mélézet"
+        ],
+        "TS Le Carrelet": [
+          "Carrelet"
+        ],
+        "TS Norma 2": [
+          "Norma II"
+        ],
+        "TK La Combe": [
+          "Combe"
+        ],
+        "TK Fontaine aux oiseaux": [
+          "Fontaine aux Oiseaux"
+        ],
+        "TK Les Avenières": [
+          "Avenières"
+        ],
+        "TSD La Repose": [
+          "Repose"
+        ],
+        "TS L'Arlette": [
+          "Arlette"
+        ],
+        "TS Le Clot": [
+          "Clot"
+        ],
+        "TK Les Granges": [
+          "Granges"
+        ],
+        "TK Les Mélèzes": [
+          "Mélèzes"
+        ],
+        "TK St Joseph": [
+          "Saint-Joseph"
+        ],
+        "TLC Pré Pinet": [
+          "Pré Pinet"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -68,7 +109,66 @@
         "img.img_type",
         "@src",
         "DOWNHILL_SKIING_([A-Z]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Route de la Repose": [
+          "Route de le Repose"
+        ],
+        "Les Gentianes": [
+          "Gentianes"
+        ],
+        "Les Marmottes": [
+          "Marmottes"
+        ],
+        "La Forêt": [
+          "Forêt"
+        ],
+        "Le Pracara": [
+          "Pracarra"
+        ],
+        "Le Stade": [
+          "Stade"
+        ],
+        "Le Tétras": [
+          "Tétras"
+        ],
+        "Les Crêtes": [
+          "Crêtes"
+        ],
+        "Les Perdrix": [
+          "Perdrix"
+        ],
+        "Norma 1": [
+          "Norma I"
+        ],
+        "Fontaine aux oiseaux": [
+          "Fontaine aux Oisseaux"
+        ],
+        "Les Blanchons": [
+          "Blanchons"
+        ],
+        "Retour des Granges": [
+          "Retour Granges"
+        ],
+        "Ste Anne": [
+          "Sainte-Anne"
+        ],
+        "Les Myrtilles": [
+          "Myrtilles"
+        ],
+        "Les Piniers": [
+          "Piniers"
+        ],
+        "Les Cerfs": [
+          "Cerfs"
+        ],
+        "Les Chalets": [
+          "Chalets"
+        ],
+        "Les Arcosses": [
+          "Arcosses"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

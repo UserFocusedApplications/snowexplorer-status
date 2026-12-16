@@ -36,13 +36,27 @@
         "img.track-ico--type",
         "@title"
       ],
-      "skip": "Bobová dráha|Chodník korunami stromov",
+      "skip": "(?:Bobová dráha|Chodník korunami stromov)|^(?:Detský\\ dopravníkový\\ pás)$",
       "open": [
         "V prevádzke"
       ],
       "closed": [
         "Mimo prevádzky"
-      ]
+      ],
+      "expand": {
+        "6-sedačka Franková": [
+          "Franková"
+        ],
+        "4-sedačka Jezersko": [
+          "Jezersko"
+        ],
+        "VLEK FP 12 Hrebeň": [
+          "Hrebeň"
+        ],
+        "VLEK F 12 nad hotelom": [
+          "Nad hotelom"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.slopes-table tbody tr",
@@ -68,7 +82,12 @@
       ],
       "closed": [
         "Mimo prevádzky"
-      ]
+      ],
+      "expand": {
+        "TC Krajňačka": [
+          "7 - TC Krajňačka (len pre tréningové účely)"
+        ]
+      }
     }
   },
   "notes": "Betreiber-Webseite bachledka.sk/zjazdovky-a-trate, serverseitig gerenderte Tabellen (Bachledka Ski & Sun). Die Lift-Tabelle steht unter der Ueberschrift 'Vleky a lanovky' und enthaelt 13 Zeilen, davon 11 echte Anlagen (Gondola Bachledka, 2 Sessellifte, 4 Schlepplifte, 4 Foerderbaender) sowie zwei Nicht-Lifte (Bobová dráha, Chodník korunami stromov), die per skip entfernt werden; der Kopfzaehler '2 / 13 v prevádzke' zaehlt diese beiden Attraktionen mit, weshalb der Bericht 1 von 11 fahrenden Liften zeigt. Vier Foerderbaender heissen auf der Seite identisch 'Detský dopravníkový pás' (unterschiedliche Laengen 30/30/90/94 m), deshalb erscheint der Name mehrfach. Pisten: 12 Zeilen unter 'Zjazdovky', Schwierigkeit aus track-diff--Klasse. Statuswoerter slowakisch: 'V prevádzke' offen, 'Mimo prevádzky' zu. Die Seite verlangt einen Browser-User-Agent und Accept-Header, sonst 466 Access Forbidden. Alte LiftRadar-Quelle (CC-BY-Aggregat) durch Betreiberbericht ersetzt."

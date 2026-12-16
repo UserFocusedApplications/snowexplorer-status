@@ -18,19 +18,90 @@
   "extract": {
     "lifts": {
       "rows": "table.live-infos-table tbody tr",
-      "name": ["td.live-infos-table__name", "text"],
-      "status": [".live-infos-table__state use", "@xlink:href"],
-      "open": ["state-opened"],
-      "closed": ["state-closed"],
-      "unknown": ["state-preparation"]
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
+      "open": [
+        "state-opened"
+      ],
+      "closed": [
+        "state-closed"
+      ],
+      "unknown": [
+        "state-preparation"
+      ],
+      "expand": {
+        "Rote 8er Gondel 1": [
+          "Alpendorf Gondelbahn"
+        ],
+        "23b Übungslift Grafenberg": [
+          "Übungslift Grafenberg"
+        ],
+        "6er Sesselbahn Hachau": [
+          "Hachau-Bahn"
+        ],
+        "Sonntagskogelbahn 1": [
+          "Sonntagskogelbahn I"
+        ],
+        "Sonntagskogelbahn 2": [
+          "Sonntagskogelbahn II"
+        ],
+        "23a Schlepplift Grafenberg": [
+          "Schlepplift Grafenberg"
+        ]
+      },
+      "skip": "^(?:Tubingbahn)$"
     },
     "pistes": {
       "rows": "table.live-infos-table tbody tr",
-      "name": ["td.live-infos-table__name", "text"],
-      "status": [".live-infos-table__state use", "@xlink:href"],
-      "open": ["state-opened"],
-      "closed": ["state-closed"],
-      "unknown": ["state-preparation"]
+      "name": [
+        "td.live-infos-table__name",
+        "text"
+      ],
+      "status": [
+        ".live-infos-table__state use",
+        "@xlink:href"
+      ],
+      "open": [
+        "state-opened"
+      ],
+      "closed": [
+        "state-closed"
+      ],
+      "unknown": [
+        "state-preparation"
+      ],
+      "expand": {
+        "23b Übungshang Grafenberg": [
+          "Übungshang Grafenberg"
+        ],
+        "24 Hachau Abfahrt": [
+          "Hachauabfahrt"
+        ],
+        "25 Sonntagskogel 1": [
+          "Sonntagskogel I"
+        ],
+        "25 Spathkogel": [
+          "Spathkogelabfahrt"
+        ],
+        "25a Skiweg Sonntagskogel": [
+          "Skiweg Sonntagskogel"
+        ],
+        "26 Sonntagskogel 2": [
+          "Sonntagskogel II"
+        ],
+        "23a Piste Grafenberg Schlepplift": [
+          "Abfahrt Grafenberg, Piste Grafenberg Schlepplift"
+        ],
+        "24 Skiroute Hachau": [
+          "Skiroute Hachau"
+        ]
+      }
     }
   },
   "license": "Ski amadé / Snow Space Salzburg Betriebsstatus (skiamade.com)",

@@ -4,7 +4,9 @@
   "scope": "Krkonoše, Liberecký kraj, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/17570864"],
+  "osmIDs": [
+    "relation/17570864"
+  ],
   "url": "https://skiareal.com/lanovky-a-vleky/",
   "pistes_url": "https://skiareal.com/sjezdovky/",
   "kind": "html",
@@ -16,17 +18,52 @@
   "extract": {
     "lifts": {
       "rows": "div.vc_row:has(h3):has(.wpcf7)",
-      "name": ["h3", "text"],
-      "status": [".wpcf7 .col-container > div:nth-of-type(1) span", "text"],
-      "open": ["V PROVOZU"],
-      "closed": ["MIMO PROVOZ"]
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        ".wpcf7 .col-container > div:nth-of-type(1) span",
+        "text"
+      ],
+      "open": [
+        "V PROVOZU"
+      ],
+      "closed": [
+        "MIMO PROVOZ"
+      ],
+      "expand": {
+        "Lyžařský vlek Doplik": [
+          "Doplík"
+        ],
+        "Lyžařský vlek Amálka": [
+          "Amálka"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.vc_row:has(h3):has(.wpcf7)",
-      "name": ["h3", "text"],
-      "status": [".wpcf7 .col-container > div:nth-of-type(1) span", "text"],
-      "open": ["OTEVŘENA", "V PROVOZU"],
-      "closed": ["UZAVŘENA", "MIMO PROVOZ"]
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        ".wpcf7 .col-container > div:nth-of-type(1) span",
+        "text"
+      ],
+      "open": [
+        "OTEVŘENA",
+        "V PROVOZU"
+      ],
+      "closed": [
+        "UZAVŘENA",
+        "MIMO PROVOZ"
+      ],
+      "expand": {
+        "Sjezdovka Červená II": [
+          "Červená II"
+        ]
+      }
     }
   },
   "license": "Sportovní areál Harrachov (skiareal.com) – provozní přehled lanových drah, vleků a sjezdovek",

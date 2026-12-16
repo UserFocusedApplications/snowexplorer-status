@@ -28,7 +28,22 @@
         "vorbereitung",
         "geplant",
         "inbetriebnahme"
-      ]
+      ],
+      "expand": {
+        "Spielboden": [
+          "Spielbodenbahn"
+        ],
+        "Allalin 2": [
+          "Mittelallalin 2"
+        ],
+        "Allalin 3": [
+          "Mittelallalin 3"
+        ],
+        "Allalin 4/5": [
+          "Mittelallalin 4",
+          "Mittelallalin 5"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div data-type=\"slope\"[^>]*>.*?<i class=\"[^\"]*\" title='(?P<kind>[^']*)'[^>]*>.*?<h6 class=\"text-b500\">\\s*(?P<name>[^<]+?)\\s*<div class=\"_operatingTimes_slopes\">.*?<div class=\"status-text\">\\s*(?P<status>[^<]+?)\\s*</div>",
@@ -44,7 +59,105 @@
         "vorbereitung",
         "geplant",
         "inbetriebnahme"
-      ]
+      ],
+      "expand": {
+        "01 Plattjen": [
+          "Plattjen"
+        ],
+        "01a National": [
+          "National"
+        ],
+        "02 Galen (rot)": [
+          "Galen"
+        ],
+        "02a Wang": [
+          "Wang"
+        ],
+        "03 Waldweg": [
+          "Waldweg"
+        ],
+        "04 Egginer (2)": [
+          "Egginer"
+        ],
+        "04a Ritzi": [
+          "Ritzi"
+        ],
+        "04b Gletschergrotte": [
+          "Gletschergrotte"
+        ],
+        "04c Skiweg": [
+          "Skiweg Ritzi"
+        ],
+        "05 Felskinn": [
+          "Felskinn"
+        ],
+        "05a Eiskristall": [
+          "Eiskristall"
+        ],
+        "06 Moräne": [
+          "Morenia"
+        ],
+        "06a Kanonenrohr": [
+          "Kanonenrohr"
+        ],
+        "06b Sperwerzucht": [
+          "Sperwerzucht"
+        ],
+        "07 Altes Kanonenrohr": [
+          "Altes Kanonenrohr"
+        ],
+        "08 Mittaghorn": [
+          "Mittaghorn"
+        ],
+        "09 Egginerjoch": [
+          "Egginerjoch"
+        ],
+        "10 Weisse Meile": [
+          "Weisse Meile"
+        ],
+        "10a Feechatz-Piste": [
+          "Feechatz"
+        ],
+        "10b Gletscherband": [
+          "Gletscherband"
+        ],
+        "11 Längfluh": [
+          "Längfluh"
+        ],
+        "11a Spielboden": [
+          "Spielboden"
+        ],
+        "11b Oberer Spielboden": [
+          "Oberer Spielboden"
+        ],
+        "13 Weisse Perle": [
+          "Weisse Perle"
+        ],
+        "15a Felsental": [
+          "Felsental"
+        ],
+        "17a Gletscherpromenade": [
+          "Gletscherpromenade"
+        ],
+        "18 Metro": [
+          "Metro"
+        ],
+        "18a Ski Star": [
+          "SkiStar"
+        ],
+        "19 Allalin": [
+          "Allalin (Sommer)"
+        ],
+        "19b Derbyschuss": [
+          "Derbyschuss"
+        ],
+        "20 Stafelwald": [
+          "Stafelwald"
+        ],
+        "21 Kalbermatten": [
+          "Kalbermatten"
+        ]
+      }
     }
   },
   "engine_needs": [

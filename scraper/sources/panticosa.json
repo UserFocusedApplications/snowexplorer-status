@@ -4,29 +4,101 @@
   "scope": "Valle de Tena, Aragón (Huesca), Spanien",
   "country": "es",
   "timezone": "Europe/Madrid",
-  "osmIDs": ["relation/3545063"],
+  "osmIDs": [
+    "relation/3545063"
+  ],
   "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve?prevision=3",
   "kind": "html",
-  "headers": { "Accept-Language": "es-ES,es;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "es-ES,es;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#sector-panel-0 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-1 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
-      "name": ["span.score-item__text", "text"],
-      "status": ["div.tag-legend", "@class"],
-      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
-      "open": ["tag-legend--open", "tag-legend--warning"],
-      "closed": ["tag-legend--close"],
-      "unknown": ["tag-legend--process"]
+      "name": [
+        "span.score-item__text",
+        "text"
+      ],
+      "status": [
+        "div.tag-legend",
+        "@class"
+      ],
+      "kind": [
+        "div.tag-legend span.tag-legend__value-text",
+        "text"
+      ],
+      "open": [
+        "tag-legend--open",
+        "tag-legend--warning"
+      ],
+      "closed": [
+        "tag-legend--close"
+      ],
+      "unknown": [
+        "tag-legend--process"
+      ],
+      "expand": {
+        "Yanel": [
+          "Cinta Yanel C5"
+        ],
+        "Alimoche": [
+          "Alimoche C2"
+        ],
+        "Telecabina": [
+          "Telecabina C3",
+          "Telecabina Panticosa"
+        ],
+        "Selva Verde": [
+          "Selva Verde C3"
+        ],
+        "Chiquitines": [
+          "Chiquitines C1"
+        ]
+      }
     },
     "pistes": {
       "rows": "#sector-panel-0 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-1 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
-      "name": ["span.score-item__text", "text"],
-      "status": ["div.tag-legend", "@class"],
-      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
-      "open": ["tag-legend--open", "tag-legend--warning"],
-      "closed": ["tag-legend--close"],
-      "unknown": ["tag-legend--process"]
+      "name": [
+        "span.score-item__text",
+        "text"
+      ],
+      "status": [
+        "div.tag-legend",
+        "@class"
+      ],
+      "kind": [
+        "div.tag-legend span.tag-legend__value-text",
+        "text"
+      ],
+      "open": [
+        "tag-legend--open",
+        "tag-legend--warning"
+      ],
+      "closed": [
+        "tag-legend--close"
+      ],
+      "unknown": [
+        "tag-legend--process"
+      ],
+      "expand": {
+        "O'fonil": [
+          "O'Fonil I",
+          "O'Fonil II",
+          "O'Fonil III"
+        ],
+        "Ibón": [
+          "Ibón I",
+          "Ibón II",
+          "Ibón III"
+        ],
+        "Fora O'Maduro": [
+          "Fora O''Maduro"
+        ],
+        "Tubo de Mandilar": [
+          "Tubo del Mandilar"
+        ]
+      }
     }
   },
   "license": "Aramón — Parte de nieve Formigal-Panticosa (aramon.com)",

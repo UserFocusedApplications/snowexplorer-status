@@ -25,7 +25,42 @@
       ],
       "unknown": [
         "piste-en-cours"
-      ]
+      ],
+      "expand": {
+        "Tapis de Cabane": [
+          "Cabane"
+        ],
+        "TK Les Bassins": [
+          "Bassin"
+        ],
+        "TK Pra Milan": [
+          "Pra Milan"
+        ],
+        "TK Les Combes": [
+          "Combes"
+        ],
+        "TK Les Ganiayes": [
+          "Les Gagniayes"
+        ],
+        "TK Fond Froide": [
+          "Fontfroide"
+        ],
+        "TK Les Marmottons": [
+          "Les Marmottons"
+        ],
+        "TK Les Clots": [
+          "Clots"
+        ],
+        "Télésiège Les Monges": [
+          "Monges"
+        ],
+        "TK Les Valenchasses": [
+          "Valanchasses"
+        ],
+        "TK Tête Grosse": [
+          "Tête Grosse"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div class=\"col-3[^\"]*\">\\s*(?:<strong>\\s*)?<img[^>]+src=\"/images/professionnel/563543/(?:piste-(?P<kind>verte|bleu|rouge|noire)|[^\"/]+?)\\.(?:png|jpg|svg)\"[^>]*>\\s*(?:</strong>\\s*)?</div>\\s*<div class=\"col-6[^\"]*\">\\s*<p[^>]*>\\s*(?:<strong>\\s*)?(?P<name>(?!(?:TK |Télésiège |Tapis |Piste de Luge))[^<]+?)\\s*(?:<br\\s*/?>\\s*)?(?:</strong>\\s*)?(?:<strong\\s*>\\s*</strong>\\s*)?</p>\\s*</div>\\s*<div class=\"col-3[^\"]*\">\\s*(?:<p[^>]*>\\s*)?<img[^>]+src=\"/images/professionnel/563543/(?P<status>[^\"/]+?)\\.png\"",
@@ -38,7 +73,15 @@
       ],
       "unknown": [
         "piste-en-cours"
-      ]
+      ],
+      "expand": {
+        "Les Bassins": [
+          "Le Réservoir"
+        ],
+        "Chabane Vieille": [
+          "Chabane vieille rouge"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

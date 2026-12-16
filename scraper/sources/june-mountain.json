@@ -1,59 +1,64 @@
 {
- "id": "june-mountain",
- "name": "June Mountain",
- "osmIDs": [
-  "relation/4639999"
- ],
- "url": "https://mtnpowder.com/feed/v3.json?bearer_token=69UGQn8BzC05OBSWLa6NeEAVVFi-I0e65Y2QmIm8-Ck&resortId[]=59",
- "kind": "json",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "updated": "LastUpdate",
-  "lifts": {
-   "root": "Resorts[*].MountainAreas[*].Lifts",
-   "name": "Name",
-   "status": "StatusEnglish",
-   "kind": "LiftType",
-   "open": [
-    "open",
-    "scheduled"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "delayed",
-    "on hold",
-    "hold",
-    "pending",
-    "opening soon"
-   ]
+  "id": "june-mountain",
+  "name": "June Mountain",
+  "osmIDs": [
+    "relation/4639999"
+  ],
+  "url": "https://mtnpowder.com/feed/v3.json?bearer_token=69UGQn8BzC05OBSWLa6NeEAVVFi-I0e65Y2QmIm8-Ck&resortId[]=59",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
   },
-  "pistes": {
-   "root": "Resorts[*].MountainAreas[*].Trails",
-   "name": "Name",
-   "status": "StatusEnglish",
-   "kind": "Difficulty",
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ],
-   "unknown": [
-    "work in progress",
-    "delayed",
-    "on hold",
-    "hold",
-    "scheduled",
-    "pending",
-    "opening soon"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "June Mountain — Mountain Report (Betreiber-Feed mtnfeed/mtnpowder)",
- "notes": "mtnfeed/mtnpowder-Feed (Konfig https://v4.mtnfeed.com/resorts/june-mountain.json, bearer_token öffentlich wie bei big-bear), resortId 59. 7 Lifte, 40 Pisten. Stand des Abrufs: alle 7 Lifte closed, 17 Pisten open (Trail-Update 13.12. 07:43, Lift-Update 14.12. 16:01 — Pistenstand evtl. etwas älter; Feed als Quelle unverändert übernommen)."
+  "extract": {
+    "updated": "LastUpdate",
+    "lifts": {
+      "root": "Resorts[*].MountainAreas[*].Lifts",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "LiftType",
+      "open": [
+        "open",
+        "scheduled"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "delayed",
+        "on hold",
+        "hold",
+        "pending",
+        "opening soon"
+      ]
+    },
+    "pistes": {
+      "root": "Resorts[*].MountainAreas[*].Trails",
+      "name": "Name",
+      "status": "StatusEnglish",
+      "kind": "Difficulty",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "work in progress",
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ],
+      "expand": {
+        "Bodie": [
+          "Bodle"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "June Mountain — Mountain Report (Betreiber-Feed mtnfeed/mtnpowder)",
+  "notes": "mtnfeed/mtnpowder-Feed (Konfig https://v4.mtnfeed.com/resorts/june-mountain.json, bearer_token öffentlich wie bei big-bear), resortId 59. 7 Lifte, 40 Pisten. Stand des Abrufs: alle 7 Lifte closed, 17 Pisten open (Trail-Update 13.12. 07:43, Lift-Update 14.12. 16:01 — Pistenstand evtl. etwas älter; Feed als Quelle unverändert übernommen)."
 }

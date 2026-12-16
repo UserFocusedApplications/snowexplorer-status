@@ -4,10 +4,14 @@
   "scope": "Piemont, Italien — Via Lattea, Sauze d'Oulx (Sportinia, Clotes, Jouvenceaux)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/45438173"],
+  "osmIDs": [
+    "way/45438173"
+  ],
   "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,21 +20,127 @@
     },
     "lifts": {
       "rows": "li.lift-infos",
-      "name": ["div.lift-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période"],
-      "context": { "within": "details.sector-details", "contains": "SAUZE D'OULX" }
+      "name": [
+        "div.lift-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SAUZE D'OULX"
+      },
+      "expand": {
+        "SC BOURGET": [
+          "Bourget"
+        ],
+        "SG4* JOUV.-SPORTINIA": [
+          "Jouvenceaux - Sportinia 1",
+          "Jouvenceaux - Sportinia 2"
+        ],
+        "SG4 CLOTES": [
+          "Clotes"
+        ],
+        "SC TUASSIERES": [
+          "Tuassieres"
+        ],
+        "SC RIO NERO": [
+          "Rio Nero"
+        ],
+        "SG4* ROCCE NERE": [
+          "Rocce Nere"
+        ],
+        "TP MINISPORTINIA": [
+          "Mini Sportinia"
+        ],
+        "SG3 COTE FAURE": [
+          "Cote Faure"
+        ],
+        "SG4 CHAMONIER": [
+          "Chamonier"
+        ],
+        "SG3 TRIPLEX": [
+          "Triplex"
+        ],
+        "SG2 COLÓ": [
+          "Colò"
+        ],
+        "SG4* LAGO NERO": [
+          "Lago Nero"
+        ],
+        "SG4* SPORTINIA": [
+          "Sportinia"
+        ]
+      }
     },
     "pistes": {
       "rows": "li.slopes-infos",
-      "name": ["div.slope-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période"],
-      "context": { "within": "details.sector-details", "contains": "SAUZE D'OULX" }
+      "name": [
+        "div.slope-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SAUZE D'OULX"
+      },
+      "expand": {
+        "Broussailles Alta": [
+          "Broussailles"
+        ],
+        "Minisportina SX": [
+          "Minisportinia sx"
+        ],
+        "33 rossa bassa": [
+          "33 bassa"
+        ],
+        "42 rossa": [
+          "42"
+        ],
+        "12 media var.": [
+          "12 media"
+        ],
+        "Gran Pista bas.": [
+          "Gran Pista bassa"
+        ],
+        "16 bis rossa": [
+          "16 bis"
+        ],
+        "Var. Olga": [
+          "Variante Olga"
+        ],
+        "26 alta": [
+          "26"
+        ],
+        "29 tris bassa": [
+          "29 tris"
+        ]
+      }
     }
   },
   "license": "Via Lattea — Bollettino apertura impianti-piste, published as the Via Lattea 'DigiSnow' board on montgenevre.com (Montgenèvre, the French end of the same ski area)",

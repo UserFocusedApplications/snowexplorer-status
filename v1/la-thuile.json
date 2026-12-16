@@ -12,8 +12,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:32:35+00:00",
+  "validUntil": "2026-12-23T20:32:35+00:00",
   "source": {
     "name": "La Thuile",
     "url": "https://www.lathuile.it/get-impianti?locale=it&location=LA_THUILE&page=1&seasons=WINTER",
@@ -21,16 +21,16 @@
     "license": "Betreiberbericht La Thuile (lathuile.it)"
   },
   "counts": {
-    "open": 10,
-    "closed": 8,
-    "unknown": 0,
-    "total": 18
+    "open": 0,
+    "closed": 9,
+    "unknown": 11,
+    "total": 20
   },
   "lifts": [
     {
       "id": "la-thuile-0",
       "name": "Dmc Les Suches",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Telecabina"
@@ -54,14 +54,14 @@
     {
       "id": "la-thuile-3",
       "name": "Edelweiss",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tappeto"
     },
     {
       "id": "la-thuile-4",
-      "name": "Baby Nastro I",
+      "name": "Baby Nastro 1",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -69,7 +69,7 @@
     },
     {
       "id": "la-thuile-5",
-      "name": "Baby Nastro II",
+      "name": "Baby Nastro 2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -77,31 +77,31 @@
     },
     {
       "id": "la-thuile-6",
-      "name": "Vedette",
-      "status": "open",
+      "name": "Vedette 1",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Telecabina"
     },
     {
       "id": "la-thuile-7",
-      "name": "Chalet Express",
-      "status": "open",
+      "name": "Vedette 2",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "Seggiovia automatico"
+      "liftType": "Telecabina"
     },
     {
       "id": "la-thuile-8",
-      "name": "Chaz Dura Express",
-      "status": "closed",
+      "name": "Chalets Express",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia automatico"
     },
     {
       "id": "la-thuile-9",
-      "name": "Chaz Dura Exp - Intermedia",
+      "name": "Chaz Dura Express 1",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -109,54 +109,70 @@
     },
     {
       "id": "la-thuile-10",
-      "name": "Piloni",
-      "status": "open",
+      "name": "Chaz Dura Express 2",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Sciovia"
+      "liftType": "Seggiovia automatico"
     },
     {
       "id": "la-thuile-11",
-      "name": "Gran Testa",
-      "status": "open",
+      "name": "Chaz Dura Exp - Intermedia",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia automatico"
+    },
+    {
+      "id": "la-thuile-12",
+      "name": "Piloni",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sciovia"
     },
     {
-      "id": "la-thuile-12",
+      "id": "la-thuile-13",
+      "name": "Gran Testa",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Sciovia"
+    },
+    {
+      "id": "la-thuile-14",
       "name": "Nastro Gallery",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tappeto coperto"
     },
     {
-      "id": "la-thuile-13",
+      "id": "la-thuile-15",
       "name": "Belvedere",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia"
     },
     {
-      "id": "la-thuile-14",
-      "name": "Fourclaz Express",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia automatico con cupolino"
-    },
-    {
-      "id": "la-thuile-15",
-      "name": "Piccolo San Bernardo Exp.",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia automatico con cupolino"
-    },
-    {
       "id": "la-thuile-16",
+      "name": "Fourclaz Express",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia automatico con cupolino"
+    },
+    {
+      "id": "la-thuile-17",
+      "name": "Piccolo San Bernardo Express",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia automatico con cupolino"
+    },
+    {
+      "id": "la-thuile-18",
       "name": "Argillien Express",
       "status": "closed",
       "reportedAt": null,
@@ -164,7 +180,7 @@
       "liftType": "Seggiovia automatico"
     },
     {
-      "id": "la-thuile-17",
+      "id": "la-thuile-19",
       "name": "Arnouvaz",
       "status": "closed",
       "reportedAt": null,
@@ -173,57 +189,57 @@
     }
   ],
   "pisteCounts": {
-    "open": 21,
+    "open": 1,
     "closed": 33,
-    "unknown": 0,
+    "unknown": 20,
     "total": 54
   },
   "pistes": [
     {
       "id": "la-thuile-p0",
-      "name": "13 - Edelweiss",
+      "name": "Edelweiss",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p1",
-      "name": "36 - Golette",
+      "name": "Golette",
       "kind": "Sci alpino - Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p2",
-      "name": "11 - Boulevard",
+      "name": "Boulevard",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p3",
-      "name": "12 - Piloni",
+      "name": "Piloni",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p4",
-      "name": "14 - Terres Noires",
+      "name": "Terre Noire",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p5",
-      "name": "15 - Chalet",
+      "name": "Chalets",
       "kind": "Sci alpino - Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p6",
-      "name": "16 - Standard",
+      "name": "Standard",
       "kind": "Sci alpino - Facile",
       "status": "closed",
       "reportedAt": null
@@ -232,19 +248,19 @@
       "id": "la-thuile-p7",
       "name": "20 - Promenade Alta",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p8",
       "name": "20 - Promenade Bassa",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p9",
-      "name": "19 - Fourclaz",
+      "name": "Fourclaz",
       "kind": "Sci alpino - Facile",
       "status": "closed",
       "reportedAt": null
@@ -253,26 +269,26 @@
       "id": "la-thuile-p10",
       "name": "19b - Variante Belvedere",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p11",
       "name": "26 - Liaison Alta",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p12",
       "name": "26 - Liaison Bassa",
       "kind": "Sci alpino - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p13",
-      "name": "24 - Canalino",
+      "name": "Canalino",
       "kind": "Sci alpino - Facile",
       "status": "closed",
       "reportedAt": null
@@ -281,33 +297,33 @@
       "id": "la-thuile-p14",
       "name": "Super Slope",
       "kind": "Area ludica - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p15",
       "name": "Parcours Frontalier",
       "kind": "Sci alpinismo - Facile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p16",
-      "name": "4 - La Tour",
+      "name": "Tour",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p17",
-      "name": "4a - Combemar",
+      "name": "Combemar",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p18",
-      "name": "6 - La Nouva",
+      "name": "Nouva",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -328,23 +344,23 @@
     },
     {
       "id": "la-thuile-p21",
-      "name": "9 - Chaz Dura",
+      "name": "Chaz Dura",
       "kind": "Sci alpino - Media",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p22",
-      "name": "10 - Gran Testa",
+      "name": "Gran Testa",
       "kind": "Sci alpino - Media",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p23",
-      "name": "7 - San Bernardo Alta",
+      "name": "San Bernardo",
       "kind": "Sci alpino - Media",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -365,19 +381,19 @@
       "id": "la-thuile-p26",
       "name": "7b - Eaux Rousses",
       "kind": "Sci alpino - Media",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p27",
-      "name": "8 - Primavera",
+      "name": "Primavera",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p28",
-      "name": "18 - Ponteilles Alta",
+      "name": "Ponteilles",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -391,14 +407,14 @@
     },
     {
       "id": "la-thuile-p30",
-      "name": "22 - Longet",
+      "name": "Longet",
       "kind": "Sci alpino - Media",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p31",
-      "name": "17 - Cerellaz",
+      "name": "Corellaz",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -412,7 +428,7 @@
     },
     {
       "id": "la-thuile-p33",
-      "name": "24a - Collet",
+      "name": "Collet",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -426,14 +442,14 @@
     },
     {
       "id": "la-thuile-p35",
-      "name": "30 - Leysé",
+      "name": "Leyse",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p36",
-      "name": "31 - Torrent",
+      "name": "Torrent",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -447,7 +463,7 @@
     },
     {
       "id": "la-thuile-p38",
-      "name": "34 - Argillien",
+      "name": "Argillien",
       "kind": "Sci alpino - Media",
       "status": "closed",
       "reportedAt": null
@@ -461,58 +477,58 @@
     },
     {
       "id": "la-thuile-p40",
-      "name": "2 - Diretta",
+      "name": "Diretta",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p41",
-      "name": "3 - Franco Berthod",
+      "name": "Franco Berthod",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p42",
-      "name": "3 - Tre Media",
+      "name": "Tre Media",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p43",
-      "name": "3 - Tre Bassa",
+      "name": "Tre Bassa",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p44",
-      "name": "5 - Muret",
+      "name": "Muret",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p45",
-      "name": "35 - Le Teste",
+      "name": "Le Teste",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p46",
-      "name": "37 - Maison Blanche",
+      "name": "Maison Blanche",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p47",
-      "name": "9a - Chaz Dura Alta",
+      "name": "Chaz Dura Alta",
       "kind": "Sci alpino - Difficile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -524,35 +540,35 @@
     },
     {
       "id": "la-thuile-p49",
-      "name": "23 - Touriasse Alta",
+      "name": "Touriasse",
       "kind": "Sci alpino - Difficile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p50",
       "name": "23 - Touriasse Bassa",
       "kind": "Sci alpino - Difficile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p51",
-      "name": "25 - Belvedere Alta",
+      "name": "Belvedere Alta",
       "kind": "Sci alpino - Difficile",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p52",
-      "name": "25 - Belvedere Bassa",
+      "name": "Belvedere Bassa",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-thuile-p53",
-      "name": "33 - Maisonnettes",
+      "name": "Maisonettes",
       "kind": "Sci alpino - Difficile",
       "status": "closed",
       "reportedAt": null

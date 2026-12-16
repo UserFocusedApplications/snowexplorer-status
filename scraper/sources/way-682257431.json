@@ -1,71 +1,83 @@
 {
- "id": "way-682257431",
- "name": "みつまたエリア",
- "osmIDs": [
-  "way/682257431"
- ],
- "url": "https://www.princehotels.co.jp/ski/kagura/winter/coursemap/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "div[class*='mfp-']"
-  }
- },
- "zero_open_ok": true,
- "license": "みつまたエリア — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/kagura/winter/coursemap/. 50 Statuszeilen, 7 Namensueberdeckung."
+  "id": "way-682257431",
+  "name": "みつまたエリア",
+  "osmIDs": [
+    "way/682257431"
+  ],
+  "url": "https://www.princehotels.co.jp/ski/kagura/winter/coursemap/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "div[class*='mfp-']",
+      "expand": {
+        "MR みつまたロープウェー 営業時間 8:00A.M. 〜4:00P.M. 上り最終2:00P.M. 種類 121人乗り / 距離 823m 詳しく見る": [
+          "みつまたロープウェイ"
+        ],
+        "A みつまた第1高速リフト 営業時間 8:00A.M. 〜3:45P.M. 上り最終2:15P.M. 種類 4人乗り / 距離 1,059m 詳しく見る": [
+          "みつまた第1高速リフト"
+        ],
+        "D みつまた第3ロマンスリフト 営業時間 8:15〜 16:00 種類 2人乗り / 距離 339m 詳しく見る": [
+          "みつまた第3ロマンスリフト"
+        ]
+      },
+      "skip": "^(?:かぐらスキー場\\ JP\\ 日本語\\ English\\ 簡体中文\\ 繁体中文\\ 한국어\\ トップページ\\ コース・アクティビティ\\ コースマップ、コースオープン・リフト運行状況など\\ コース・アクティビティ\\ スキー場の安全\\ リフト料金・ご購入\\ イベント\\ スクール\\ レンタル・便利なサービス\\ 施設・レストラン\\ 宿泊施設\\ レストラン\\ ショップ\\ アクセス・周辺案内\\ 電話\\ お問合せ\\ プリンススノーリゾーツ\\ トップページへ|よくある質問\\ お問合せ|プリンスホテルズ\\&リゾーツ会員ログイン\\ あなたに最適な情報をお届けします\\ お客様番号（SPC会員番号）\\ ログインパスワード\\ ログインしたままにする\\ パスワードをお忘れの方\\ プリンスホテルズ\\&リゾーツ会員ページのご利⽤には、\\ SEIBU\\ PRINCE\\ CLUB\\ の会員登録が必要です。SEIBU\\ PRINCE\\ CLUB\\ にご入会後、会員情報登録がお済みのお客さまはご利⽤いただけます。\\ ※SEIBU\\ PRINCE\\ CLUBのWebお申込みは、お申込みと同時に「お客さま番号」を発番いたしますので、カードが届く前にメンバーページをご利用いただけます。\\ 会員制度・特典を見る|閉じる)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "みつまたエリア — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/kagura/winter/coursemap/. 50 Statuszeilen, 7 Namensueberdeckung."
 }

@@ -4,10 +4,14 @@
   "scope": "Vars & Risoul, Hautes-Alpes, France — domaine skiable La Forêt Blanche (1 650–2 750 m)",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/17247901"],
+  "osmIDs": [
+    "relation/17247901"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=foretblanche&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "updated": {
       "selector": "span.intro_maj",
@@ -15,21 +19,243 @@
     },
     "lifts": {
       "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "TMX CHABRIERES": [
+          "Chabrières V4"
+        ],
+        "TSD BOIS NOIR": [
+          "Bois Noir V12"
+        ],
+        "TSD ESCONDUS": [
+          "Escondus V15"
+        ],
+        "TSD MAYT": [
+          "Mayt V5"
+        ],
+        "TSD PEYROL": [
+          "Peyrol V16"
+        ],
+        "TSD SAINTE MARIE": [
+          "Sainte-Marie V18"
+        ],
+        "TSD SIBIERES": [
+          "Sibières V14"
+        ],
+        "TSD VARS SPEED MASTER": [
+          "Vars Speed Master"
+        ],
+        "TS FONTBONNE": [
+          "Fontbonne V11"
+        ],
+        "TS PEYNIER (accès Peynier)": [
+          "Peyniers V9"
+        ],
+        "TS PLANS (accès les Claux)": [
+          "Plans V10"
+        ],
+        "TK CREVOUX 1": [
+          "Crévoux 1 V19"
+        ],
+        "TK CREVOUX 2": [
+          "Crévoux 2 V20"
+        ],
+        "TK EYSSINA": [
+          "Eyssina V18"
+        ],
+        "TK JARDIN G2": [
+          "Baby G2 V7"
+        ],
+        "R2 Clos du Vallon": [
+          "Clos du Vallon R2"
+        ],
+        "R3 Homme de Pierre": [
+          "Homme de Pierre"
+        ],
+        "R6 Peyrefolle": [
+          "Peyrefolle R6"
+        ],
+        "R8 Pré du Bois": [
+          "Pré du Bois R8"
+        ],
+        "R14 Pelinche": [
+          "Pelinche"
+        ],
+        "R15 Combals": [
+          "Combals R15"
+        ],
+        "R17 Exercice": [
+          "Exercice"
+        ],
+        "R4 Mélézet": [
+          "Mélézet R4"
+        ],
+        "R5 Plate": [
+          "Platte de la Nonne R5"
+        ],
+        "R7 Razis": [
+          "Razis R7"
+        ],
+        "R9 Clos Chardon": [
+          "Clos Chardon R9"
+        ],
+        "R13 Orée du Bois": [
+          "Orée du Bois"
+        ],
+        "R16 Bergerie": [
+          "Bergerie R16"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
-      "open": ["lp_runway_trail_opened"],
-      "closed": ["lp_runway_trail_closed", "lp_runway_trail_out_period", "lp_runway_trail_on_hold"],
-      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "expand": {
+        "ADROIT": [
+          "Adroits"
+        ],
+        "BABY ECRINS": [
+          "Baby"
+        ],
+        "ECRINS": [
+          "Les Ecrins"
+        ],
+        "SERRE BANET": [
+          "Serre-Banet"
+        ],
+        "CABRIS": [
+          "Les Cabris"
+        ],
+        "CLAPIER": [
+          "Les Clapiers"
+        ],
+        "HEUREUX": [
+          "Les Heureux"
+        ],
+        "L'ETERLOU": [
+          "Les Éterlous"
+        ],
+        "L'EYSSINA": [
+          "Eyssina"
+        ],
+        "LA FAISANDIERE": [
+          "Faisandière"
+        ],
+        "MOUREE": [
+          "La Mourée"
+        ],
+        "PLANS": [
+          "Les Plans"
+        ],
+        "SAGNES": [
+          "Les Sagnes"
+        ],
+        "SERRE MEYRAND": [
+          "Serre-Meyrand"
+        ],
+        "CABRETTES": [
+          "Les Cabrettes"
+        ],
+        "CRETES": [
+          "Les Crêtes"
+        ],
+        "OLYMPIQUE INF": [
+          "Olympique Inférieure"
+        ],
+        "OLYMPIQUE SUP": [
+          "Olympique Supérieure"
+        ],
+        "SIBIERES": [
+          "Les Sibières"
+        ],
+        "STADE SLALOM TETRAS": [
+          "Stade de slalom Tetras"
+        ],
+        "TETRAS": [
+          "Les Tetras"
+        ],
+        "Chardons": [
+          "Les Chardons"
+        ],
+        "Cotes de berge": [
+          "Côte de Berge"
+        ],
+        "Plane": [
+          "La Plane"
+        ],
+        "Aigles": [
+          "Les Aigles"
+        ],
+        "Coqs": [
+          "Les Coqs"
+        ],
+        "Lac": [
+          "Le Lac"
+        ],
+        "Epervier": [
+          "Les Eperviers"
+        ],
+        "Florins": [
+          "Les Florins"
+        ],
+        "Plate de la Nonne": [
+          "Platte de la Nonne"
+        ],
+        "Sources": [
+          "Les Sources"
+        ],
+        "Vautours": [
+          "Vautour"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

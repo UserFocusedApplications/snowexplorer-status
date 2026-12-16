@@ -4,10 +4,14 @@
   "scope": "Utah, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1201185853"],
+  "osmIDs": [
+    "way/1201185853"
+  ],
   "url": "https://www.snowbasin.com/The-Mountain/Mountain-Report",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "updated": {
       "selector": "p.mc__timestamp",
@@ -15,21 +19,121 @@
     },
     "lifts": {
       "rows": "table.mc-lifts__table tbody tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(3)", "text"],
-      "kind": ["td:nth-child(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "delayed", "expected"]
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "delayed",
+        "expected"
+      ],
+      "expand": {
+        "Needles Gondola": [
+          "Needles Express Gondola"
+        ],
+        "Strawberry Gondola": [
+          "Strawberry Express Gondola"
+        ],
+        "John Paul Express": [
+          "John Paul Express Quad"
+        ],
+        "Littlecat Express": [
+          "Little Cat Express Quad"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.mc-trails__table tbody tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "delayed", "scheduled"],
-      "skip": "Gate$"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "delayed",
+        "scheduled"
+      ],
+      "skip": "Gate$",
+      "expand": {
+        "The Wallow": [
+          "Bear Wallow"
+        ],
+        "Janis'": [
+          "Jani's"
+        ],
+        "Lower Pyramid": [
+          "Lower Pyramids"
+        ],
+        "25th St.": [
+          "25th Street"
+        ],
+        "Bear Hollow": [
+          "Bear Hallow"
+        ],
+        "City Hill": [
+          "City Hall"
+        ],
+        "Dog Leg": [
+          "Dogleg"
+        ],
+        "Ease-a-long": [
+          "Eas A Long"
+        ],
+        "Needles": [
+          "Needles Run"
+        ],
+        "Needles Way": [
+          "Needles' Way"
+        ],
+        "Snow Shoe": [
+          "Snowshoe"
+        ],
+        "Becks": [
+          "Beck's"
+        ],
+        "Pfeiffalina": [
+          "Pfeffalina"
+        ],
+        "Rainer's Run": [
+          "Rainer's"
+        ],
+        "Carnahan's": [
+          "Carnhan's"
+        ],
+        "Sow Back": [
+          "Sowback"
+        ],
+        "Twist & Shout": [
+          "Twist and Shout"
+        ]
+      }
     }
   },
   "license": "Snowbasin Resort's own Mountain Report",

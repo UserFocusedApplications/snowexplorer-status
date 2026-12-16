@@ -4,7 +4,9 @@
   "scope": "Nová hoľa – Záhradište, Nízke Tatry, Slovensko",
   "country": "sk",
   "timezone": "Europe/Bratislava",
-  "osmIDs": ["way/190875417"],
+  "osmIDs": [
+    "way/190875417"
+  ],
   "url": "https://www.parksnow.sk/files/getCables.php",
   "pistes_url": "https://www.parksnow.sk/files/getSlopes.php",
   "kind": "json",
@@ -18,16 +20,46 @@
       "root": "devices[*]",
       "name": "name",
       "status": "status",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "P1": [
+          "P1 Približovací I."
+        ],
+        "P2": [
+          "P2 Približovací II."
+        ],
+        "P3": [
+          "P3 Colníci"
+        ],
+        "P4": [
+          "Triangel P4"
+        ],
+        "P5": [
+          "P5 Bistro"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes[*]",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "12": [
+          "Triangel 12"
+        ]
+      }
     }
   },
   "license": "PARK SNOW Donovaly (GOIMPEX BRATISLAVA, a.s.) – aktuálna prevádzka",

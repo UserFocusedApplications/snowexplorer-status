@@ -1,66 +1,109 @@
 {
- "id": "ski-und-rodelarena-wasserkuppe",
- "name": "Ski- und Rodelarena Wasserkuppe",
- "osmIDs": [
-  "relation/5900252"
- ],
- "url": "https://www.skilifte-wasserkuppe.de/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "a.link",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.pt-3.teaserslider-content"
-  }
- },
- "zero_open_ok": true,
- "license": "Ski- und Rodelarena Wasserkuppe — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.skilifte-wasserkuppe.de/. 17 Statuszeilen, 8 Namensueberdeckung."
+  "id": "ski-und-rodelarena-wasserkuppe",
+  "name": "Ski- und Rodelarena Wasserkuppe",
+  "osmIDs": [
+    "relation/5900252"
+  ],
+  "url": "https://www.skilifte-wasserkuppe.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "a.link",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.pt-3.teaserslider-content",
+      "expand": {
+        "Rhönbob Allein oder zu zweit über 1000 Meter den Berg hinab. Bestimme Deine Geschwindigkeit selbst!! mehr erfahren": [
+          "Rhönbob"
+        ],
+        "Paradiso-Schlepplift Ein paradiesischer Winterzauber umhüllt den Paradiso-Schlepplift. mehr erfahren": [
+          "Paradiso-Lift"
+        ],
+        "Märchenwiesen-Schlepplift Eine märchenhafte Fahrt direkt zwischen zwei Skipisten. mehr erfahren": [
+          "Märchenwiesen-Lift"
+        ],
+        "Panorama-Schlepplift Eine Fahrt zum perfekten Panorama-Blick auf die Rhön. mehr erfahren": [
+          "Panorama-Lift"
+        ],
+        "Abtsroda-Schlepplift Der Skilift zur steilsten Abfahrt auf der Wasserkuppe. mehr erfahren": [
+          "Abtsroda-Lift"
+        ],
+        "Abtsroda-Verbindungsschlepplift Ein kleiner Verbindungslift zwischen der Panorama- und Abtsroda-Skiliften. mehr erfahren": [
+          "Abtsroda-Verbindungslift"
+        ],
+        "Zauberteppich Unser Zauberteppich ist für alle Rodelfans, Kinder-Skifahrer und unsere Skischule Märchenwiese! mehr erfahren": [
+          "Zauberteppich"
+        ]
+      },
+      "skip": "^(?:Märchenwiesenhütte\\ Wir\\ stellen\\ uns\\ jedem\\ Hunger!\\ Lass\\ es\\ dir\\ schmecken\\.\\ mehr\\ erfahren|Ski\\-Verleih\\ Einfach,\\ praktisch\\ und\\ direkt\\ an\\ der\\ Skipiste:\\ Ski\\ ausliehen\\ und\\ los\\ geht's!\\ mehr\\ erfahren)$"
+    },
+    "pistes": {
+      "expand": {
+        "Paradiso-Abfahrt Unsere paradiesische Abfahrt für die ersten Fahrversuche mit Zufahrt zum Wie-Li! mehr erfahren": [
+          "Paradiso-Abfahrt"
+        ],
+        "Märchenwiesen-Abfahrt Unsere familienfreundliche Abfahrt für schwunghafte Kurven! mehr erfahren": [
+          "Märchenwiesen-Abfahrt"
+        ],
+        "Panorama-Abfahrt rot Genieße einen wunderschönen Panorama-Blick in die Rhön. mehr erfahren": [
+          "Panorama-Abfahrt"
+        ],
+        "Abtsroda-Familienabfahrt Der pure Nervenkitzel bei unserer anspruchsvollsten Abfahrt in der Rhön! mehr erfahren": [
+          "Familenabfahrt Abtsroda"
+        ],
+        "Abtsroda-Abfahrt-Backtrog Der pure Nervenkitzel bei unserer anspruchsvollsten Abfahrt in der Rhön! mehr erfahren": [
+          "Abtsroda-Abfahrt"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski- und Rodelarena Wasserkuppe — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.skilifte-wasserkuppe.de/. 17 Statuszeilen, 8 Namensueberdeckung."
 }

@@ -16,28 +16,74 @@
   "extract": {
     "lifts": {
       "rows": "div.report-col1 div.run-row, div.report-col2 div.run-row",
-      "name": ["div.run-name", "text"],
-      "status": ["img:not(.diff)", "@alt"],
+      "name": [
+        "div.run-name",
+        "text"
+      ],
+      "status": [
+        "img:not(.diff)",
+        "@alt"
+      ],
       "context": {
         "selector": "div.lead-row",
         "contains": "Lifts"
       },
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Closed Night"]
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Closed Night"
+      ],
+      "expand": {
+        "wide load chair": [
+          "Wideload Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.report-col1 div.run-row, div.report-col2 div.run-row",
-      "name": ["div.run-name", "text"],
-      "status": ["img:not(.diff)", "@alt"],
-      "kind": ["img.diff", "@alt"],
+      "name": [
+        "div.run-name",
+        "text"
+      ],
+      "status": [
+        "img:not(.diff)",
+        "@alt"
+      ],
+      "kind": [
+        "img.diff",
+        "@alt"
+      ],
       "context": {
         "selector": "div.lead-row",
         "contains": "Runs"
       },
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Closed Night"]
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Closed Night"
+      ],
+      "expand": {
+        "trudys way": [
+          "Trudy's Way"
+        ],
+        "pennys": [
+          "Penny's Lane"
+        ],
+        "recken run": [
+          "Reckon Run"
+        ],
+        "oh chute": [
+          "Oh Chute!"
+        ]
+      }
     }
   },
   "license": "Snow Valley Ski Resort (skisnowvalley.com) — Snow Report / Weather & Webcams",

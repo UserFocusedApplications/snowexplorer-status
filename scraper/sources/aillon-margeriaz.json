@@ -39,7 +39,39 @@
         "div.remontee > div",
         "@class",
         "piste-(.+)$"
-      ]
+      ],
+      "expand": {
+        "TS Le Roc de Balme": [
+          "Le Roc de Balme"
+        ],
+        "TK L'Agneau": [
+          "Agneau"
+        ],
+        "TK Le Golet": [
+          "Golet"
+        ],
+        "TK Les Biolles": [
+          "Biolles"
+        ],
+        "TK Les Ambruniers": [
+          "Ambruniers"
+        ],
+        "TK L'Alpage": [
+          "Alpage"
+        ],
+        "TK La Bergerie": [
+          "Bergerie"
+        ],
+        "TK Pré-Boudart": [
+          "Pré Boudart"
+        ],
+        "Tapis Couvert P'Tiou": [
+          "P'tiou"
+        ],
+        "Tapis couvert Youpi": [
+          "Youpi"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.domaine.DA1 div.piste.objet_PISTE",
@@ -65,7 +97,30 @@
         "",
         "@class",
         "couleur_([A-Z]+)"
-      ]
+      ],
+      "expand": {
+        "Les Gélinottes (haut)": [
+          "Les Gelinottes"
+        ],
+        "Le Chamois (bas)": [
+          "Le Chamois"
+        ],
+        "Les Coqs (bas)": [
+          "Les Coqs"
+        ],
+        "Le Grand Glacier (bas)": [
+          "Le Grand Glacier"
+        ],
+        "Les Choucas (bas)": [
+          "Les Choucas"
+        ],
+        "Le Grand Tétras (bas)": [
+          "Le Grand Tétras"
+        ],
+        "La Paco Rassat": [
+          "La Pacot Rassat"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

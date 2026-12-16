@@ -20,7 +20,39 @@
       ],
       "closed": [
         "Geschlossen"
-      ]
+      ],
+      "expand": {
+        "Braunkogel Schlepplift": [
+          "Braunkogel"
+        ],
+        "Wolkenstein Tellerlift": [
+          "Wolkenstein"
+        ],
+        "Wildkogelscharte 1": [
+          "Wildkogelscharte I"
+        ],
+        "Ganzer Xpress": [
+          "Ganzer X-press"
+        ],
+        "XII Preimis Schlepplift": [
+          "Preimis"
+        ],
+        "XIII Eggerfeld Anfängerlift": [
+          "Eggerfeld"
+        ],
+        "Wildkogelscharte 2": [
+          "Wildkogelscharte II"
+        ],
+        "XIV Wennsergletscher I": [
+          "Wennsergletscher I"
+        ],
+        "XV Wennsergletscher II": [
+          "Wennsergletscher II"
+        ],
+        "XX Dürnbach": [
+          "Dürrnbach"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div class=\"[^\"]*FacilityState[^\"]*\" data-state=\"(?:open|closed)\"><div class=\"[^\"]*FacilityState[^\"]*wrapper[^\"]*\"><i class=\"[^\"]*icon-ski-(?:open|close)\"[^>]*></i><p class=\"[^\"]*FacilityState[^\"]*label[^\"]*\">(?P<status>[^<]+)</p></div></div><div class=\"[^\"]*FacilityTitle[^\"]*\"><span>(?P<name>[^<]+)</span></div>(?:<div class=\"[^\"]*FacilityText[^\"]*\"><p class=\"[^\"]*FacilityText[^\"]*type[^\"]*\">(?P<kind>[^<]*)</p></div>)?",

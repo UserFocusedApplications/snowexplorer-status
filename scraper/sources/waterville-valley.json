@@ -16,20 +16,75 @@
   "extract": {
     "lifts": {
       "rows": "article.SnowReport-Lift",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "Hold", "Opening Soon", "Pending"]
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        "span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Opening Soon",
+        "Pending"
+      ],
+      "expand": {
+        "High Country": [
+          "High Country T-Bar"
+        ],
+        "Lower Meadows": [
+          "Lower Meadows Double"
+        ],
+        "Northside": [
+          "Northside Double"
+        ],
+        "Sunny Side": [
+          "Sunnyside Triple"
+        ],
+        "Valley Run Quad": [
+          "Valley Run High Speed Quad"
+        ]
+      }
     },
     "pistes": {
       "rows": "article.SnowReport-Trail",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": ["span.SnowReport-item-status span.SnowReport-sr-label", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "Hold", "Opening Soon", "Pending"],
-      "skip": "Boardercross Course|Exhibition Terrain Park|FunRun|Palmer.{0,3}s Way Park"
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        "span.SnowReport-item-status span.SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Opening Soon",
+        "Pending"
+      ],
+      "skip": "Boardercross Course|Exhibition Terrain Park|FunRun|Palmer.{0,3}s Way Park",
+      "expand": {
+        "Pianoman": [
+          "Piano Man"
+        ],
+        "Pfosi's Pfolly": [
+          "Pfosi's Folly"
+        ]
+      }
     }
   },
   "license": "Waterville Valley Resort Snow Report (features.waterville.com/propsnow)",

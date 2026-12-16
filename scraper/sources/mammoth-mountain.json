@@ -4,19 +4,75 @@
   "scope": "Kalifornien, USA — Mammoth Lakes",
   "country": "us",
   "timezone": "America/Los_Angeles",
-  "osmIDs": ["way/682231907"],
+  "osmIDs": [
+    "way/682231907"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=60",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "MountainAreas[*].Lifts",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Broadway Express 1": [
+          "Broadway Express"
+        ],
+        "Stump Alley Express 2": [
+          "Stump Alley Express"
+        ],
+        "Face Lift Express 3": [
+          "Face Lift Express"
+        ],
+        "Unbound Express 6": [
+          "Unbound Express"
+        ],
+        "Gold Rush Express 10": [
+          "Gold Rush Express"
+        ],
+        "Discovery Express 11": [
+          "Discovery Express"
+        ],
+        "Panorama Lower": [
+          "Panorama Gondola Lower"
+        ],
+        "Panorama Upper": [
+          "Panorama Gondola Upper"
+        ],
+        "Roller Coaster Express 4": [
+          "Roller Coaster Express"
+        ],
+        "High 5 Express": [
+          "High Five Express"
+        ],
+        "Canyon Express 16": [
+          "Canyon Express"
+        ],
+        "Schoolyard Express 17": [
+          "Schoolyard Express"
+        ],
+        "Cloud Nine Express 9": [
+          "Cloud Nine Express"
+        ],
+        "Eagle Express 15": [
+          "Eagle Express"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
@@ -24,11 +80,185 @@
       "status": "StatusEnglish",
       "kind": "Difficulty",
       "filter": {
-        "Difficulty": ["Easiest", "Slightly Difficult", "Difficult", "Very Difficult", "Extremely Difficult", "Uphill Access", "Adventure Zone"]
+        "Difficulty": [
+          "Easiest",
+          "Slightly Difficult",
+          "Difficult",
+          "Very Difficult",
+          "Extremely Difficult",
+          "Uphill Access",
+          "Adventure Zone"
+        ]
       },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Arriba (Lower)": [
+          "Arriba"
+        ],
+        "Comin' Thru": [
+          "Commin Through"
+        ],
+        "Dropout Chutes": [
+          "Dropout Chute 1",
+          "Dropout Chute 2",
+          "Drop Out Chute 3"
+        ],
+        "Dry Creek (Lower)": [
+          "Lower Dry Creek"
+        ],
+        "Dry Creek (Upper)": [
+          "Upper Dry Creek"
+        ],
+        "Gremlins Gulch": [
+          "Gremlin's Gulch"
+        ],
+        "Jill's Run": [
+          "Jills Run"
+        ],
+        "Kiwi Flats": [
+          "Kiwi Flat"
+        ],
+        "Mambo (Lower)": [
+          "Mambo"
+        ],
+        "Old Comeback": [
+          "Old Comeback Trail"
+        ],
+        "Patrolmen's": [
+          "Patrolmens"
+        ],
+        "Phantom's Escape": [
+          "Phantoms Escape"
+        ],
+        "Philippe's": [
+          "Philippes"
+        ],
+        "Road Runner Lower (Bottom Half)": [
+          "Lower Road Runner"
+        ],
+        "Road Runner (Upper)": [
+          "Upper Road Runner"
+        ],
+        "Rogers' Ridge": [
+          "Roger's Ridge"
+        ],
+        "Sesame Street": [
+          "Sesame Street West"
+        ],
+        "St. Anton (Lower)": [
+          "St. Anton"
+        ],
+        "Starr Chutes": [
+          "Starr Chute"
+        ],
+        "The Hemlocks": [
+          "Hemlock Bowl"
+        ],
+        "The Snowflakes / Fascination": [
+          "Fascination"
+        ],
+        "Wall": [
+          "The Wall"
+        ],
+        "Whitebark Bowl (Lower)": [
+          "White Bark Bowl"
+        ],
+        "Whitebark Ridge": [
+          "White Bark Ridge"
+        ],
+        "Wipeout Chutes": [
+          "Wipeout Chute 1",
+          "Wipeout Chute 2",
+          "Wipeout Chute 3"
+        ],
+        "Antin Alley / Chickadee": [
+          "Chickadee"
+        ],
+        "Avalanche Chutes": [
+          "Avalanche Chute 1",
+          "Avalance Chute 2",
+          "Avalance Chute 3"
+        ],
+        "Bluejay": [
+          "Blue Jay"
+        ],
+        "Cloverleaf": [
+          "Clover Leaf"
+        ],
+        "Downhill (Lower)": [
+          "Downhill"
+        ],
+        "Face of Five (Lower)": [
+          "Face of Five"
+        ],
+        "Grizzly Lower": [
+          "Lower Grizzly"
+        ],
+        "Grizzly (Upper)": [
+          "Grizzly"
+        ],
+        "Haven't the Foggiest": [
+          "Havent The Foggiest"
+        ],
+        "Jibs & More (Trail)": [
+          "Jibs & More"
+        ],
+        "Redtail": [
+          "Red Tail"
+        ],
+        "Repeat 22": [
+          "Repeat"
+        ],
+        "Roller Coaster (Lower)": [
+          "Roller Coaster"
+        ],
+        "Solitude (Lower)": [
+          "Solitude"
+        ],
+        "Village Ski Back Trail": [
+          "Ski Back Trail"
+        ],
+        "Viva (Lower)": [
+          "Lower Viva"
+        ],
+        "Viva (Upper)": [
+          "Viva"
+        ],
+        "Back for More (Lower)": [
+          "Back For More"
+        ],
+        "Dave's Glades": [
+          "Dave's Glade"
+        ],
+        "Dave's Run": [
+          "Daves Run"
+        ],
+        "Dragon's Back": [
+          "Dragons Back"
+        ],
+        "Dragon's Tail": [
+          "Dragons Tail"
+        ],
+        "Goldhill (Lower)": [
+          "Goldhill"
+        ],
+        "Ricochet (Lower)": [
+          "Ricochet"
+        ],
+        "Watertank": [
+          "Water Tank"
+        ]
+      }
     },
     "updated": "LastUpdate"
   },

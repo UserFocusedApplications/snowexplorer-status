@@ -4,7 +4,9 @@
   "scope": "Erzurum, Türkei",
   "country": "tr",
   "timezone": "Europe/Istanbul",
-  "osmIDs": ["way/1476486723"],
+  "osmIDs": [
+    "way/1476486723"
+  ],
   "url": "https://ejder3200.com/api/lifts",
   "pistes_url": "https://ejder3200.com/api/pistes",
   "kind": "json",
@@ -18,9 +20,21 @@
       "name": "name",
       "status": "status",
       "kind": "liftType",
-      "filter": { "locationBranchId": [11] },
-      "open": ["open", "açık", "acik"],
-      "closed": ["closed", "kapalı", "kapali"],
+      "filter": {
+        "locationBranchId": [
+          11
+        ]
+      },
+      "open": [
+        "open",
+        "açık",
+        "acik"
+      ],
+      "closed": [
+        "closed",
+        "kapalı",
+        "kapali"
+      ],
       "unknown": [
         "maintenance",
         "bakım",
@@ -36,16 +50,36 @@
         "beklemede",
         "hazırlanıyor",
         "hazirlaniyor"
-      ]
+      ],
+      "expand": {
+        "GONDOL 1": [
+          "Palandöken Gondola 1"
+        ],
+        "GONDOL 2": [
+          "Palandöken Gondola 2"
+        ]
+      }
     },
     "pistes": {
       "root": "",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "filter": { "locationBranchId": [11] },
-      "open": ["open", "açık", "acik"],
-      "closed": ["closed", "kapalı", "kapali"],
+      "filter": {
+        "locationBranchId": [
+          11
+        ]
+      },
+      "open": [
+        "open",
+        "açık",
+        "acik"
+      ],
+      "closed": [
+        "closed",
+        "kapalı",
+        "kapali"
+      ],
       "unknown": [
         "maintenance",
         "bakım",
@@ -61,7 +95,48 @@
         "beklemede",
         "hazırlanıyor",
         "hazirlaniyor"
-      ]
+      ],
+      "expand": {
+        "KUZEY [1B]": [
+          "Kuzey"
+        ],
+        "KAPIKAYA [2]": [
+          "Kapı kaya"
+        ],
+        "YUSUFUN DERE [14]": [
+          "Yusufun dere"
+        ],
+        "VİRANŞEHİR [3]": [
+          "Viran şehir"
+        ],
+        "KARDELEN [7A]": [
+          "Kardelen"
+        ],
+        "BOZ YOKUŞ [7B]": [
+          "Boz yokuş"
+        ],
+        "VADİ [9]": [
+          "Vadi"
+        ],
+        "DEREBOĞAZI [13A]": [
+          "Dere boğazı"
+        ],
+        "MURAT DEDEMAN [6A]": [
+          "Murat dedeman"
+        ],
+        "BORAN [8]": [
+          "Boran"
+        ],
+        "GELİNCİK [6B]": [
+          "Gelincik"
+        ],
+        "ÇARIK YIRTAN": [
+          "Çarık yırtan"
+        ],
+        "FIRTINA [11]": [
+          "Fırtına"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

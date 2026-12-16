@@ -11,8 +11,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": "2026-12-16T09:57:00Z",
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:32:05+00:00",
+  "validUntil": "2026-12-23T20:32:05+00:00",
   "source": {
     "name": "Großer Arber",
     "url": "https://srm.intermaps.com/reports/arber/arber.aspx?lang=de",
@@ -21,14 +21,14 @@
   },
   "counts": {
     "open": 1,
-    "closed": 6,
+    "closed": 10,
     "unknown": 0,
-    "total": 7
+    "total": 11
   },
   "lifts": [
     {
       "id": "grosser-arber-0",
-      "name": "6 ArBär Kinderland mit 4 Förderbändern",
+      "name": "Förderband 1",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "grosser-arber-1",
-      "name": "9 Zwergenland",
+      "name": "Förderband 2",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "grosser-arber-2",
-      "name": "6er Gondelbahn",
+      "name": "Förderband 3",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "grosser-arber-3",
-      "name": "6er Sesselbahn Nordhang",
+      "name": "Förderband 4",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -60,15 +60,15 @@
     },
     {
       "id": "grosser-arber-4",
-      "name": "6er Sesselbahn Sonnenhang",
-      "status": "open",
+      "name": "9 Zwergenland",
+      "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
       "liftType": null
     },
     {
       "id": "grosser-arber-5",
-      "name": "Schlepplifte Thurnhof",
+      "name": "6er-Gondelbahn",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -76,7 +76,39 @@
     },
     {
       "id": "grosser-arber-6",
-      "name": "Schlepplift Osthang",
+      "name": "6er Sessellift Nordhang (Winter)",
+      "status": "closed",
+      "reportedAt": "2026-12-16T09:57:00Z",
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "grosser-arber-7",
+      "name": "6er Sessellift Sonnenhang (Winter)",
+      "status": "open",
+      "reportedAt": "2026-12-16T09:57:00Z",
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "grosser-arber-8",
+      "name": "Thurnhofhanglifte I",
+      "status": "closed",
+      "reportedAt": "2026-12-16T09:57:00Z",
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "grosser-arber-9",
+      "name": "Thurnhofhanglifte II",
+      "status": "closed",
+      "reportedAt": "2026-12-16T09:57:00Z",
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "grosser-arber-10",
+      "name": "Osthanglift (Winter)",
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z",
       "region": null,
@@ -92,21 +124,21 @@
   "pistes": [
     {
       "id": "grosser-arber-p0",
-      "name": "A - Boehmerwaldstrecke",
+      "name": "Böhmerwaldstrecke (A)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
     },
     {
       "id": "grosser-arber-p1",
-      "name": "B - Bayerwaldstrecke",
+      "name": "Bayerwaldstrecke (B)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
     },
     {
       "id": "grosser-arber-p2",
-      "name": "C - Sonnenhang",
+      "name": "Sonnenhang (C)",
       "kind": null,
       "status": "open",
       "reportedAt": "2026-12-16T09:57:00Z"
@@ -120,7 +152,7 @@
     },
     {
       "id": "grosser-arber-p4",
-      "name": "D - Damenstrecke",
+      "name": "Damenstrecke (D)",
       "kind": null,
       "status": "open",
       "reportedAt": "2026-12-16T09:57:00Z"
@@ -134,7 +166,7 @@
     },
     {
       "id": "grosser-arber-p6",
-      "name": "E - Familienstrecke",
+      "name": "Familienstrecke (E)",
       "kind": null,
       "status": "open",
       "reportedAt": "2026-12-16T09:57:00Z"
@@ -148,14 +180,14 @@
     },
     {
       "id": "grosser-arber-p8",
-      "name": "F - Schmugglerweg",
+      "name": "Schmugglerweg (F)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
     },
     {
       "id": "grosser-arber-p9",
-      "name": "G - Osthangstrecke",
+      "name": "Osthang (G)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
@@ -169,21 +201,21 @@
     },
     {
       "id": "grosser-arber-p11",
-      "name": "H - Thurnhofgang",
+      "name": "Thurnhofhang (H)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
     },
     {
       "id": "grosser-arber-p12",
-      "name": "I Weltcupstrecke",
+      "name": "Weltcupstrecke (I)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"
     },
     {
       "id": "grosser-arber-p13",
-      "name": "J - Liftschneise 1",
+      "name": "Liftschneise (J)",
       "kind": null,
       "status": "closed",
       "reportedAt": "2026-12-16T09:57:00Z"

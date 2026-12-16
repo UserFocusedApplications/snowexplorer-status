@@ -4,7 +4,9 @@
   "scope": "Berner Oberland, Schweiz",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/3412584"],
+  "osmIDs": [
+    "relation/3412584"
+  ],
   "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
   "kind": "json",
   "headers": {
@@ -18,12 +20,36 @@
       "status": "status",
       "kind": "liftType",
       "filter": {
-        "sismediaResortId": ["1"],
-        "isSkiLift": [true]
+        "sismediaResortId": [
+          "1"
+        ],
+        "isSkiLift": [
+          true
+        ]
       },
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["UNAVAILABLE"]
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ],
+      "expand": {
+        "Grindelwald Grund – Männlichen": [
+          "Männlichenbahn"
+        ],
+        "Holenstein – Männlichen": [
+          "Sesselbahn Männlichen"
+        ],
+        "Wengen – Männlichen": [
+          "Wengen LWM"
+        ],
+        "Figeler": [
+          "Figeller"
+        ]
+      }
     },
     "pistes": {
       "root": "resorts[*].tracks",
@@ -31,12 +57,119 @@
       "status": "status",
       "kind": "trackType",
       "filter": {
-        "sismediaResortId": ["1"],
-        "trackType": ["PISTE_EASY", "PISTE_MEDIUM", "PISTE_HARD", "PISTE_VARIANT", "PISTE_COMBINED", "VALLEY_RUN"]
+        "sismediaResortId": [
+          "1"
+        ],
+        "trackType": [
+          "PISTE_EASY",
+          "PISTE_MEDIUM",
+          "PISTE_HARD",
+          "PISTE_VARIANT",
+          "PISTE_COMBINED",
+          "VALLEY_RUN"
+        ]
       },
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["UNAVAILABLE"]
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNAVAILABLE"
+      ],
+      "expand": {
+        "3 Männlichen": [
+          "3"
+        ],
+        "21 Kleine Scheidegg - Grindelwald Grund": [
+          "21"
+        ],
+        "43 Standard Innerwengen": [
+          "Standard Innerwengen"
+        ],
+        "8 Gummi Süd": [
+          "8"
+        ],
+        "11 Bärhaag": [
+          "Bärhaag"
+        ],
+        "13 Honegg - Seeli": [
+          "13"
+        ],
+        "15 Inberg": [
+          "15"
+        ],
+        "23 Brandegg - Aspen": [
+          "23"
+        ],
+        "26 Punchball": [
+          "26"
+        ],
+        "34 Mittelegg": [
+          "Mittelegg"
+        ],
+        "35 Moos": [
+          "35"
+        ],
+        "44 Engi": [
+          "Engi"
+        ],
+        "46 Huussengg": [
+          "Huussengg"
+        ],
+        "16 Gummi Nord": [
+          "Gummi Nord"
+        ],
+        "4b Eggboden": [
+          "4b"
+        ],
+        "22 Grindelwald Grund via Mettlen➔Brandegg": [
+          "22"
+        ],
+        "36 Wengen": [
+          "36"
+        ],
+        "36 Allmend - Wengen Dorf": [
+          "Allmend - Wengen Dorf"
+        ],
+        "36 Wengernalp - Allmend": [
+          "Wengernalp - Allmend"
+        ],
+        "37 Wengernalp - Wixi": [
+          "Wengernalp - Wixi"
+        ],
+        "6 Läger": [
+          "6"
+        ],
+        "12 Rohr": [
+          "12"
+        ],
+        "24 Schattwald": [
+          "Schattwald"
+        ],
+        "25 Phenix": [
+          "Phenix"
+        ],
+        "31 Schwarzen": [
+          "Schwarzen"
+        ],
+        "32 Black - Rock": [
+          "Black - Rock"
+        ],
+        "41 Stöckipiste": [
+          "Stöckipiste"
+        ],
+        "45 Lauberhorn Weltcupstrecke": [
+          "Lauberhorn Weltcup-Abfahrt"
+        ],
+        "47 Lauberhorn Weltcup Slalom": [
+          "Lauberhorn Weltcup Slalom"
+        ],
+        "41a Einfahrtspiste": [
+          "Einfahrtspiste"
+        ]
+      }
     },
     "updated": "lastUpdated"
   },

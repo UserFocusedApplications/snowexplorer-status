@@ -4,26 +4,73 @@
   "scope": "Sälen, Dalarna, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1243554890"],
+  "osmIDs": [
+    "way/1243554890"
+  ],
   "url": "https://www.stoten.se/wp-json/wp/v3/slopesinfo",
   "kind": "json",
-  "headers": { "Accept-Language": "sv-SE,sv;q=0.9", "Accept": "application/json" },
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9",
+    "Accept": "application/json"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "root": "Lifts",
       "name": "Name",
       "status": "IsOpen",
-      "open": ["1"],
-      "closed": ["0"],
-      "skip": "^(Trippelliften|Dubbelliften)$"
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "skip": "^(Trippelliften|Dubbelliften)$",
+      "expand": {
+        "Solliften": [
+          "Sollitften"
+        ]
+      }
     },
     "pistes": {
       "root": "Slopes",
       "name": "Name",
       "status": "IsOpen",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Räven": [
+          "18 Räven"
+        ],
+        "Haren": [
+          "19 Haren"
+        ],
+        "Skidvägen": [
+          "20 Skidvägen"
+        ],
+        "Dvärgen (Stöten SnowPark)": [
+          "Dvärgen"
+        ],
+        "World Cup": [
+          "World Cup-backen"
+        ],
+        "Kronvägen": [
+          "Kronovägen"
+        ],
+        "Tunneln": [
+          "36 Tunneln"
+        ],
+        "Harvägen": [
+          "37 Harvägen"
+        ],
+        "Lill-Haren": [
+          "Lill Haren"
+        ]
+      }
     }
   },
   "license": "Stöten i Sälen AB – lift- och piststatus",

@@ -4,25 +4,180 @@
   "scope": "Kitashiobara, Fukushima, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["way/322310180"],
+  "osmIDs": [
+    "way/322310180"
+  ],
   "url": "https://nekoma.co.jp/liftguide",
   "kind": "html",
-  "headers": { "Accept-Language": "ja,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.statusTab_liftNode",
-      "name": ["p.liftText_name .c-content-inline-jp", "text"],
-      "status": ["div.liftStatus img", "@alt"],
-      "open": ["circle"],
-      "closed": ["cross"]
+      "name": [
+        "p.liftText_name .c-content-inline-jp",
+        "text"
+      ],
+      "status": [
+        "div.liftStatus img",
+        "@alt"
+      ],
+      "open": [
+        "circle"
+      ],
+      "closed": [
+        "cross"
+      ],
+      "expand": {
+        "デビルキャットチェア": [
+          "Devil Cat Chair"
+        ],
+        "フォレストキャットチェア": [
+          "Forest Cat Chair"
+        ],
+        "エキサイトキャットチェア": [
+          "Excite Cat Chair"
+        ],
+        "ディープキャットチェア": [
+          "Deep Cat Chair"
+        ],
+        "フレンドリーキャットエクスプレス": [
+          "Friendly Cat Express"
+        ],
+        "ニャルツチェア（連結リフト）": [
+          "Nyalts chair"
+        ],
+        "ロックチェア": [
+          "Rock Chair"
+        ],
+        "アルツエクスプレス": [
+          "Alts Express"
+        ],
+        "ファーストチェア": [
+          "First Chair"
+        ],
+        "ホワイトバレーチェア": [
+          "White Valley Chair"
+        ],
+        "ブラックバレーエクスプレス": [
+          "Black Valley Express"
+        ],
+        "バトウチェア": [
+          "Batow Chair"
+        ]
+      },
+      "skip": "^(?:スノーエスカレーター\\(南エリア\\)|スノーエスカレーター（北エリア）)$"
     },
     "pistes": {
       "rows": "li.statusNode[data-id^='course_']",
-      "name": ["p.statusName .c-content-inline-jp", "text"],
-      "status": ["p.statusStat_open", "text"],
-      "open": ["OPEN"],
-      "closed": ["CLOSE"],
-      "unknown": ["準備中", "PREPARING"]
+      "name": [
+        "p.statusName .c-content-inline-jp",
+        "text"
+      ],
+      "status": [
+        "p.statusStat_open",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSE"
+      ],
+      "unknown": [
+        "準備中",
+        "PREPARING"
+      ],
+      "expand": {
+        "デビル1": [
+          "Devil 1"
+        ],
+        "デビル2": [
+          "Devil 2"
+        ],
+        "デビル3": [
+          "Devil 3"
+        ],
+        "フォレスト1": [
+          "Forest 1"
+        ],
+        "フォレスト2": [
+          "Forest 2"
+        ],
+        "フォレスト3": [
+          "Forest 3"
+        ],
+        "フレンドリーゲレンデ": [
+          "Friendly"
+        ],
+        "エキサイト1": [
+          "Excite 1"
+        ],
+        "エキサイト2": [
+          "Excite 2"
+        ],
+        "ディープ1": [
+          "Deep 1"
+        ],
+        "ディープ2": [
+          "Deep 2"
+        ],
+        "ピーク１": [
+          "Peak 1"
+        ],
+        "ピーク３": [
+          "Peak 3"
+        ],
+        "ピーク４": [
+          "Peak 4"
+        ],
+        "フローズン１": [
+          "Frozen 1"
+        ],
+        "フローズン2": [
+          "Frozen 2"
+        ],
+        "フローズン３": [
+          "Frozen 3"
+        ],
+        "フローズン４": [
+          "Frozen 4"
+        ],
+        "パノラマライン": [
+          "Panorama Line"
+        ],
+        "バトウ１": [
+          "Batow 1"
+        ],
+        "バトウ２": [
+          "Batow 2"
+        ],
+        "ホワイトバレー１": [
+          "White Valley 1"
+        ],
+        "ホワイトバレー２": [
+          "White Valley 2"
+        ],
+        "ホワイトバレー３": [
+          "White Valley 3"
+        ],
+        "ブラックバレー１": [
+          "Black Valley 1"
+        ],
+        "ブラックバレー２": [
+          "Black Valley 2"
+        ],
+        "ブラックバレー３": [
+          "Black Valley 3"
+        ],
+        "ブラックバレー４": [
+          "Black Valley 4"
+        ],
+        "ブラックバレー５": [
+          "Black Valley 5"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

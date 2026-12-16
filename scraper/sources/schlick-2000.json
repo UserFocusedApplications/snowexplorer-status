@@ -35,7 +35,34 @@
         "fa-clock",
         "fa-circle",
         "fa-minus"
-      ]
+      ],
+      "expand": {
+        "EUB Kreuzjochbahn I (6er Gondel)": [
+          "Kreuzjochbahn"
+        ],
+        "EUB Galtbergbahn (10er Gondel)": [
+          "Galtbergbahn"
+        ],
+        "4er Panoramabahn": [
+          "Panoramabahn"
+        ],
+        "4er Sennjochbahn": [
+          "Vierersesselbahn Sennjoch"
+        ],
+        "6er Zirmachbahn": [
+          "Zirmachbahn"
+        ],
+        "SL Schlickerboden": [
+          "Schlickerboden"
+        ],
+        "SL Schanzlin": [
+          "Schanzlin"
+        ],
+        "BIG Ron's Tellerlift": [
+          "Ron's Tellerlift"
+        ]
+      },
+      "skip": "^(?:Schneekarussell\\*|Zauberteppich\\ 1\\-4\\*)$"
     },
     "pistes": {
       "rows": "table:has(th:nth-child(4)):has(th:-soup-contains('Typ')) tr:has(td)",
@@ -62,7 +89,72 @@
         "fa-clock",
         "fa-circle",
         "fa-minus"
-      ]
+      ],
+      "expand": {
+        "1 - Panorama - Abfahrt": [
+          "1 - Panorama-Abfahrt-Talschluss"
+        ],
+        "1a - Panorama - Verbindung": [
+          "1a Zirmach - DSB Panoramabahn"
+        ],
+        "1b - Panorama - Abfahrt Talschluss": [
+          "1b - Panorama-Abfahrt-Talschluss"
+        ],
+        "2 - Hohes Laub - Abfahrt": [
+          "2 Hohes Laub-Abfahrt"
+        ],
+        "3 - Panoramaschuss": [
+          "3 Panoramaschuss"
+        ],
+        "4 - Mitterjoch - Abfahrt": [
+          "4 Mitterjoch-Abfahrt"
+        ],
+        "5 - Zirmach - Abfahrt": [
+          "5 Zirmach-Abfahrt"
+        ],
+        "5a - Kanonenrohr": [
+          "5a Kanonenrohr"
+        ],
+        "6 - Wasserfall - Abfahrt": [
+          "6 Wasserfall-Abfahrt"
+        ],
+        "6a - Carving - Abfahrt": [
+          "6a Carving-Abfahrt"
+        ],
+        "7 - Burgstall - Abfahrt": [
+          "7 Burgstall-Abfahrt"
+        ],
+        "7a - Seespitz - Abfahrt": [
+          "7a Seespitz-Abfahrt"
+        ],
+        "8 - Quellen - Abfahrt": [
+          "8 Quellen-Abfahrt"
+        ],
+        "9 - Zirbenschuss": [
+          "9 Zirbenschuss"
+        ],
+        "10 - Latschen - Abfahrt": [
+          "10 Latschen-Abfahrt"
+        ],
+        "11 - Zirmachhang": [
+          "11 Zirmach-Hang"
+        ],
+        "12 - Waxeck - Abfahrt": [
+          "Waxeck-Abfahrt"
+        ],
+        "13 - Galtalm - Abfahrt": [
+          "Galtalm-Abfahrt"
+        ],
+        "14 - Galtberghang": [
+          "Galtberghang"
+        ],
+        "15 - Übungswiese Schanzlin": [
+          "15 Übungswiese Schanzlin"
+        ],
+        "16 - Talabfahrt": [
+          "16 Talabfahrt"
+        ]
+      }
     },
     "snow": {
       "valley": "Schneehöhe Tal\\s*\\d+\\s*m\\s*(\\d{1,3})\\s*cm",

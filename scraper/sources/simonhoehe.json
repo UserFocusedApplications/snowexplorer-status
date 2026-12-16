@@ -1,77 +1,123 @@
 {
- "id": "simonhoehe",
- "name": "Simonhöhe",
- "scope": "Simonhöhe, Kärnten, Österreich",
- "country": "at",
- "timezone": "Europe/Vienna",
- "osmIDs": [
-  "way/391922332"
- ],
- "url": "https://winter.intermaps.com/simonhoehe/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept": "application/json",
-  "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
- },
- "zero_open_ok": true,
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "simonhoehe",
+  "name": "Simonhöhe",
+  "scope": "Simonhöhe, Kärnten, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/391922332"
+  ],
+  "url": "https://winter.intermaps.com/simonhoehe/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.5"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ],
-   "skip_filter": {
-    "subtitle": [
-     "Pisten"
-    ]
-   }
-  }
- },
- "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
- "notes": "Simonhöhe (Kärnten) – intermaps-Feed winter.intermaps.com/simonhoehe. lifts[] 8 Anlagen: 2 Hochecklift, 4 Bärentallift, 9 Nordlift, 6 Muldenlift, 7 Sonnenlift, 8 Paulsberglift, 3 Babylift, Zauberteppich 2 'Victor'. slopes[] 11 Zeilen; die unvollständige Doppelzeile 'B Hocheckpiste' mit subtitle 'Pisten' (status unknown) wird per skip_filter entfernt -> 10 Pisten (A Flutlichtpiste, B Hocheckpiste, C Sonnenpiste, D Paulsbergabfahrt, E Muldenpiste, F Bärentalpiste, G Märchenwaldabfahrt, H Silberkrugabfahrt, I Winterleitn, Übungsareal 'Paulis Bärenland'). lastUpdate 2026-11-13T14:31:01 (seit Saisonbeginn unverändert, alle Anlagen geschlossen). Queue way/391922332 zählt 10 OSM-Objekte, der Betreiber 8. zero_open_ok."
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "2 Hochecklift": [
+          "Hochecklift"
+        ],
+        "4 Bärentallift": [
+          "Bärentallift"
+        ],
+        "9 Nordlift": [
+          "Nordlift"
+        ],
+        "6 Muldenlift": [
+          "Muldenlift"
+        ],
+        "7 Sonnenlift": [
+          "Sonnenlift"
+        ],
+        "8 Paulsberglift": [
+          "Paulsberglift"
+        ],
+        "3 Babylift": [
+          "Babylift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip_filter": {
+        "subtitle": [
+          "Pisten"
+        ]
+      },
+      "expand": {
+        "F Bärentalpiste": [
+          "Bärentalpiste"
+        ],
+        "E Muldenpiste": [
+          "Muldenpiste"
+        ],
+        "C Sonnenpiste": [
+          "Sonnenpiste"
+        ],
+        "D Paulsbergabfahrt": [
+          "Paulsbergabfahrt"
+        ],
+        "G Märchenwaldabfahrt": [
+          "Märchenwald"
+        ],
+        "I Winterleitn": [
+          "Winterleitn"
+        ],
+        "H Silberkrugabfahrt": [
+          "Silberkrugabfahrt"
+        ]
+      }
+    }
+  },
+  "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",
+  "notes": "Simonhöhe (Kärnten) – intermaps-Feed winter.intermaps.com/simonhoehe. lifts[] 8 Anlagen: 2 Hochecklift, 4 Bärentallift, 9 Nordlift, 6 Muldenlift, 7 Sonnenlift, 8 Paulsberglift, 3 Babylift, Zauberteppich 2 'Victor'. slopes[] 11 Zeilen; die unvollständige Doppelzeile 'B Hocheckpiste' mit subtitle 'Pisten' (status unknown) wird per skip_filter entfernt -> 10 Pisten (A Flutlichtpiste, B Hocheckpiste, C Sonnenpiste, D Paulsbergabfahrt, E Muldenpiste, F Bärentalpiste, G Märchenwaldabfahrt, H Silberkrugabfahrt, I Winterleitn, Übungsareal 'Paulis Bärenland'). lastUpdate 2026-11-13T14:31:01 (seit Saisonbeginn unverändert, alle Anlagen geschlossen). Queue way/391922332 zählt 10 OSM-Objekte, der Betreiber 8. zero_open_ok."
 }

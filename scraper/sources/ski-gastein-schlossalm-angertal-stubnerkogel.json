@@ -4,26 +4,114 @@
   "scope": "Schlossalm, Angertal, Stubnerkogel — Bad Hofgastein / Bad Gastein, Salzburg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/14367673"],
+  "osmIDs": [
+    "relation/14367673"
+  ],
   "url": "https://www.skigastein.com/lifte-pisten-winter/",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.liftresortwrap.resort-SAS table.lifttable tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:nth-child(1) div", "@title"],
-      "kind": ["td:nth-child(2) img", "@src", "liftimg/([^/]+)\\.svg"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) div",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(2) img",
+        "@src",
+        "liftimg/([^/]+)\\.svg"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "1 Schlossalmbahn I": [
+          "Schlossalmbahn I"
+        ],
+        "2 Schlossalmbahn II": [
+          "Schlossalmbahn II"
+        ],
+        "16 Stubnerkogelbahn I": [
+          "Stubnerkogelbahn I"
+        ],
+        "17 Stubnerkogelbahn II": [
+          "Stubnerkogelbahn II"
+        ],
+        "6 Sendleiten": [
+          "Sendleitenbahn"
+        ],
+        "7 Weitmoser": [
+          "Weitmoser"
+        ],
+        "8 Hohe Scharte Bahn": [
+          "Hohe Scharte"
+        ],
+        "9 Schlosshochalmlift": [
+          "Schlosshochalmlift"
+        ],
+        "11 Angertalbahn": [
+          "Angertalbahn"
+        ],
+        "12 Kaserebenbahn": [
+          "Kaserebenbahn"
+        ],
+        "25 Senderbahn I": [
+          "Senderbahn I"
+        ],
+        "26 Senderbahn II": [
+          "Senderbahn II"
+        ],
+        "24 Buchebenlift": [
+          "Bucheben"
+        ],
+        "21 Burgstalllift": [
+          "Burgstalllift"
+        ],
+        "19 Jungeralm": [
+          "Jungeralmbahn"
+        ],
+        "14 Übungslift Judau": [
+          "Übungslift Judau"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.sloperesortwrap.resort-SAS table.lifttable tr",
-      "name": ["td:nth-child(4)", "text", "^([^|]*?)(?:\\s*\\|.*)?$"],
-      "status": ["td:nth-child(1) div", "@title"],
-      "kind": ["td:nth-child(2) div.slopecat", "@class", "slopecat([A-Za-z-]+)"],
-      "open": ["geöffnet"],
-      "closed": ["geschlossen"]
+      "name": [
+        "td:nth-child(4)",
+        "text",
+        "^([^|]*?)(?:\\s*\\|.*)?$"
+      ],
+      "status": [
+        "td:nth-child(1) div",
+        "@title"
+      ],
+      "kind": [
+        "td:nth-child(2) div.slopecat",
+        "@class",
+        "slopecat([A-Za-z-]+)"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "expand": {
+        "Talblick-Abfahrt": [
+          "Talblick Abfahrt"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

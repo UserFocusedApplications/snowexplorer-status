@@ -34,7 +34,13 @@
         ".facilities-accordion-grid__typ .icon",
         "@class",
         "icon-infr-([a-z0-9]+)"
-      ]
+      ],
+      "expand": {
+        "Klein - Zeinislift": [
+          "Klein-Zeinislift"
+        ]
+      },
+      "skip": "^(?:Förderband)$"
     },
     "pistes": {
       "rows": ".accordion-item.facilities-accordion-item",

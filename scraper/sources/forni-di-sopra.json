@@ -4,27 +4,129 @@
   "scope": "Friuli-Venezia Giulia, Italia — Ski Area Forni di Sopra (Varmost, Davost), PromoTurismoFVG",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9458645"],
+  "osmIDs": [
+    "relation/9458645"
+  ],
   "url": "https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=4",
   "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=1",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "div.c-snowreportdetail__tablebody > div.c-snowreportdetail__tablerow",
-      "name": ["div[class~='c-snowreportdetail__tablerowname@portrait'] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"],
-      "unknown": ["o-status--opening", "o-status--soon", "o-status--planned"]
+      "name": [
+        "div[class~='c-snowreportdetail__tablerowname@portrait'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "unknown": [
+        "o-status--opening",
+        "o-status--soon",
+        "o-status--planned"
+      ],
+      "expand": {
+        "101 Seggiovia Varmost 1 - 4 posti": [
+          "Seggiovia Varmost 1"
+        ],
+        "102 Seggiovia Varmost 2 - 4 posti": [
+          "Seggiovia Varmost 2"
+        ],
+        "103 Seggiovia Varmost 3 - 4 posti": [
+          "Seggiovia Varmost 3"
+        ],
+        "104 Tappeto Campo Scuola": [
+          "Tappeto Campo Scuola"
+        ],
+        "105 Seggiovia Cimacuta - 3 posti": [
+          "Seggiovia Cimacuta"
+        ],
+        "106 Tappeto Davost": [
+          "Tappeto Davost"
+        ],
+        "107 Sciovia Davost": [
+          "Sciovia Davost"
+        ],
+        "108 Tappeto Primi Passi": [
+          "Tappeto Primi Passi"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.c-snowreportdetail__tablebody > div.c-snowreportdetail__tablerow",
-      "name": ["div[class~='c-snowreportdetail__tablerowname@portrait'] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"],
-      "unknown": ["o-status--opening", "o-status--soon", "o-status--planned"]
+      "name": [
+        "div[class~='c-snowreportdetail__tablerowname@portrait'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "unknown": [
+        "o-status--opening",
+        "o-status--soon",
+        "o-status--planned"
+      ],
+      "expand": {
+        "1 Varmost 1": [
+          "Varmost 1"
+        ],
+        "2 Varmost 2": [
+          "Varmost 2"
+        ],
+        "2a Variante Varmost 2": [
+          "Variante Varmost 2"
+        ],
+        "3 Varmost 3": [
+          "Varmost 3"
+        ],
+        "3a Skiweg Alto Varmost 3-Varmost 2": [
+          "Skiweg Alto Varmost 3 - Varmost 2"
+        ],
+        "4 Fienili": [
+          "Fienili"
+        ],
+        "5 Senas": [
+          "Senas"
+        ],
+        "6 Plan Dai Pos": [
+          "Plan Dai Pos"
+        ],
+        "9 Davost Sud": [
+          "Davost Sud"
+        ],
+        "10 Davost": [
+          "Davost"
+        ],
+        "11 Cimacuta": [
+          "Cimacuta"
+        ],
+        "12 Cimacuta Bis": [
+          "Cimacuta Bis"
+        ],
+        "13 Campo Scuola Davost": [
+          "Campo Scuola Davost"
+        ],
+        "14 Primi Passi": [
+          "Primi Passi"
+        ]
+      }
     }
   },
   "license": "PromoTurismoFVG — Infoneve, stato impianti e piste in tempo reale",

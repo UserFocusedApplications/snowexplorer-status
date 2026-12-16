@@ -1,71 +1,82 @@
 {
- "id": "eikedalen-skisenter",
- "name": "Eikedalen skisenter",
- "osmIDs": [
-  "relation/5225810"
- ],
- "url": "https://www.eikedalen.no/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.animate-pulse.rounded-full",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "div.bg-brand-cardDark.border.border-slate-800"
-  }
- },
- "zero_open_ok": true,
- "license": "Eikedalen skisenter — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.eikedalen.no/. 3 Statuszeilen, 3 Namensueberdeckung."
+  "id": "eikedalen-skisenter",
+  "name": "Eikedalen skisenter",
+  "osmIDs": [
+    "relation/5225810"
+  ],
+  "url": "https://www.eikedalen.no/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.animate-pulse.rounded-full",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "div.bg-brand-cardDark.border.border-slate-800",
+      "expand": {
+        "Direktestream Tobiasheisen Live Stream Sanntids live video fra Eikedalen Fullskjerm Se alle 3 kameraer": [
+          "Tobiasheisen"
+        ],
+        "Live Stream Tvillingtrekkene Live Stream Fullskjerm • Live": [
+          "Tvillingtrekkene"
+        ],
+        "Live Stream Setertrekket Live Stream Fullskjerm • Live": [
+          "Setertrekket"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Eikedalen skisenter — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.eikedalen.no/. 3 Statuszeilen, 3 Namensueberdeckung."
 }

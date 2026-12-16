@@ -34,7 +34,18 @@
         "scheduled",
         "pending",
         "opening soon"
-      ]
+      ],
+      "expand": {
+        "Chair 1": [
+          "Chair 1 East-Mountain Xpress"
+        ],
+        "MC 1": [
+          "MC1"
+        ],
+        "Chair 2": [
+          "Chair 2 All-Mountain Xpress"
+        ]
+      }
     },
     "pistes": {
       "root": "Resorts.0.MountainAreas[*].Trails",
@@ -64,7 +75,12 @@
         "scheduled",
         "pending",
         "opening soon"
-      ]
+      ],
+      "expand": {
+        "7 Down": [
+          "7-Down"
+        ]
+      }
     }
   },
   "license": "Snow Summit's own Mountain Report (Big Bear Mountain Resort, mtnfeed v3 widget feed)",

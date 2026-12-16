@@ -4,7 +4,9 @@
   "scope": "Čergov, Prešovský kraj, Slovakia",
   "country": "sk",
   "timezone": "Europe/Bratislava",
-  "osmIDs": ["way/957531431"],
+  "osmIDs": [
+    "way/957531431"
+  ],
   "url": "https://www.skilysa.sk/mapa-strediska/",
   "kind": "html",
   "headers": {
@@ -15,21 +17,59 @@
   "extract": {
     "lifts": {
       "rows": "section.elementor-top-section",
-      "context": {"selector": "section.elementor-top-section:has(h2)", "contains": "Lyžiarske vleky"},
-      "name": ["section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title", "text"],
-      "status": ["div.elementor-container > div.elementor-column:nth-child(4) i", "@class"],
-      "open": ["check_circle"],
-      "closed": ["cancel"],
-      "unknown": ["question-circle"]
+      "context": {
+        "selector": "section.elementor-top-section:has(h2)",
+        "contains": "Lyžiarske vleky"
+      },
+      "name": [
+        "section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title",
+        "text"
+      ],
+      "status": [
+        "div.elementor-container > div.elementor-column:nth-child(4) i",
+        "@class"
+      ],
+      "open": [
+        "check_circle"
+      ],
+      "closed": [
+        "cancel"
+      ],
+      "unknown": [
+        "question-circle"
+      ]
     },
     "pistes": {
       "rows": "section.elementor-top-section",
-      "context": {"selector": "section.elementor-top-section:has(h2)", "contains": "Značené zjazdovky"},
-      "name": ["section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title", "text"],
-      "status": ["div.elementor-container > div.elementor-column:nth-child(4) i", "@class"],
-      "open": ["check_circle"],
-      "closed": ["cancel"],
-      "unknown": ["question-circle"]
+      "context": {
+        "selector": "section.elementor-top-section:has(h2)",
+        "contains": "Značené zjazdovky"
+      },
+      "name": [
+        "section.elementor-inner-section div.elementor-container > div.elementor-column:last-child span.elementor-heading-title",
+        "text"
+      ],
+      "status": [
+        "div.elementor-container > div.elementor-column:nth-child(4) i",
+        "@class"
+      ],
+      "open": [
+        "check_circle"
+      ],
+      "closed": [
+        "cancel"
+      ],
+      "unknown": [
+        "question-circle"
+      ],
+      "expand": {
+        "Baranie I. FREE RIDE": [
+          "Baranie I."
+        ],
+        "Baranie II. FREE RIDE": [
+          "Baranie II."
+        ]
+      }
     }
   },
   "license": "SKI Lysá (skilysa.sk) – mapa strediska, stav lanoviek a zjazdoviek",

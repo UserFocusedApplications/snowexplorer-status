@@ -1,37 +1,45 @@
 {
- "id": "crevacol",
- "name": "Crévacol",
- "osmIDs": [
-  "way/556114102"
- ],
- "url": "https://www.crevacol.it/piste-e-impianti/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "td:nth-of-type(1)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(3)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "Chiuso"
-   ],
-   "skip": "Pista",
-   "rows": "div > div > main > article > div:nth-of-type(2) > table:nth-of-type(1) tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Crévacol — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus der Betreiberseite https://www.crevacol.it/piste-e-impianti/. Tabelle mit 12 Statuszeilen; 9 von 12 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
- "allow_no_lifts": true
+  "id": "crevacol",
+  "name": "Crévacol",
+  "osmIDs": [
+    "way/556114102"
+  ],
+  "url": "https://www.crevacol.it/piste-e-impianti/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "pistes": {
+      "name": [
+        "td:nth-of-type(1)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "skip": "Pista",
+      "rows": "div > div > main > article > div:nth-of-type(2) > table:nth-of-type(1) tr",
+      "expand": {
+        "Testa Bassa I": [
+          "Testa Bassa 1"
+        ],
+        "Testa Bassa II": [
+          "Testa Bassa 2"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Crévacol — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus der Betreiberseite https://www.crevacol.it/piste-e-impianti/. Tabelle mit 12 Statuszeilen; 9 von 12 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+  "allow_no_lifts": true
 }

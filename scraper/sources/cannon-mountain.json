@@ -1,28 +1,39 @@
 {
- "id": "cannon-mountain",
- "name": "Cannon Mountain",
- "osmIDs": [
-  "way/334259037"
- ],
- "url": "https://cannonmt.com/trails-lifts",
- "kind": "json_script",
- "headers": {
-  "Accept-Language": "en-US,en;q=0.9"
- },
- "extract": {
-  "lifts": {
-   "root": "props.pageProps.data.trailsLiftsEntries[*].lifts",
-   "name": "title",
-   "status": "liftStatus",
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "closed"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Cannon Mountain — Trails and Lifts (Betreiberbericht)",
- "notes": "cannonmt.com/trails-lifts ist eine Next.js-Seite; die Daten stehen im script#__NEXT_DATA__ (kind json_script). Lifts unter props.pageProps.data.trailsLiftsEntries[*].lifts mit title und liftStatus (open/closed). Pisten stecken in sechs getrennten Arrays (upperTrailsFieldEntries, tuckerbrookTrailsFieldEntries, midMountainTrailsFieldEntries, frontTrailsFieldEntries, mittersillTrailsFieldEntries, gladesTrailsFieldEntries) mit trailStatus/title — die kann der JSON-Extraktor mit einem root-Pfad nicht zusammenlesen, deshalb vorerst nur Lifte."
+  "id": "cannon-mountain",
+  "name": "Cannon Mountain",
+  "osmIDs": [
+    "way/334259037"
+  ],
+  "url": "https://cannonmt.com/trails-lifts",
+  "kind": "json_script",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "root": "props.pageProps.data.trailsLiftsEntries[*].lifts",
+      "name": "title",
+      "status": "liftStatus",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Cannonball Quad Chair": [
+          "Cannonball Quad"
+        ],
+        "Eagle Cliff Triple Chair": [
+          "Eagle Cliff Triple"
+        ],
+        "Valar T-Bar": [
+          "Valar"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Cannon Mountain — Trails and Lifts (Betreiberbericht)",
+  "notes": "cannonmt.com/trails-lifts ist eine Next.js-Seite; die Daten stehen im script#__NEXT_DATA__ (kind json_script). Lifts unter props.pageProps.data.trailsLiftsEntries[*].lifts mit title und liftStatus (open/closed). Pisten stecken in sechs getrennten Arrays (upperTrailsFieldEntries, tuckerbrookTrailsFieldEntries, midMountainTrailsFieldEntries, frontTrailsFieldEntries, mittersillTrailsFieldEntries, gladesTrailsFieldEntries) mit trailStatus/title — die kann der JSON-Extraktor mit einem root-Pfad nicht zusammenlesen, deshalb vorerst nur Lifte."
 }

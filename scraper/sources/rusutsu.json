@@ -4,7 +4,9 @@
   "scope": "Rusutsu, Abuta-gun, Hokkaido, Japan",
   "country": "jp",
   "timezone": "Asia/Tokyo",
-  "osmIDs": ["way/1081650975"],
+  "osmIDs": [
+    "way/1081650975"
+  ],
   "url": "https://rusutsu.com/assets/partial/ajax/trail-and-lift/get-front.php",
   "kind": "json",
   "headers": {
@@ -18,19 +20,39 @@
       "name": "nm",
       "status": "stat",
       "kind": "k",
-      "open": ["運行中"],
-      "closed": ["運休"],
-      "unknown": ["運行待ち", "準備中", "一部規制あり"]
+      "open": [
+        "運行中"
+      ],
+      "closed": [
+        "運休"
+      ],
+      "unknown": [
+        "運行待ち",
+        "準備中",
+        "一部規制あり"
+      ]
     },
     "pistes": {
       "root": "trail.[*]",
       "name": "nm",
       "status": "stat",
       "kind": "lv",
-      "open": ["オープン"],
-      "closed": ["クローズ"],
-      "unknown": ["一部規制あり", "準備中"],
-      "skip": "^(サイドカントリーパーク|フリーダムパーク|デビューパーク|サムライキッズパーク|クレヨンしんちゃんクロス|クレヨンしんちゃんキッツリーラン|イーストMt\\. 駐車場|山頂散策コース|トレッキングコース|ジョギングコース)$"
+      "open": [
+        "オープン"
+      ],
+      "closed": [
+        "クローズ"
+      ],
+      "unknown": [
+        "一部規制あり",
+        "準備中"
+      ],
+      "skip": "^(サイドカントリーパーク|フリーダムパーク|デビューパーク|サムライキッズパーク|クレヨンしんちゃんクロス|クレヨンしんちゃんキッツリーラン|イーストMt\\. 駐車場|山頂散策コース|トレッキングコース|ジョギングコース)$",
+      "expand": {
+        "アクロスBコース": [
+          "Across B"
+        ]
+      }
     }
   },
   "license": "Rusutsu Resort — Trail & Lift Status (rusutsu.com)",

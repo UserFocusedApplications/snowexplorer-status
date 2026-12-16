@@ -4,28 +4,106 @@
   "scope": "Gausdal, Innlandet, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["relation/7561888"],
+  "osmIDs": [
+    "relation/7561888"
+  ],
   "url": "https://fnugg.no/skeikampen/",
   "kind": "html",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#lift-modal .item-list li",
-      "name": ["span", "text"],
-      "status": ["", "@class"],
-      "open": ["open", "åpen", "åpent", "åpne"],
-      "closed": ["closed", "stengt"],
-      "unknown": ["on hold", "pending", "planned", "planlagt", "kommende"]
+      "name": [
+        "span",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "åpen",
+        "åpent",
+        "åpne"
+      ],
+      "closed": [
+        "closed",
+        "stengt"
+      ],
+      "unknown": [
+        "on hold",
+        "pending",
+        "planned",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "A. Aidonheisen": [
+          "Aidonheisen"
+        ],
+        "B. Klessnora": [
+          "Klessnora"
+        ],
+        "D. Ole Express": [
+          "Ole-express"
+        ],
+        "E. Skeiheisen": [
+          "Skeiheisen"
+        ],
+        "G. Torbjørnheisen": [
+          "Torbjørnheisen"
+        ],
+        "H. Eivindheisen": [
+          "Eivindheisen"
+        ],
+        "I. Petterheisen": [
+          "Petterheisen"
+        ],
+        "J. Vinkelheisen": [
+          "Vinkelheisen"
+        ],
+        "K. Galtenheisen": [
+          "Galtenheisen"
+        ]
+      },
+      "skip": "^(?:C\\.\\ Rullebånd|F\\.\\ Rullebånd)$"
     },
     "pistes": {
       "rows": "#slope-modal .item-list li",
-      "name": ["span", "text"],
-      "status": ["", "@class"],
-      "kind": ["span", "@class", "slope-difficulty-([a-z]+)"],
-      "open": ["open", "åpen", "åpent", "åpne"],
-      "closed": ["closed", "stengt"],
-      "unknown": ["on hold", "pending", "planned", "planlagt", "kommende"]
+      "name": [
+        "span",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "kind": [
+        "span",
+        "@class",
+        "slope-difficulty-([a-z]+)"
+      ],
+      "open": [
+        "open",
+        "åpen",
+        "åpent",
+        "åpne"
+      ],
+      "closed": [
+        "closed",
+        "stengt"
+      ],
+      "unknown": [
+        "on hold",
+        "pending",
+        "planned",
+        "planlagt",
+        "kommende"
+      ]
     }
   },
   "license": "Skeikampen Alpinsenter – heiser og nedfarter (operatørens egen status, levert av fnugg.no)",

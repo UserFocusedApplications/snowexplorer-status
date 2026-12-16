@@ -4,7 +4,9 @@
   "scope": "Krkonoše, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["relation/14034113"],
+  "osmIDs": [
+    "relation/14034113"
+  ],
   "url": "https://www.benecko.info/zima/skiareal-benecko/provoz-lanovek-a-vleku/",
   "kind": "parts",
   "zero_open_ok": true,
@@ -20,11 +22,25 @@
       "extract": {
         "lifts": {
           "rows": "tr.lifts_view_data",
-          "name": ["td:nth-child(3)", "text"],
-          "kind": ["td:nth-child(4)", "text"],
-          "status": ["td:nth-child(1) img", "@src", "state_(open|close)\\.png"],
-          "open": ["open"],
-          "closed": ["close"]
+          "name": [
+            "td:nth-child(3)",
+            "text"
+          ],
+          "kind": [
+            "td:nth-child(4)",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(1) img",
+            "@src",
+            "state_(open|close)\\.png"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "close"
+          ]
         }
       }
     },
@@ -35,10 +51,21 @@
       "extract": {
         "pistes": {
           "rows": "tr.slopes_view_data",
-          "name": ["td:nth-child(3)", "text"],
-          "status": ["td:nth-child(1) img", "@src", "state_(open|close)\\.png"],
-          "open": ["open"],
-          "closed": ["close"]
+          "name": [
+            "td:nth-child(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-child(1) img",
+            "@src",
+            "state_(open|close)\\.png"
+          ],
+          "open": [
+            "open"
+          ],
+          "closed": [
+            "close"
+          ]
         }
       }
     }
@@ -47,5 +74,36 @@
   "engine_needs": [
     "`updated` reads a dotted path from the *fetched body* and is then normalised by normalise_timestamp(), which knows ISO and a fixed list of prose formats; Benecko's board answers lastchange=20261214000026 (YYYYMMDDHHMMSS), so the operator's own stamp cannot be carried. A %Y%m%d%H%M%S entry in DATE_FORMATS would fix it. A `parts` source never reads `updated` at all, so a timestamp would also have to be lifted from a part."
   ],
-  "notes": "The operator is the Sdružení pro rozvoj cestovního ruchu na Benecku a okolí and its board is https://www.benecko.info/zima/skiareal-benecko/provoz-lanovek-a-vleku/ (page id 7478), a WordPress/Elementor page whose tables come from the est_holidayinfo plugin. The page HTML does carry the board server-rendered as <table class='lifts_view_table'> and <table class='slopes_view_table'>, but it must NOT be read: it is served from LiteSpeed cache with x-litespeed-cache-control 'public,max-age=604800'. Verified on 2026-12-14 00:02 CET: the plain URL answered a copy generated 2026-12-12 14:03 UTC (ETag 1797084234) announcing 6/13 lifts and 1.3/4.6 km of pistes open while every other view of the same board said 0 — a cache-busted request and the plugin's own endpoint both returned lift_free=0 / lift_cnt=13, slope_free_len=0 and lastchange=20261214000026, with text_comment still describing the 12–13 December weekend. The plugin refreshes the page's spans and tables client-side from admin-ajax.php?action=hi_get_temp&lang=cs (var hiLiveTemp in the page, action printed for every visitor, no auth); that endpoint answers JSON {temp, tags} where tags maps each data-hi-tag of the page to fresh HTML/text, so the tables are read from tags.lifts_view_table and tags.slopes_view_table as kind=json_html. Two parts are needed because html_root unwraps one path per source and lifts and pistes live under different tags. Row state is only an icon: <td><img src='.../est_holidayinfo/images/state_open.png' alt='v provozu'> or state_close.png alt='mimo provoz' (pistes say alt='Otevřena'/'Zavřena'); the state is cut out of the src filename so the differing alt vocabularies of the two lists do not matter. Do not read status from the row's class: the row carries the operating plan ('lifts_view_data provoz so-ne' for weekend operation, 'mimo provoz') and keeps e.g. 'provoz so-ne' on Kejnos while its icon is state_close — status_attr would report a closed lift as open. Each list appears twice on the page: the live plugin table (read here) and a hand-maintained TablePress copy (tablepress-16 lifts, tablepress-17 pistes) whose status icons are frozen all-closed (on 2026-12-14, while the weekend operation ran); tablepress-17 also lacks one piste row. liftType is the operator's Typ column ('vlek', 'čtyřsedačka', 'sunkid'). zero_open_ok is set because the resort publishes its hours as opertime 09:00-17:00 and operation_text 'provoz So-Ne' (weekends only in December) and flips every icon to state_close outside them, so a nightly all-closed report is correct, not a collapse. On 2026-12-14 the board lists 13 lifts and 15 pistes, and the operator's own counters agree (lift_cnt=13, slope_cnt=15, lift_free=0, slope_cnt free length 0 of 4.6 km); the queue's 18 is the OSM lift count of relation/14034113, not the operator's list. Two rows are named 'Family aréna - lyžařský pás' (60 m and 100 m, codes J and K) — the live table does not tell them apart by name (only the TablePress copy appends the length), so both stay, as two lifts. The pages carry no readable operator update stamp in a format the engine parses — see engine_needs."
+  "notes": "The operator is the Sdružení pro rozvoj cestovního ruchu na Benecku a okolí and its board is https://www.benecko.info/zima/skiareal-benecko/provoz-lanovek-a-vleku/ (page id 7478), a WordPress/Elementor page whose tables come from the est_holidayinfo plugin. The page HTML does carry the board server-rendered as <table class='lifts_view_table'> and <table class='slopes_view_table'>, but it must NOT be read: it is served from LiteSpeed cache with x-litespeed-cache-control 'public,max-age=604800'. Verified on 2026-12-14 00:02 CET: the plain URL answered a copy generated 2026-12-12 14:03 UTC (ETag 1797084234) announcing 6/13 lifts and 1.3/4.6 km of pistes open while every other view of the same board said 0 — a cache-busted request and the plugin's own endpoint both returned lift_free=0 / lift_cnt=13, slope_free_len=0 and lastchange=20261214000026, with text_comment still describing the 12–13 December weekend. The plugin refreshes the page's spans and tables client-side from admin-ajax.php?action=hi_get_temp&lang=cs (var hiLiveTemp in the page, action printed for every visitor, no auth); that endpoint answers JSON {temp, tags} where tags maps each data-hi-tag of the page to fresh HTML/text, so the tables are read from tags.lifts_view_table and tags.slopes_view_table as kind=json_html. Two parts are needed because html_root unwraps one path per source and lifts and pistes live under different tags. Row state is only an icon: <td><img src='.../est_holidayinfo/images/state_open.png' alt='v provozu'> or state_close.png alt='mimo provoz' (pistes say alt='Otevřena'/'Zavřena'); the state is cut out of the src filename so the differing alt vocabularies of the two lists do not matter. Do not read status from the row's class: the row carries the operating plan ('lifts_view_data provoz so-ne' for weekend operation, 'mimo provoz') and keeps e.g. 'provoz so-ne' on Kejnos while its icon is state_close — status_attr would report a closed lift as open. Each list appears twice on the page: the live plugin table (read here) and a hand-maintained TablePress copy (tablepress-16 lifts, tablepress-17 pistes) whose status icons are frozen all-closed (on 2026-12-14, while the weekend operation ran); tablepress-17 also lacks one piste row. liftType is the operator's Typ column ('vlek', 'čtyřsedačka', 'sunkid'). zero_open_ok is set because the resort publishes its hours as opertime 09:00-17:00 and operation_text 'provoz So-Ne' (weekends only in December) and flips every icon to state_close outside them, so a nightly all-closed report is correct, not a collapse. On 2026-12-14 the board lists 13 lifts and 15 pistes, and the operator's own counters agree (lift_cnt=13, slope_cnt=15, lift_free=0, slope_cnt free length 0 of 4.6 km); the queue's 18 is the OSM lift count of relation/14034113, not the operator's list. Two rows are named 'Family aréna - lyžařský pás' (60 m and 100 m, codes J and K) — the live table does not tell them apart by name (only the TablePress copy appends the length), so both stay, as two lifts. The pages carry no readable operator update stamp in a format the engine parses — see engine_needs.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Havrland - lyžařský pás Béďa": [
+          "Havrland - Béďa"
+        ],
+        "Kejnos - lyžařský pás": [
+          "Kejnos pás"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Family aréna - Krakonoš": [
+          "Family aréna Krakonoš"
+        ],
+        "Havrland - Kid park": [
+          "Kid park Havrland"
+        ],
+        "Family aréna - Cinkáč I.": [
+          "Cinkáč 1"
+        ],
+        "Family aréna - Cinkáč II.": [
+          "Cinkáč 2"
+        ],
+        "Family aréna - Cinkáč III.": [
+          "Cinkáč 3"
+        ]
+      }
+    }
+  }
 }

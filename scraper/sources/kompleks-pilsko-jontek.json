@@ -19,12 +19,33 @@
         "selector": "h3",
         "contains": "Wyciągi"
       },
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(1) img", "@src"],
-      "kind": ["td:nth-child(3)", "text"],
-      "open": ["/czynny.gif"],
-      "closed": ["/nieczynny.gif"],
-      "skip": "^Nazwa"
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) img",
+        "@src"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "/czynny.gif"
+      ],
+      "closed": [
+        "/nieczynny.gif"
+      ],
+      "skip": "^Nazwa",
+      "expand": {
+        "Jontek – Buczynka": [
+          "Jontek-Buczynka"
+        ],
+        "Kamienna – Solisko": [
+          "Kamienna-Solisko"
+        ]
+      }
     },
     "pistes": {
       "rows": "table tr",
@@ -32,11 +53,48 @@
         "selector": "h3",
         "contains": "Trasy"
       },
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "open": ["otwarta", "otwarte", "otwarty"],
-      "closed": ["zamknięta", "zamknięte", "zamknięty"],
-      "skip": "^Nazwa"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "open": [
+        "otwarta",
+        "otwarte",
+        "otwarty"
+      ],
+      "closed": [
+        "zamknięta",
+        "zamknięte",
+        "zamknięty"
+      ],
+      "skip": "^Nazwa",
+      "expand": {
+        "1 Buczynka-Kamienna": [
+          "1"
+        ],
+        "1a Solisko – Kamienna": [
+          "1a"
+        ],
+        "3 Solisko – Kamienna – stok sportowy": [
+          "3"
+        ],
+        "4 Buczynka – Hala Szczawiny": [
+          "4"
+        ],
+        "5 Pilsko-Hala Szczawiny": [
+          "5"
+        ],
+        "5a Pilsko – Hala Miziowa": [
+          "5a"
+        ],
+        "6 Hala Miziowa – Buczynka": [
+          "6"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

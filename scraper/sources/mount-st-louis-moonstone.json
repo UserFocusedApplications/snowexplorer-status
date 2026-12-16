@@ -4,28 +4,96 @@
   "scope": "Oro-Medonte, Ontario, Kanada",
   "country": "ca",
   "timezone": "America/Toronto",
-  "osmIDs": ["sector/2231/-3984"],
+  "osmIDs": [
+    "sector/2231/-3984"
+  ],
   "url": "https://www.mountstlouis.com/status/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table[aria-label='Mount St. Louis lifts — day skiing'] tr:has(td.title), table[aria-label='Moonstone lifts — day skiing'] tr:has(td.title)",
-      "name": ["td.title", "text"],
-      "status": ["td.status", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "Hold", "Opening Soon", "Delayed"]
+      "name": [
+        "td.title",
+        "text"
+      ],
+      "status": [
+        "td.status",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Opening Soon",
+        "Delayed"
+      ],
+      "expand": {
+        "Gentle Ben": [
+          "Gentle Ben Triple"
+        ],
+        "Sundance": [
+          "Sundance Quad"
+        ],
+        "Summit Express": [
+          "Summit6 Express"
+        ],
+        "Josl Huter Express": [
+          "Josl Huter6 Express"
+        ],
+        "Elfriede Huter Express": [
+          "Elfriede Huter Xpress"
+        ],
+        "Adventure 8": [
+          "Adventure8 Express"
+        ],
+        "Novice Carpet": [
+          "Novice Carpet Lift"
+        ],
+        "Promenade Express": [
+          "Promenade6 Express"
+        ]
+      }
     },
     "pistes": {
       "rows": "table[aria-label='Mount St. Louis slopes — day skiing'] tr:has(td.title), table[aria-label='Moonstone slopes — day skiing'] tr:has(td.title)",
-      "name": ["td.title", "text"],
-      "status": ["td.status", "text"],
-      "kind": ["td.difficulty span.sr-only", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "Hold", "Opening Soon", "Delayed"]
+      "name": [
+        "td.title",
+        "text"
+      ],
+      "status": [
+        "td.status",
+        "text"
+      ],
+      "kind": [
+        "td.difficulty span.sr-only",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "Hold",
+        "Opening Soon",
+        "Delayed"
+      ],
+      "expand": {
+        "Venture Mogul": [
+          "Venture Mogul Run"
+        ]
+      }
     }
   },
   "license": "Mount St. Louis Moonstone – offizieller Mountain Status (mountstlouis.com/status)",

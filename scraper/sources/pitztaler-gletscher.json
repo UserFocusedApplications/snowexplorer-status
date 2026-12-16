@@ -37,7 +37,16 @@
         "in_preparation",
         "scheduled",
         "keine Meldung"
-      ]
+      ],
+      "expand": {
+        "Gletscherseebahn": [
+          "Gletschersee"
+        ],
+        "Brunnenkogel": [
+          "Brunnenkogellift"
+        ]
+      },
+      "skip": "^(?:Förderbänder)$"
     },
     "pistes": {
       "root": "slopes",
@@ -64,6 +73,17 @@
       "skip_filter": {
         "subtitle": [
           "Skirouten"
+        ]
+      },
+      "expand": {
+        "Wisbi-Run": [
+          "Wisbi Run"
+        ],
+        "Wildspitz": [
+          "Wildspitze"
+        ],
+        "35 -Ibex Run": [
+          "35"
         ]
       }
     }

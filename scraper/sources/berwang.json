@@ -4,28 +4,155 @@
   "scope": "Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/7723005"],
+  "osmIDs": [
+    "relation/7723005"
+  ],
   "url": "https://www.berwang.tirol/geoeffnete-anlagen",
   "kind": "html",
-  "headers": {"Accept-Language": "de,en;q=0.8"},
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".lift.item",
-      "name": [".description", "text"],
-      "status": [".status img", "@src", "status-(\\d)\\.svg"],
-      "open": ["1"],
-      "closed": ["2"],
-      "unknown": ["0"],
-      "skip": "^Lifte$"
+      "name": [
+        ".description",
+        "text"
+      ],
+      "status": [
+        ".status img",
+        "@src",
+        "status-(\\d)\\.svg"
+      ],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
+      "unknown": [
+        "0"
+      ],
+      "skip": "(?:^Lifte$)|^(?:Zauberteppich\\ Thanellerbahn)$",
+      "expand": {
+        "Almkopfbahn Bichlbach-Kombibahn (8er-Gondel,6er-Sessel)": [
+          "Almkopfbahn"
+        ],
+        "Panoramabahn Rastkopf": [
+          "Rastkopfbahn"
+        ],
+        "Sonnbichllift": [
+          "Sonnenbichllift"
+        ],
+        "Obere Karbahn I (10er Gondelbahn)": [
+          "Obere Karbahn I"
+        ],
+        "Brauni": [
+          "Braunilift"
+        ],
+        "Rinnerlift": [
+          "Schilift Rinnen"
+        ],
+        "Obere Karbahn II (10er Gondelbahn)": [
+          "Obere Karbahn II"
+        ]
+      }
     },
     "pistes": {
       "rows": ".track.item",
-      "name": [".description", "text"],
-      "status": [".status img", "@src", "status-(\\d)\\.svg"],
-      "open": ["1"],
-      "closed": ["2"],
-      "unknown": ["0"],
-      "skip": "^Pisten$"
+      "name": [
+        ".description",
+        "text"
+      ],
+      "status": [
+        ".status img",
+        "@src",
+        "status-(\\d)\\.svg"
+      ],
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
+      "unknown": [
+        "0"
+      ],
+      "skip": "^Pisten$",
+      "expand": {
+        "2a Almkopf Teichle": [
+          "Almkopf Teichle"
+        ],
+        "3 Sonnbichllift": [
+          "Sonnbichllift"
+        ],
+        "3a Verbindung Almkopf-Sonnbichl": [
+          "Verbindung Almkopf -Sonnbichl"
+        ],
+        "4 Hochalm": [
+          "Hochalm"
+        ],
+        "4a Tunnelhang": [
+          "Tunnelhang"
+        ],
+        "5 Familienabfahrt Emmne": [
+          "Familienabfahrt Emmne"
+        ],
+        "6 Singerbichl": [
+          "Singerbichl"
+        ],
+        "8 Brauni West": [
+          "Brauni"
+        ],
+        "9 Bärenbad": [
+          "Bärenbad"
+        ],
+        "10 Bilig": [
+          "Bilig"
+        ],
+        "11 Broatla": [
+          "Broatla"
+        ],
+        "11a Netzhang": [
+          "Netzhang"
+        ],
+        "11b Brunnental": [
+          "Brunnental"
+        ],
+        "11c Hüttenhang": [
+          "Hüttenhang"
+        ],
+        "12 Thaneller Sonnenhang": [
+          "Thaneller Sonnenhang"
+        ],
+        "14 Verbindung Thaneller-Moos": [
+          "Verbindung Thaneller - Moos"
+        ],
+        "15 Moos Nord": [
+          "Moos Nord"
+        ],
+        "15a Moos Süd": [
+          "Moos Süd"
+        ],
+        "17 Rastkopf": [
+          "Rastkopf"
+        ],
+        "17a Rastkopf Steilhang": [
+          "Rastkopf Steilhang"
+        ],
+        "18 Tuiftal": [
+          "Tuiftal"
+        ],
+        "19 Rinnen Ost": [
+          "Rinnen Ost"
+        ],
+        "21 Verbindung Rinnen-Rastkopf": [
+          "Verbindungsweg Rinnen - Rastkopflift"
+        ],
+        "22 Verbindung Rastkopf-Moos": [
+          "Verbindung Rastkopf Moos"
+        ]
+      }
     }
   },
   "license": "Bergbahnen Berwang, eigener Betriebsstatus",

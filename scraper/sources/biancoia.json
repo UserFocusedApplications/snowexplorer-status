@@ -1,28 +1,29 @@
 {
- "id": "biancoia",
- "name": "Biancoia",
- "osmIDs": [
-  "relation/9772406"
- ],
- "url": "https://rifugiobiancoia.it/Piste",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(1)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(2)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Biancoia — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://rifugiobiancoia.it/Piste. 1 Statuszeilen, 1 Namensueberdeckung."
+  "id": "biancoia",
+  "name": "Biancoia",
+  "osmIDs": [
+    "relation/9772406"
+  ],
+  "url": "https://rifugiobiancoia.it/Piste",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "skip": "^(?:Impianti|Noleggio|Scuola\\ sci)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Biancoia — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://rifugiobiancoia.it/Piste. 1 Statuszeilen, 1 Namensueberdeckung."
 }

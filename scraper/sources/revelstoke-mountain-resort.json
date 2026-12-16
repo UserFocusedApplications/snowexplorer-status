@@ -33,7 +33,24 @@
       ],
       "unknown": [
         "lift-status--standby"
-      ]
+      ],
+      "expand": {
+        "Stoke Chair": [
+          "The Stoke"
+        ],
+        "Stellar Chair": [
+          "Stellar"
+        ],
+        "Ripper Chair": [
+          "The Ripper"
+        ],
+        "Stoke Base to Revelation Lodge": [
+          "Revelation Gondola - Lower"
+        ],
+        "Revelation Lodge to Village Base": [
+          "Revelation Gondola - Upper"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.lifts-runs__table tr:has(td.run-name)",
@@ -58,7 +75,12 @@
       ],
       "unknown": [
         "run-status--standby"
-      ]
+      ],
+      "expand": {
+        "Ripper Connector": [
+          "The Ripper Connector"
+        ]
+      }
     }
   },
   "license": "Lifts & Grooming report, Revelstoke Mountain Resort (operator board)",

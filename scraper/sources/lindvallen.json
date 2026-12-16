@@ -4,26 +4,55 @@
   "scope": "Sälen, Dalarna, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["relation/17961542"],
+  "osmIDs": [
+    "relation/17961542"
+  ],
   "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/lindvallen/SimpleView/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.lpvliftlistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
       "name": "div.c-lpv-list__item-name",
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ],
+      "expand": {
+        "Orren 1": [
+          "Orren",
+          "Orren 1",
+          "Orren 2"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.lpvslopelistblock div.c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) li.c-lpv-list__item",
       "name": "div.c-lpv-list__item-name",
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ]
     }
   },
   "license": "Skistar Sälen – lift- och piststatus",

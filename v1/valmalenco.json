@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:57:29+00:00",
+  "validUntil": "2026-12-23T20:57:29+00:00",
   "source": {
     "name": "Valmalenco Bernina",
     "url": "https://cpsnetxml.feratel.com/cpsnet20/internet/?id=FINET,160,100,",
@@ -20,15 +20,15 @@
     "license": "Betreiberbericht (Feratel-cpsnet-Feed des Betreibers Valmalenco/F.A.B. S.r.l.)"
   },
   "counts": {
-    "open": 7,
+    "open": 6,
     "closed": 2,
     "unknown": 0,
-    "total": 9
+    "total": 8
   },
   "lifts": [
     {
       "id": "valmalenco-0",
-      "name": "A Snow Egle",
+      "name": "Snow Eagle",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,23 +36,23 @@
     },
     {
       "id": "valmalenco-1",
-      "name": "B Ascensore inclinato",
+      "name": "Pedrana - Barchi - Palù",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Standseilbahn"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-2",
-      "name": "C Pedrana-Barchi-Palu",
-      "status": "closed",
+      "name": "Alpe Palú - Cima Motta",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-3",
-      "name": "D Alpe Palu-Cima Motta",
+      "name": "Scerscen - Cima Motta",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,38 +60,30 @@
     },
     {
       "id": "valmalenco-4",
-      "name": "E Scercen-Cima Motta",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "4er Sesselbahn"
-    },
-    {
-      "id": "valmalenco-5",
-      "name": "F Del Dosso",
+      "name": "Del Dosso",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "2er Sesselbahn"
     },
     {
-      "id": "valmalenco-6",
-      "name": "G Baby Bernina - Tappeto",
+      "id": "valmalenco-5",
+      "name": "Baby Bernina",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "4er Sesselbahn"
+    },
+    {
+      "id": "valmalenco-6",
+      "name": "Bocchel del Torno",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "4er Sesselbahn"
     },
     {
       "id": "valmalenco-7",
-      "name": "H Bocchel del Torno",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "4er Sesselbahn"
-    },
-    {
-      "id": "valmalenco-8",
       "name": "L S.Antonio",
       "status": "closed",
       "reportedAt": null,
@@ -108,14 +100,14 @@
   "pistes": [
     {
       "id": "valmalenco-p0",
-      "name": "1 Nana Sasso Alto",
+      "name": "Nana Sasso Alto - Palù",
       "kind": "Piste schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p1",
-      "name": "1 Sasso Alto - Palu",
+      "name": "Sasso Alto - Palù",
       "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
@@ -124,12 +116,12 @@
       "id": "valmalenco-p2",
       "name": "1 Bocchel del Torno",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p3",
-      "name": "4 Thoeni",
+      "name": "Thoeni",
       "kind": "Piste schwer",
       "status": "closed",
       "reportedAt": null
@@ -157,21 +149,21 @@
     },
     {
       "id": "valmalenco-p7",
-      "name": "3 Barchi",
+      "name": "Barchi",
       "kind": "Piste mittel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p8",
-      "name": "3 Barchi",
+      "name": "Barchi",
       "kind": "Piste leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p9",
-      "name": "4 Prati Pedrana",
+      "name": "Prati Pedrana",
       "kind": "Piste mittel",
       "status": "closed",
       "reportedAt": null
@@ -199,14 +191,14 @@
     },
     {
       "id": "valmalenco-p13",
-      "name": "6 Primavera 1",
+      "name": "Primavera",
       "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p14",
-      "name": "6 Primavera 2",
+      "name": "Primavera II",
       "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
@@ -220,14 +212,14 @@
     },
     {
       "id": "valmalenco-p16",
-      "name": "6 Baby",
+      "name": "Baby",
       "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p17",
-      "name": "7 Plateau",
+      "name": "Plateau",
       "kind": "Piste mittel",
       "status": "open",
       "reportedAt": null
@@ -241,14 +233,14 @@
     },
     {
       "id": "valmalenco-p19",
-      "name": "13 Skiweg Ascensore",
+      "name": "Skiweg Ascensore",
       "kind": "Piste leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "valmalenco-p20",
-      "name": "13 Skiweg Alpe palu",
+      "name": "Skiweg Palù",
       "kind": "Piste schwer",
       "status": "open",
       "reportedAt": null
@@ -353,7 +345,7 @@
     },
     {
       "id": "valmalenco-p35",
-      "name": "XC Anello lago trail",
+      "name": "Anello Lago Palù",
       "kind": "Piste leicht-mittel",
       "status": "closed",
       "reportedAt": null

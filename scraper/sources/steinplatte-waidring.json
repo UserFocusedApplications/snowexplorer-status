@@ -1,59 +1,150 @@
 {
- "id": "steinplatte-waidring",
- "name": "Steinplatte Waidring",
- "scope": "Waidring, Tirol, Österreich (3-Länder-Freizeitarena Steinplatte-Winklmoosalm)",
- "country": "at",
- "timezone": "Europe/Vienna",
- "osmIDs": [
-  "way/342015824"
- ],
- "url": "https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html",
- "kind": "text",
- "headers": {
-  "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "pattern": "<div class=\"State_state__g150f\">.*?<p class=\"State_label__r20mr\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__x2fyk\">.*?<span>(?P<name>[^<]+)</span>",
-   "flags": "s",
-   "open": [
-    "Geöffnet"
-   ],
-   "closed": [
-    "Geschlossen"
-   ],
-   "unknown": [
-    "Voraussichtlich",
-    "geplant",
-    "Keine Angabe"
-   ]
+  "id": "steinplatte-waidring",
+  "name": "Steinplatte Waidring",
+  "scope": "Waidring, Tirol, Österreich (3-Länder-Freizeitarena Steinplatte-Winklmoosalm)",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/342015824"
+  ],
+  "url": "https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
   },
-  "pistes": {
-   "pattern": "<div class=\"State_state__dIY1y\">.*?<p class=\"State_label__opsqj\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__uRzSv\"><span>(?!Skiroute)(?P<name>[^<]+)</span>.*?<p class=\"Type_label__0MLqQ\">(?P<kind>[^<]+)",
-   "flags": "s",
-   "open": [
-    "Geöffnet"
-   ],
-   "closed": [
-    "Geschlossen"
-   ],
-   "unknown": [
-    "Voraussichtlich",
-    "geplant",
-    "Keine Angabe"
-   ]
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"State_state__g150f\">.*?<p class=\"State_label__r20mr\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__x2fyk\">.*?<span>(?P<name>[^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ],
+      "expand": {
+        "15-EUB Gondelbahn Steinplatte (Waidring)": [
+          "Steinplattenbahn"
+        ],
+        "6-SB Kammerkör": [
+          "Kammerkör"
+        ],
+        "6-SB Plattenkogel": [
+          "Plattenkogelbahn"
+        ],
+        "6-SB Bäreck": [
+          "Bäreckbahn"
+        ],
+        "8-SB Kapellen": [
+          "Kapellenbahn"
+        ],
+        "4-SB Mösern": [
+          "Mösernbahn"
+        ],
+        "4-SL Schwarzlofer": [
+          "Schwarzloferbahn"
+        ],
+        "4-SB Roßalm (Reit im Winkl)": [
+          "Roßalmbahn"
+        ],
+        "Schlepplift Roßalm (Reit im Winkl)": [
+          "Roßalmlift"
+        ],
+        "Schlepplift-Kurven-Lift (Reit im Winkl)": [
+          "Kurvenlift"
+        ],
+        "6-SB Scheibelberg (Reit im Winkl)": [
+          "Scheiblbergbahn"
+        ]
+      }
+    },
+    "pistes": {
+      "pattern": "<div class=\"State_state__dIY1y\">.*?<p class=\"State_label__opsqj\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__uRzSv\"><span>(?!Skiroute)(?P<name>[^<]+)</span>.*?<p class=\"Type_label__0MLqQ\">(?P<kind>[^<]+)",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ],
+      "expand": {
+        "Parkplatz (Nr. 1)": [
+          "1"
+        ],
+        "Stallenabfahrt (Nr. 2)": [
+          "2"
+        ],
+        "Kammerkör (Nr. 3)": [
+          "3"
+        ],
+        "Kammerkör (Nr. 4)": [
+          "4"
+        ],
+        "Kammerkör (Nr. 5)": [
+          "5"
+        ],
+        "Lärchenabfahrt (Nr. 6)": [
+          "6"
+        ],
+        "Südhang (Nr. 7)": [
+          "7"
+        ],
+        "Steinberg (Nr. 9)": [
+          "9"
+        ],
+        "Steinberg Abfahrt (Nr. 9A)": [
+          "9A"
+        ],
+        "Grünboden (Nr. 10)": [
+          "10"
+        ],
+        "Alte Rennstrecke (Nr. 11)": [
+          "11"
+        ],
+        "Möseralm (Nr. 12)": [
+          "12"
+        ],
+        "Rennstrecke (Nr. 13)": [
+          "13"
+        ],
+        "Schwarzlofer (Nr. 14)": [
+          "14"
+        ],
+        "Jägerhäusl (Nr. 15)": [
+          "15"
+        ],
+        "Hausergraben (Nr. 16)": [
+          "16"
+        ],
+        "Roßalm (Nr. 17)": [
+          "17"
+        ],
+        "Scheibelberg (Nr. 19)": [
+          "Scheiblberg"
+        ]
+      }
+    },
+    "updated": {
+      "selector": "div.Footer_footer__N9GOi",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+    },
+    "snow": {
+      "mountain": "(\\d{1,3})\\s*cm\\s+Schneehöhe\\s+Berg",
+      "valley": "(\\d{1,3})\\s*cm\\s+Schneehöhe\\s+Tal",
+      "new": "(\\d{1,3})\\s*cm\\s+Neuschnee"
+    }
   },
-  "updated": {
-   "selector": "div.Footer_footer__N9GOi",
-   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
-  },
-  "snow": {
-   "mountain": "(\\d{1,3})\\s*cm\\s+Schneehöhe\\s+Berg",
-   "valley": "(\\d{1,3})\\s*cm\\s+Schneehöhe\\s+Tal",
-   "new": "(\\d{1,3})\\s*cm\\s+Neuschnee"
-  }
- },
- "license": "Bergbahnen Steinplatte-Waidring GmbH – 3-Länder-Freizeitarena (3laenderfreizeitarena.com)",
- "notes": "Steinplatte Waidring (Tirol): die Betreiberseite https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html ist serverseitig gerendert (mco-Pistenstatus, Next.js) und führt das ganze verbundene Gebiet der 3-Länder-Freizeitarena: 14 Anlagen einschliesslich der Winklmoosalm-/Reit-im-Winkl-Bahnen (Roßalm, Scheibelberg, Winklmoosalmbahn) sowie 23 Pisteneinträge, davon 2 Skirouten, die per Regex-Lookahead im Namen ausgeschlossen werden -> 21 Pisten. Pisten-Typ aus Type_label (Leicht/Mittel/Schwer). Fußzeile 'Zuletzt aktualisiert am 14.12.2026 Uhr'. Queue way/342015824 zählt 15 OSM-Objekte, der Betreiber 14 Anlagen. zero_open_ok."
+  "license": "Bergbahnen Steinplatte-Waidring GmbH – 3-Länder-Freizeitarena (3laenderfreizeitarena.com)",
+  "notes": "Steinplatte Waidring (Tirol): die Betreiberseite https://www.3laenderfreizeitarena.com/de/bergbahn-steinplatte-waidring.html ist serverseitig gerendert (mco-Pistenstatus, Next.js) und führt das ganze verbundene Gebiet der 3-Länder-Freizeitarena: 14 Anlagen einschliesslich der Winklmoosalm-/Reit-im-Winkl-Bahnen (Roßalm, Scheibelberg, Winklmoosalmbahn) sowie 23 Pisteneinträge, davon 2 Skirouten, die per Regex-Lookahead im Namen ausgeschlossen werden -> 21 Pisten. Pisten-Typ aus Type_label (Leicht/Mittel/Schwer). Fußzeile 'Zuletzt aktualisiert am 14.12.2026 Uhr'. Queue way/342015824 zählt 15 OSM-Objekte, der Betreiber 14 Anlagen. zero_open_ok."
 }

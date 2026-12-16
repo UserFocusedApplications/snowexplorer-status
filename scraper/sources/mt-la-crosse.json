@@ -1,37 +1,48 @@
 {
- "id": "mt-la-crosse",
- "name": "Mt. La Crosse",
- "osmIDs": [
-  "way/817289254"
- ],
- "url": "https://mtlacrosse.com/trail-map-conditions/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "td:nth-of-type(2)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "Closed"
-   ],
-   "skip": "Trail",
-   "rows": "html > body > main > div:nth-of-type(3) > figure:nth-of-type(2) > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Mt. La Crosse — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://mtlacrosse.com/trail-map-conditions/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 26 Statuszeilen, 13 Namensüberdeckung mit OSM.",
- "allow_no_lifts": true
+  "id": "mt-la-crosse",
+  "name": "Mt. La Crosse",
+  "osmIDs": [
+    "way/817289254"
+  ],
+  "url": "https://mtlacrosse.com/trail-map-conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "pistes": {
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "skip": "Trail",
+      "rows": "html > body > main > div:nth-of-type(3) > figure:nth-of-type(2) > table tr",
+      "expand": {
+        "Aug’s Access": [
+          "Aug's Access"
+        ],
+        "Ahnna’s Dive": [
+          "Ahnna's Dive"
+        ],
+        "Area 23": [
+          "Area 23 Terrain Park"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mt. La Crosse — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://mtlacrosse.com/trail-map-conditions/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 26 Statuszeilen, 13 Namensüberdeckung mit OSM.",
+  "allow_no_lifts": true
 }

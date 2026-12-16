@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:57:11+00:00",
+  "validUntil": "2026-12-23T20:57:11+00:00",
   "source": {
     "name": "Tignes - Val d'Isère",
     "url": "https://www.tignes.net/wp-admin/admin-ajax.php?action=get_lumiplan_data_pistes&saison=hiver&station=all&type=details&lang=fr_FR",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "open": 0,
-    "closed": 2,
-    "unknown": 66,
-    "total": 68
+    "closed": 33,
+    "unknown": 36,
+    "total": 69
   },
   "lifts": [
     {
@@ -44,8 +44,8 @@
     },
     {
       "id": "tignes-val-disere-2",
-      "name": "TSD DE LA VANOISE - Télésiège débrayable",
-      "status": "closed",
+      "name": "Vanoise",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -60,7 +60,7 @@
     },
     {
       "id": "tignes-val-disere-4",
-      "name": "TC DE TOVIERE - Télécabine",
+      "name": "Tovière",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -68,8 +68,8 @@
     },
     {
       "id": "tignes-val-disere-5",
-      "name": "TSD DE FRESSE - Télésiège débrayable",
-      "status": "closed",
+      "name": "Fresse",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -84,7 +84,7 @@
     },
     {
       "id": "tignes-val-disere-7",
-      "name": "TSD TOMMEUSES - Télésiège débrayable",
+      "name": "Tommeuses",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "tignes-val-disere-8",
-      "name": "TS DU ROSSET - Télésiège",
+      "name": "Rosset",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "tignes-val-disere-9",
-      "name": "TSD DES TUFS - Télésiège",
+      "name": "Tufs",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -108,7 +108,7 @@
     },
     {
       "id": "tignes-val-disere-10",
-      "name": "TK DU LAVACHET - Téléski",
+      "name": "Lavachet",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -117,7 +117,7 @@
     {
       "id": "tignes-val-disere-11",
       "name": "TAPIS DU CENTRE - Tapis roulant",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -132,7 +132,7 @@
     },
     {
       "id": "tignes-val-disere-13",
-      "name": "TSD DU GRATTALU - Télésiège débrayable",
+      "name": "TSD6 Grattalu",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -140,7 +140,7 @@
     },
     {
       "id": "tignes-val-disere-14",
-      "name": "TSD DU TICHOT - Télésiège débrayable",
+      "name": "TSD6 Tichot",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -148,7 +148,7 @@
     },
     {
       "id": "tignes-val-disere-15",
-      "name": "TK DU CHARDONNET - Téléski",
+      "name": "TKD1 Chardonnet",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -156,7 +156,7 @@
     },
     {
       "id": "tignes-val-disere-16",
-      "name": "TK DU COL DU PALET - Téléski",
+      "name": "TKD1 Col du Palet",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -172,7 +172,7 @@
     },
     {
       "id": "tignes-val-disere-18",
-      "name": "TC BREVIERES - Télécabine",
+      "name": "TCD8 des Brévières",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -180,7 +180,7 @@
     },
     {
       "id": "tignes-val-disere-19",
-      "name": "TC DES BOISSES - Télécabine",
+      "name": "TCD10 des Boisses",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -188,7 +188,7 @@
     },
     {
       "id": "tignes-val-disere-20",
-      "name": "TS AIGUILLE PERCEE - Télésiège débrayable",
+      "name": "Aiguille Percée",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -196,7 +196,7 @@
     },
     {
       "id": "tignes-val-disere-21",
-      "name": "TSD AIGUILLE ROUGE - Télésiège débrayable",
+      "name": "TSD6 Aiguille Rouge",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -204,7 +204,7 @@
     },
     {
       "id": "tignes-val-disere-22",
-      "name": "TSD DES MERLES - Télésiège débrayable",
+      "name": "Merles",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -212,7 +212,7 @@
     },
     {
       "id": "tignes-val-disere-23",
-      "name": "TSD DE CHAUDANNES - Télésiège débrayable",
+      "name": "TSD6 Chaudannes",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -220,7 +220,7 @@
     },
     {
       "id": "tignes-val-disere-24",
-      "name": "TSD PALAFOUR - Télésiège débrayable",
+      "name": "Palafour",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -228,7 +228,7 @@
     },
     {
       "id": "tignes-val-disere-25",
-      "name": "TS DU GRAND HUIT - Télésiège",
+      "name": "Grand Huit",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -236,7 +236,7 @@
     },
     {
       "id": "tignes-val-disere-26",
-      "name": "TK PAREI - Téléski",
+      "name": "TKE Grande Parei",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -244,7 +244,7 @@
     },
     {
       "id": "tignes-val-disere-27",
-      "name": "TAPIS 1 TIGNES 1800 - Tapis roulant",
+      "name": "Tapis 1 Tignes 1800",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -260,7 +260,7 @@
     },
     {
       "id": "tignes-val-disere-29",
-      "name": "FIL NEIGE REPLAT - Télécorde",
+      "name": "Replat",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -277,39 +277,39 @@
     {
       "id": "tignes-val-disere-31",
       "name": "FUNIVAL - Funiculaire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-32",
-      "name": "TPH OLYMPIQUE - Téléphérique",
-      "status": "unknown",
+      "name": "Olympique",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-33",
-      "name": "TC DAILLE - Télécabine",
-      "status": "unknown",
+      "name": "Daille",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-34",
-      "name": "TSD BELLEVARDE - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Bellevarde Express",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-35",
-      "name": "TSD BORSAT - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Borsat",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -317,14 +317,14 @@
     {
       "id": "tignes-val-disere-36",
       "name": "TSD FONTAINE FROIDE - Télésiège débrayable",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-37",
-      "name": "TSD LOYES - Télésiège débrayable",
+      "name": "Loyes Express",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -332,31 +332,31 @@
     },
     {
       "id": "tignes-val-disere-38",
-      "name": "TSD MARMOTTES - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Marmottes Express",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-39",
-      "name": "TS GRAND PRE - Télésiège",
-      "status": "unknown",
+      "name": "Grand Pré",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-40",
-      "name": "TS MONT BLANC - Télésiège",
-      "status": "unknown",
+      "name": "Mont Blanc",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-41",
-      "name": "TK LANCHES - Téléski",
+      "name": "Lanches",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -364,48 +364,48 @@
     },
     {
       "id": "tignes-val-disere-42",
-      "name": "TK SLALOM - Téléski",
-      "status": "unknown",
+      "name": "Slalom",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-43",
-      "name": "TK SNOWPARK - Téléski",
-      "status": "unknown",
+      "name": "Snow Park",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-44",
-      "name": "TAPIS CARPE DIEM - Tapis roulant",
-      "status": "unknown",
+      "name": "Carpe Diem",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-45",
-      "name": "TPH FORNET - Téléphérique",
-      "status": "unknown",
+      "name": "Fornet",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-46",
-      "name": "TC VALLON - Télécabine",
-      "status": "unknown",
+      "name": "Vallon de l'Iseran",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-47",
-      "name": "TSD PYRAMIDES - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Pyramides",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -413,30 +413,30 @@
     {
       "id": "tignes-val-disere-48",
       "name": "TK SIGNAL - Téléski",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-49",
-      "name": "TSD CASCADE - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Cascade",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-50",
-      "name": "TS CEMA - Télésiège",
-      "status": "unknown",
+      "name": "Céma",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-51",
-      "name": "TK MONTETS - Téléski",
+      "name": "Montet",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -444,7 +444,7 @@
     },
     {
       "id": "tignes-val-disere-52",
-      "name": "TK PAYS DESERT - Téléski",
+      "name": "Pays Désert",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -452,55 +452,55 @@
     },
     {
       "id": "tignes-val-disere-53",
-      "name": "TC SOLAISE - Télécabine",
-      "status": "unknown",
+      "name": "Solaise",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-54",
-      "name": "TSD GLACIER - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Glacier",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-55",
-      "name": "TSD LAISINANT - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Laisinant",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-56",
-      "name": "TSD LEISSIERES - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Leissières",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-57",
-      "name": "TSD MADELEINE - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Madeleine Express",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-58",
-      "name": "TSD MANCHET - Télésiège débrayable",
-      "status": "unknown",
+      "name": "Manchet Express",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-59",
-      "name": "TS CUGNAI - Télésiège",
+      "name": "Cugnaï",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -508,31 +508,31 @@
     },
     {
       "id": "tignes-val-disere-60",
-      "name": "TS DATCHA - Télésiège",
-      "status": "unknown",
+      "name": "Datcha",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-61",
-      "name": "TS ROGONEY - Télésiège",
-      "status": "unknown",
+      "name": "Rogoney",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-62",
-      "name": "TS VILLAGE - Télésiège",
-      "status": "unknown",
+      "name": "Village",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-63",
-      "name": "TK 3000 - Téléski",
+      "name": "3000",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -540,8 +540,8 @@
     },
     {
       "id": "tignes-val-disere-64",
-      "name": "TK LEGETTAZ - Téléski",
-      "status": "unknown",
+      "name": "Legettaz",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -549,23 +549,31 @@
     {
       "id": "tignes-val-disere-65",
       "name": "TK SAVONETTE - Téléski",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-66",
-      "name": "TAPIS PIM PAM - Tapis roulant",
-      "status": "unknown",
+      "name": "Pim",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "tignes-val-disere-67",
-      "name": "TAPIS POUM - Tapis roulant",
-      "status": "unknown",
+      "name": "Pam",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "tignes-val-disere-68",
+      "name": "Poum",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -573,14 +581,14 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 21,
-    "unknown": 137,
+    "closed": 92,
+    "unknown": 66,
     "total": 158
   },
   "pistes": [
     {
       "id": "tignes-val-disere-p0",
-      "name": "CAIRN - Ski Alpin",
+      "name": "Cairn",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -589,306 +597,306 @@
       "id": "tignes-val-disere-p1",
       "name": "GENEPY. - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p2",
-      "name": "ISOLEE - Ski Alpin",
+      "name": "Isolée",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p3",
-      "name": "PRARIOND - Ski Alpin",
+      "name": "Prariond",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p4",
-      "name": "CIRSE - Ski Alpin",
+      "name": "Cirse",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p5",
-      "name": "DAHU - Ski Alpin",
+      "name": "Dahu",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p6",
-      "name": "DOUBLE M - Ski Alpin",
+      "name": "Double M",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p7",
-      "name": "EPENA - Ski Alpin",
+      "name": "Epena",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p8",
-      "name": "FACE. - Ski Alpin",
+      "name": "Face",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p9",
       "name": "GLACIER - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p10",
-      "name": "RABOTCH - Ski Alpin",
+      "name": "Rabotch",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p11",
-      "name": "RIMAYE - Ski Alpin",
+      "name": "Rimaye",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p12",
-      "name": "BOIU /ANIMAUX SUPER HEROS - Ski Alpin",
+      "name": "Boïu",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p13",
-      "name": "CAFO - Ski Alpin",
+      "name": "Cafo",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p14",
       "name": "DEPOT - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p15",
-      "name": "DIGUES - Ski Alpin",
+      "name": "Digues",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p16",
       "name": "LAVACHET - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p17",
-      "name": "PISTE DU CENTRE - Ski Alpin",
+      "name": "Centre",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p18",
-      "name": "BOLLIN - Ski Alpin",
+      "name": "Bollin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p19",
       "name": "CHARTREUX - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p20",
-      "name": "CREUX - Ski Alpin",
+      "name": "Creux",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p21",
-      "name": "EDELWEISS - Ski Alpin",
+      "name": "Edelweiss",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p22",
-      "name": "PISTE HENRI - Ski Alpin",
+      "name": "Henri",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p23",
       "name": "ROSSET - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p24",
-      "name": "VIOLETTES - Ski Alpin",
+      "name": "Violettes",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p25",
-      "name": "ROCS - Ski Alpin",
+      "name": "Rocs",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p26",
-      "name": "ASTER - Ski Alpin",
+      "name": "Asters",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p27",
-      "name": "CAMPANULES - Ski Alpin",
+      "name": "Campanules",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p28",
-      "name": "COMBE FOLLE - Ski Alpin",
+      "name": "Combe Folle",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p29",
-      "name": "CRETES - Ski Alpin",
+      "name": "Crêtes",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p30",
-      "name": "CROCUS - Ski Alpin",
+      "name": "Crocus",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p31",
-      "name": "ENVERS CAMPANULES - Ski Alpin",
+      "name": "Envers de Campanules",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p32",
-      "name": "JOHAN CLAREY - Ski Alpin",
+      "name": "Johan Clarey",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p33",
-      "name": "PAQUERETTES - Ski Alpin",
+      "name": "Pâquerettes",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p34",
       "name": "BALMES - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p35",
-      "name": "CARLINE - Ski Alpin",
+      "name": "Carline",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p36",
-      "name": "GRATTALU - Ski Alpin",
+      "name": "Grattalu",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p37",
-      "name": "LAC - Ski Alpin",
+      "name": "Lac",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p38",
-      "name": "PREMOU - Ski Alpin",
+      "name": "Prémou",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p39",
-      "name": "SIGNAL - Ski Alpin",
+      "name": "Signal",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p40",
-      "name": "LE MUR - Ski Alpin",
+      "name": "Mur",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p41",
       "name": "MERLES - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p42",
-      "name": "G.CHICHERIT - Ski Alpin",
+      "name": "Guerlain Chicherit",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p43",
-      "name": "GOLF - Ski Alpin",
+      "name": "Golf",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p44",
-      "name": "PRAMECOU - Ski Alpin",
+      "name": "Pramecou",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -897,245 +905,245 @@
       "id": "tignes-val-disere-p45",
       "name": "BUIS - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p46",
       "name": "MYRTILLES - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p47",
-      "name": "PITOTS - Ski Alpin",
+      "name": "Pitots",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p48",
-      "name": "AIRELLES - Ski Alpin",
+      "name": "Airelles",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p49",
       "name": "ANEMONE - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p50",
-      "name": "BEAUPLAN - Ski Alpin",
+      "name": "Beau Plan",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p51",
-      "name": "BEC ROUGE - Ski Alpin",
+      "name": "Bec Rouge",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p52",
       "name": "BERGERIE - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p53",
-      "name": "BRUYERES - Ski Alpin",
+      "name": "Bruyères",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p54",
-      "name": "COLCHIQUE - Ski Alpin",
+      "name": "Colchique",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p55",
-      "name": "COMBE - Ski Alpin",
+      "name": "Combe",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p56",
-      "name": "CORNICHE - Ski Alpin",
+      "name": "Corniche",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p57",
-      "name": "GENTIANE - Ski Alpin",
+      "name": "Gentiane",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p58",
-      "name": "JOUBARBE - Ski Alpin",
+      "name": "Joubarbe",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p59",
-      "name": "LES ALMES - Ski Alpin",
+      "name": "Almes",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p60",
-      "name": "LYS - Ski Alpin",
+      "name": "Lys",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p61",
-      "name": "PERCE NEIGE - Ski Alpin",
+      "name": "Perce-Neige",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p62",
-      "name": "PETIT COL - Ski Alpin",
+      "name": "Petit Col",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p63",
-      "name": "PONEY - Ski Alpin",
+      "name": "Poney",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p64",
-      "name": "RHODODENDRON - Ski Alpin",
+      "name": "Rhododendron",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p65",
-      "name": "AIGLE - Ski Alpin",
+      "name": "Aigle",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p66",
-      "name": "ANCOLIE - Ski Alpin",
+      "name": "Ancolie",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p67",
-      "name": "ARCOSSES - Ski Alpin",
+      "name": "Arcosses",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p68",
-      "name": "BLEUETS - Ski Alpin",
+      "name": "Bleuets",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p69",
-      "name": "CHARDONS - Ski Alpin",
+      "name": "Chardons",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p70",
-      "name": "CYCLAMEN - Ski Alpin",
+      "name": "Cyclamen",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p71",
       "name": "MELEZES - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p72",
-      "name": "MYOSOTIS - Ski Alpin",
+      "name": "Myosotis",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p73",
-      "name": "PAVOTS - Ski Alpin",
+      "name": "Pavot",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p74",
-      "name": "EPILOBE - Ski Alpin",
+      "name": "Epilobes",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p75",
-      "name": "OEILLET - Ski Alpin",
+      "name": "Œillet",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p76",
       "name": "PISTE AIGUILLE PERCEE - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p77",
-      "name": "PRIMEVERES - Ski Alpin",
+      "name": "Primevères",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p78",
-      "name": "SACHE - Ski Alpin",
+      "name": "Sache",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p79",
-      "name": "SILENE - Ski Alpin",
+      "name": "Silène",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1175,28 +1183,28 @@
     },
     {
       "id": "tignes-val-disere-p85",
-      "name": "VERTE - Ski Alpin",
+      "name": "Verte",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p86",
-      "name": "3J - Ski Alpin",
+      "name": "3J",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p87",
-      "name": "CLUB DES SPORTS - Ski Alpin",
+      "name": "Club des Sports",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p88",
-      "name": "COLLET - Ski Alpin",
+      "name": "Collet",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1210,7 +1218,7 @@
     },
     {
       "id": "tignes-val-disere-p90",
-      "name": "DIEBOLD Bas - Ski Alpin",
+      "name": "Diebold",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1224,35 +1232,35 @@
     },
     {
       "id": "tignes-val-disere-p92",
-      "name": "LES TINES - Ski Alpin",
+      "name": "Les Tines",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p93",
-      "name": "MOUTONS - Ski Alpin",
+      "name": "Moutons",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p94",
-      "name": "FONTAINE FROIDE - Ski Alpin",
+      "name": "Fontaine Froide",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p95",
-      "name": "G - Ski Alpin",
+      "name": "G",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p96",
-      "name": "JOSERAY - Ski Alpin",
+      "name": "Joseray",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1266,7 +1274,7 @@
     },
     {
       "id": "tignes-val-disere-p98",
-      "name": "OK bas - Ski Alpin",
+      "name": "OK",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1280,7 +1288,7 @@
     },
     {
       "id": "tignes-val-disere-p100",
-      "name": "ORANGE bas - Ski Alpin",
+      "name": "Orange",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1294,28 +1302,28 @@
     },
     {
       "id": "tignes-val-disere-p102",
-      "name": "RAYE - Ski Alpin",
+      "name": "Raye",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p103",
-      "name": "SANTONS - Ski Alpin",
+      "name": "Santons",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p104",
-      "name": "EPAULE CHARVET - Ski Alpin",
+      "name": "Épaule du Charvet",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p105",
-      "name": "FACE - Ski Alpin",
+      "name": "Face de Bellevarde",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1329,35 +1337,35 @@
     },
     {
       "id": "tignes-val-disere-p107",
-      "name": "AROLLAY - Ski Alpin",
+      "name": "Arollay",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p108",
-      "name": "COL - Ski Alpin",
+      "name": "Col",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p109",
-      "name": "ISERANE - Ski Alpin",
+      "name": "Isérane",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p110",
-      "name": "PONT ABATTE - Ski Alpin",
+      "name": "Pont Abatte",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p111",
-      "name": "PRE CHEMIN - Ski Alpin",
+      "name": "Pré Chemin",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1371,63 +1379,63 @@
     },
     {
       "id": "tignes-val-disere-p113",
-      "name": "VALLON - Ski Alpin",
+      "name": "Vallon",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p114",
-      "name": "MANGARD - Ski Alpin",
+      "name": "Mangard",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p115",
-      "name": "PETIT BOIS - Ski Alpin",
+      "name": "Petit Bois",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p116",
-      "name": "TABLE ORIENTATION - Ski Alpin",
+      "name": "Table d'Orientation",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p117",
-      "name": "FORET - Ski Alpin",
+      "name": "Forêt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p118",
-      "name": "SIGNAL - Ski Alpin",
+      "name": "Signal",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p119",
-      "name": "TUNNEL - Ski Alpin",
+      "name": "Tunnel",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p120",
-      "name": "LAC CEMA - Ski Alpin",
+      "name": "Lac Céma",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p121",
-      "name": "AIGUILLE PERS - Ski Alpin",
+      "name": "Aiguille Pers",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -1455,14 +1463,14 @@
     },
     {
       "id": "tignes-val-disere-p125",
-      "name": "PISAILLAS - Ski Alpin",
+      "name": "Pissaillas",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p126",
-      "name": "TRAV.DES ARSES - Ski Alpin",
+      "name": "Traversée des Arses",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1483,7 +1491,7 @@
     },
     {
       "id": "tignes-val-disere-p129",
-      "name": "MORAINE - Ski Alpin",
+      "name": "Moraine",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1497,14 +1505,14 @@
     },
     {
       "id": "tignes-val-disere-p131",
-      "name": "MADELEINE - Ski Alpin",
+      "name": "Madeleine",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p132",
-      "name": "SAVONNETTE - Ski Alpin",
+      "name": "Savonnette",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1525,7 +1533,7 @@
     },
     {
       "id": "tignes-val-disere-p135",
-      "name": "COL MADELEINE - Ski Alpin",
+      "name": "Col de la Madeleine",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1539,14 +1547,14 @@
     },
     {
       "id": "tignes-val-disere-p137",
-      "name": "LA FOURCHE - Ski Alpin",
+      "name": "Fourche",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p138",
-      "name": "LAC PARC A MOUTONS - Ski Alpin",
+      "name": "Lac/Parc à Moutons",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1560,49 +1568,49 @@
     },
     {
       "id": "tignes-val-disere-p140",
-      "name": "MARAIS - Ski Alpin",
+      "name": "Marais",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p141",
-      "name": "PLAN MILLET - Ski Alpin",
+      "name": "Plan Milet",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p142",
-      "name": "ST JACQUES - Ski Alpin",
+      "name": "St.Jacques",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p143",
-      "name": "TR DU LAISINANT - Ski Alpin",
+      "name": "Traversée du Laisinant",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p144",
-      "name": "TRAVERSEE DU ROGONEY - Ski Alpin",
+      "name": "Traversée du Rogoney",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p145",
-      "name": "AIGLON - Ski Alpin",
+      "name": "Aiglon",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p146",
-      "name": "ARCELLE - Ski Alpin",
+      "name": "Arcelle",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1616,35 +1624,35 @@
     },
     {
       "id": "tignes-val-disere-p148",
-      "name": "GERMAIN MATTIS - Ski Alpin",
+      "name": "Germain Mattis",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p149",
-      "name": "L - Ski Alpin",
+      "name": "Piste L",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p150",
-      "name": "M - Ski Alpin",
+      "name": "Piste M",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p151",
-      "name": "PLAN - Ski Alpin",
+      "name": "Le Plan",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p152",
-      "name": "ROUTE DU COL - Ski Alpin",
+      "name": "Route du Col",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
@@ -1658,28 +1666,28 @@
     },
     {
       "id": "tignes-val-disere-p154",
-      "name": "COMBE MARTIN - Ski Alpin",
+      "name": "Combe Martin",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p155",
-      "name": "MARMOTTONS - Ski Alpin",
+      "name": "Marmottons",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p156",
-      "name": "RHONE ALPES - Ski Alpin",
+      "name": "Rhône-Alpes",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "tignes-val-disere-p157",
-      "name": "S - Ski Alpin",
+      "name": "Piste S",
       "kind": null,
       "status": "unknown",
       "reportedAt": null

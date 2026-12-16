@@ -1,68 +1,142 @@
 {
- "id": "skigebiet-diedamskopf",
- "name": "Skigebiet Diedamskopf",
- "osmIDs": [
-  "relation/4815928"
- ],
- "url": "https://winter.intermaps.com/diedamskopf/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "skigebiet-diedamskopf",
+  "name": "Skigebiet Diedamskopf",
+  "osmIDs": [
+    "relation/4815928"
+  ],
+  "url": "https://winter.intermaps.com/diedamskopf/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Skigebiet Diedamskopf — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget winter.intermaps.com/diedamskopf/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 9 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "C Breitenalpbahn": [
+          "Breitenalpbahn"
+        ],
+        "D Plateaulift": [
+          "Plateaulift"
+        ],
+        "F Krüzlelift": [
+          "Krüzlelift"
+        ],
+        "G Ahornlift": [
+          "Ahornlift"
+        ],
+        "E Panoramabahn": [
+          "Panoramabahn"
+        ]
+      },
+      "skip": "^(?:J\\ Förderband\\ in\\ Au)$"
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "1a Oberdiedams": [
+          "Oberdiedams"
+        ],
+        "2 Steilhang": [
+          "Steilhang"
+        ],
+        "5 Die Beste 5": [
+          "Die Beste"
+        ],
+        "6 Familienabfahrt": [
+          "Familienabfahrt"
+        ],
+        "7 Panoramapiste": [
+          "Panoramapiste"
+        ],
+        "8 Plateau": [
+          "Plateau"
+        ],
+        "9 Oberfelle": [
+          "Oberfelle"
+        ],
+        "11 Trainingspiste": [
+          "Trainingspiste"
+        ],
+        "17 Breitenalpe": [
+          "Breitenalpe"
+        ],
+        "20 Mitteldiedams": [
+          "Mitteldiedams"
+        ],
+        "20a Südhang": [
+          "Südhang"
+        ],
+        "19 Sunnagehr": [
+          "Sunnagehr"
+        ],
+        "21 Waldabfahrt": [
+          "Waldabfahrt"
+        ],
+        "3a Zur Aussicht": [
+          "Zur Aussicht"
+        ],
+        "3 BoarderparK": [
+          "Boarderpark"
+        ],
+        "9a Skiweg Krüzle": [
+          "Skiweg Krüzle"
+        ],
+        "22 Unterdiedams Talabfahrt": [
+          "Unterdiedams Talabfahrt"
+        ],
+        "3 Bucklpiste": [
+          "3 Buckelpiste"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Skigebiet Diedamskopf — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget winter.intermaps.com/diedamskopf/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 9 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
 }

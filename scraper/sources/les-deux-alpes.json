@@ -4,7 +4,9 @@
   "scope": "Isère, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/45146739"],
+  "osmIDs": [
+    "way/45146739"
+  ],
   "url": "https://live.aten-altitude.com/2alpes/index.php?lang=fr",
   "kind": "html",
   "headers": {
@@ -17,18 +19,186 @@
     },
     "lifts": {
       "rows": "div.zoneRemontee div.secteurDetail",
-      "name": ["span.secteurDetailTitle", "text"],
-      "status": ["div.secteurDetail3 img", "@src"],
-      "open": ["statuts/o.png"],
-      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/p.png"],
-      "skip": "Grotte de glace"
+      "name": [
+        "span.secteurDetailTitle",
+        "text"
+      ],
+      "status": [
+        "div.secteurDetail3 img",
+        "@src"
+      ],
+      "open": [
+        "statuts/o.png"
+      ],
+      "closed": [
+        "statuts/f.png",
+        "statuts/m.png",
+        "statuts/n.png",
+        "statuts/p.png"
+      ],
+      "skip": "(?:Grotte de glace)|^(?:Ascenceur\\ Incliné)$",
+      "expand": {
+        "TC Venosc": [
+          "Venosc"
+        ],
+        "TK Gentianes": [
+          "Gentianes"
+        ],
+        "TK Lutins": [
+          "Lutins"
+        ],
+        "TK Orée des Pistes": [
+          "Orée des pistes"
+        ],
+        "TSF Petite Aiguille": [
+          "Petite Aiguille"
+        ],
+        "Tapis Bosquets": [
+          "Bosquet"
+        ],
+        "Tapis Coolidge": [
+          "Coolidge"
+        ],
+        "TC Super Venosc": [
+          "Super Venosc"
+        ],
+        "TMX Vallée Blanche": [
+          "Vallée Blanche"
+        ],
+        "TSF La Côte": [
+          "Côte"
+        ],
+        "TSF Mont de Lans": [
+          "Mont-de-Lans"
+        ],
+        "TK Séa": [
+          "Séa"
+        ],
+        "TMX Belle Etoile": [
+          "Belle Étoile"
+        ],
+        "TSD Village": [
+          "Village 1800"
+        ],
+        "TSF Thuit-Crêtes": [
+          "Thuit Crêtes"
+        ],
+        "Tapis de la Voûte": [
+          "Voûte"
+        ],
+        "TMX diable": [
+          "Diable"
+        ],
+        "TSD Crêtes": [
+          "Crêtes"
+        ],
+        "TSF Super Diable": [
+          "Super Diable"
+        ],
+        "TC Pierre Grosse": [
+          "Pierre Grosse"
+        ],
+        "TSD Fée": [
+          "Fée"
+        ],
+        "TSF Sautet": [
+          "Sautet"
+        ],
+        "Jandri Tronçon 1": [
+          "Jandri I"
+        ],
+        "TSD Bellecombe": [
+          "Bellecombe"
+        ],
+        "Tapis Express 2600": [
+          "Express"
+        ],
+        "Tapis du Grand Plan": [
+          "Grand Plan"
+        ],
+        "TK Envers": [
+          "Envers"
+        ],
+        "TSD Toura": [
+          "Toura"
+        ],
+        "Jandri Tronçon 2": [
+          "Jandri II"
+        ],
+        "TK Puy Salié 1": [
+          "Puy Salié 1"
+        ],
+        "TK Puy Salié 2": [
+          "Puy Salié 2"
+        ],
+        "TSD Signal": [
+          "Signal"
+        ],
+        "Tapis de 3200": [
+          "3200"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.zonePiste div.secteurDetail",
-      "name": ["span.secteurDetailTitle", "text"],
-      "status": ["div.secteurDetail3 img", "@src"],
-      "open": ["statuts/o.png"],
-      "closed": ["statuts/f.png", "statuts/m.png", "statuts/n.png", "statuts/p.png"]
+      "name": [
+        "span.secteurDetailTitle",
+        "text"
+      ],
+      "status": [
+        "div.secteurDetail3 img",
+        "@src"
+      ],
+      "open": [
+        "statuts/o.png"
+      ],
+      "closed": [
+        "statuts/f.png",
+        "statuts/m.png",
+        "statuts/n.png",
+        "statuts/p.png"
+      ],
+      "expand": {
+        "Accès 1800": [
+          "Acces Village"
+        ],
+        "Accès 2 Alpes": [
+          "Accès 2 Alpes 1800"
+        ],
+        "Accès Sagnes": [
+          "Sagnes"
+        ],
+        "Accès Toura": [
+          "Accès Toura 2600"
+        ],
+        "Aiguilles Rouges": [
+          "Aiguile rouge"
+        ],
+        "Accès Funiculaire": [
+          "Funiculaire 1"
+        ],
+        "Dôme Nord": [
+          "Dôme"
+        ],
+        "La balade du Jandri": [
+          "Balade du Jandri"
+        ],
+        "Les whoops du Jandri": [
+          "Woops du Jandri"
+        ],
+        "Lac Mantel": [
+          "Mantel"
+        ],
+        "Boarder Cross": [
+          "Border Cross"
+        ],
+        "Ski de rando Vallée Blanche 1": [
+          "Vallée Blanche 1"
+        ],
+        "Ski de rando Vallée Blanche 2": [
+          "Vallée Blanche 2"
+        ]
+      }
     }
   },
   "license": "SATA Les 2 Alpes — report « Informations neige » ATEN (live.aten-altitude.com), embedded as an iframe on les2alpes.com/hiver/live/etat-des-pistes-en-live/",

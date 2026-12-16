@@ -44,7 +44,15 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "TC ROSIERES": [
+          "Cernix"
+        ],
+        "TELECORDE LUTINS": [
+          "Lutins"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.card-content:has(img.img_type[src*='DOWNHILL_SKIING_']) div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
@@ -72,7 +80,15 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "ECUREUILS": [
+          "Écureuil"
+        ],
+        "PLANAY": [
+          "Le Planay"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – rapport de la station",

@@ -16,19 +16,65 @@
   "extract": {
     "lifts": {
       "rows": "li.sierra_lift",
-      "name": ["h4.lift-title", "text"],
-      "status": ["p.sierra-status-badge", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "standby", "on hold", "coming soon"]
+      "name": [
+        "h4.lift-title",
+        "text"
+      ],
+      "status": [
+        "p.sierra-status-badge",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "standby",
+        "on hold",
+        "coming soon"
+      ],
+      "expand": {
+        "Thunder Gulch Carpet (Ski/Ride School Only)": [
+          "Thunder Gulch Magic Carpet"
+        ],
+        "Slider Carpet": [
+          "Slider Magic Carpet"
+        ],
+        "Wild Mountain Carpet (Ski/Ride School Only)": [
+          "Wild Mountain Magic Carpet"
+        ]
+      }
     },
     "pistes": {
       "rows": "li.sierra_trail",
-      "name": ["h4", "text"],
-      "status": ["p.sierra-status-badge", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "standby", "on hold", "coming soon"]
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        "p.sierra-status-badge",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "standby",
+        "on hold",
+        "coming soon"
+      ],
+      "expand": {
+        "Preacher’s Passion": [
+          "Preacher's Passion"
+        ]
+      }
     }
   },
   "license": "Lifts + Trails, Sierra-at-Tahoe (Betreiberbericht)",

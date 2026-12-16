@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:52:15+00:00",
+  "validUntil": "2026-12-23T20:52:15+00:00",
   "source": {
     "name": "Gresse-en-Vercors",
     "url": "https://gresse-en-vercors.fr/ouverture-des-pistes-ski-alpin-hauteur-de-neige/",
@@ -20,14 +20,22 @@
     "license": "Mairie de Gresse-en-Vercors / Domaine skiable Gresse-en-Vercors – Betreiberbericht"
   },
   "counts": {
-    "open": 0,
+    "open": 1,
     "closed": 10,
     "unknown": 0,
-    "total": 10
+    "total": 11
   },
   "lifts": [
     {
       "id": "gresse-en-vercors-0",
+      "name": "APPAREILS TK/TS",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "gresse-en-vercors-1",
       "name": "Tapis L’Age de Glace",
       "status": "closed",
       "reportedAt": null,
@@ -35,16 +43,8 @@
       "liftType": null
     },
     {
-      "id": "gresse-en-vercors-1",
-      "name": "TK Bessard I",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "gresse-en-vercors-2",
-      "name": "TK Bessard II",
+      "name": "Bessards 1",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "gresse-en-vercors-3",
-      "name": "TS Blanchon",
+      "name": "Bessards 2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "gresse-en-vercors-4",
-      "name": "TK Pras I",
+      "name": "Blanchon",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "gresse-en-vercors-5",
-      "name": "TK Pras II",
+      "name": "Pras 1",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "gresse-en-vercors-6",
-      "name": "TK Pierre Blanche",
+      "name": "Pras 2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "gresse-en-vercors-7",
-      "name": "TK Pré Levé",
+      "name": "Pierre Blanche",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "gresse-en-vercors-8",
-      "name": "TK Blavet",
+      "name": "Pré Levé",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,15 @@
     },
     {
       "id": "gresse-en-vercors-9",
-      "name": "TK Alleyrons",
+      "name": "Blavet",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "gresse-en-vercors-10",
+      "name": "Alleyrons",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -144,14 +152,14 @@
     },
     {
       "id": "gresse-en-vercors-p4",
-      "name": "Les Faisans",
+      "name": "Faisans",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gresse-en-vercors-p5",
-      "name": "Les Coteilles",
+      "name": "Les Cotilles",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -200,21 +208,21 @@
     },
     {
       "id": "gresse-en-vercors-p12",
-      "name": "L’Olagnière",
+      "name": "L'Olagnière",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gresse-en-vercors-p13",
-      "name": "Le Cerf",
+      "name": "Cerf",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gresse-en-vercors-p14",
-      "name": "Les marmottes",
+      "name": "Marmottes",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -263,7 +271,7 @@
     },
     {
       "id": "gresse-en-vercors-p21",
-      "name": "Le piochannet",
+      "name": "Piochanet",
       "kind": null,
       "status": "closed",
       "reportedAt": null

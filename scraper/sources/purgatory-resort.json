@@ -4,29 +4,172 @@
   "scope": "Colorado, USA — Durango (San Juan Mountains)",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/529997955"],
+  "osmIDs": [
+    "way/529997955"
+  ],
   "url": "https://www.purgatory.ski/mountain/weather-conditions-webcams/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "ul.m-lifts-list:not(.m-terrain-list) > li",
-      "name": ["h3.m-lift-header", "text"],
-      "status": ["div.m-status", "text"],
-      "kind": ["img", "@alt"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "open as needed"]
+      "name": [
+        "h3.m-lift-header",
+        "text"
+      ],
+      "status": [
+        "div.m-status",
+        "text"
+      ],
+      "kind": [
+        "img",
+        "@alt"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "open as needed"
+      ],
+      "expand": {
+        "Purgatory Express #1": [
+          "Purgatory Village Express #1"
+        ],
+        "Engineer Double #2": [
+          "Engineer Lift #2"
+        ],
+        "Twilight Double #4": [
+          "Twilight Lift #4"
+        ],
+        "Grizzly Double #5": [
+          "Grizzly Lift #5"
+        ],
+        "Needles Triple #6": [
+          "Needles Lift #6"
+        ],
+        "Graduate Triple #7": [
+          "Graduate Lift #7"
+        ],
+        "Columbine Triple #9": [
+          "Columbine Lift #9"
+        ]
+      }
     },
     "pistes": {
       "rows": "ul.m-lifts-and-trails li.m-filter-target",
-      "name": ["h4", "text"],
-      "status": ["div.m-lifts-and-trails-meta div.m-status", "text"],
-      "kind": ["h4", "@class", "m-status-(double-black|double-blue|green|blue|black)"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "open as needed"]
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        "div.m-lifts-and-trails-meta div.m-status",
+        "text"
+      ],
+      "kind": [
+        "h4",
+        "@class",
+        "m-status-(double-black|double-blue|green|blue|black)"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "open as needed"
+      ],
+      "expand": {
+        "Tinker’s Dam": [
+          "Tinker's Dam"
+        ],
+        "Mark’s Park": [
+          "Mark's Park"
+        ],
+        "666 (formerly No Mercy)": [
+          "666"
+        ],
+        "Gelande": [
+          "Gelande Dead End"
+        ],
+        "The Bank": [
+          "Bank"
+        ],
+        "Sa’s Psyche": [
+          "Sa's Psyche"
+        ],
+        "Ambassadors Glade": [
+          "Ambassador's Glade"
+        ],
+        "Li’l Toot": [
+          "Lil' Toot"
+        ],
+        "Virgil’s Traverse": [
+          "Virgil's Traverse"
+        ],
+        "Deadspike": [
+          "Dead Spike"
+        ],
+        "Crazy Joe’s": [
+          "Crazy Joe's"
+        ],
+        "Yote’s Chute": [
+          "Yote's Chute"
+        ],
+        "Chet’s": [
+          "Chet's"
+        ],
+        "Cathedral Tree Way": [
+          "Cathedral Treeway"
+        ],
+        "Joan’s Jubilee": [
+          "Joan's Jubilee"
+        ],
+        "Sally’s Run": [
+          "Sally's Run"
+        ],
+        "Vincent’s": [
+          "Vincent's"
+        ],
+        "Blackburn’s Bash": [
+          "Blackburn's Bash"
+        ],
+        "Boudreaux’s": [
+          "Boudreaux's"
+        ],
+        "Elliott’s": [
+          "Elliott's"
+        ],
+        "Hoody’s": [
+          "Hoody's"
+        ],
+        "James’ Gang": [
+          "James' Gang"
+        ],
+        "Kim Kim": [
+          "Kim-Kim"
+        ],
+        "Ray’s Ridge": [
+          "Ray's Ridge"
+        ],
+        "Bottom’s Chute": [
+          "Bottom's Chute"
+        ],
+        "Dirty’s Secret": [
+          "Dirty's Secret"
+        ],
+        "McCormack’s Maze": [
+          "McCormarck's Maze"
+        ]
+      }
     }
   },
   "license": "Purgatory Resort's own Weather, Conditions & Webcams report",

@@ -1,67 +1,68 @@
 {
- "id": "manganui-ski-area",
- "name": "Manganui Ski Area",
- "osmIDs": [
-  "way/771486100"
- ],
- "url": "https://www.snow.nz/area/nz/ruapehu/manganui/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text",
-    "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
-   ],
-   "status": [
-    "div.align-middle.grid-x",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "a.accordion-title"
-  }
- },
- "zero_open_ok": true,
- "license": "Manganui Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.snow.nz/area/nz/ruapehu/manganui/. 4 Statuszeilen, 2 Namensueberdeckung."
+  "id": "manganui-ski-area",
+  "name": "Manganui Ski Area",
+  "osmIDs": [
+    "way/771486100"
+  ],
+  "url": "https://www.snow.nz/area/nz/ruapehu/manganui/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text",
+        "(?i)^(.+?)\\s*(?:open|opened|offen|geoffnet|aperto|aperta|ouvert|ouverte|abierto|abierta|otvorene|oppet|oppen|apen|avoin|green|gruen|closed|close|geschlossen|chiuso|chiusa|ferme|fermee|cerrado|cerrada|zatvorene|stangd|stangt|stengt|suljettu|kiinni|red|rot)\\s*$"
+      ],
+      "status": [
+        "div.align-middle.grid-x",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "a.accordion-title",
+      "skip": "^(?:Ticket\\ Office/Snack\\ Shop)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Manganui Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.snow.nz/area/nz/ruapehu/manganui/. 4 Statuszeilen, 2 Namensueberdeckung."
 }

@@ -15,8 +15,29 @@
   "extract": {
     "lifts": {
       "pattern": "\\.(?P<name>Heliodrom|K1|BX1|BX2|Vucko|Sestosjed|Kotlovi|Dvosjed)\\s*\\{\\s*color:\\s*(?P<status>#[0-9A-Fa-f]{6});\\s*\\}",
-      "open": ["#82CD33"],
-      "closed": ["#75818c"]
+      "open": [
+        "#82CD33"
+      ],
+      "closed": [
+        "#75818c"
+      ],
+      "expand": {
+        "BX1": [
+          "BX-1"
+        ],
+        "BX2": [
+          "BX-2"
+        ],
+        "K1": [
+          "K1 - Koljevka"
+        ],
+        "Sestosjed": [
+          "Šestosjed (Babin Do - Opservatorij)"
+        ],
+        "Vucko": [
+          "Četvorosjed/Vučko (BY)"
+        ]
+      }
     },
     "snow": false
   },

@@ -4,29 +4,105 @@
   "scope": "Los Molles, Malargüe, Mendoza, Argentinien",
   "country": "ar",
   "timezone": "America/Argentina/Buenos_Aires",
-  "osmIDs": ["way/934103782"],
+  "osmIDs": [
+    "way/934103782"
+  ],
   "url": "https://laslenas.com/estado-pistas/medios/",
   "pistes_url": "https://laslenas.com/estado-pistas/",
   "kind": "html",
-  "headers": { "Accept-Language": "es-AR,es;q=0.9,en;q=0.4" },
+  "headers": {
+    "Accept-Language": "es-AR,es;q=0.9,en;q=0.4"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.medios__row",
-      "name": ["div.medio__row--medio", "text"],
-      "status": ["div.medio__row--estado img", "@src"],
-      "open": ["estado_abierta"],
-      "closed": ["estado_cerrada"],
-      "unknown": ["caution"]
+      "name": [
+        "div.medio__row--medio",
+        "text"
+      ],
+      "status": [
+        "div.medio__row--estado img",
+        "@src"
+      ],
+      "open": [
+        "estado_abierta"
+      ],
+      "closed": [
+        "estado_cerrada"
+      ],
+      "unknown": [
+        "caution"
+      ],
+      "expand": {
+        "Tk Iris": [
+          "Iris"
+        ],
+        "Ts Marte": [
+          "Marte"
+        ],
+        "Ts Neptuno": [
+          "Neptuno"
+        ],
+        "Tk Eros I": [
+          "Eros I"
+        ],
+        "Ts Venus": [
+          "Venus"
+        ],
+        "Tk Eros II": [
+          "Eros II"
+        ],
+        "Ts Caris": [
+          "Caris"
+        ],
+        "Ts Vesta": [
+          "Vesta"
+        ],
+        "Tk Urano": [
+          "Urano"
+        ],
+        "Ts Vulcano": [
+          "Vulcano"
+        ],
+        "Tk Venus II": [
+          "Venus II"
+        ]
+      },
+      "skip": "^(?:Magic\\ Carpet)$"
     },
     "pistes": {
       "rows": "div.sector__row",
-      "name": ["div.sector__row--pista", "text"],
-      "status": ["div.sector__row--estado img", "@src"],
-      "kind": ["div.sector__row--pista img", "@src", "assets/images/estado_([a-z]+)\\.svg"],
-      "open": ["estado_abierta"],
-      "closed": ["estado_cerrada"],
-      "unknown": ["caution"]
+      "name": [
+        "div.sector__row--pista",
+        "text"
+      ],
+      "status": [
+        "div.sector__row--estado img",
+        "@src"
+      ],
+      "kind": [
+        "div.sector__row--pista img",
+        "@src",
+        "assets/images/estado_([a-z]+)\\.svg"
+      ],
+      "open": [
+        "estado_abierta"
+      ],
+      "closed": [
+        "estado_cerrada"
+      ],
+      "unknown": [
+        "caution"
+      ],
+      "expand": {
+        "Júpiter I": [
+          "Jupiter 1"
+        ],
+        "Variante de Júpiter II": [
+          "Var Jupiter II"
+        ]
+      }
     }
   },
   "license": "Estado de pistas y medios, Las Leñas (laslenas.com) — Betreiberbericht",

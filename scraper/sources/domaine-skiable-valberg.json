@@ -4,7 +4,9 @@
   "scope": "Alpes-Maritimes, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/368787406"],
+  "osmIDs": [
+    "way/368787406"
+  ],
   "url": "https://public.lumiplay.link/interactive-map/v1/map/09fb8612-d478-4618-8001-4f2d2c5c491e/staticPoiData?lang=fr",
   "kind": "parts",
   "zero_open_ok": true,
@@ -32,10 +34,23 @@
       },
       "extract": {
         "lifts": {
-          "kind": ["LIFT"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED", "OUT_OF_PERIOD", "STOPPED"],
-          "unknown": ["FORECAST", "DELAYED", "OPEN_PEDESTRIAN_ONLY", "NONE"]
+          "kind": [
+            "LIFT"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "OUT_OF_PERIOD",
+            "STOPPED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "DELAYED",
+            "OPEN_PEDESTRIAN_ONLY",
+            "NONE"
+          ]
         }
       }
     },
@@ -59,10 +74,23 @@
       },
       "extract": {
         "pistes": {
-          "kind": ["DOWNHILL_SKIING"],
-          "open": ["OPEN"],
-          "closed": ["CLOSED", "OUT_OF_PERIOD", "STOPPED"],
-          "unknown": ["FORECAST", "DELAYED", "OPEN_PEDESTRIAN_ONLY", "NONE"]
+          "kind": [
+            "DOWNHILL_SKIING"
+          ],
+          "open": [
+            "OPEN"
+          ],
+          "closed": [
+            "CLOSED",
+            "OUT_OF_PERIOD",
+            "STOPPED"
+          ],
+          "unknown": [
+            "FORECAST",
+            "DELAYED",
+            "OPEN_PEDESTRIAN_ONLY",
+            "NONE"
+          ]
         }
       }
     }
@@ -72,5 +100,81 @@
     "join/parts: a joined source cannot publish the operator's timestamp. Neither staticPoiData nor dynamicPoiData carries one in its body; the only stamp is the HTTP Last-Modified header (13/12/2026 02:15 UTC at capture), which the engine does not read, and the Lumiplan bulletin's 'Mis à jour le …' line lives in a separate document, so this source ships no operatorUpdatedAt.",
     "join: a joined row can be filtered on one `kind` path only. The feed's TRAIL items mix 56 alpine pistes (trailType DOWNHILL_SKIING) with nordic, snowshoe, sledging, fun-zone, snowpark and freeride POIs, so pistes need their own part joined on data.trailType — the same workaround as station-de-ski-de-super-besse and espace-diamant."
   ],
-  "notes": "Valberg's own status page (valberg.com/pratique/enneigement/) only iframes the Lumiplan bulletin, whose 'Pistes et remontées' block hides every sector that is out of period: on 13/12/2026, six days before the season opens, bulletinv3.lumiplan.pro/bulletin.php?station=valberg lists only Les Launes (1 lift, 1 piste), although a mid-season snapshot yields 21 lifts and 56 pistes. The operator's interactive piste map, embedded on valberg.com/.../plan-des-pistes/ as lumiplay.link/.../interactive_map/09fb8612-d478-4618-8001-4f2d2c5c491e?autoAreaSwitching=valberg, is fed by the same live data but publishes the whole inventory all year. It answers two JSON documents from public.lumiplay.link: staticPoiData holds 110 POIs with name and type (21 LIFT, 73 TRAIL, 13 OTHER, 3 ACTIVITY) and dynamicPoiData holds openingStatus per id; the two lists are not in the same order, so they are joined on the id. Lifts are filtered on data.type LIFT; pistes use a second join on data.trailType DOWNHILL_SKIING, which yields exactly the operator's 56 alpine pistes and drops the 5 nordic trails, 5 snowshoe routes, 3 sledging hills, 2 fun zones, the snowpark and the freeride area that sit in the same TRAIL array. Lift names are the map's labels with the operator's abbreviations ('TS Barzès', 'TK Pra Brûlé', 'TSD Eguilles'); the map carries 21 lifts (7 chairlifts including the detachable Eguilles, 12 téléskis, 1 télécorde and 1 magic carpet) against the 23 in Wikipedia and the queue's 25 OSM lift ways — the map merges the two Cinivières drag lifts into 'TK Cinivières' and no longer lists the second Garibeuil carpet. Status enum of the Lumiplay API: OPEN / OPEN_PARTIAL / OPEN_DOWNHILL_ONLY count as open; CLOSED / CLOSED_CONTEST / OUT_OF_PERIOD (incl. _SEASON_BEGINNING/_ENDING) / STOPPED_WEATHER / STOPPED_WIND count as closed, matching the 'Hors période' = closed reading of the Lumiplan bulletin sources in this repo; FORECAST (prévision), DELAYED and OPEN_PEDESTRIAN_ONLY stay unknown, because a planned opening is not an open lift. On 13/12/2026 every lift and piste is OUT_OF_PERIOD, so 0/21 lifts and 0/56 pistes open is the operator's real state, not a lost status column. zero_open_ok is set because the map reports every lift CLOSED or OUT_OF_PERIOD once the lifts stop for the day, so an evening run is legitimately 0 open and would otherwise trip the open-fell-to-zero guard."
+  "notes": "Valberg's own status page (valberg.com/pratique/enneigement/) only iframes the Lumiplan bulletin, whose 'Pistes et remontées' block hides every sector that is out of period: on 13/12/2026, six days before the season opens, bulletinv3.lumiplan.pro/bulletin.php?station=valberg lists only Les Launes (1 lift, 1 piste), although a mid-season snapshot yields 21 lifts and 56 pistes. The operator's interactive piste map, embedded on valberg.com/.../plan-des-pistes/ as lumiplay.link/.../interactive_map/09fb8612-d478-4618-8001-4f2d2c5c491e?autoAreaSwitching=valberg, is fed by the same live data but publishes the whole inventory all year. It answers two JSON documents from public.lumiplay.link: staticPoiData holds 110 POIs with name and type (21 LIFT, 73 TRAIL, 13 OTHER, 3 ACTIVITY) and dynamicPoiData holds openingStatus per id; the two lists are not in the same order, so they are joined on the id. Lifts are filtered on data.type LIFT; pistes use a second join on data.trailType DOWNHILL_SKIING, which yields exactly the operator's 56 alpine pistes and drops the 5 nordic trails, 5 snowshoe routes, 3 sledging hills, 2 fun zones, the snowpark and the freeride area that sit in the same TRAIL array. Lift names are the map's labels with the operator's abbreviations ('TS Barzès', 'TK Pra Brûlé', 'TSD Eguilles'); the map carries 21 lifts (7 chairlifts including the detachable Eguilles, 12 téléskis, 1 télécorde and 1 magic carpet) against the 23 in Wikipedia and the queue's 25 OSM lift ways — the map merges the two Cinivières drag lifts into 'TK Cinivières' and no longer lists the second Garibeuil carpet. Status enum of the Lumiplay API: OPEN / OPEN_PARTIAL / OPEN_DOWNHILL_ONLY count as open; CLOSED / CLOSED_CONTEST / OUT_OF_PERIOD (incl. _SEASON_BEGINNING/_ENDING) / STOPPED_WEATHER / STOPPED_WIND count as closed, matching the 'Hors période' = closed reading of the Lumiplan bulletin sources in this repo; FORECAST (prévision), DELAYED and OPEN_PEDESTRIAN_ONLY stay unknown, because a planned opening is not an open lift. On 13/12/2026 every lift and piste is OUT_OF_PERIOD, so 0/21 lifts and 0/56 pistes open is the operator's real state, not a lost status column. zero_open_ok is set because the map reports every lift CLOSED or OUT_OF_PERIOD once the lifts stop for the day, so an evening run is legitimately 0 open and would otherwise trip the open-fell-to-zero guard.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "TS Barzès": [
+          "Barzès"
+        ],
+        "TK Pra Brûlé": [
+          "Pra Brûlé"
+        ],
+        "TK Raton": [
+          "Raton"
+        ],
+        "TK Bellecombe": [
+          "Bellecombe"
+        ],
+        "TK Bosquet": [
+          "Bosquet"
+        ],
+        "TK La Condamine": [
+          "Condamine"
+        ],
+        "TS Clos de Maty": [
+          "Clot de Maty"
+        ],
+        "TS Croix du Sapet": [
+          "Croix du Sapet"
+        ],
+        "TS Vasson": [
+          "Vasson"
+        ],
+        "TS Dreccia": [
+          "Dreccia"
+        ],
+        "TSD Eguilles": [
+          "Éguilles"
+        ],
+        "Télécorde liaison Saint Jean-Eguilles": [
+          "Éguilles - Saint Jean"
+        ],
+        "TK Collet de Burles": [
+          "Collet de Burles"
+        ],
+        "TK Launes": [
+          "Launes"
+        ],
+        "TK Olympic": [
+          "Olympique"
+        ],
+        "TK Saint Jean": [
+          "Saint-Jean"
+        ],
+        "TS Cimes de Ragès": [
+          "Ragès"
+        ],
+        "TK Combe Sainte Marie": [
+          "Combe Sainte-Marie"
+        ],
+        "TK Tête du Sapet": [
+          "Tête du Sapet"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "KL": [
+          "Stade KL"
+        ],
+        "Tony": [
+          "La Tony"
+        ],
+        "X-Tony": [
+          "La X-Tony"
+        ]
+      }
+    }
+  }
 }

@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:08+00:00",
-  "validUntil": "2026-12-23T13:37:08+00:00",
+  "fetchedAt": "2026-12-16T20:32:02+00:00",
+  "validUntil": "2026-12-23T20:32:02+00:00",
   "source": {
     "name": "Gore Mountain",
     "url": "https://www.goremountain.com/the-mountain/conditions",
@@ -20,8 +20,8 @@
     "license": "Gore Mountain conditions report"
   },
   "counts": {
-    "open": 3,
-    "closed": 11,
+    "open": 4,
+    "closed": 10,
     "unknown": 0,
     "total": 14
   },
@@ -36,7 +36,7 @@
     },
     {
       "id": "gore-mountain-1",
-      "name": "Greenway Conveyor",
+      "name": "Greenway",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -53,7 +53,7 @@
     {
       "id": "gore-mountain-3",
       "name": "Northwoods Gondola",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -68,7 +68,7 @@
     },
     {
       "id": "gore-mountain-5",
-      "name": "Bear Cub Quad",
+      "name": "Bear Cub",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "gore-mountain-6",
-      "name": "Sunway Chair",
+      "name": "Sunway",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "gore-mountain-7",
-      "name": "Adirondack Express II",
+      "name": "Adirondack Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "gore-mountain-8",
-      "name": "Straight Brook Quad",
+      "name": "Straigh Brook Quad",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -140,10 +140,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 4,
+    "open": 5,
     "closed": 105,
     "unknown": 0,
-    "total": 109
+    "total": 110
   },
   "pistes": [
     {
@@ -190,7 +190,7 @@
     },
     {
       "id": "gore-mountain-p6",
-      "name": "Pete’s Paradise",
+      "name": "Pete's Paradise",
       "kind": "Easier",
       "status": "closed",
       "reportedAt": null
@@ -253,9 +253,9 @@
     },
     {
       "id": "gore-mountain-p15",
-      "name": "Upper Sleighride",
+      "name": "Upper Sleighride Hike Park",
       "kind": "More Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "id": "gore-mountain-p24",
-      "name": "Lower Sleighride",
+      "name": "Lower Sleighride(Park)",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -330,7 +330,7 @@
     },
     {
       "id": "gore-mountain-p26",
-      "name": "Pot Luck",
+      "name": "Potluck",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -414,7 +414,7 @@
     },
     {
       "id": "gore-mountain-p38",
-      "name": "Santanoni",
+      "name": "Santinoni",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -512,7 +512,7 @@
     },
     {
       "id": "gore-mountain-p52",
-      "name": "Mica",
+      "name": "Mica Park",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -694,7 +694,7 @@
     },
     {
       "id": "gore-mountain-p78",
-      "name": "Half ‘n’ Half",
+      "name": "Half 'N' Half",
       "kind": "More Difficult",
       "status": "closed",
       "reportedAt": null
@@ -799,7 +799,7 @@
     },
     {
       "id": "gore-mountain-p93",
-      "name": "Dark Side Glades",
+      "name": "The Dark Side Glades",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -820,7 +820,7 @@
     },
     {
       "id": "gore-mountain-p96",
-      "name": "MacIntyre Glades",
+      "name": "McIntyre Glades",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -834,7 +834,7 @@
     },
     {
       "id": "gore-mountain-p98",
-      "name": "Chatiemac Glades",
+      "name": "Chatimac Glades",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -848,7 +848,7 @@
     },
     {
       "id": "gore-mountain-p100",
-      "name": "High Pines Glades",
+      "name": "High Pines",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -876,7 +876,7 @@
     },
     {
       "id": "gore-mountain-p104",
-      "name": "JJ’s Glades",
+      "name": "JJ's Glades",
       "kind": "Most Difficult",
       "status": "closed",
       "reportedAt": null
@@ -897,13 +897,20 @@
     },
     {
       "id": "gore-mountain-p107",
-      "name": "Double Barrel",
+      "name": "Double Barrel(Left Barrell)",
       "kind": "Expert Only",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gore-mountain-p108",
+      "name": "Double Barrell(Right Barrel)",
+      "kind": "Expert Only",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "gore-mountain-p109",
       "name": "Ski Bowl Glades",
       "kind": "Expert Only",
       "status": "closed",

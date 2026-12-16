@@ -4,7 +4,9 @@
   "scope": "Vorarlberg, Österreich (Ski Arlberg)",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/3506940"],
+  "osmIDs": [
+    "relation/3506940"
+  ],
   "url": "https://lech-bergbahnen.at/lifte-bahnen/",
   "kind": "html",
   "headers": {
@@ -13,12 +15,33 @@
   "extract": {
     "lifts": {
       "rows": "table.desktop-only tr[data-status]",
-      "name": ["td.title", "text"],
-      "status": ["div.status > div:last-child", "text"],
-      "kind": ["div.type span.cable-car-text-title", "text"],
-      "open": ["Offen", "geöffnet", "in Betrieb"],
-      "closed": ["Geschlossen", "außer Betrieb"],
-      "skip": "^\\s*(Bahn|Status)\\s*$"
+      "name": [
+        "td.title",
+        "text"
+      ],
+      "status": [
+        "div.status > div:last-child",
+        "text"
+      ],
+      "kind": [
+        "div.type span.cable-car-text-title",
+        "text"
+      ],
+      "open": [
+        "Offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "Geschlossen",
+        "außer Betrieb"
+      ],
+      "skip": "^\\s*(Bahn|Status)\\s*$",
+      "expand": {
+        "Bergbahn Oberlech": [
+          "Bergbahn Lech - Oberlech"
+        ]
+      }
     }
   },
   "license": "Lech Bergbahnen AG — Lifte & Bahnen",

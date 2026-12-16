@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:14+00:00",
+  "validUntil": "2026-12-23T20:34:14+00:00",
   "source": {
     "name": "Sörenberg",
     "url": "https://api.siscontrol.ch/api/webreport/soerenberg-winter",
@@ -23,13 +23,13 @@
   "counts": {
     "open": 0,
     "closed": 4,
-    "unknown": 8,
-    "total": 12
+    "unknown": 10,
+    "total": 14
   },
   "lifts": [
     {
       "id": "sorenberg-0",
-      "name": "Eisee – Brienzer Rothorn",
+      "name": "Eisee - Brienzer Rothorn",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -37,7 +37,7 @@
     },
     {
       "id": "sorenberg-1",
-      "name": "Sörenberg – Brienzer Rothorn",
+      "name": "Luftseilbahn Sörenberg-Brienzer Rothorn",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -45,7 +45,7 @@
     },
     {
       "id": "sorenberg-2",
-      "name": "Habchegg (Verbindungslift Rothorn – Dorf )",
+      "name": "Skilift Schönboden-Habchegg",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -53,7 +53,7 @@
     },
     {
       "id": "sorenberg-3",
-      "name": "Sörenberg – Platz",
+      "name": "Sessellift Sörenbergplatz-Steinetli",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -69,7 +69,7 @@
     },
     {
       "id": "sorenberg-5",
-      "name": "Doppelskilift Rossweid",
+      "name": "Rossweid 1",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -77,22 +77,30 @@
     },
     {
       "id": "sorenberg-6",
-      "name": "Sörenberg – Rossweid",
+      "name": "Rossweid 2",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "sorenberg-7",
+      "name": "Gondelbahn Rossweid",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
     },
     {
-      "id": "sorenberg-7",
-      "name": "Schönisei",
+      "id": "sorenberg-8",
+      "name": "Skilift Schönisei-Rossweid",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
     },
     {
-      "id": "sorenberg-8",
+      "id": "sorenberg-9",
       "name": "Hundsknubel",
       "status": "unknown",
       "reportedAt": null,
@@ -100,24 +108,32 @@
       "liftType": "Skilift"
     },
     {
-      "id": "sorenberg-9",
-      "name": "Dorf /  AG1",
+      "id": "sorenberg-10",
+      "name": "Skilift Dorf",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
     },
     {
-      "id": "sorenberg-10",
-      "name": "Doppelskilift Schwarzenegg / AG2",
+      "id": "sorenberg-11",
+      "name": "Skilift Schwarzenegg 1",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
     },
     {
-      "id": "sorenberg-11",
-      "name": "Ochsenweid Zubringerlift (08.30 - 12.00 Uhr)",
+      "id": "sorenberg-12",
+      "name": "Skilift Schwarzenegg 2",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "sorenberg-13",
+      "name": "Skilift Ochsenweid",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -168,7 +184,7 @@
     },
     {
       "id": "sorenberg-p5",
-      "name": "Hinterschwarzenegg - Steinetli (altes Trassee)",
+      "name": "11b",
       "kind": "Blaue Piste",
       "status": "unknown",
       "reportedAt": null
@@ -182,7 +198,7 @@
     },
     {
       "id": "sorenberg-p7",
-      "name": "Hinterschwarzenegg - Steinetli (Fluepiste)",
+      "name": "11c",
       "kind": "Rote Piste",
       "status": "closed",
       "reportedAt": null
@@ -203,7 +219,7 @@
     },
     {
       "id": "sorenberg-p10",
-      "name": "Steinetli - Rossweid",
+      "name": "6b",
       "kind": "Rote Piste",
       "status": "closed",
       "reportedAt": null
@@ -217,7 +233,7 @@
     },
     {
       "id": "sorenberg-p12",
-      "name": "Talabfahrt Rossweid",
+      "name": "6",
       "kind": "Rote Piste",
       "status": "closed",
       "reportedAt": null

@@ -4,28 +4,81 @@
   "scope": "New Hampshire, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/47798396"],
+  "osmIDs": [
+    "way/47798396"
+  ],
   "url": "https://gunstock.com/winter/snow-report",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "article.SnowReport-Lift",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": [".SnowReport-item-status .SnowReport-sr-label", "text"],
-      "kind": [".SnowReport-item-type .SnowReport-sr-label", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on delay", "delay opening", "delay"]
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        ".SnowReport-item-status .SnowReport-sr-label",
+        "text"
+      ],
+      "kind": [
+        ".SnowReport-item-type .SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on delay",
+        "delay opening",
+        "delay"
+      ],
+      "expand": {
+        "Panorama": [
+          "Panorama High Speed Quad"
+        ],
+        "Penny Pitou Silver Medal": [
+          "Penny Pitou Silver Medal Quad"
+        ],
+        "Pistol": [
+          "Pistol Triple"
+        ],
+        "Ramrod": [
+          "Ramrod Quad"
+        ],
+        "Tiger": [
+          "Tiger Triple"
+        ]
+      },
+      "skip": "^(?:Tubing\\ Carpet)$"
     },
     "pistes": {
       "rows": "article.SnowReport-Trail",
-      "name": ["h3.SnowReport-feature-title", "text"],
-      "status": [".SnowReport-item-status .SnowReport-sr-label", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on delay", "delay opening", "delay"],
+      "name": [
+        "h3.SnowReport-feature-title",
+        "text"
+      ],
+      "status": [
+        ".SnowReport-item-status .SnowReport-sr-label",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on delay",
+        "delay opening",
+        "delay"
+      ],
       "skip": "^Route \\d"
     }
   },

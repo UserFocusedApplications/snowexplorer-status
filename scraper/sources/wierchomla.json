@@ -34,7 +34,12 @@
         ".seat-type",
         "@class",
         "seat-type--([a-z]+)"
-      ]
+      ],
+      "expand": {
+        "Wierchomla 1": [
+          "Wierchomla I"
+        ]
+      }
     },
     "pistes": {
       "rows": ".station-info-hld--right table.station-info tr:has(td)",

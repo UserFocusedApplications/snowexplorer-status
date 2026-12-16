@@ -4,31 +4,79 @@
   "scope": "Pinzolo und Doss del Sabion, Val Rendena, Trentino, Italien — Teil der SkiArea Campiglio Dolomiti di Brenta (mit Madonna di Campiglio und Folgarida-Marilleva)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540714830"],
+  "osmIDs": [
+    "way/540714830"
+  ],
   "url": "https://www.ski.it/it/live/impianti-aperti",
   "pistes_url": "https://www.ski.it/it/live/piste",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div[data-locality=\"R_PI\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"],
-      "skip": "Forest Zip Line"
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Pra' Rodont - Doss del Sabion": [
+          "Prà Rodont - Doss del Sabion"
+        ],
+        "Puza dai Fo' - Monte Grual": [
+          "Puza dai Fò - Monte Grual"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-locality=\"R_PI\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"],
-      "skip": "DoloMitica"
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "skip": "DoloMitica",
+      "expand": {
+        "Skiweg Fossadei - Cioca2": [
+          "Skiweg Fossadei - Cioca 2"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

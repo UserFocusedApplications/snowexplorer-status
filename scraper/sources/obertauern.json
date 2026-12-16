@@ -27,7 +27,66 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "Zehnerkar": [
+          "Zehnerkarbahn"
+        ],
+        "Schaidberg": [
+          "Schaidbergbahn"
+        ],
+        "Plattenkar": [
+          "Plattenkarbahn"
+        ],
+        "Hundskogel": [
+          "Hundskogelbahn"
+        ],
+        "Seekarspitz": [
+          "Seekarspitzbahn"
+        ],
+        "Monte Flu": [
+          "Monte Flu-Bahn"
+        ],
+        "Kehrkopf": [
+          "Kehrkopfbahn"
+        ],
+        "Grünwaldkopf": [
+          "Grünwaldkopfbahn"
+        ],
+        "Seekareck": [
+          "Seekareckbahn"
+        ],
+        "Panorama": [
+          "Panoramabahn"
+        ],
+        "Schönalm": [
+          "Schönalmbahn"
+        ],
+        "Anger": [
+          "Angerbahn"
+        ],
+        "Achenrain": [
+          "Achenrainbahn"
+        ],
+        "Gamsleiten 1": [
+          "Gamsleitenbahn I"
+        ],
+        "Zentral": [
+          "Zentralbahn"
+        ],
+        "Edelweiß": [
+          "Edelweissbahn"
+        ],
+        "Kringsalm": [
+          "Kringsalmbahn"
+        ],
+        "Hochalm": [
+          "Hochalmbahn"
+        ],
+        "Gamsleiten 2": [
+          "Gamsleitenbahn 2"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<PISTE>(?:(?!</PISTE>).)*?<NAME>(?P<name>[^<]+)</NAME>(?:(?!</PISTE>).)*?<TYPNAME>(?P<kind>[^<]+)</TYPNAME>(?:(?!</PISTE>).)*?<STATUS>(?P<status>[^<]+)</STATUS>",
@@ -38,7 +97,66 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "1a Zehnerkar": [
+          "1a"
+        ],
+        "1d Zehnerkar": [
+          "1d"
+        ],
+        "2a Schaidberg": [
+          "2a"
+        ],
+        "6a Monte Flu": [
+          "6a"
+        ],
+        "6b Monte Flu": [
+          "6b"
+        ],
+        "7a Kehrkopf": [
+          "7a"
+        ],
+        "7d Kehrkopf": [
+          "7d"
+        ],
+        "9b Seekareck": [
+          "9b"
+        ],
+        "13b Achenrain": [
+          "13b"
+        ],
+        "14a Gamsleiten 1": [
+          "14a"
+        ],
+        "14c Gamsleiten 1": [
+          "14c"
+        ],
+        "15d Sonnenlift 1": [
+          "15d"
+        ],
+        "16c Zentralbahn": [
+          "16c"
+        ],
+        "16f Zentralbahn": [
+          "16f"
+        ],
+        "18c Edelweissbahn": [
+          "18c"
+        ],
+        "20a Gamskar": [
+          "Gamskar"
+        ],
+        "23a Sonnenlift 3": [
+          "23a"
+        ],
+        "24a Schrotteralmlift": [
+          "Schrotteralmlift"
+        ],
+        "25a Kirchbühellift": [
+          "25a"
+        ]
+      }
     }
   },
   "license": "Lift- und Pistenstatus der Obertauern Bergbahnen (ski-obertauern.at, feratel-Statusfeed)",

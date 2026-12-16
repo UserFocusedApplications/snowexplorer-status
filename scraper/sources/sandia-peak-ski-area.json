@@ -1,37 +1,48 @@
 {
- "id": "sandia-peak-ski-area",
- "name": "Sandia Peak Ski Area",
- "osmIDs": [
-  "relation/4644818"
- ],
- "url": "https://sandia.ski/snow-report/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "th:nth-of-type(1)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(1)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "Closed"
-   ],
-   "skip": "Name",
-   "rows": "div:nth-of-type(5) > div > section > details > div:nth-of-type(2) > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Sandia Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus der Betreiberseite https://sandia.ski/snow-report/. Tabelle mit 35 Statuszeilen; 22 von 35 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
- "allow_no_lifts": true
+  "id": "sandia-peak-ski-area",
+  "name": "Sandia Peak Ski Area",
+  "osmIDs": [
+    "relation/4644818"
+  ],
+  "url": "https://sandia.ski/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "pistes": {
+      "name": [
+        "th:nth-of-type(1)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "skip": "Name",
+      "rows": "div:nth-of-type(5) > div > section > details > div:nth-of-type(2) > table tr",
+      "expand": {
+        "Cibola Cut": [
+          "Cibola Cutoff"
+        ],
+        "Double Eagle 2": [
+          "Double Eagle II"
+        ],
+        "Cy's O.S.": [
+          "Cy’s O.S."
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Sandia Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus der Betreiberseite https://sandia.ski/snow-report/. Tabelle mit 35 Statuszeilen; 22 von 35 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen.",
+  "allow_no_lifts": true
 }

@@ -1,68 +1,78 @@
 {
- "id": "flattnitz",
- "name": "Flattnitz",
- "osmIDs": [
-  "way/1289105208"
- ],
- "url": "https://winter.intermaps.com/flattnitz/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "flattnitz",
+  "name": "Flattnitz",
+  "osmIDs": [
+    "way/1289105208"
+  ],
+  "url": "https://winter.intermaps.com/flattnitz/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Flattnitz — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget winter.intermaps.com/flattnitz/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 4 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "2 Platzermuldenlift": [
+          "Platzermuldenlift"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "3 IIb-Kanonenrohr": [
+          "Kanonenrohr"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Flattnitz — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget winter.intermaps.com/flattnitz/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 4 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
 }

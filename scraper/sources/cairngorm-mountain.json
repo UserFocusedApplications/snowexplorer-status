@@ -21,11 +21,41 @@
         "selector": "h2",
         "contains": "Lift Status"
       },
-      "name": ["td:nth-of-type(1) b", "text"],
-      "status": ["td:nth-of-type(2) span", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Expected", "Opening", "Closing", "On Hold", "Scheduled"]
+      "name": [
+        "td:nth-of-type(1) b",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2) span",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "Opening",
+        "Closing",
+        "On Hold",
+        "Scheduled"
+      ],
+      "expand": {
+        "Snowbadger Magic Carpet 1": [
+          "Snowbadger Conveyor 1"
+        ],
+        "Snowbadger Magic Carpet 2": [
+          "Snowbadger Conveyor 2"
+        ],
+        "Polar Express Trainer Lift": [
+          "Polar Express"
+        ],
+        "Sunkid Tow": [
+          "Sheiling Sunkid"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.special-report-table tr:has(td)",
@@ -33,12 +63,45 @@
         "selector": "h2",
         "contains": "Run Status"
       },
-      "name": ["td:nth-of-type(1) b", "text"],
-      "status": ["td:nth-of-type(2) span", "text"],
-      "kind": ["td:nth-of-type(3)", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Expected", "Opening", "Closing", "On Hold", "Scheduled"]
+      "name": [
+        "td:nth-of-type(1) b",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2) span",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Expected",
+        "Opening",
+        "Closing",
+        "On Hold",
+        "Scheduled"
+      ],
+      "expand": {
+        "Cottams Way": [
+          "Burnside / Cottams Way"
+        ],
+        "Gun Barrel": [
+          "Gunbarrel"
+        ],
+        "M1": [
+          "M1 Race Piste"
+        ],
+        "No 1 Gully": [
+          "No.1 Gully"
+        ]
+      }
     }
   },
   "license": "Cairngorm Mountain – Mountain Report (cairngormmountain.co.uk)",

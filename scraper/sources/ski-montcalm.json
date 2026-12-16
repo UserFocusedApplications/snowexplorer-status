@@ -1,68 +1,153 @@
 {
- "id": "ski-montcalm",
- "name": "Ski Montcalm",
- "osmIDs": [
-  "way/119007926"
- ],
- "url": "https://winter.intermaps.com/montcalm/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "ski-montcalm",
+  "name": "Ski Montcalm",
+  "osmIDs": [
+    "way/119007926"
+  ],
+  "url": "https://winter.intermaps.com/montcalm/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Ski Montcalm — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget winter.intermaps.com/montcalm/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 8 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "B - Télésiège double nord": [
+          "B. Double Nord"
+        ],
+        "E - Bébé télésiège double": [
+          "E. Bébé Double"
+        ],
+        "F - Télésiège triple nord": [
+          "F. Triple Nord"
+        ],
+        "A - Télésiège quadruple": [
+          "A. Quad"
+        ],
+        "C - Téléski Poma": [
+          "C. Poma"
+        ],
+        "D - Téléski T-Bar": [
+          "D. T-Bar"
+        ],
+        "H - Tapis roulant": [
+          "H. Tapis magique couvert"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "1 - Début": [
+          "1. Début"
+        ],
+        "6 - Le Passage": [
+          "6. Le passage"
+        ],
+        "10 - Promenade": [
+          "10. Promenade"
+        ],
+        "14 - Perfection": [
+          "14. Perfection"
+        ],
+        "17 - La Traverse": [
+          "17. La traverse"
+        ],
+        "18 - Bonbon Haut": [
+          "18. Bonbon Haut"
+        ],
+        "19 - Cantel": [
+          "19. Cantel"
+        ],
+        "25 - Bonbon Bas": [
+          "25. Bonbon bas"
+        ],
+        "2 - Grande Allée": [
+          "2. Grande-Allée"
+        ],
+        "3 - Tout Croche": [
+          "3. Tout Croche"
+        ],
+        "5 - L'école": [
+          "5. L'école"
+        ],
+        "8 - Cat": [
+          "8. Cat"
+        ],
+        "9 - Sous Bois XL": [
+          "9. Sous-Bois XL"
+        ],
+        "12 - Détour": [
+          "12. Détour"
+        ],
+        "13 - Olympic": [
+          "13. Olympic"
+        ],
+        "15 - Nancy Greene": [
+          "15. Nance Greene"
+        ],
+        "7 - Compétition": [
+          "7. Compétition"
+        ],
+        "11 - Shortcut": [
+          "11. Short Cut"
+        ],
+        "16 - Mur": [
+          "16. Mur"
+        ],
+        "20 - Zone Park Nord": [
+          "20. Snowpark Zone Nord"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Ski Montcalm — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget winter.intermaps.com/montcalm/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 8 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
 }

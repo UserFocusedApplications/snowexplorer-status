@@ -118,5 +118,216 @@
   "engine_needs": [
     "join: in a `parts` entry with only one of extract.lifts / extract.pistes, the missing list is filled with every joined row — select_rows() with no kind filter keeps all. Here each join part therefore carries a cross-type filter (TRAIL / SKI_LIFT) that matches nothing in its own document."
   ],
-  "notes": "The official status page is a client-side widget (openingsApp.js) fed by two JSON documents on the same host: datas_statics.json carries names and types per sector (poi[*].lifts / poi[*].trails), datas_dynamics.json carries openingStatus per id. They are joined on the id, as for the La Plagne half of Paradiski. Only trailType DOWNHILL_SKIING is counted as a piste — the feed also lists nordic trails, pedestrian paths, snowshoe routes, ski touring and fun zones in the same trails array; the widget's own counter does the same. Status values seen: OPEN, CLOSED, FORECAST, OUT_OF_PERIOD; a planned opening or an out-of-period piste stays unknown. The feed lists 77 lifts across 12 sectors and 139 alpine pistes, which matches La Plagne's published domain figures; the 127/573 of the queue are the OSM relation's individual ways, not the operator's count."
+  "notes": "The official status page is a client-side widget (openingsApp.js) fed by two JSON documents on the same host: datas_statics.json carries names and types per sector (poi[*].lifts / poi[*].trails), datas_dynamics.json carries openingStatus per id. They are joined on the id, as for the La Plagne half of Paradiski. Only trailType DOWNHILL_SKIING is counted as a piste — the feed also lists nordic trails, pedestrian paths, snowshoe routes, ski touring and fun zones in the same trails array; the widget's own counter does the same. Status values seen: OPEN, CLOSED, FORECAST, OUT_OF_PERIOD; a planned opening or an out-of-period piste stays unknown. The feed lists 77 lifts across 12 sectors and 139 alpine pistes, which matches La Plagne's published domain figures; the 127/573 of the queue are the OSM relation's individual ways, not the operator's count.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "BORSELIERS.": [
+          "Borseliers"
+        ],
+        "BORSELIERS III": [
+          "Borseliers 3"
+        ],
+        "ETERLOU.": [
+          "TK Éterlou"
+        ],
+        "GLACIERS 1 - Retour Roche de Mio": [
+          "Glaciers 1"
+        ],
+        "VANOISE EXPRESS MONTCHAVIN": [
+          "Vanoise Express 1"
+        ],
+        "COCHES.": [
+          "Les Coches"
+        ],
+        "LAC NOIR.": [
+          "Lac Noir"
+        ],
+        "BIJOLIN.": [
+          "Bijolin"
+        ],
+        "CROZATS.": [
+          "Crozats"
+        ],
+        "MONTCHAVIN.": [
+          "Montchavin"
+        ],
+        "PIERRES BLANCHES.": [
+          "Pierres Blanches"
+        ],
+        "PLAN BOIS.": [
+          "Plan Bois"
+        ],
+        "BAUCHES.": [
+          "Bauches"
+        ],
+        "DOS ROND.": [
+          "Dos Rond"
+        ],
+        "SALLA.": [
+          "Salla"
+        ],
+        "REPLAT..": [
+          "Replat"
+        ],
+        "GOLF.": [
+          "Golf"
+        ],
+        "PLAGNE 1800": [
+          "1800"
+        ],
+        "AIME LA PLAGNE": [
+          "Aime-la-Plagne"
+        ],
+        "PRACONDUIT.": [
+          "Praconduit"
+        ],
+        "BELLE PLAGNE.": [
+          "Belle Plagne"
+        ],
+        "ARPETTE.": [
+          "Arpette"
+        ],
+        "INVERSENS.": [
+          "Inversens"
+        ],
+        "QUILLIS.": [
+          "Quillis"
+        ],
+        "BERGERIE.": [
+          "Bergerie"
+        ],
+        "BOULEVARD.": [
+          "Boulevard"
+        ],
+        "BIQUET.": [
+          "Biquet"
+        ],
+        "CHEVRETTE.": [
+          "Chevrette"
+        ],
+        "DOU DU PRAZ.": [
+          "Dou du Praz"
+        ],
+        "FRANCE": [
+          "Le France"
+        ],
+        "MONTALBERT.": [
+          "Montalbert"
+        ],
+        "ROCHE": [
+          "La Roche"
+        ],
+        "ADRETS.": [
+          "Adrets"
+        ],
+        "GENTIL.": [
+          "TKE - Gentil"
+        ],
+        "GRENOUILLES.": [
+          "Grenouilles"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "BERGERIE": [
+          "Aiglon / Bergerie"
+        ],
+        "CREPINES": [
+          "Les Crepines"
+        ],
+        "RAVINE": [
+          "Ravines"
+        ],
+        "SERAC": [
+          "Le Serac"
+        ],
+        "TOME": [
+          "La Tome"
+        ],
+        "BORSELIERS": [
+          "Les Borseliers"
+        ],
+        "FRETE": [
+          "La Frête"
+        ],
+        "COMBE": [
+          "La Combe"
+        ],
+        "ROCHU": [
+          "Le Rochu"
+        ],
+        "BARRIERES": [
+          "Les Barrieres"
+        ],
+        "TEPPES": [
+          "Les Teppes"
+        ],
+        "MARMOTTES": [
+          "Les Marmottes"
+        ],
+        "LES MURS": [
+          "Murs"
+        ],
+        "PELEES": [
+          "Les Pelées"
+        ],
+        "HALLES": [
+          "Les Halles"
+        ],
+        "JEAN MARIE": [
+          "Jean-Marie"
+        ],
+        "MONT ST SAUVEUR": [
+          "Mont Saint-Sauveur"
+        ],
+        "COQS": [
+          "Les Coqs"
+        ],
+        "CRETE COTE": [
+          "Crête-Côte"
+        ],
+        "ETROITS": [
+          "Les Étroits"
+        ],
+        "AROLLES": [
+          "Les Arolles"
+        ],
+        "ARPETTE": [
+          "L'Arpette"
+        ],
+        "DUNES": [
+          "Les Dunes"
+        ],
+        "LAINES": [
+          "Les Laines"
+        ],
+        "LEITCHOUMS": [
+          "Les Leitchoums"
+        ],
+        "INVERSENS": [
+          "Les Inversens"
+        ],
+        "SOURCES": [
+          "Les Sources"
+        ],
+        "ADRETS": [
+          "Les Adrets"
+        ],
+        "GENTIL": [
+          "Le Gentil"
+        ],
+        "BOIS CROIZELIN": [
+          "Bois Crozelin"
+        ],
+        "FORNELET": [
+          "Le Fornelet"
+        ],
+        "GRENOUILLES": [
+          "Les Grenouilles"
+        ]
+      }
+    }
+  }
 }

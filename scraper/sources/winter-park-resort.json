@@ -4,28 +4,109 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/460246666"],
+  "osmIDs": [
+    "way/460246666"
+  ],
   "url": "https://www.mtnpowder.com/feed?resortId=5",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "MountainAreas[*].Lifts",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Cabriolet": [
+          "Village Cabriolet"
+        ],
+        "Endeavour": [
+          "Endeavor"
+        ],
+        "Gondola": [
+          "The Gondola"
+        ],
+        "Hi-Lonesome Express": [
+          "High Lonesome Express"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "Difficulty",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["opening", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "opening",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Bill Wilsons Way": [
+          "Bill Wilson's Way"
+        ],
+        "Bradleys Bash": [
+          "Bradley's Bash"
+        ],
+        "Brians Run": [
+          "Brian's Run"
+        ],
+        "Butchs Breezeway": [
+          "Butch's Breezeway"
+        ],
+        "Mulligans Mile": [
+          "Mulligan's Mile"
+        ],
+        "Over n Underwood": [
+          "Over'N'Underwood"
+        ],
+        "Rettas Run": [
+          "Retta's Run"
+        ],
+        "Baldys Chute": [
+          "Baldy's"
+        ],
+        "Hole in the Wall": [
+          "Hole-In-The-Wall"
+        ],
+        "Johnstones Junction": [
+          "Johnstone Junction"
+        ],
+        "Parrys Peek": [
+          "Parry's Peek"
+        ],
+        "Willets Way": [
+          "Willett's Way"
+        ],
+        "Tinhorn": [
+          "Tin Horn"
+        ],
+        "Sharpnose": [
+          "Sharp Nose"
+        ],
+        "100s": [
+          "100's"
+        ]
+      }
     },
     "updated": "SnowReport.LastUpdate"
   },

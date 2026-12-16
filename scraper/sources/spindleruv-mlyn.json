@@ -4,7 +4,11 @@
   "scope": "Krkonoše, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["overview/cz-spindleruv-mlyn", "relation/13943327", "relation/13938246"],
+  "osmIDs": [
+    "overview/cz-spindleruv-mlyn",
+    "relation/13943327",
+    "relation/13938246"
+  ],
   "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
   "pistes_url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/snehove-zjazdovky?lang=cs",
   "kind": "html",
@@ -15,19 +19,74 @@
   "extract": {
     "lifts": {
       "rows": "table#lanovky_table tbody tr",
-      "name": ["td.name", "text"],
-      "status": ["td.stav img", "@alt"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
-      "unknown": ["Příprava", "V přípravě"]
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
+      "unknown": [
+        "Příprava",
+        "V přípravě"
+      ]
     },
     "pistes": {
       "rows": "table#zjazdovky_table tbody tr",
-      "name": ["td:nth-child(4)", "text"],
-      "status": ["td.stav img", "@alt"],
-      "open": ["V provozu"],
-      "closed": ["Mimo provoz"],
-      "unknown": ["Příprava", "V přípravě"]
+      "name": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "status": [
+        "td.stav img",
+        "@alt"
+      ],
+      "open": [
+        "V provozu"
+      ],
+      "closed": [
+        "Mimo provoz"
+      ],
+      "unknown": [
+        "Příprava",
+        "V přípravě"
+      ],
+      "expand": {
+        "Vodovodní cesta Vrcholová": [
+          "Vodovodní cesta - Vrcholová"
+        ],
+        "Hromovka I": [
+          "Hromovka I."
+        ],
+        "Malý hank": [
+          "Svatý Petr - Malý hank"
+        ],
+        "Hromovka II": [
+          "Hromovka II."
+        ],
+        "Červená FIS": [
+          "Svatý Petr - Červená FIS"
+        ],
+        "FIS World Cup": [
+          "Svatý Petr - FIS World Cup"
+        ],
+        "Stoh": [
+          "Svatý Petr - Stoh"
+        ],
+        "Hřiště": [
+          "Svatý Petr - Hřište"
+        ],
+        "Slovan": [
+          "Svatý Petr - Slovan"
+        ]
+      }
     }
   },
   "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek",

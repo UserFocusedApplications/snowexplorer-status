@@ -4,28 +4,94 @@
   "scope": "Massachusetts, USA (Great Barrington)",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/1244085914"],
+  "osmIDs": [
+    "way/1244085914"
+  ],
   "url": "https://skibutternut.com/the-mountain/trails-conditions/condition-report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.ski-report-table.lifts-table tbody tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:nth-of-type(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["n/a", "scheduled", "opening soon", "pending", "hold", "tbd"]
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "n/a",
+        "scheduled",
+        "opening soon",
+        "pending",
+        "hold",
+        "tbd"
+      ],
+      "expand": {
+        "Learning Carpet #1": [
+          "Carpet #1"
+        ],
+        "Learning Carpet #2": [
+          "Carpet #2"
+        ],
+        "Learning Carpet #3": [
+          "Carpet #3"
+        ],
+        "Learning Carpet #4": [
+          "Carpet #4"
+        ],
+        "Tubing Carpet": [
+          "Tubing Carpet Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.ski-report-table.trails-table tbody tr",
-      "name": ["td:nth-of-type(1)", "text"],
-      "status": ["td:nth-of-type(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["n/a", "scheduled", "opening soon", "pending", "hold", "tbd"],
-      "skip": "^Base Area$"
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "n/a",
+        "scheduled",
+        "opening soon",
+        "pending",
+        "hold",
+        "tbd"
+      ],
+      "skip": "^Base Area$",
+      "expand": {
+        "Nuthatch": [
+          "Nut Hatch"
+        ],
+        "Freewheeler (Upper)": [
+          "Freewheeler"
+        ],
+        "Downspout (Upper)": [
+          "Downspout"
+        ]
+      }
     }
   },
   "license": "Ski Butternut condition report (skibutternut.com)",

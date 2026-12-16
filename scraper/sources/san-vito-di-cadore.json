@@ -1,56 +1,64 @@
 {
- "id": "san-vito-di-cadore",
- "name": "San Vito di Cadore",
- "osmIDs": [
-  "relation/5562974"
- ],
- "url": "https://www.skiareasanvito.com/impianti/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "td:nth-of-type(2)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ],
-   "open": [
-    "Aperta"
-   ],
-   "closed": [
-    "Chiusa"
-   ],
-   "skip": "Piste",
-   "rows": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > table tr"
+  "id": "san-vito-di-cadore",
+  "name": "San Vito di Cadore",
+  "osmIDs": [
+    "relation/5562974"
+  ],
+  "url": "https://www.skiareasanvito.com/impianti/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
   },
-  "lifts": {
-   "name": [
-    "td:nth-of-type(2)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ],
-   "open": [
-    "Aperta",
-    "Aperto"
-   ],
-   "closed": [
-    "Chiusa"
-   ],
-   "skip": "Impianti",
-   "rows": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "San Vito di Cadore — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus der Betreiberseite https://www.skiareasanvito.com/impianti/. Tabelle mit 9 Statuszeilen; 7 von 9 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen."
+  "extract": {
+    "pistes": {
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "Aperta"
+      ],
+      "closed": [
+        "Chiusa"
+      ],
+      "skip": "Piste",
+      "rows": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > table tr",
+      "expand": {
+        "Bianca – Vittorio Palatini": [
+          "Bianca"
+        ],
+        "Antelao – Cino Menegus": [
+          "Antelao - Cino Menegus"
+        ]
+      }
+    },
+    "lifts": {
+      "name": [
+        "td:nth-of-type(2)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "Aperta",
+        "Aperto"
+      ],
+      "closed": [
+        "Chiusa"
+      ],
+      "skip": "Impianti",
+      "rows": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > table tr"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "San Vito di Cadore — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus der Betreiberseite https://www.skiareasanvito.com/impianti/. Tabelle mit 9 Statuszeilen; 7 von 9 Namen decken sich mit den OSM-Namen des Gebiets. Bitte beim ersten Lauf prüfen."
 }

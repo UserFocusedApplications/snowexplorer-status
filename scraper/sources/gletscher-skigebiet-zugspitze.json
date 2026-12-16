@@ -4,7 +4,9 @@
   "scope": "Zugspitzplatt, Grainau/Garmisch-Partenkirchen, Bayern, Deutschland",
   "country": "de",
   "timezone": "Europe/Berlin",
-  "osmIDs": ["relation/12276184"],
+  "osmIDs": [
+    "relation/12276184"
+  ],
   "url": "https://winter.intermaps.com/zugspitzplatt/data?lang=de",
   "kind": "json",
   "headers": {
@@ -19,18 +21,90 @@
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen", "closed_outoforder", "außer Betrieb"],
-      "unknown": ["unknown", "nostatus", "no status", "in_preparation", "scheduled", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "A 6er Sesselbahn Sonnenkar": [
+          "Sonnenkar"
+        ],
+        "B Weißes Tal": [
+          "Weisses Tal"
+        ],
+        "C 6er Sesselbahn Wetterwandeck": [
+          "Wetterwandeckbahn"
+        ],
+        "D Brunntal": [
+          "Brunntal"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet"],
-      "closed": ["closed", "geschlossen", "closed_outoforder", "außer Betrieb"],
-      "unknown": ["unknown", "nostatus", "no status", "in_preparation", "scheduled", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "1 Aspen Run": [
+          "Aspen Run"
+        ],
+        "10 Super G": [
+          "Super-G"
+        ],
+        "13 Zufahrt Weißes Tal": [
+          "Zufahrt Sonnalpin"
+        ],
+        "4 Oberes Weißes Tal": [
+          "Oberes weißes Tal"
+        ],
+        "5 Weißes Tal Süd": [
+          "Weißes Tal Süd"
+        ],
+        "7 Wetterwandeck West": [
+          "Wetterwandeck West"
+        ],
+        "8 Wetterwandeck": [
+          "Wetterwandeck"
+        ],
+        "9 Panoramaabfahrt": [
+          "Panoramaabfahrt"
+        ]
+      }
     }
   },
   "license": "Interne intermaps-Livekarte des Betreibers (winter.intermaps.com)",

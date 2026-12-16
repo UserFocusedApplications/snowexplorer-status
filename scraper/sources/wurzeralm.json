@@ -1,68 +1,117 @@
 {
- "id": "wurzeralm",
- "name": "Wurzeralm",
- "osmIDs": [
-  "way/335647554"
- ],
- "url": "https://winter.intermaps.com/wurzeralm/data?lang=de",
- "kind": "json",
- "headers": {
-  "Accept-Language": "de-DE,de;q=0.9"
- },
- "extract": {
-  "updated": "lastUpdate",
-  "lifts": {
-   "root": "lifts",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.subtitle",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
+  "id": "wurzeralm",
+  "name": "Wurzeralm",
+  "osmIDs": [
+    "way/335647554"
+  ],
+  "url": "https://winter.intermaps.com/wurzeralm/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
   },
-  "pistes": {
-   "root": "slopes",
-   "name": "popup.title",
-   "status": "popup.status",
-   "kind": "popup.difficulty",
-   "open": [
-    "open",
-    "offen",
-    "geöffnet"
-   ],
-   "closed": [
-    "closed",
-    "geschlossen",
-    "closed_outoforder",
-    "außer Betrieb"
-   ],
-   "unknown": [
-    "unknown",
-    "nostatus",
-    "no status",
-    "in_preparation",
-    "scheduled",
-    "keine Meldung"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Wurzeralm — intermaps-Winterpanorama (Betreiber-Widget)",
- "notes": "intermaps-Winter-Widget unter winter.intermaps.com/wurzeralm/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 8 Lifte, 13 Pisten, 1 Namensüberdeckung mit OSM."
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "B Frauenkarlift": [
+          "Frauenkarlift"
+        ],
+        "C Gammeringlift": [
+          "Gammeringlift"
+        ],
+        "D Schwarzecklift": [
+          "Schwarzecklift"
+        ],
+        "E Linzerhauslift": [
+          "Linzerhauslift"
+        ],
+        "F Junior Jet": [
+          "Junior Jet"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "1 Wurzerabfahrt": [
+          "Wurzerabfahrt"
+        ],
+        "2 Gammeringabfahrt": [
+          "Gammeringabfahrt"
+        ],
+        "3 Frauenkarabfahrt": [
+          "Frauenkarabfahrt"
+        ],
+        "3a Panoramaabfahrt": [
+          "Panoramaabfahrt"
+        ],
+        "5a Schwarzeck Rennstrecke": [
+          "Schwarzeck Rennstrecke"
+        ],
+        "7 Juniorjetpiste": [
+          "Juniorjetpiste"
+        ],
+        "8 Skiweg zum Hahnlgraben": [
+          "Skiweg zum Hahnlgraben"
+        ],
+        "9 Skiweg zur Bergstation": [
+          "Skiweg zur Bergstation"
+        ],
+        "10 Skiweg zum Linzerhaus": [
+          "Skiweg zum Linzerhaus"
+        ],
+        "5 Schwarzeckabfahrt": [
+          "Schwarzeckabfahrt"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Wurzeralm — intermaps-Winterpanorama (Betreiber-Widget)",
+  "notes": "intermaps-Winter-Widget unter winter.intermaps.com/wurzeralm/data?lang=de (Slug automatisch aus dem Gebietsnamen gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty. 8 Lifte, 13 Pisten, 1 Namensüberdeckung mit OSM."
 }

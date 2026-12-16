@@ -4,10 +4,14 @@
   "scope": "Piemont, Italien — Via Lattea, Sestriere (Colle, Borgata, Banchetta, Alpette)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/45438174"],
+  "osmIDs": [
+    "way/45438174"
+  ],
   "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,21 +20,114 @@
     },
     "lifts": {
       "rows": "li.lift-infos",
-      "name": ["div.lift-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période"],
-      "context": { "within": "details.sector-details", "contains": "SESTRIERE" }
+      "name": [
+        "div.lift-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SESTRIERE"
+      },
+      "expand": {
+        "SC SISES": [
+          "Sises"
+        ],
+        "TP. PRINCIPI": [
+          "Principi"
+        ],
+        "TP. JOLLY DX": [
+          "Jolly DX"
+        ],
+        "SG4* TREBIALS": [
+          "Trebials"
+        ],
+        "FV PATTEMOUCHE": [
+          "Pattemouche-Anfiteatro"
+        ],
+        "SG6* CIT ROC": [
+          "Cit Roc"
+        ],
+        "TP JOLLY SX": [
+          "Jolly"
+        ],
+        "SG4* BANCHETTA": [
+          "Chisonetto-Banchetta"
+        ],
+        "SG4 CAPRET": [
+          "Capret"
+        ],
+        "TP. ANFITEATRO": [
+          "Anfiteatro"
+        ],
+        "SG4 NUBE ARGENTO": [
+          "Nube d'Argento"
+        ],
+        "SG4* NUOVA NUBE": [
+          "Nuova Nube"
+        ],
+        "TC8* SESTR.- FRAITEVE": [
+          "Sestriere - Fraiteve 1"
+        ],
+        "SC ORSIERA": [
+          "Orsiera"
+        ]
+      }
     },
     "pistes": {
       "rows": "li.slopes-infos",
-      "name": ["div.slope-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période"],
-      "context": { "within": "details.sector-details", "contains": "SESTRIERE" }
+      "name": [
+        "div.slope-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SESTRIERE"
+      },
+      "expand": {
+        "3 bis blu": [
+          "3 bis"
+        ],
+        "4 blu": [
+          "4"
+        ],
+        "3 blu": [
+          "3"
+        ],
+        "32 blu": [
+          "32"
+        ],
+        "Tappeti Anfiteatro": [
+          "Area Tappeto Anfiteatro"
+        ]
+      }
     }
   },
   "license": "Sestrieres S.p.A. a s.u. — Bollettino apertura impianti-piste (Vialattea), published as the Via Lattea DigiSnow board on montgenevre.com",

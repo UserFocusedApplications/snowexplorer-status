@@ -1,28 +1,37 @@
 {
- "id": "tussey-mountain",
- "name": "Tussey Mountain",
- "osmIDs": [
-  "way/48782596"
- ],
- "url": "https://tusseymountain.com/mountain-stats",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
-   "name": [
-    "td:nth-of-type(1)",
-    "text"
-   ],
-   "status": [
-    "td:nth-of-type(3)",
-    "text"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Tussey Mountain — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://tusseymountain.com/mountain-stats. 15 Statuszeilen, 15 Namensueberdeckung."
+  "id": "tussey-mountain",
+  "name": "Tussey Mountain",
+  "osmIDs": [
+    "way/48782596"
+  ],
+  "url": "https://tusseymountain.com/mountain-stats",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "expand": {
+        "Little Bear": [
+          "Little Bear Double"
+        ],
+        "Utah": [
+          "Utah Quad"
+        ]
+      },
+      "skip": "^(?:SLOPE)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Tussey Mountain — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://tusseymountain.com/mountain-stats. 15 Statuszeilen, 15 Namensueberdeckung."
 }

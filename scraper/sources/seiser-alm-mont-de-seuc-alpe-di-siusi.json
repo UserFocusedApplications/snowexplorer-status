@@ -4,27 +4,94 @@
   "scope": "Dolomiten, Italien — Südtirol, Schlerngebiet (Seis am Schlern, Kastelruth, St. Ulrich)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540659516"],
+  "osmIDs": [
+    "way/540659516"
+  ],
   "url": "https://www.seiseralm.it/de/aktiv/winter/aufstiegsanlagen-im-winter.html",
   "pistes_url": "https://www.seiseralm.it/de/aktiv/winter/skifahren/skipisten.html",
   "kind": "html",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table[data-season=\"winter\"] tr[data-item-lid]",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["svg", "@class"],
-      "open": ["icon--open"],
-      "closed": ["icon--close"],
-      "kind": ["td:last-child", "text"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "svg",
+        "@class"
+      ],
+      "open": [
+        "icon--open"
+      ],
+      "closed": [
+        "icon--close"
+      ],
+      "kind": [
+        "td:last-child",
+        "text"
+      ],
+      "expand": {
+        "Zur Sonne": [
+          "Zur Sonne - Al Sole"
+        ],
+        "Steger/Dellai": [
+          "Steger Dellai"
+        ],
+        "Puflatsch": [
+          "Puflatsch - Bullaccia"
+        ]
+      }
     },
     "pistes": {
       "rows": "table[data-region-skicircuits=\"seiseralm\"] tr[data-item-lid]",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["svg", "@class"],
-      "open": ["icon--open"],
-      "closed": ["icon--close"],
-      "kind": ["td:nth-child(4)", "text"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "svg",
+        "@class"
+      ],
+      "open": [
+        "icon--open"
+      ],
+      "closed": [
+        "icon--close"
+      ],
+      "kind": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "expand": {
+        "Mezdì - Seilbahn St.Ulrich": [
+          "Mezdì - Cabinovia Ortisei"
+        ],
+        "Laurin Tal - Spitzbühl": [
+          "Laurin Valle - Spitzbühl"
+        ],
+        "Laurin Berg - Spitzbühl": [
+          "Laurin Monte - Spitzbühl"
+        ],
+        "Zur Sonne": [
+          "Al Sole"
+        ],
+        "Zur Sonne - Mezdì": [
+          "Al Sole - Mezdí"
+        ],
+        "Skischule - Eurotel 1 - Panorama": [
+          "Scuola Sci - Eurotel 1 - Panorama"
+        ],
+        "Puflatsch - Hexe": [
+          "Bullaccia - Strega"
+        ],
+        "Hexe - Puflatsch Lang": [
+          "Hexe - Puflatsch long"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Dolomitenregion Seiser Alm (seiseralm.it), lift data from Dolomiti Superski / DSS",

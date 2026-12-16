@@ -1,37 +1,48 @@
 {
- "id": "loch-lomond",
- "name": "Loch Lomond",
- "osmIDs": [
-  "relation/5432030"
- ],
- "url": "https://www.lochlomond.ca/conditions/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "pistes": {
-   "name": [
-    "td:nth-of-type(1)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(2)",
-    "text"
-   ],
-   "open": [
-    "open"
-   ],
-   "closed": [
-    "Closed"
-   ],
-   "skip": "Trail",
-   "rows": "div:nth-of-type(2) > div > div > div > div > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Loch Lomond — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.lochlomond.ca/conditions/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 11 Statuszeilen, 9 Namensüberdeckung mit OSM.",
- "allow_no_lifts": true
+  "id": "loch-lomond",
+  "name": "Loch Lomond",
+  "osmIDs": [
+    "relation/5432030"
+  ],
+  "url": "https://www.lochlomond.ca/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "pistes": {
+      "name": [
+        "td:nth-of-type(1)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "skip": "Trail",
+      "rows": "div:nth-of-type(2) > div > div > div > div > table tr",
+      "expand": {
+        "Old Joe’s": [
+          "Old Joes'"
+        ],
+        "Devil’s Dive": [
+          "Devil's Dive"
+        ],
+        "Devil’s Playground": [
+          "Devil's Playground"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Loch Lomond — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.lochlomond.ca/conditions/ (Domain per DNS-Raten gefunden, Statusseite über Link-Suche). 11 Statuszeilen, 9 Namensüberdeckung mit OSM.",
+  "allow_no_lifts": true
 }

@@ -4,27 +4,92 @@
   "scope": "Alpine Valley Ski Area, White Lake, Michigan, USA",
   "country": "us",
   "timezone": "America/Detroit",
-  "osmIDs": ["way/278930064"],
+  "osmIDs": [
+    "way/278930064"
+  ],
   "url": "https://skialpinevalley.com/snow-report/",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "p.slope-access-name",
-      "name": ["strong", "text", "^(.*?):?$"],
-      "status": ["", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Opening Soon", "Scheduled", "On Hold", "Delayed", "N/A"]
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opening Soon",
+        "Scheduled",
+        "On Hold",
+        "Delayed",
+        "N/A"
+      ],
+      "expand": {
+        "Chair Lift #4": [
+          "Chair 4"
+        ],
+        "Chair Lift #5": [
+          "Chair 5"
+        ],
+        "Chair Lift #7": [
+          "Chair 7"
+        ],
+        "Chair Lift #8": [
+          "Chair 8"
+        ]
+      }
     },
     "pistes": {
       "rows": "p.trail-access-name",
-      "name": ["strong", "text", "^(.*?):?$"],
-      "status": ["", "text"],
-      "kind": ["img", "@src", "/([a-z]+)\\.png"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Opening Soon", "Scheduled", "On Hold", "Delayed", "N/A"]
+      "name": [
+        "strong",
+        "text",
+        "^(.*?):?$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "kind": [
+        "img",
+        "@src",
+        "/([a-z]+)\\.png"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Opening Soon",
+        "Scheduled",
+        "On Hold",
+        "Delayed",
+        "N/A"
+      ],
+      "expand": {
+        "Hogs Back": [
+          "Hog's Back"
+        ],
+        "Trail Triangle": [
+          "Triangle"
+        ],
+        "Rumpelstiltskin": [
+          "Rumplestiltskin"
+        ]
+      }
     }
   },
   "license": "Alpine Valley Ski Area Michigan — Snow Report (skialpinevalley.com)",

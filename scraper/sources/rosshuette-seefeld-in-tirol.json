@@ -1,54 +1,74 @@
 {
- "id": "rosshuette-seefeld-in-tirol",
- "name": "Seefeld / Birkenlift & Geigenbühellift",
- "scope": "Seefeld in Tirol, Tirol, Österreich",
- "country": "at",
- "timezone": "Europe/Vienna",
- "osmIDs": [
-  "way/665167529"
- ],
- "url": "https://www.seefeld.com/de/birkenlift-geigenbuehel.html",
- "kind": "text",
- "headers": {
-  "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "pattern": "<div class=\"AWi94G_state\">.*?<p class=\"AWi94G_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"_7ULc8a_title\">.*?<span>(?P<name>[^<]+)</span>",
-   "flags": "s",
-   "open": [
-    "Geöffnet"
-   ],
-   "closed": [
-    "Geschlossen"
-   ],
-   "unknown": [
-    "Voraussichtlich",
-    "geplant",
-    "Keine Angabe"
-   ]
+  "id": "rosshuette-seefeld-in-tirol",
+  "name": "Seefeld / Birkenlift & Geigenbühellift",
+  "scope": "Seefeld in Tirol, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/665167529"
+  ],
+  "url": "https://www.seefeld.com/de/birkenlift-geigenbuehel.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.6"
   },
-  "pistes": {
-   "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\\\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
-   "flags": "s",
-   "open": [
-    "Geöffnet"
-   ],
-   "closed": [
-    "Geschlossen"
-   ],
-   "unknown": [
-    "Voraussichtlich",
-    "geplant",
-    "Keine Angabe"
-   ]
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<div class=\"AWi94G_state\">.*?<p class=\"AWi94G_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"_7ULc8a_title\">.*?<span>(?P<name>[^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ],
+      "expand": {
+        "Geigenbühellift I": [
+          "Geigenbühellift"
+        ],
+        "Geigenbühellift III (Zauberteppich)": [
+          "Zauberteppich"
+        ],
+        "Birkenlift I + II": [
+          "Birkenlift I",
+          "Birkenlift II"
+        ]
+      }
+    },
+    "pistes": {
+      "pattern": "<div class=\"UCcJVq_state\">.*?<p class=\"UCcJVq_label\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"aeJBAG_title\">.*?<span>(?P<name>[^<]+)</span></div><div class=\"M9bnMW_type[^\\\"]*\">.*?<p class=\"M9bnMW_label\">(?P<kind>[^<]+)</p>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "Voraussichtlich",
+        "geplant",
+        "Keine Angabe"
+      ],
+      "expand": {
+        "Abfahrt Geigenbühel I": [
+          "Geigenbühel"
+        ],
+        "Abfahrt Birkenlift I und II": [
+          "Birkenlift-Abfahrt"
+        ]
+      }
+    },
+    "updated": {
+      "selector": "div.CeBJnq_footer",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}, \\d{2}:\\d{2}"
+    }
   },
-  "updated": {
-   "selector": "div.CeBJnq_footer",
-   "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}, \\d{2}:\\d{2}"
-  }
- },
- "license": "Region Seefeld – Tirols Hochplateau (seefeld.com), Statusmeldung der Bergbahnen Rosshütte / Geigenbühel & Birkenlift",
- "notes": "Seefeld – Birkenlift & Geigenbühellift (Tirol), Betreiber Geigenbühellift/Birkenlift, Status über die Regionsseite https://www.seefeld.com/de/birkenlift-geigenbuehel.html (Next.js/mco-view-component). Das Board listet das Gebiet vollständig: 7 Lifte (Geigenbühellift I, III Zauberteppich, IV, Birkenlift I + II, Birkenlift III Zauberteppich, Birkenlift IV Zauberteppich, Birkenlift Förderband) und 4 Pisten (Abfahrt Geigenbühel I, Abfahrt Birkenlift I und II, Abfahrt Birkenlift III Zauberteppich, Verbindungsfahrt Geigenbühel - Birkenlift). Gleiche CSS-Hashes und Regelwerk wie seefeld-rosshuette.json (AWi94G/UCcJVq/aeJBAG/M9bnMW). Die Seite enthält nur dieses Gebiet (nicht Rosshütte/Gschwandtkopf). Fußzeile 'Zuletzt aktualisiert am 14.12.2026, 19:47 Uhr'. Queue way/665167529 zählt 10 OSM-Objekte, der Betreiber 7 Anlagen. zero_open_ok."
+  "license": "Region Seefeld – Tirols Hochplateau (seefeld.com), Statusmeldung der Bergbahnen Rosshütte / Geigenbühel & Birkenlift",
+  "notes": "Seefeld – Birkenlift & Geigenbühellift (Tirol), Betreiber Geigenbühellift/Birkenlift, Status über die Regionsseite https://www.seefeld.com/de/birkenlift-geigenbuehel.html (Next.js/mco-view-component). Das Board listet das Gebiet vollständig: 7 Lifte (Geigenbühellift I, III Zauberteppich, IV, Birkenlift I + II, Birkenlift III Zauberteppich, Birkenlift IV Zauberteppich, Birkenlift Förderband) und 4 Pisten (Abfahrt Geigenbühel I, Abfahrt Birkenlift I und II, Abfahrt Birkenlift III Zauberteppich, Verbindungsfahrt Geigenbühel - Birkenlift). Gleiche CSS-Hashes und Regelwerk wie seefeld-rosshuette.json (AWi94G/UCcJVq/aeJBAG/M9bnMW). Die Seite enthält nur dieses Gebiet (nicht Rosshütte/Gschwandtkopf). Fußzeile 'Zuletzt aktualisiert am 14.12.2026, 19:47 Uhr'. Queue way/665167529 zählt 10 OSM-Objekte, der Betreiber 7 Anlagen. zero_open_ok."
 }

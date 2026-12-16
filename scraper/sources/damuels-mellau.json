@@ -4,10 +4,14 @@
   "scope": "Damüls, Bregenzerwald, Vorarlberg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/19789326"],
+  "osmIDs": [
+    "relation/19789326"
+  ],
   "url": "https://www.damuels-mellau.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://ski.damuels-mellau.at/&region=damuels-mellau&type=lift",
   "kind": "json",
-  "headers": { "Accept-Language": "de,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
   "pistes_url": "https://www.damuels-mellau.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api?lang=de&client=http://ski.damuels-mellau.at/&region=damuels-mellau&type=piste",
   "extract": {
     "updated": "meta.lastUpdate",
@@ -15,17 +19,113 @@
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
-      "kind": "type"
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
+      "kind": "type",
+      "expand": {
+        "Uga Express": [
+          "Uga-Express"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities",
       "name": "title",
       "status": "status",
-      "open": ["1"],
-      "closed": ["2"],
-      "kind": "type"
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "2"
+      ],
+      "kind": "type",
+      "expand": {
+        "1 Abfahrt Herzegg": [
+          "Herzegg"
+        ],
+        "10 Abfahrt Sonnenheim": [
+          "Sonnenheim"
+        ],
+        "11 Abfahrt Nordhang": [
+          "Nordhang"
+        ],
+        "14 Abfahrt Hochalpe": [
+          "Hochalpe"
+        ],
+        "3 Abfahrt Hohes Licht": [
+          "Hohes Licht"
+        ],
+        "3a Abfahrt Mittagsspitze": [
+          "Mittagsspitze"
+        ],
+        "5 Abfahrt 1800": [
+          "1800"
+        ],
+        "7 Abfahrt Halde": [
+          "Halde"
+        ],
+        "8 Abfahrt Stofel": [
+          "Stofel"
+        ],
+        "18 Rot Spitzgrätli": [
+          "Spitzgrätli"
+        ],
+        "12 Abfahrt Glaubicht": [
+          "Glaubicht"
+        ],
+        "13 Abfahrt Hohe Wacht": [
+          "Hohe Wacht"
+        ],
+        "16 Abfahrt Hochblanken": [
+          "Hochblanken"
+        ],
+        "17 Abfahrt Wäldle": [
+          "Wäldle"
+        ],
+        "2 Abfahrt Uga": [
+          "Uga"
+        ],
+        "2a Abfahrt Walisgaden": [
+          "Walisgaden"
+        ],
+        "2b Rennstrecke": [
+          "2b - Rennstrecke"
+        ],
+        "4 Abfahrt Zilla": [
+          "Zilla"
+        ],
+        "6 Abfahrt Grüsch": [
+          "Grüsch"
+        ],
+        "9 Abfahrt Furka": [
+          "Furka"
+        ],
+        "1 Skiroute Hohe Kante": [
+          "Skiroute Hohe Kante"
+        ],
+        "2 Skiroute Sunnegg Steilhang": [
+          "Skiroute Sunnegg Steilhang"
+        ],
+        "3 Skiroute Sunnegg Nord": [
+          "Skiroute Sunnegg Nord"
+        ],
+        "4 Skiroute Hohes Licht": [
+          "Skiroute Hohes Licht"
+        ],
+        "5 Skiroute Hasenbühel": [
+          "Skiroute Hasenbühel"
+        ],
+        "6 Skiroute Wannenkopf": [
+          "Skiroute Wannenkopf"
+        ],
+        "8 Skiroute Sünserjoch": [
+          "Skiroute Sünserjoch"
+        ]
+      }
     }
   },
   "license": "Seilbahnen Damüls-Mellau Ski — Lift- und Pistenstatus (Micado Facility API)",

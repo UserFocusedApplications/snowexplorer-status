@@ -178,5 +178,27 @@
     }
   ],
   "license": "Niseko United / Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Die Statusseite bettet die Yukiyama-API ein; deren Endpunkt latest-facility/backward?facilityType=lift|slope&lang=en&skiareaId= liefert JSON results[] mit name und status. Vier Teilgebiete: Annupuri 393, Niseko Village 394, Grand Hirafu 390, Hanazono 379 — je ein Lift- und ein Pisten-Part (8 Teile). Yukiyama-Statuswoerter (aus yukiyama2niseko_2022.js): OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft, SUSPENDED steckt in OPERATION_TEMPORARILY_SUSPENDED). Pisten nutzen OPEN/CLOSED. api responds gzip (curl --compressed). Lifte: 27 Zeilen (6/8/9/4). Pisten: 95 Zeilen, aber Annupuri (13) und Grand Hirafu (20) liefern leere Namen (Nacht-/Verbindungskurse) — build verwirft sie, bleiben 62 benannte Pisten (28 Niseko Village, 22 Grand Hirafu, 12 Hanazono); Annupuri-Pisten kommen derzeit ohne Namen, daher keine Pistenzeilen fuer Annupuri. Am 14/12/2026 0/27 Lifte, 1/62 Pisten."
+  "notes": "Die Statusseite bettet die Yukiyama-API ein; deren Endpunkt latest-facility/backward?facilityType=lift|slope&lang=en&skiareaId= liefert JSON results[] mit name und status. Vier Teilgebiete: Annupuri 393, Niseko Village 394, Grand Hirafu 390, Hanazono 379 — je ein Lift- und ein Pisten-Part (8 Teile). Yukiyama-Statuswoerter (aus yukiyama2niseko_2022.js): OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt (unknown wird zuerst geprueft, SUSPENDED steckt in OPERATION_TEMPORARILY_SUSPENDED). Pisten nutzen OPEN/CLOSED. api responds gzip (curl --compressed). Lifte: 27 Zeilen (6/8/9/4). Pisten: 95 Zeilen, aber Annupuri (13) und Grand Hirafu (20) liefern leere Namen (Nacht-/Verbindungskurse) — build verwirft sie, bleiben 62 benannte Pisten (28 Niseko Village, 22 Grand Hirafu, 12 Hanazono); Annupuri-Pisten kommen derzeit ohne Namen, daher keine Pistenzeilen fuer Annupuri. Am 14/12/2026 0/27 Lifte, 1/62 Pisten.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "King Gondola - 8 Person": [
+          "King Gondola"
+        ],
+        "Hanazono Symphony Gondola": [
+          "HANAZONO シンフォニーゴンドラ"
+        ],
+        "Hanazono Lift#1": [
+          "HANAZONO第1リフトフード付き"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Dai-ni no kabe": [
+          "第2の壁"
+        ]
+      }
+    }
+  }
 }

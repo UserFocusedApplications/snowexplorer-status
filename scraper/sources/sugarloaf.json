@@ -4,28 +4,175 @@
   "scope": "Maine, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["relation/18484946"],
+  "osmIDs": [
+    "relation/18484946"
+  ],
   "url": "https://www.sugarloaf.com/api/reportpal?resortName=sl&useReportPal=true",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "root": "facilities.areas.area[*].lifts.lift",
       "name": "name",
       "status": "status",
       "kind": "type",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Moose-calator": [
+          "Moosecalator"
+        ],
+        "Double Runner West": [
+          "Doubble Runner West"
+        ],
+        "SuperQuad": [
+          "Sugarloaf SuperQuad"
+        ],
+        "#3 T-Bar/Bateau": [
+          "Bateau T-Bar"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities.areas.area[*].trails.trail",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["open", "event"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "open": [
+        "open",
+        "event"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "The Birches": [
+          "Birches Slope"
+        ],
+        "Lower Narrow Gauge": [
+          "L. Narrow Gauge"
+        ],
+        "Middle Narrow Gauge": [
+          "Narrow Gauge"
+        ],
+        "Tote Road X-Cut": [
+          "Tote Road Crosscut"
+        ],
+        "Hayburner": [
+          "Hayburnder"
+        ],
+        "Lower Bubblecuffer": [
+          "L. Bubblecuffer"
+        ],
+        "Midstation X-Cut": [
+          "Mid-Station X-Cut"
+        ],
+        "Upper Binder": [
+          "U. Binder"
+        ],
+        "Upper Bubblecuffer": [
+          "U. Bubblecuffer"
+        ],
+        "Lower Cruiser": [
+          "L. Cruiser"
+        ],
+        "Lower Pole Line": [
+          "Lower Poleline"
+        ],
+        "Lower Stub's Trail": [
+          "Lower Stub's"
+        ],
+        "Upper Cruiser": [
+          "U. Cruiser"
+        ],
+        "Upper Pole Line": [
+          "Upper Poleline"
+        ],
+        "Haulback": [
+          "Haul Back"
+        ],
+        "Lower Boomauger": [
+          "L. Boomauger"
+        ],
+        "Bubblecuffer Ext": [
+          "Bubblecuffer Extension"
+        ],
+        "Gondola Line Ext": [
+          "Gondola Line Extension"
+        ],
+        "Hard Tack": [
+          "Hard Track"
+        ],
+        "High Rigger": [
+          "High Rigger (Back Side)"
+        ],
+        "White Nitro Ext": [
+          "White Nitro Extension"
+        ],
+        "Winter's Way Ext": [
+          "Winter's Way Extension"
+        ],
+        "Binder Ext": [
+          "Binder Extension"
+        ],
+        "Narrow Gauge Ext": [
+          "Narrow Gauge Extension"
+        ],
+        "Tote Road Ext": [
+          "Tote Road Extension"
+        ],
+        "Windrow Ext.": [
+          "Windrow Extension"
+        ],
+        "WMXCut": [
+          "West Mountain Crosscut"
+        ],
+        "Androscoggin Glade": [
+          "Adroscoggin Glade"
+        ],
+        "Birler Glade One": [
+          "Birler Glade 1"
+        ],
+        "Birler Glade Two": [
+          "Birler Glade 2"
+        ],
+        "Edger Glade One": [
+          "Edger 1"
+        ],
+        "Edger Glade Two": [
+          "Edger 2"
+        ],
+        "Sweeper Glade One": [
+          "Sweeper 1"
+        ],
+        "Sweeper Glade Two": [
+          "Sweeper 2"
+        ],
+        "Cant Dog One": [
+          "Can't Dog 1"
+        ],
+        "Cant Dog Two": [
+          "Can't Dog 2"
+        ]
+      }
     },
     "updated": "liftsUpdated"
   },

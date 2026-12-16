@@ -121,5 +121,21 @@
   "engine_needs": [
     "A 'tabs' shape: rows = pane selector plus name from the matching tab-control label, so a Divi tab widget (lift status per tab, lift name only in the tab nav) does not need one hard-coded text pattern per tab index.",
     "kind 'parts' drops the operator timestamp: 'updated' is only read in the single-url branch, so the page's 'Last updated: 27 October 2026' cannot be carried through a multi-part source."
-  ]
+  ],
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Guthries Double Chair": [
+          "Guthries Double Chairlift"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "Guthries Chutes (Hike Only)": [
+          "Guthries Chutes"
+        ]
+      }
+    }
+  }
 }

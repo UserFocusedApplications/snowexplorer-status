@@ -4,19 +4,32 @@
   "scope": "Uludağ, Bursa, Türkei",
   "country": "tr",
   "timezone": "Europe/Istanbul",
-  "osmIDs": ["way/1461286980"],
+  "osmIDs": [
+    "way/1461286980"
+  ],
   "url": "https://gouludag.com/api/content/lifts?lang=tr",
   "pistes_url": "https://gouludag.com/api/content/pistes?lang=tr",
   "kind": "json",
-  "headers": { "Accept": "application/json", "Accept-Language": "tr,en;q=0.5" },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "tr,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "root": "",
       "name": "translations.0.name",
       "status": "status",
       "kind": "liftType",
-      "open": ["open", "açık", "acik"],
-      "closed": ["closed", "kapalı", "kapali"],
+      "open": [
+        "open",
+        "açık",
+        "acik"
+      ],
+      "closed": [
+        "closed",
+        "kapalı",
+        "kapali"
+      ],
       "unknown": [
         "maintenance",
         "bakım",
@@ -28,15 +41,64 @@
         "beklemede",
         "on hold",
         "planned"
-      ]
+      ],
+      "expand": {
+        "Belvü Teleski": [
+          "Belvü"
+        ],
+        "Karkay Telesiyej": [
+          "Karkay"
+        ],
+        "Alkoçlar USİ Teleski": [
+          "Alkoçlar"
+        ],
+        "İtalyan Teleski": [
+          "İtalyan"
+        ],
+        "Cennetkaya 2 Teleski": [
+          "Cennetkaya Teleski"
+        ],
+        "Tutyeli Telesiyej": [
+          "Tutyeli Telesiej"
+        ],
+        "Kuşaklıkaya Telesiyej": [
+          "Kuşaklıkaya Telesiej"
+        ],
+        "Mandra Teleski": [
+          "Mandra"
+        ],
+        "Karinna Teleski": [
+          "Karinna"
+        ],
+        "Monte Baia Teleski": [
+          "Monte Baia"
+        ],
+        "Kırkgözler Teleski": [
+          "Kırkgözler"
+        ],
+        "Maden Telesiyej": [
+          "Maden"
+        ],
+        "Teleferik | Bursa -> Sarıalan": [
+          "Bursa Teferrüç-Kurbağakaya Uludağ Teleferiği"
+        ]
+      }
     },
     "pistes": {
       "root": "",
       "name": "translations.0.name",
       "status": "status",
       "kind": "difficulty",
-      "open": ["open", "açık", "acik"],
-      "closed": ["closed", "kapalı", "kapali"],
+      "open": [
+        "open",
+        "açık",
+        "acik"
+      ],
+      "closed": [
+        "closed",
+        "kapalı",
+        "kapali"
+      ],
       "unknown": [
         "maintenance",
         "bakım",
@@ -48,7 +110,45 @@
         "beklemede",
         "on hold",
         "planned"
-      ]
+      ],
+      "expand": {
+        "Fahri - Ana Pist": [
+          "Fahri Pisti"
+        ],
+        "Belvü - Gondol Bağlantısı": [
+          "Alkoçlar-Belvü Pisti"
+        ],
+        "Belvü - İtalyan Bağlantısı": [
+          "İtalyan Pisti"
+        ],
+        "Tutyeli - Cennetkaya Bağlantısı": [
+          "Tutyeli - Cennetkauya Bağlantı"
+        ],
+        "Beceren Pisti - Sağ": [
+          "Beceren Pisti"
+        ],
+        "Yazıcı Pisti - Sağ": [
+          "Yazıcı Pisti"
+        ],
+        "Cennetkaya - Cennet Yolu": [
+          "Cennetkaya Pisti"
+        ],
+        "Kuşaklıkaya - Ana Pist": [
+          "Kuşaklıkaya-Alt"
+        ],
+        "Kuşaklıkaya - Off Pist": [
+          "Kuşaklıkaya-Üst"
+        ],
+        "Mandra - Ana Pist Sağ": [
+          "Mandra Pisti"
+        ],
+        "Monte Baia - Kırkgözler Bağlantı": [
+          "Monte Baia Pisti"
+        ],
+        "Maden - Ana Pist": [
+          "Maden Pisti"
+        ]
+      }
     }
   },
   "license": "Uludağ Alan Başkanlığı (staatliche Gebietsdirektion Uludağ) — Live-Anlagendaten",

@@ -25,7 +25,15 @@
       ],
       "unknown": [
         "UNAVAILABLE"
-      ]
+      ],
+      "expand": {
+        "Birg – Schilthorn": [
+          "Birg - Schilthorn"
+        ],
+        "Mürren – Birg": [
+          "Mürren - Birg"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\"id\":\"muerren_schilthorn_track_[^\"]*\",\"name\":\"(?P<name>[^\"]+)\",\"(?:difficulty\":\"[^\"]*\",)?\"trackType\":\"(?P<kind>PISTE_EASY|PISTE_MEDIUM|PISTE_HARD|PISTE_VARIANT|VALLEY_RUN)\",\"lengthInMeter\":[^,]*,(?:\"info\":\"(?:[^\"\\\\]|\\\\.)*\",)?\"status\":\"(?P<status>[A-Z]+)\"",
@@ -37,7 +45,45 @@
       ],
       "unknown": [
         "UNAVAILABLE"
-      ]
+      ],
+      "expand": {
+        "5 Palace-Run": [
+          "Palace-Run"
+        ],
+        "1 Winteregg - Oberberg": [
+          "Winteregg-Oberberg"
+        ],
+        "13 Stellifluh": [
+          "Stellifluh"
+        ],
+        "24 Gimmeln": [
+          "Gimmeln"
+        ],
+        "25 Finel": [
+          "Finel"
+        ],
+        "6 Bob-Run": [
+          "Bob Run"
+        ],
+        "20 Hindenburg": [
+          "Hindenburg"
+        ],
+        "2 Dreistern": [
+          "Dreistern"
+        ],
+        "4 Maulerhubel": [
+          "Maulerhubel"
+        ],
+        "7 Allmi": [
+          "Allmi"
+        ],
+        "26 Wintertal": [
+          "Wintertal"
+        ],
+        "21 Kandahar": [
+          "Kandahar"
+        ]
+      }
     },
     "updated": "lastUpdated"
   },

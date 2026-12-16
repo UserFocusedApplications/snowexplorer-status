@@ -1,66 +1,83 @@
 {
- "id": "granite-peak-ski-area",
- "name": "Granite Peak Ski Area",
- "osmIDs": [
-  "way/317142448"
- ],
- "url": "https://skigranitepeak.com/mountain-info/mountain-report",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.f-icon",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div.component-row.lift-title"
-  }
- },
- "zero_open_ok": true,
- "license": "Granite Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://skigranitepeak.com/mountain-info/mountain-report. 7 Statuszeilen, 6 Namensueberdeckung."
+  "id": "granite-peak-ski-area",
+  "name": "Granite Peak Ski Area",
+  "osmIDs": [
+    "way/317142448"
+  ],
+  "url": "https://skigranitepeak.com/mountain-info/mountain-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.f-icon",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div.component-row.lift-title",
+      "expand": {
+        "Comet 6-Pack": [
+          "Comet"
+        ],
+        "Frosty Carpet": [
+          "Frosty-the-Snowman"
+        ],
+        "Blizzard Carpet": [
+          "Blizzard"
+        ],
+        "Cupid Quad": [
+          "Cupid"
+        ],
+        "Dasher Quad": [
+          "Dasher"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Granite Peak Ski Area — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://skigranitepeak.com/mountain-info/mountain-report. 7 Statuszeilen, 6 Namensueberdeckung."
 }

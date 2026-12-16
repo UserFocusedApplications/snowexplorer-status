@@ -20,7 +20,45 @@
       ],
       "closed": [
         "2"
-      ]
+      ],
+      "expand": {
+        "Schönangerbahn": [
+          "Schönanger"
+        ],
+        "Abergalmbahn": [
+          "Abergalm"
+        ],
+        "Schwarzeckalmbahn": [
+          "Schwarzeckalm"
+        ],
+        "Hochmaisbahn": [
+          "Hochmais"
+        ],
+        "Faschinglift I": [
+          "Faschinglift 1"
+        ],
+        "Faschinglift II": [
+          "Faschinglift 2"
+        ],
+        "Dacheggbahn": [
+          "Dachegg"
+        ],
+        "Zachhofalmbahn": [
+          "Zachhofalm"
+        ],
+        "Babylift Zachhof": [
+          "Zachhof Babylift"
+        ],
+        "Bürglalmbahn": [
+          "Bürglalm"
+        ],
+        "Karbachalmbahn": [
+          "Karbachalm"
+        ],
+        "Fellersbachbahn": [
+          "Fellersbach"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\\{\"title\":\\s*\"(?P<name>[^\"]+)\"\\s*,\\s*\"type\":\\s*\"[^\"]*piste[^\"]*\"\\s*,\\s*\"typeName\":\\s*\"(?P<kind>Piste [^\"]*)\"\\s*,\\s*\"state\":\\s*\"(?P<status>[0-9])\"\\s*,\\s*\"facilitieLength\":\\s*\"[^\"]*\"\\s*,\\s*\"facilitieHeight\":\\s*\"[^\"]*\"\\}",
@@ -29,7 +67,102 @@
       ],
       "closed": [
         "2"
-      ]
+      ],
+      "expand": {
+        "10 Familienabfahrt Aberg": [
+          "Familienabfahrt Aberg"
+        ],
+        "10a Ahornabfahrt": [
+          "Ahornabfahrt"
+        ],
+        "23 Karliftabfahrt oberer Teil": [
+          "Karlift Nr.23 Oberer Teil"
+        ],
+        "24 Karliftabfahrt a": [
+          "Karliftabfahrt a"
+        ],
+        "23 Karliftabfahrt b": [
+          "Karliftabfahrt b"
+        ],
+        "15 Steile Viererabfahrt": [
+          "Steile Viererabfahrt"
+        ],
+        "16 Schreinerlochabfahrt": [
+          "Schreinerlochabfahrt"
+        ],
+        "18 Schreinerabfahrt": [
+          "Schreinerabfahrt"
+        ],
+        "19 Schwarzeckalmabfahrt": [
+          "Schwarzeckalmabfahrt"
+        ],
+        "29 Familienabfahrt Hinterthal": [
+          "Familienabfahrt Hinterthal"
+        ],
+        "30 Hintermoosabfahrt": [
+          "Hintermoosabfahrt"
+        ],
+        "31 Hochmaisabfahrt": [
+          "Hochmaisabfahrt"
+        ],
+        "35 Faschingabfahrt": [
+          "Faschingabfahrt"
+        ],
+        "25 Familienabfahrt Simmerllift": [
+          "Simmerlift Familienabfahrt"
+        ],
+        "26 Nordabfahrt": [
+          "Nordabfahrt"
+        ],
+        "26a Skiweg Natrun": [
+          "Skiweg Natrun"
+        ],
+        "5 Steilhangabfahrt": [
+          "Steilhangabfahrt"
+        ],
+        "6 Natrunschleppliftabfahrt": [
+          "Natrunschleppliftabfahrt"
+        ],
+        "9 Sonnbergabfahrt": [
+          "Sonnbergabfahrt"
+        ],
+        "11 Dacheggabfahrten": [
+          "Dacheggabfahrten"
+        ],
+        "13 Familienabfahrt Zachhofalm": [
+          "Familienabfahrt Zachhofalm"
+        ],
+        "13a Trassenabfahrt Zachhofalm": [
+          "Trassenabfahrt Zachhofalm"
+        ],
+        "14 Bürglalmabfahrt": [
+          "Bürglalmabfahrt"
+        ],
+        "14 Abfahrt Wastlhöhe": [
+          "Abfahrt Wastlhöhe"
+        ],
+        "14a Skiweg Bürglalm": [
+          "Skiweg Bürglalm"
+        ],
+        "Liebenauabfahrten": [
+          "Liebenaualm"
+        ],
+        "Skiweg Zachhof-Babylift-Dorf": [
+          "Skiweg Zachhof Babylift"
+        ],
+        "1 Ostabfahrt": [
+          "Ostabfahrt"
+        ],
+        "1 Schneebergabfahrt": [
+          "Schneebergabfahrt"
+        ],
+        "3 Fellersbachabfahrt": [
+          "Fellersbachabfahrt"
+        ],
+        "4 Kings Corner": [
+          "Kings Corner"
+        ]
+      }
     },
     "updated": {
       "selector": "div.tab-content.liftstate p.footer.small-text",

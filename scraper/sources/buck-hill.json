@@ -4,27 +4,70 @@
   "scope": "Minnesota, USA — Burnsville (Twin Cities)",
   "country": "us",
   "timezone": "America/Chicago",
-  "osmIDs": ["way/1344641638"],
+  "osmIDs": [
+    "way/1344641638"
+  ],
   "url": "https://buckhill.com/skiing-snowboarding/winter-trail-map/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.wpDataTableContainerSimpleTable table.wpdtSimpleTable tbody tr",
-      "context": { "within": "div.wpDataTableContainerSimpleTable", "contains": "LIFTS" },
-      "name": ["td:nth-child(1)", "text", "^(?:\\d+\\s*-\\s*)?(.+)$"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "context": {
+        "within": "div.wpDataTableContainerSimpleTable",
+        "contains": "LIFTS"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text",
+        "^(?:\\d+\\s*-\\s*)?(.+)$"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Redtail Ridge Rope Tow": [
+          "Red Tail Rope Tow"
+        ],
+        "Little Jibber Rope Tow": [
+          "Little Jibber Tow Rope"
+        ],
+        "Snow Tubing Carpet": [
+          "Snow Tubing Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.wpDataTableContainerSimpleTable table.wpdtSimpleTable tbody tr",
-      "context": { "within": "div.wpDataTableContainerSimpleTable", "contains": "TRAILS" },
-      "name": ["td:nth-child(1)", "text", "^(?:\\d+\\s*-\\s*)?(.+)$"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["open"],
-      "closed": ["closed"]
+      "context": {
+        "within": "div.wpDataTableContainerSimpleTable",
+        "contains": "TRAILS"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text",
+        "^(?:\\d+\\s*-\\s*)?(.+)$"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
     }
   },
   "license": "Buck Hill's own Winter Trail Map status report",

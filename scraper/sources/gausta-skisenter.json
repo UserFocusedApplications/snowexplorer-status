@@ -4,10 +4,15 @@
   "scope": "Tinn, Telemark, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["relation/8191791"],
+  "osmIDs": [
+    "relation/8191791"
+  ],
   "url": "https://connect.spotlio.com/integration/skitude/v2/integrationsData?api=&resortUuid=109ed450e49a99c6731d797151a97a8e5a3843eeba686b53ddd26b015093d135",
   "kind": "json",
-  "headers": { "Accept": "application/json", "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
@@ -15,20 +20,84 @@
       "name": "name",
       "status": "state",
       "kind": "lift_type",
-      "filter": { "type": ["lift"] },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["partially-open", "in-preparation", "preparation"]
+      "filter": {
+        "type": [
+          "lift"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "partially-open",
+        "in-preparation",
+        "preparation"
+      ],
+      "expand": {
+        "A. Lilleputt": [
+          "Lilleputt"
+        ],
+        "B. Skipsheisen": [
+          "Skipsheisen"
+        ],
+        "C. Utsikten": [
+          "Utsikten"
+        ],
+        "D. Tinnheisen": [
+          "Tinnheisen"
+        ],
+        "E. Vatnedalsheisen": [
+          "Vatnedalheisen"
+        ],
+        "F. Vatnedal 2": [
+          "Vatnedal 2"
+        ],
+        "G. Gaustablikkekspressen": [
+          "Gaustablikk Ekspressen"
+        ],
+        "H. Brendstaulheisen": [
+          "Brendstaulheisen"
+        ],
+        "J. Fyrieggheisen": [
+          "Fyrieggheisen"
+        ],
+        "K. Fjellheisen": [
+          "Fjellheisen"
+        ],
+        "M. Parkheisen": [
+          "Parkheisen"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities[*].list",
       "name": "name",
       "status": "state",
       "kind": "difficulty",
-      "filter": { "type": ["slope"] },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["partially-open", "in-preparation", "preparation"]
+      "filter": {
+        "type": [
+          "slope"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "partially-open",
+        "in-preparation",
+        "preparation"
+      ],
+      "expand": {
+        "14. Telemarksvingen": [
+          "Telemarksvingen"
+        ]
+      }
     }
   },
   "license": "Gausta Skisenter – Status for heis (gausta.com/Statusforheis, Spotlio open-status board)",

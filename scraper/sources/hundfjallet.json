@@ -4,26 +4,58 @@
   "scope": "Sälen, Dalarna — SkiStar",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["relation/17961543"],
+  "osmIDs": [
+    "relation/17961543"
+  ],
   "url": "https://www.skistar.com/sv/vara-skidorter/salen/vinter-i-salen/vader-och-backar/hundfjallet/SimpleView/",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "li.c-lpv-list__item:not(:has([class*='c-lpv__slope-icon']))",
-      "name": ["div.c-lpv-list__item-name", "text"],
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ],
+      "expand": {
+        "Grytanliften": [
+          "Grytan"
+        ]
+      },
+      "skip": "^(?:Rullband\\ Hundfjällstorget|Rullband\\ Trollbäckstorget)$"
     },
     "pistes": {
       "rows": "li.c-lpv-list__item:has([class*='c-lpv__slope-icon'])",
-      "name": ["div.c-lpv-list__item-name", "text"],
-      "status": ["div.c-lpv-list__item-status", "@class"],
-      "open": ["is-open"],
-      "closed": ["is-closed"],
-      "unknown": ["is-unknown"]
+      "name": [
+        "div.c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        "div.c-lpv-list__item-status",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "unknown": [
+        "is-unknown"
+      ]
     }
   },
   "license": "SkiStar — Hundfjället liftar och backar (SimpleView)",

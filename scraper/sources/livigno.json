@@ -4,17 +4,126 @@
   "scope": "Lombardia, Italia — Alta Valtellina (Livigno, Mottolino, Carosello 3000)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540676705"],
+  "osmIDs": [
+    "way/540676705"
+  ],
   "url": "https://www.skipasslivigno.com/it/impianti-e-piste/",
   "kind": "html",
-  "headers": { "Accept-Language": "it,it-IT;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it,it-IT;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "div.one-col-title-text-resorts-table__resort",
-      "name": [".one-col-title-text-resorts-table__resort-name", "text"],
-      "status": [".one-col-title-text-resorts-table__resort-state", "@class"],
-      "open": ["resort-state--opened"],
-      "closed": ["resort-state--closed"]
+      "name": [
+        ".one-col-title-text-resorts-table__resort-name",
+        "text"
+      ],
+      "status": [
+        ".one-col-title-text-resorts-table__resort-state",
+        "@class"
+      ],
+      "open": [
+        "resort-state--opened"
+      ],
+      "closed": [
+        "resort-state--closed"
+      ],
+      "expand": {
+        "Seggiovia Teola Pianoni bassi": [
+          "Teola Pianoni Bassi (1)"
+        ],
+        "Sciovia Planon": [
+          "Planon Skilift (2)"
+        ],
+        "Telecabina Mottolino": [
+          "Mottolino Gondola (3)"
+        ],
+        "Seggiovia Valfin Monte Neve": [
+          "Valfin Monte della Neve (4)"
+        ],
+        "Seggiovia Monte Sponda": [
+          "Monte Sponda (5)"
+        ],
+        "Sciovia Easy Lift": [
+          "Easy Lift (6)"
+        ],
+        "Seggiovia Yepi Lift": [
+          "Yepi Lift (7)"
+        ],
+        "Seggiovia Trepalle": [
+          "Trepalle (8)"
+        ],
+        "Sciovia Palipert": [
+          "Palipert (9)"
+        ],
+        "Sciovia Amerikan": [
+          "Amerikan (10)"
+        ],
+        "Telecabina Carosello 3000 I": [
+          "Carosello 3000 I (11)"
+        ],
+        "Telecabina Carosello 3000 II": [
+          "Carosello 3000 II (12)"
+        ],
+        "Seggiovia Baby Lac Salin": [
+          "Baby Lac Salin (13)"
+        ],
+        "Seggiovia Federia": [
+          "Federia (14)"
+        ],
+        "Seggiovia Blesaccia I": [
+          "Blesaccia I (15)"
+        ],
+        "Seggiovia Altavista": [
+          "Alta Vista (16)"
+        ],
+        "Sciovia San Rocco": [
+          "San Rocco (17a)"
+        ],
+        "Seggiovia San Rocco": [
+          "San Rocco (17b)"
+        ],
+        "Sciovia Doss 18": [
+          "Doss (18)"
+        ],
+        "Seggiovia Fontane Vetta": [
+          "Fontane Vetta (19)"
+        ],
+        "Sciovia Ski School Area": [
+          "Ski School Area (20)"
+        ],
+        "Sciovia Del Sole": [
+          "Sciovia del Sole (21)"
+        ],
+        "Sciovia Pian Della Volpe": [
+          "Pian della Volpe (22)"
+        ],
+        "Seggiovia Campo Scuola": [
+          "Campo Scuola (23)"
+        ],
+        "Sciovia Mini Lift Scuola": [
+          "Mini Lift Scuola (24)"
+        ],
+        "Telecabina Livigno Centro Tagliede": [
+          "Livigno-Tagliede (25)"
+        ],
+        "Telecabina Tagliede Costaccia": [
+          "Tagliede - Costaccia (27)"
+        ],
+        "Seggiovia Valandrea Vetta": [
+          "Valandrea - Vetta (28)"
+        ],
+        "Sciovia Valandrea": [
+          "Valandrea (29b)"
+        ],
+        "Seggiovia Botarel": [
+          "Botarel (29a)"
+        ],
+        "Telecabina Cassana": [
+          "Cassana (30)"
+        ]
+      }
     }
   },
   "license": "Skipass Livigno — stato impianti in tempo reale",

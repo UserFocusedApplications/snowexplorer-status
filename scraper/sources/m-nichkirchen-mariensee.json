@@ -1,71 +1,85 @@
 {
- "id": "m-nichkirchen-mariensee",
- "name": "Mönichkirchen - Mariensee",
- "osmIDs": [
-  "way/335619937"
- ],
- "url": "https://www.erlebnisalm.com/liftstatus-schneehoehen",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.status-icon",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen",
-    "verde",
-    "zielony"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot",
-    "rosso",
-    "rojo",
-    "czerwony"
-   ],
-   "rows": "div.winterDataTable__row"
-  }
- },
- "zero_open_ok": true,
- "license": "Mönichkirchen - Mariensee — Betreiberbericht (automatisch erkannt)",
- "notes": "Automatisch erkannt aus https://www.erlebnisalm.com/liftstatus-schneehoehen. 18 Statuszeilen, 4 Namensueberdeckung."
+  "id": "m-nichkirchen-mariensee",
+  "name": "Mönichkirchen - Mariensee",
+  "osmIDs": [
+    "way/335619937"
+  ],
+  "url": "https://www.erlebnisalm.com/liftstatus-schneehoehen",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.status-icon",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen",
+        "verde",
+        "zielony"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot",
+        "rosso",
+        "rojo",
+        "czerwony"
+      ],
+      "rows": "div.winterDataTable__row",
+      "expand": {
+        "Panoramabahn 4-Sesselbahn": [
+          "Panoramabahn"
+        ],
+        "Sonnenbahn 4-Sesselbahn": [
+          "Sonnenbahn"
+        ],
+        "Tellerlift Tellerlift": [
+          "Tellerlift Schwaig"
+        ],
+        "Schwaigbahn 4-Sesselbahn": [
+          "Schwaigbahn"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Mönichkirchen - Mariensee — Betreiberbericht (automatisch erkannt)",
+  "notes": "Automatisch erkannt aus https://www.erlebnisalm.com/liftstatus-schneehoehen. 18 Statuszeilen, 4 Namensueberdeckung."
 }

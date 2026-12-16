@@ -4,29 +4,150 @@
   "scope": "Valle de Tena, Pirineo aragonés (Huesca), Aragón, Spanien",
   "country": "es",
   "timezone": "Europe/Madrid",
-  "osmIDs": ["relation/2946764"],
+  "osmIDs": [
+    "relation/2946764"
+  ],
   "url": "https://www.aramon.com/formigal-panticosa/partes/parteNieve?prevision=3",
   "kind": "html",
-  "headers": { "Accept-Language": "es-ES,es;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "es-ES,es;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#sector-panel-2 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-3 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-4 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item, #sector-panel-5 .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
-      "name": ["span.score-item__text", "text"],
-      "status": ["div.tag-legend", "@class"],
-      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
-      "open": ["tag-legend--open", "tag-legend--warning"],
-      "closed": ["tag-legend--close"],
-      "unknown": ["tag-legend--process"]
+      "name": [
+        "span.score-item__text",
+        "text"
+      ],
+      "status": [
+        "div.tag-legend",
+        "@class"
+      ],
+      "kind": [
+        "div.tag-legend span.tag-legend__value-text",
+        "text"
+      ],
+      "open": [
+        "tag-legend--open",
+        "tag-legend--warning"
+      ],
+      "closed": [
+        "tag-legend--close"
+      ],
+      "unknown": [
+        "tag-legend--process"
+      ],
+      "expand": {
+        "Sextas": [
+          "Cinta Sextas"
+        ],
+        "Cubilares": [
+          "Telesquí Cubilares"
+        ],
+        "La Mina": [
+          "Mina"
+        ],
+        "Snowy": [
+          "Cinta Snowy"
+        ]
+      }
     },
     "pistes": {
       "rows": "#sector-panel-2 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-3 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-4 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item, #sector-panel-5 .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
-      "name": ["span.score-item__text", "text"],
-      "status": ["div.tag-legend", "@class"],
-      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
-      "open": ["tag-legend--open", "tag-legend--warning"],
-      "closed": ["tag-legend--close"],
-      "unknown": ["tag-legend--process"]
+      "name": [
+        "span.score-item__text",
+        "text"
+      ],
+      "status": [
+        "div.tag-legend",
+        "@class"
+      ],
+      "kind": [
+        "div.tag-legend span.tag-legend__value-text",
+        "text"
+      ],
+      "open": [
+        "tag-legend--open",
+        "tag-legend--warning"
+      ],
+      "closed": [
+        "tag-legend--close"
+      ],
+      "unknown": [
+        "tag-legend--process"
+      ],
+      "expand": {
+        "Peñablanca": [
+          "Peña Blanca"
+        ],
+        "Bosque": [
+          "El Bosque"
+        ],
+        "Desvío del Fuentes": [
+          "Desvío Fuentes"
+        ],
+        "El Furco": [
+          "Furco"
+        ],
+        "Estadium": [
+          "Stadium"
+        ],
+        "Las Fuentes": [
+          "Fuentes"
+        ],
+        "Pala del Furco": [
+          "Pala Furco"
+        ],
+        "Pista del Agua": [
+          "Agua"
+        ],
+        "La Catarreta": [
+          "Catarreta"
+        ],
+        "Tubo de Tosquera": [
+          "Tubo Tosquera"
+        ],
+        "Valle de Izas": [
+          "Valle Izas"
+        ],
+        "Boarder Cross": [
+          "Border Cross"
+        ],
+        "Estadium Huegas": [
+          "Stadium Huegas"
+        ],
+        "Minutar": [
+          "Tubo Minutar"
+        ],
+        "Tobogán Huegas": [
+          "Tobogán"
+        ],
+        "Tubo Escarra Inf.": [
+          "T. Escarra Inf."
+        ],
+        "Tubo Escarra Sup.": [
+          "T. Escarra Sup."
+        ],
+        "Snowy": [
+          "Nieve Aventura"
+        ],
+        "La Foratata": [
+          "Foratata"
+        ],
+        "Las Hayas": [
+          "Hayas"
+        ],
+        "Ministerio": [
+          "Ministirio"
+        ],
+        "La Cueva": [
+          "Cueva"
+        ],
+        "Las Corbas": [
+          "Corvas"
+        ]
+      }
     }
   },
   "license": "Aramón — Parte de nieve Formigal-Panticosa (aramon.com)",

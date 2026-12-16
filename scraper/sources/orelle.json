@@ -44,7 +44,21 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Orelle Caron": [
+          "Télécabine d'Orelle-Caron"
+        ],
+        "Peyron.": [
+          "Peyron"
+        ],
+        "Bouchet.": [
+          "Bouchet"
+        ],
+        "Tapis des Marmottons": [
+          "Marmottons"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
@@ -72,7 +86,12 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "Croix d'Antide": [
+          "La croix d'Antide"
+        ]
+      }
     }
   },
   "license": "Bulletin d'ouverture Lumiplan – rapport de la station d'Orelle",

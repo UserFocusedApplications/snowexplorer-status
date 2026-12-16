@@ -4,29 +4,143 @@
   "scope": "Krušné hory, Tschechien",
   "country": "cz",
   "timezone": "Europe/Prague",
-  "osmIDs": ["way/669491824"],
+  "osmIDs": [
+    "way/669491824"
+  ],
   "url": "https://klinovec.cz/sjezdovy-a-lanovky-na-klinovci/",
   "kind": "html",
-  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table#liftsdata2 tbody tr",
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(3) img", "@alt"],
-      "open": ["v provozu"],
-      "closed": ["mimo provoz"],
-      "unknown": ["provoz so-ne"]
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(3) img",
+        "@alt"
+      ],
+      "open": [
+        "v provozu"
+      ],
+      "closed": [
+        "mimo provoz"
+      ],
+      "unknown": [
+        "provoz so-ne"
+      ],
+      "expand": {
+        "LD Mapy.com Express": [
+          "Mapy.com Express"
+        ],
+        "LD CineStar Express": [
+          "CineStar Express"
+        ],
+        "LD Dámská": [
+          "Dámská"
+        ],
+        "Vlek U Zabitého": [
+          "U Zabitýho"
+        ],
+        "Vlek Slalomák": [
+          "Slalomák"
+        ],
+        "LD Neklid Štikovka": [
+          "Neklid Štikovka"
+        ],
+        "Vlek Neklid VL 1000": [
+          "Neklid VL 1000"
+        ],
+        "Vlek Neklid VL 500": [
+          "Neklid VL 500"
+        ]
+      }
     },
     "pistes": {
       "rows": "table#slopesdata2 tbody tr",
-      "name": ["", "text", "^\\s*(\\S+\\s+.+?)\\s+\\d+\\s+(?:Otevřena|Zavřena|provoz so-ne)\\b"],
-      "status": ["td:nth-child(4)", "text"],
-      "kind": ["td:nth-child(6) span.tableDisplay", "text"],
-      "open": ["Otevřena"],
-      "closed": ["Zavřena"],
-      "unknown": ["provoz so-ne"]
+      "name": [
+        "",
+        "text",
+        "^\\s*(\\S+\\s+.+?)\\s+\\d+\\s+(?:Otevřena|Zavřena|provoz so-ne)\\b"
+      ],
+      "status": [
+        "td:nth-child(4)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(6) span.tableDisplay",
+        "text"
+      ],
+      "open": [
+        "Otevřena"
+      ],
+      "closed": [
+        "Zavřena"
+      ],
+      "unknown": [
+        "provoz so-ne"
+      ],
+      "expand": {
+        "1 Jáchymovská": [
+          "Jáchymovská"
+        ],
+        "2a Lyžařská cesta": [
+          "Lyžařská cesta"
+        ],
+        "3 Pařezovka": [
+          "Pařezovka"
+        ],
+        "5 Pod Zámečkem": [
+          "Pod Zámečkem"
+        ],
+        "8 Přemostěná": [
+          "Přemostěná"
+        ],
+        "10 Turistická": [
+          "Turistická"
+        ],
+        "11 Cvičná": [
+          "Cvičná"
+        ],
+        "15 Neklid Levá": [
+          "Neklid Levá"
+        ],
+        "18 Neklid Moser": [
+          "Neklid Moser"
+        ],
+        "19 neklid Karásek I.": [
+          "Neklid Karásek I."
+        ],
+        "20 Neklid Karásek II.": [
+          "Neklid Karásek II."
+        ],
+        "21 Neklid Křižná": [
+          "Neklid Křižná"
+        ],
+        "24 Spojovací cesta - Rondo": [
+          "Rondo"
+        ],
+        "25 Jáchymovská Freeride I.": [
+          "Jáchymovská Freeride I."
+        ],
+        "26 Jáchymovská Freeride II.": [
+          "Jáchymovská Freeride II."
+        ],
+        "27 SnowPark Neklid": [
+          "Swis-shop.cz Nitro SnowPark Neklid"
+        ],
+        "28 Lázeňská": [
+          "Lázeňská"
+        ]
+      }
     }
   },
   "license": "SKIAREÁL KLÍNOVEC s.r.o., provozní přehled lanových drah, vleků a sjezdových tratí",

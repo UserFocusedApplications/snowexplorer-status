@@ -9,23 +9,75 @@
   ],
   "url": "https://www.skiresort.cz/skiarealy/cerny-dul/dul-lanovky-a-vleky",
   "kind": "html",
-  "headers": { "Accept-Language": "cs,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "cs,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "lanovky a vleky" },
-      "name": ["td:nth-child(2)", "text"],
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-1"],
-      "closed": ["status-2", "status-3"]
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "lanovky a vleky"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-2",
+        "status-3"
+      ],
+      "expand": {
+        "C1 Family Express": [
+          "Family Express"
+        ],
+        "C2 Saxner": [
+          "Saxner"
+        ],
+        "C3 Skalka": [
+          "Skalka"
+        ],
+        "C4 Bönischovy Boudy": [
+          "Bönischovy Boudy"
+        ],
+        "C5 LIVE park -Veronika": [
+          "LivePark"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.sitour-table tbody tr",
-      "context": { "within": "table.sitour-table", "contains": "sjezdovky" },
+      "context": {
+        "within": "table.sitour-table",
+        "contains": "sjezdovky"
+      },
       "name": null,
-      "status": ["span[class^='status-']", "@class"],
-      "open": ["status-2", "status-6"],
-      "closed": ["status-1", "status-3", "status-4", "status-5"]
+      "status": [
+        "span[class^='status-']",
+        "@class"
+      ],
+      "open": [
+        "status-2",
+        "status-6"
+      ],
+      "closed": [
+        "status-1",
+        "status-3",
+        "status-4",
+        "status-5"
+      ],
+      "expand": {
+        "3c U lomu 1 1200m": [
+          "U lomu 1 3c"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

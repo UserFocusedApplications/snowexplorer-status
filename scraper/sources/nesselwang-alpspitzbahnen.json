@@ -1,66 +1,76 @@
 {
- "id": "nesselwang-alpspitzbahnen",
- "name": "Nesselwang - Alpspitzbahnen",
- "osmIDs": [
-  "way/751266793"
- ],
- "url": "https://www.alpspitzbahn.de",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.abtele-status",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div[class*='abtele-']"
-  }
- },
- "zero_open_ok": true,
- "license": "Nesselwang - Alpspitzbahnen — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.alpspitzbahn.de. 3 Statuszeilen, 1 Namensueberdeckung."
+  "id": "nesselwang-alpspitzbahnen",
+  "name": "Nesselwang - Alpspitzbahnen",
+  "osmIDs": [
+    "way/751266793"
+  ],
+  "url": "https://www.alpspitzbahn.de",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.abtele-status",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div[class*='abtele-']",
+      "expand": {
+        "Bahnen & Lifte Kombibahn 1 nicht in Betrieb wegen Revisionsarbeiten Kombibahn 2 nicht in Betrieb wegen Revisionsarbeiten Stellenbichllift nicht in Betrieb wegen Revisionsarbeiten Flutlichtbetrieb von 18-21 Uhr geschlossen wegen Revisionsarbeiten Familienlift nicht in Betrieb wegen Revisionsarbeiten Übungslifte der Skischule nicht in Betrieb wegen Revisionsarbeiten": [
+          "Alpspitz-Kombibahn I",
+          "Alpspitz-Kombibahn II",
+          "Stellenbichllift",
+          "Familienlift",
+          "Babylift - Skischule"
+        ]
+      },
+      "skip": "^(?:Aufgrund\\ von\\ Revisionsarbeiten\\ bis\\ voraussichtlich\\ 18\\.\\ Dezember\\ geschlossen!\\ Für\\ den\\ Kartenvorverkauf\\ ist\\ die\\ Kasse\\ vom\\ 14\\.\\-18\\.12\\.26\\ von\\ 9\\-11\\ Uhr\\ geöffnet\\.\\ Bergbahntickets\\ gibt\\ es\\ ausschließlich\\ an\\ der\\ Hauptkasse\\ im\\ Tal\\ oder\\ online\\.|Gastronomie\\ Sportheim\\ Böck\\ geschlossen\\ Enzianstube\\ geschlossen\\ Kronenhütte\\ geschlossen\\ Hänsel\\ \\&\\ Gretel\\ geschlossen\\ Stadlalm\\ geschlossen\\ Schirmbar\\ geschlossen\\ Panoramahütte\\ Alpspitz\\ geschlossen|Information:\\ \\*\\*\\*Aufgrund\\ von\\ Revisionsarbeiten\\ bis\\ voraussichtlich\\ 18\\.\\ Dezember\\ geschlossen\\*\\*\\*Für\\ den\\ Kartenvorverkauf\\ ist\\ die\\ Kasse\\ vom\\ 14\\.\\-18\\.12\\.26\\ von\\ 9\\-11\\ Uhr\\ geöffnet\\*\\*\\*Bergbahntickets\\ gibt\\ es\\ ausschließlich\\ an\\ der\\ Hauptkasse\\ im\\ Tal\\ oder\\ onli)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Nesselwang - Alpspitzbahnen — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.alpspitzbahn.de. 3 Statuszeilen, 1 Namensueberdeckung."
 }

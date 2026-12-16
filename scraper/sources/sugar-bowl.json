@@ -16,20 +16,95 @@
   "extract": {
     "lifts": {
       "rows": "div.lift_status_top",
-      "name": ["div.fw_semi_bold", "text"],
-      "status": ["span[data-update-id$='_status_text']", "text"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "on hold", "hold", "opening soon"]
+      "name": [
+        "div.fw_semi_bold",
+        "text"
+      ],
+      "status": [
+        "span[data-update-id$='_status_text']",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "on hold",
+        "hold",
+        "opening soon"
+      ],
+      "expand": {
+        "Mt. Judah Express": [
+          "Mount Judah Express"
+        ],
+        "Mt. Lincoln Express": [
+          "Mount Lincoln Express"
+        ],
+        "Mt. Disney Express": [
+          "Mount Disney Express"
+        ],
+        "Gondola": [
+          "Village Gondola"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.run_info_row",
-      "name": ["div.run_name", "text"],
-      "status": ["div.run_status", "text"],
-      "kind": ["div.run_difficulty_icon", "@data-difficulty"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["scheduled", "on hold", "hold"]
+      "name": [
+        "div.run_name",
+        "text"
+      ],
+      "status": [
+        "div.run_status",
+        "text"
+      ],
+      "kind": [
+        "div.run_difficulty_icon",
+        "@data-difficulty"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "scheduled",
+        "on hold",
+        "hold"
+      ],
+      "expand": {
+        "Steamer's": [
+          "Steamers"
+        ],
+        "Sunset Upper": [
+          "Sunset Boulevard Upper"
+        ],
+        "Sunset Lower": [
+          "Sunset Boulevard Lower"
+        ],
+        "The '58": [
+          "The 58"
+        ],
+        "Short Cut": [
+          "Shortcut"
+        ],
+        "Silver Belt Run-Out": [
+          "Silver Belt Runout"
+        ],
+        "Hour Glass": [
+          "Hourglass"
+        ],
+        "MacTavish Upper": [
+          "Upper MacTavish"
+        ],
+        "MacTavish Lower": [
+          "Lower Mactavish"
+        ]
+      }
     }
   },
   "license": "Conditions, Sugar Bowl Resort (Betreiberbericht)",

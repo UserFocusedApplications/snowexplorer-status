@@ -4,24 +4,137 @@
   "scope": "Haute-Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5993424"],
+  "osmIDs": [
+    "relation/5993424"
+  ],
   "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"Megève\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info, div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"PRINCESSE\")) div.POI_title:-soup-contains(\"Remontées Mécaniques\") + div.liaisons div.POI_info",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period"
+      ],
+      "expand": {
+        "TPH ROCHARBOIS": [
+          "Rocharbois"
+        ],
+        "TPH ROCHEBRUNE": [
+          "Rochebrune"
+        ],
+        "TC CABOCHE": [
+          "Caboche"
+        ],
+        "TC CHAMOIS": [
+          "Chamois"
+        ],
+        "TSD ALPETTE": [
+          "Alpette"
+        ],
+        "TSD PETITE FONTAINE": [
+          "Petite Fontaine"
+        ],
+        "TSD RADAZ": [
+          "Radaz"
+        ],
+        "TSF COTE 2000": [
+          "Côte 2000"
+        ],
+        "TSF GRANDS CHAMPS": [
+          "Grands Champs"
+        ],
+        "TSF JARDIN": [
+          "Jardin"
+        ],
+        "TSF PETIT ROCHEBRUNE": [
+          "Petit Rochebrune"
+        ],
+        "TK CABOCHON": [
+          "Cabochon"
+        ],
+        "TK LANCHETTES": [
+          "Lanchettes"
+        ],
+        "TK MOUTELY": [
+          "Moutely"
+        ],
+        "TK ROCHEFORT": [
+          "Rochefort"
+        ],
+        "TK TOUR": [
+          "Tour"
+        ],
+        "TK VILLAGE": [
+          "Village"
+        ],
+        "TP SCHUSS": [
+          "Schuss"
+        ],
+        "TC MONT D ARBOIS": [
+          "Mont d'Arbois"
+        ],
+        "TSD IDEAL": [
+          "Idéal"
+        ],
+        "TK DEBUTANTS": [
+          "Débutants"
+        ],
+        "TK ETUDIANTS": [
+          "Étudiants"
+        ],
+        "TK GRAND VORASSET": [
+          "Grand Vorasset"
+        ],
+        "TK PETIT VORASSET": [
+          "Petit Vorasset"
+        ],
+        "TC PRINCESSE": [
+          "Princesse"
+        ],
+        "TK MANDARINES": [
+          "Mandarines"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"Megève\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING']), div.meteo_card:has(h2.bloc_title_text:-soup-contains(\"PRINCESSE\")) div.POI_title:-soup-contains(\"Pistes et activités\") + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
-      "name": ["span.nom", "text"],
-      "status": ["img[alt='statut ouverture']", "@src"],
-      "open": ["trail_opened", "trail_scheduled"],
-      "closed": ["trail_closed", "trail_out_period"]
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "open": [
+        "trail_opened",
+        "trail_scheduled"
+      ],
+      "closed": [
+        "trail_closed",
+        "trail_out_period"
+      ],
+      "expand": {
+        "GRAND BOIS": [
+          "Gd bois"
+        ]
+      }
     }
   },
   "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève",

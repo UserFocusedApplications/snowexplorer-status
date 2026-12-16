@@ -31,7 +31,12 @@
         "scheduled",
         "pending",
         "projected"
-      ]
+      ],
+      "expand": {
+        "Tyro Tube": [
+          "Tryo Tube"
+        ]
+      }
     },
     "pistes": {
       "root": "MountainAreas[*].Trails",
@@ -60,7 +65,33 @@
         "pending",
         "projected"
       ],
-      "skip": "^Village Walk$"
+      "skip": "^Village Walk$",
+      "expand": {
+        "Buck Shot": [
+          "Buckshot"
+        ],
+        "East Byrnes Side": [
+          "East Byrnes Side Park"
+        ],
+        "Lower Down Easter": [
+          "Lower Downeaster"
+        ],
+        "Sunbeam": [
+          "Sun Beam"
+        ],
+        "Janeway Junction": [
+          "Janeway Jct."
+        ],
+        "Liftline Cut Through": [
+          "Liftline Cut-thru"
+        ],
+        "The Chute": [
+          "Chute"
+        ],
+        "Upper Down Easter": [
+          "Upper Downeaster"
+        ]
+      }
     },
     "updated": "LastUpdate"
   },

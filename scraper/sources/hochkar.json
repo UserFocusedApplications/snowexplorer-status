@@ -24,7 +24,30 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "I Hochkarbahn": [
+          "Hochkarbahn"
+        ],
+        "II Almlift": [
+          "Almlift"
+        ],
+        "III Häsing": [
+          "Häsing"
+        ],
+        "IV Leckerplanbahn": [
+          "Leckerplan"
+        ],
+        "V Draxlerlochbahn": [
+          "Draxlerloch"
+        ],
+        "VI Großes Kar": [
+          "Großes Kar"
+        ],
+        "VII Sonnenlift": [
+          "Sonnenlift"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<img src=\"\\./img/standard/werte/\\d+\\.png\"[^>]*alt=\"(?P<status>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>\\s*<img src=\"\\./img/standard/leds/\\d+\\.png\"[^>]*alt=\"(?P<kind>[^\"]+)\"[^>]*>\\s*</td>\\s*<td[^>]*>(?P<name>[^<]+)</td>",
@@ -35,7 +58,75 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "0 Kinderland Zagerlboden": [
+          "Kinderland Hochkar"
+        ],
+        "1 Familienabfahrt (oberer Teil)": [
+          "Familienabfahrt (oberer Teil)"
+        ],
+        "1.1 Familienabfahrt (unterer Teil)": [
+          "Familienabfahrt (unterer Teil)"
+        ],
+        "2 Almhang (Flutlichtpiste)": [
+          "Almhang (Flutlicht)"
+        ],
+        "3 Skiweg Luderweg": [
+          "Skiweg Luderweg"
+        ],
+        "3a Skiweg Fredl": [
+          "Skiweg Fredl"
+        ],
+        "4 Sonnenhang": [
+          "Sonnenhang"
+        ],
+        "4a Carvingstrecke": [
+          "Carvingstrecke"
+        ],
+        "5 Häsing (oberer Teil)": [
+          "Häsing (oberer Teil)"
+        ],
+        "5.1 Häsing (unterer Teil)": [
+          "Häsing (unterer Teil)"
+        ],
+        "5a.1 Häsing Autobahn": [
+          "Häsing Autobahn"
+        ],
+        "6 Standardabfahrt Stützenhang (oberer Teil)": [
+          "Standardabfahrt Stützenhang (oberer Teil)"
+        ],
+        "6.1 Standardabfahrt Stützenhang (unterer Teil)": [
+          "Standardabfahrt Stützenhang (unterer Teil)"
+        ],
+        "7 Draxlerloch Rennpiste": [
+          "Draxlerloch Rennpiste"
+        ],
+        "7a Draxlerlochabfahrt (oberer Teil)": [
+          "Draxlerloch Abfahrt"
+        ],
+        "7c Draxlerloch Steilhang": [
+          "Draxlerloch Steilhang"
+        ],
+        "8 Karabfahrt": [
+          "Karabfahrt"
+        ],
+        "9 Leckerplanabfahrt Schutzhausleitn (oberer Teil)": [
+          "Leckerplanabfahrt Schutzhausleitn (oberer Teil)"
+        ],
+        "9.1 Leckerplanabfahrt (unterer Teil)": [
+          "Leckerplanabfahrt (unterer Teil)"
+        ],
+        "9a Leckerplanabfahrt": [
+          "Leckerplanabfahrt"
+        ],
+        "10 Blachlbodenabfahrt": [
+          "Blachlbodenabfahrt"
+        ],
+        "10a Thomas Sykora Hang": [
+          "Thomas Sykora Hang"
+        ]
+      }
     },
     "updated": {
       "selector": ".tableBottom",

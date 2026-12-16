@@ -1,66 +1,87 @@
 {
- "id": "way-937384805",
- "name": "志賀高原 焼額山スキー場",
- "osmIDs": [
-  "way/937384805"
- ],
- "url": "https://www.princehotels.co.jp/ski/shiga/winter/coursemap?tab=lift#menu03",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "a.open-popup"
-  }
- },
- "zero_open_ok": true,
- "license": "志賀高原 焼額山スキー場 — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/shiga/winter/coursemap?tab=lift#menu03. 31 Statuszeilen, 22 Namensueberdeckung."
+  "id": "way-937384805",
+  "name": "志賀高原 焼額山スキー場",
+  "osmIDs": [
+    "way/937384805"
+  ],
+  "url": "https://www.princehotels.co.jp/ski/shiga/winter/coursemap?tab=lift#menu03",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "a.open-popup",
+      "expand": {
+        "D 焼額山第3高速リフト 営業時間 〜 種類 4人乗り / 距離 1,031m": [
+          "第3高速リフト"
+        ],
+        "E 焼額山第4ロマンスリフト 営業時間 8:30A.M.〜4:00P.M. 種類 2人乗り / 距離 956m": [
+          "第4ロマンスリフト"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "A5 A5 YAKEBI WALL 上級 距離 230m / 最大斜度 39° / 平均斜度 29° 起点(Top):1,900ｍ 終点(Bottom):1,700ｍ 標高差(Vertical drop):200ｍ": [
+          "YAKEBI WALL"
+        ],
+        "A7 A7 YAKEBI VALLEY 上級 距離 623m / 最大斜度 34° / 平均斜度 16° 起点(Top):1,860ｍ 終点(Bottom):1,660ｍ 標高差(Vertical drop):200ｍ": [
+          "YAKEBI VALLEY"
+        ],
+        "C4 YAKEBI COAST 上級 距離 893m / 最大斜度 31° / 平均斜度 13° 起点(Top):1,874ｍ 終点(Bottom):1,659ｍ 標高差(Vertical drop):215ｍ": [
+          "YAKEBI Coast"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "志賀高原 焼額山スキー場 — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.princehotels.co.jp/ski/shiga/winter/coursemap?tab=lift#menu03. 31 Statuszeilen, 22 Namensueberdeckung."
 }

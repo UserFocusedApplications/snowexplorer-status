@@ -4,10 +4,14 @@
   "scope": "Piemont, Italien — Via Lattea, Sansicario (Cesana Torinese, Fraiteve)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/45438175"],
+  "osmIDs": [
+    "way/45438175"
+  ],
   "url": "https://montgenevre.com/hiver/en-direct/infos-neige",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": {
@@ -16,22 +20,97 @@
     },
     "lifts": {
       "rows": "li.lift-infos",
-      "name": ["div.lift-name", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
-      "context": { "within": "details.sector-details", "contains": "SANSICARIO" }
+      "name": [
+        "div.lift-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SANSICARIO"
+      },
+      "expand": {
+        "SC FRAITEVE SX": [
+          "Fraiteve 2"
+        ],
+        "SG4 BABY SANSICARIO": [
+          "Baby Sansicario"
+        ],
+        "SC FRAITEVE DX": [
+          "Fraiteve 1"
+        ],
+        "SG4* ROCCIA ROTONDA": [
+          "TSD4 Soleil Boeuf - Roccia Rotonda"
+        ],
+        "SG4* SKI LODGE SELLETTE": [
+          "TSD4 Ski Lodge - La Sellette"
+        ]
+      },
+      "skip": "^(?:TP\\ FRAITEVE)$"
     },
     "pistes": {
       "rows": "li.slopes-infos",
-      "name": ["div.slope-name", "text"],
-      "kind": ["div.difficulty", "text"],
-      "status": ["div.status", "text"],
-      "open": ["ouvert"],
-      "closed": ["fermé"],
-      "unknown": ["devrait ouvrir", "hors période", "ouverture prévue"],
-      "context": { "within": "details.sector-details", "contains": "SANSICARIO" }
+      "name": [
+        "div.slope-name",
+        "text"
+      ],
+      "kind": [
+        "div.difficulty",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "unknown": [
+        "devrait ouvrir",
+        "hors période",
+        "ouverture prévue"
+      ],
+      "context": {
+        "within": "details.sector-details",
+        "contains": "SANSICARIO"
+      },
+      "expand": {
+        "21 bassa blu": [
+          "21 bassa"
+        ],
+        "Olimp. bassa blu": [
+          "Olimpica bassa"
+        ],
+        "71 bassa blu": [
+          "71 bassa"
+        ],
+        "Olimp. media": [
+          "Olimpica media"
+        ],
+        "Olimp. alta": [
+          "Olimpica alta"
+        ],
+        "21 bis": [
+          "21bis"
+        ]
+      }
     }
   },
   "license": "Sestrieres S.p.A. a s.u. — Bollettino apertura impianti-piste (Vialattea), published as the Via Lattea 'DigiSnow' board on montgenevre.com (Montgenèvre, the French end of the same ski area)",

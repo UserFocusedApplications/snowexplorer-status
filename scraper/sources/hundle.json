@@ -43,7 +43,15 @@
       "unknown": [
         "openingHours",
         "prognosis"
-      ]
+      ],
+      "expand": {
+        "Hochsiedelbahn": [
+          "Hochsiedel"
+        ],
+        "Hündle Gondelbahn": [
+          "Hündle Bahn"
+        ]
+      }
     },
     "pistes": {
       "root": "",
@@ -70,7 +78,18 @@
       "unknown": [
         "openingHours",
         "prognosis"
-      ]
+      ],
+      "expand": {
+        "Abfahrt 3er Hütte - Idealhang": [
+          "Abfahrt 3er Hütte"
+        ],
+        "Verbindung Gratlift-Hochsiedel": [
+          "Verbindung Gratlift - Hochsiedel"
+        ],
+        "Steilhang - natur": [
+          "Steilhang"
+        ]
+      }
     },
     "snow": {
       "valley": "\"valleySnowDepth\"\\s*:\\s*([1-9]\\d{0,2})",

@@ -30,7 +30,12 @@
       "closed": [
         "CLOSED"
       ],
-      "skip": "^LIFTS?$|^STATUS$"
+      "skip": "^LIFTS?$|^STATUS$",
+      "expand": {
+        "Jelly Bean Surface Lift": [
+          "Jelly Been"
+        ]
+      }
     },
     "updated": {
       "selector": "#snowReport span[style*='font-size:100%']"

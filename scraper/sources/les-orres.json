@@ -4,10 +4,14 @@
   "scope": "Les Orres (1650 / 1800), Hautes-Alpes, Frankreich — alpine Sektoren Prélongis, Bois Méan, Pic Vert, Crêtes, Pousterle",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["way/296909728"],
+  "osmIDs": [
+    "way/296909728"
+  ],
   "url": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "updated": {
       "selector": "div.updated-on",
@@ -15,19 +19,59 @@
     },
     "lifts": {
       "rows": "div.piste-remontees div.remontees tr",
-      "name": ["td.name-rem strong", "text"],
-      "status": ["td.ouverture", "@class"],
-      "open": ["ouvert-ouvert"],
-      "closed": ["ouvert-ferm"],
-      "unknown": ["prevision", "non-ouvert"]
+      "name": [
+        "td.name-rem strong",
+        "text"
+      ],
+      "status": [
+        "td.ouverture",
+        "@class"
+      ],
+      "open": [
+        "ouvert-ouvert"
+      ],
+      "closed": [
+        "ouvert-ferm"
+      ],
+      "unknown": [
+        "prevision",
+        "non-ouvert"
+      ],
+      "expand": {
+        "Galopins": [
+          "Galopins 1",
+          "Galopins 2"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.piste-remontees div.pistes tr",
-      "name": ["td.name strong", "text"],
-      "status": ["td.ouverture", "@class"],
-      "open": ["ouvert-ouvert"],
-      "closed": ["ouvert-ferm"],
-      "unknown": ["prevision", "non-ouvert"]
+      "name": [
+        "td.name strong",
+        "text"
+      ],
+      "status": [
+        "td.ouverture",
+        "@class"
+      ],
+      "open": [
+        "ouvert-ouvert"
+      ],
+      "closed": [
+        "ouvert-ferm"
+      ],
+      "unknown": [
+        "prevision",
+        "non-ouvert"
+      ],
+      "expand": {
+        "Faucon": [
+          "Faucons"
+        ],
+        "Grand Cabane": [
+          "Grand'cabane"
+        ]
+      }
     }
   },
   "license": "Betreiberbericht: Les Orres — 'Infos neige et ouverture des pistes en live' (lesorres.com, Modul ws_lesorres_infos_piste_meteo)",

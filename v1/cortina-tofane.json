@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T09:28:26+00:00",
-  "validUntil": "2026-12-23T09:28:26+00:00",
+  "fetchedAt": "2026-12-16T20:31:38+00:00",
+  "validUntil": "2026-12-23T20:31:38+00:00",
   "source": {
     "name": "Cortina Tofane",
     "url": "https://www.dolomitisuperski.com/it/live-info/impianti/cortina-d-ampezzo",
@@ -20,15 +20,15 @@
     "license": "Betreibereigener Live-Bericht — Dolomiti Superski / ISTA S.p.A. (dolomitisuperski.com)"
   },
   "counts": {
-    "open": 6,
-    "closed": 4,
+    "open": 8,
+    "closed": 5,
     "unknown": 0,
-    "total": 10
+    "total": 13
   },
   "lifts": [
     {
       "id": "cortina-tofane-0",
-      "name": "Olimpia",
+      "name": "Olympia",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "cortina-tofane-3",
-      "name": "Tofana Express",
+      "name": "Roncato - Festis (Tofana Express)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "cortina-tofane-5",
-      "name": "Duca D'Aosta/Pomedes",
+      "name": "Duca d'Aosta - Forcella Pomedes",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "cortina-tofane-6",
-      "name": "Cortina - Colfiere - Col Drusciè",
+      "name": "Cortina - Colfiere",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -84,14 +84,38 @@
     },
     {
       "id": "cortina-tofane-7",
-      "name": "Pian Ra Valles -Bus Tofana",
+      "name": "Colfiere - Col Drusciè",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Cabinovia"
+    },
+    {
+      "id": "cortina-tofane-8",
+      "name": "Col Drusciè - Ra Valles",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Cabinovia"
+    },
+    {
+      "id": "cortina-tofane-9",
+      "name": "Bus Tofana",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 con cupola"
     },
     {
-      "id": "cortina-tofane-8",
+      "id": "cortina-tofane-10",
+      "name": "Ra Valles - Cima Tofana",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia 4 con cupola"
+    },
+    {
+      "id": "cortina-tofane-11",
       "name": "Col Drusciè - Ra valles",
       "status": "closed",
       "reportedAt": null,
@@ -99,7 +123,7 @@
       "liftType": "Funivia"
     },
     {
-      "id": "cortina-tofane-9",
+      "id": "cortina-tofane-12",
       "name": "Cacciatori",
       "status": "closed",
       "reportedAt": null,
@@ -116,7 +140,7 @@
   "pistes": [
     {
       "id": "cortina-tofane-p0",
-      "name": "Campo Scuola Socrepes",
+      "name": "Baby Socrepes - Campo scuola",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
@@ -130,7 +154,7 @@
     },
     {
       "id": "cortina-tofane-p2",
-      "name": "Olimpia Pocol",
+      "name": "Olympia Pocol",
       "kind": "21 Facile",
       "status": "closed",
       "reportedAt": null
@@ -200,7 +224,7 @@
     },
     {
       "id": "cortina-tofane-p12",
-      "name": "Canalone",
+      "name": "Canalone di Tofana",
       "kind": "32 Medio",
       "status": "open",
       "reportedAt": null
@@ -221,14 +245,14 @@
     },
     {
       "id": "cortina-tofane-p15",
-      "name": "Olympia - Stratofana Olimpica",
+      "name": "Stratofana Olimpica",
       "kind": "35 Medio",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "cortina-tofane-p16",
-      "name": "Olympia - Stratofana Olimpica (pista Schuss)",
+      "name": "Schuss (Olimpia delle Tofane)",
       "kind": "35 Difficile",
       "status": "closed",
       "reportedAt": null
@@ -291,7 +315,7 @@
     },
     {
       "id": "cortina-tofane-p25",
-      "name": "Skiweg Rumerlo",
+      "name": "Skiweg Rumerlo - Colfiere",
       "kind": "45 Facile",
       "status": "closed",
       "reportedAt": null

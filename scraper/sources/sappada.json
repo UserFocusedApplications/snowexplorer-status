@@ -4,27 +4,112 @@
   "scope": "Sappada, Belluno, Veneto, Italia — polo sciistico Sappada / Forni Avoltri",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["relation/9458840"],
+  "osmIDs": [
+    "relation/9458840"
+  ],
   "url": "https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4",
   "pistes_url": "https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=1",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*='tablerowname'] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"]
+      "name": [
+        "div[class*='tablerowname'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "expand": {
+        "101 Seggiovia Monte Siera - 2 posti": [
+          "Seggiovia Monte Siera"
+        ],
+        "102 Sciovia Creta Forata": [
+          "Sciovia Creta Forata"
+        ],
+        "105 Seggiovia Pian dei Nidi - 2 posti": [
+          "Seggiovia Pian dei Nidi"
+        ],
+        "106 Seggiovia Eiben Col dei Mughi - 2 posti": [
+          "Seggiovia Eiben Col dei Mughi"
+        ],
+        "107 Sciovia Campetto 1": [
+          "Sciovia Campetto 1"
+        ],
+        "108 Sciovia Campetto 2": [
+          "Sciovia Campetto 2"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.c-snowreportdetail__tablerow",
-      "name": ["div[class*='tablerowname'] span", "text"],
-      "status": ["span.o-status", "@class"],
-      "open": ["o-status--open"],
-      "closed": ["o-status--close"],
-      "kind": ["span.o-difficulty", "@title"]
+      "name": [
+        "div[class*='tablerowname'] span",
+        "text"
+      ],
+      "status": [
+        "span.o-status",
+        "@class"
+      ],
+      "open": [
+        "o-status--open"
+      ],
+      "closed": [
+        "o-status--close"
+      ],
+      "kind": [
+        "span.o-difficulty",
+        "@title"
+      ],
+      "expand": {
+        "1 Monte Siera Nazionale": [
+          "Monte Siera Nazionale"
+        ],
+        "2 Monte Siera Turistica": [
+          "Monte Siera Turistica"
+        ],
+        "2a Skiweg Turistica - M. Siera": [
+          "Skiweg Turistica - Monte Siera"
+        ],
+        "2c Skiweg Turistica": [
+          "Skiweg Turistica"
+        ],
+        "3 Creta Forata": [
+          "Creta Forata"
+        ],
+        "7 Pian dei Nidi": [
+          "Pian dei Nidi"
+        ],
+        "7a Skiweg Pian dei Nidi": [
+          "Skiweg Pian dei Nidi"
+        ],
+        "8 Eiben Col dei Mughi Nazionale": [
+          "Eiben Col dei Mughi Nazionale"
+        ],
+        "8a Skiweg Col dei Mughi": [
+          "Skiweg Col dei Mughi"
+        ],
+        "9 Eiben Col dei Mughi Turistica": [
+          "Eiben Col dei Mughi Turistica"
+        ],
+        "10 Campetto 1": [
+          "Campetto 1"
+        ],
+        "11 Campetto 2": [
+          "Campetto 2"
+        ]
+      }
     }
   },
   "license": "Infoneve — PromoTurismoFVG (turismofvg.it)",

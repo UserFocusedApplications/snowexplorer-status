@@ -58,5 +58,33 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 214 (竜王スキーパーク). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, sonst leere Namen. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 8 Lifte / 8 Pisten (3 Lifte OPERATING, Mid ゲレンデ und A/B/C-Kurs OPEN), Yukiyama-Uebersicht 9/20, OSM 13 Objekte. Der Feed fuehrt den bewegten Gehweg (動く歩道) als Liftzeile und den Namen Green ゲレンデ zweimal; beides steht so im Betreiberdatensatz und wird nicht geglaettet. Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 214 (竜王スキーパーク). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, sonst leere Namen. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 8 Lifte / 8 Pisten (3 Lifte OPERATING, Mid ゲレンデ und A/B/C-Kurs OPEN), Yukiyama-Uebersicht 9/20, OSM 13 Objekte. Der Feed fuehrt den bewegten Gehweg (動く歩道) als Liftzeile und den Namen Green ゲレンデ zweimal; beides steht so im Betreiberdatensatz und wird nicht geglaettet. Stand 14/12/2026.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Base Lift (ベースリフト)": [
+          "V1リフト"
+        ],
+        "Mid chair (ミッドチェア)": [
+          "V9リフト"
+        ],
+        "Green chair (グリーンチェア)": [
+          "V2リフト"
+        ],
+        "Blue chair (ブルーチェア)": [
+          "V3リフト"
+        ],
+        "Seventh heaven (セブンス ヘブン)": [
+          "S1リフト"
+        ],
+        "Crystal chair (クリスタル チェア)": [
+          "V4リフト"
+        ],
+        "RW.ローウェイ": [
+          "竜王RW"
+        ]
+      },
+      "skip": "^(?:動く歩道)$"
+    }
+  }
 }

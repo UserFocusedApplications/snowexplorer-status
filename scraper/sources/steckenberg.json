@@ -1,79 +1,104 @@
 {
- "id": "steckenberg",
- "name": "Skizentrum Steckenberg",
- "scope": "Unterammergau, Ammergauer Alpen, Bayern, Deutschland",
- "country": "de",
- "timezone": "Europe/Berlin",
- "osmIDs": [
-  "way/1021712181"
- ],
- "url": "https://content.bergfex.at/lifte/504/",
- "kind": "parts",
- "zero_open_ok": true,
- "parts": [
-  {
-   "kind": "html",
-   "url": "https://content.bergfex.at/lifte/504/",
-   "extract": {
+  "id": "steckenberg",
+  "name": "Skizentrum Steckenberg",
+  "scope": "Unterammergau, Ammergauer Alpen, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1021712181"
+  ],
+  "url": "https://content.bergfex.at/lifte/504/",
+  "kind": "parts",
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "html",
+      "url": "https://content.bergfex.at/lifte/504/",
+      "extract": {
+        "lifts": {
+          "rows": "table.status-table tbody tr",
+          "name": [
+            "td.lifte-name",
+            "text"
+          ],
+          "kind": [
+            "td.lifte-typname",
+            "text"
+          ],
+          "status": [
+            "td.lifte-icon-status i",
+            "@class",
+            "icon-status([0-9])"
+          ],
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ],
+          "unknown": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "url": "https://content.bergfex.at/pisten/504/",
+      "extract": {
+        "pistes": {
+          "rows": "table.status-table tbody tr",
+          "name": [
+            "td.pisten-name",
+            "text"
+          ],
+          "kind": [
+            "td.pisten-typname",
+            "text"
+          ],
+          "status": [
+            "td.pisten-icon-status i",
+            "@class",
+            "icon-status([0-9])"
+          ],
+          "open": [
+            "1"
+          ],
+          "closed": [
+            "0"
+          ],
+          "unknown": [
+            "2"
+          ]
+        }
+      }
+    }
+  ],
+  "license": "Skizentrum Steckenberg (steckenberg.de) — von der Betreiberseite eingebettetes bergfex-Statuswidget (content.bergfex.at/lifte/504 und /pisten/504)",
+  "notes": "Die Betreiberseite steckenberg.de bindet das bergfex-Statuswidget per <script src=\"content.bergfex.at/lifte/504/\"> ein; der Widget-Endpunkt ist serverseitig als HTML-Tabelle abrufbar (kein Cloudflare, kein Render). Lifte: 6 Zeilen (Schlepplift Steckenberg 1 (C), Tellerlift Schleifmuehle (D), Tellerlift Steckenberg 3 (B), Tellerlift Steckenberg 4 (A), Anfaengerseillift oben/unten (Kuli)); Pisten: 6 Zeilen (Anfaengerparadies, Heiglesberg, Kinderland, Steckenberg 1a/1b, Zwackgraben). Status nur als Icon-Klasse: icon-status1 = gruen/offen, icon-status0 = rot/geschlossen, icon-status2 = orange/unbekannt (Farben aus den SVG-Dateien .../icons/status/0.svg #E60000, 1.svg #14B000, 2.svg #F48221). Erste i im Statusfeld ist Tag-, zweite Nachtstatus; der erste Match zaehlt. Queue zaehlt 16 OSM-Objekte, das Widget fuehrt 6 Lifte. Board am 14.12.2026 09:00: 0 von 6 Liften, 0 von 6 Pisten offen (Montagsbetrieb, Betreibertext nennt das Wochenende 12./13.12. mit Liften A, D, E).",
+  "extract": {
     "lifts": {
-     "rows": "table.status-table tbody tr",
-     "name": [
-      "td.lifte-name",
-      "text"
-     ],
-     "kind": [
-      "td.lifte-typname",
-      "text"
-     ],
-     "status": [
-      "td.lifte-icon-status i",
-      "@class",
-      "icon-status([0-9])"
-     ],
-     "open": [
-      "1"
-     ],
-     "closed": [
-      "0"
-     ],
-     "unknown": [
-      "2"
-     ]
-    }
-   }
-  },
-  {
-   "kind": "html",
-   "url": "https://content.bergfex.at/pisten/504/",
-   "extract": {
+      "expand": {
+        "Schlepplift Steckenberg 1 (C)": [
+          "Steckenberg I"
+        ],
+        "Tellerlift Schleifmühle (D)": [
+          "Schleifmühlelift"
+        ],
+        "Tellerlift Steckenberg 3 (B)": [
+          "Steckenberg III"
+        ],
+        "Tellerlift Steckenberg 4 (A)": [
+          "Steckenberg IV"
+        ]
+      }
+    },
     "pistes": {
-     "rows": "table.status-table tbody tr",
-     "name": [
-      "td.pisten-name",
-      "text"
-     ],
-     "kind": [
-      "td.pisten-typname",
-      "text"
-     ],
-     "status": [
-      "td.pisten-icon-status i",
-      "@class",
-      "icon-status([0-9])"
-     ],
-     "open": [
-      "1"
-     ],
-     "closed": [
-      "0"
-     ],
-     "unknown": [
-      "2"
-     ]
+      "expand": {
+        "Heiglesberg": [
+          "Heigelsberg"
+        ]
+      }
     }
-   }
   }
- ],
- "license": "Skizentrum Steckenberg (steckenberg.de) — von der Betreiberseite eingebettetes bergfex-Statuswidget (content.bergfex.at/lifte/504 und /pisten/504)",
- "notes": "Die Betreiberseite steckenberg.de bindet das bergfex-Statuswidget per <script src=\"content.bergfex.at/lifte/504/\"> ein; der Widget-Endpunkt ist serverseitig als HTML-Tabelle abrufbar (kein Cloudflare, kein Render). Lifte: 6 Zeilen (Schlepplift Steckenberg 1 (C), Tellerlift Schleifmuehle (D), Tellerlift Steckenberg 3 (B), Tellerlift Steckenberg 4 (A), Anfaengerseillift oben/unten (Kuli)); Pisten: 6 Zeilen (Anfaengerparadies, Heiglesberg, Kinderland, Steckenberg 1a/1b, Zwackgraben). Status nur als Icon-Klasse: icon-status1 = gruen/offen, icon-status0 = rot/geschlossen, icon-status2 = orange/unbekannt (Farben aus den SVG-Dateien .../icons/status/0.svg #E60000, 1.svg #14B000, 2.svg #F48221). Erste i im Statusfeld ist Tag-, zweite Nachtstatus; der erste Match zaehlt. Queue zaehlt 16 OSM-Objekte, das Widget fuehrt 6 Lifte. Board am 14.12.2026 09:00: 0 von 6 Liften, 0 von 6 Pisten offen (Montagsbetrieb, Betreibertext nennt das Wochenende 12./13.12. mit Liften A, D, E)."
 }

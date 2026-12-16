@@ -43,7 +43,34 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "L1 Grubigsteinbahn": [
+          "Grubigsteinbahn"
+        ],
+        "L2 Grubig II": [
+          "Grubig II"
+        ],
+        "L3 Hochmoos-Express": [
+          "Hochmoos-Express"
+        ],
+        "L4 Grubigalmbahn": [
+          "Grubigalmbahn"
+        ],
+        "L5 Gamsjet": [
+          "GamsJet"
+        ],
+        "L6 Schihüttenbahn": [
+          "Schihüttenbahn"
+        ],
+        "L7 Plattensteig": [
+          "Plattensteiglift"
+        ],
+        "L8 Familyjet": [
+          "Family Jet"
+        ]
+      },
+      "skip": "^(?:L9\\ Förderbänder\\ Familyjet)$"
     },
     "pistes": {
       "rows": "section.ampelsystem table:nth-of-type(2) tbody tr",
@@ -71,7 +98,45 @@
       "closed": [
         "gesperrt",
         "geschlossen"
-      ]
+      ],
+      "expand": {
+        "1 Nordhangabfahrt - Buckelpiste Lermoos": [
+          "Nordhangabfahrt - Buckelpiste"
+        ],
+        "2 Obere Sportabfahrt - Buckelpiste Lermoos": [
+          "Obere Sportabfahrt - Buckelpiste"
+        ],
+        "3 Plattensteig Lermoos": [
+          "Plattensteig"
+        ],
+        "4 Panoramaabfahrt Lermoos": [
+          "Panoramaabfahrt"
+        ],
+        "5 Standardabfahrt Lermoos": [
+          "Standardabfahrt"
+        ],
+        "5a Standardtalabfahrt Lermoos": [
+          "Standardtalabfahrt"
+        ],
+        "6 Almabfahrt Lermoos": [
+          "Almabfahrt"
+        ],
+        "7 Hochmoostalabfahrt Lermoos": [
+          "Hochmoostalabfahrt"
+        ],
+        "8 Familienabfahrt Lermoos": [
+          "Familienabfahrt"
+        ],
+        "8b Familientalabfahrt Lermoos": [
+          "Familientalabfahrt"
+        ],
+        "9 Waldabfahrt Lermoos": [
+          "Waldabfahrt"
+        ],
+        "12 Wolfratshauser Hütte Lermoos": [
+          "Wolfratshauser Hütte"
+        ]
+      }
     }
   },
   "license": "Betriebsstatus der Bergbahnen Langes Lermoos - Biberwier (bergbahnen-langes.at)",

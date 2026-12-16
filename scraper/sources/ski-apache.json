@@ -4,29 +4,186 @@
   "scope": "Sierra Blanca, Alto, New Mexico, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["relation/4640183"],
+  "osmIDs": [
+    "relation/4640183"
+  ],
   "url": "https://www.skiapache.com/mountain-info/lift-trail-status/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.sa-booking__table:has(th:-soup-contains(\"Lift name\")) tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "Pending"],
-      "skip": "^(Lift name|Status|Name)$"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "On Hold",
+        "Opening Soon",
+        "Delayed",
+        "Pending"
+      ],
+      "skip": "^(Lift name|Status|Name)$",
+      "expand": {
+        "Lincoln Triple Chair #2": [
+          "Lincoln Double Chair #2"
+        ],
+        "Gondola": [
+          "Apache Arrow Gondola"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.sa-booking__table:has(th:-soup-contains(\"Trail name\")) tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(2)", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "Pending"],
-      "skip": "^(Trail name|Status|Name)$"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Scheduled",
+        "On Hold",
+        "Opening Soon",
+        "Delayed",
+        "Pending"
+      ],
+      "skip": "^(Trail name|Status|Name)$",
+      "expand": {
+        "Blue Square Ambush": [
+          "Ambush"
+        ],
+        "Blue Square Apache Bowl": [
+          "Apache Bowl"
+        ],
+        "Blue Square Bambi": [
+          "Bambi"
+        ],
+        "Black Diamond Bear": [
+          "Bear"
+        ],
+        "Black Diamond Buckhorn": [
+          "Buckhorn"
+        ],
+        "Blue Square Bull Run": [
+          "Bull Run"
+        ],
+        "Black Diamond Caliente": [
+          "Caliente"
+        ],
+        "Blue Square Capitan Heavy": [
+          "Capitan Heavy"
+        ],
+        "Blue Square Capitan Light": [
+          "Capitan Lite"
+        ],
+        "Blue Square Chino": [
+          "Chino"
+        ],
+        "Black Diamond Cliff": [
+          "Cliff"
+        ],
+        "Black Diamond Dead End": [
+          "Dead End"
+        ],
+        "Blue Square East Meadows": [
+          "East Meadows"
+        ],
+        "Blue Square East of East": [
+          "East of East"
+        ],
+        "Blue Square Elk Ridge": [
+          "Elk Ridge"
+        ],
+        "Blue Square Game Trail": [
+          "Game Trail"
+        ],
+        "Blue Square Geronimo": [
+          "Geronimo"
+        ],
+        "Black Diamond Gondola Lift Line": [
+          "Gondola Liftline"
+        ],
+        "Black Diamond Incredible": [
+          "Incredible"
+        ],
+        "Black Diamond Lincoln Lift Line": [
+          "Lincoln Liftline"
+        ],
+        "Green Circle Lower Deep Freeze": [
+          "Lower Deep Freeze"
+        ],
+        "Green Circle Lower Moonshine": [
+          "Lower Moonshine"
+        ],
+        "Black Diamond Lower Peebles": [
+          "Lower Pebbles"
+        ],
+        "Blue Square Meadows": [
+          "Meadows"
+        ],
+        "Black Diamond Mescalero": [
+          "Mescalero"
+        ],
+        "Black Diamond Oscars": [
+          "Oscars"
+        ],
+        "Black Diamond Ring Tail": [
+          "Ringtail"
+        ],
+        "Black Diamond Rover": [
+          "Rover"
+        ],
+        "Black Diamond Roys Run": [
+          "Roy's Run"
+        ],
+        "Black Diamond Sunny Side": [
+          "Sunnyside"
+        ],
+        "Black Diamond The Terrible": [
+          "The Terrible"
+        ],
+        "Blue Square Upper Deep Freeze": [
+          "Upper Deep Freeze"
+        ],
+        "Black Diamond Upper Peebles": [
+          "Upper Pebbles"
+        ],
+        "Black Diamond Upper Snow Park": [
+          "Upper Snow Park"
+        ],
+        "Black Diamond Upper Spruce": [
+          "Upper Spruce"
+        ],
+        "Black Diamond Wild Onion": [
+          "Wild Onion"
+        ],
+        "Green Circle Ramp": [
+          "Ramp"
+        ]
+      }
     }
   },
   "license": "Ski Apache — Lift & Trail Status (skiapache.com)",

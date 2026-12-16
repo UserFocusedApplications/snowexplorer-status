@@ -33,7 +33,33 @@
       ],
       "unknown": [
         "estado4"
-      ]
+      ],
+      "expand": {
+        "TC Cumbre": [
+          "Telecabina Cumbre"
+        ],
+        "TC Jean Pierre": [
+          "Telecabina Jean Pierre"
+        ],
+        "TS Bosque": [
+          "Telesilla del Bosque"
+        ],
+        "TS Chaltén": [
+          "Telesilla Chaltén"
+        ],
+        "TS Lagos": [
+          "Telesilla Los Lagos"
+        ],
+        "TS Lenga": [
+          "Telesilla Lenga"
+        ],
+        "TS Panorámico": [
+          "Telesilla Panoramica"
+        ],
+        "TS Principal": [
+          "Telesilla Principal"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:not(:has(th:-soup-contains(\"Horarios de Actividad\"))) tbody tr:has(td[class^='estado'])",
@@ -55,7 +81,21 @@
       "unknown": [
         "estado4"
       ],
-      "skip": "Caminata con Raquetas|Snow Tubing|Culipat|Snow Park|Zipline|Peatón Cumbre"
+      "skip": "Caminata con Raquetas|Snow Tubing|Culipat|Snow Park|Zipline|Peatón Cumbre",
+      "expand": {
+        "Pista 4": [
+          "4"
+        ],
+        "Camino Panorámico": [
+          "Panorámico"
+        ],
+        "Pista 18": [
+          "18"
+        ],
+        "Pista 9": [
+          "9"
+        ]
+      }
     }
   },
   "license": "Estado de Pistas, Cerro Bayo (cerrobayo.com.ar) — Betreiberbericht",

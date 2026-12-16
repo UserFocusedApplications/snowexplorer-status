@@ -4,10 +4,14 @@
   "scope": "Falls Creek, Victoria, Australien",
   "country": "au",
   "timezone": "Australia/Melbourne",
-  "osmIDs": ["way/1210011762"],
+  "osmIDs": [
+    "way/1210011762"
+  ],
   "url": "https://www.fallscreek.com.au/wp-content/uploads/FCSnowReport_2021.json",
   "kind": "json",
-  "headers": { "Accept": "application/json" },
+  "headers": {
+    "Accept": "application/json"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
@@ -15,9 +19,23 @@
       "name": "LiftName",
       "status": "LiftStatusMorning",
       "kind": "LiftDetail",
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Standby", "On Hold", "Scheduled", "Hold"]
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Standby",
+        "On Hold",
+        "Scheduled",
+        "Hold"
+      ],
+      "expand": {
+        "Drovers Dream": [
+          "Drover's Dream"
+        ]
+      }
     }
   },
   "license": "Falls Creek Alpine Resort – offizieller Snow Report (fallscreek.com.au, FCSnowReport_2021.json)",

@@ -4,7 +4,9 @@
   "scope": "Svaneti, Georgien — Hatsvali bei Mestia",
   "country": "ge",
   "timezone": "Asia/Tbilisi",
-  "osmIDs": ["way/1588413584"],
+  "osmIDs": [
+    "way/1588413584"
+  ],
   "url": "https://mta.ski/api/operations-inventory?slug=mestia&locale=en",
   "kind": "json",
   "zero_open_ok": true,
@@ -20,20 +22,65 @@
       "status": "effectiveStatus",
       "kind": "liftType",
       "region": "area",
-      "filter": { "type": ["lift"], "area": ["hatsvali"] },
-      "open": ["open", "operational"],
-      "closed": ["closed", "maintenance", "suspended"],
-      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+      "filter": {
+        "type": [
+          "lift"
+        ],
+        "area": [
+          "hatsvali"
+        ]
+      },
+      "open": [
+        "open",
+        "operational"
+      ],
+      "closed": [
+        "closed",
+        "maintenance",
+        "suspended"
+      ],
+      "unknown": [
+        "pending_confirmation",
+        "unconfirmed",
+        "pending",
+        "unknown",
+        "disrupted"
+      ],
+      "expand": {
+        "ZURULDI": [
+          "TH"
+        ]
+      }
     },
     "pistes": {
       "root": "assets",
       "name": "name",
       "status": "effectiveStatus",
       "kind": "difficulty",
-      "filter": { "type": ["trail"], "area": ["hatsvali"] },
-      "open": ["open", "operational"],
-      "closed": ["closed", "maintenance", "suspended"],
-      "unknown": ["pending_confirmation", "unconfirmed", "pending", "unknown", "disrupted"]
+      "filter": {
+        "type": [
+          "trail"
+        ],
+        "area": [
+          "hatsvali"
+        ]
+      },
+      "open": [
+        "open",
+        "operational"
+      ],
+      "closed": [
+        "closed",
+        "maintenance",
+        "suspended"
+      ],
+      "unknown": [
+        "pending_confirmation",
+        "unconfirmed",
+        "pending",
+        "unknown",
+        "disrupted"
+      ]
     }
   },
   "license": "MTA — Mountain Trails Agency of Georgia, live operations data for the Mestia resort (Hatsvali area)",

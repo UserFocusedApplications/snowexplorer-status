@@ -41,7 +41,33 @@
         "img.img_type",
         "@src",
         "image/type/([A-Z_]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Chaud Clapier (débutant)": [
+          "Chaud Clapier"
+        ],
+        "Ecole (débutant)": [
+          "École"
+        ],
+        "Lapiaz (débutant)": [
+          "Lapiaz"
+        ],
+        "Lutin (débutant)": [
+          "Lutins"
+        ],
+        "Parking (débutant)": [
+          "Parking"
+        ],
+        "Ecureuil (débutant et luge)": [
+          "Écureuil"
+        ],
+        "Eterlou, tapis ESF": [
+          "Éterlou"
+        ],
+        "Dahu (débutant)": [
+          "Dahu"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -69,7 +95,12 @@
         "img.img_type",
         "@src",
         "DOWNHILL_SKIING_([A-Z]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Boarder Cross": [
+          "Border Cross"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

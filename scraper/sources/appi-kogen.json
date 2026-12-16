@@ -58,5 +58,44 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 20 (安比高原). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 11 Lifte / 54 Pistenzeilen (der Betreiber teilt lange Kurse in Ober-/Mittel-/Unterteil, daher mehr Zeilen als die 21 Kurse der Yukiyama-Uebersicht; 1 Piste OPEN), OSM 10 Objekte. Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 20 (安比高原). Endpunkt latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status; lang=ja noetig, mit lang=en bleiben die Namen leer. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. Kein Sektorfilter. Abgleich 14/12/2026: API 11 Lifte / 54 Pistenzeilen (der Betreiber teilt lange Kurse in Ober-/Mittel-/Unterteil, daher mehr Zeilen als die 21 Kurse der Yukiyama-Uebersicht; 1 Piste OPEN), OSM 10 Objekte. Stand 14/12/2026.",
+  "extract": {
+    "pistes": {
+      "expand": {
+        "第1 ザイラーコースA": [
+          "第1ザイラーA"
+        ],
+        "第1 ザイラーコースB": [
+          "第1ザイラーB"
+        ],
+        "第1 ザイラーコースC": [
+          "第1ザイラーC"
+        ],
+        "第2 ザイラーコースA": [
+          "第2ザイラーA"
+        ],
+        "第2 ザイラーコースB": [
+          "第2ザイラーB"
+        ],
+        "第2 ザイラーコースC": [
+          "第2ザイラーC"
+        ],
+        "ツリーランゾーン　西森アタック": [
+          "Attack"
+        ],
+        "ツリーランゾーン　ブラボー": [
+          "Bravo"
+        ],
+        "ツリーランゾーン　クルーズ1": [
+          "Cruise 1"
+        ],
+        "ツリーランゾーン　クルーズ2": [
+          "Cruise 2"
+        ],
+        "ツリーランゾーン　ドラゴンテイル": [
+          "Dragon Tail"
+        ]
+      }
+    }
+  }
 }

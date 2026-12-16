@@ -4,27 +4,128 @@
   "scope": "Monte Pora — Castione della Presolana / Rogno, Val Seriana, Bergamo, Lombardia, Italien",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/1360310702"],
+  "osmIDs": [
+    "way/1360310702"
+  ],
   "url": "https://www.montepora.com/impianti/",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
   "extract": {
     "lifts": {
       "rows": "section.component_table div.component_table_single_table:nth-of-type(1) tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "status": ["td:nth-of-type(3)", "text"],
-      "kind": ["td:nth-of-type(2)", "text", "^(Skilift|Seggiovia|Sciovie|Sciovia|Tapis Roulant|Funivia|Cabinovia|Telecabina)"],
-      "open": ["aperto", "aperta", "in funzione"],
-      "closed": ["chiuso", "chiusa"]
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text",
+        "^(Skilift|Seggiovia|Sciovie|Sciovia|Tapis Roulant|Funivia|Cabinovia|Telecabina)"
+      ],
+      "open": [
+        "aperto",
+        "aperta",
+        "in funzione"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "expand": {
+        "Skilift Magnolini": [
+          "Magnolini"
+        ],
+        "Seggiovia Valzelli": [
+          "Valzelli"
+        ],
+        "Seggiovia Termen": [
+          "Termen"
+        ],
+        "Seggiovia Cima Pora": [
+          "Cima Pora"
+        ]
+      }
     },
     "pistes": {
       "rows": "section.component_table div.component_table_single_table:nth-of-type(2) tbody tr",
-      "name": ["td:nth-of-type(2)", "text"],
-      "kind": ["td:nth-of-type(3)", "text"],
-      "status": ["td:nth-of-type(4)", "text"],
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
       "skip": "^Snow Tube$",
-      "open": ["aperto", "aperta", "in funzione"],
-      "closed": ["chiuso", "chiusa"]
+      "open": [
+        "aperto",
+        "aperta",
+        "in funzione"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "expand": {
+        "Pista raccordo Magnolini": [
+          "Raccordo Magnolini"
+        ],
+        "Pista Baita Termen": [
+          "Baita Termen"
+        ],
+        "Pista Boschetto": [
+          "Boschetto"
+        ],
+        "Pista variante Boschetto": [
+          "Variante Boschetto"
+        ],
+        "Pista Malga Alta": [
+          "Malga Alta"
+        ],
+        "Pista variante Malga Alta": [
+          "Variante Malga Alta"
+        ],
+        "Pista Cima Pora destra": [
+          "Cima Pora destra"
+        ],
+        "Pista raccordo Cima Pora": [
+          "Raccordo Cima Pora"
+        ],
+        "Pista Fausto Radici": [
+          "Fausto Radici"
+        ],
+        "Pista raccordo Pozza": [
+          "Raccordo Pozza"
+        ],
+        "Pista Pian dell'Asen destra": [
+          "Pian dell'Asen destra"
+        ],
+        "Pista Pian dell'Asen sinistra": [
+          "Pian dell'Asen sinistra"
+        ],
+        "Pista raccordo Cima Pora - Vareno": [
+          "Raccordo Cima Pora - Vareno"
+        ],
+        "Pista raccordo canalone del Vareno": [
+          "Raccordo canalone del Vareno"
+        ],
+        "Pista canalone del Vareno": [
+          "Canalone del Vareno"
+        ],
+        "Pista variante canalone del Vareno": [
+          "Variante canalone del Vareno"
+        ]
+      }
     }
   },
   "license": "Resort's own report — IRTA S.p.A. (montepora.com), Seite «Impianti»",

@@ -4,7 +4,9 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/531000583"],
+  "osmIDs": [
+    "way/531000583"
+  ],
   "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
@@ -13,21 +15,110 @@
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".sr-only", "text"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Double Barrel 1": [
+          "Double Barrel"
+        ],
+        "Sun Kid": [
+          "Sun Kid Lower",
+          "Sun Kid Upper"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".trailStatus__trails__row--icon:nth-of-type(2)", "@class", "icon-status-([a-z]+)"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".trailStatus__trails__row--icon:nth-of-type(2)",
+        "@class",
+        "icon-status-([a-z]+)"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Grays": [
+          "Gray's"
+        ],
+        "Torreys": [
+          "Torrey's"
+        ],
+        "Silverheels": [
+          "Silver Heels"
+        ],
+        "Two Sled Road": [
+          "Two Sled"
+        ],
+        "Cross-cut": [
+          "Crosscut"
+        ],
+        "Jackwacker": [
+          "Jackwhacker"
+        ],
+        "Diamondback": [
+          "Diamond Back"
+        ],
+        "Go Devil - Lower": [
+          "Lower Go Devil"
+        ],
+        "Ida Belle": [
+          "IdaBelle"
+        ],
+        "Jack Face": [
+          "Jackface"
+        ],
+        "Mineshaft": [
+          "Mine Shaft"
+        ],
+        "Glades": [
+          "The Glades"
+        ],
+        "Powdercap": [
+          "Powder Cap"
+        ],
+        "Big Horn": [
+          "Bighorn"
+        ],
+        "Oh Bob": [
+          "Oh, Bob"
+        ]
+      }
     }
   },
   "license": "Keystone Resort terrain and lift status",

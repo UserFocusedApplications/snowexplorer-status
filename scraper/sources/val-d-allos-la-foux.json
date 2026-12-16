@@ -44,7 +44,39 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "TSD LA CHAUP": [
+          "TSD6 La Chaup"
+        ],
+        "TSD MARIN PASCAL": [
+          "TSD6 Marin Pascal"
+        ],
+        "TS AIGUILLE": [
+          "TSF3 Aiguille"
+        ],
+        "TS OBSERVATOIRE": [
+          "TSF4 Observatoire"
+        ],
+        "TS UBAGUETS": [
+          "TSF4 Ubaguets"
+        ],
+        "TS VESCAL": [
+          "TSF4 Vescal"
+        ],
+        "TK CROUS I": [
+          "TK Crous 1"
+        ],
+        "TK CROUS II": [
+          "TK Crous 2"
+        ],
+        "CHAUVET Tapis 1": [
+          "Chauvets 1 (VALD)"
+        ],
+        "CHAUVET Tapis 2": [
+          "Chauvets 2 (VALD)"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING_'])",
@@ -72,7 +104,15 @@
       "unknown": [
         "lp_runway_trail_scheduled",
         "lp_runway_trail_delayed"
-      ]
+      ],
+      "expand": {
+        "VERDON": [
+          "Sources du Verdon"
+        ],
+        "DIGITALE": [
+          "Digitales"
+        ]
+      }
     }
   },
   "license": "Bulletin Lumiplan – station Val d'Allos (La Foux d'Allos)",

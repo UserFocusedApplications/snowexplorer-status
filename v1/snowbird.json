@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-14",
+  "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-14T19:36:44+00:00",
-  "validUntil": "2026-12-21T19:36:44+00:00",
+  "fetchedAt": "2026-12-16T20:34:11+00:00",
+  "validUntil": "2026-12-23T20:34:11+00:00",
   "source": {
     "name": "Snowbird",
     "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
@@ -20,8 +20,8 @@
     "license": "Resort's own lift and trail report"
   },
   "counts": {
-    "open": 7,
-    "closed": 7,
+    "open": 8,
+    "closed": 6,
     "unknown": 0,
     "total": 14
   },
@@ -52,7 +52,7 @@
     },
     {
       "id": "snowbird-3",
-      "name": "Chickadee",
+      "name": "Chickadee Lift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -93,7 +93,7 @@
     {
       "id": "snowbird-8",
       "name": "Gad 2",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -108,7 +108,7 @@
     },
     {
       "id": "snowbird-10",
-      "name": "Mid-Gad",
+      "name": "Mid-Gad Lift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 108,
-    "closed": 91,
+    "open": 122,
+    "closed": 77,
     "unknown": 0,
     "total": 199
   },
@@ -169,7 +169,7 @@
     },
     {
       "id": "snowbird-p3",
-      "name": "Alimony Chutes",
+      "name": "Almony Chutes",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -185,7 +185,7 @@
       "id": "snowbird-p5",
       "name": "Bananas",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "id": "snowbird-p31",
-      "name": "Mt. Baldy Trail",
+      "name": "Mount Baldy Trail",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -416,7 +416,7 @@
       "id": "snowbird-p38",
       "name": "Black Forest",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -491,7 +491,7 @@
     },
     {
       "id": "snowbird-p49",
-      "name": "W. 2nd Short",
+      "name": "West 2nd Short",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -519,7 +519,7 @@
     },
     {
       "id": "snowbird-p53",
-      "name": "W. 2nd S. On-Ramp",
+      "name": "West 2nd South On-Ramp",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -528,14 +528,14 @@
       "id": "snowbird-p54",
       "name": "Organ Grinder",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p55",
       "name": "S.T.H.",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -554,23 +554,23 @@
     },
     {
       "id": "snowbird-p58",
-      "name": "Gad Gully",
+      "name": "Gad Gulley",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p59",
       "name": "Gadzooks",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p60",
       "name": "Election",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -717,21 +717,21 @@
       "id": "snowbird-p81",
       "name": "Old Ladies",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p82",
       "name": "Shireen",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p83",
       "name": "Mark Malu Fork",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -771,7 +771,7 @@
     },
     {
       "id": "snowbird-p89",
-      "name": "Fields Cutoff",
+      "name": "Fields Cut-Off",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -857,7 +857,7 @@
       "id": "snowbird-p101",
       "name": "Carbonate",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1046,7 +1046,7 @@
       "id": "snowbird-p128",
       "name": "Chip's Bypass",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1205,7 +1205,7 @@
     },
     {
       "id": "snowbird-p151",
-      "name": "Whodunnit",
+      "name": "Who Dunnit",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -1270,7 +1270,7 @@
       "id": "snowbird-p160",
       "name": "Junior's Powder Paradise",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1347,7 +1347,7 @@
       "id": "snowbird-p171",
       "name": "Chamonix Bowl",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1438,7 +1438,7 @@
       "id": "snowbird-p184",
       "name": "Silver Dipper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1494,7 +1494,7 @@
       "id": "snowbird-p192",
       "name": "Lower White Diamonds",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1520,7 +1520,7 @@
     },
     {
       "id": "snowbird-p196",
-      "name": "W. 2nd Long",
+      "name": "West 2nd South Long",
       "kind": null,
       "status": "open",
       "reportedAt": null

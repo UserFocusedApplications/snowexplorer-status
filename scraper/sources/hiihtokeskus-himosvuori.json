@@ -4,7 +4,9 @@
   "scope": "Jämsä, Keski-Suomi, Finnland",
   "country": "fi",
   "timezone": "Europe/Helsinki",
-  "osmIDs": ["relation/11497191"],
+  "osmIDs": [
+    "relation/11497191"
+  ],
   "url": "https://himos.fi/laskettelu/rinneinfo/",
   "kind": "html",
   "headers": {
@@ -13,19 +15,89 @@
   "extract": {
     "lifts": {
       "rows": "div.SlopeData-lift",
-      "name": ["div.Width--7of12", "text"],
-      "status": ["img", "@alt"],
-      "kind": ["div.Width--7of12", "text", "^([^/]+?)\\s*/"],
-      "open": ["Auki"],
-      "closed": ["Suljettu", "Lumetuksessa"]
+      "name": [
+        "div.Width--7of12",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "kind": [
+        "div.Width--7of12",
+        "text",
+        "^([^/]+?)\\s*/"
+      ],
+      "open": [
+        "Auki"
+      ],
+      "closed": [
+        "Suljettu",
+        "Lumetuksessa"
+      ],
+      "expand": {
+        "Ankkurihissi / T-bar lift 9": [
+          "9"
+        ],
+        "Tuolihissi / Chairlift 10": [
+          "10"
+        ],
+        "Ankkurihissi / T-bar lift 11": [
+          "Hissi 11"
+        ],
+        "Sompahissi / Platter lift 12": [
+          "Hissi 12"
+        ],
+        "Tuolihissi / Chairlift 13": [
+          "Hissi 13"
+        ],
+        "Sompahissi / Platter lift 14": [
+          "Hissi 14"
+        ],
+        "Ankkurihissi / T-bar lift 15": [
+          "Hissi 15"
+        ],
+        "Sompahissi / Platter lift 18": [
+          "Hissi 18 Peikkosompa"
+        ],
+        "Naruhissi / Rope lift 19": [
+          "Hissi 19 Peikkonaru"
+        ],
+        "Mattohissi / Carpet lift 20": [
+          "Hissi 20 Peikkometro"
+        ],
+        "Mattohissi / Carpet lift 21": [
+          "Hissi 21 Peikkomatto"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.SlopeData-slope, div.SlopeData-route",
-      "name": ["div.Width--5of12, div.Width--7of12", "text"],
-      "status": ["img", "@alt"],
-      "kind": ["span.Icon-difficulty", "@class", "Icon-difficulty--(\\w+)"],
-      "open": ["Auki"],
-      "closed": ["Suljettu", "Lumetuksessa"]
+      "name": [
+        "div.Width--5of12, div.Width--7of12",
+        "text"
+      ],
+      "status": [
+        "img",
+        "@alt"
+      ],
+      "kind": [
+        "span.Icon-difficulty",
+        "@class",
+        "Icon-difficulty--(\\w+)"
+      ],
+      "open": [
+        "Auki"
+      ],
+      "closed": [
+        "Suljettu",
+        "Lumetuksessa"
+      ],
+      "expand": {
+        "Bonus": [
+          "Bonus-rinne"
+        ]
+      }
     }
   },
   "zero_open_ok": true,

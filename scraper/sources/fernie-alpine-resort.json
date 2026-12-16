@@ -4,7 +4,9 @@
   "scope": "British Columbia, Kanada",
   "country": "ca",
   "timezone": "America/Edmonton",
-  "osmIDs": ["way/1388612283"],
+  "osmIDs": [
+    "way/1388612283"
+  ],
   "url": "https://skifernie.com/fast/?liftreport=fernie",
   "kind": "html",
   "headers": {
@@ -14,11 +16,35 @@
   "extract": {
     "lifts": {
       "rows": "#tblSnowReport tr",
-      "name": ["td strong", "text"],
-      "status": ["td div.btn-rcr", "text"],
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "skip": "^LIFTS?$|^STATUS$"
+      "name": [
+        "td strong",
+        "text"
+      ],
+      "status": [
+        "td div.btn-rcr",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "skip": "^LIFTS?$|^STATUS$",
+      "expand": {
+        "Elk Quad Chair": [
+          "Elk Quad"
+        ],
+        "Boomerang Triple Chair": [
+          "Boomerang"
+        ],
+        "Haul Back T-Bar": [
+          "Haul Back"
+        ],
+        "Mighty Moose Platter": [
+          "Mighty Moose"
+        ]
+      }
     },
     "updated": {
       "selector": "#snowReport div[style*='text-align:center']"

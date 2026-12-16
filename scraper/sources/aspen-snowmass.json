@@ -4,11 +4,15 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1144096092"],
+  "osmIDs": [
+    "way/1144096092"
+  ],
   "url": "https://www.aspensnowmass.com/AspenSnowmass/LiftStatus/Feed?mountain=Snowmass&areas=&isSummer=False",
   "pistes_url": "https://www.aspensnowmass.com/AspenSnowmass/GroomingReport/Feed?mountain=Snowmass&area=",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": "lastUpdated",
@@ -16,9 +20,33 @@
       "root": "liftStatuses",
       "name": "liftName",
       "status": "status",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "opening soon", "expected"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "opening soon",
+        "expected"
+      ],
+      "expand": {
+        "Scooper Surface Lift": [
+          "Scooper"
+        ],
+        "Sky Cab Gondola": [
+          "Sky Cab"
+        ],
+        "Elk Camp Chairlift": [
+          "Elk Camp"
+        ],
+        "Meadows Chairlift": [
+          "Meadows"
+        ]
+      }
     },
     "pistes": {
       "root": "areas[*].trails",
@@ -26,8 +54,47 @@
       "status": "isOpen",
       "kind": "difficulty",
       "skip": "Uphill Route",
-      "open": ["1"],
-      "closed": ["0"]
+      "open": [
+        "1"
+      ],
+      "closed": [
+        "0"
+      ],
+      "expand": {
+        "Coffee Pot (Lower)": [
+          "Coffee Pot"
+        ],
+        "Slider (Lower)": [
+          "Slider"
+        ],
+        "Powerline": [
+          "Powerline Glades"
+        ],
+        "Bear Claw": [
+          "Bearclaw"
+        ],
+        "A.M.F.": [
+          "AMF"
+        ],
+        "K.T. Gully": [
+          "KT Gully"
+        ],
+        "Banzai (Lower)": [
+          "Lower Banzai"
+        ],
+        "Blue Grouse (Lower)": [
+          "Blue Grouse"
+        ],
+        "Adam's Avenue (Lower)": [
+          "Adams' Avenue (Lower)"
+        ],
+        "Adam's Avenue (Upper)": [
+          "Adams' Avenue (Upper)"
+        ],
+        "Hanging Vly Glades": [
+          "Hanging Valley Glades"
+        ]
+      }
     }
   },
   "license": "Aspen Snowmass's own lift status and grooming report",

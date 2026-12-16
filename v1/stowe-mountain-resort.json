@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:08+00:00",
-  "validUntil": "2026-12-23T13:37:08+00:00",
+  "fetchedAt": "2026-12-16T20:34:18+00:00",
+  "validUntil": "2026-12-23T20:34:18+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,15 +20,15 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 2,
+    "open": 4,
     "closed": 8,
-    "unknown": 2,
+    "unknown": 0,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
-      "name": "Over Easy Gondola",
+      "name": "Over Easy Transfer Gondola",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "stowe-mountain-resort-2",
-      "name": "Sunrise Lift",
+      "name": "Sunrise",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -93,7 +93,7 @@
     {
       "id": "stowe-mountain-resort-8",
       "name": "Adventure Triple",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -117,7 +117,7 @@
     {
       "id": "stowe-mountain-resort-11",
       "name": "Meadows Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -965,7 +965,7 @@
     },
     {
       "id": "stowe-mountain-resort-p119",
-      "name": "Main St. Headwall",
+      "name": "Main Street Headwall",
       "kind": "mostdifficult",
       "status": "closed",
       "reportedAt": null

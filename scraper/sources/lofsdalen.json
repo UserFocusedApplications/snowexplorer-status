@@ -36,7 +36,15 @@
       ],
       "unknown": [
         "Snöläggning"
-      ]
+      ],
+      "expand": {
+        "Loffeliften": [
+          "Loffe"
+        ],
+        "Toppen 2": [
+          "Toppen II"
+        ]
+      }
     },
     "pistes": {
       "rows": "table tr:has(td:nth-child(2)):not(:has(td:nth-child(3)))",
@@ -58,7 +66,81 @@
         "Snöläggning",
         "pågår"
       ],
-      "skip": "^Nedfart$"
+      "skip": "^Nedfart$",
+      "expand": {
+        "1. Stora stugsvängen": [
+          "Stora Stugsvängen"
+        ],
+        "2. Äventyret": [
+          "Äventyret"
+        ],
+        "3. Familjebacken": [
+          "Familjebacken"
+        ],
+        "4. Snutten": [
+          "Snutten"
+        ],
+        "6. Skicross": [
+          "Skicross"
+        ],
+        "7. Parken": [
+          "Parken"
+        ],
+        "8. Snölandet": [
+          "Snölandet"
+        ],
+        "9. Lången": [
+          "Lången"
+        ],
+        "10. Tvärvägen": [
+          "Tvärvägen"
+        ],
+        "11. Björnrännet": [
+          "Björnrännet"
+        ],
+        "12. Västbranten": [
+          "Västbranten"
+        ],
+        "13. Sadelsvängen": [
+          "Sadelsvängen"
+        ],
+        "14. Puckelpisten": [
+          "Puckelpisten"
+        ],
+        "15. Toppen": [
+          "Toppen"
+        ],
+        "16. Torgetleden": [
+          "Torgetleden"
+        ],
+        "17. Toppvägen": [
+          "Toppvägen"
+        ],
+        "18. Rännan": [
+          "Rännan"
+        ],
+        "19. Genvägen": [
+          "Genvägen"
+        ],
+        "20. Hemvägen": [
+          "Hemvägen"
+        ],
+        "21. Granen": [
+          "Granen"
+        ],
+        "22. Bergshanget": [
+          "Bergshanget"
+        ],
+        "23. Bergssvängen": [
+          "Bergssvängen"
+        ],
+        "24. Tvären": [
+          "Tvären"
+        ],
+        "25. Mellis": [
+          "Melis"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Lofsdalens Fjällanläggningar (lofsdalen.com)",

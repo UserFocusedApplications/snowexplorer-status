@@ -4,26 +4,81 @@
   "scope": "Pirineo aragonés (Huesca), Aragón, Spanien",
   "country": "es",
   "timezone": "Europe/Madrid",
-  "osmIDs": ["relation/4631868"],
+  "osmIDs": [
+    "relation/4631868"
+  ],
   "url": "https://candanchu.com/es/parte-de-nieve",
   "kind": "html",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "es,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "es,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": ".pista-row:has(.pista-row__tipo)",
-      "name": [".pista-row__nombre", "text", "^(.*?)(?=\\s*\\S+\\s*(?:·|$))"],
-      "status": [".pista-row__estado", "text"],
-      "open": ["ABIERTO", "ABIERTA"],
-      "closed": ["CERRADO", "CERRADA"],
-      "kind": [".pista-row__tipo", "text", "^([^·]+?)\\s*(?:·|$)"]
+      "name": [
+        ".pista-row__nombre",
+        "text",
+        "^(.*?)(?=\\s*\\S+\\s*(?:·|$))"
+      ],
+      "status": [
+        ".pista-row__estado",
+        "text"
+      ],
+      "open": [
+        "ABIERTO",
+        "ABIERTA"
+      ],
+      "closed": [
+        "CERRADO",
+        "CERRADA"
+      ],
+      "kind": [
+        ".pista-row__tipo",
+        "text",
+        "^([^·]+?)\\s*(?:·|$)"
+      ],
+      "expand": {
+        "Aralar (B12)": [
+          "Aralar"
+        ],
+        "Puente (B20)": [
+          "Puente"
+        ]
+      }
     },
     "pistes": {
       "rows": ".pista-row:has(.pista-row__dot)",
-      "name": [".pista-row__nombre", "text"],
-      "status": [".pista-row__estado", "text"],
-      "open": ["ABIERTO", "ABIERTA"],
-      "closed": ["CERRADO", "CERRADA"]
+      "name": [
+        ".pista-row__nombre",
+        "text"
+      ],
+      "status": [
+        ".pista-row__estado",
+        "text"
+      ],
+      "open": [
+        "ABIERTO",
+        "ABIERTA"
+      ],
+      "closed": [
+        "CERRADO",
+        "CERRADA"
+      ],
+      "expand": {
+        "Alto Aragón_inferior": [
+          "Alto Aragón Inferior"
+        ],
+        "Zapatilla": [
+          "La Zapatilla"
+        ],
+        "Pala del solano": [
+          "Pana del Solano"
+        ],
+        "Alto Aragón_superior": [
+          "Alto Aragón Superior"
+        ]
+      }
     }
   },
   "license": "Candanchú — Parte de nieve oficial (candanchu.com)",

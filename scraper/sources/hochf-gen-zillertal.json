@@ -1,66 +1,100 @@
 {
- "id": "hochf-gen-zillertal",
- "name": "Hochfügen - Zillertal",
- "osmIDs": [
-  "way/1468673583"
- ],
- "url": "https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "span.wc-live__status",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "li.wc-live__item"
-  }
- },
- "zero_open_ok": true,
- "license": "Hochfügen - Zillertal — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/. 87 Statuszeilen, 30 Namensueberdeckung."
+  "id": "hochf-gen-zillertal",
+  "name": "Hochfügen - Zillertal",
+  "osmIDs": [
+    "way/1468673583"
+  ],
+  "url": "https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "span.wc-live__status",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "li.wc-live__item"
+    },
+    "pistes": {
+      "expand": {
+        "5 Umfahrung Steilhang": [
+          "Umfahrung Steilhang"
+        ],
+        "6 DSL Pfaffenbühel Berg zu 8er Jet Tal": [
+          "DSL Pfaffenbühel Berg zu Tal"
+        ],
+        "1 Stephan Eberharter Goldpiste Tal": [
+          "Stephan Eberharter Goldpiste"
+        ],
+        "5 Zirbenlift - leicht": [
+          "Zirbenlift - leicht"
+        ],
+        "5 Sonnenjet zur Marendalm": [
+          "Sonnenjet zur Marendalm"
+        ],
+        "6 Mizunbahn leicht": [
+          "Mizunbahn leicht"
+        ],
+        "6 Mizunbahn schwer": [
+          "Mizunbahn schwer"
+        ],
+        "7 Krössbichl zur Talstation Schnee Express": [
+          "Krössbichl zur Talstation Schnee Express"
+        ],
+        "8 Schnee Express": [
+          "Schnee Express"
+        ],
+        "16 Funpark": [
+          "Funpark"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Hochfügen - Zillertal — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/. 87 Statuszeilen, 30 Namensueberdeckung."
 }

@@ -4,28 +4,136 @@
   "scope": "Andorra",
   "country": "ad",
   "timezone": "Europe/Andorra",
-  "osmIDs": ["relation/3445954"],
+  "osmIDs": [
+    "relation/3445954"
+  ],
   "url": "https://www.grandvalira.com/ca/estacio/estat-de-pistes",
   "kind": "html",
-  "headers": { "Accept-Language": "ca,es;q=0.8,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "ca,es;q=0.8,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div.board-details__content .board-pane--type-details .badge",
-      "name": [".badge__label", "text"],
-      "status": ["span.badge__icon", "@aria-label"],
-      "open": ["obert", "habilitat"],
-      "closed": ["tancat", "manteniment"],
-      "unknown": ["previsió"],
-      "context": { "within": "div.board-pane--type-details", "contains": "Instal·lacions" }
+      "name": [
+        ".badge__label",
+        "text"
+      ],
+      "status": [
+        "span.badge__icon",
+        "@aria-label"
+      ],
+      "open": [
+        "obert",
+        "habilitat"
+      ],
+      "closed": [
+        "tancat",
+        "manteniment"
+      ],
+      "unknown": [
+        "previsió"
+      ],
+      "context": {
+        "within": "div.board-pane--type-details",
+        "contains": "Instal·lacions"
+      },
+      "expand": {
+        "Canillo": [
+          "TC8 Canillo"
+        ],
+        "TSF4 Clots": [
+          "TSF4 els Clots"
+        ],
+        "TSF4 Júnior Canillo": [
+          "TSF4 Júnior"
+        ],
+        "TK Font Roges": [
+          "TK Fonts Roges"
+        ],
+        "Soldeu": [
+          "TC8 Soldeu"
+        ],
+        "TK Peretol": [
+          "TK El Peretol"
+        ],
+        "TK Coma III": [
+          "TK Coma Blanca III"
+        ],
+        "TK Llac del Cubil": [
+          "TK2 Llac del Cubil"
+        ],
+        "TSD6 Coma Blanca": [
+          "TSD Coma Blanca"
+        ],
+        "TLC Riberal I": [
+          "TLC Riberal"
+        ],
+        "TSF4 Solana": [
+          "TSF4 La Solana"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.board-details__content .board-pane--type-details .badge",
-      "name": [".badge__label", "text"],
-      "status": ["span.badge__icon", "@aria-label"],
-      "open": ["obert", "habilitat"],
-      "closed": ["tancat", "manteniment"],
-      "unknown": ["previsió"],
-      "context": { "within": "div.board-pane--type-details", "contains": "Pistes" }
+      "name": [
+        ".badge__label",
+        "text"
+      ],
+      "status": [
+        "span.badge__icon",
+        "@aria-label"
+      ],
+      "open": [
+        "obert",
+        "habilitat"
+      ],
+      "closed": [
+        "tancat",
+        "manteniment"
+      ],
+      "unknown": [
+        "previsió"
+      ],
+      "context": {
+        "within": "div.board-pane--type-details",
+        "contains": "Pistes"
+      },
+      "expand": {
+        "Cortals I": [
+          "Cortals"
+        ],
+        "Concòrdia": [
+          "La Concordia"
+        ],
+        "Escola": [
+          "Pista Escola"
+        ],
+        "Pi de Migdia": [
+          "Pi di Migdia"
+        ],
+        "Miquel Baró": [
+          "Miquel"
+        ],
+        "Obac de la Solana": [
+          "Obac Solana"
+        ],
+        "Pla de les Pedres": [
+          "Pla de les Pedres - Andorre"
+        ],
+        "Estadi Creand": [
+          "Estadi Francesc Vialdomat"
+        ],
+        "Bordes 1": [
+          "Bordes I"
+        ],
+        "Bordes 2": [
+          "Bordes II"
+        ],
+        "Camí dels Pessons": [
+          "Cami de Pessons"
+        ]
+      }
     },
     "updated": {
       "selector": ".board-panel__subtitle",

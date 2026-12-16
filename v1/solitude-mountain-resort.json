@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": "2026-12-16T05:36:15-07:00",
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:13+00:00",
+  "validUntil": "2026-12-23T20:34:13+00:00",
   "source": {
     "name": "Solitude Mountain Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=65",
@@ -20,16 +20,16 @@
     "license": "Solitude Mountain Resort mountain report (Alterra mtnfeed/mtnpowder widget feed)"
   },
   "counts": {
-    "open": 0,
+    "open": 6,
     "closed": 3,
-    "unknown": 6,
+    "unknown": 0,
     "total": 9
   },
   "lifts": [
     {
       "id": "solitude-mountain-resort-0",
       "name": "Moonbeam Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "High-Speed Quad"
@@ -37,7 +37,7 @@
     {
       "id": "solitude-mountain-resort-1",
       "name": "Magic Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "Magic Carpet"
@@ -53,15 +53,15 @@
     {
       "id": "solitude-mountain-resort-3",
       "name": "Eagle Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "High-Speed 6 Chair"
     },
     {
       "id": "solitude-mountain-resort-4",
-      "name": "Powderhorn II",
-      "status": "unknown",
+      "name": "Powderhorn 2",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "Quad Chair"
@@ -69,7 +69,7 @@
     {
       "id": "solitude-mountain-resort-5",
       "name": "Apex Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "High-Speed Quad"
@@ -77,7 +77,7 @@
     {
       "id": "solitude-mountain-resort-6",
       "name": "Sunrise",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
       "liftType": "Triple Chair"
@@ -150,14 +150,14 @@
     },
     {
       "id": "solitude-mountain-resort-p6",
-      "name": "Tude Dudes",
+      "name": "Tude-Dudes",
       "kind": "Easy",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
     },
     {
       "id": "solitude-mountain-resort-p7",
-      "name": "Upper Tude Dudes Terrain Park",
+      "name": "Tude Dude's Terrain Park",
       "kind": "Easy",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -178,7 +178,7 @@
     },
     {
       "id": "solitude-mountain-resort-p10",
-      "name": "Challenger",
+      "name": "Challanger",
       "kind": "Difficult",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -227,7 +227,7 @@
     },
     {
       "id": "solitude-mountain-resort-p17",
-      "name": "Grumble Lower",
+      "name": "Grumble",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -248,7 +248,7 @@
     },
     {
       "id": "solitude-mountain-resort-p20",
-      "name": "Inspiration Lower",
+      "name": "Inspiration",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -269,7 +269,7 @@
     },
     {
       "id": "solitude-mountain-resort-p23",
-      "name": "Main Street Terrain Park",
+      "name": "Main Street",
       "kind": "Intermediate",
       "status": "closed",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -297,7 +297,7 @@
     },
     {
       "id": "solitude-mountain-resort-p27",
-      "name": "Post Card",
+      "name": "Postcard",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -311,7 +311,7 @@
     },
     {
       "id": "solitude-mountain-resort-p29",
-      "name": "Rumble Lower",
+      "name": "Rumble",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -325,7 +325,7 @@
     },
     {
       "id": "solitude-mountain-resort-p31",
-      "name": "Serenity Lower",
+      "name": "Serenity/F.I.S.",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -346,7 +346,7 @@
     },
     {
       "id": "solitude-mountain-resort-p34",
-      "name": "Stumble Lower",
+      "name": "Stumble",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -360,7 +360,7 @@
     },
     {
       "id": "solitude-mountain-resort-p36",
-      "name": "Sundancer Lower",
+      "name": "Sundancer",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -409,7 +409,7 @@
     },
     {
       "id": "solitude-mountain-resort-p43",
-      "name": "Alta Bird",
+      "name": "Altabird",
       "kind": "Intermediate",
       "status": "open",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -458,7 +458,7 @@
     },
     {
       "id": "solitude-mountain-resort-p50",
-      "name": "Headwall Forest",
+      "name": "Headwall Forrest",
       "kind": "Expert",
       "status": "closed",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -605,7 +605,7 @@
     },
     {
       "id": "solitude-mountain-resort-p71",
-      "name": "Boundary Chutes",
+      "name": "Boundry Chutes",
       "kind": "Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -633,7 +633,7 @@
     },
     {
       "id": "solitude-mountain-resort-p75",
-      "name": "Honeycomb Return",
+      "name": "Honeycomb Return Trail",
       "kind": "Intermediate",
       "status": "closed",
       "reportedAt": "2026-12-16T05:36:15-07:00"
@@ -682,7 +682,7 @@
     },
     {
       "id": "solitude-mountain-resort-p82",
-      "name": "Woodlawn",
+      "name": "Wood Lawn",
       "kind": "Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:36:15-07:00"

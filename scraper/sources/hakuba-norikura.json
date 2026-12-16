@@ -58,5 +58,14 @@
     }
   ],
   "license": "Yukiyama (web-api.yukiyama.biz) own report",
-  "notes": "Yukiyama-API, skiareaId 226 = HAKUBA VALLEY 白馬乗鞍温泉スキー場 (Betreiber hakuba-alps.co.jp, 小谷村千国乙, Nagano). Die Lifte heissen アルプス第N… (Betreibermarke 白馬アルプス), nicht Goryu: die fruehere Sorge vor einer Goryu-Fremdliste ist damit widerlegt, die Yukiyama-Seite skiarea/226 fuehrt lift_total 9 / piste_total 16 und die API liefert genau 9 Lifte und 15 Pisten. latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. osmID way/546849385 ist das landuse=winter_sports-Polygon 白馬乗鞍スキー場 (name:en Hakuba Norikura Onsen Ski Resort), Zentroid 36.76887/137.86798, Yukiyama nennt 36.765364/137.87661 (gleiches Gebiet, Polygon- vs. Punktkoordinate). Stand 14/12/2026."
+  "notes": "Yukiyama-API, skiareaId 226 = HAKUBA VALLEY 白馬乗鞍温泉スキー場 (Betreiber hakuba-alps.co.jp, 小谷村千国乙, Nagano). Die Lifte heissen アルプス第N… (Betreibermarke 白馬アルプス), nicht Goryu: die fruehere Sorge vor einer Goryu-Fremdliste ist damit widerlegt, die Yukiyama-Seite skiarea/226 fuehrt lift_total 9 / piste_total 16 und die API liefert genau 9 Lifte und 15 Pisten. latest-facility/backward?facilityType=lift|slope&lang=ja&skiareaId= liefert JSON results[] mit name und status. lang=ja ist noetig. Lifte: OPERATING/OPERATION_SLOWED offen, TODAY_CLOSED/SUSPENDED zu, STANDBY/OPERATION_TEMPORARILY_SUSPENDED unbekannt; Pisten OPEN/CLOSED. osmID way/546849385 ist das landuse=winter_sports-Polygon 白馬乗鞍スキー場 (name:en Hakuba Norikura Onsen Ski Resort), Zentroid 36.76887/137.86798, Yukiyama nennt 36.765364/137.87661 (gleiches Gebiet, Polygon- vs. Punktkoordinate). Stand 14/12/2026.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "アルプス第11ペアリフト（山岳観光リフト）": [
+          "アルプス第11ペアリフト山岳観光リフト"
+        ]
+      }
+    }
+  }
 }

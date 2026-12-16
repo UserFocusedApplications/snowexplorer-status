@@ -27,7 +27,48 @@
         "In Vorbereitung",
         "geplant",
         "in Kürze"
-      ]
+      ],
+      "expand": {
+        "A Brauneck-Kabinenbahn": [
+          "Brauneck"
+        ],
+        "B Garland-3er-Sesselbahn": [
+          "Garland"
+        ],
+        "C Schrödelstein-6er-Sesselbahn": [
+          "Schrödelsteinbahn"
+        ],
+        "D Ahorn-4er-Sesselbahn": [
+          "Ahorn"
+        ],
+        "E Milchhäusl-6er-Express": [
+          "Milchhäusl-6er-Express"
+        ],
+        "F Streidlhang-Lift": [
+          "Streidlhanglift"
+        ],
+        "G Jaudenhang-Lift I+II": [
+          "Jaudenhanglift 1",
+          "Jaudenhang 2"
+        ],
+        "H Draxlhang-Lift I+II": [
+          "Draxlhang Lift 1",
+          "Draxlhang Lift 2"
+        ],
+        "I Florihang-Lift I+II": [
+          "Florihang I",
+          "Florihang II"
+        ],
+        "J Zirkus-Lift": [
+          "Zirkus"
+        ],
+        "K Schneebar-Lift": [
+          "Schneebar"
+        ],
+        "L Idealhang-Lift": [
+          "Idealhang"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p>.{0,400}?<span>(?P<name>\\d+ [^<]+)</span></div><div class=\"[^\"]*Type_type[^\"]*\"><p class=\"[^\"]*\">(?P<kind>Schwer|Mittel|Leicht)</p>",
@@ -42,7 +83,60 @@
         "In Vorbereitung",
         "geplant",
         "in Kürze"
-      ]
+      ],
+      "expand": {
+        "1 Weltcupabfahrt": [
+          "Weltcupabfahrt"
+        ],
+        "2 Garlandabfahrt": [
+          "Garlandabfahrt"
+        ],
+        "3 Familienabfahrt": [
+          "Familienabfahrt"
+        ],
+        "4 Ahornabfahrt": [
+          "Ahornabfahrt"
+        ],
+        "5 Waxensteinabfahrt": [
+          "Waxensteinabfahrt"
+        ],
+        "6 Lenggrieserhang": [
+          "Lenggrieserhang"
+        ],
+        "7 Streidlhang": [
+          "Streidlhang"
+        ],
+        "9 Jaudenhang": [
+          "Jaudenhang"
+        ],
+        "10 Kothang": [
+          "Kothang"
+        ],
+        "11 Draxlhang": [
+          "Draxlhang"
+        ],
+        "12 Zur Finstermünz": [
+          "Zur Finstermünz"
+        ],
+        "13 Florihang": [
+          "Florihang"
+        ],
+        "15 Buckelweg": [
+          "Buckelweg"
+        ],
+        "16 Zirkushang": [
+          "Zirkushang"
+        ],
+        "17 Schneebarhang": [
+          "Schneebarhang"
+        ],
+        "20 Schrödelsteinabfahrt": [
+          "Schrödelsteinabfahrt"
+        ],
+        "22 Finstermünzabfahrt": [
+          "Finstermünzabfahrt"
+        ]
+      }
     },
     "updated": {
       "selector": "div[class*=\"Footer_footer\"] p",

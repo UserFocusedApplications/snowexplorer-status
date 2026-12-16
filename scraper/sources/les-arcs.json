@@ -4,25 +4,122 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5994162"],
+  "osmIDs": [
+    "relation/5994162"
+  ],
   "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.LiveSkiLiftItem[data-item-type=lift]",
-      "name": [".LiveSkiLiftItem-name", "text"],
-      "status": [".LiveSkiLiftItem-status", "@data-status"],
-      "open": ["open", "forecast"],
-      "closed": ["closed"]
+      "name": [
+        ".LiveSkiLiftItem-name",
+        "text"
+      ],
+      "status": [
+        ".LiveSkiLiftItem-status",
+        "@data-status"
+      ],
+      "open": [
+        "open",
+        "forecast"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Mont Blanc": [
+          "Mont-Blanc"
+        ],
+        "Snowpark": [
+          "Snow Park"
+        ],
+        "Transarc 1": [
+          "Transarc I"
+        ],
+        "Transarc 2": [
+          "Transarc II"
+        ],
+        "1Ere Glisse 1800": [
+          "Premiers Virages"
+        ],
+        "St Jacques": [
+          "Saint-Jacques"
+        ]
+      },
+      "skip": "^(?:Funiculaire)$"
     },
     "pistes": {
       "rows": "li.LiveSkiLiftItem[data-item-type=trail][data-trail-type=DOWNHILL_SKIING]",
-      "name": [".LiveSkiLiftItem-name", "text"],
-      "status": [".LiveSkiLiftItem-status", "@data-status"],
-      "kind": ["", "@data-trail-color"],
-      "open": ["open", "forecast"],
-      "closed": ["closed"]
+      "name": [
+        ".LiveSkiLiftItem-name",
+        "text"
+      ],
+      "status": [
+        ".LiveSkiLiftItem-status",
+        "@data-status"
+      ],
+      "kind": [
+        "",
+        "@data-trail-color"
+      ],
+      "open": [
+        "open",
+        "forecast"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "expand": {
+        "Arpette 1": [
+          "Arpette"
+        ],
+        "Traversee 1": [
+          "Traversée"
+        ],
+        "Granges": [
+          "Les Granges"
+        ],
+        "Les Coqs": [
+          "Coqs"
+        ],
+        "Reches 1": [
+          "Rêches"
+        ],
+        "1Ere Glisse 2000": [
+          "Accès Arc 2000"
+        ],
+        "1Ers Virages (Bas Kl)": [
+          "Bas KL"
+        ],
+        "Lac Des Combes": [
+          "Lac"
+        ],
+        "Plan Vert": [
+          "Plan-Vert"
+        ],
+        "Arandelieres 1": [
+          "Arandelières"
+        ],
+        "Cretes": [
+          "Vers Crêtes"
+        ],
+        "1Ere Glisse Vallandry": [
+          "Accès Peisey-Vallandry"
+        ],
+        "Foret 1": [
+          "La Forêt"
+        ],
+        "1Ere Glisse Villaroger": [
+          "Accès Village des Deux Têtes"
+        ],
+        "Les Lys": [
+          "Route des Lys"
+        ]
+      }
     },
     "updated": {
       "selector": ".BlockHeaderLiveData-dates span",

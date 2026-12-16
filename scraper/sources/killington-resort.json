@@ -4,31 +4,94 @@
   "scope": "Vermont, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/1228774360"],
+  "osmIDs": [
+    "way/1228774360"
+  ],
   "url": "https://killington.com/lifts-and-trails-status",
   "kind": "html",
   "zero_open_ok": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".lift-row:not([data-filter-count-exclude])",
-      "name": [".lift-name", "text"],
-      "status": [".status-pill", "@class"],
+      "name": [
+        ".lift-name",
+        "text"
+      ],
+      "status": [
+        ".status-pill",
+        "@class"
+      ],
       "status_attr": "data-lift-status",
-      "kind": ["", "@data-lift-type"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "on hold", "hold", "scheduled", "projected", "opening"]
+      "kind": [
+        "",
+        "@data-lift-type"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "projected",
+        "opening"
+      ],
+      "expand": {
+        "Skyeship Express Gondola Stage I": [
+          "Skyeship Express Gondola Stage 1"
+        ],
+        "Skyeship Express Gondola Stage II": [
+          "Skyeship Express Gondola Stage 2"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trail-row[data-type=\"alpine_trail\"]:not([data-filter-count-exclude])",
-      "name": [".trail-name", "text"],
-      "status": [".status-pill", "@class"],
+      "name": [
+        ".trail-name",
+        "text"
+      ],
+      "status": [
+        ".status-pill",
+        "@class"
+      ],
       "status_attr": "data-trail-status",
-      "kind": ["", "@data-difficulty"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["expected", "on hold", "hold", "scheduled", "projected", "opening"]
+      "kind": [
+        "",
+        "@data-difficulty"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "expected",
+        "on hold",
+        "hold",
+        "scheduled",
+        "projected",
+        "opening"
+      ],
+      "expand": {
+        "Learn-to-Ski & Snowboard Area": [
+          "Learn To Ski And Ride Area"
+        ],
+        "Cascade - Runout": [
+          "Cascade Runout"
+        ],
+        "Dream Maker - Headwall": [
+          "Dream Maker Headwall"
+        ]
+      }
     }
   },
   "license": "Killington Resort's own Lifts & Trails Status report",

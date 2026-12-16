@@ -1,65 +1,105 @@
 {
- "id": "corno-alle-scale",
- "name": "Corno alle Scale",
- "scope": "Emilia-Romagna, IT",
- "country": "it",
- "timezone": "Europe/Rome",
- "osmIDs": [
-  "way/259264549"
- ],
- "url": "https://cornoallescale.org/stato/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "it,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "rows": "div.elemento",
-   "context": {
-    "within": "div.piste_e_impianti",
-    "selector": "h4",
-    "contains": "Impianti"
-   },
-   "name": [
-    "div.nome_pista",
-    "text",
-    "(?i)^(.+?)(?:\\s*Data Apertura:.*)?$"
-   ],
-   "status": [
-    "div.stato",
-    "text"
-   ],
-   "open": [
-    "APERTO"
-   ],
-   "closed": [
-    "CHIUSO"
-   ]
+  "id": "corno-alle-scale",
+  "name": "Corno alle Scale",
+  "scope": "Emilia-Romagna, IT",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/259264549"
+  ],
+  "url": "https://cornoallescale.org/stato/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it,en;q=0.8"
   },
-  "pistes": {
-   "rows": "div.elemento",
-   "context": {
-    "within": "div.piste_e_impianti",
-    "selector": "h4",
-    "contains": "Piste"
-   },
-   "name": [
-    "div.nome_pista",
-    "text"
-   ],
-   "status": [
-    "div.stato",
-    "text"
-   ],
-   "open": [
-    "APERTO"
-   ],
-   "closed": [
-    "CHIUSO"
-   ]
-  }
- },
- "zero_open_ok": true,
- "license": "Corno alle Scale, stato piste e impianti",
- "notes": "Betreiber-Board (WordPress, server-rendered): two blocks share div.piste_e_impianti, split by the preceding h4 heading ('Piste' vs 'Impianti'); each row is div.elemento with div.nome_pista and div.stato (APERTO/CHIUSO, verified against a 2025 in-season archive snapshot). Lift names drop the trailing 'Data Apertura:' label via the regex; piste difficulty colour (inline background-color in div.difficolta) is not reported. 6 lifts and 15 pistes as the page prints them; DIRETTISSIMA appears twice because two separate runs carry that name. Queue counts 14 OSM objects. Replaces the LiftRadar aggregate fallback; the operator report wins."
+  "extract": {
+    "lifts": {
+      "rows": "div.elemento",
+      "context": {
+        "within": "div.piste_e_impianti",
+        "selector": "h4",
+        "contains": "Impianti"
+      },
+      "name": [
+        "div.nome_pista",
+        "text",
+        "(?i)^(.+?)(?:\\s*Data Apertura:.*)?$"
+      ],
+      "status": [
+        "div.stato",
+        "text"
+      ],
+      "open": [
+        "APERTO"
+      ],
+      "closed": [
+        "CHIUSO"
+      ],
+      "expand": {
+        "SEGGIOVIA CAVONE-ROCCE": [
+          "Cavone - Rocce"
+        ],
+        "SEGGIOVIA PIAN DI PATTANE-ROCCE": [
+          "Pian di Pattane - Rocce"
+        ],
+        "SEGGIOVIA ROCCE-CORNO ALLE SCALE": [
+          "Rocce - Corno alle Scale"
+        ],
+        "TAPPETO MAESTRI": [
+          "Tappeto mobile Maestri"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.elemento",
+      "context": {
+        "within": "div.piste_e_impianti",
+        "selector": "h4",
+        "contains": "Piste"
+      },
+      "name": [
+        "div.nome_pista",
+        "text"
+      ],
+      "status": [
+        "div.stato",
+        "text"
+      ],
+      "open": [
+        "APERTO"
+      ],
+      "closed": [
+        "CHIUSO"
+      ],
+      "expand": {
+        "CAVONE": [
+          "Pista Cavone"
+        ],
+        "CAMPETTI": [
+          "I Campetti"
+        ],
+        "BLU": [
+          "Pista Blu"
+        ],
+        "TOMBA 1": [
+          "Alberto Tomba 1"
+        ],
+        "TOMBA 2": [
+          "Alberto Tomba 2"
+        ],
+        "ALLENAMENTO": [
+          "Pista Allenamenti"
+        ],
+        "STADIO SLALOM": [
+          "Stadio dello Slalom"
+        ],
+        "DEL SOLE": [
+          "Pista Sole"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Corno alle Scale, stato piste e impianti",
+  "notes": "Betreiber-Board (WordPress, server-rendered): two blocks share div.piste_e_impianti, split by the preceding h4 heading ('Piste' vs 'Impianti'); each row is div.elemento with div.nome_pista and div.stato (APERTO/CHIUSO, verified against a 2025 in-season archive snapshot). Lift names drop the trailing 'Data Apertura:' label via the regex; piste difficulty colour (inline background-color in div.difficolta) is not reported. 6 lifts and 15 pistes as the page prints them; DIRETTISSIMA appears twice because two separate runs carry that name. Queue counts 14 OSM objects. Replaces the LiftRadar aggregate fallback; the operator report wins."
 }

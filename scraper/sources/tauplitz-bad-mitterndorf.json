@@ -4,27 +4,110 @@
   "scope": "Tauplitz – Tauplitzalm – Bad Mitterndorf, Steiermark, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/321520268"],
+  "osmIDs": [
+    "way/321520268"
+  ],
   "url": "https://www.dietauplitz.com/de/ski/geoeffnete-pisten-und-lifte.php",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table.iSkiLifts tbody tr",
-      "name": ["td.name", "text"],
-      "status": ["td.status span", "@class"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "kind": ["td.typname span", "@class"]
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.status span",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "kind": [
+        "td.typname span",
+        "@class"
+      ],
+      "expand": {
+        "Tauplitz II": [
+          "Bergbahn Tauplitz II"
+        ],
+        "Tauplitz I": [
+          "Bergbahn Tauplitz I"
+        ],
+        "Großseelift": [
+          "Großseelift I",
+          "Großseelift II"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.iSkiSlopes tbody tr",
-      "name": ["td.name", "text"],
-      "status": ["td.status span", "@class"],
-      "open": ["open"],
-      "closed": ["closed"],
-      "kind": ["td.typname span", "@class"]
+      "name": [
+        "td.name",
+        "text"
+      ],
+      "status": [
+        "td.status span",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "kind": [
+        "td.typname span",
+        "@class"
+      ],
+      "expand": {
+        "1a Talabfahrt Tauplitz bis Mittelstation": [
+          "Talabfahrt Tauplitz"
+        ],
+        "3 Verbindung Talabfahrt Tauplitz - Bad Mitterndorf": [
+          "Verbindung Talabfahrt Tauplitz-Bad Mitterndorf"
+        ],
+        "15 Schneiderkogel-Großsee": [
+          "Schneiderkogel-Großsee"
+        ],
+        "10 Großsee-Piste West": [
+          "Großsee Piste"
+        ],
+        "Schneiderkogel ab Schartenlift": [
+          "Schneiderkogel Piste"
+        ],
+        "Lawinenstein-Gipfellift II": [
+          "Lawienenstein-Gipfellift II"
+        ],
+        "Umfahrung Mitterstein ab Mittelstation": [
+          "Mitterstein Piste"
+        ],
+        "6 Skiweg Bergstation-Tauplitzsee-Großsee": [
+          "Skiweg Berstation-Tauplitzsee-Großsee"
+        ],
+        "Tauplitzsee-Pisten": [
+          "Tauplitzsee Piste"
+        ],
+        "12 Lärchkogel-Piste West": [
+          "Lärchkoel Piste"
+        ],
+        "13 Lärchkogel-Piste Ost": [
+          "Lärchkogel Piste"
+        ],
+        "Hollhaus-Piste": [
+          "Hollauspiste"
+        ],
+        "Scharten Pisten": [
+          "Scharten Piste"
+        ]
+      }
     }
   },
   "license": "Die Tauplitz Bergbahnen GmbH – Live-Status der Anlagen und Pisten (dietauplitz.com)",

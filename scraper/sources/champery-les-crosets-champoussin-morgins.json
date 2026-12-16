@@ -4,7 +4,9 @@
   "scope": "Valais, Schweiz (Portes du Soleil)",
   "country": "ch",
   "timezone": "Europe/Zurich",
-  "osmIDs": ["relation/20949264"],
+  "osmIDs": [
+    "relation/20949264"
+  ],
   "url": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/champery/",
   "lifts_urls": [
     "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/champery/",
@@ -15,25 +17,195 @@
     "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morgins/"
   ],
   "kind": "html",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Remont" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Remont"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ],
+      "expand": {
+        "7 champery-croix de culet": [
+          "Champéry - Croix de Culet"
+        ],
+        "18 baby planachaux": [
+          "Babylift Planachaux"
+        ],
+        "10 crosets": [
+          "Crosets"
+        ],
+        "12 pauvre conche": [
+          "Pauvre Conche"
+        ],
+        "14 grand conche": [
+          "Grand Conche"
+        ],
+        "15 mossettes": [
+          "Mossettes"
+        ],
+        "2 chavanette": [
+          "Chavanette"
+        ],
+        "5 grand paradis": [
+          "Grand Paradis"
+        ],
+        "6 planachaux": [
+          "Planachaux"
+        ],
+        "1 ripaille 1": [
+          "Ripaille 1"
+        ],
+        "1 ripaille 2": [
+          "Ripaille 2"
+        ],
+        "11 chapelle": [
+          "Chapelle"
+        ],
+        "13 cubore": [
+          "Cuboré"
+        ],
+        "8 marcheuson": [
+          "Marcheuson"
+        ],
+        "9 hameau": [
+          "Hameau"
+        ],
+        "31 pointe de l'au": [
+          "Pointe de l'Au"
+        ],
+        "36 aiguille des champeys": [
+          "Aiguille des Champeys"
+        ],
+        "41 chaux": [
+          "Chaux"
+        ],
+        "46 bochasses": [
+          "Bochasses"
+        ],
+        "48 corbeau": [
+          "Corbeau"
+        ],
+        "20 gueilly": [
+          "Gueilly"
+        ],
+        "30 champey": [
+          "Champeys"
+        ],
+        "33 derriere-pertuis": [
+          "Derrière Pertuis"
+        ],
+        "34 sepaya i": [
+          "Sepaya I"
+        ],
+        "35 sepaya ii": [
+          "Sepaya II"
+        ],
+        "42 gourtet": [
+          "Gourtet"
+        ],
+        "43 la truche": [
+          "Truche"
+        ],
+        "49 ecottis": [
+          "Écottis"
+        ],
+        "51 geant": [
+          "Géant"
+        ],
+        "62 snowly i": [
+          "Snowly"
+        ]
+      },
+      "skip": "^(?:52\\ fil\\ neige|Kids\\ club)$"
     },
     "pistes": {
       "rows": "li.item",
-      "context": { "within": "div.info-content.piste-wrapper", "contains": "Pistes" },
-      "name": ["span.title", "text"],
-      "status": ["span.status", "text"],
-      "open": ["ouverte", "ouvert"],
-      "closed": ["fermee", "ferme"],
-      "unknown": ["preparation"]
+      "context": {
+        "within": "div.info-content.piste-wrapper",
+        "contains": "Pistes"
+      },
+      "name": [
+        "span.title",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermee",
+        "ferme"
+      ],
+      "unknown": [
+        "preparation"
+      ],
+      "expand": {
+        "10 ripaille": [
+          "Ripaille"
+        ],
+        "14 grand conche bleue": [
+          "15 Grand Conche"
+        ],
+        "8 lechereuse": [
+          "Léchereuse"
+        ],
+        "11 ripaille - grand paradis": [
+          "Ripaille - Grand Paradis"
+        ],
+        "16 grand conche rouge": [
+          "16 Grand Conche"
+        ],
+        "21 les mossettes": [
+          "21 Mossettes"
+        ],
+        "22 le loquet": [
+          "22 Loquet"
+        ],
+        "Didier defago bleue": [
+          "Didier Défago"
+        ],
+        "Tovassiere - morgins": [
+          "Tovassière"
+        ],
+        "Col des portes du soleil - les crosets": [
+          "20 Col des Portes du Soleil"
+        ],
+        "Dronnaire": [
+          "Dronaires"
+        ],
+        "Pierre a cornieule": [
+          "33 Pierre à Cornieule"
+        ],
+        "Didier defago noire": [
+          "Didier Défago Black"
+        ]
+      }
     }
   },
   "license": "Portes du Soleil – état des pistes et remontées (Télé Champéry-Crosets, Télémorgins)",

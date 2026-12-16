@@ -24,7 +24,24 @@
       ],
       "unknown": [
         "standby"
-      ]
+      ],
+      "expand": {
+        "Goat&#039;s Eye Express Quad": [
+          "Goat's Eye Express Quad"
+        ],
+        "Jackrabbit Fixed Grip Quad": [
+          "Jackrabbit Quad"
+        ],
+        "Super Angel Luxury Express Six Pack": [
+          "Super Angel Express"
+        ],
+        "Teepee Town Luxury Express Quad": [
+          "Tee Pee Town Luxury Express Quad"
+        ],
+        "Wawa Fixed Grip Quad": [
+          "Wawa Quad Chair"
+        ]
+      }
     },
     "pistes": {
       "pattern": "<div[^>]*class=\"node node--type-trail[^\"]*\"[^>]*>.*?<div class=\"h4 m-0 title\">\\s*<div class=\"f-icon icon-level icon-\\d+\">\\s*<span class=\"visually-hidden\">\\s*(?P<kind>[^<]+?)\\s*</span>\\s*</div>\\s*(?P<name>[^<]+?)\\s*</div>(?:(?!<div data-history-node-id).)*?<div class=\"[^\"]*icon-status[^\"]*\">\\s*<span class=\"visually-hidden\">\\s*(?P<status>[^<]+?)\\s*</span>",
@@ -37,7 +54,81 @@
       ],
       "unknown": [
         "standby"
-      ]
+      ],
+      "expand": {
+        "Banff Ave": [
+          "Banff Avenue"
+        ],
+        "Forget Me Not": [
+          "Forget-Me-Not"
+        ],
+        "Kid&#039;s Play": [
+          "Kid's Play"
+        ],
+        "Powerline": [
+          "Power Line"
+        ],
+        "Christmas Tree": [
+          "Christmas Trees"
+        ],
+        "Sergie&#039;s Shortcut": [
+          "Sergie's Shortcut"
+        ],
+        "Short and Sweet": [
+          "Short & Sweet"
+        ],
+        "Fire Weed": [
+          "Fireweed"
+        ],
+        "Gladerunner": [
+          "Glade Runner"
+        ],
+        "Goat Sucker Glade": [
+          "Goatsucker Glade"
+        ],
+        "Goat&#039;s Head Soup": [
+          "Goat's Head Soup"
+        ],
+        "Mother In Law": [
+          "Mother-In-Law"
+        ],
+        "Supermodel": [
+          "Super Model"
+        ],
+        "Trapper&#039;s Trail": [
+          "Trappers"
+        ],
+        "Hell&#039;s Kitchen": [
+          "Hell's Kitchen"
+        ],
+        "Wildside": [
+          "Wildslide"
+        ],
+        "Boutry&#039;s Bowl": [
+          "Bounty's Bowl"
+        ],
+        "Boundary Bowl": [
+          "Boundry Bowl"
+        ],
+        "Horto&#039;s Revenge": [
+          "Horto's Revenge"
+        ],
+        "N. Pocket": [
+          "North Pocket"
+        ],
+        "S. Pocket": [
+          "South Pocket"
+        ],
+        "TP Main Chutes": [
+          "Teepee Main Chutes"
+        ],
+        "Donkey&#039;s Tail": [
+          "Donkey's Tail"
+        ],
+        "Jerry&#039;s Run": [
+          "Jerry's Run"
+        ]
+      }
     },
     "snow": {
       "new": "Snowfall\\s*24hrs\\s*(\\d{1,3})\\s*cm"

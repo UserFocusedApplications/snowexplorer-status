@@ -4,27 +4,70 @@
   "scope": "Borlänge, Dalarna, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1228623236"],
+  "osmIDs": [
+    "way/1228623236"
+  ],
   "url": "https://www.rommealpin.se/sv/romme-idag/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv-SE,sv;q=0.9" },
+  "headers": {
+    "Accept-Language": "sv-SE,sv;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#liftlist li",
-      "name": ["div.name", "text"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["pt-3"],
-      "kind": ["img.icon", "@src", "Icons/Lifts/([A-Za-z]+)\\.svg"]
+      "name": [
+        "div.name",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "pt-3"
+      ],
+      "kind": [
+        "img.icon",
+        "@src",
+        "Icons/Lifts/([A-Za-z]+)\\.svg"
+      ],
+      "expand": {
+        "Korta Knapparna": [
+          "Korta Knappen"
+        ]
+      },
+      "skip": "^(?:Skidband\\ \\-\\ 3st\\.\\ 30m\\ och\\ 90m\\.)$"
     },
     "pistes": {
       "rows": "#pistelist li",
-      "name": ["div.name", "text"],
-      "status": ["", "@class"],
-      "open": ["open"],
-      "closed": ["pt-3"],
-      "kind": ["div.difficulty", "@class", "difficulty ([A-Za-z]+)"]
+      "name": [
+        "div.name",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "pt-3"
+      ],
+      "kind": [
+        "div.difficulty",
+        "@class",
+        "difficulty ([A-Za-z]+)"
+      ],
+      "expand": {
+        "Bos": [
+          "Bo´s"
+        ]
+      }
     }
   },
   "engine_needs": "A one-way status marker. Romme marks an open row only by adding the class 'open' to the <li>; a closed row carries no state class at all (class is literally ' pt-3 pb-3'). The engine can only say 'this word means closed', so the rule has to name the utility class every row carries ('pt-3') as the closed word and rely on the open words being tested first. A 'default_status': 'closed' (or 'closed_when_absent': true) switch would express this page exactly and would not depend on a Bootstrap spacing class.",

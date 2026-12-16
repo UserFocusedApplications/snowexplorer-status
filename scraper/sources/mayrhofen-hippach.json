@@ -4,7 +4,9 @@
   "scope": "Tirol, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/539196496"],
+  "osmIDs": [
+    "way/539196496"
+  ],
   "url": "https://zillertal.intermaps.com/mayrhofen/data",
   "kind": "text",
   "headers": {
@@ -15,14 +17,234 @@
     "lifts": {
       "pattern": "\"lynx-type\"\\s*:\\s*\"lift\".{0,120}?\"title\"\\s*:\\s*\"(?P<name>[^\"]+)\"(?:(?!\"lynx-type\").){0,700}?\"status\"\\s*:\\s*\"(?P<status>[^\"]+)\"",
       "flags": "s",
-      "open": ["open", "offen", "geöffnet", "in Betrieb"],
-      "closed": ["closed", "geschlossen", "außer Betrieb"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "expand": {
+        "8 SB Tappenalm": [
+          "8er Tappenalmbahn"
+        ],
+        "6 SB Penken Express": [
+          "Penken-Express"
+        ],
+        "6 SB Schneekar": [
+          "6er Schneekar"
+        ],
+        "6 SB Unterbergalm": [
+          "6er Unterbergalm"
+        ],
+        "6 SB Gerent": [
+          "6er Gerent"
+        ],
+        "4 SB Lärchwald": [
+          "4er Lärchwald-Express"
+        ],
+        "4 SB Sun-Jet": [
+          "4er Sunjet"
+        ],
+        "6 SB Knorren": [
+          "6er Knorren"
+        ],
+        "Kombibahn": [
+          "Kombibahn Penken"
+        ],
+        "Penkenkuli": [
+          "Penkenkuli (Gschlössalm)"
+        ],
+        "Mittertrett": [
+          "Mittertrettlift"
+        ],
+        "6 SB Ebenwald": [
+          "6er Ebenwald"
+        ],
+        "8 SB Ahorn": [
+          "8er Ahorn"
+        ],
+        "10er Finkenberg 1": [
+          "Finkenberger Almbahn I"
+        ],
+        "8er Finkenberg 2": [
+          "Finkenberger Almbahn II"
+        ],
+        "Hasenmulde I": [
+          "Hasenmuldenlift I"
+        ],
+        "Hasenmulde II": [
+          "Hasenmuldenlift II"
+        ],
+        "6er Katzenmoos mit Bubble": [
+          "6er Katzenmoos"
+        ],
+        "Minilift/Zubringer 150er": [
+          "Minilift"
+        ],
+        "6 SB Eggalm Nord": [
+          "Eggalm Nord"
+        ],
+        "6SB Lattenalm": [
+          "Lattenalm"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\"lynx-type\"\\s*:\\s*\"slope\".{0,300}?\"title\"\\s*:\\s*\"(?P<name>[^\"]+)\"(?:(?!\"lynx-type\").){0,700}?\"status\"\\s*:\\s*\"(?P<status>[^\"]+)\"",
       "flags": "s",
-      "open": ["open", "offen", "geöffnet", "in Betrieb"],
-      "closed": ["closed", "geschlossen", "außer Betrieb"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "expand": {
+        "10 Gerent": [
+          "Gerent"
+        ],
+        "12 DevilsRun": [
+          "Devil's Run"
+        ],
+        "13 Tappental": [
+          "Tappental"
+        ],
+        "14 Tappenalm": [
+          "Penken Tappenalm"
+        ],
+        "15 Unterbergalm": [
+          "Penken Unterbergalm"
+        ],
+        "16 BlackAttack": [
+          "Black Attack"
+        ],
+        "25 Penken Gschößalm": [
+          "Penken Gschößalm"
+        ],
+        "26 Penken Standard": [
+          "Penken Standard"
+        ],
+        "27 Penken Mittlere": [
+          "Penken Mittlere"
+        ],
+        "28 Familienabfahrt": [
+          "Penken Familienabfahrt"
+        ],
+        "29 Horberg Baby Tour": [
+          "Horberg Baby Tour Penken"
+        ],
+        "31 Lärchwald": [
+          "Penken Lärchwald"
+        ],
+        "32 Knorren": [
+          "Knorren"
+        ],
+        "34 Harakiri": [
+          "Harakiri"
+        ],
+        "30 Skiroute Schwendau": [
+          "Skiroute Talabfahrt Schwendau"
+        ],
+        "1 Ahorn Süd": [
+          "Ahorn Süd"
+        ],
+        "2 Ahorn Nord": [
+          "Ahorn Nord"
+        ],
+        "3 Ahorn Filzen": [
+          "Filzen"
+        ],
+        "Ahorn Skiweg": [
+          "Skiweg Filzen"
+        ],
+        "4 Ahorn Ebenwald": [
+          "Ahorn Ebenwald"
+        ],
+        "4a AlbertAdler Tour": [
+          "AlbertAdler Tour"
+        ],
+        "5 Ahorn TalAbfahrt": [
+          "Ahorn Talabfahrt"
+        ],
+        "45 Neurautabfahrt": [
+          "Neurautabfahrt"
+        ],
+        "47 Katzenmoosabfahrt": [
+          "Katzenmoosabfahrt"
+        ],
+        "48 Penkenabfahrt": [
+          "Penkenabfahrt"
+        ],
+        "49 Lanersteinabfahrt": [
+          "Lanersteinabfahrt"
+        ],
+        "52 Hasenmuldenabfahrt": [
+          "Hasenmuldenabfahrt"
+        ],
+        "55 Nordhangabfahrt": [
+          "Penken Nordhangabfahrt"
+        ],
+        "60 Hoarberggrube": [
+          "Rastkogel Horberggrube"
+        ],
+        "61 Grauer Spitz": [
+          "Rastkogel Grauer Spitz"
+        ],
+        "62 Niederleger": [
+          "Rastkogel Niederleger"
+        ],
+        "64 Alter Hochleger": [
+          "Rastkogel Alter Hochleger"
+        ],
+        "63 Zeigerspitze": [
+          "Rastkogel Zeigerspitze"
+        ],
+        "67 Weit offen": [
+          "Rastkogel Weit offen"
+        ],
+        "68 Wanglseite": [
+          "Wanglseite"
+        ],
+        "66 Panoramaabfahrt": [
+          "Rastkogel Panoramaabfahrt"
+        ],
+        "69 Weitental": [
+          "Skiroute Weitental"
+        ],
+        "56 Gspielkopfabfahrt": [
+          "Rastkogel Gspielkopfabfahrt"
+        ],
+        "78 Lattenalmabfahrt": [
+          "Lattenalmabfahrt"
+        ],
+        "77a Nordabfahrt Pfanne": [
+          "Eggalm Nordabfahrt-Pfanne"
+        ],
+        "78 Talabfahrt": [
+          "Talabfahrt"
+        ],
+        "76 Beilabfahrt": [
+          "Eggalm Beilabfahrt"
+        ],
+        "51 Babytour": [
+          "Babytour"
+        ],
+        "77 Nordabfahrt": [
+          "Eggalm Nordabfahrt"
+        ],
+        "77 Waldabfahrt": [
+          "Eggalm Waldabfahrt"
+        ]
+      }
     }
   },
   "license": "Mayrhofner Bergbahnen / intermaps live map data (mayrhofen.at Pistenplan)",

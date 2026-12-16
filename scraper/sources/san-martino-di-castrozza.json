@@ -4,29 +4,72 @@
   "scope": "Dolomiten, Italien — Trentino, San Martino di Castrozza (Carosello delle Malghe, Prà delle Nasse, Colverde - Rosetta)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/542230191"],
+  "osmIDs": [
+    "way/542230191"
+  ],
   "url": "https://sanmartino.com/it/piste-impianti-live-info/impianti-aperti",
   "pistes_url": "https://sanmartino.com/it/piste-impianti-live-info/piste-aperte",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div[data-locality^=\"L_R_SAN_MARTINO_DI_CASTROZZA_\"] table.default-table tbody tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-child(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Prevista apertura", "Apertura prevista"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Prevista apertura",
+        "Apertura prevista"
+      ],
+      "expand": {
+        "Baby Tognola": [
+          "Baby"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-locality^=\"L_R_SAN_MARTINO_DI_CASTROZZA_\"] table.default-table tbody tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-child(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Prevista apertura", "Apertura prevista"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Prevista apertura",
+        "Apertura prevista"
+      ]
     }
   },
   "license": "Resort's own report — Ski Area San Martino di Castrozza - Passo Rolle (sanmartino.com)",

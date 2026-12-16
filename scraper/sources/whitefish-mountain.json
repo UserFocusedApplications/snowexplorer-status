@@ -4,24 +4,96 @@
   "scope": "Montana, USA — Whitefish Mountain Resort",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/1388573249"],
+  "osmIDs": [
+    "way/1388573249"
+  ],
   "url": "https://skiwhitefish.com/snowreport",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "div.wmr-lift-section",
-      "name": ["div.wmr-accordion-header span", "text"],
-      "status": ["img.wmr-lift-status-img", "@alt"],
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "name": [
+        "div.wmr-accordion-header span",
+        "text"
+      ],
+      "status": [
+        "img.wmr-lift-status-img",
+        "@alt"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Chair 1 - Big Mountain Express": [
+          "Chair 1 Big Mountain Express"
+        ],
+        "Chair 2 - Swift Creek Express": [
+          "Chair 2 Swift Creek Express"
+        ],
+        "Chair 3 - Tenderfoot": [
+          "Chair 3 Tenderfoot"
+        ],
+        "Chair 4 - Snow Ghost Express": [
+          "Chair 4 Snow Ghost Express"
+        ],
+        "Chair 5 - East Rim": [
+          "Chair 5 East Rim"
+        ],
+        "Chair 6 - Base Lodge": [
+          "Chair 6 Base Lodge"
+        ],
+        "Chair 7 - Big Creek Express": [
+          "Chair 7 Big Creek Express"
+        ],
+        "Chair 8 - Hellroaring": [
+          "Chair 8 Hellroaring"
+        ],
+        "Chair 9 - Easy Rider": [
+          "Chair 9 Easy Rider"
+        ],
+        "Chair 11 - Flower Point": [
+          "Chair 11 Flower Point"
+        ],
+        "Bigfoot T-Bar 2": [
+          "Bigfoot T-Bar (T-bar 2)"
+        ]
+      },
+      "skip": "^(?:Terrain\\ Parks)$"
     },
     "pistes": {
       "rows": "div.wmr-run-row",
-      "name": ["p.wmr-run-name", "text"],
-      "status": ["img.wmr-status-img", "@alt"],
-      "open": ["Open"],
-      "closed": ["Closed"]
+      "name": [
+        "p.wmr-run-name",
+        "text"
+      ],
+      "status": [
+        "img.wmr-status-img",
+        "@alt"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Movie Land": [
+          "Movieland"
+        ],
+        "N.B.C.": [
+          "NBC"
+        ],
+        "Big Horn": [
+          "Bighorn"
+        ],
+        "Sling Shot": [
+          "Slingshot"
+        ]
+      }
     }
   },
   "license": "Whitefish Mountain Resort — Snow Report (wmr snow report plugin)",

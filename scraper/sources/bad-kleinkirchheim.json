@@ -4,10 +4,14 @@
   "scope": "Bad Kleinkirchheim – St. Oswald – Brunnach, Kärnten, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/341904633"],
+  "osmIDs": [
+    "way/341904633"
+  ],
   "url": "https://badkleinkirchheim.com/skigebiet/pisten-anlagen/",
   "kind": "html",
-  "headers": { "Accept-Language": "de-AT,de;q=0.9" },
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
   "extract": {
     "updated": {
       "selector": "div.infrastructures div.small.text-right",
@@ -15,17 +19,191 @@
     },
     "lifts": {
       "rows": "table.lift tbody tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:nth-child(1) i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-times"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-times"
+      ],
+      "expand": {
+        "1 Kaiserburgbahn I": [
+          "Kaiserburgbahn I"
+        ],
+        "2 Kaiserburgbahn II": [
+          "Kaiserburgbahn II"
+        ],
+        "3 Muldenlift": [
+          "Muldenlift"
+        ],
+        "5 Strohsackbahn": [
+          "Strohsackbahn"
+        ],
+        "6 Sonnenhanglift": [
+          "Sonnenhanglift"
+        ],
+        "7 Maibrunnbahn": [
+          "Maibrunnbahn"
+        ],
+        "8 Trattniglift": [
+          "Trattniglift"
+        ],
+        "9 Bachlift": [
+          "Bachlift"
+        ],
+        "11 Ottinger-Förderband": [
+          "Ottinger Förderband"
+        ],
+        "12 Sonnwiesenbahn I": [
+          "Sonnwiesenbahn I"
+        ],
+        "13 Sonnwiesenbahn II": [
+          "Sonnwiesenbahn II"
+        ],
+        "14 Priedröflift": [
+          "Priedröflift"
+        ],
+        "15 Panoramalift": [
+          "Panoramalift"
+        ],
+        "17 Nockalmbahn": [
+          "Nockalmbahn"
+        ],
+        "18 Höhenlift": [
+          "Höhenlift"
+        ],
+        "19 Wiesernockbahn": [
+          "Wiesernockbahn"
+        ],
+        "20 Schartenbahn": [
+          "Schartenbahn"
+        ],
+        "21 Spitzeckbahn": [
+          "Spitzeckbahn"
+        ],
+        "22 BPB Brunnach": [
+          "Biosphärenparkbahn Brunnach"
+        ],
+        "23 Sonnleitenlift": [
+          "Sonnleitenlift"
+        ],
+        "25 Millstätter See Bahn": [
+          "Millstätter See Bahn"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.slope tbody tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td:nth-child(1) i", "@class"],
-      "open": ["fa-check"],
-      "closed": ["fa-times"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1) i",
+        "@class"
+      ],
+      "open": [
+        "fa-check"
+      ],
+      "closed": [
+        "fa-times"
+      ],
+      "expand": {
+        "1 Kaiserburgabfahrt *": [
+          "Kaiserburgabfahrt"
+        ],
+        "2 Muldenabfahrt *": [
+          "Muldenabfahrt"
+        ],
+        "4 Buckelpiste Hirschsprung": [
+          "Buckelpiste Hirschsprung"
+        ],
+        "5 Hirschsprungabfahrt": [
+          "Hirschsprungabfahrt"
+        ],
+        "6 FIS K70 - Skiroute": [
+          "FIS K70"
+        ],
+        "7 Strohsackabfahrt *": [
+          "Strohsackabfahrt"
+        ],
+        "8 Weltcupabfahrt *": [
+          "Weltcupabfahrt Franz Klammer"
+        ],
+        "9 Sonnenhang *": [
+          "Sonnenhang"
+        ],
+        "10 Maibrunn-Weltcupabfahrt *": [
+          "Maibrunn-Weltcupabfahrt"
+        ],
+        "11 Maibrunnabfahrt *": [
+          "Maibrunnabfahrt"
+        ],
+        "12 Verbindung Sonnwiesen *": [
+          "Verbindungsabfahrt Sonnwiesen"
+        ],
+        "13 Sonnwiesen II *": [
+          "Sonnwiesnabfahrt"
+        ],
+        "14 Thermenabfahrt *": [
+          "Thermenabfahrt"
+        ],
+        "15 Panoramaabfahrt *": [
+          "Panoramaabfahrt"
+        ],
+        "16 16/a Priedröfabfahrt *": [
+          "Priedröfabfahrt"
+        ],
+        "17 Priedröf Skiroute": [
+          "Skiroute 17 Priedröfabfahrt"
+        ],
+        "18 Höhenabfahrt *": [
+          "Höhenabfahrt"
+        ],
+        "19 Wiesernockabfahrt *": [
+          "Wiesernockabfahrt"
+        ],
+        "20 Seenabfahrt *": [
+          "Seenabfahrt"
+        ],
+        "21 Radentheiner Streif *": [
+          "Radentheiner Steif"
+        ],
+        "22 Rosennockabfahrt *": [
+          "Rosennockabfahrt"
+        ],
+        "22a Verbindung Rosennockabfahrt": [
+          "Skiroute 22a Skiweg Rosennockabfahrt - Schartenabfahrt"
+        ],
+        "23 Schartenabfahrt *": [
+          "Schartenabfahrt"
+        ],
+        "24 Spitzeckabfahrt *": [
+          "Spitzeggabfahrt"
+        ],
+        "25 Mallnockabfahrt *": [
+          "Mallnockabfahrt"
+        ],
+        "26 Nock IN-Abfahrt *": [
+          "Nock IN-abfahrt"
+        ],
+        "27 Brunnachabfahrt *": [
+          "Brunnachabfahrt"
+        ],
+        "28 Langalmabfahrt *": [
+          "Langalmabfahrt"
+        ],
+        "29 Verbindung Langalmabfahrt": [
+          "Skiroute 29 Verbindung Langalmabfahrt"
+        ]
+      }
     }
   },
   "license": "Pisten- und Anlagenstatus der Bad Kleinkirchheimer Bergbahnen (badkleinkirchheim.com)",

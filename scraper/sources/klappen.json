@@ -4,26 +4,62 @@
   "scope": "Sälen, Dalarna, Sverige",
   "country": "se",
   "timezone": "Europe/Stockholm",
-  "osmIDs": ["way/1486141433"],
+  "osmIDs": [
+    "way/1486141433"
+  ],
   "url": "https://www.klappen.se/klappen-idag/",
   "kind": "html",
-  "headers": { "Accept-Language": "sv,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "sv,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "#lift-section div.facility-row",
       "name": "div.facility-text p",
-      "status": ["img.facility-status", "@alt"],
-      "open": ["Öppna", "Öppen"],
-      "closed": ["Stängd"],
-      "unknown": ["Prognos"]
+      "status": [
+        "img.facility-status",
+        "@alt"
+      ],
+      "open": [
+        "Öppna",
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd"
+      ],
+      "unknown": [
+        "Prognos"
+      ],
+      "expand": {
+        "Beckasin Norr": [
+          "Beckasinen 1"
+        ],
+        "Beckasin Syd": [
+          "Beckasinen 2"
+        ],
+        "Gondol Sälen": [
+          "Gondol Sälen I",
+          "Gondol Sälen II"
+        ]
+      }
     },
     "pistes": {
       "rows": "#piste-section div.facility-row",
       "name": "div.facility-text p",
-      "status": ["img.facility-status", "@alt"],
-      "open": ["Öppna", "Öppen"],
-      "closed": ["Stängd"],
-      "unknown": ["Prognos"]
+      "status": [
+        "img.facility-status",
+        "@alt"
+      ],
+      "open": [
+        "Öppna",
+        "Öppen"
+      ],
+      "closed": [
+        "Stängd"
+      ],
+      "unknown": [
+        "Prognos"
+      ]
     }
   },
   "license": "Kläppen – lift- och piststatus (klappen.se/klappen-idag)",

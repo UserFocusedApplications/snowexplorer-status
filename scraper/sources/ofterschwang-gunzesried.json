@@ -4,24 +4,65 @@
   "scope": "Allgäu, Bayern — Skilifte Ofterschwang (Hörnerbahn)",
   "country": "de",
   "timezone": "Europe/Berlin",
-  "osmIDs": ["way/1227383401"],
+  "osmIDs": [
+    "way/1227383401"
+  ],
   "url": "https://www.go-ofterschwang.de/home.html",
   "kind": "html",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#xliftestatus_status table tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td img", "@src"],
-      "open": ["/1.png"],
-      "closed": ["/0.png"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td img",
+        "@src"
+      ],
+      "open": [
+        "/1.png"
+      ],
+      "closed": [
+        "/0.png"
+      ],
+      "expand": {
+        "Weltcup Express": [
+          "Weltcup-Express"
+        ],
+        "Alpe-Eck-Lift": [
+          "Alpe Eck Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": "#xpistenstatus_status table tr",
-      "name": ["td:nth-child(3)", "text"],
-      "status": ["td img", "@src"],
-      "open": ["/1.png"],
-      "closed": ["/0.png"]
+      "name": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "status": [
+        "td img",
+        "@src"
+      ],
+      "open": [
+        "/1.png"
+      ],
+      "closed": [
+        "/0.png"
+      ],
+      "expand": {
+        "Umfahrung Fäßler´s Berg": [
+          "Umfahrung Fäßler's Berg"
+        ],
+        "Jägerabfahrt (Skiroute)": [
+          "Jägerabfahrt-Skiroute"
+        ],
+        "Umfahrung Gaisrücken": [
+          "Gaisrücken Umfahrung"
+        ]
+      }
     }
   },
   "license": "Skilifte Ofterschwang — Pistenstatus (xofterschwangmodul)",

@@ -127,5 +127,322 @@
   ],
   "license": "Les Arcs live domain page and La Plagne opening data",
   "notes": "Paradiski has no shared status bulletin: paradiski.com is a tourism site and the Lumiplan bulletin answers 'indisponible' for it. Les Arcs publishes its half as server-rendered HTML, La Plagne as two JSON documents joined on the lift id. 'forecast' on Les Arcs is today's prediction outside operating hours and stays unknown, because the operator's own counters (3/52 lifts open) do not count it as open either — the status sits on span.LiveSkiLiftItem-status, not on the row, and reading the row left all 185 badges empty. La Plagne's FORECAST stays unknown.",
-  "zero_open_ok": true
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Mont Blanc": [
+          "Mont-Blanc"
+        ],
+        "Transarc 1": [
+          "Transarc I"
+        ],
+        "Transarc 2": [
+          "Transarc II"
+        ],
+        "1Ere Glisse 1800": [
+          "1800"
+        ],
+        "St Jacques": [
+          "Saint-Jacques"
+        ],
+        "1Er Virages": [
+          "Premiers Virages"
+        ],
+        "BORSELIERS.": [
+          "Borseliers"
+        ],
+        "BORSELIERS III": [
+          "Borseliers 3"
+        ],
+        "ETERLOU.": [
+          "Éterlou"
+        ],
+        "GLACIERS 1 - Retour Roche de Mio": [
+          "Glaciers 1"
+        ],
+        "VANOISE EXPRESS MONTCHAVIN": [
+          "Vanoise Express 1"
+        ],
+        "VANOISE EXPRESS PEISEY": [
+          "Vanoise Express 2"
+        ],
+        "COCHES.": [
+          "Les Coches"
+        ],
+        "LAC NOIR.": [
+          "Lac Noir"
+        ],
+        "BIJOLIN.": [
+          "Bijolin"
+        ],
+        "CROZATS.": [
+          "Crozats"
+        ],
+        "MONTCHAVIN.": [
+          "Montchavin"
+        ],
+        "PIERRES BLANCHES.": [
+          "Pierres Blanches"
+        ],
+        "PLAN BOIS.": [
+          "Plan Bois"
+        ],
+        "BAUCHES.": [
+          "Bauches"
+        ],
+        "DOS ROND.": [
+          "Dos Rond"
+        ],
+        "SALLA.": [
+          "Salla"
+        ],
+        "REPLAT..": [
+          "Replat"
+        ],
+        "GOLF.": [
+          "Golf"
+        ],
+        "PRACONDUIT.": [
+          "Praconduit"
+        ],
+        "BELLE PLAGNE.": [
+          "Belle Plagne"
+        ],
+        "ARPETTE.": [
+          "Arpette"
+        ],
+        "INVERSENS.": [
+          "Inversens"
+        ],
+        "QUILLIS.": [
+          "Quillis"
+        ],
+        "BERGERIE.": [
+          "Bergerie"
+        ],
+        "BOULEVARD.": [
+          "Boulevard"
+        ],
+        "BIQUET.": [
+          "Biquet"
+        ],
+        "CHEVRETTE.": [
+          "Chevrette"
+        ],
+        "DOU DU PRAZ.": [
+          "Dou du Praz"
+        ],
+        "FRANCE": [
+          "Le France"
+        ],
+        "MONTALBERT.": [
+          "Montalbert"
+        ],
+        "ROCHE": [
+          "La Roche"
+        ],
+        "ADRETS.": [
+          "Adrets"
+        ],
+        "GENTIL.": [
+          "TKE - Gentil"
+        ],
+        "GRENOUILLES.": [
+          "Grenouilles"
+        ]
+      },
+      "skip": "^(?:Funiculaire|Snowpark)$"
+    },
+    "pistes": {
+      "expand": {
+        "Belvedere 3": [
+          "Belvédère"
+        ],
+        "Traversee 1": [
+          "Traversée"
+        ],
+        "Granges": [
+          "Les Granges"
+        ],
+        "Reches 1": [
+          "Rêches"
+        ],
+        "Stade De Slalom Tetras": [
+          "Stade de slalom Dahu"
+        ],
+        "Plan Vert": [
+          "Plan-Vert"
+        ],
+        "Arandelieres 1": [
+          "Arandelières"
+        ],
+        "Cretes": [
+          "Crête-Côte"
+        ],
+        "Foret 1": [
+          "La Forêt"
+        ],
+        "Luge 1800": [
+          "Luge Villards"
+        ],
+        "BERGERIE": [
+          "Aiglon / Bergerie"
+        ],
+        "BOUQUETINS": [
+          "Bouquetin"
+        ],
+        "CREPINES": [
+          "Les Crepines"
+        ],
+        "LEVASSET BAS": [
+          "Levasset"
+        ],
+        "RAVINE": [
+          "Ravines"
+        ],
+        "SERAC": [
+          "Le Serac"
+        ],
+        "TOME": [
+          "La Tome"
+        ],
+        "BORSELIERS": [
+          "Les Borseliers"
+        ],
+        "ROC": [
+          "Roc du Diable"
+        ],
+        "BOARDER CROSS CHAMPAGNY": [
+          "Boardercross"
+        ],
+        "LES MAIRIERS 12km AR": [
+          "Route des Mairiers"
+        ],
+        "LA LOVATIERE 2,6km": [
+          "Lovatière"
+        ],
+        "LES TEPPES 1,6km AR": [
+          "Teppes"
+        ],
+        "BOUCLE DE PRAJOURDAN 3km": [
+          "Prajourdan"
+        ],
+        "BOUCLE DU GENTIL 0,5km": [
+          "Le Gentil"
+        ],
+        "LE BIEF BOVET": [
+          "Bovet"
+        ],
+        "CHEMIN DE PRAVENDU": [
+          "Pravendue"
+        ],
+        "FONTAINE FROIDE 3,5km": [
+          "Froide Fontaine"
+        ],
+        "CHALET DES BAUCHES 8km": [
+          "Chalets des Bauches"
+        ],
+        "CREVAILLET 3km AR": [
+          "Route de Crevaillet"
+        ],
+        "LA DUY 2,3km": [
+          "La Duy"
+        ],
+        "MONTCHAVIN - LES COCHES PAR PRAZ SALVARD 8km": [
+          "Montchavin-LesCoches par Pra Salvard"
+        ],
+        "PLAN BOIS - LES COCHES PAR PRAZ SALVARD 7km": [
+          "Plan Bois Les Coches par Praz Salvard"
+        ],
+        "MONTALBERT - FORNELET 5km": [
+          "Fornelet"
+        ],
+        "FRETE": [
+          "La Frête"
+        ],
+        "ROCHU": [
+          "Le Rochu"
+        ],
+        "BARRIERES": [
+          "Les Barrieres"
+        ],
+        "RETOUR LAC NOIR": [
+          "Retour Plan Peisey"
+        ],
+        "LES MURS": [
+          "Murs"
+        ],
+        "PELEES": [
+          "Les Pelées"
+        ],
+        "STADE LESCHAUX": [
+          "Stade de slalom Plan Leschaux"
+        ],
+        "EDMOND BLANCHOZ BAS": [
+          "Edmond Blanchoz"
+        ],
+        "HALLES": [
+          "Les Halles"
+        ],
+        "JEAN MARIE": [
+          "Jean-Marie"
+        ],
+        "MONT ST SAUVEUR": [
+          "Mont Saint-Sauveur"
+        ],
+        "ETROITS": [
+          "Les Étroits"
+        ],
+        "STADE JEAN-LUC CRETIER": [
+          "Stade de slalom Jean-Luc Crétier"
+        ],
+        "AROLLES": [
+          "Les Arolles"
+        ],
+        "DUNES": [
+          "Les Dunes"
+        ],
+        "LAINES": [
+          "Les Laines"
+        ],
+        "LEITCHOUMS": [
+          "Les Leitchoums"
+        ],
+        "TUNNEL": [
+          "Le Tunnel"
+        ],
+        "INVERSENS": [
+          "Les Inversens"
+        ],
+        "SOURCES": [
+          "Les Sources"
+        ],
+        "MIO": [
+          "La Mio"
+        ],
+        "STADE DE BELLE PLAGNE": [
+          "Stade de slalom Belle Plagne"
+        ],
+        "MIRA BAS": [
+          "Mira"
+        ],
+        "TRIEUSE HAUT": [
+          "Trieuse"
+        ],
+        "COLORADO LUGE": [
+          "Colorado Park"
+        ],
+        "ADRETS": [
+          "Les Adrets"
+        ],
+        "BOIS CROIZELIN": [
+          "Bois Crozelin"
+        ],
+        "GRENOUILLES": [
+          "Les Grenouilles"
+        ]
+      }
+    }
+  }
 }

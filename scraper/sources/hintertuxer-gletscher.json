@@ -16,19 +16,75 @@
   "extract": {
     "lifts": {
       "rows": "div.anlage.lift[data-gebiet=\"hintertux\"]",
-      "name": [".anlage-name", "text"],
-      "status": [".anlage-status", "@data-state"],
-      "open": ["1", "5"],
-      "closed": ["0", "2"],
-      "unknown": ["7"]
+      "name": [
+        ".anlage-name",
+        "text"
+      ],
+      "status": [
+        ".anlage-status",
+        "@data-state"
+      ],
+      "open": [
+        "1",
+        "5"
+      ],
+      "closed": [
+        "0",
+        "2"
+      ],
+      "unknown": [
+        "7"
+      ],
+      "expand": {
+        "10er Tuxer Ferner": [
+          "Tuxer Ferner"
+        ],
+        "10er Gefrorene Wand": [
+          "Gefrorene Wand"
+        ],
+        "3er Schlegeis": [
+          "Schlegeis"
+        ],
+        "6er Lärmstange 1": [
+          "Lärmstange 1"
+        ],
+        "6er Lärmstange 2": [
+          "Lärmstange 2"
+        ],
+        "6er Sommerberg": [
+          "Sommerberg"
+        ],
+        "4er Tuxerjoch": [
+          "Tuxerjoch"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.anlage.piste[data-gebiet=\"hintertux\"]",
-      "name": ["", "@data-name"],
-      "status": [".anlage-status", "@data-state"],
-      "open": ["1", "5"],
-      "closed": ["0", "2"],
-      "unknown": ["7"]
+      "name": [
+        "",
+        "@data-name"
+      ],
+      "status": [
+        ".anlage-status",
+        "@data-state"
+      ],
+      "open": [
+        "1",
+        "5"
+      ],
+      "closed": [
+        "0",
+        "2"
+      ],
+      "unknown": [
+        "7"
+      ],
+      "expand": {
+        "Talabfahrt Schwarze Pfanne": [
+          "1 Schwarze Pfanne"
+        ]
+      }
     }
   },
   "license": "Hintertuxer Gletscherbahn GmbH & Co KG — eigene Statusseite „Geöffnete Anlagen“",

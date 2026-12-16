@@ -4,26 +4,104 @@
   "scope": "Salzburg, Österreich — Gletscherbahnen Kaprun AG",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["relation/14346576"],
+  "osmIDs": [
+    "relation/14346576"
+  ],
   "url": "https://www.kitzsteinhorn.at/de/winter/informationen/pistenplan-oeffnungszeiten",
   "kind": "browser",
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "#collapse-kitzsteinhorn-lift div.live-status__table-body div.live-status__table-row",
-      "name": ["div:nth-child(2)", "text"],
-      "status": ["span.status", "@class"],
-      "open": ["status-1"],
-      "closed": ["status-0"],
-      "unknown": ["status-3"]
+      "name": [
+        "div:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-0"
+      ],
+      "unknown": [
+        "status-3"
+      ],
+      "expand": {
+        "Gletscherjet 1": [
+          "Gletscherjet I"
+        ],
+        "3K K-onnection": [
+          "3K K-onnection Kaprun Kitzsteinhorn"
+        ],
+        "Gletscherjet 2": [
+          "Gletscherjet II"
+        ],
+        "Sonnenkarbahn 1": [
+          "Sonnenkarbahn I"
+        ],
+        "Magnetköpfllift": [
+          "Magnetköpflift"
+        ],
+        "Kitzlift 1": [
+          "Kitzlift I"
+        ],
+        "Kitzlift 2": [
+          "Kitzlift II"
+        ],
+        "Schneehasenlift": [
+          "Schneehasen-Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": "#collapse-kitzsteinhorn-pisten div.live-status__table-body div.live-status__table-row",
-      "name": ["div:nth-child(2)", "text"],
-      "status": ["span.status", "@class"],
-      "open": ["status-1"],
-      "closed": ["status-0"],
-      "unknown": ["status-3"]
+      "name": [
+        "div:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "@class"
+      ],
+      "open": [
+        "status-1"
+      ],
+      "closed": [
+        "status-0"
+      ],
+      "unknown": [
+        "status-3"
+      ],
+      "expand": {
+        "1 Alpincenterpiste": [
+          "Alpincenterpiste"
+        ],
+        "4b Gletscherpiste 2": [
+          "4b"
+        ],
+        "4c Gletscherpiste 3": [
+          "4c"
+        ],
+        "6 Easy Run": [
+          "Easy Run"
+        ],
+        "8b Sonnenkarpiste 2": [
+          "8b"
+        ],
+        "13 Krefelderpiste": [
+          "Krefelderpiste"
+        ],
+        "14 Black Mamba": [
+          "Black Mamba"
+        ],
+        "15 Schneehasenpiste": [
+          "Schneehasenpiste"
+        ]
+      }
     }
   },
   "license": "Gletscherbahnen Kaprun AG — Pistenplan und geöffnete Anlagen",

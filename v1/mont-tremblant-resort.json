@@ -11,8 +11,8 @@
   "timezone": "America/Toronto",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": "2026-12-16T05:32:43-05:00",
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:32:59+00:00",
+  "validUntil": "2026-12-23T20:32:59+00:00",
   "source": {
     "name": "Mont Tremblant Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=4",
@@ -20,23 +20,23 @@
     "license": "Mountain report of Tremblant (mtnpowder widget feed)"
   },
   "counts": {
-    "open": 6,
+    "open": 1,
     "closed": 9,
-    "unknown": 0,
+    "unknown": 5,
     "total": 15
   },
   "lifts": [
     {
       "id": "mont-tremblant-resort-0",
       "name": "Télécabine Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
       "liftType": "Gondola"
     },
     {
       "id": "mont-tremblant-resort-1",
-      "name": "Flying Mile",
+      "name": "Flying Mile Express",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
@@ -45,22 +45,22 @@
     {
       "id": "mont-tremblant-resort-2",
       "name": "TGV",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
       "liftType": "High-Speed Quad"
     },
     {
       "id": "mont-tremblant-resort-3",
-      "name": "Tapis Magique Onésime",
-      "status": "open",
+      "name": "Onésime",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
       "liftType": "Magic Carpet"
     },
     {
       "id": "mont-tremblant-resort-4",
-      "name": "Tapis Magique Équilibre 1",
+      "name": "Équilibre I",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "mont-tremblant-resort-5",
-      "name": "Tapis Magique Équilibre 2",
+      "name": "Équilibre II",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
@@ -85,7 +85,7 @@
     {
       "id": "mont-tremblant-resort-7",
       "name": "Duncan Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
       "liftType": "High-Speed Quad"
@@ -101,7 +101,7 @@
     {
       "id": "mont-tremblant-resort-9",
       "name": "Lowell Thomas Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
       "liftType": "High-Speed Quad"
@@ -132,7 +132,7 @@
     },
     {
       "id": "mont-tremblant-resort-13",
-      "name": "Télécabine Casino Express",
+      "name": "Casino Express",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00",
       "region": null,
@@ -247,7 +247,7 @@
     },
     {
       "id": "mont-tremblant-resort-p13",
-      "name": "Flying Mile Bas",
+      "name": "Flying Mile",
       "kind": "Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -373,14 +373,14 @@
     },
     {
       "id": "mont-tremblant-resort-p31",
-      "name": "Parc Adrénaline",
+      "name": "Adrénaline",
       "kind": "Terrain Park",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
     },
     {
       "id": "mont-tremblant-resort-p32",
-      "name": "Parc Progression",
+      "name": "Progression",
       "kind": "Terrain Park",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -436,14 +436,14 @@
     },
     {
       "id": "mont-tremblant-resort-p40",
-      "name": "St-Bernard",
+      "name": "Saint-Bernard",
       "kind": "Very Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
     },
     {
       "id": "mont-tremblant-resort-p41",
-      "name": "TAM-TAM",
+      "name": "Tam Tam",
       "kind": "Easy",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -478,7 +478,7 @@
     },
     {
       "id": "mont-tremblant-resort-p46",
-      "name": "Zig-Zag",
+      "name": "Zig Zag",
       "kind": "Extreme Terrain",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -576,7 +576,7 @@
     },
     {
       "id": "mont-tremblant-resort-p60",
-      "name": "Devil's River",
+      "name": "Devils River",
       "kind": "Very Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -702,7 +702,7 @@
     },
     {
       "id": "mont-tremblant-resort-p78",
-      "name": "LTE",
+      "name": "L.T.E.",
       "kind": "Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -716,7 +716,7 @@
     },
     {
       "id": "mont-tremblant-resort-p80",
-      "name": "Parc Mitik",
+      "name": "Mitik",
       "kind": "Terrain Park",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -751,7 +751,7 @@
     },
     {
       "id": "mont-tremblant-resort-p85",
-      "name": "Short Cut",
+      "name": "Shortcut",
       "kind": "Very Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -856,7 +856,7 @@
     },
     {
       "id": "mont-tremblant-resort-p100",
-      "name": "Algonquin",
+      "name": "L'Algonquin",
       "kind": "Easy",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -891,7 +891,7 @@
     },
     {
       "id": "mont-tremblant-resort-p105",
-      "name": "La Carriole",
+      "name": "Carriole",
       "kind": "Easy",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -996,7 +996,7 @@
     },
     {
       "id": "mont-tremblant-resort-p120",
-      "name": "Nansen (Ascension)",
+      "name": "Nansen",
       "kind": "Easy",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"
@@ -1052,7 +1052,7 @@
     },
     {
       "id": "mont-tremblant-resort-p128",
-      "name": "Vertigo Bas",
+      "name": "Vertigo",
       "kind": "Very Difficult",
       "status": "closed",
       "reportedAt": "2026-12-16T05:32:43-05:00"

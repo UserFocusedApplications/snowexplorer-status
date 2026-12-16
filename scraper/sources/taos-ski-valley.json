@@ -23,7 +23,15 @@
       "closed": [
         "closed"
       ],
-      "unknown": []
+      "unknown": [],
+      "expand": {
+        "Pioneers": [
+          "Pioneer"
+        ],
+        "Kachina Peak": [
+          "Kachina Peak Lift"
+        ]
+      }
     },
     "pistes": {
       "pattern": "\\\\\"name\\\\\":\\\\\"(?P<name>[^\\\\\"]+)\\\\\",\\\\\"slug\\\\\":\\\\\"[^\\\\\"]+\\\\\",\\\\\"open\\\\\":(?P<status>true|false),\\\\\"difficulty\\\\\":\\\\\"(?P<kind>[a-z-]+)\\\\\"",
@@ -33,7 +41,33 @@
       "closed": [
         "false"
       ],
-      "unknown": []
+      "unknown": [],
+      "expand": {
+        "Powderhorn": [
+          "Powerderhorn"
+        ],
+        "Whitefeather": [
+          "White Feather"
+        ],
+        "Whitefeather Bowl": [
+          "White Feather Bowl"
+        ],
+        "Winkelreid": [
+          "Winkelried"
+        ],
+        "Hildalgo": [
+          "Hidalgo"
+        ],
+        "Kachina 1": [
+          "K1"
+        ],
+        "Kachina 2": [
+          "K2"
+        ],
+        "Kachina 3": [
+          "K3"
+        ]
+      }
     }
   },
   "license": "Taos Ski Valley — Weather & Trail Status (skitaos.com, Betreiberbericht)",

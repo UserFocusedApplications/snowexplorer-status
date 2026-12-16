@@ -32,7 +32,48 @@
       "closed": [
         "vp-state off"
       ],
-      "skip": "Bike park$"
+      "skip": "Bike park$",
+      "expand": {
+        "101 - KKŽ Pohorska vzpenjača": [
+          "Pohorska vzpenjača"
+        ],
+        "104 - Dvosedežnica Sleme": [
+          "Sedežnica Sleme"
+        ],
+        "201 - Otroški trak Bejbika 1": [
+          "Bejbika 1"
+        ],
+        "202 - Otroški trak Bejbika 2": [
+          "Bejbika 2"
+        ],
+        "108 - Štirisedežnica Ruška": [
+          "Štirisedežnica Ruška"
+        ],
+        "109 - Vlečnica Areh": [
+          "Areh"
+        ],
+        "112 - Šestsedežnica Pisker II": [
+          "Sedežnica Pisker II"
+        ],
+        "102 - Dvosedežnica Radvanje": [
+          "Sedežnica Radvanje"
+        ],
+        "103 - Štirisedežnica Poštela": [
+          "Sedežnica Poštela"
+        ],
+        "105 - Dvosedežnica Stolp": [
+          "Dvosedežnica Stolp"
+        ],
+        "106 - Vlečnica Videc": [
+          "Vlenčnica Videc"
+        ],
+        "111 - Vlečnica Cojzarica I": [
+          "Vlečnica Cojzarica I"
+        ],
+        "113 - Vlečnica Žigart": [
+          "Žigart"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-panel=\"proge\"] article.vp-item",
@@ -49,7 +90,21 @@
       ],
       "closed": [
         "ZAPRTA"
-      ]
+      ],
+      "expand": {
+        "Turistična proga": [
+          "Turistična"
+        ],
+        "Miranova proga A2": [
+          "Miranova"
+        ],
+        "Markova proga": [
+          "Markova"
+        ],
+        "Marinova proga": [
+          "Marinova"
+        ]
+      }
     }
   },
   "notes": "Betreiber-Board: visitpohorje.si/obratovalni-casi/ (Javno podjetje Marprom d.o.o., Betreiber von Mariborsko Pohorje z Arehom), serverseitig gerendert (WordPress-Plugin visit-pohorje-obratovanje, kein JavaScript/XHR noetig). Vier Panels (data-panel naprave/proge/aktivnosti/bike); gelesen werden nur 'naprave' (Lifte) und 'proge' (Pisten). Jede Zeile ist ein article.vp-item mit strong-Namen, span.vp-time und span.vp-state (Klasse on/off, Text OBRATUJE/NE OBRATUJE bzw. ODPRTA/ZAPRTA); der Status gilt laut Seite fuer 'DANES · <Datum>' (Tagesdatum 14.12.2026). Bei den Liften wird der Klassenwert gelesen, weil 'OBRATUJE' als Substring in 'NE OBRATUJE' steckt. Der Bike-Park-Zwilling der Gondel ('101 - KKŽ Pohorska vzpenjača Bike park') wird per skip entfernt; die Kopfzahlen 8/17 Naprave und 6/25 Proge enthalten ihn, die Quelle meldet daher 8/16 Lifte und 6/25 Pisten — dieselben Zahlen wie der alte LiftRadar-Bericht (16 Lifte, 8 offen; 25 Pisten, 6 offen). Pisten haben auf dem Board keine Schwierigkeitsangabe."

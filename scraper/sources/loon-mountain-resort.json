@@ -31,7 +31,18 @@
         "scheduled",
         "pending",
         "opening soon"
-      ]
+      ],
+      "expand": {
+        "River's Edge Double": [
+          "River's Edge"
+        ],
+        "Sarsaparilla Carpet": [
+          "Sarsaparilla Carpet Lift"
+        ],
+        "White Mountain Express Gondola": [
+          "White Mountain Express"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities.areas.area[*].trails.trail",
@@ -57,7 +68,18 @@
           "cross country"
         ]
       },
-      "skip": "^(Loon Peak - (Octagon|Governor Adams)|South Peak Escape Route|South Peak Pemi Route)$"
+      "skip": "^(Loon Peak - (Octagon|Governor Adams)|South Peak Escape Route|South Peak Pemi Route)$",
+      "expand": {
+        "Ripsaw": [
+          "Rip Saw"
+        ],
+        "Cant Dog": [
+          "Can't Dog"
+        ],
+        "Link": [
+          "The Link"
+        ]
+      }
     },
     "updated": "liftsUpdated"
   },

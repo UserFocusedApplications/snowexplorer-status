@@ -1,66 +1,72 @@
 {
- "id": "kellerjoch",
- "name": "Kellerjoch",
- "osmIDs": [
-  "way/539201480"
- ],
- "url": "https://www.kellerjochbahn.at/winter/betriebszeiten-preise/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "",
-    "text"
-   ],
-   "status": [
-    "div.kellt__body",
-    "@class"
-   ],
-   "open": [
-    "open",
-    "opened",
-    "offen",
-    "geoffnet",
-    "aperto",
-    "aperta",
-    "ouvert",
-    "ouverte",
-    "abierto",
-    "abierta",
-    "otvorene",
-    "oppet",
-    "oppen",
-    "apen",
-    "avoin",
-    "green",
-    "gruen"
-   ],
-   "closed": [
-    "closed",
-    "close",
-    "geschlossen",
-    "chiuso",
-    "chiusa",
-    "ferme",
-    "fermee",
-    "cerrado",
-    "cerrada",
-    "zatvorene",
-    "stangd",
-    "stangt",
-    "stengt",
-    "suljettu",
-    "kiinni",
-    "red",
-    "rot"
-   ],
-   "rows": "div[class*='kellt--']"
-  }
- },
- "zero_open_ok": true,
- "license": "Kellerjoch — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://www.kellerjochbahn.at/winter/betriebszeiten-preise/. 8 Statuszeilen, 6 Namensueberdeckung."
+  "id": "kellerjoch",
+  "name": "Kellerjoch",
+  "osmIDs": [
+    "way/539201480"
+  ],
+  "url": "https://www.kellerjochbahn.at/winter/betriebszeiten-preise/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "div.kellt__body",
+        "@class"
+      ],
+      "open": [
+        "open",
+        "opened",
+        "offen",
+        "geoffnet",
+        "aperto",
+        "aperta",
+        "ouvert",
+        "ouverte",
+        "abierto",
+        "abierta",
+        "otvorene",
+        "oppet",
+        "oppen",
+        "apen",
+        "avoin",
+        "green",
+        "gruen"
+      ],
+      "closed": [
+        "closed",
+        "close",
+        "geschlossen",
+        "chiuso",
+        "chiusa",
+        "ferme",
+        "fermee",
+        "cerrado",
+        "cerrada",
+        "zatvorene",
+        "stangd",
+        "stangt",
+        "stengt",
+        "suljettu",
+        "kiinni",
+        "red",
+        "rot"
+      ],
+      "rows": "div[class*='kellt--']",
+      "expand": {
+        "Punkte-Karten Erwachsene Jugend Kinder Kinderland & Schlepplift Grafenast 1 Fahrt = 1 Punkt 10 Punkte 23,00 18,50 15,00 20 Punkte 41,50 33,00 27,00 30 Punkte 55,00 44,00 35,50": [
+          "Schlepplift Grafenast"
+        ]
+      },
+      "skip": "^(?:2\\ Tage\\ 86,50\\ 64,00\\ 49,50\\ 3\\ Tage\\ 125,50\\ 93,00\\ 72,00\\ 4\\ Tage\\ 164,00\\ 121,50\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 148,00\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 173,50\\ 133,50\\ 7\\ Tage\\ oder\\ 7in8\\ Tagen\\ 267,00\\ 198,00\\ 152,00\\ 8\\ Tage\\ 297,00\\ 220,00\\ 169,50\\ 9\\ Tage\\ 326,00\\ 241,00\\ 186,00\\ 10\\ Tage\\ 352,50\\ 261,00\\ 201,00\\ 11\\ Tage\\ 377,50\\ 279,50\\ 215,00\\ 12\\ Tage\\ 400,50\\ 296,50\\ 228,00\\ 13\\ Tage\\ 421,50\\ 312,00\\ 240,00\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00|2\\ Tage\\ 86,50\\ 64,00\\ 49,50\\ 3\\ Tage\\ 125,50\\ 93,00\\ 72,00\\ 4\\ Tage\\ 164,00\\ 121,50\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 148,00\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 173,50\\ 133,50\\ 8\\ Tage\\ 297,00\\ 220,00\\ 169,50\\ 9\\ Tage\\ 326,00\\ 241,00\\ 186,00\\ 10\\ Tage\\ 352,50\\ 261,00\\ 201,00\\ 11\\ Tage\\ 377,50\\ 279,50\\ 215,00\\ 12\\ Tage\\ 400,50\\ 296,50\\ 228,00\\ 13\\ Tage\\ 421,50\\ 312,00\\ 240,00\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00|Bei\\ einem\\ oder\\ beiden\\ Elternteilen\\ mit\\ eigenen\\ Kindern\\ unter\\ 16\\ Jahren\\ zahlen\\ die\\ ersten\\ drei\\ Personen\\ den\\ regulären\\ Eintrittspreis\\.\\ Jedes\\ weitere\\ Kind\\ erhält\\ 50\\ %\\ Ermäßigung\\ \\.\\ Nachweispflicht\\ der\\ Familienzusammengehörigkeit,\\ Kind\\ =\\ unter\\ 16\\ Jahre\\.\\ Gilt\\ nicht\\ für\\ Saisonkarten!|Berg\\-\\ oder\\ Talfahrt\\ 17,00\\ 9,50\\ Berg\\-\\ und\\ Talfahrt\\ 21,00\\ 11,00|Einzelfahrten\\ Erwachsene\\ Berg\\-\\ oder\\ Talfahrt\\ 17,00\\ Berg\\-\\ und\\ Talfahrt\\ 21,00\\ Kinder\\ Berg\\-\\ oder\\ Talfahrt\\ 9,50\\ Berg\\-\\ und\\ Talfahrt\\ 11,00|Einzelfahrten\\ Erwachsene\\ Kinder\\ Berg\\-\\ oder\\ Talfahrt\\ 17,00\\ 9,50\\ Berg\\-\\ und\\ Talfahrt\\ 21,00\\ 11,00|Familienkarte\\ Bei\\ einem\\ oder\\ beiden\\ Elternteilen\\ mit\\ eigenen\\ Kindern\\ unter\\ 16\\ Jahren\\ zahlen\\ die\\ ersten\\ drei\\ Personen\\ den\\ regulären\\ Eintrittspreis\\.\\ Jedes\\ weitere\\ Kind\\ erhält\\ 50\\ %\\ Ermäßigung\\ \\.\\ Nachweispflicht\\ der\\ Familienzusammengehörigkeit,\\ Kind\\ =\\ unter\\ 16\\ Jahre\\.\\ Gilt\\ nicht\\ für\\ Saisonkarten!|Mehrtagestickets\\ Erwachsene\\ 2\\ Tage\\ 86,50\\ 3\\ Tage\\ 125,50\\ 4\\ Tage\\ 164,00\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 7\\ Tage\\ oder\\ 7in8\\ Tagen\\ 267,00\\ 8\\ Tage\\ 297,00\\ 9\\ Tage\\ 326,00\\ 10\\ Tage\\ 352,50\\ 11\\ Tage\\ 377,50\\ 12\\ Tage\\ 400,50\\ 13\\ Tage\\ 421,50\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00\\ Jugend\\ 2\\ Tage\\ 64,00\\ 3\\ Tage\\ 93,00\\ 4\\ Tage\\ 121,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 148,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 173,50\\ 7\\ Tage\\ oder\\ 7in8\\ Tagen\\ 198,00\\ 8\\ Tage\\ 220,00\\ 9\\ Tage\\ 241,00\\ 10\\ Tage\\ 261,00\\ 11\\ Tage\\ 279,50\\ 12\\ Tage\\ 296,50\\ 13\\ Tage\\ 312,00\\ 14\\ Tage\\ 326,00\\ Kinder\\ 2\\ Tage\\ 49,50\\ 3\\ Tage\\ 72,00\\ 4\\ Tage\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 133,50\\ 7\\ Tage\\ oder\\ 7in8\\ Tagen\\ 152,00\\ 8\\ Tage\\ 169,50\\ 9\\ Tage\\ 186,00\\ 10\\ Tage\\ 201,00\\ 11\\ Tage\\ 215,00\\ 12\\ Tage\\ 228,00\\ 13\\ Tage\\ 240,00\\ 14\\ Tage\\ 251,00|Mehrtagestickets\\ Erwachsene\\ Jugend\\ Kinder\\ 2\\ Tage\\ 86,50\\ 64,00\\ 49,50\\ 3\\ Tage\\ 125,50\\ 93,00\\ 72,00\\ 4\\ Tage\\ 164,00\\ 121,50\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 148,00\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 173,50\\ 133,50\\ 7\\ Tage\\ oder\\ 7in8\\ Tagen\\ 267,00\\ 198,00\\ 152,00\\ 8\\ Tage\\ 297,00\\ 220,00\\ 169,50\\ 9\\ Tage\\ 326,00\\ 241,00\\ 186,00\\ 10\\ Tage\\ 352,50\\ 261,00\\ 201,00\\ 11\\ Tage\\ 377,50\\ 279,50\\ 215,00\\ 12\\ Tage\\ 400,50\\ 296,50\\ 228,00\\ 13\\ Tage\\ 421,50\\ 312,00\\ 240,00\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00|Saisonkarten\\ Erwachsene\\ Jugend\\ Kinder\\ Winter,\\ Mo\\ \\-\\ Fr\\ 353,00\\ Winter,\\ alle\\ Tage\\ 415,00\\ 270,00\\ 207,50|Saisonkarten\\ Erwachsene\\ Winter,\\ Mo\\ \\-\\ Fr\\ 353,00\\ Winter,\\ alle\\ Tage\\ 415,00\\ Jugend\\ Winter,\\ alle\\ Tage\\ 270,00\\ Kinder\\ Winter,\\ alle\\ Tage\\ 207,50|Tageskarte\\ ab\\ 9\\ Uhr\\ 47,00\\ 35,00\\ 27,00\\ 5h\\ Karte\\*\\ 42,00\\ 32,00\\ 24,00\\ 4h\\ Karte\\*\\ 40,00\\ 30,00\\ 23,00\\ 3h\\ Karte\\*\\ 38,00\\ 28,00\\ 22,00|Tagestickets\\ Erwachsene\\ Jugend\\ Kinder\\ Tageskarte\\ ab\\ 9\\ Uhr\\ 47,00\\ 35,00\\ 27,00\\ 5h\\ Karte\\*\\ 42,00\\ 32,00\\ 24,00\\ 4h\\ Karte\\*\\ 40,00\\ 30,00\\ 23,00\\ 3h\\ Karte\\*\\ 38,00\\ 28,00\\ 22,00|Tagestickets\\ Erwachsene\\ Tageskarte\\ ab\\ 9\\ Uhr\\ 47,00\\ 5h\\ Karte\\*\\ 42,00\\ 4h\\ Karte\\*\\ 40,00\\ 3h\\ Karte\\*\\ 38,00\\ Jugend\\ Tageskarte\\ ab\\ 9\\ Uhr\\ 35,00\\ 5h\\ Karte\\*\\ 32,00\\ 4h\\ Karte\\*\\ 30,00\\ 3h\\ Karte\\*\\ 28,00\\ Kinder\\ Tageskarte\\ ab\\ 9\\ Uhr\\ 27,00\\ 5h\\ Karte\\*\\ 24,00\\ 4h\\ Karte\\*\\ 23,00\\ 3h\\ Karte\\*\\ 22,00|Verbundskipass\\ Skartl\\ Erwachsene\\ 2\\ Tage\\ 86,50\\ 3\\ Tage\\ 125,50\\ 4\\ Tage\\ 164,00\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 8\\ Tage\\ 297,00\\ 9\\ Tage\\ 326,00\\ 10\\ Tage\\ 352,50\\ 11\\ Tage\\ 377,50\\ 12\\ Tage\\ 400,50\\ 13\\ Tage\\ 421,50\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00\\ Jugend\\ 2\\ Tage\\ 64,00\\ 3\\ Tage\\ 93,00\\ 4\\ Tage\\ 121,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 148,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 173,50\\ 8\\ Tage\\ 220,00\\ 9\\ Tage\\ 241,00\\ 10\\ Tage\\ 261,00\\ 11\\ Tage\\ 279,50\\ 12\\ Tage\\ 296,50\\ 13\\ Tage\\ 312,00\\ 14\\ Tage\\ 326,00\\ Kinder\\ 2\\ Tage\\ 49,50\\ 3\\ Tage\\ 72,00\\ 4\\ Tage\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 133,50\\ 8\\ Tage\\ 169,50\\ 9\\ Tage\\ 186,00\\ 10\\ Tage\\ 201,00\\ 11\\ Tage\\ 215,00\\ 12\\ Tage\\ 228,00\\ 13\\ Tage\\ 240,00\\ 14\\ Tage\\ 251,00|Verbundskipass\\ Skartl\\ Erwachsene\\ Jugend\\ Kinder\\ 2\\ Tage\\ 86,50\\ 64,00\\ 49,50\\ 3\\ Tage\\ 125,50\\ 93,00\\ 72,00\\ 4\\ Tage\\ 164,00\\ 121,50\\ 93,50\\ 5\\ Tage\\ oder\\ 5in6\\ Tagen\\ 200,00\\ 148,00\\ 114,00\\ 6\\ Tage\\ oder\\ 6in7\\ Tagen\\ 234,00\\ 173,50\\ 133,50\\ 8\\ Tage\\ 297,00\\ 220,00\\ 169,50\\ 9\\ Tage\\ 326,00\\ 241,00\\ 186,00\\ 10\\ Tage\\ 352,50\\ 261,00\\ 201,00\\ 11\\ Tage\\ 377,50\\ 279,50\\ 215,00\\ 12\\ Tage\\ 400,50\\ 296,50\\ 228,00\\ 13\\ Tage\\ 421,50\\ 312,00\\ 240,00\\ 14\\ Tage\\ 441,00\\ 326,00\\ 251,00|Winter,\\ Mo\\ \\-\\ Fr\\ 353,00\\ Winter,\\ alle\\ Tage\\ 415,00\\ 270,00\\ 207,50)$"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Kellerjoch — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://www.kellerjochbahn.at/winter/betriebszeiten-preise/. 8 Statuszeilen, 6 Namensueberdeckung."
 }

@@ -4,28 +4,130 @@
   "scope": "Abruzzo, Italien — Alto Sangro: Aremogna, Pizzalto, Monte Pratello (Rivisondoli)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/1282432449"],
+  "osmIDs": [
+    "way/1282432449"
+  ],
   "url": "https://skipass.onsitesupport.it/api/stato.php",
   "kind": "json",
-  "headers": { "Accept": "application/json" },
+  "headers": {
+    "Accept": "application/json"
+  },
   "extract": {
     "lifts": {
       "root": "data.impianti",
       "name": "nome",
       "status": "stato",
       "kind": "tipo_nome",
-      "open": ["aperto", "aperta", "gara in corso", "gara_in_corso", "allenamento"],
-      "closed": ["chiuso", "chiusa"],
-      "unknown": ["in preparazione", "in_preparazione", "in manutenzione", "in_manutenzione", "disattivato"]
+      "open": [
+        "aperto",
+        "aperta",
+        "gara in corso",
+        "gara_in_corso",
+        "allenamento"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "unknown": [
+        "in preparazione",
+        "in_preparazione",
+        "in manutenzione",
+        "in_manutenzione",
+        "disattivato"
+      ],
+      "expand": {
+        "Gravare di Sotto": [
+          "Valle delle Gravare di Sotto"
+        ],
+        "Aremogna-T.del Tesoro": [
+          "Valle delle Gravare - Toppe del Tesoro"
+        ],
+        "Pallottieri": [
+          "Cabinovia Pallottieri"
+        ],
+        "Aremogna-C.Rosse": [
+          "Seggiovia Crete Rosse"
+        ],
+        "Crete Rosse 1": [
+          "Sciovia Crete Rosse 1"
+        ],
+        "Pratelletto": [
+          "Del Pratelletto"
+        ],
+        "Vallone-M.Pratello": [
+          "Vallone–Monte Pratello"
+        ],
+        "Pratello-Crete rosse": [
+          "Seggiovia Prato-Monte Pratello"
+        ],
+        "Aremogna-Pizzalto": [
+          "Seggiovia Pizzalto"
+        ],
+        "Paradiso1  e Paradiso 2\"": [
+          "Paradiso 1",
+          "Paradiso 2"
+        ]
+      }
     },
     "pistes": {
       "root": "data.piste",
       "name": "nome",
       "status": "stato",
       "kind": "tipo_nome",
-      "open": ["aperto", "aperta", "gara in corso", "gara_in_corso", "allenamento"],
-      "closed": ["chiuso", "chiusa"],
-      "unknown": ["in preparazione", "in_preparazione", "in manutenzione", "in_manutenzione", "disattivato"]
+      "open": [
+        "aperto",
+        "aperta",
+        "gara in corso",
+        "gara_in_corso",
+        "allenamento"
+      ],
+      "closed": [
+        "chiuso",
+        "chiusa"
+      ],
+      "unknown": [
+        "in preparazione",
+        "in_preparazione",
+        "in manutenzione",
+        "in_manutenzione",
+        "disattivato"
+      ],
+      "expand": {
+        "Vall. Gravare dx": [
+          "Gravare"
+        ],
+        "Variante Azzurra": [
+          "Azzurra"
+        ],
+        "Campo Scuola": [
+          "Camposcuola"
+        ],
+        "Rac.C.Rosse-V.Verde": [
+          "Raccordo Pizzalto - Aremogna"
+        ],
+        "Variante Lupo": [
+          "Lupo"
+        ],
+        "Racc. Crete Rosse": [
+          "Variante Crete Rosse"
+        ],
+        "Crete Rosse Dx": [
+          "Crete Rosse"
+        ],
+        "Raccordo Panoramica": [
+          "Panoramica"
+        ],
+        "Racc. Pratellet. Esag.": [
+          "Pratelletto"
+        ],
+        "Valloncello Dx": [
+          "Valloncello"
+        ],
+        "Variante Bosco": [
+          "Del Bosco"
+        ]
+      }
     },
     "updated": "meta.last_update"
   },

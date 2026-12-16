@@ -16,20 +16,105 @@
   "extract": {
     "lifts": {
       "rows": "ul.m-lifts-list > li",
-      "name": ["h3.m-lift-header", "text"],
-      "status": ["div.m-status", "text"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Open as needed", "Scheduled", "Hold", "Delayed", "Opening Soon", "Pending"]
+      "name": [
+        "h3.m-lift-header",
+        "text"
+      ],
+      "status": [
+        "div.m-status",
+        "text"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Open as needed",
+        "Scheduled",
+        "Hold",
+        "Delayed",
+        "Opening Soon",
+        "Pending"
+      ]
     },
     "pistes": {
       "rows": "li.m-filter-target",
-      "name": ["h4", "text"],
-      "status": ["div.m-status", "text"],
-      "kind": ["", "@class", "m-filter-value-(green|blue|black|double-black)"],
-      "open": ["Open"],
-      "closed": ["Closed"],
-      "unknown": ["Open as needed", "Scheduled", "Hold", "Delayed", "Opening Soon", "Pending"]
+      "name": [
+        "h4",
+        "text"
+      ],
+      "status": [
+        "div.m-status",
+        "text"
+      ],
+      "kind": [
+        "",
+        "@class",
+        "m-filter-value-(green|blue|black|double-black)"
+      ],
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "unknown": [
+        "Open as needed",
+        "Scheduled",
+        "Hold",
+        "Delayed",
+        "Opening Soon",
+        "Pending"
+      ],
+      "expand": {
+        "Moon Boggle": [
+          "Moonboogle"
+        ],
+        "Hunter’s Run": [
+          "Hunter's Run"
+        ],
+        "Upper Engens": [
+          "Engens"
+        ],
+        "Arbs": [
+          "Arb's"
+        ],
+        "Georg’s Rock Run": [
+          "Georg's Rock Run"
+        ],
+        "Upper Pillows": [
+          "Pillows"
+        ],
+        "Golden Gulch": [
+          "Gold Gulch"
+        ],
+        "Ed’s Shortcut": [
+          "Ed's Shortcut"
+        ],
+        "Dark Hallow": [
+          "Dark Hollow"
+        ],
+        "Devo’s Pitch": [
+          "Devo's Pitch"
+        ],
+        "You’re Ready": [
+          "You're Ready"
+        ],
+        "Daybreak": [
+          "Day Break"
+        ],
+        "The Waves": [
+          "The Wave"
+        ],
+        "Look Out": [
+          "Lookout"
+        ],
+        "Outskirts": [
+          "Outskirks"
+        ]
+      }
     }
   },
   "license": "Brian Head Resort Snow Report (brianhead.com/snow-report)",

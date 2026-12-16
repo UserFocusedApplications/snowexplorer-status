@@ -4,29 +4,102 @@
   "scope": "Madonna di Campiglio, Val Rendena, Trentino, Italien — SkiArea Campiglio Dolomiti di Brenta (zusammen mit Pinzolo und Folgarida-Marilleva)",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/540714397"],
+  "osmIDs": [
+    "way/540714397"
+  ],
   "url": "https://www.ski.it/it/live/impianti-aperti",
   "pistes_url": "https://www.ski.it/it/live/piste",
   "kind": "html",
-  "headers": { "Accept-Language": "it-IT,it;q=0.9,en;q=0.6" },
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
   "extract": {
     "lifts": {
       "rows": "div[data-locality=\"R_MC\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Groste' 1": [
+          "Grostè 1 express"
+        ],
+        "Groste' 2": [
+          "Grostè 2 express"
+        ],
+        "Groste'": [
+          "Grostè"
+        ],
+        "Rododendro": [
+          "Rododendro express"
+        ],
+        "Spinale": [
+          "Spinale Express"
+        ],
+        "Fortini": [
+          "Fortini Express"
+        ],
+        "Genziana": [
+          "Genziana Express"
+        ],
+        "Pinzolo Campiglio express III Colarin-Patascoss": [
+          "Pinzolo Campiglio express III"
+        ]
+      }
     },
     "pistes": {
       "rows": "div[data-locality=\"R_MC\"] tr.tr-data",
-      "name": ["td:nth-of-type(3)", "text"],
-      "status": ["td.td-state", "text"],
-      "kind": ["td:nth-of-type(2)", "text"],
-      "open": ["Aperto"],
-      "closed": ["Chiuso"],
-      "unknown": ["In apertura", "Previsto"]
+      "name": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "status": [
+        "td.td-state",
+        "text"
+      ],
+      "kind": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "Aperto"
+      ],
+      "closed": [
+        "Chiuso"
+      ],
+      "unknown": [
+        "In apertura",
+        "Previsto"
+      ],
+      "expand": {
+        "Fis 3-TRE": [
+          "Fis 3 TRE"
+        ],
+        "5 laghi - Variante 1": [
+          "5 Laghi Variante 1"
+        ],
+        "Cima Groste'": [
+          "Cima Grostè"
+        ]
+      }
     }
   },
   "license": "Resort's own report — Funivie Madonna di Campiglio S.p.A. / SkiArea Campiglio Dolomiti di Brenta (ski.it)",

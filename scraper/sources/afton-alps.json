@@ -4,27 +4,110 @@
   "scope": "Minnesota, USA",
   "country": "us",
   "timezone": "America/Chicago",
-  "osmIDs": ["way/543987749"],
+  "osmIDs": [
+    "way/543987749"
+  ],
   "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
   "kind": "browser",
   "wait_for": ".liftStatus__lifts__row",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-scheduled", "icon-status-hold"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-scheduled",
+        "icon-status-hold"
+      ],
+      "expand": {
+        "Chair 1": [
+          "1"
+        ],
+        "Chair 2": [
+          "2"
+        ],
+        "Chair 3": [
+          "3"
+        ],
+        "Chair 4": [
+          "4"
+        ],
+        "Chair 5": [
+          "5"
+        ],
+        "Chair 11": [
+          "11"
+        ],
+        "Chair 12": [
+          "12"
+        ],
+        "Chair 13": [
+          "13"
+        ],
+        "Chair 15": [
+          "15"
+        ],
+        "Chair 16": [
+          "16"
+        ],
+        "Chair 17": [
+          "17"
+        ],
+        "Chair 6": [
+          "6"
+        ],
+        "Chair 7": [
+          "7"
+        ],
+        "Chair 9": [
+          "9"
+        ],
+        "Chair 10": [
+          "10"
+        ]
+      },
+      "skip": "^(?:Magic\\ Conveyor|Meadows\\ Conveyor|Tubing\\ Carpet)$"
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "expand": {
+        "Vickie's Valley": [
+          "Vicky's Valley"
+        ],
+        "Fannie's Folly": [
+          "Fannie's Folley"
+        ]
+      }
     }
   },
   "license": "Afton Alps lift and terrain status",

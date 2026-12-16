@@ -4,10 +4,14 @@
   "scope": "British Columbia, Kanada",
   "country": "ca",
   "timezone": "America/Vancouver",
-  "osmIDs": ["relation/15317924"],
+  "osmIDs": [
+    "relation/15317924"
+  ],
   "url": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
   "kind": "json",
-  "headers": { "Accept-Language": "en-CA,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "updated": "liftsUpdated",
@@ -16,19 +20,102 @@
       "name": "name",
       "status": "status",
       "kind": "type",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Eagle Express": [
+          "Eagle Express Quad"
+        ],
+        "Lions Express": [
+          "Lions Express Quad"
+        ],
+        "Raven Ridge": [
+          "Raven Ridge Quad"
+        ],
+        "Easy Rider": [
+          "Easy Rider Quad"
+        ]
+      }
     },
     "pistes": {
       "root": "facilities.areas.area[*].trails.trail",
       "name": "name",
       "status": "status",
       "kind": "difficulty",
-      "filter": { "type": ["downhill"] },
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["on hold", "hold", "scheduled", "pending"]
+      "filter": {
+        "type": [
+          "downhill"
+        ]
+      },
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending"
+      ],
+      "expand": {
+        "Fork": [
+          "Forks/Main Trail"
+        ],
+        "Unrun": [
+          "Un Run"
+        ],
+        "B-Hip": [
+          "The B Hip"
+        ],
+        "Blow-By": [
+          "Blow By"
+        ],
+        "Cat Track (upper)": [
+          "Cat Track"
+        ],
+        "Horizon By-Pass": [
+          "Horizon Bypass"
+        ],
+        "Bowen West": [
+          "Bowen West Glades"
+        ],
+        "L.T.D. Glades": [
+          "L. T. D"
+        ],
+        "Elevator Glades": [
+          "Elevator"
+        ],
+        "Darkside Glades": [
+          "Darkside"
+        ],
+        "Gibson Glades": [
+          "Gibsons Glades"
+        ],
+        "Bilodeau's Gold": [
+          "Alexandre Bilodeau's (Moguls Run)"
+        ],
+        "Shore Line": [
+          "Shoreline"
+        ],
+        "Horsefly Canyon": [
+          "Horsefly"
+        ],
+        "Webb-Site": [
+          "Webb Site"
+        ]
+      }
     }
   },
   "license": "Cypress Mountain's own snow report (ReportPal feed)",

@@ -4,26 +4,94 @@
   "scope": "Utah, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/918681867"],
+  "osmIDs": [
+    "way/918681867"
+  ],
   "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Bonanza Lift": [
+          "Bonanza Hi-Speed Six-Pack"
+        ],
+        "McConkey's Lift": [
+          "McConkey's Hi-Speed Six-Pack"
+        ],
+        "Iron Mtn. Express": [
+          "Iron Mountain Express"
+        ],
+        "Flat Iron": [
+          "Flatiron"
+        ],
+        "King Con Lift": [
+          "King Con Express"
+        ],
+        "High Meadow": [
+          "High Meadow Express"
+        ],
+        "Shortcut": [
+          "Short Cut"
+        ],
+        "Rip Cord": [
+          "Ripcord"
+        ],
+        "Crescent Lift": [
+          "Crescent Hi-Speed Quad"
+        ],
+        "PayDay Lift": [
+          "Payday Hi-Speed Six-Pack"
+        ],
+        "9990 Express": [
+          "Ninety-Nine 90 Express"
+        ],
+        "Motherlode Lift": [
+          "Motherlode Express"
+        ],
+        "Silverlode Lift": [
+          "Silverlode Hi-Speed Six-Pack"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ]
     }
   },
   "license": "Park City Mountain terrain and lift status",

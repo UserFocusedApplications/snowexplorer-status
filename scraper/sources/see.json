@@ -35,7 +35,30 @@
         ".facilities-accordion-grid__typ .icon",
         "@class",
         "icon-infr-([a-z0-9]+)"
-      ]
+      ],
+      "expand": {
+        "Förderband I - 45m": [
+          "Förderband I"
+        ],
+        "Förderband II - 18m": [
+          "Förderband II"
+        ],
+        "Förderband III - 50m": [
+          "Förderband III"
+        ],
+        "Furglerblick (8er Gondelbahn)": [
+          "Furglerblick"
+        ],
+        "Medrigjochbahn (6er Gondelbahn)": [
+          "Medrigjochbahn"
+        ],
+        "Versingbahn (8er Gondelbahn)": [
+          "Versingbahn"
+        ],
+        "Zeinisbahn (Nachtskilauf)": [
+          "Zeinisbahn"
+        ]
+      }
     },
     "pistes": {
       "rows": ".accordion-item.facilities-accordion-item:has(.facilities-accordion-grid__ort:-soup-contains(\"See\"))",
@@ -57,7 +80,12 @@
         ".facilities-accordion-grid__typ .status",
         "@class",
         "status--([a-z-]+)"
-      ]
+      ],
+      "expand": {
+        "Adrenalin (Skiroute)": [
+          "Adrenalin"
+        ]
+      }
     }
   },
   "license": "Bergbahnen Kappl AG — Live-Status auf kappl-see.com",

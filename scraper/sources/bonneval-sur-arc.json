@@ -41,7 +41,18 @@
         "img.img_type",
         "@src",
         "image/type/([A-Z_]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Lac 1": [
+          "Lacs 1"
+        ],
+        "Lac 2": [
+          "Lacs 2"
+        ],
+        "Moulinet": [
+          "Mulinet"
+        ]
+      }
     },
     "pistes": {
       "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
@@ -69,7 +80,15 @@
         "img.img_type",
         "@src",
         "DOWNHILL_SKIING_([A-Z]+)\\.svg"
-      ]
+      ],
+      "expand": {
+        "Lagopède": [
+          "Langopède"
+        ],
+        "Tétras Lyre": [
+          "Tétras-Lyre"
+        ]
+      }
     },
     "updated": {
       "selector": "span.intro_maj",

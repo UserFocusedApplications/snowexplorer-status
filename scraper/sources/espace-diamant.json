@@ -4,10 +4,14 @@
   "scope": "Savoie, Frankreich",
   "country": "fr",
   "timezone": "Europe/Paris",
-  "osmIDs": ["relation/5993384"],
+  "osmIDs": [
+    "relation/5993384"
+  ],
   "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
   "kind": "join",
-  "headers": { "Accept-Language": "fr,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
   "join": {
     "left": {
       "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
@@ -25,16 +29,395 @@
   },
   "extract": {
     "lifts": {
-      "kind": ["LIFT"],
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+      "kind": [
+        "LIFT"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "FORECAST",
+        "OUT_OF_PERIOD"
+      ],
+      "expand": {
+        "TC de la Logère": [
+          "TCD10 Logère"
+        ],
+        "TSD Covetan": [
+          "Covetan"
+        ],
+        "TSD du Cernix": [
+          "Cernix"
+        ],
+        "TS des Baches": [
+          "Bâches"
+        ],
+        "TS du Lachat": [
+          "Lachat"
+        ],
+        "TS du Nant Rouge": [
+          "Nant Rouge"
+        ],
+        "TK Crestera": [
+          "Crestera"
+        ],
+        "TK des Reys": [
+          "Reys"
+        ],
+        "TK du Grand Bois": [
+          "Grand Bois"
+        ],
+        "TK du Stade": [
+          "Stade"
+        ],
+        "TK Moliettes": [
+          "Moliettes Ecole"
+        ],
+        "TK Petits Champions": [
+          "Petits Champions"
+        ],
+        "TK Prarian": [
+          "Prarian"
+        ],
+        "TK Tour du Pin": [
+          "Tour du Pin"
+        ],
+        "TELECORDE TROLLS": [
+          "Les Trolls"
+        ],
+        "TC ROSIERES": [
+          "Rosière"
+        ],
+        "TSD BELLASTA": [
+          "Bellasta"
+        ],
+        "TSD BISANNE": [
+          "Bisanne"
+        ],
+        "TSD CHARD DU BEURRE": [
+          "Chard du Beurre"
+        ],
+        "TSD DOUCE": [
+          "Douce"
+        ],
+        "TSD LEGETTE": [
+          "Légette"
+        ],
+        "TSF BRICHOU": [
+          "Brichou"
+        ],
+        "TSF CARRETS": [
+          "Carrets"
+        ],
+        "TSF CHALLIERS": [
+          "Challiers"
+        ],
+        "TSF CHAMOIS": [
+          "Chamois"
+        ],
+        "TSF CHOZAL": [
+          "Chozal"
+        ],
+        "TSF GRATTARY": [
+          "Grattary"
+        ],
+        "TSF JORETS": [
+          "Jorets"
+        ],
+        "TSF MANANT": [
+          "Manant"
+        ],
+        "TSF ROCHE BLANCHE": [
+          "Roche Blanche"
+        ],
+        "TK AIGLON": [
+          "Aiglon"
+        ],
+        "TK COQS": [
+          "Coqs"
+        ],
+        "TK FEES": [
+          "Fées"
+        ],
+        "TK FORET": [
+          "Forêt"
+        ],
+        "TK GENTIANES": [
+          "Gentianes"
+        ],
+        "TK PALETTE": [
+          "Palette"
+        ],
+        "TK PERIOTS": [
+          "Périots"
+        ],
+        "TK TROLLIERS": [
+          "Trolliers"
+        ],
+        "TK VERDETS": [
+          "Verdets"
+        ],
+        "TAPIS BOETET": [
+          "Boëtet"
+        ],
+        "TAPIS CHARDONS": [
+          "Chardons"
+        ],
+        "TELECORDE LUCIOLES": [
+          "Lucioles"
+        ],
+        "TSD Mont Rond": [
+          "Mont Rond"
+        ],
+        "TS des Gueux": [
+          "Gueux"
+        ],
+        "TS du Lac": [
+          "Lac"
+        ],
+        "TS Plan des Fours": [
+          "Plan des Fours"
+        ],
+        "TS Planay": [
+          "Planay"
+        ],
+        "TK Biolles 1": [
+          "Biolles 1"
+        ],
+        "TK Biolles 2": [
+          "Biolles 2"
+        ],
+        "TK Boulangère": [
+          "Boulangère"
+        ],
+        "TK Combe 1": [
+          "Combes 1"
+        ],
+        "TK Combe 2": [
+          "Combes 2"
+        ],
+        "TK Plan 1": [
+          "Plan Dessert 1"
+        ],
+        "TK Plan 2": [
+          "Plan Dessert 2"
+        ],
+        "TK Quarts": [
+          "Quarts"
+        ],
+        "TK Reguet": [
+          "Réguet"
+        ],
+        "TK Terret": [
+          "Terret"
+        ],
+        "TK Teux": [
+          "Teux"
+        ],
+        "TK Vores": [
+          "Vorès"
+        ],
+        "TSD Cret du Midi": [
+          "Crêt du Midi"
+        ],
+        "TS Ban Rouge": [
+          "Ban Rouge"
+        ],
+        "TS La Rosiere": [
+          "Rosières"
+        ],
+        "TK Baby 1": [
+          "Baby 1"
+        ],
+        "TK Baby 2": [
+          "Baby 2"
+        ],
+        "TK Combe Noire": [
+          "Combe Noire"
+        ],
+        "TK des 3 Coins": [
+          "3 Coins"
+        ],
+        "TK du Quezet": [
+          "Quézet"
+        ],
+        "TK La Pierre": [
+          "Pierre"
+        ],
+        "TK Les Bernards": [
+          "Bernards"
+        ],
+        "TK Varins": [
+          "Varins"
+        ],
+        "TS des Evettes": [
+          "Évettes"
+        ],
+        "TK Ecureuil": [
+          "Écureuil"
+        ],
+        "TK Planet": [
+          "Planet"
+        ]
+      }
     },
     "pistes": {
-      "kind": ["TRAIL"],
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["FORECAST", "OUT_OF_PERIOD"]
+      "kind": [
+        "TRAIL"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "FORECAST",
+        "OUT_OF_PERIOD"
+      ],
+      "expand": {
+        "Les Rhodos.": [
+          "Les Rhodos"
+        ],
+        "La Chapelle": [
+          "Chapelle"
+        ],
+        "La Gentiane": [
+          "Gentiane"
+        ],
+        "Les Alpages": [
+          "Alpages"
+        ],
+        "Les Sangliers": [
+          "Sangliers"
+        ],
+        "Le tour du Lachat": [
+          "Le Tour du Mont Lachat"
+        ],
+        "ACCES CHENAVELLE": [
+          "Chenavelle"
+        ],
+        "COUDRAY": [
+          "La Coudray"
+        ],
+        "FRETES PARTIE BASSE": [
+          "Frêtes"
+        ],
+        "PLANAY": [
+          "Le Planay"
+        ],
+        "SAPIN": [
+          "Sapins"
+        ],
+        "HIRONDELLES": [
+          "Hirondelle"
+        ],
+        "LANCHES PARTIE BAS": [
+          "Lanches"
+        ],
+        "RUAN PARTIE BASSE": [
+          "Ruan"
+        ],
+        "BOUQUETINS": [
+          "Bouquetin"
+        ],
+        "PLAN PARTIE BASSE": [
+          "Plan"
+        ],
+        "01-1ER TRACÉ SAISIES": [
+          "1 - 1er Tracé Saisies"
+        ],
+        "02-DÉCOUVERTE": [
+          "3 - Découverte"
+        ],
+        "03-CHEVÊCHETTE": [
+          "Chevechette"
+        ],
+        "14-1ER TRACÉ LACHAT": [
+          "1 - 1er Tracé Lachat"
+        ],
+        "04-PANORAMIQUE": [
+          "4 - Panoramique"
+        ],
+        "05-MONT BLANC": [
+          "5 - Mont Blanc"
+        ],
+        "06-EXPLORER": [
+          "6 - Explorer"
+        ],
+        "07-AVENTURE": [
+          "7 - Aventure"
+        ],
+        "08-ÉVASION": [
+          "8 - Evasion"
+        ],
+        "09-GRANDE AVENTURE": [
+          "9 - Grande Aventure"
+        ],
+        "10-JULIA SIMON": [
+          "10 - Julia Simon"
+        ],
+        "11-ENDURANCE": [
+          "11 - Endurance"
+        ],
+        "12-OLYMPIQUE": [
+          "12 - Olympique"
+        ],
+        "13-JUSTINE BRAISAZ": [
+          "13 - Justine Braisaz"
+        ],
+        "Biolles 1": [
+          "Biolles"
+        ],
+        "Les Lapins": [
+          "Lapins"
+        ],
+        "Cascade Bas": [
+          "Cascades Bas"
+        ],
+        "Cascade Haut": [
+          "Cascades haut"
+        ],
+        "Ebranchet": [
+          "Ebranchets"
+        ],
+        "Du Soir": [
+          "Piste du Soir"
+        ],
+        "Les Tendues": [
+          "Tendues"
+        ],
+        "La Boute": [
+          "Boute"
+        ],
+        "La Belette": [
+          "Belette"
+        ],
+        "La Marmotte": [
+          "Marmotte"
+        ],
+        "Le Dahu": [
+          "Dahu"
+        ],
+        "La Gelinotte": [
+          "Gélinotte"
+        ],
+        "Le Renard": [
+          "Renard"
+        ],
+        "La Petite Caste": [
+          "Piste ancienne rouge Petite Caste"
+        ],
+        "Le Chevreuil": [
+          "Chevreuil"
+        ],
+        "Le Coq de Bruyere": [
+          "Coq de Bruyère"
+        ]
+      }
     }
   },
   "license": "Espace Diamant interactive map (Lumiplan)",

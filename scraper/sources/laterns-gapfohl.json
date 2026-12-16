@@ -4,7 +4,9 @@
   "scope": "Laterns-Gapfohl — Laternsertal (Laterns, Furx, Bonacker), Vorarlberg, Österreich",
   "country": "at",
   "timezone": "Europe/Vienna",
-  "osmIDs": ["way/539425913"],
+  "osmIDs": [
+    "way/539425913"
+  ],
   "url": "https://winter.intermaps.com/laterns/data?lang=de",
   "kind": "json",
   "headers": {
@@ -19,18 +21,89 @@
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet", "in Betrieb"],
-      "closed": ["closed", "geschlossen", "außer Betrieb"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
+      "expand": {
+        "4er Sesselbahn Gapfohl (A)": [
+          "Sesselbahn Gapfohl"
+        ],
+        "6er Sesselbahn Nob (B)": [
+          "Sesselbahn Nob"
+        ],
+        "Doppelschlepplift Fallenboden (C)": [
+          "Fallenbodenlift"
+        ],
+        "Übungslift Gapfohl (D)": [
+          "Übungslift Gapfohl"
+        ]
+      }
     },
     "pistes": {
       "root": "slopes",
       "name": "popup.title",
       "status": "popup.status",
       "kind": "popup.subtitle",
-      "open": ["open", "offen", "geöffnet", "in Betrieb"],
-      "closed": ["closed", "geschlossen", "außer Betrieb"],
-      "unknown": ["nostatus", "no status", "unknown", "keine Meldung"]
+      "open": [
+        "open",
+        "offen",
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "nostatus",
+        "no status",
+        "unknown",
+        "keine Meldung"
+      ],
+      "expand": {
+        "FIS Abfahrt (1)": [
+          "FIS Abfahrt"
+        ],
+        "Riesentorlaufstrecke (2)": [
+          "Riesentorlaufstrecke"
+        ],
+        "Skiroute Lesehang (4)": [
+          "Skiroute Lesehang"
+        ],
+        "Skiroute Tschuggen (4a)": [
+          "Skiroute Tschuggen"
+        ],
+        "Skiroute Alpwegkopf Furx (5)": [
+          "Skiroute Alpwegkopf Furx"
+        ],
+        "Nobabfahrt (6)": [
+          "Nobabfahrt"
+        ],
+        "Fallenbodenabfahrt Süd (7)": [
+          "Fallenbodenabfahrt Süd"
+        ],
+        "Fallenbodenabfahrt Nord (8)": [
+          "Fallenbodenabfahrt Nord"
+        ],
+        "Familienabfahrt (9)": [
+          "Familienabfahrt"
+        ]
+      }
     }
   },
   "license": "Seilbahnen Laterns Ges.m.b.H. — Live-Status des eigenen Pistenplans (laterns.net, intermaps-Karte)",

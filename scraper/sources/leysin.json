@@ -184,5 +184,26 @@
   ],
   "zero_open_ok": true,
   "license": "Infosnow-Bulletin Leysin (xid=32), publié via infosnow.ch / APG Montagne",
-  "notes": "Leysin über das Infosnow-Bulletin xid=32 (Station 'Leysin' in der Portal-Liste). Gleiches Layout wie pizol/vercorin: drei Anlagen bzw. Pisten pro <tr>, parts mit Offsets 1/3, 4/6, 7/9; Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung, /0.gif keine Meldung (unknown). Kopfzeile 14.12.2026: 'Installations (7 sur 13 Installations en service)', 'Pistes (9 sur 22 Pistes ouvertes)'. Die Anlagentabelle führt neben 11 echten Liften auch 'Skibus Solepraz-Parchets' (Skibus) und 'Tobogganning' (Rodelbahn); beide per skip entfernt, weil sie keine Lifte sind → 11 Lifte, während der Betreiber 13 'Installations' zählt. Queue way/1138615003 zählt 13 OSM-Liftobjekte. zero_open_ok wegen Betriebsschluss."
+  "notes": "Leysin über das Infosnow-Bulletin xid=32 (Station 'Leysin' in der Portal-Liste). Gleiches Layout wie pizol/vercorin: drei Anlagen bzw. Pisten pro <tr>, parts mit Offsets 1/3, 4/6, 7/9; Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung, /0.gif keine Meldung (unknown). Kopfzeile 14.12.2026: 'Installations (7 sur 13 Installations en service)', 'Pistes (9 sur 22 Pistes ouvertes)'. Die Anlagentabelle führt neben 11 echten Liften auch 'Skibus Solepraz-Parchets' (Skibus) und 'Tobogganning' (Rodelbahn); beide per skip entfernt, weil sie keine Lifte sind → 11 Lifte, während der Betreiber 13 'Installations' zählt. Queue way/1138615003 zählt 13 OSM-Liftobjekte. zero_open_ok wegen Betriebsschluss.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Choulet-Le Fer": [
+          "Choulet - Le Fer"
+        ],
+        "Leysin-Berneuse": [
+          "Leysin - Berneuse"
+        ],
+        "Leysin-Tête d'Aï": [
+          "Leysin - Tête d'Aï"
+        ],
+        "Aï-Berneuse": [
+          "Aï - Berneuse"
+        ],
+        "Télécorde dAï": [
+          "Télécorde d'Aï"
+        ]
+      }
+    }
+  }
 }

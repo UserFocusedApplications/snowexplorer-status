@@ -1,76 +1,216 @@
 {
- "id": "adelboden-lenk",
- "name": "Adelboden - Lenk",
- "scope": "Adelboden-Lenk (Betelberg, Engstligenalp, Elsigen-Metsch, Silleren-Chuenisbärgli, Tschentenalp), Berner Oberland, Schweiz",
- "country": "ch",
- "timezone": "Europe/Zurich",
- "osmIDs": [
-  "way/665124161"
- ],
- "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de-CH,de;q=0.9,en;q=0.6"
- },
- "zero_open_ok": true,
- "extract": {
-  "lifts": {
-   "rows": ".facilities-item",
-   "name": [
-    ".facilities-item__title",
-    "text"
-   ],
-   "status": [
-    "span.facilities-item__state-icon + div",
-    "text"
-   ],
-   "context": {
-    "within": ".accordion-collapse",
-    "selector": ".accordion-header",
-    "contains": "Bahnen"
-   },
-   "open": [
-    "Offen"
-   ],
-   "closed": [
-    "Geschlossen",
-    "Ausserbetrieb",
-    "Betriebsferien",
-    "Ruhetag"
-   ],
-   "unknown": [
-    "In Vorbereitung"
-   ]
+  "id": "adelboden-lenk",
+  "name": "Adelboden - Lenk",
+  "scope": "Adelboden-Lenk (Betelberg, Engstligenalp, Elsigen-Metsch, Silleren-Chuenisbärgli, Tschentenalp), Berner Oberland, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/665124161"
+  ],
+  "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9,en;q=0.6"
   },
-  "pistes": {
-   "rows": ".facilities-item",
-   "name": [
-    ".facilities-item__title",
-    "text"
-   ],
-   "status": [
-    "span.facilities-item__state-icon + div",
-    "text"
-   ],
-   "context": {
-    "within": ".accordion-collapse",
-    "selector": ".accordion-header",
-    "contains": "Pisten"
-   },
-   "open": [
-    "Offen"
-   ],
-   "closed": [
-    "Geschlossen",
-    "Ausserbetrieb",
-    "Betriebsferien",
-    "Ruhetag"
-   ],
-   "unknown": [
-    "In Vorbereitung"
-   ]
-  }
- },
- "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)",
- "notes": "Adelboden-Lenk (Berner Oberland): Die Betreiberseite /de/Service/Anlagen-Pisten ist serverseitig gerendert und führt fünf Accordions der Teilgebiete, jeweils mit Kopfzählern 'Bahnen x/y geöffnet' und 'Pisten x/y geöffnet'. Die Zeilen sind .facilities-item mit .facilities-item__title und Status-Text neben dem Icon (Offen/Geschlossen/Ausserbetrieb/Betriebsferien/Ruhetag/In Vorbereitung); die Zuordnung Lift/Piste erfolgt über den vorangehenden Accordion-Header (Bahnen vs. Pisten), nicht über ein Klassenmerkmal. Summe: 55 Bahnen (21+12+8+10+4) und 113 Pisten (61+18+11+19+4); Fun-Anlagen, Schlittelwege, Wanderwege, Restaurants und Langlauf werden nicht gelesen. Queue way/665124161 (landuse=winter_sports, name Adelboden - Lenk) zählt 17 OSM-Objekte; der Betreiber führt 55 Bahnen im ganzen Gebiet. Stand 14.12.2026: 21 von 55 Bahnen und 26 von 113 Pisten offen. zero_open_ok."
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".facilities-item",
+      "name": [
+        ".facilities-item__title",
+        "text"
+      ],
+      "status": [
+        "span.facilities-item__state-icon + div",
+        "text"
+      ],
+      "context": {
+        "within": ".accordion-collapse",
+        "selector": ".accordion-header",
+        "contains": "Bahnen"
+      },
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen",
+        "Ausserbetrieb",
+        "Betriebsferien",
+        "Ruhetag"
+      ],
+      "unknown": [
+        "In Vorbereitung"
+      ],
+      "expand": {
+        "Oey - Bergläger": [
+          "Oey-Bergläger"
+        ],
+        "Bergläger - Sillerenbühl": [
+          "Bergläger-Sillerenbühl"
+        ],
+        "Geils - Hahnenmoos": [
+          "Geils-Hahnenmoos"
+        ],
+        "Aebi - Sillerenbühl": [
+          "Aebi-Sillerenbühl"
+        ],
+        "Boden - Chuenisbärgli": [
+          "Boden-Chuenisbärgli"
+        ],
+        "Geils - Lavey": [
+          "Geils-Lavey"
+        ],
+        "Geils - Luegli": [
+          "Geils-Luegli"
+        ],
+        "Höchsthorn": [
+          "Bergläger - Höchsthorn"
+        ],
+        "Metschstand": [
+          "Metschmaad - Metschstand"
+        ],
+        "Kleinskilift Lurnigegge": [
+          "Lurnigegge"
+        ]
+      },
+      "skip": "^(?:Förderband\\ Bühlberg|Förderband\\ Geils|Förderbänder\\ Swiss\\ Snow\\ Kids\\ Village|Gedecktes\\ Förderband\\ Kinderland\\ Stoss|Kinderparadieslifte\\ Elsigenalp|Kleinskilift|Ponylift|Verbindungslift\\ /\\ Kinderlift\\ Elsigenalp|Zauberteppich|Zubringer|Übungslift\\ Geils\\ I|Übungslift\\ Geils\\ II)$"
+    },
+    "pistes": {
+      "rows": ".facilities-item",
+      "name": [
+        ".facilities-item__title",
+        "text"
+      ],
+      "status": [
+        "span.facilities-item__state-icon + div",
+        "text"
+      ],
+      "context": {
+        "within": ".accordion-collapse",
+        "selector": ".accordion-header",
+        "contains": "Pisten"
+      },
+      "open": [
+        "Offen"
+      ],
+      "closed": [
+        "Geschlossen",
+        "Ausserbetrieb",
+        "Betriebsferien",
+        "Ruhetag"
+      ],
+      "unknown": [
+        "In Vorbereitung"
+      ],
+      "expand": {
+        "Lavey Schwarz, Nr. 51": [
+          "Lavey Schwarz"
+        ],
+        "Sillerenbühl -Bergläger, Nr. 56a": [
+          "Sillerenbühl - Bergläger"
+        ],
+        "Sandige Boden - Aebi, Nr. 63b": [
+          "Sillerenbühl - Sandige Boden - Aebi"
+        ],
+        "Waxhüsi, Nr. 64": [
+          "Wachshüsi"
+        ],
+        "Bergläger - Rehärti, Nr. 61": [
+          "Bergläger - Rehärti"
+        ],
+        "Brenggen, Nr. 31": [
+          "Brenggen - Bühlbergpiste"
+        ],
+        "Brenggen - Hahnenmoosläger, Nr. 47": [
+          "Brenggen - Hahnenmoosläger"
+        ],
+        "Bühlberg Nord, Nr. 36": [
+          "Bühlberg Nord"
+        ],
+        "Chuenis - Bergläger, Nr. 85": [
+          "Chuenis - Bergläger"
+        ],
+        "Chuenis-Bode, Nr. 82": [
+          "Chuenis - Bode"
+        ],
+        "Geils - Bergläger, Nr. 46": [
+          "Geils - Bergläger"
+        ],
+        "Guetfläck, Nr. 20": [
+          "Guetfläck"
+        ],
+        "Metschberg, Nr. 21": [
+          "Metschberg - Guetfläck"
+        ],
+        "Hahnenmoos - Geils, Nr. 48": [
+          "Hahnenmoos - Geils"
+        ],
+        "Laveygrat-Bühlberg, Nr. 37": [
+          "Laveygrat Bühlberg"
+        ],
+        "Metsch - Bühlberg, Nr. 33": [
+          "Metsch - Bühlberg"
+        ],
+        "Metschmaad - Metsch, Nr. 27": [
+          "Metschmaad - Metsch"
+        ],
+        "Sillerenbühl - Geils, Nr. 60": [
+          "Sillerenbühl - Geils"
+        ],
+        "Sonnenhang, Nr. 25": [
+          "Sonnenhang"
+        ],
+        "Chuenis-Chäle, Nr. 81": [
+          "Chuenis - Chäle"
+        ],
+        "Chummi, Nr. 42": [
+          "Chummi"
+        ],
+        "FIS, Nr. 26": [
+          "FIS"
+        ],
+        "Höchst-Chuenis, Nr. 84": [
+          "Höchst - Chuenis"
+        ],
+        "Juskila, Nr. 39": [
+          "Juskila"
+        ],
+        "Lavey - Hahnenmoos, Nr. 49": [
+          "Lavey - Hahnenmoos"
+        ],
+        "Rehbockpiste, Nr. 65a": [
+          "Rehbockpiste"
+        ],
+        "Sillerenbühl - Aebi, Nr. 67": [
+          "Sillerenbühl - Aebi"
+        ],
+        "Stand - Hahnenmoosgraben, Nr. 52": [
+          "Stand - Hahnenmoosgraben"
+        ],
+        "Stand - sandige Boden, Nr. 58": [
+          "Stand - Sandige Boden"
+        ],
+        "Täli, Nr. 59": [
+          "Täli"
+        ],
+        "Klusi, Nr. 40": [
+          "Klusi"
+        ],
+        "Lägerpiste, Nr. 50": [
+          "Lägerpiste"
+        ],
+        "Weltcup, Nr. 80": [
+          "Weltcup"
+        ],
+        "Augstchummi, Nr. 57": [
+          "Augstchummi"
+        ],
+        "Brenggen - Bühlbergpiste, Nr. 32": [
+          "Brenggen - Bühlbergpiste"
+        ]
+      }
+    }
+  },
+  "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)",
+  "notes": "Adelboden-Lenk (Berner Oberland): Die Betreiberseite /de/Service/Anlagen-Pisten ist serverseitig gerendert und führt fünf Accordions der Teilgebiete, jeweils mit Kopfzählern 'Bahnen x/y geöffnet' und 'Pisten x/y geöffnet'. Die Zeilen sind .facilities-item mit .facilities-item__title und Status-Text neben dem Icon (Offen/Geschlossen/Ausserbetrieb/Betriebsferien/Ruhetag/In Vorbereitung); die Zuordnung Lift/Piste erfolgt über den vorangehenden Accordion-Header (Bahnen vs. Pisten), nicht über ein Klassenmerkmal. Summe: 55 Bahnen (21+12+8+10+4) und 113 Pisten (61+18+11+19+4); Fun-Anlagen, Schlittelwege, Wanderwege, Restaurants und Langlauf werden nicht gelesen. Queue way/665124161 (landuse=winter_sports, name Adelboden - Lenk) zählt 17 OSM-Objekte; der Betreiber führt 55 Bahnen im ganzen Gebiet. Stand 14.12.2026: 21 von 55 Bahnen und 26 von 113 Pisten offen. zero_open_ok."
 }

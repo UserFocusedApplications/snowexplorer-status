@@ -272,5 +272,210 @@
     }
   ],
   "license": "Grand Massif / Les Carroz live snow report",
-  "notes": "The domain has no single report: grand-massif.com prints one live widget per station and the page itself is a JS shell, so each station's fragment is fetched from its admin-ajax endpoint (action=altimax-infos-live-tracks-infos, station=flaine|morillon|samoens|sixt). That proxy answers station=les-carroz with a server error, so Les Carroz comes from lescarroz.com's own endpoint (POST, action=load_pistes_lumiplan), which uses different markup (TracksInfosSectors-*) and prints the piste colours as the row label; its 'Zones ludiques' list sits under a second heading and is excluded by the context rule, otherwise snowparks and the toboggan run would count as pistes. Status words are the resort's own: Ouvert / Fermé / Prévision, with 'Prévision' (a forecast for the next operating day, shown after closing) kept unknown. Flaine, Morillon, Samoëns and Sixt list their lifts and pistes in lowercase, Les Carroz in capitals — that is the operator's spelling, left as printed."
+  "notes": "The domain has no single report: grand-massif.com prints one live widget per station and the page itself is a JS shell, so each station's fragment is fetched from its admin-ajax endpoint (action=altimax-infos-live-tracks-infos, station=flaine|morillon|samoens|sixt). That proxy answers station=les-carroz with a server error, so Les Carroz comes from lescarroz.com's own endpoint (POST, action=load_pistes_lumiplan), which uses different markup (TracksInfosSectors-*) and prints the piste colours as the row label; its 'Zones ludiques' list sits under a second heading and is excluded by the context rule, otherwise snowparks and the toboggan run would count as pistes. Status words are the resort's own: Ouvert / Fermé / Prévision, with 'Prévision' (a forecast for the next operating day, shown after closing) kept unknown. Flaine, Morillon, Samoëns and Sixt list their lifts and pistes in lowercase, Les Carroz in capitals — that is the operator's spelling, left as printed.",
+  "extract": {
+    "lifts": {
+      "expand": {
+        "tc aup de veran": [
+          "Aup de Véran"
+        ],
+        "ts lindars": [
+          "Lindars Nord"
+        ],
+        "tk aujon": [
+          "Aujon"
+        ],
+        "tk grand grenier": [
+          "Grand Grenier"
+        ],
+        "tk lapiaz": [
+          "Lapiaz"
+        ],
+        "tapis michalet": [
+          "Michalet"
+        ],
+        "tapis pre": [
+          "Pré"
+        ],
+        "tk gers": [
+          "Gers"
+        ],
+        "tsd de vernant": [
+          "Vernant"
+        ],
+        "tsd du lac": [
+          "Lac"
+        ],
+        "ts corbalanche": [
+          "Corbalanche"
+        ],
+        "tc des grandes platieres": [
+          "Grandes Platières"
+        ],
+        "tsd tete des verds": [
+          "Tête des Verds"
+        ],
+        "ts desert blanc": [
+          "Désert Blanc"
+        ],
+        "ts diamant noir": [
+          "Diamant Noir"
+        ],
+        "tk balacha": [
+          "Ballacha"
+        ],
+        "telebenne": [
+          "Télébenne de Flaine Supérieur"
+        ],
+        "tsd grands vans": [
+          "Grand Vans"
+        ],
+        "ts gerats": [
+          "Gérats"
+        ],
+        "tk la foret": [
+          "Forêt"
+        ],
+        "tk veret": [
+          "Véret"
+        ],
+        "tapis bissac": [
+          "Bissac"
+        ],
+        "TSD MOLLIETS": [
+          "Molliets"
+        ],
+        "TSD TETE DES SAIX": [
+          "Tête des Saix"
+        ],
+        "TK OASIS": [
+          "Oasis"
+        ],
+        "TC KEDEUZE": [
+          "Kédeuze"
+        ],
+        "TSD GRON": [
+          "Gron"
+        ],
+        "TS PLEIN SOLEIL": [
+          "Plein Soleil"
+        ],
+        "TK CRETES": [
+          "Crêtes"
+        ],
+        "TK PLAN MOULIN": [
+          "Plan Moulin"
+        ],
+        "TAPIS FIGARO": [
+          "Figaro"
+        ],
+        "tc morillon": [
+          "Morillon"
+        ],
+        "tsd coulouvrier": [
+          "Coulouvrier"
+        ],
+        "tsd sairon": [
+          "Sairon"
+        ],
+        "ts bergin": [
+          "Bergin"
+        ],
+        "ts biollaires": [
+          "Biollaires"
+        ],
+        "ts esserts": [
+          "Esserts"
+        ],
+        "teledebutant": [
+          "Télédébutants"
+        ],
+        "tk vieille": [
+          "Vieille"
+        ],
+        "tc grand massif express": [
+          "Grand Massif Express"
+        ],
+        "tc vercland": [
+          "Vercland"
+        ],
+        "ts damoiseaux": [
+          "Damoiseaux"
+        ],
+        "ts demoiselles": [
+          "Demoiselles"
+        ],
+        "tk babuches": [
+          "Babuches"
+        ],
+        "tk chateau": [
+          "Château"
+        ],
+        "tk pendants": [
+          "Pendants"
+        ],
+        "tk plateau": [
+          "Plateau"
+        ],
+        "tk soleil": [
+          "Soleil"
+        ],
+        "tapis oratoire": [
+          "Oratoire"
+        ],
+        "tsd chariande express": [
+          "Chariande Express"
+        ],
+        "ts chariande 2": [
+          "Chariande 2"
+        ],
+        "tk balme": [
+          "Balme"
+        ],
+        "tk cascades": [
+          "Cascades"
+        ],
+        "tk feulatiere": [
+          "Feulatiere"
+        ],
+        "tk fontaines": [
+          "Fontaines"
+        ]
+      }
+    },
+    "pistes": {
+      "expand": {
+        "mephisto inf.": [
+          "Méphisto"
+        ],
+        "trav.diamant noir": [
+          "Traversée Diamant Noir"
+        ],
+        "mephisto sup.": [
+          "Méphisto supérieure"
+        ],
+        "PERCE NEIGE": [
+          "Perce-neige"
+        ],
+        "ARETE": [
+          "L'Arête"
+        ],
+        "FORESTIERE": [
+          "La Forestière"
+        ],
+        "VEROCES": [
+          "Véroce"
+        ],
+        "sept freres": [
+          "Les 7 Frères"
+        ],
+        "l'ecureuil": [
+          "Écureuil"
+        ],
+        "fontaines": [
+          "Fontaine"
+        ]
+      }
+    }
+  }
 }

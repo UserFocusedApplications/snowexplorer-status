@@ -4,28 +4,236 @@
   "scope": "Colorado, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/531009608"],
+  "osmIDs": [
+    "way/531009608"
+  ],
   "url": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
   "kind": "browser",
   "scroll": true,
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "lifts": {
       "rows": ".liftStatus__lifts__row",
-      "name": [".liftStatus__lifts__row__title", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "kind": [".sr-only", "text"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Arrow Bahn Express": [
+          "Arrow Bahn Express Lift"
+        ],
+        "Bachelor Gulch Express": [
+          "Bachelor Gulch Express Lift"
+        ],
+        "Lower BC Mtn Express": [
+          "Lower Beaver Creek Mountain Express Lift"
+        ],
+        "Upper BC Mtn Express": [
+          "Upper Beaver Creek Mountain Express Lift"
+        ],
+        "Centennial Express: Chair 6": [
+          "Centennial Express Lift"
+        ],
+        "Cinch Express": [
+          "Cinch Express Lift"
+        ],
+        "Red Buffalo Express": [
+          "Red Buffalo Express Lift"
+        ],
+        "Birds of Prey Express": [
+          "Birds of Prey Express Lift"
+        ],
+        "Grouse Mountain Express": [
+          "Grouse Mountain Express Lift"
+        ],
+        "Larkspur Express": [
+          "Larkspur Express Lift"
+        ],
+        "McCoy Park Express": [
+          "Mccoy Park Express Lift"
+        ],
+        "Rose Bowl Express": [
+          "Rose Bowl Express Lift"
+        ],
+        "Strawberry Park Express": [
+          "Strawberry Park Express Lift"
+        ]
+      }
     },
     "pistes": {
       "rows": ".trailStatus__trails__row",
-      "name": [".trailStatus__trails__row--name", "text"],
-      "status": ["[class*='icon-status-']", "@class"],
-      "open": ["icon-status-open"],
-      "closed": ["icon-status-closed"],
-      "unknown": ["icon-status-hold", "icon-status-scheduled"]
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ],
+      "unknown": [
+        "icon-status-hold",
+        "icon-status-scheduled"
+      ],
+      "expand": {
+        "Little Brave Lower": [
+          "Little Brave"
+        ],
+        "Piece O' Cake": [
+          "Piece O'Cake"
+        ],
+        "Stirrup": [
+          "Lower Stirrup"
+        ],
+        "Cross Bow": [
+          "Crossbow"
+        ],
+        "Intertwine - Upper": [
+          "Intertwine"
+        ],
+        "Cabin Fever Lower": [
+          "Cabin Fever"
+        ],
+        "Gunder's Lower": [
+          "Gunders"
+        ],
+        "Sourdough’s Slide": [
+          "Sourdough's Slide"
+        ],
+        "Leav the Beav": [
+          "Leave the Beav"
+        ],
+        "Dally - Lower": [
+          "Dally"
+        ],
+        "Barrel Stave": [
+          "Barrell Stave"
+        ],
+        "Centennial - Flats": [
+          "Centennial"
+        ],
+        "Harrier - Upper": [
+          "Harrier-Upper"
+        ],
+        "Lower Latigo": [
+          "Latigo-Lower"
+        ],
+        "Upper Latigo": [
+          "Latigo-Upper"
+        ],
+        "Centennial - Willy's Face": [
+          "Centennial (Willy's Face)"
+        ],
+        "Fools Gold": [
+          "Fool's Gold"
+        ],
+        "Gary’s": [
+          "Gary's"
+        ],
+        "Harrier - Lower": [
+          "Harrier-Lower"
+        ],
+        "Sheephorn - Upper": [
+          "Sheephorn-Upper"
+        ],
+        "Sheephorn - Escape": [
+          "Sheephorn Escape"
+        ],
+        "Gosawk Connector": [
+          "Goshawk Connector"
+        ],
+        "Golden Eagle - Lower": [
+          "Golden Eagle-Lower"
+        ],
+        "Goshawk Lower": [
+          "Goshawk-Lower"
+        ],
+        "Goshawk Upper": [
+          "Goshawk-Upper"
+        ],
+        "Kestrel Lower": [
+          "Kestral"
+        ],
+        "Golden Eagle - Upper": [
+          "Golden Eagle-Upper"
+        ],
+        "Middle Golden Eagle": [
+          "Golden Eagle-Middle"
+        ],
+        "Peregrine - Lower": [
+          "Peregrine"
+        ],
+        "Raven Ridge - Lower": [
+          "Raven Ridge"
+        ],
+        "BC Expressway - Lower": [
+          "Beaver Creek Mountain Expressway"
+        ],
+        "Primrose- BG to AH": [
+          "Primrose"
+        ],
+        "Blue Bell": [
+          "Bluebell"
+        ],
+        "Larkspur - Lower": [
+          "Larkspur Bowl"
+        ],
+        "Creekside": [
+          "Creekside Skiway"
+        ],
+        "Homefire": [
+          "Home Fire"
+        ],
+        "Pines/Chateau": [
+          "Borders Pines Chateau Skiway"
+        ],
+        "Rhubarb": [
+          "Rihubarb Skiway"
+        ],
+        "Ridgepoint": [
+          "Ridgepoint Skiway"
+        ],
+        "Saddleridge Skiway": [
+          "Saddleridge Way"
+        ],
+        "Wampum": [
+          "Wampum Skiway"
+        ],
+        "C - Prime": [
+          "C Prime"
+        ],
+        "President Ford's - Lower": [
+          "President Ford's"
+        ],
+        "Stacker - Lower": [
+          "Stacker"
+        ]
+      }
     }
   },
   "license": "Beaver Creek Resort lift and terrain status",

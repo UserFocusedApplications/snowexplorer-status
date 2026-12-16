@@ -36,7 +36,15 @@
         "on hold",
         "not operating"
       ],
-      "skip": "^(lifts?|status)$"
+      "skip": "^(lifts?|status)$",
+      "expand": {
+        "Timberline": [
+          "Timberline Quad"
+        ],
+        "Vista": [
+          "Vista Quad"
+        ]
+      }
     },
     "pistes": {
       "rows": "article.SnowReport-Trail",
@@ -58,7 +66,21 @@
         "not operating"
       ],
       "skip": "^(trails?|status)$",
-      "kind": []
+      "kind": [],
+      "expand": {
+        "Mousehole": [
+          "Mouse Hole"
+        ],
+        "Show Off - Lower": [
+          "Lower Show Off"
+        ],
+        "Show Off - Upper": [
+          "Upper Show Off"
+        ],
+        "Lower Bently": [
+          "Lower Bentley"
+        ]
+      }
     }
   }
 }

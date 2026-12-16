@@ -1,35 +1,40 @@
 {
- "id": "nax-mont-noble",
- "name": "Nax - Mont Noble",
- "osmIDs": [
-  "relation/9195449"
- ],
- "url": "https://naxmontnoble.ch/",
- "kind": "html",
- "headers": {
-  "Accept-Language": "de,en;q=0.8"
- },
- "extract": {
-  "lifts": {
-   "name": [
-    "td:nth-of-type(3)",
-    "text",
-    "(\\w.*)$"
-   ],
-   "status": [
-    "td:nth-of-type(4)",
-    "text"
-   ],
-   "open": [
-    "Ouvert"
-   ],
-   "closed": [
-    "Fermé"
-   ],
-   "rows": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > table tr"
-  }
- },
- "zero_open_ok": true,
- "license": "Nax - Mont Noble — Betreiberbericht (automatisch erkannte Tabelle)",
- "notes": "Automatisch erkannt aus https://naxmontnoble.ch/ (Domain per DNS-Raten gefunden). 4 Statuszeilen, 3 Namensüberdeckung mit OSM."
+  "id": "nax-mont-noble",
+  "name": "Nax - Mont Noble",
+  "osmIDs": [
+    "relation/9195449"
+  ],
+  "url": "https://naxmontnoble.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "name": [
+        "td:nth-of-type(3)",
+        "text",
+        "(\\w.*)$"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "rows": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > table tr",
+      "expand": {
+        "La Dzorniva": [
+          "Dzorniva"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Nax - Mont Noble — Betreiberbericht (automatisch erkannte Tabelle)",
+  "notes": "Automatisch erkannt aus https://naxmontnoble.ch/ (Domain per DNS-Raten gefunden). 4 Statuszeilen, 3 Namensüberdeckung mit OSM."
 }

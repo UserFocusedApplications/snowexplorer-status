@@ -4,10 +4,14 @@
   "scope": "Utah, USA",
   "country": "us",
   "timezone": "America/Denver",
-  "osmIDs": ["way/682241434"],
+  "osmIDs": [
+    "way/682241434"
+  ],
   "url": "https://mtnpowder.com/feed/v3.json?bearer_token=8zk0rB6eD5vUFSnE3svXQaj2JlVyp0Nhi2m3SbwJCUQ&resortId[]=49",
   "kind": "json",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "extract": {
     "updated": "LastUpdate",
     "lifts": {
@@ -15,18 +19,136 @@
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "LiftType",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ],
+      "expand": {
+        "East Village Gondola": [
+          "East Village Gondola I",
+          "East Village Gondola II"
+        ]
+      }
     },
     "pistes": {
       "root": "Resorts.0.MountainAreas[*].Trails",
       "name": "Name",
       "status": "StatusEnglish",
       "kind": "Difficulty",
-      "open": ["open"],
-      "closed": ["closed"],
-      "unknown": ["delayed", "on hold", "hold", "scheduled", "pending", "opening soon"]
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "delayed",
+        "on hold",
+        "hold",
+        "scheduled",
+        "pending",
+        "opening soon"
+      ],
+      "expand": {
+        "Kebob": [
+          "Kabob"
+        ],
+        "McHenry (Lower)": [
+          "McHenry"
+        ],
+        "Miners Delight": [
+          "Miner's Delight"
+        ],
+        "Northern Light (Lower)": [
+          "Northern Light"
+        ],
+        "Lake Shore": [
+          "Lakeshore"
+        ],
+        "Magnet (Lower)": [
+          "Magnet"
+        ],
+        "Bluebell": [
+          "Blue Bell"
+        ],
+        "Guardsman Glade": [
+          "Guardsman Glades"
+        ],
+        "Lily (Lower)": [
+          "Lily"
+        ],
+        "Ontario (Lower)": [
+          "Ontario"
+        ],
+        "Silver Buck (Lower)": [
+          "Silver Buck"
+        ],
+        "Age of Reason (Lower)": [
+          "Age of Reason"
+        ],
+        "Carbenite (Lower)": [
+          "Carbenite"
+        ],
+        "Catch All (Lower)": [
+          "Catch All"
+        ],
+        "Clipper (Lower)": [
+          "Clipper"
+        ],
+        "Green Monster (Lower)": [
+          "Green Monster"
+        ],
+        "Nondescript": [
+          "Non-Descript"
+        ],
+        "Persistance": [
+          "Persistence"
+        ],
+        "Trilby": [
+          "Trillby"
+        ],
+        "Niagara": [
+          "Niagra"
+        ],
+        "Daly Chutes": [
+          "Daly Chute 1",
+          "Daly Chute 2",
+          "Daly Chute 3",
+          "Daly Chute 4",
+          "Daly Chute 5",
+          "Daly Chute 6",
+          "Daly Chute 7",
+          "Daly Chute 8"
+        ],
+        "Supreme (Lower)": [
+          "Supreme"
+        ],
+        "Deer Hollow (Lower)": [
+          "Deer Hollow"
+        ],
+        "Big Stick (Lower)": [
+          "Big Stick"
+        ],
+        "Little Bell": [
+          "Little Bdll"
+        ],
+        "Little Stick (Lower)": [
+          "Little Stick"
+        ],
+        "Hill Yeah (Lower)": [
+          "Hill Yeah"
+        ]
+      }
     }
   },
   "license": "Deer Valley Resort's own Mountain Report (mtnpowder feed)",

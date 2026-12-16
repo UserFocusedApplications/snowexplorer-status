@@ -11,8 +11,8 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T13:37:24+00:00",
-  "validUntil": "2026-12-23T13:37:24+00:00",
+  "fetchedAt": "2026-12-16T20:34:19+00:00",
+  "validUntil": "2026-12-23T20:34:19+00:00",
   "source": {
     "name": "Stuhleck - Semmering",
     "url": "https://www.stuhleck.at/de/skiregion/aktuell/sesselbahnen-and-lifte",
@@ -20,15 +20,15 @@
     "license": "Bergbahnen Stuhleck GmbH — Lift- und Pistenstatus (eigener Live-Bericht auf stuhleck.at)"
   },
   "counts": {
-    "open": 5,
+    "open": 6,
     "closed": 6,
     "unknown": 0,
-    "total": 11
+    "total": 12
   },
   "lifts": [
     {
       "id": "stuhleck-semmering-0",
-      "name": "A – Stuhleckbahn",
+      "name": "Stuhleckbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "stuhleck-semmering-1",
-      "name": "B – Promibahn",
+      "name": "Promibahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "stuhleck-semmering-2",
-      "name": "C – Steinbachalmbahn",
+      "name": "Steinbachalmbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "stuhleck-semmering-3",
-      "name": "D – Weißenelfbahn",
+      "name": "Weißenelfbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "stuhleck-semmering-4",
-      "name": "E – Sonnenlift",
+      "name": "Sonnenlift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "stuhleck-semmering-5",
-      "name": "F – Schieferwiese I+II",
+      "name": "Schieferwiesenlift I",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,15 +76,15 @@
     },
     {
       "id": "stuhleck-semmering-6",
-      "name": "G – Familienlift",
-      "status": "closed",
+      "name": "Schieferwiesenlift II",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "stuhleck-semmering-7",
-      "name": "H – Minilift",
+      "name": "Familienlift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "stuhleck-semmering-8",
-      "name": "K – Verbindungslift Sonnenlift",
+      "name": "Minilift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "stuhleck-semmering-9",
-      "name": "L – Skischullift",
+      "name": "Verbindungslift Sonnenlift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -108,7 +108,15 @@
     },
     {
       "id": "stuhleck-semmering-10",
-      "name": "M – Tellerlift",
+      "name": "Skischullift",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "stuhleck-semmering-11",
+      "name": "Tellerlift",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -124,63 +132,63 @@
   "pistes": [
     {
       "id": "stuhleck-semmering-p0",
-      "name": "1 – Stuhleck-Abfahrt",
+      "name": "Stuhleck Abfahrt",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p1",
-      "name": "1a – Familienabfahrt",
+      "name": "Familienabfahrt",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p2",
-      "name": "1b – Stuhleck-Abfahrt-Standard",
+      "name": "Stuhleckabfahrt Standard",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p3",
-      "name": "1b – Stuhleck-Abfahrt-Standard",
+      "name": "Stuhleckabfahrt Standard",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p4",
-      "name": "1c – Skiweg-Rodelbahn",
+      "name": "Skiweg-Rodelbahn",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p5",
-      "name": "2 – Schieferwiese",
+      "name": "Schieferwiese",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p6",
-      "name": "3 – FIS-Abfahrt-Kaltenbach",
+      "name": "FIS - Abfahrt - Kaltenbach",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p7",
-      "name": "3a – Promi-Abfahrt",
+      "name": "Promi - Abfahrt",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p8",
-      "name": "3b – Promi-Skiweg",
+      "name": "Promi - Skiweg",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
@@ -194,14 +202,14 @@
     },
     {
       "id": "stuhleck-semmering-p10",
-      "name": "5 – Familienlift-Abfahrt",
+      "name": "Familienlift - Abfahrt",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p11",
-      "name": "6 – Minilift-Abfahrt",
+      "name": "Minilift - Abfahrt",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
@@ -215,21 +223,21 @@
     },
     {
       "id": "stuhleck-semmering-p13",
-      "name": "8 – Verbindung Schieferwiese - Sonnenlift - Promibahn",
+      "name": "Verbindung Schieferwiese - Sonnenlift - Promibahn",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p14",
-      "name": "9 – Verbindung Promibahn bis Familienlift",
+      "name": "Verbindung Promibahn - Familienlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p15",
-      "name": "10 – Ganzeben-Abfahrt",
+      "name": "Ganzeben - Abfahrt",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
@@ -243,14 +251,14 @@
     },
     {
       "id": "stuhleck-semmering-p17",
-      "name": "11 – Alm-Abfahrt",
+      "name": "Alm - Abfahrt",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "stuhleck-semmering-p18",
-      "name": "12 – Weißenelf-Abfahrt",
+      "name": "Weißenelf - Abfahrt",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null

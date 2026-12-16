@@ -4,29 +4,92 @@
   "scope": "Westford, Massachusetts, USA",
   "country": "us",
   "timezone": "America/New_York",
-  "osmIDs": ["way/215697985"],
+  "osmIDs": [
+    "way/215697985"
+  ],
   "url": "https://skinashoba.com/snow_report/",
   "kind": "html",
-  "headers": { "Accept-Language": "en-US,en;q=0.9" },
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
   "zero_open_ok": true,
   "extract": {
     "lifts": {
       "rows": "table:has(td:-soup-contains(\"Lift Name\")) tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(3)", "text"],
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "TBD", "N/A"],
-      "skip": "^(Lift Name|Type|Status)$"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "Scheduled",
+        "On Hold",
+        "Opening Soon",
+        "Delayed",
+        "TBD",
+        "N/A"
+      ],
+      "skip": "^(Lift Name|Type|Status)$",
+      "expand": {
+        "Chief": [
+          "Chief Triple"
+        ],
+        "Wardance": [
+          "Wardance Triple"
+        ],
+        "Sundance": [
+          "Sundance Triple"
+        ],
+        "Snowdance": [
+          "Snowdance Double"
+        ],
+        "Pow Wow": [
+          "Pow"
+        ],
+        "Lil’ Hawk": [
+          "Lil' Hawk"
+        ]
+      }
     },
     "pistes": {
       "rows": "table:has(td:-soup-contains(\"Trail Name\")) tr",
-      "name": ["td:nth-child(1)", "text"],
-      "status": ["td:nth-child(3)", "text"],
-      "open": ["OPEN"],
-      "closed": ["CLOSED"],
-      "unknown": ["Scheduled", "On Hold", "Opening Soon", "Delayed", "TBD", "N/A"],
-      "skip": "^(Trail Name|Skill Level|Status)$"
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "Scheduled",
+        "On Hold",
+        "Opening Soon",
+        "Delayed",
+        "TBD",
+        "N/A"
+      ],
+      "skip": "^(Trail Name|Skill Level|Status)$",
+      "expand": {
+        "Dog Leg": [
+          "Dogleg"
+        ]
+      }
     }
   },
   "license": "Nashoba Valley Ski Area — Snow Report (skinashoba.com)",

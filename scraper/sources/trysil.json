@@ -4,10 +4,14 @@
   "scope": "Innlandet, Norwegen",
   "country": "no",
   "timezone": "Europe/Oslo",
-  "osmIDs": ["way/1210019615"],
+  "osmIDs": [
+    "way/1210019615"
+  ],
   "url": "https://www.skistar.com/no/vare-skisteder/trysil/vinter-i-trysil/var-og-bakker/",
   "kind": "parts",
-  "headers": { "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5" },
+  "headers": {
+    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en;q=0.5"
+  },
   "parts": [
     {
       "kind": "html",
@@ -29,19 +33,129 @@
   "extract": {
     "lifts": {
       "rows": ".lpvliftlistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item",
-      "name": [".c-lpv-list__item-name", "text"],
-      "status": [".c-lpv-list__item-status", "text"],
-      "open": ["åpen", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        ".c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        ".c-lpv-list__item-status",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "Hygglo": [
+          "Hyggloheisene"
+        ],
+        "Fryvil": [
+          "T4 Fryvil"
+        ],
+        "Tussi": [
+          "T5 Tussi"
+        ],
+        "Skihytta Ekspress": [
+          "S1 Skihytta Ekspress"
+        ],
+        "Tolver´n": [
+          "S4 Tolver'n"
+        ],
+        "Oletrekket": [
+          "S6 Oletrekket"
+        ],
+        "Valleheisen": [
+          "S3 Valleheisen"
+        ],
+        "Håvitrekket": [
+          "S7 Håvitrekket"
+        ],
+        "Rullebånd Skihytta Ekspress": [
+          "Skihytta Express bånd"
+        ],
+        "Toppekspressen": [
+          "F2 Toppekspressen"
+        ],
+        "Brynbekken": [
+          "F1 Brynebekken"
+        ],
+        "Stormyra 2": [
+          "F7 Stormyra II"
+        ],
+        "Stormyra": [
+          "F8 Stormyra"
+        ],
+        "Familietrekket": [
+          "F12 Familietrekket"
+        ],
+        "Kanken": [
+          "F3 Kanken"
+        ],
+        "Skarven": [
+          "F5 Skarven"
+        ],
+        "Hytteheis": [
+          "F6 Hytteheis I"
+        ],
+        "Stjerna": [
+          "F9 Stjerna"
+        ],
+        "Smotten": [
+          "F10 Smotten"
+        ],
+        "Isiz": [
+          "F11 Isiz"
+        ],
+        "Myrsnipa": [
+          "F13 Myrsnipa"
+        ],
+        "Høgekspressen": [
+          "H1 Høgekspressen"
+        ],
+        "Høgegga": [
+          "H2 Høgegga"
+        ]
+      }
     },
     "pistes": {
       "rows": ".lpvslopelistblock .c-lpv-list__group:not(:has(.c-lpv-list__group-toggle--deviation)) .c-lpv-list__items > li.c-lpv-list__item:has(.c-lpv__slope-icon--green, .c-lpv__slope-icon--blue, .c-lpv__slope-icon--red, .c-lpv__slope-icon--black)",
-      "name": [".c-lpv-list__item-name", "text"],
-      "status": [".c-lpv-list__item-status", "text"],
-      "open": ["åpen", "open"],
-      "closed": ["stengt", "closed"],
-      "unknown": ["åpner", "forventet", "planlagt", "kommende"]
+      "name": [
+        ".c-lpv-list__item-name",
+        "text"
+      ],
+      "status": [
+        ".c-lpv-list__item-status",
+        "text"
+      ],
+      "open": [
+        "åpen",
+        "open"
+      ],
+      "closed": [
+        "stengt",
+        "closed"
+      ],
+      "unknown": [
+        "åpner",
+        "forventet",
+        "planlagt",
+        "kommende"
+      ],
+      "expand": {
+        "Ekspert´n": [
+          "Ekspert'n"
+        ]
+      }
     }
   },
   "license": "SkiStar Trysil live status (skistar.com)",

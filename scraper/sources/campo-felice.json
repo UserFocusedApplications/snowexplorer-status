@@ -4,27 +4,104 @@
   "scope": "Abruzzo, Italien — Campo Felice / Rocca di Cambio (AQ), Altopiano delle Rocche",
   "country": "it",
   "timezone": "Europe/Rome",
-  "osmIDs": ["way/1577880839"],
+  "osmIDs": [
+    "way/1577880839"
+  ],
   "url": "https://campofelice.it/ita/impianti.php",
   "pistes_url": "https://campofelice.it/ita/piste.php",
   "kind": "html",
-  "headers": { "Accept-Language": "it,en;q=0.8" },
+  "headers": {
+    "Accept-Language": "it,en;q=0.8"
+  },
   "extract": {
     "lifts": {
       "rows": "table#table tbody tr",
-      "name": ["td.impianto", "text"],
-      "status": ["td.stato .button", "text"],
-      "open": ["aperta", "aperto", "in funzione", "funzionante"],
-      "closed": ["chiusa", "chiuso"],
-      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+      "name": [
+        "td.impianto",
+        "text"
+      ],
+      "status": [
+        "td.stato .button",
+        "text"
+      ],
+      "open": [
+        "aperta",
+        "aperto",
+        "in funzione",
+        "funzionante"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "in preparazione",
+        "prevista",
+        "da definire"
+      ],
+      "expand": {
+        "Seggiovia Brecciara": [
+          "Brecciara"
+        ],
+        "Seggiovia Monterotondo": [
+          "Monte Rotondo"
+        ],
+        "Seggiovia Campo Felice": [
+          "Campo Felice"
+        ],
+        "Seggiovia Cisterna": [
+          "Cisterna"
+        ],
+        "Seggiovia Nibbio": [
+          "Nibbio"
+        ],
+        "Seggiovia Scuola": [
+          "Scuola"
+        ],
+        "Seggiovia Cerchiare": [
+          "Cerchiare"
+        ],
+        "Seggiovia Colle Sinistro": [
+          "Colle Sinistro"
+        ],
+        "Seggiovia Colle Destro": [
+          "Colle Destro"
+        ],
+        "Skilift Snow Park": [
+          "Snow Park"
+        ],
+        "Tappeto Snow Tubing": [
+          "Snow Tubing"
+        ]
+      }
     },
     "pistes": {
       "rows": "table.w-auto tbody tr",
-      "name": ["td.pista", "text"],
-      "status": ["td.stato .button", "text"],
-      "open": ["aperta", "aperto", "in funzione", "funzionante"],
-      "closed": ["chiusa", "chiuso"],
-      "unknown": ["in apertura", "in preparazione", "prevista", "da definire"]
+      "name": [
+        "td.pista",
+        "text"
+      ],
+      "status": [
+        "td.stato .button",
+        "text"
+      ],
+      "open": [
+        "aperta",
+        "aperto",
+        "in funzione",
+        "funzionante"
+      ],
+      "closed": [
+        "chiusa",
+        "chiuso"
+      ],
+      "unknown": [
+        "in apertura",
+        "in preparazione",
+        "prevista",
+        "da definire"
+      ]
     }
   },
   "engine_needs": [
