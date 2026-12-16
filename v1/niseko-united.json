@@ -11,8 +11,8 @@
   "timezone": "Asia/Tokyo",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T20:33:15+00:00",
-  "validUntil": "2026-12-23T20:33:15+00:00",
+  "fetchedAt": "2026-12-16T21:35:18+00:00",
+  "validUntil": "2026-12-23T21:35:18+00:00",
   "source": {
     "name": "Niseko United",
     "url": "https://www.niseko.ne.jp/en/niseko-lift-status/",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 27,
-    "unknown": 0,
+    "closed": 8,
+    "unknown": 19,
     "total": 27
   },
   "lifts": [
     {
       "id": "niseko-united-0",
       "name": "Annupuri Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "niseko-united-2",
       "name": "Jumbo Quad #1",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "niseko-united-3",
       "name": "Jumbo Pair #2",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,7 +77,7 @@
     {
       "id": "niseko-united-6",
       "name": "Niseko Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "niseko-united-7",
       "name": "Upper Village Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "niseko-united-8",
       "name": "Village Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "niseko-united-9",
       "name": "Community Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "niseko-united-10",
       "name": "Banzai Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "niseko-united-14",
       "name": "Ace Gondola - 10 Person",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "niseko-united-15",
       "name": "King Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,7 +157,7 @@
     {
       "id": "niseko-united-16",
       "name": "Ace Family Quad Lift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "niseko-united-17",
       "name": "Ace Quad Lift #3",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "niseko-united-19",
       "name": "King Sixpack Lift #3",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -197,7 +197,7 @@
     {
       "id": "niseko-united-21",
       "name": "King Holiday Pair Lift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "niseko-united-22",
       "name": "Swinging Monkey",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -213,7 +213,7 @@
     {
       "id": "niseko-united-23",
       "name": "HANAZONO シンフォニーゴンドラ",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,7 +221,7 @@
     {
       "id": "niseko-united-24",
       "name": "HANAZONO第1リフトフード付き",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,7 +229,7 @@
     {
       "id": "niseko-united-25",
       "name": "Hanazono 2",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,15 +237,15 @@
     {
       "id": "niseko-united-26",
       "name": "Hanazono 3",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 60,
+    "open": 1,
+    "closed": 61,
     "unknown": 0,
     "total": 62
   },
@@ -611,7 +611,7 @@
       "id": "niseko-united-p51",
       "name": "Juicy Fruit",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

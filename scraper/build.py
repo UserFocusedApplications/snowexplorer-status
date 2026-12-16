@@ -574,12 +574,14 @@ def extract_join(source: dict) -> list[dict]:
         kind = dig_one(item, left_spec.get("kind") or "type")
         if kind is None:
             kind = dig_one(other, right_spec.get("kind") or "type")
+        note = dig_one(other, right_spec.get("note")) if right_spec.get("note") else None
         rows.append(
             {
                 "name": "" if name is None else str(name).strip(),
                 "rawStatus": "" if raw is None else str(raw),
                 "status": "unknown",
                 "kind": None if kind is None else str(kind),
+                "note": note if isinstance(note, str) and note.strip() else None,
             }
         )
     return rows
@@ -632,6 +634,10 @@ def select_rows(rows: list[dict], spec: dict) -> list[dict]:
             spec.get("closed") or [],
             spec.get("unknown"),
         )
+        # "soon" (öffnet morgen) ist jetzt geschlossen, aber der Tripplaner zaehlt
+        # geplante Oeffnungen als verfuegbar — plannedOpen markiert genau das.
+        if spec.get("plannedOpen") and row.get("rawStatus") in spec["plannedOpen"]:
+            row["plannedOpen"] = True
         selected.append(row)
     return selected
 
@@ -1244,6 +1250,8 @@ def build_document(source: dict, lifts: list[dict], pistes: list[dict], stamp: s
             "reportedAt": normalise_timestamp(stamp, zone),
             "region": row.get("region"),
             "liftType": row.get("kind"),
+            **({"statusNote": row["note"]} if row.get("note") else {}),
+            **({"plannedOpen": True} if row.get("plannedOpen") else {}),
         }
         for index, row in enumerate(lifts)
     ]
