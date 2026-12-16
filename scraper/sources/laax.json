@@ -27,7 +27,8 @@
       "url": "https://www.laax.com/api/public/maps/b09f74b0-e9e6-4683-91fe-1d97efcb104b/operations?includeMachineTranslations=1",
       "root": "operatingStates",
       "id": "resortObjectPublicId",
-      "status": "effective.status"
+      "status": "effective.status",
+      "note": "effective.message.de"
     }
   },
   "extract": {
@@ -48,6 +49,9 @@
         "not-in-operation",
         "unknown",
         "unavailable"
+      ],
+      "plannedOpen": [
+        "soon"
       ],
       "expand": {
         "SB 6 Alp Dado - Crest La Siala": [
@@ -150,6 +154,9 @@
         "not-in-operation",
         "unknown",
         "unavailable"
+      ],
+      "plannedOpen": [
+        "soon"
       ],
       "expand": {
         "Spalegnalift Berg - Foppa": [
