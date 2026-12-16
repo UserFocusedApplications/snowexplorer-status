@@ -35,7 +35,11 @@
         "scheduled",
         "keine Meldung"
       ],
-      "skip": "^(?:J\\ Förderband\\ in\\ Au)$"
+      "skip": "^(?:J\\ Förderband\\ in\\ Au)$",
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
     },
     "pistes": {
       "root": "slopes",

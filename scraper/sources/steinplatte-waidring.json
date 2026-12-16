@@ -62,7 +62,11 @@
         "6-SB Scheibelberg (Reit im Winkl)": [
           "Scheiblbergbahn"
         ]
-      }
+      },
+      "plannedOpen": [
+        "Voraussichtlich",
+        "geplant"
+      ]
     },
     "pistes": {
       "pattern": "<div class=\"State_state__dIY1y\">.*?<p class=\"State_label__opsqj\">(?P<status>[^<]+)</p>.*?</div>\\s*<div class=\"Title_title__uRzSv\"><span>(?!Skiroute)(?P<name>[^<]+)</span>.*?<p class=\"Type_label__0MLqQ\">(?P<kind>[^<]+)",

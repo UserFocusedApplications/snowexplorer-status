@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-16",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T21:35:06+00:00",
-  "validUntil": "2026-12-23T21:35:06+00:00",
+  "fetchedAt": "2026-12-16T22:17:17+00:00",
+  "validUntil": "2026-12-23T22:17:17+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 1,
+    "open": 0,
     "closed": 8,
-    "unknown": 3,
+    "unknown": 4,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -1042,7 +1042,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
+    "newCm": 2,
     "depthCm": 30
   }
 }
