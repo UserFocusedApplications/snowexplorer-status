@@ -24,6 +24,9 @@ import threading
 import datetime
 import unicodedata
 import urllib.parse
+import urllib.request
+import urllib.error
+import gzip
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -530,11 +533,40 @@ def try_page(page: str, url: str, names: set[str]):
 
 # ---------------------------------------------------------------- Netz
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 def fetch(u: str, timeout: int = 12):
+    """Abruf mit Host-Bindung: Weiterleitungen nur auf denselben Host (ohne www.) folgen."""
     try:
-        return build.fetch(u, timeout=timeout)
+        host = urllib.parse.urlparse(u).hostname or ""
     except Exception:
         return None
+    opener = urllib.request.build_opener(_NoRedirect)
+    cur = u
+    try:
+        for _ in range(4):
+            req = urllib.request.Request(cur, headers={"User-Agent": build.USER_AGENT, "Accept-Language": "de,en;q=0.8"})
+            try:
+                with opener.open(req, timeout=timeout) as r:
+                    payload = r.read(3_000_000)
+                    if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+                        payload = gzip.decompress(payload)
+                    return build.decode_payload(payload, r.headers.get_content_charset())
+            except urllib.error.HTTPError as e:
+                loc = e.headers.get("Location") if e.headers else None
+                if e.code in (301, 302, 303, 307, 308) and loc:
+                    nxt = urllib.parse.urljoin(cur, loc)
+                    if not same_host(nxt, host):
+                        return None
+                    cur = nxt
+                    continue
+                return None
+    except Exception:
+        return None
+    return None
 
 
 def discover(html: str, url: str):
