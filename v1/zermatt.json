@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-17",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T08:14:55+00:00",
-  "validUntil": "2026-12-24T08:14:55+00:00",
+  "fetchedAt": "2026-12-17T09:23:51+00:00",
+  "validUntil": "2026-12-24T09:23:51+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,9 +20,9 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 32,
+    "open": 30,
     "closed": 1,
-    "unknown": 1,
+    "unknown": 3,
     "total": 34
   },
   "lifts": [
@@ -52,7 +52,7 @@
     },
     {
       "id": "zermatt-3",
-      "name": "Tufternkumme - Rothorn",
+      "name": "Tuftern - Tufternkumme",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "zermatt-4",
-      "name": "Hublot-Express (Gant - Blauherd)",
+      "name": "Tufternkumme - Rothorn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "zermatt-5",
-      "name": "Findelbahn (Eja-Sunnegga)",
+      "name": "Hublot-Express (Gant - Blauherd)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "zermatt-6",
-      "name": "Findelbahn (Eja-Breitenboden)",
+      "name": "Findelbahn (Eja-Sunnegga)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "zermatt-7",
-      "name": "Patrullarve",
+      "name": "Findelbahn (Eja-Breitenboden)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "zermatt-8",
-      "name": "Leisee-Shuttle",
+      "name": "Patrullarve",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -100,8 +100,8 @@
     },
     {
       "id": "zermatt-9",
-      "name": "Tuftern - Tufternkumme",
-      "status": "unknown",
+      "name": "Leisee-Shuttle",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -124,30 +124,6 @@
     },
     {
       "id": "zermatt-12",
-      "name": "Furi - Schwarzsee",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-13",
-      "name": "Schwarzsee - Furgg",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-14",
-      "name": "Furgg - Trockener Steg",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-15",
       "name": "Furi - Riffelberg",
       "status": "open",
       "reportedAt": null,
@@ -155,7 +131,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-16",
+      "id": "zermatt-13",
       "name": "Matterhorn Glacier Ride I",
       "status": "open",
       "reportedAt": null,
@@ -163,7 +139,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-17",
+      "id": "zermatt-14",
       "name": "Matterhorn Glacier Ride II",
       "status": "open",
       "reportedAt": null,
@@ -171,9 +147,33 @@
       "liftType": null
     },
     {
-      "id": "zermatt-18",
+      "id": "zermatt-15",
       "name": "Furggsattel Gletscherbahn",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-16",
+      "name": "Furi - Schwarzsee",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-17",
+      "name": "Schwarzsee - Furgg",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-18",
+      "name": "Furgg - Trockener Steg",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
