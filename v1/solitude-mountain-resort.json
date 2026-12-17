@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-17",
   "operatorUpdatedAt": "2026-12-16T05:36:15-07:00",
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-17T08:14:55+00:00",
+  "validUntil": "2026-12-24T08:14:55+00:00",
   "source": {
     "name": "Solitude Mountain Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=65",
@@ -20,27 +20,29 @@
     "license": "Solitude Mountain Resort mountain report (Alterra mtnfeed/mtnpowder widget feed)"
   },
   "counts": {
-    "open": 6,
+    "open": 0,
     "closed": 3,
-    "unknown": 0,
+    "unknown": 6,
     "total": 9
   },
   "lifts": [
     {
       "id": "solitude-mountain-resort-0",
       "name": "Moonbeam Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-1",
       "name": "Magic Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "Magic Carpet"
+      "liftType": "Magic Carpet",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-2",
@@ -53,34 +55,38 @@
     {
       "id": "solitude-mountain-resort-3",
       "name": "Eagle Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "High-Speed 6 Chair"
+      "liftType": "High-Speed 6 Chair",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-4",
       "name": "Powderhorn 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "Quad Chair"
+      "liftType": "Quad Chair",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-5",
       "name": "Apex Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-6",
       "name": "Sunrise",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-16T05:36:15-07:00",
       "region": null,
-      "liftType": "Triple Chair"
+      "liftType": "Triple Chair",
+      "plannedOpen": true
     },
     {
       "id": "solitude-mountain-resort-7",
