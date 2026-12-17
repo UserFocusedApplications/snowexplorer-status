@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-17",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-17T08:14:55+00:00",
+  "validUntil": "2026-12-24T08:14:55+00:00",
   "source": {
     "name": "Planneralm",
     "url": "https://www.planneralm.at/de/page/31/betriebszeiten",
@@ -20,15 +20,15 @@
     "license": "Planneralm — Betriebszeiten/Anlagenstatus (Betreiberbericht)"
   },
   "counts": {
-    "open": 4,
-    "closed": 2,
+    "open": 5,
+    "closed": 1,
     "unknown": 0,
     "total": 6
   },
   "lifts": [
     {
       "id": "planneralm-0",
-      "name": "Rotbühelbahn (Planner-Jet)",
+      "name": "Gläserbodenlift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,30 +36,6 @@
     },
     {
       "id": "planneralm-1",
-      "name": "Kleiner Rotbühellift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planneralm-2",
-      "name": "Gläserbodenlift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planneralm-3",
-      "name": "Seillift",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planneralm-4",
       "name": "Plannereckbahn",
       "status": "open",
       "reportedAt": null,
@@ -67,8 +43,32 @@
       "liftType": null
     },
     {
-      "id": "planneralm-5",
+      "id": "planneralm-2",
+      "name": "Rotbühelbahn (Planner-Jet)",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "planneralm-3",
+      "name": "Kleiner Rotbühellift",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "planneralm-4",
       "name": "Übungslift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "planneralm-5",
+      "name": "Seillift",
       "status": "open",
       "reportedAt": null,
       "region": null,
