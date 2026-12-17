@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-17",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T09:23:51+00:00",
-  "validUntil": "2026-12-24T09:23:51+00:00",
+  "fetchedAt": "2026-12-17T13:38:56+00:00",
+  "validUntil": "2026-12-24T13:38:56+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,9 +21,9 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 14,
+    "open": 13,
     "closed": 17,
-    "unknown": 0,
+    "unknown": 1,
     "total": 31
   },
   "lifts": [
@@ -133,10 +133,11 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Nicht in Betrieb"
     },
     {
       "id": "laax-13",
