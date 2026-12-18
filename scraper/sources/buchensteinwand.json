@@ -1,0 +1,97 @@
+{
+  "id": "buchensteinwand",
+  "name": "Buchensteinwand (Pillersee)",
+  "scope": "Buchensteinwand — Bergbahn Pillersee, St. Ulrich am Pillersee / Hochfilzen, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/665205657"
+  ],
+  "url": "https://www.bergbahn-pillersee.com/de/anlagen.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p></div></div><div class=\"[^\"]*Title_title[^\"]*\"><i [^>]*></i><span>(?P<name>[^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "In Vorbereitung",
+        "geplant",
+        "in Kürze"
+      ],
+      "expand": {
+        "4SB - BUCHENSTEINWAND": [
+          "Buchensteinwand"
+        ],
+        "PANORAMABAHN BUCHENSTEINWAND": [
+          "Panoramabahn"
+        ],
+        "SL HOCHLEITEN": [
+          "Hochleiten I"
+        ],
+        "TELLERLIFT HOCHLEITEN II": [
+          "Hochleiten II"
+        ],
+        "SL HOCHFILZEN I": [
+          "Hochfilzen I"
+        ],
+        "SL HOCHFILZEN  II": [
+          "Hochfilzen II"
+        ]
+      }
+    },
+    "pistes": {
+      "pattern": "<p class=\"[^\"]*State_label[^\"]*\">(?P<status>[^<]+)</p></div></div><div class=\"[^\"]*Title_title[^\"]*\"><span>(?P<name>[^<]+)</span></div><div class=\"[^\"]*Type_type[^\"]*\"><p class=\"[^\"]*\">(?P<kind>Schwer|Mittel|Leicht)</p>",
+      "flags": "s",
+      "open": [
+        "Geöffnet"
+      ],
+      "closed": [
+        "Geschlossen"
+      ],
+      "unknown": [
+        "In Vorbereitung",
+        "geplant",
+        "in Kürze"
+      ],
+      "expand": {
+        "1 FAMILIENABFAHRT": [
+          "Familienabfahrt"
+        ],
+        "2 ABFAHRT KAMMBERGALPE": [
+          "Abfahrt Kammbergalpe"
+        ],
+        "2a SKIWEG ABFAHRT 2": [
+          "Skiweg Abfahrt 2"
+        ],
+        "2b STEILHANG": [
+          "Steilhang"
+        ],
+        "4 ROMED BAUMANN ABFAHRT": [
+          "Romed Baumann Abfahrt"
+        ],
+        "5 ABFAHRT PANORAMABAHN": [
+          "Abfahrt Panoramabahn"
+        ],
+        "9 ABFAHRT HOCHFILZEN II": [
+          "Abfahrt Hochfilzen II"
+        ]
+      }
+    },
+    "updated": {
+      "selector": "div[class*=\"Footer_footer\"] p",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4},\\s*\\d{2}:\\d{2}"
+    }
+  },
+  "license": "Live-Lift- und Pistenstatus der Bergbahn Buchensteinwand Pillersee GmbH (bergbahn-pillersee.com)",
+  "notes": "Betreiberseite www.bergbahn-pillersee.com/de/anlagen.html (Next.js/Micado WebEngine, serverseitig gerendert; kein JSON/API nötig — die Micado-Plugin-Endpunkte (FacilityApi/LiftState) antworten auf diesem Host mit 'nicht gefunden'). Die Anlagenliste ist ein CSS-Grid ohne Zeilen-Wrapper: Status-Div und Titel-Div sind Geschwister, deshalb eine Ganzseiten-Regex (kind text) wie bei brauneck.json. Die Seite traegt zwei Tabellen: Lifte ('Liftstatus') und Pisten ('Pistenstatus'); Lift-Zeilen haben im Titel-Div ein Typ-Icon (<i class=\"... icon-ski-...\"></i>) vor dem <span>, Pisten-Zeilen nicht — daran trennen die beiden Regexe. Der Radio-Filter 'Geoeffnete Anlagen'/'Alle Anlagen' ist rein clientseitig, serverseitig steht immer die volle Liste. 8 Lifte: 4SB - BUCHENSTEINWAND, PANORAMABAHN BUCHENSTEINWAND, SL HOCHLEITEN, SL HOCHFILZEN I, SL HOCHFILZEN  II (doppeltes Leerzeichen im Original), BABYLIFT HOCHFILZEN, PLETZIBÄR PARK, TELLERLIFT HOCHLEITEN II. 11 Pisten, Schwierigkeit (Leicht/Mittel/Schwer) wird als kind mitgenommen. Expand nur fuer die eindeutigen OSM-Namen (4SB->Buchensteinwand, PANORAMABAHN->Panoramabahn, SL HOCHLEITEN->Hochleiten I, TELLERLIFT HOCHLEITEN II->Hochleiten II, SL HOCHFILZEN I/II->Hochfilzen I/II). BABYLIFT HOCHFILZEN (Schlepplift) und PLETZIBÄR PARK (Foerderband) haben im OSM-Bundle kein eindeutiges Gegenstueck (Kandidaten 'Uebungslift Hochfilzen' rope_tow, 'Zauberteppich' magic_carpet) — bewusst kein expand, um keine Anlage zu verwechseln. Die Pisten-Expand-Eintraege sind die exakten OSM-Namen; '4a ABFAHRT HOCHFILZEN 1', '7/8 ABFAHRT HOCHLEITEN' und '3 Abfahrt' bleiben ohne expand, weil die OSM-Namen dort mehrdeutig sind (Abfahrt Hochfilzen / Hochleiten Rot/Blau / Trainingsstrecke). Stempel im Footer 'Zuletzt aktualisiert am 17.12.2026, 08:29 Uhr' (identisch mit lastUpdate 2026-12-17T08:29:20 im Next-Flight-Payload). OSM fuehrt 8 Lifte unter way/665205657, die Betreiberliste hat ebenfalls 8 Zeilen. Stand 17.12.2026: 5 von 8 Liften offen (4SB, Panoramabahn, SL Hochleiten, Pletzibär Park, Tellerlift Hochleiten II), geschlossen SL Hochfilzen I, SL Hochfilzen II, Babylift Hochfilzen; 8 von 11 Pisten offen."
+}
