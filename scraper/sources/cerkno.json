@@ -1,0 +1,62 @@
+{
+  "id": "cerkno",
+  "name": "Smučišče Cerkno",
+  "scope": "Gorenjska, Slovenija",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "relation/4675004"
+  ],
+  "url": "https://www.hotel-cerkno.com/sl/smucisce/stanje-na-smuciscu",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sl,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.ski-slopes-table-list-item.ski-slope-devices-list-item",
+      "name": [
+        "div.ski-slope-tracks-list-item---col-3 p.ski-slopes-table-value",
+        "text"
+      ],
+      "status": [
+        "div.ski-slope-tracks-list-item---col-1 span.ski-slop-marker",
+        "@class"
+      ],
+      "open": [
+        "marker-green"
+      ],
+      "closed": [
+        "marker-red"
+      ]
+    },
+    "pistes": {
+      "rows": "div.ski-slopes-table-list-item.ski-slope-tracks-list-item",
+      "name": [
+        "div.ski-slope-track-name span.ski-slopes-table-value",
+        "text"
+      ],
+      "status": [
+        "div.ski-slope-tracks-list-item---col-1 span.ski-slop-marker",
+        "@class"
+      ],
+      "kind": [
+        "div.ski-slope-track-name span.ski-slop-marker",
+        "@class",
+        "marker-(blue|red|black)"
+      ],
+      "open": [
+        "marker-green"
+      ],
+      "closed": [
+        "marker-red"
+      ]
+    },
+    "snow": {
+      "depth": "Višina snega\\s*(\\d{1,3})\\s*cm"
+    }
+  },
+  "license": "Resort's own report",
+  "notes": "Betreiber: Smučišče Cerkno / Terme in smučišče Hotel Cerkno (ski-cerkno.com leitet auf hotel-cerkno.com um). Statusseite 'Stanje na smučišču' ist server-gerendert; Zeilen sind div-Listen statt Tabellen; die Spalten-Wrapper der Liftzeilen tragen die Klasse ski-slope-tracks-list-item---col-N (nicht devices). Status nur als Marker-Klasse (marker-green = Deluje, marker-red = Ne deluje), Legende bestaetigt die Zuordnung. 7 Naprave (A-H) und 9 Proge, deckt sich mit dem Kopfzaehler 'Naprave 0 / 7'. Pisten-Schwierigkeit aus der Marker-Klasse im Namensblock (blue/red/black); die Zahl im Marker ist nur die Pistennummer. Lift-Typ steht nur als SVG-Icon ohne Text -> kein kind fuer Lifte. Aktuell (Dez 2026) Saisonoeffnung wegen Wetter verschoben, daher 0/7 offen; zero_open_ok gesetzt, weil das Board ausserhalb der Betriebszeiten alles rot zeigt. Hinweis: 'Stanje na smučišču' ist auch von /sl/smucisce verlinkt."
+}

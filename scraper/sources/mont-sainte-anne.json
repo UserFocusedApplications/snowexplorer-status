@@ -1,0 +1,75 @@
+{
+  "id": "mont-sainte-anne",
+  "name": "Mont-Sainte-Anne",
+  "scope": "Beaupré, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/391681261"
+  ],
+  "url": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+  "kind": "browser",
+  "wait_for": "#lifts-day-element-msa .lift-column-row-element",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "#lifts-day-element-msa .lift-column-row-element",
+      "name": [
+        ".lift-name-element",
+        "text"
+      ],
+      "status": [
+        ".lift-open-element",
+        "html"
+      ],
+      "open": [
+        "icon_open",
+        "open.svg",
+        "open.png",
+        "open_white",
+        "ouvert",
+        "open",
+        "yes"
+      ],
+      "closed": [
+        "icon_close",
+        "closed.svg",
+        "closed.png",
+        "ferme",
+        "fermé",
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "#trails-day-element-msa .trail-column-row, #trails-north-day-element-msa .trail-column-row, #trails-west-day-element-msa .trail-column-row",
+      "name": [
+        ".trail-name-list",
+        "text"
+      ],
+      "status": [
+        ".trail-open",
+        "html"
+      ],
+      "open": [
+        "ouvert",
+        "open.svg",
+        "open.png",
+        "icon_open",
+        "open"
+      ],
+      "closed": [
+        "ferme",
+        "fermé",
+        "closed.svg",
+        "closed.png",
+        "icon_close",
+        "closed"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Resort's own report (mont-sainte-anne.com / RCR)",
+  "notes": "Betreiberseite. Die Statusdaten stehen nicht im Seiten-HTML: die Conditions-Seite bindet einen iframe /refresh/refresh.php?lang=en ein, der per JavaScript die Tabellen in #lifts-day-element-msa, #trails-day-element-msa (Sued), #trails-north-day-element-msa (Nord) und #trails-west-day-element-msa (West) schreibt. Deshalb kind browser. Gelesen wird die TAGES-Tabelle (day); die Nacht-Tabelle (lifts-night-element-msa, 5 Lifte) ist ein Subset und wird bewusst nicht mitgelesen, sonst doppelte Zeilen. Lifte: 9 Zeilen (#lifts-day-element-msa .lift-column-row-element) mit Namen in .lift-name-element und Status als img in .lift-open-element (class icon_close / src closed.svg, offen entsprechend icon_open/open.svg). Pisten: 50 Sued + 16 Nord + 5 West = 71 Zeilen (tagsueber), Status im img von .trail-open (title FERME/OUVERT, src closed.svg/open.svg). Alle Zeilen am 18.12.2026 geschlossen (Saisonstart steht aus), daher zero_open_ok. Kein Betreiber-Zeitstempel im Browser-Pfad (lastupdate 2026-12-17 8:33 am wird per JS in #lastupdate geschrieben, build.py setzt operatorUpdatedAt unter kind browser aber auf null)."
+}

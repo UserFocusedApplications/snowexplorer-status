@@ -1,0 +1,78 @@
+{
+  "id": "spluegen-tambo",
+  "name": "Splügen-Tambo",
+  "scope": "Rheinwald, Graubünden, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/8993452"
+  ],
+  "url": "https://www.spluegen.ch/bergbahnen/status/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "section.lifts div.element",
+      "name": [
+        "div.teaser-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "keine Angabe",
+        "in Abklärung"
+      ]
+    },
+    "pistes": {
+      "rows": "section.slopes div.element",
+      "name": [
+        "div.teaser-name",
+        "text"
+      ],
+      "status": [
+        "div.status",
+        "text"
+      ],
+      "kind": [
+        "span.piste",
+        "@class",
+        "skipiste\\s+(\\w+)"
+      ],
+      "open": [
+        "geöffnet",
+        "in Betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "keine Angabe",
+        "in Abklärung"
+      ]
+    },
+    "snow": {
+      "valley": "Tal\\s*letzter Schneefall[^<]{0,60}?Schnee Piste\\s*(\\d+)\\s*cm",
+      "mountain": "Berg\\s*letzter Schneefall[^<]{0,90}?Schnee Piste\\s*(\\d+)\\s*cm",
+      "new": "Neuschnee\\s*(\\d+)\\s*cm"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bergbahnen Splügen-Tambo — eigener Wintersportbericht",
+  "notes": "Tramino-CMS (storage.tramino.net), Statusseite server-gerendert: je Block (section.stations/lifts/slopes/crosscountry/hiking_winter/tobogganing/parking) eine Liste div.element mit data-name, div.status (geöffnet/geschlossen) und Typ-Icon. Lifte: section.lifts, 10 Zeilen = Kopfzähler 'Lifte 10 von 10'. Der Betreiber führt dort auch Skikarussell und Tubingbahn als Lifte; OSM hat für relation/8993452 nur 7 aerialway-Wege (Blachtaboda, Tanatzhöhi, Tanatz, Bodmenstafel, Tamboalp, Zauberteppich + ein unnamed magic_carpet), also 10 Betreiber- gegen 7 OSM-Zeilen — Betreibergrenze, nicht aufrunden. Pisten: section.slopes, 16 Zeilen = Kopfzähler '16 von 16'; Schwierigkeit nur als deutsches Klassenwort (skipiste leicht/mittel/schwer), 'Tröglipiste - Freeride' trägt keine. Kein Zeitstempel auf der Seite. Schnee aus section.stations (Tal 22 cm, Berg 26 cm, Neuschnee 2 cm) per extract.snow, weil die Heuristik 22 cm als Neuschnee las. zero_open_ok, weil das Gebiet nach Betriebsschluss alles als geschlossen führt."
+}

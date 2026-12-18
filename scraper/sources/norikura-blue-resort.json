@@ -1,0 +1,64 @@
+{
+  "id": "norikura-blue-resort",
+  "name": "Mt.乗鞍スノーリゾート (ブルーリゾート乗鞍)",
+  "scope": "乗鞍高原, 長野県, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1201232967"
+  ],
+  "url": "https://www.brnorikura.jp/course/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.courseLiftCard-table tbody tr",
+      "name": [
+        "td.courseLiftCard-name",
+        "text"
+      ],
+      "status": [
+        "span.courseLiftCard-pill",
+        "text"
+      ],
+      "open": [
+        "運行中",
+        "運転中"
+      ],
+      "closed": [
+        "運休",
+        "停止"
+      ],
+      "unknown": [
+        "準備中"
+      ]
+    },
+    "pistes": {
+      "rows": "li.courseList-row",
+      "name": [
+        "p.courseList-name",
+        "text"
+      ],
+      "status": [
+        "span.courseList-badge",
+        "text"
+      ],
+      "open": [
+        "オープン",
+        "滑走可"
+      ],
+      "closed": [
+        "クローズ",
+        "閉鎖"
+      ],
+      "unknown": [
+        "準備中"
+      ]
+    }
+  },
+  "license": "Mt.乗鞍スノーリゾート / ブルーリゾート乗鞍 (brnorikura.jp) — ゲレンデ情報",
+  "notes": "Betreiberseite brnorikura.jp/course/ ist serverseitig gerendert (WordPress, kein JSON). Lifttabelle table.courseLiftCard-table: 4 Lifte (夢の平クワッドリフト, やまぼうしリフト, のりくら山麓リフト, かもしかリフト), Status als pill-Text 運行中/準備中/運休 (Legende der Seite). Kommentarzeile courseLiftCard-commentRow hat keinen Namen und faellt weg. Pisten: 16 li.courseList-row mit span.courseList-badge クローズ/オープン. Aktualisierungsstempel .courseCondition-updated time zeigt nur 12/18 8:19 (Jahr nur im datetime-Attribut, das die Text-Spec nicht liest) -> kein updated-Feld. 18.12.2026: alle Lifte 運休/準備中, alle 16 Kurse クローズ (Vorsaison) -> zero_open_ok. OSM zaehlt ca. 8 Objekte (inkl. Stationen/Stillgelegtes), Betreiber fuehrt 4 Lifte."
+}

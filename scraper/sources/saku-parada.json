@@ -1,0 +1,85 @@
+{
+  "id": "saku-parada",
+  "name": "佐久スキーガーデン パラダ",
+  "scope": "Saku, Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1202441820"
+  ],
+  "url": "https://www.saku-parada.jp/ski/",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "pattern": "(?m)^(?P<name>[^\\s<（(]+リフト)\\s*[（(][^）)]*[）)]\\s*(?P<status>[^\\s<0-9０-９]{1,4})(?=\\s*(?:<br|[0-9０-９]))",
+      "open": [
+        "〇",
+        "○",
+        "◯",
+        "◎",
+        "OPEN",
+        "営業中",
+        "運行中",
+        "運転中"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "✗",
+        "✖",
+        "－",
+        "—",
+        "-",
+        "CLOSE",
+        "運休",
+        "停止",
+        "営業終了"
+      ],
+      "unknown": [
+        "△",
+        "▲",
+        "一部",
+        "準備中",
+        "点検"
+      ]
+    },
+    "pistes": {
+      "pattern": "(?m)^(?!.*リフト)(?P<name>[^\\s<（(]+?)\\s*[（(](?:北|南)パラダ[）)]\\s*(?P<status>[^\\s<0-9０-９]{1,4})(?=\\s*(?:<br|[0-9０-９]))",
+      "open": [
+        "〇",
+        "○",
+        "◯",
+        "◎",
+        "OPEN",
+        "営業中",
+        "滑走可"
+      ],
+      "closed": [
+        "×",
+        "✕",
+        "✗",
+        "✖",
+        "－",
+        "—",
+        "-",
+        "CLOSE",
+        "運休",
+        "閉鎖"
+      ],
+      "unknown": [
+        "△",
+        "▲",
+        "一部",
+        "準備中",
+        "点検"
+      ]
+    }
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "license": "Resort's own report (佐久スキーガーデン パラダ / 佐久平ハイウェイオアシス「パラダ」)",
+  "notes": "Betreiberquelle: https://www.saku-parada.jp/ski/ (Server-HTML, CMS 'createno', kein JS noetig). Der Block 'Today's Condition' (section#weather, div.box_weather) traegt die Zaehler 北パラダ 0/4 und 南パラダ 0/2 Lifte (= 6 Lifte) plus コース 0/5 und 0/2; die Zeilen selbst stehen in der Saison im Freitext div.column_txt unter 【ゲレンデ情報】■運行リフト： als '浅間第1リフト　 （北パラダ）〇　8:30-16:30<br/>' — 6 Lifte (浅間第1/2/4/5リフト, 八ヶ岳第6/8リフト) und 6 Kurse (ラルゴ/カンタンテ/デュエット/レガート/ビバーチェコース, 雪の広場), geprueft an den Wayback-Snapshots 2026-01-28 und 2026-02-15 (dort alle 〇). 〇 = offen; ✕ = zu (die Seite benutzt dasselbe Paar fuer die Nachtschiinfo '本日のナイター営業　✕'). geschlossen-Zeichen sind angenommen, kein Snapshot mit geschlossenem Lift gefunden. ACHTUNG Saison: Mitte Dezember 2026 ist die Grand-Opening am 19.12. verschoben, der Freitext enthaelt nur die Absage-Prosa und die Zaehler 0/4 + 0/2 → das Muster liefert 0 Zeilen; deshalb allow_no_lifts + zero_open_ok (die Seite fuehrt abends legitim 0 offene). Beim Saisonstart fuellt sich der Block von selbst. Die Zaehler allein (Nur-Zaehler) waeren keine Quelle, die Zeilen kommen aus demselben Textfeld. Kein Stichtag auswertbar (Datum '2026.12.16' in h3-naehe p, Format nicht in DATE_FORMATS) → operatorUpdatedAt null. OSM fuehrt 8 unbenannte aerialway-Ways (way/1202441820), der Betreiber nennt 6 Lifte; die Queue-Zahl 8 ist die OSM-Objektzahl. Keine eigene Liftstatus-Seite (Probe /ski/status, /ski/gelande, /ski/lift, /ski/condition alle 404; saku-parada.oder.com liefert CloudFront 403)."
+}

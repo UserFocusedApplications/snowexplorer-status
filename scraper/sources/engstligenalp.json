@@ -1,0 +1,46 @@
+{
+  "id": "engstligenalp",
+  "name": "Engstligenalp",
+  "scope": "Berner Oberland, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": ["relation/14360201"],
+  "url": "https://engstligenalp.ch/wp-content/infosnow/winter.json",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "root": "Resort.ElementGroup[*].Element",
+      "name": "Name",
+      "status": "StatusID",
+      "kind": "TypID",
+      "filter": {"TypID": ["1", "2", "10"]},
+      "open": ["1"],
+      "closed": ["3"],
+      "unknown": ["2"],
+      "expand": {
+        "Unter dem Birg - Engstligenalp": ["Unter dem Birg-Engstligenalp"],
+        "GLOBI-Bahn Unter dem Birg - Engstligenalp": ["Globi Luftseilbahn"],
+        "Dossen I": ["Dossen 1"],
+        "Dossen II": ["Dossen 2"],
+        "Zubringer": ["Unnamed lift"]
+      }
+    },
+    "pistes": {
+      "root": "Resort.ElementGroup[*].Element",
+      "name": "Name",
+      "status": "StatusID",
+      "kind": "TypID",
+      "filter": {"TypID": ["13", "14", "15", "16", "30"]},
+      "open": ["8"],
+      "closed": ["15"],
+      "unknown": ["9"]
+    }
+  },
+  "updated": "Date",
+  "zero_open_ok": true,
+  "license": "Bergbahnen Engstligenalp AG — Betriebsstatus (eigene Seite, operator-hosted Infosnow-Datensatz)",
+  "notes": "Betreiberseite https://engstligenalp.ch/winter/betriebsinfo/ laedt den auf der eigenen Domain gehosteten Datensatz /wp-content/infosnow/winter.json (Destination Engstligenalp, resortId 113). Die Seite rendert die Zeilen per jQuery aus genau dieser Datei; kein externer Widget-Host, keine Aggregator-URL. Die oeffentliche infosnow.ch-URL id=62 zeigt dagegen auf Adelboden (falsche Station) und wird nicht verwendet. Lifte: 8 Zeilen im Block ANLAGE (TypID 1/2/10), StatusID 1 = offen (gruen/valid), 2 = in Vorbereitung (gelb/chanchevalid, als unknown gewertet wie in den uebrigen Infosnow-Quellen), 3 = geschlossen (rot/invalid). Kopfzaehler SKDailyNumberOfFacilities = 6 (2 offen, 4 in Vorbereitung) zaehlt die beiden Kinder-Anlagen GLOBI-Bahn und Kleinskilift nicht mit; die Zeilen sind massgeblich, OSM relation/14360201 fuehrt 8 Lift-Ways. Pisten: 13 Zeilen im Block SKIPISTE (entspricht SKDailySlopesCount 13), StatusID 8 = offen, 9 = in Vorbereitung (unknown), 15 = geschlossen. Namen werden auf die OSM-Schreibweise gemappt (Dossen 1/2, Unter dem Birg-Engstligenalp, Globi Luftseilbahn, Zubringer = OSM 'Unnamed lift'). zero_open_ok, da das Gebiet ausserhalb der Betriebszeiten (09:00-16:30) abends/allmorgens komplett geschlossen meldet."
+}

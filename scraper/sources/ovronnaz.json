@@ -1,0 +1,92 @@
+{
+  "id": "ovronnaz",
+  "name": "Ovronnaz",
+  "scope": "Valais, Schweiz — Ovronnaz (Leytron), 1 400–2 500 m",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1226016225"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&pid=180&tab=web-wi",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "#headerBox",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4} \\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Installations"
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif",
+        "data/status/8/0.gif"
+      ],
+      "expand": {
+        "Col-Express": [
+          "Col"
+        ],
+        "Petit-Pré": [
+          "Petit Pré"
+        ],
+        "Baby-Jorasse": [
+          "Baby Jorasse"
+        ],
+        "Baby-lift station": [
+          "Bébé Ovronnaz"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "div.objBox",
+      "context": {
+        "selector": "h1",
+        "contains": "Pistes"
+      },
+      "name": [
+        "div.txtKeyBox",
+        "text"
+      ],
+      "status": [
+        "div.iconBox img",
+        "@src"
+      ],
+      "open": [
+        "data/status/8/1.gif"
+      ],
+      "closed": [
+        "data/status/8/3.gif"
+      ],
+      "unknown": [
+        "data/status/8/2.gif",
+        "data/status/8/0.gif"
+      ]
+    },
+    "snow": {
+      "valley": "Ovronnaz \\(fond pistes\\)\\s*Enneigement\\s*(\\d+)\\s*cm",
+      "mountain": "Tsantonnaire\\s*Enneigement\\s*(\\d+)\\s*cm"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin d'enneigement officiel de Téléovronnaz SA (infosnow.ch / APG Montagne, pid=180)",
+  "notes": "Téléovronnaz SA: teleovronnaz.ch antwortet per HTTP mit 301 auf www.ovronnaz.ch (HTTPS auf 185.62.168.34 läuft in den Timeout), die Betreiberseiten /bulletin-du-jour/ und /bulletin-denneigement/ sind reine iframes des offiziellen Winterbulletins https://www.infosnow.ch/~apgmontagne/?lang=fr&pid=180&tab=web-wi und tragen selbst keine Zeilen. Das Bulletin ist serverseitiges HTML (französisch, kein JS, kein JSON): jede Zeile ist ein div.objBox mit iconBox (Status-GIF), iconBox (Typ-GIF), keyBox (Buchstabe/Nummer) und txtKeyBox (Name). Status nur im ersten Icon-Dateinamen: data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung (unknown), /0.gif keine Meldung (unknown). Die Abschnitte tragen nur h1-Überschriften; rows werden über die nächstgelegene vorangehende h1 gescoped ('Rémontées mécaniques (6 sur 7 Installations en service)' / 'Pistes (0 sur 11 Pistes ouvertes)'), weil Funparks, Luges, Ski de fond, Randonnées, Restaurants, Bains, Bus navette und Accès routiers dasselbe div.objBox-Muster verwenden. Stand 18.12.2026 19:45: 6/7 Lifte offen (Babylift in der Station geschlossen), 0/11 Pisten (nach Betriebsschluss alle /2.gif bzw. /3.gif), Kopfzähler stimmen mit den Zeilen überein. 7 Betreiberzeilen = 4 télésièges + 2 téléskis + 1 fil neige laut /plan-des-pistes/, deckungsgleich mit den 7 OSM-Liftwegen der Queue. Vier Bulletin-Namen weichen von den OSM-Namen ab und sind per expand auf die exakten Bundle-Namen gemappt (Col-Express→Col, Petit-Pré→Petit Pré, Baby-Jorasse→Baby Jorasse, Baby-lift station→Bébé Ovronnaz). Pistenliste des Bulletins umfasst 11 Zeilen inkl. 'Itinéraire Creuses' und 'Baby-Station'; die statische Seite nennt 19 Pisten im Gebiet. Schnee: Ovronnaz (village) 0 cm, Ovronnaz (fond pistes) 10 cm, Tsantonnaire 110 cm. zero_open_ok, weil das Bulletin ausserhalb der Betriebszeiten (09:00–16:00) alle Pisten als geschlossen/in Vorbereitung meldet."
+}

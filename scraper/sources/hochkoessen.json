@@ -1,0 +1,131 @@
+{
+  "id": "hochkoessen",
+  "name": "Hochkössen - Unterberghorn",
+  "scope": "Kössen, Tirol, Österreich — Bergbahn Hochkössen (Unterberghorn)",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/342018332"
+  ],
+  "url": "https://skisport.com/hochkoessen/de/live-info/lifte-pisten",
+  "kind": "browser",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "@class"
+      ],
+      "open": [
+        "item-status-open"
+      ],
+      "closed": [
+        "item-status-closed"
+      ],
+      "context": {
+        "selector": "h2",
+        "contains": "Geöffnete Lifte"
+      },
+      "expand": {
+        "A 6-EUB Hochkössen": [
+          "Hochkössen"
+        ],
+        "B Gipfllift": [
+          "Gipfellift"
+        ],
+        "C Almlift": [
+          "Almlift"
+        ],
+        "D Brandllift": [
+          "Brandllift"
+        ],
+        "E Karlift": [
+          "Karlift"
+        ],
+        "F Bärenlift": [
+          "Bärenlift"
+        ],
+        "G Trainingslift": [
+          "Trainingslift"
+        ],
+        "H Tellerlift": [
+          "Tellerlift"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(1)",
+        "@class"
+      ],
+      "kind": [
+        "td:nth-child(3)",
+        "@class",
+        "lift-slopes-(easy|intermediate|difficult)"
+      ],
+      "open": [
+        "item-status-open"
+      ],
+      "closed": [
+        "item-status-closed"
+      ],
+      "context": {
+        "selector": "h2",
+        "contains": "Geöffnete Pisten"
+      },
+      "expand": {
+        "1 Hornabfahrt": [
+          "1"
+        ],
+        "2 Almabfahrt": [
+          "2"
+        ],
+        "2a Almabfahrt": [
+          "2a"
+        ],
+        "3 Familienabfahrt oben": [
+          "3"
+        ],
+        "3a Familienabfahrt unten": [
+          "3a"
+        ],
+        "4 Brandlabfahrt": [
+          "4"
+        ],
+        "5 Die Schwarze": [
+          "5"
+        ],
+        "5a Unterhochstätt": [
+          "5a"
+        ],
+        "6 Bärenabfahrt": [
+          "6"
+        ],
+        "7 Trainingshang 1": [
+          "7"
+        ],
+        "8 Trainingshang 1b RTL": [
+          "8"
+        ],
+        "9 Tellerlift": [
+          "9"
+        ],
+        "10 Förderband 1": [
+          "10"
+        ]
+      }
+    }
+  },
+  "license": "Bergbahn Hochkössen — Lifte und Pisten live (skisport.com)",
+  "notes": "Betreiberseite skisport.com/hochkoessen (TYPO3, gleiche Familie wie Hinterstoder). Die Seite liefert zwei Tabellen NICHT im HTML: jede Tabelle sitzt in einem htmx-Container (hx-get .../live-info/lifte-pisten?identifier=…&outputlayout=lifts|slopes&type=…&cHash=…) und wird erst nach JS-Load eingesetzt, deshalb kind browser (ohne wait_for, networkidle nach dem htmx-Swap). Die Fragmente selbst antworten einem curl mit 200, der cHash ist hier aber Pflicht (ohne cHash 404), darum nicht als URL gepinnt. Status ist die Klasse am ersten td (item-status-open / item-status-closed), Name im zweiten td, Pisten-Schwierigkeit in der Klasse des dritten td (lift-slopes-easy|intermediate|difficult). 10 Lifte (A 6-EUB Hochkössen, B Gipfllift, C Almlift, D Brandllift, E Karlift, F Bärenlift, G Trainingslift, H Tellerlift, I Förderband 1, K Förderband 2) und 14 Pisten. OSM fuehrt 9 Lifte unter way/342018332; die beiden Förderbänder haben dort keinen Namensgegenpart (nur 'Kinderlift I'), deshalb nur die eindeutigen expand-Zuordnungen (A 6-EUB Hochkössen → Hochkössen, Gipfllift → OSM-Schreibweise Gipfellift). Stand 18.12.2026: Saisonstart noch nicht, alle Zeilen geschlossen."
+}

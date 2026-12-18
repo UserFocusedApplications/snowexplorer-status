@@ -1,0 +1,197 @@
+{
+  "id": "domobianca",
+  "name": "Domobianca365",
+  "scope": "Montalbano / Trontano, Valle d'Ossola, Piemonte, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/3973699"
+  ],
+  "url": "https://www.domobianca365.it/inverno/ticket-aperture/",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.6"
+  },
+  "extract": {
+    "snow": false
+  },
+  "zero_open_ok": true,
+  "parts": [
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-6ad26bb \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"6ad26bb\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget 6ad26bb: SEGGIOVIA MOTTI (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-d868674 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"d868674\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget d868674: SCIOVIA MONCUCCO (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-6d68e2f \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"6d68e2f\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget 6d68e2f: SEGGIOVIA PREL (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-f977f10 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"f977f10\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget f977f10: TAPPETO CAMPO SCUOLA (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-ec2e421 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"ec2e421\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget ec2e421: SEGGIOVIA TORCELLI (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-4cb785c \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"4cb785c\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget 4cb785c: TAPPETO FOPPIANO (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-e0cf4d0 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"e0cf4d0\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget e0cf4d0: SEGGIOVIA CASALAVERA (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-3beb5a2 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"3beb5a2\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget 3beb5a2: TAPPETO KINDER PARK (the id is the key of the colour rule in the page's own post CSS)."
+    },
+    {
+      "kind": "text",
+      "extract": {
+        "lifts": {
+          "pattern": "(?s)\\.elementor-element-d540eb0 \\.elementor-icon-list-icon i\\{color:(?P<status>#[0-9A-Fa-f]{6});\\}.*?data-id=\"d540eb0\" data-element_type=\"widget\"[^>]*>.*?elementor-icon-list-text\">\\s*(?:[A-Z0-9]{1,2}\\.\\s*)?(?P<name>[^<]+?)\\s*</span>",
+          "open": [
+            "#52C032"
+          ],
+          "closed": [
+            "#E50A44"
+          ],
+          "unknown": [
+            "#ECC748"
+          ],
+          "snow": false
+        }
+      },
+      "note": "Elementor widget d540eb0: SCIOVIA BABY (the id is the key of the colour rule in the page's own post CSS)."
+    }
+  ],
+  "engine_needs": [
+    "Status colour lives in the page's inline Elementor post CSS, keyed by the widget's elementor-element id: '.elementor-element-<id> .elementor-icon-list-icon i{color:#52C032}' (legend APERTO/WEEKEND/CHIUSO on the same page). An engine mode that reads the colour rule for a row's ancestor data-id (e.g. status_from_css: {\"selector\": \"[data-id]\", \"pattern\": \"elementor-element-([a-z0-9]+)…i\\\\{color:(#[0-9A-F]{6})\"}) would collapse the nine parts into one html rule with rows 'li.elementor-icon-list-item'. Until then each lift is its own part, because the CSS block sits in <head> and the row text in <body> and no single row-scoped selector can see both."
+  ],
+  "license": "Domobianca S.r.l. — 'Aperture' status page (domobianca365.it/inverno/ticket-aperture/)",
+  "notes": "Betreiberseite: die frühere Domain domobianca.it leitet inzwischen auf domobianca365.it (www) um. Die Statusseite 'Aperture' ist serverseitig gerendertes WordPress/Elementor, kein JavaScript, kein Feed. Aufbau: Legende APERTO (#52C032 grün) / WEEKEND (#ECC748 gelb) / CHIUSO (#E50A44 rot), darunter je Anlage ein Elementor-Icon-List-Widget mit einem <i class=\"fas fa-circle\"> — der Zustand steckt NICHT im Markup der Zeile, sondern ausschließlich in der Post-CSS-Regel '.elementor-element-<widgetid> .elementor-icon-list-icon i{color:#...}'. Alle Punkte sind dasselbe Icon, nur die Farbe unterscheidet sich. Deshalb ein kind:parts mit einem Teil je Lift: der Regex liest die Farbregel des Widgets und springt dann über data-id=\"<widgetid>\" auf den Zeilentext. Die Widget-IDs sind stabil: ein Wayback-Snapshot vom 02.03.2024 zeigt dieselben IDs für sechs der neun Lifte (MOTTI, PREL, TORCELLI, CASALAVERA, BABY grün, MONCUCCO rot), bestätigt damit gleichzeitig die Farbsemantik grün=offen/rot=zu. Wird ein Widget im Elementor-Editor neu angelegt, ändert sich seine ID und die Zeile fällt still weg — deshalb die IDs in den Teilen benannt. Kein Zeitstempel auf der Seite (operatorUpdatedAt bleibt leer). Zähler im Footer ('IMPIANTI APERTI: 0', 'PISTE APERTE: 0', NEVE A VALLE/MONTE 0 cm) sind Elementor-Counter mit data-to-value und werden nicht gelesen. Board führt 9 Anlagen (5 Sessellifte/Skilifte + 4 Tappeti); die OSM-Zahl ~10 sind Objekte. Die 22 Pisten (Tabelle 'Apertura Piste', gleiche Farbkodierung) sind absichtlich NICHT gemeldet: jede Zeile bräuchte denselben Teil-apparat (ein Abruf der 720-KB-Seite pro Zeile) — bei Bedarf nachrüstbar. Gelb (#ECC748 'WEEKEND', nur am Wochenende geöffnet) geht bewusst auf unknown, nicht auf open oder closed. zero_open_ok, weil die Seite abends nach Betriebsschluss (16:00/16:30) legitim alles rot zeigt."
+}

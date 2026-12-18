@@ -1,0 +1,76 @@
+{
+  "id": "arolla",
+  "name": "Espace Dent-Blanche – Arolla",
+  "scope": "Val d'Hérens, Wallis, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/19357160"
+  ],
+  "url": "https://www.evolene-region.ch/fr/live-arolla",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div.h2-container h2 span.font-bold",
+      "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}\\s*-\\s*\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "div.live__opening:has(svg.icon-Infrastructure-Teleski)",
+      "name": [
+        "p.font-size-smaller:not(.col-end)",
+        "text"
+      ],
+      "status": [
+        "div.opening__status p",
+        "text"
+      ],
+      "kind": [
+        "svg",
+        "@class",
+        "icon-Infrastructure-([A-Za-z-]+)"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "prévision",
+        "prévu"
+      ]
+    },
+    "pistes": {
+      "rows": "div.live__opening:has(svg.icon-Itineraires-Pistes-Ski)",
+      "name": [
+        "p.font-size-smaller:not(.col-end)",
+        "text"
+      ],
+      "status": [
+        "div.opening__status p",
+        "text"
+      ],
+      "kind": [
+        "span.tag.tag--round",
+        "@class",
+        "tag--(blue|red|black)"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "prévision",
+        "prévu"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Betreiber-Bericht: Espace Dent-Blanche / Région d'Evolène, Seite live-arolla",
+  "notes": "Betreiberseite evolene-region.ch/fr/live-arolla (verlinkt von der offiziellen Seite 'Remontées mécaniques hiver / Espace Dent-Blanche', die auch arolla.com als Infos-pistes-Ziel nennt). Serverseitig gerendertes HTML mit Abschnitten 'Remontées mécaniques' (6 Zeilen, Kopfzähler 0/6 am 18.12.2026 14:54), 'Pistes' (17 Zeilen, Kopfzähler 0/17 inkl. 4 Itinéraires mit gelbem Tag), 'Luge', 'Ski de fond', 'Raquettes'. Lifte und Pisten werden über die Icon-Klassen im Zeilen-SVG getrennt (icon-Infrastructure-Teleski vs. icon-Itineraires-Pistes-Ski); ein context auf 'Remontées mécaniques' griff zu, weil eine Ski-de-fond-Zeile 'Parking des Remontées mécaniques' heisst. Status als Text 'Ouvert'/'Fermé' in div.opening__status p. Lifte: Le Torrent, Fontanesses 1-3, La Remointse, Pinochio (OSM ca. 7, Betreiber 6). Pisten-Schwierigkeit aus span.tag--blue/red/black, die vier gelben Itinéraire-Zeilen tragen keine Schwierigkeit. zero_open_ok, weil ausserhalb der Betriebszeiten (09:00-16:30) alles als Fermé gemeldet wird."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "riserva-bianca-limone",
+  "name": "Riserva Bianca – Limone Piemonte",
+  "scope": "Piemonte, IT",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "way/599438862"
+  ],
+  "url": "https://www.riservabianca.it/impianti-piste",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "license": "Riserva Bianca – Limone Piemonte, stato impianti e piste (riservabianca.it/impianti-piste)",
+  "extract": {
+    "lifts": {
+      "rows": "article.toggle.impianto",
+      "name": [
+        ".toggle-title",
+        "text"
+      ],
+      "status": [
+        "img.stato",
+        "@src"
+      ],
+      "kind": [
+        "img[alt=\"Impianto risalita\"]",
+        "@src",
+        "impianti-([a-z_]+)\\.png"
+      ],
+      "open": [
+        "/img/icons/aperto.jpg"
+      ],
+      "closed": [
+        "/img/icons/chiuso.jpg"
+      ]
+    },
+    "pistes": {
+      "rows": "div.pista",
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "img.stato",
+        "@src"
+      ],
+      "kind": [
+        ".title-block .toggle-header label",
+        "text"
+      ],
+      "open": [
+        "/img/icons/aperto.jpg"
+      ],
+      "closed": [
+        "/img/icons/chiuso.jpg"
+      ]
+    }
+  },
+  "notes": "Betreiberseite /impianti-piste ist serverseitig gerendert: 17 Anlagen (article.toggle.impianto, Klasse impianto aperto/chiuso + img.stato /img/icons/aperto.jpg|chiuso.jpg) und 45 Pisten (div.pista, Status ebenso img.stato, Schwierigkeit Label im .toggle-header: Facile/Intermedia/Difficile). Kopfzähler der Seite decken sich mit den Zeilen (Impianti 'Aperti 10 su 17', Piste 'Aperte 11 su 45', Stand 18.12.2026). Lifttyp aus Icon-Dateinamen (chairlift, tapis_roulant, skilift, cableway). Kein Zeitstempel auf der Seite. OSM-Polygon way/599438862 (landuse=winter_sports, name 'Riserva Bianca – Limone Piemonte', website riservabianca.it) führt ca. 9 Lift-Objekte; das Betreiberboard listet das ganze Comprensorio mit 17 Anlagen inkl. Schultapis (1400 Tapis, Maneggio Tapis) und Sektionen Morel/Limonetto. Pistenliste enthält Namensdopplungen (z.B. Alpetta Olimpica), die der Betreiber selbst führt."
+}

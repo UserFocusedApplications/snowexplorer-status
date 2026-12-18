@@ -1,0 +1,26 @@
+{
+  "id": "camp-fortune",
+  "name": "Camp Fortune",
+  "scope": "Québec, Canada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": ["way/387976209"],
+  "url": "https://campfortune.com/fr/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "pistes": {
+      "rows": "div.cf26-run",
+      "name": [".cf26-run__name", "text"],
+      "status": [".cf26-run__status", "text"],
+      "open": ["ouverte", "ouvert", "open"],
+      "closed": ["fermée", "ferme", "closed"]
+    }
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "license": "Camp Fortune — Betreiberbericht (eigene Statusseite)",
+  "notes": "Betreiber veröffentlicht auf /fr/conditions/ nur ein Pistenboard: 26 Zeilen in div.cf26-run (5 Bereiche valley/meech/glades/skyline/carpet), Status-Chip je Zeile in .cf26-run__status (Ouverte / Ouverte en soirée / Fermée), Kopfzähler '.cf26-pill__runs' sagt 0/25 pistes ouvertes — die 26. Zeile ist der Terrainpark 'Parc Pineault Park', den der Zähler nicht mitzählt. Keine Liftzeilen: Lifte stehen nur als Beschreibungstext (Vallée: 2 Quad, 1 Triple, 2 Tapis, 1 T-Bar) und im Trail-Map-Text; daher allow_no_lifts und Pisten-only. OSM zählt 9 aerialways (davon 1 zip_line, 2 unnamed), für die der Betreiber keinen Einzelstatus führt. zero_open_ok, weil das Gebiet abends schliesst (Abruf 10:53 Ortszeit: 0 offen). 'Mis à jour à 10 h 53' im Pill '.cf26-pill__updated' ist nur eine Uhrzeit ohne Datum und daher nicht als updated gebunden."
+}

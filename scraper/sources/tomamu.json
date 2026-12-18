@@ -1,0 +1,40 @@
+{
+  "id": "tomamu",
+  "name": "星野リゾート トマム スキー場",
+  "scope": "Hokkaido, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/913328023"
+  ],
+  "url": "https://www.snowtomamu.jp/winter/ski/ski-slope/condition/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lift-name",
+      "name": null,
+      "status": ["", "@class"],
+      "open": ["is-running"],
+      "closed": ["is-tempstop", "is-stopped"],
+      "unknown": ["is-schedule", "is-survey"]
+    },
+    "pistes": {
+      "rows": "div.tooltip-box",
+      "name": ["div.tooltip-box-title", "text"],
+      "status": ["", "@class"],
+      "kind": ["", "@class", "(lv\\d\\d)"],
+      "open": ["is-running"],
+      "closed": ["is-stopped"],
+      "unknown": ["is-schedule", "is-survey"]
+    }
+  },
+  "engine_needs": [
+    "DATE_FORMATS has no '%Y.%m.%d %H:%M' shape: the page prints '2026.12.18 08:27 更新' (dotted year-first), so the operator timestamp cannot be parsed and 'updated' is omitted."
+  ],
+  "license": "星野リゾート トマム (snowtomamu.jp) — 本日の営業情報",
+  "notes": "Server-rendered HTML on the operator's daily condition page. Lift states are classes on div.lift-name: is-running = 運行中 (open), is-stopped = 終日運休・営業時間外 and is-tempstop = 一時運休 (closed), is-schedule = 運行予定 and is-survey = 天候調査中 (unknown, not confirmed running). Pistes are the 29 div.tooltip-box cards in #course-status; lv00..lv03 is the difficulty from the legend (初心者/初級/中級/上級). The park items (スロープスタイルパーク etc.) sit outside tooltip-box and are not read. Operator names 6 lifts (雲海ゴンドラ, トマムエキスプレス, ロマンスチェア, パウダーエキスプレス, タワーエキスプレス, ニポチェア); OSM has ~8 aerialway objects (stations/extra objects), so 6 is the operator's full lift list, not a partial board. 18.12.2026 before opening day: all 6 lifts is-stopped -> zero_open_ok. Update stamp '2026.12.18 08:27 更新' sits in #lift-condition .condition-update (per-section: lift section and course section carry different stamps)."
+}

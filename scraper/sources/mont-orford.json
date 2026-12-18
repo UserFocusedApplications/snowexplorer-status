@@ -1,0 +1,89 @@
+{
+  "id": "mont-orford",
+  "name": "Mont-Orford",
+  "scope": "Estrie, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "relation/15656310"
+  ],
+  "url": "https://montorford.com/fr-ca/hiver/conditions-ski/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": {
+      "selector": "section.section-updated p.title",
+      "pattern": "\\d{1,2} \\w{3} \\d{4} à \\d{2}:\\d{2}:\\d{2}"
+    },
+    "lifts": {
+      "rows": "section.conditions-tracks.-chairlifts li.track",
+      "name": [
+        "h4.title span.name",
+        "text"
+      ],
+      "status": [
+        "i.icon.status",
+        "@data-tippy"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "Ouverture progressive",
+        "prévision",
+        "retard"
+      ],
+      "expand": {
+        "Télécabine hybride": [
+          "3-Gondole Hybride"
+        ],
+        "Quad Giroux Nord": [
+          "2-Quad Giroux Nord"
+        ],
+        "Quad Giroux Est": [
+          "1-Quad Giroux Est"
+        ],
+        "Alfred-Desrochers": [
+          "5-Quad Alfred D."
+        ],
+        "Rapido": [
+          "4-Triple Rapido"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "section.conditions-tracks.-ski li.track",
+      "name": [
+        "h4.title span.name",
+        "text"
+      ],
+      "status": [
+        "i.icon.status",
+        "@data-tippy"
+      ],
+      "kind": [
+        "li.item.level",
+        "@data-tippy"
+      ],
+      "open": [
+        "Ouvert"
+      ],
+      "closed": [
+        "Fermé"
+      ],
+      "unknown": [
+        "Ouverture progressive",
+        "prévision",
+        "retard"
+      ]
+    }
+  },
+  "license": "Mont-Orford — conditions des pistes et remontées (site de l'exploitant)",
+  "notes": "Server-rendered operator board on the conditions-ski page. Lifts sit in section.conditions-tracks.-chairlifts (5 remontées + 2 tapis magiques = 7 rows, matching the page's own counters 0/5 Remontées + 2/2 Tapis magiques at fetch), pistes in section.conditions-tracks.-ski (65 rows = 43 pistes + 19 sous-bois + 3 parcs à neige per the page counters). Status is the data-tippy attribute of i.icon.status: Ouvert / Ouvert damé = open, Fermé = closed, Ouverture progressive = unknown. Piste difficulty is data-tippy on li.item.level (Facile, Difficile, Très difficile, Extrêmement difficile; the last is the sous-bois). The operator publishes only 5 named lifts against 8 OSM lift objects (the 3 extra OSM objects are unnamed magic carpets, of which the board shows 2 named tapis). Timestamp 'Modifié le 18 Dec 2026 à 08:22:19' uses an abbreviated English month the engine does not parse, so operatorUpdatedAt stays null."
+}

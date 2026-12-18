@@ -1,0 +1,198 @@
+{
+  "id": "buerchen-toerbel",
+  "name": "Bürchen - Törbel (Moosalpregion)",
+  "scope": "Wallis, Schweiz — Moosalpregion, Bürchen / Törbel (Moosalp, 1 460–2 550 m)",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9142701"
+  ],
+  "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&saison=1&tab=web&xid=268",
+  "kind": "parts",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "parts": [
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(3)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(1) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(6)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(4) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "html",
+      "extract": {
+        "lifts": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Anlagen ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        },
+        "pistes": {
+          "rows": "tr",
+          "context": {
+            "selector": "h1",
+            "contains": "Pisten ("
+          },
+          "name": [
+            "td:nth-of-type(9)",
+            "text"
+          ],
+          "status": [
+            "td:nth-of-type(7) img",
+            "@src"
+          ],
+          "open": [
+            "data/status/8/1.gif"
+          ],
+          "closed": [
+            "data/status/8/3.gif"
+          ],
+          "unknown": [
+            "data/status/8/2.gif",
+            "data/status/8/0.gif"
+          ]
+        }
+      }
+    }
+  ],
+  "zero_open_ok": true,
+  "license": "Winterbulletin der Moosalp Bergbahnen AG, veröffentlicht über infosnow.ch / APG Montagne (xid=268)",
+  "notes": "Betreiberseite moosalpregion.ch/aktuell/live-info/ bettet das Infosnow-Bulletin als iframe ein (infosnow.ch/~apgmontagne/?tab=web2&xid=268&saison=1); keine eigene Zeilenliste. Gelesen wird das Bulletin selbst (tab=web, lang=de), Kopfzeilen 'Anlagen (0 von 8 Anlagen in Betrieb)' und 'Pisten (0 von 32 Pisten geöffnet)', Stand 18.12.2026 19:45. Gleiches Layout wie vercorin/pizol: drei Anlagen bzw. Pisten pro <tr>, daher parts mit Offsets 1/3, 4/6, 7/9; Status nur im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung (unbekannt), /0.gif keine Meldung (unbekannt). Die Leerzellen der letzten Zeile liefern leeren Namen und fallen raus. Betreiber nennt 8 Anlagen, darunter 'Pinocchio-Lift (nur Skischule)' (kein OSM-Lift) und ohne den OSM-Lift 'Blattlift'; die Queue zählt 8 OSM-Lifte. Pisten: 32 Zeilen inkl. dreier 'Trainingspiste SCBB'. zero_open_ok, weil die Anlagen ausserhalb der Betriebszeiten alle geschlossen melden.",
+  "engine_needs": [
+    "parts: den Betreiber-Zeitstempel ('Letzte Änderung: 18.12.2026 19:45') durchreichen; read_source() verwirft ihn für jeden Teil.",
+    "table with several items per row: three items per <tr> (same need as zinal-grimentz, vercorin)."
+  ],
+  "extract": {
+    "lifts": {
+      "expand": {
+        "Moosalp-Express": [
+          "Moosalp Express"
+        ]
+      }
+    }
+  }
+}

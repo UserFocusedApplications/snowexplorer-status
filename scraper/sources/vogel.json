@@ -1,0 +1,65 @@
+{
+  "id": "vogel",
+  "name": "Vogel",
+  "scope": "Bohinj, Slowenien",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "relation/4576014"
+  ],
+  "url": "https://vogel.si/trenutne-razmere/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sl,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table#footable_1617 tbody tr",
+      "name": [
+        "td:nth-of-type(2) strong",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "🟢",
+        "odprto",
+        "obratuje"
+      ],
+      "closed": [
+        "🔴",
+        "zaprto",
+        "ne obratuje"
+      ],
+      "unknown": [
+        "v pripravi",
+        "načrtovano"
+      ]
+    },
+    "pistes": {
+      "rows": "table#footable_1627 tbody tr",
+      "name": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "🟢",
+        "odprto"
+      ],
+      "closed": [
+        "🔴",
+        "zaprto"
+      ],
+      "skip": "območje /|Snežni park|Otroški park"
+    }
+  },
+  "license": "Vogel (Savičarna Bohinj) own live report",
+  "notes": "Operator's Slovenian live-status page vogel.si/trenutne-razmere (WordPress Ninja Tables, server-rendered legacy tables). Lift rows in table#footable_1617 (status_naprave): 9 rows, Slovenian name in td 2 strong (English translation is a sibling span/br), status is a green/red circle emoji in td 3. The page's own legend says 🟢 odprto / 🔴 zaprto. Covers the 9 aerialways of relation/4576014 (queue says ~9). Pistes in table#footable_1627 (status_proge): 15 rows, two of them are snow-park/children's-park areas (drop via skip) leaving 13 pistes. No operator timestamp on the page; a notice above the tables says the gondola is out of service for maintenance."
+}
