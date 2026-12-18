@@ -1,0 +1,76 @@
+{
+  "id": "galsterberg",
+  "name": "Galsterberg",
+  "scope": "Pruggern / Gröbming, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/407301057"
+  ],
+  "url": "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/galsterberg_resort_6328",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.lift-status-area tr.table-area__table-row--facilities",
+      "name": [
+        "div.table-area__lift-item-title",
+        "text"
+      ],
+      "status": [
+        "span.table-area__status-icon",
+        "@class"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ],
+      "expand": {
+        "Gondel EUB Galsterbergalm": [
+          "Galsterbergalmbahn"
+        ],
+        "Gipfelbahn Vorderkar": [
+          "Gipfelbahn Vorderkahr"
+        ],
+        "Tellerlift": [
+          "Tellerlift Galsterberg"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "section.slope-status-area tr.table-area__table-row",
+      "name": [
+        "td:last-child",
+        "text"
+      ],
+      "status": [
+        "span.table-area__indicator",
+        "@class"
+      ],
+      "kind": [
+        "span.table-area__category",
+        "@class",
+        "table-area__category--([a-z]+)"
+      ],
+      "open": [
+        "table-area__indicator--open"
+      ],
+      "closed": [
+        "table-area__indicator--closed"
+      ],
+      "unknown": [
+        "table-area__indicator--maintenance"
+      ]
+    }
+  },
+  "license": "Galsterbergalm Bahnen GmbH — Bergbericht (feratel facilities-detail, eingebunden auf schladming-dachstein.at)",
+  "notes": "Betreiber domain galsterberg.at antwortet mit 301 auf die Destinationsseite www.schladming-dachstein.at (Galsterberg-Seite) — dort liegt der Bergbericht als feratel 'facilities-detail' Board unter .../de/info-und-service/betriebszeiten-bergbahnen-winter/galsterberg_resort_6328 (resort_6328 = Galsterberg). Gleiche Board-Familie wie hauser-kaibling (resort_6323), planai-hochwurzen (6324), reiteralm (6326); die Region-Quelle schladming-dachstein.json liest nur Planai/Hochwurzen/Hauser Kaibling, Galsterberg ist ein eigenes Board. Server-rendered HTML, kein JS, kein Cloudflare: section.lift-status-area (Kopf 'Anlagen (4/4)') mit 4 Zeilen, section.slope-status-area (Kopf 'Pisten (12/14)') mit 14 Zeilen. Status nur in der Icon-Klasse table-area__indicator--open|--closed|--maintenance, Pisten-Schwierigkeit in span.table-area__category--green|blue|red|black. Board-Namen auf OSM-Namen gemappt (expand): 'Gondel EUB Galsterbergalm' -> Galsterbergalmbahn, 'Gipfelbahn Vorderkar' -> Gipfelbahn Vorderkahr (OSM-Schreibweise mit h), 'Tellerlift' -> Tellerlift Galsterberg; Galsterbergalmlift steht wortgleich im Board. OSM way/407301057 traegt 5 aerialways inkl. eines unnamed magic_carpet (way/351535227) — der Betreiber zaehlt 4 Anlagen ('1 Seilbahn und 3 kinderfreundliche Lifte'), nichts ergaenzt. Pisten: der Betreiber zaehlt 14 Zeilen (12/14) inkl. 'Skitour Galsterberg' (ohne Schwierigkeit) und drei Skiweg-Zeilen; '1 Talabfahrt' steht zweimal (rot und blau) — alles so veroeffentlicht, nichts weggeschnitten. zero_open_ok, weil das Board ausserhalb der Betriebszeiten (Gondel 08:30-16:00) alles auf closed dreht. Kein updated-Stempel auf der Seite, daher kein updated-Feld."
+}
