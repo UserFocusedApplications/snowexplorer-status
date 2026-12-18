@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Méribel",
     "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/meribel",
@@ -20,9 +20,9 @@
     "license": "Les 3 Vallées live opening page"
   },
   "counts": {
-    "open": 37,
+    "open": 33,
     "closed": 4,
-    "unknown": 0,
+    "unknown": 4,
     "total": 41
   },
   "lifts": [
@@ -61,7 +61,7 @@
     {
       "id": "meribel-4",
       "name": "Arpasson",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "meribel-5",
       "name": "Bouquetin",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "meribel-8",
       "name": "Chatelet.",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "meribel-22",
       "name": "Mont Vallon",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "meribel-27",
       "name": "Olympic",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -269,7 +269,7 @@
     {
       "id": "meribel-30",
       "name": "Pas du Lac 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -357,8 +357,8 @@
   ],
   "pisteCounts": {
     "open": 63,
-    "closed": 26,
-    "unknown": 3,
+    "closed": 24,
+    "unknown": 5,
     "total": 92
   },
   "pistes": [
@@ -492,7 +492,7 @@
       "id": "meribel-p18",
       "name": "Chatelet",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -513,7 +513,7 @@
       "id": "meribel-p21",
       "name": "Combe du Vallon",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -660,7 +660,7 @@
       "id": "meribel-p42",
       "name": "Hulotte",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -716,7 +716,7 @@
       "id": "meribel-p50",
       "name": "Lièvre",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

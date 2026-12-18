@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 26,
-    "closed": 4,
+    "open": 21,
+    "closed": 9,
     "unknown": 1,
     "total": 31
   },
@@ -30,18 +30,20 @@
     {
       "id": "laax-0",
       "name": "Crap Sogn Gion - Crap Masegn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-1",
       "name": "Sogn Martin - La Siala",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-2",
@@ -212,11 +214,11 @@
     {
       "id": "laax-22",
       "name": "LSB 2 Crap Sogn Gion - Crap Masegn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn"
+      "statusNote": "Öffnet morgen um 09:00 Uhr · Keine geöffneten Schneesportpisten ab Crap Masegn"
     },
     {
       "id": "laax-23",
@@ -245,10 +247,11 @@
     {
       "id": "laax-26",
       "name": "Mughels",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet Donnerstag um 09:00 Uhr"
     },
     {
       "id": "laax-27",
@@ -261,10 +264,12 @@
     {
       "id": "laax-28",
       "name": "FlemX Segnes - Cassons",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "nur noch Talfahrten möglich - starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-29",
@@ -284,8 +289,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 55,
-    "closed": 92,
+    "open": 52,
+    "closed": 95,
     "unknown": 0,
     "total": 147
   },
@@ -350,7 +355,7 @@
       "id": "laax-p8",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -553,7 +558,7 @@
       "id": "laax-p37",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1295,7 +1300,7 @@
       "id": "laax-p143",
       "name": "La Siala - Mutta Rodunda",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

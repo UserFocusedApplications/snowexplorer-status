@@ -13,8 +13,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Andermatt+Disentis+Sedrun",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/gemsstock",
@@ -22,9 +22,9 @@
     "license": "Andermatt+Sedrun+Disentis Live Dashboard (ASDM AG)"
   },
   "counts": {
-    "open": 15,
-    "closed": 13,
-    "unknown": 3,
+    "open": 13,
+    "closed": 18,
+    "unknown": 0,
     "total": 31
   },
   "lifts": [
@@ -39,7 +39,7 @@
     {
       "id": "andermatt-disentis-sedrun-1",
       "name": "Gemsstock-Bahn",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -71,7 +71,7 @@
     {
       "id": "andermatt-disentis-sedrun-5",
       "name": "Gütsch-Express (Nätschen-Gütsch)",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -79,7 +79,7 @@
     {
       "id": "andermatt-disentis-sedrun-6",
       "name": "Gütsch-Flyer",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -111,7 +111,7 @@
     {
       "id": "andermatt-disentis-sedrun-10",
       "name": "Oberalp-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -119,7 +119,7 @@
     {
       "id": "andermatt-disentis-sedrun-11",
       "name": "Calmut-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -278,9 +278,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 25,
+    "open": 24,
     "closed": 32,
-    "unknown": 25,
+    "unknown": 26,
     "total": 82
   },
   "pistes": [
@@ -624,7 +624,7 @@
       "id": "andermatt-disentis-sedrun-p48",
       "name": "Alpsu",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {

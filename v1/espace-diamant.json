@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Espace Diamant",
     "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 18,
-    "closed": 16,
-    "unknown": 43,
+    "closed": 4,
+    "unknown": 55,
     "total": 77
   },
   "lifts": [
@@ -157,10 +157,11 @@
     {
       "id": "espace-diamant-16",
       "name": "Bellasta",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-17",
@@ -221,10 +222,11 @@
     {
       "id": "espace-diamant-24",
       "name": "Challiers",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-25",
@@ -237,10 +239,11 @@
     {
       "id": "espace-diamant-26",
       "name": "Chozal",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-27",
@@ -253,18 +256,20 @@
     {
       "id": "espace-diamant-28",
       "name": "Jorets",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-29",
       "name": "Manant",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-30",
@@ -277,26 +282,29 @@
     {
       "id": "espace-diamant-31",
       "name": "Aiglon",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-32",
       "name": "Coqs",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-33",
       "name": "Fées",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-34",
@@ -309,18 +317,20 @@
     {
       "id": "espace-diamant-35",
       "name": "Gentianes",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-36",
       "name": "Palette",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-37",
@@ -333,10 +343,11 @@
     {
       "id": "espace-diamant-38",
       "name": "Trolliers",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-39",
@@ -373,10 +384,11 @@
     {
       "id": "espace-diamant-43",
       "name": "TELECORDE LUTINS",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-44",
@@ -644,9 +656,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 105,
-    "closed": 62,
-    "unknown": 135,
+    "open": 100,
+    "closed": 59,
+    "unknown": 143,
     "total": 302
   },
   "pistes": [
@@ -668,7 +680,7 @@
       "id": "espace-diamant-p2",
       "name": "Grange",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -710,7 +722,7 @@
       "id": "espace-diamant-p8",
       "name": "Prarian",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -780,14 +792,14 @@
       "id": "espace-diamant-p18",
       "name": "Maison Neuve",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p19",
       "name": "Passage",
       "kind": "TRAIL",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -815,7 +827,7 @@
       "id": "espace-diamant-p23",
       "name": "Entre Deux Nants",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -836,7 +848,7 @@
       "id": "espace-diamant-p26",
       "name": "Les Chardons",
       "kind": "TRAIL",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -850,7 +862,7 @@
       "id": "espace-diamant-p28",
       "name": "Paravy",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -864,14 +876,14 @@
       "id": "espace-diamant-p30",
       "name": "Stade",
       "kind": "TRAIL",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p31",
       "name": "Crestvoluge",
       "kind": "TRAIL",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1102,7 +1114,7 @@
       "id": "espace-diamant-p64",
       "name": "LES FEES",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1130,7 +1142,7 @@
       "id": "espace-diamant-p68",
       "name": "LIAISON TROLLIERS-COQS",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1284,7 +1296,7 @@
       "id": "espace-diamant-p90",
       "name": "DROSERA",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1312,7 +1324,7 @@
       "id": "espace-diamant-p94",
       "name": "Frêtes",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1340,7 +1352,7 @@
       "id": "espace-diamant-p98",
       "name": "LES ESSERTS",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1382,14 +1394,14 @@
       "id": "espace-diamant-p104",
       "name": "LIAISON RUAN-DROSERA",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p105",
       "name": "LIAISON TROLLIERS-LEZETTE",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1508,7 +1520,7 @@
       "id": "espace-diamant-p122",
       "name": "CAVE",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1578,7 +1590,7 @@
       "id": "espace-diamant-p132",
       "name": "LIAISON BELLEVUE-CAVE",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1599,7 +1611,7 @@
       "id": "espace-diamant-p135",
       "name": "RUAN PARTIE HAUTE",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1620,7 +1632,7 @@
       "id": "espace-diamant-p138",
       "name": "STADE HIRONDELLES",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1634,7 +1646,7 @@
       "id": "espace-diamant-p140",
       "name": "Bouquetin",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

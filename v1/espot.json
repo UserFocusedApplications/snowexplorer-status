@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": "2026-12-18T07:35:00Z",
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Espot",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
@@ -28,19 +28,19 @@
   "lifts": [
     {
       "id": "espot-0",
-      "name": "Cinta Debutants I",
-      "status": "closed",
+      "name": "Cinta Debutants II",
+      "status": "open",
       "reportedAt": "2026-12-18T07:35:00Z",
       "region": null,
       "liftType": "Cinta transportadora"
     },
     {
       "id": "espot-1",
-      "name": "Cinta Debutants II",
-      "status": "open",
+      "name": "Cinta Debutants I",
+      "status": "closed",
       "reportedAt": "2026-12-18T07:35:00Z",
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "espot-2",
@@ -64,7 +64,7 @@
       "status": "closed",
       "reportedAt": "2026-12-18T07:35:00Z",
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     }
   ],
   "pisteCounts": {

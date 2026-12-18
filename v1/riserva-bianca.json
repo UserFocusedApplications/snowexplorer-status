@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Riserva Bianca",
     "url": "https://riservabianca.it/impianti-piste",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "open": 7,
-    "closed": 9,
+    "closed": 10,
     "unknown": 0,
-    "total": 16
+    "total": 17
   },
   "lifts": [
     {
@@ -108,7 +108,7 @@
     },
     {
       "id": "riserva-bianca-10",
-      "name": "Tapis Roulant 1400",
+      "name": "1400 Tapis (riservato scuole sci)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -140,6 +140,14 @@
     },
     {
       "id": "riserva-bianca-14",
+      "name": "Maneggio Tapis (riservato Scuola sci)",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "tapis_roulant"
+    },
+    {
+      "id": "riserva-bianca-15",
       "name": "San Secondo",
       "status": "closed",
       "reportedAt": null,
@@ -147,7 +155,7 @@
       "liftType": "skilift"
     },
     {
-      "id": "riserva-bianca-15",
+      "id": "riserva-bianca-16",
       "name": "Gegia",
       "status": "closed",
       "reportedAt": null,
@@ -157,9 +165,9 @@
   ],
   "pisteCounts": {
     "open": 8,
-    "closed": 35,
+    "closed": 37,
     "unknown": 0,
-    "total": 43
+    "total": 45
   },
   "pistes": [
     {
@@ -451,14 +459,28 @@
     },
     {
       "id": "riserva-bianca-p41",
-      "name": "Tapis Roulant 1400 (riservato scuole sci)",
+      "name": "Campo Scuola 1400 (riservato scuole sci)",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "riserva-bianca-p42",
-      "name": "Gegia",
+      "name": "Maneggio Alta",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "riserva-bianca-p43",
+      "name": "Maneggio Bassa",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "riserva-bianca-p44",
+      "name": "Campo Scuola Maneggio",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
