@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-17",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T13:38:56+00:00",
-  "validUntil": "2026-12-24T13:38:56+00:00",
+  "fetchedAt": "2026-12-18T08:18:44+00:00",
+  "validUntil": "2026-12-25T08:18:44+00:00",
   "source": {
     "name": "Titlis Bergbahnen",
     "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
@@ -20,10 +20,10 @@
     "license": "Titlis Bergbahnen AG — Live-Status, SisControl/SisMedia-Export der Betreiber-Website"
   },
   "counts": {
-    "open": 10,
-    "closed": 8,
-    "unknown": 0,
-    "total": 18
+    "open": 7,
+    "closed": 10,
+    "unknown": 2,
+    "total": 19
   },
   "lifts": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-2",
       "name": "Sessellift Jochstock-Xpress",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -108,7 +108,7 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-10",
-      "name": "Sessellift Ice Flyer",
+      "name": "Trübsee – Stand",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -116,14 +116,22 @@
     },
     {
       "id": "skipisten-titlis-bergbahnen-11",
-      "name": "Gletscher Skilift",
-      "status": "open",
+      "name": "Sessellift Ice Flyer",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-12",
+      "name": "Gletscher Skilift",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skipisten-titlis-bergbahnen-13",
       "name": "Sessellift Rindertitlis-Laubersgrat",
       "status": "open",
       "reportedAt": null,
@@ -131,7 +139,7 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-13",
+      "id": "skipisten-titlis-bergbahnen-14",
       "name": "Skilift Gerschnialp",
       "status": "closed",
       "reportedAt": null,
@@ -139,7 +147,7 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-14",
+      "id": "skipisten-titlis-bergbahnen-15",
       "name": "Skilift Eggen",
       "status": "closed",
       "reportedAt": null,
@@ -147,7 +155,7 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-15",
+      "id": "skipisten-titlis-bergbahnen-16",
       "name": "Ponylift",
       "status": "closed",
       "reportedAt": null,
@@ -155,7 +163,7 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-16",
+      "id": "skipisten-titlis-bergbahnen-17",
       "name": "Schmugglis Winterland",
       "status": "closed",
       "reportedAt": null,
@@ -163,18 +171,18 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-17",
+      "id": "skipisten-titlis-bergbahnen-18",
       "name": "TITLIS Connect Stand – Titlis",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 12,
-    "unknown": 4,
+    "open": 11,
+    "closed": 15,
+    "unknown": 0,
     "total": 26
   },
   "pistes": [
@@ -182,21 +190,21 @@
       "id": "skipisten-titlis-bergbahnen-p0",
       "name": "1 Gletscher",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p1",
       "name": "1a Ice Flyer",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p2",
       "name": "1 Marco-Odermatt-Piste Rotegg",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -245,7 +253,7 @@
       "id": "skipisten-titlis-bergbahnen-p9",
       "name": "10 Jochstock - Jochpass",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -280,7 +288,7 @@
       "id": "skipisten-titlis-bergbahnen-p14",
       "name": "3a Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -315,7 +323,7 @@
       "id": "skipisten-titlis-bergbahnen-p19",
       "name": "9b Graustock Jochpass - Trübsee",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -343,7 +351,7 @@
       "id": "skipisten-titlis-bergbahnen-p23",
       "name": "1c Galti",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
