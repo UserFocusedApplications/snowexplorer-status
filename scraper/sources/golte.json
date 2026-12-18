@@ -1,0 +1,60 @@
+{
+  "id": "golte",
+  "name": "Golte",
+  "scope": "Mozirje / Logarska dolina, Slovenija",
+  "country": "si",
+  "timezone": "Europe/Ljubljana",
+  "osmIDs": [
+    "way/541164455"
+  ],
+  "url": "https://www.golte.si/zima/smucanje/proge/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sl,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.openingHours.devices:has(h3:-soup-contains-own(\"Naprave\")) div.flex",
+      "name": [
+        "div.col1_3.first",
+        "text"
+      ],
+      "status": [
+        "div.col1_3:nth-of-type(2) span.body20.secondary",
+        "text"
+      ],
+      "open": [
+        "obratuje",
+        "odprto"
+      ],
+      "closed": [
+        "ne obratuje",
+        "zaprto"
+      ],
+      "skip": "^Naprave$|^Proge$|^Aktivnost$"
+    },
+    "pistes": {
+      "rows": "div.openingHours.devices:has(h3:-soup-contains-own(\"Proge\")) div.flex",
+      "name": [
+        "div.col1_3.first",
+        "text"
+      ],
+      "status": [
+        "div.col1_3:nth-of-type(2) span.body20.secondary",
+        "text"
+      ],
+      "open": [
+        "obratuje",
+        "odprto"
+      ],
+      "closed": [
+        "ne obratuje",
+        "zaprto"
+      ],
+      "skip": "^Proge$|^Naprave$|^Aktivnost$|Snežni park|Otroški poligon|smučarska pot"
+    }
+  },
+  "license": "Golte (Smučišče Golte, JP Krajinski park Golte) own live report",
+  "notes": "Betreiber: Golte, d.o.o. Statusseite /zima/smucanje/proge/ ('Proge in naprave'), server-gerendert (Gutenberg/WPBakery-Block 'operating-time-big'). Drei Bloecke mit identischer Struktur (div.openingHours.devices.table3Col) fuer Naprave (Lifte), Proge (Pisten) und Aktivnost (Aktivitaeten); die Bloecke werden ueber ihren Kopf-h3 (<h3>Naprave</h3>/<h3>Proge</h3>) per :has(h3:-soup-contains-own(...)) getrennt — ein context.contains auf den Blocktext reicht nicht, weil der Aktivitaeten-Block 'Tekaške proge' enthaelt und damit 'proge' matcht. Zeilen div.flex mit drei div.col1_3: Name (div.col1_3.first), Status (span.body20.secondary, Text 'Obratuje'/'Ne obratuje' bzw. 'odprto'/'zaprto'), Oeffnungszeit. 'Ne obratuje' enthaelt 'obratuje' -> laengster Treffer gewinnt (geprueft, 3 geschlossene Lifte korrekt). Kopfzeilen 'Naprave'/'Proge' per skip entfernt. 7 Betreiberzeilen fuer Lifte (Nihalka Žekovec, Sedežnica Medvedjak, Sedežnica Smrekovec, Sedežnica Stari Stani, Sedežnica Ročka, Vlečnica Morava, Tekoči trak) gegen 6 OSM-aerialways von way/541164455 (Tekoči trak = Foerderband ohne OSM-Way). Pisten: 16 Zeilen, davon 'Otroški poligon', 'Snežni park' und zwei 'smučarska pot' (Skiwanderwege) per skip entfernt -> 12 alpine Pisten. Kein Zeitstempel, keine Typ-/Schwierigkeitsspalte (Lifttyp nur implizit im Namen: Nihalka/Sedežnica/Vlečnica) -> kein kind. Ausserhalb der Betriebszeiten und in der Vorsaison steht ueberall 'ne obratuje' -> zero_open_ok."
+}
