@@ -1,0 +1,94 @@
+{
+  "id": "mariazell-buergeralpe",
+  "name": "Mariazell – Bürgeralpe",
+  "scope": "Mariazell, Steiermark, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/14308352"
+  ],
+  "url": "https://winter.intermaps.com/mariazeller_buergeralpe/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "4 SB-St. Sebastian": [
+          "4er Sesselbahn St. Sebastian"
+        ],
+        "4 SL-Hofstatt": [
+          "Hofstattlift"
+        ],
+        "Übungslift": [
+          "Übungslift Zuckerwiese"
+        ],
+        "Seilbahn Mariazeller Bürgeralpe": [
+          "Bürgeralpe Express"
+        ]
+      },
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "skip": "^Rodelbahn$",
+      "plannedOpen": [
+        "in_preparation",
+        "scheduled"
+      ]
+    }
+  },
+  "license": "Mariazeller Bürgeralpe — intermaps-Winterpanorama (Betreiber-Board der buergeralpe.at-Statusseite)",
+  "notes": "Betreiber: Mariazeller Bürgeralpe (buergeralpe.at). Deren Statusseite /winter/oeffnungszeiten-pisteninfos/ bettet als 'Interaktiver Pistenplan' (iframe, 'Der tagesaktuelle Status der Lifte und Skipisten') das intermaps-Winterboard winter.intermaps.com/mariazeller_buergeralpe ein; gelesen wird der Datenendpunkt .../data?lang=de (lifts[]/slopes[] mit popup.title/status/subtitle bzw. difficulty, lastUpdate = ISO-Stempel). Auf derselben Seite sitzen zusaetzlich zwei bergfex-Widgets (content.bergfex.at/lifte/28 und /pisten/28) — Aggregatordaten, absichtlich NICHT verwendet; die Schneetabelle wird per bergfex-JSON gefuellt und bleibt darum draussen (kein extract.snow). Board fuehrt 4 Lifte (OSM relation/14308352 hat 5 aerialways: der t-bar 'Jubilaeumslift' fehlt im Board — Betreibertext nennt ebenfalls nur Buergeralpe-Express, Sessellift Nord-West/St. Sebastian, Sessellift Hofstatt, Uebungslift; nichts ergaenzt). Board-Namen auf die OSM-Namen gemappt (expand), weil der Betreiber Kurzformen nutzt ('4 SB-St. Sebastian' -> '4er Sesselbahn St. Sebastian', '4 SL-Hofstatt' -> 'Hofstattlift', 'Seilbahn Mariazeller Buergeralpe' -> 'Buergeralpe Express', 'Uebungslift' -> 'Uebungslift Zuckerwiese'). Pisten: 11 alpine Abfahrten + 1 Rodelbahn (Zeile ohne Schwierigkeit, per skip entfernt); der Betreiber nennt in der Prosa '8 Pisten mit 11,5 km', das Board listet 11 — Board ist massgeblich, nichts weggeschnitten. zero_open_ok, weil das Board ausserhalb der Betriebszeiten (Seilbahn 9-16 Uhr) alles auf closed dreht."
+}
