@@ -1,0 +1,73 @@
+{
+  "id": "macugnaga",
+  "name": "Macugnaga – Monterosa Ski",
+  "scope": "Macugnaga / Valle Anzasca, Piemonte, Italia",
+  "country": "it",
+  "timezone": "Europe/Rome",
+  "osmIDs": [
+    "relation/6888097"
+  ],
+  "url": "https://macugnagamonterosaski.com/impianti/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "snow": false,
+    "lifts": {
+      "rows": "div.skilift-grid div.macu-table-item",
+      "name": [
+        "div.item-name",
+        "text"
+      ],
+      "status": [
+        "span.status-dot",
+        "@class"
+      ],
+      "kind": [
+        "div.item-icon img",
+        "@src",
+        "-([a-z]+)\\.png"
+      ],
+      "open": [
+        "status-dot open"
+      ],
+      "closed": [
+        "status-dot close"
+      ],
+      "unknown": [
+        "status-dot alert"
+      ],
+      "skip": "^Nome Impianto$"
+    },
+    "pistes": {
+      "rows": "div.ski-slopes-grid div.macu-table-item",
+      "name": [
+        "div.item-name",
+        "text"
+      ],
+      "status": [
+        "span.status-dot",
+        "@class"
+      ],
+      "kind": [
+        "div.slope-difficulty",
+        "text"
+      ],
+      "open": [
+        "status-dot open"
+      ],
+      "closed": [
+        "status-dot close"
+      ],
+      "unknown": [
+        "status-dot alert"
+      ],
+      "skip": "^Nome Pista$|Ciaspolata|Fondo Signal|Free Area"
+    }
+  },
+  "license": "Macugnaga Trasporti e Servizi (MTS) — stato impianti e piste (macugnagamonterosaski.com/impianti/)",
+  "notes": "Betreiber ist Macugnaga Trasporti e Servizi (MTS); die Seite macugnaga-monterosa.it (Proloco/MyCity) verlinkt sie ausdruecklich als 'sito ufficiale del gestore'. Board ist serverseitig gerendertes WordPress (Plugin wpp-macugnaga-ski-status), kein JavaScript, kein Feed: zwei Tabs (BELVEDERE, MONTE MORO), je ein div.skilift-grid (Lifte) und ein div.ski-slopes-grid (Pisten); Zeilen div.macu-table-item mit div.item-name (Kopfzeile ist div.macu-table-header und faellt von selbst raus), Status NUR als Klasse von span.status-dot: 'open' = offen, 'close' = zu, 'alert' = Warnstatus (z.B. 'APERTO WEEK END', 'raggiungibile solo a piedi') und deshalb bewusst unknown. Liftttyp aus dem Icon-Dateinamen (seggiovia/skilift/funivia). Ein saisonaler Kopfzähler fehlt, die Seite nennt stattdessen Warnblöcke (div.ski-area-warning 'Tutto il comprensorio … è chiuso.', div.macu-table-warning mit Freitext) — die sind keine Zeilen und werden nicht gelesen. WICHTIG: Die Tabellen sind ausserhalb der Saison leer ('Nessun impianto disponibile per il comprensorio selezionato.'). Am 18.12.2026 fuehrt das Board null Zeilen, weil die Saison 2026/27 in Macugnaga noch nicht laeuft (Belvedere-Auftakt wegen ausstehender ANSFISA-Freigabe verschoben, Monte-Moro-Funivia seit dem Unfall vom 30.12.2025 in Reparatur); der Saisonstand laut Wayback: 07.11.2025 und 20.06./11.08.2025 je 4 Liftzeilen (Pecetto - Burki, Burki - Belvedere, Staffa - Alpe Bill, Alpe Bill - Passo Moro), 23.01.2026 und 12.04.2026 je 6 Liftzeilen (zusaetzlich Burki III und Tappeti Campo Scuola) plus Pisten. Deshalb allow_no_lifts + zero_open_ok; der Haken an der Regel ist am Archivstand 23.01.2026 geprueft (6 Lifte, 3 Spalten, echte Namen). Pisten: das Grid enthaelt auch Winterwander-/Langlauf- und Schlittelzeilen (Ciaspolata …, Fondo Signal …, Free Area Bob e Slitte) — die sind per skip entfernt; Schwierigkeit ist der Text des Betreibers (Principianti/Facile/Intermedia/Difficile). Kein Zeitstempel auf der Seite. Die OSM-Zahl ~7 sind Laengen-/Stationsobjekte, der Betreiber fuehrt 6 Anlagen (4 Belvedere, 2 Monte Moro)."
+}
