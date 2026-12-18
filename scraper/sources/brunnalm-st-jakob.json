@@ -1,0 +1,86 @@
+{
+  "id": "brunnalm-st-jakob",
+  "name": "Brunnalm / St. Jakob",
+  "scope": "Skizentrum St. Jakob i. Defereggental (Brunnalm), Osttirol, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/342012262"
+  ],
+  "url": "https://winter.intermaps.com/st_jakob/data?lang=de",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9",
+    "Referer": "https://www.stjakob-ski.at/winter/pistenpanorama"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ],
+      "expand": {
+        "Brunnalm - 6 EUB": [
+          "Brunnalmbahn"
+        ],
+        "3er Sessellift Mooserberg": [
+          "Mooserbergbahn"
+        ],
+        "6er Weißspitzbahn": [
+          "Weißspitzbahn"
+        ],
+        "6er Leppleskofel": [
+          "Leppleskofelbahn"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": [
+        "open",
+        "offen",
+        "geöffnet"
+      ],
+      "closed": [
+        "closed",
+        "geschlossen",
+        "closed_outoforder",
+        "außer Betrieb"
+      ],
+      "unknown": [
+        "unknown",
+        "nostatus",
+        "no status",
+        "in_preparation",
+        "scheduled",
+        "keine Meldung"
+      ]
+    }
+  },
+  "license": "Skizentrum St. Jakob i. D. (Bergbahnen St. Jakob) — intermaps-Winterboard, vom Betreiber selbst auf stjakob-ski.at/winter/pistenpanorama eingebettet",
+  "notes": "Betreiber: Bergbahnen St. Jakob (Skizentrum St. Jakob i. Defereggental), www.stjakob-ski.at. Die Betreiberseite /winter/pistenpanorama bettet als 'Digi Map' den intermaps-Pistenplan winter.intermaps.com/st_jakob ein (iframe, 100%x710); gelesen wird dessen Datenendpunkt .../data?lang=de (lifts[]/slopes[] mit popup.title, popup.status, popup.subtitle bzw. popup.difficulty; lastUpdate = ISO-Stempel, im Abruf 2026-12-16T08:20:12). Der Betreiber veroeffentlicht selbst KEINE Zeilenliste: /aktuelles/schneebericht zeigt nur Aggregat-Zaehler (8/19 Pisten geoeffnet, 5/7 Bahnen geoeffnet, 1/1 Seilbahnen, 2/3 Sesselbahnen, 1/2 Schlepplifte, 1/1 Schischullift) plus Talabfahrten und Schneehoehe — deshalb intermaps als das vom Betreiber eingebettete Board, keine Aggregatoren. Board fuehrt 7 Lifte, deckungsgleich mit den OSM-Liftnamen an way/342012262 (Leppleskofelbahn, Uebungslift, Brunnalmbahn, Mooserbergbahn, Weissspitzbahn, St. Leonhardlift, Feistritzlift); expand fuer die vier abweichenden Betreibernamen ('Brunnalm - 6 EUB'->Brunnalmbahn, '3er Sessellift Mooserberg'->Mooserbergbahn, '6er Weissspitzbahn'->Weissspitzbahn, '6er Leppleskofel'->Leppleskofelbahn), die uebrigen drei sind exakt. Board-Status im Abruf: 5 offen, 2 geschlossen (Feistritzlift, 6er Leppleskofel) — deckt sich mit den Zaehlern des Schneeberichts. Pisten: Board 20 slopes (9 offen, 10 geschlossen, 1 unknown 'Skipiste 12' ohne Schwierigkeit), darunter 'Skiroute' (mittel) und 'Kinderskipark (K)'/Skiweg; der Betreibertext nennt 19 Pisten, die Board-Zeilen sind massgeblich, nichts weggeschnitten. Die routes[]-Liste (Winterwanderweg Mooseralm) wird nicht gelesen. zero_open_ok, weil das Board ausserhalb der Betriebszeiten (erste Bergfahrt 09:00, letzte Talfahrt 16:15) alles auf closed dreht. Header 'Referer' ist der Betreiberseite entnommen, nicht geraten."
+}
