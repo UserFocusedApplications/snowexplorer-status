@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-17",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T13:38:56+00:00",
-  "validUntil": "2026-12-24T13:38:56+00:00",
+  "fetchedAt": "2026-12-18T08:18:44+00:00",
+  "validUntil": "2026-12-25T08:18:44+00:00",
   "source": {
     "name": "Les Trois Vallées",
     "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees",
@@ -20,9 +20,9 @@
     "license": "Les 3 Vallées live opening page"
   },
   "counts": {
-    "open": 129,
+    "open": 125,
     "closed": 29,
-    "unknown": 0,
+    "unknown": 4,
     "total": 158
   },
   "lifts": [
@@ -669,7 +669,7 @@
     {
       "id": "les-trois-vallees-80",
       "name": "Morel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -693,7 +693,7 @@
     {
       "id": "les-trois-vallees-83",
       "name": "Olympe 2",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -877,7 +877,7 @@
     {
       "id": "les-trois-vallees-106",
       "name": "DORON",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -901,7 +901,7 @@
     {
       "id": "les-trois-vallees-109",
       "name": "MASSE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -917,7 +917,7 @@
     {
       "id": "les-trois-vallees-111",
       "name": "MONT DE LA CHAMBRE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -1085,7 +1085,7 @@
     {
       "id": "les-trois-vallees-132",
       "name": "Bouchet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -1141,7 +1141,7 @@
     {
       "id": "les-trois-vallees-139",
       "name": "Deux Lacs",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -1197,7 +1197,7 @@
     {
       "id": "les-trois-vallees-146",
       "name": "Télécabine d'Orelle-Caron",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -1292,8 +1292,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 277,
-    "closed": 98,
+    "open": 273,
+    "closed": 102,
     "unknown": 9,
     "total": 384
   },
@@ -1316,7 +1316,7 @@
       "id": "les-trois-vallees-p2",
       "name": "Boulevard des Amoureux",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1778,7 +1778,7 @@
       "id": "les-trois-vallees-p68",
       "name": "Murettes",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2268,7 +2268,7 @@
       "id": "les-trois-vallees-p138",
       "name": "Coqs",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2352,7 +2352,7 @@
       "id": "les-trois-vallees-p150",
       "name": "Fouine",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2394,7 +2394,7 @@
       "id": "les-trois-vallees-p156",
       "name": "Gypaète",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -2527,7 +2527,7 @@
       "id": "les-trois-vallees-p175",
       "name": "Ours",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2681,7 +2681,7 @@
       "id": "les-trois-vallees-p197",
       "name": "Snowpark - Turn & Run",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -2821,7 +2821,7 @@
       "id": "les-trois-vallees-p217",
       "name": "Boulevard du Doron",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -3031,7 +3031,7 @@
       "id": "les-trois-vallees-p247",
       "name": "Friendly Natural Park",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -3150,7 +3150,7 @@
       "id": "les-trois-vallees-p264",
       "name": "Menuires",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -3402,7 +3402,7 @@
       "id": "les-trois-vallees-p300",
       "name": "Adrien Théaux",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -3486,7 +3486,7 @@
       "id": "les-trois-vallees-p312",
       "name": "Bouchet",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -3584,7 +3584,7 @@
       "id": "les-trois-vallees-p326",
       "name": "Combe de Rosaël",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -3598,7 +3598,7 @@
       "id": "les-trois-vallees-p328",
       "name": "Coraia",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -3612,7 +3612,7 @@
       "id": "les-trois-vallees-p330",
       "name": "Cristaux",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -3675,7 +3675,7 @@
       "id": "les-trois-vallees-p339",
       "name": "Face Nord",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
