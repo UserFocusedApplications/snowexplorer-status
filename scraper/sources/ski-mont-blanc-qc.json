@@ -1,0 +1,74 @@
+{
+  "id": "ski-mont-blanc-qc",
+  "name": "Ski Mont Blanc",
+  "scope": "Saint-Faustin–Lac-Carré, Laurentides, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "relation/5853609"
+  ],
+  "url": "https://app.gettrail.info/embed/3e435d5b-aa7a-4105-b3d2-8b20cfcc7531/tabletrails",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.6"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ui-disclosure div.flex.items-center.gap-2.py-2.px-4",
+      "context": {
+        "within": "ui-disclosure",
+        "contains": "REMONTÉES MÉCANIQUES"
+      },
+      "name": [
+        "span.truncate",
+        "text",
+        "^([^|]+?)\\s*(?:\\||$)"
+      ],
+      "status": [
+        "svg[title]",
+        "@title"
+      ],
+      "open": [
+        "Ouvert",
+        "Open"
+      ],
+      "closed": [
+        "Fermé",
+        "Ferme",
+        "Closed"
+      ],
+      "unknown": [
+        "Blank",
+        "N/A"
+      ]
+    },
+    "pistes": {
+      "rows": "ui-disclosure div.flex.items-center.gap-2.py-2.px-4",
+      "name": [
+        "span.truncate",
+        "text",
+        "^\\d+\\s*-\\s*(.+)$"
+      ],
+      "status": [
+        "svg[title]",
+        "@title"
+      ],
+      "open": [
+        "Ouvert",
+        "Open"
+      ],
+      "closed": [
+        "Fermé",
+        "Ferme",
+        "Closed"
+      ],
+      "unknown": [
+        "Blank",
+        "N/A"
+      ]
+    }
+  },
+  "license": "Ski Mont Blanc — conditions des pistes et remontées (tableau GetTrail, eingebettet auf skimontblanc.com/infos-et-conditions-montagne/)",
+  "notes": "Betreiber: skimontblanc.com (Parc à neige Laurentides / Ski Mont Blanc). Die eigene Statusseite /infos-et-conditions-montagne/ traegt keine Zeilen; sie bindet das GetTrail-Widget als iframe https://app.gettrail.info/embed/3e435d5b-aa7a-4105-b3d2-8b20cfcc7531/tabletrails ein (Anbieter GetTrail.info, Daten pflegt der Betreiber selbst). Das Widget liefert serverseitiges HTML mit fuenf Abschnitten (REMONTÉES MÉCANIQUES, MONT BLANC, MONT FAUSTIN, MONT BLANC NORD, RANDONNÉE ALPINE | TOURING); Status ist das SVG-title der Zeile (Ouvert/Fermé). Lifte: der Abschnitt REMONTÉES MÉCANIQUES traegt 7 Zeilen (Tapis Blanc, Triple Blanc, Quad Blanc, Triple Faustin, Quad Faustin, Tapis Faustin, Quad Nord), die Kopfmarke des Widgets sagt 3 offen / 4 zu — deckt sich mit dem Abruf am 18.12.2026 (3 open). Pisten: alle Zeilen mit Nummernprefix 'N - Name' in den drei Sektoren (Mont Blanc 21, Mont Faustin 15, Mont Blanc Nord 14 = 50), Prefix im Reportnamen entfernt, weil die OSM-Namen ohne Nummer stehen (z.B. '37 - Chianti' -> 'Chianti'); Gebaeude (Chalet Principal, Restaurant O'Bayou, Chalet Faustin, Refuge Nord) und die fuenf Routen unter RANDONNÉE ALPINE haben keinen Nummernprefix und fallen ueber die Namensregex raus. OSM-Bundle fuehrt 7 Lifte: sechs Namen stimmen exakt, der siebte OSM-Lift 'Marmotte' (magic_carpet) heisst im Board 'Tapis Faustin' (Board-Zeile bleibt wie veroeffentlicht). OSM-Pisten 69 Objekte (inkl. Duplikate und Unnamed) gegen 50 Betreiberzeilen. Kein Betreiber-Zeitstempel: das Widget zeigt 'CONDITIONS DES PISTES 18 déc. @ 10:00' ohne Jahr, build.py kann das nicht parsen -> operatorUpdatedAt bleibt null. zero_open_ok, weil das Board nach Betriebsschluss alles auf Fermé setzt."
+}
