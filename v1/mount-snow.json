@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-17",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T13:38:38+00:00",
-  "validUntil": "2026-12-24T13:38:38+00:00",
+  "fetchedAt": "2026-12-18T08:18:26+00:00",
+  "validUntil": "2026-12-25T08:18:26+00:00",
   "source": {
     "name": "Mount Snow",
     "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 17,
-    "unknown": 1,
+    "closed": 14,
+    "unknown": 4,
     "total": 18
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "mount-snow-3",
       "name": "Bluebird Express #17",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,7 +61,7 @@
     {
       "id": "mount-snow-4",
       "name": "Canyon Express #9",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -149,7 +149,7 @@
     {
       "id": "mount-snow-15",
       "name": "Outpost #10",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -172,8 +172,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 6,
-    "closed": 80,
+    "open": 5,
+    "closed": 81,
     "unknown": 0,
     "total": 86
   },
@@ -651,7 +651,7 @@
       "id": "mount-snow-p67",
       "name": "Free Fall",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -782,7 +782,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
-    "depthCm": 0
+    "newCm": 5,
+    "depthCm": 45
   }
 }
