@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-17",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T13:38:56+00:00",
-  "validUntil": "2026-12-24T13:38:56+00:00",
+  "fetchedAt": "2026-12-18T08:18:44+00:00",
+  "validUntil": "2026-12-25T08:18:44+00:00",
   "source": {
     "name": "See (Skischaukel Kappl & See)",
     "url": "https://www.kappl-see.com/de/winter/skigebiet/geoeffnete-anlagen?type=lift",
@@ -20,22 +20,14 @@
     "license": "Bergbahnen Kappl AG — Live-Status auf kappl-see.com"
   },
   "counts": {
-    "open": 10,
-    "closed": 0,
+    "open": 6,
+    "closed": 4,
     "unknown": 0,
     "total": 10
   },
   "lifts": [
     {
       "id": "see-0",
-      "name": "Familienglück",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "sessel8"
-    },
-    {
-      "id": "see-1",
       "name": "Förderband Almwiese mit Galerie - 150m",
       "status": "open",
       "reportedAt": null,
@@ -43,7 +35,7 @@
       "liftType": "band"
     },
     {
-      "id": "see-2",
+      "id": "see-1",
       "name": "Förderband I",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +43,7 @@
       "liftType": "band"
     },
     {
-      "id": "see-3",
+      "id": "see-2",
       "name": "Förderband II",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +51,7 @@
       "liftType": "band"
     },
     {
-      "id": "see-4",
+      "id": "see-3",
       "name": "Förderband III",
       "status": "open",
       "reportedAt": null,
@@ -67,23 +59,7 @@
       "liftType": "band"
     },
     {
-      "id": "see-5",
-      "name": "Furglerblick",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "eub"
-    },
-    {
-      "id": "see-6",
-      "name": "Medrigjochbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "eub"
-    },
-    {
-      "id": "see-7",
+      "id": "see-4",
       "name": "Tellerlift",
       "status": "open",
       "reportedAt": null,
@@ -91,208 +67,232 @@
       "liftType": "schlep"
     },
     {
-      "id": "see-8",
-      "name": "Versingbahn",
+      "id": "see-5",
+      "name": "Zeinisbahn",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "sessel6"
+    },
+    {
+      "id": "see-6",
+      "name": "Familienglück",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "sessel8"
+    },
+    {
+      "id": "see-7",
+      "name": "Furglerblick",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "eub"
+    },
+    {
+      "id": "see-8",
+      "name": "Medrigjochbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "eub"
     },
     {
       "id": "see-9",
-      "name": "Zeinisbahn",
-      "status": "open",
+      "name": "Versingbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "sessel6"
+      "liftType": "eub"
     }
   ],
   "pisteCounts": {
-    "open": 21,
-    "closed": 5,
+    "open": 11,
+    "closed": 15,
     "unknown": 0,
     "total": 26
   },
   "pistes": [
     {
       "id": "see-p0",
-      "name": "Adrenalin",
-      "kind": "skiroute-orange",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p1",
       "name": "Almwiese",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p2",
-      "name": "Ascherhüttenabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p3",
+      "id": "see-p1",
       "name": "Brückenschuss",
       "kind": "difficult",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p4",
-      "name": "Buckelpiste",
-      "kind": "skiroute-orange",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p5",
-      "name": "Familienabfahrt",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p6",
+      "id": "see-p2",
       "name": "Familienglückpiste",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p7",
-      "name": "Furglerblickabfahrt",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p8",
+      "id": "see-p3",
       "name": "Jägerabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p9",
-      "name": "Kanonenrohr",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p10",
-      "name": "Medrigalmabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p11",
+      "id": "see-p4",
       "name": "Panoramaabfahrt",
       "kind": "difficult",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p12",
-      "name": "Rossmoosabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p13",
-      "name": "Rossmooswaldabfahrt",
-      "kind": "difficult",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "see-p14",
+      "id": "see-p5",
       "name": "Skiweg Gratli",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p15",
+      "id": "see-p6",
       "name": "Talabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p16",
+      "id": "see-p7",
       "name": "Übungsgelände",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p17",
+      "id": "see-p8",
       "name": "Versingabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p18",
+      "id": "see-p9",
       "name": "Zeinisabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p19",
+      "id": "see-p10",
       "name": "Zeiniswaldabfahrt",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "see-p20",
-      "name": "Zwischenbachroute",
+      "id": "see-p11",
+      "name": "Adrenalin",
       "kind": "skiroute-orange",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "see-p21",
+      "id": "see-p12",
+      "name": "Ascherhüttenabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p13",
       "name": "Bodenroute",
       "kind": "skiroute-orange",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "see-p22",
+      "id": "see-p14",
+      "name": "Buckelpiste",
+      "kind": "skiroute-orange",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p15",
       "name": "Familien-Talabfahrt",
       "kind": "medium",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "see-p23",
+      "id": "see-p16",
+      "name": "Familienabfahrt",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p17",
+      "name": "Furglerblickabfahrt",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p18",
       "name": "Hinterkopfroute",
       "kind": "skiroute-orange",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "see-p24",
+      "id": "see-p19",
+      "name": "Kanonenrohr",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p20",
+      "name": "Medrigalmabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p21",
+      "name": "Rossmoosabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p22",
+      "name": "Rossmooswaldabfahrt",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p23",
       "name": "Steinbockroute",
       "kind": "skiroute-orange",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "see-p25",
+      "id": "see-p24",
       "name": "Zeiniseck",
       "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "see-p25",
+      "name": "Zwischenbachroute",
+      "kind": "skiroute-orange",
       "status": "closed",
       "reportedAt": null
     }
