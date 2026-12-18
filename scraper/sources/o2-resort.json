@@ -1,0 +1,41 @@
+{
+  "id": "o2-resort",
+  "name": "오투리조트 (O2 Resort)",
+  "scope": "Hoengseong, Gangwon-do, Südkorea",
+  "country": "kr",
+  "timezone": "Asia/Seoul",
+  "osmIDs": [
+    "way/791217772"
+  ],
+  "url": "https://www.o2resort.com/mobile/slope/open.jsp",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5"
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(6) img",
+        "@src",
+        "icon_slope_(\\w+)"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "하프|썰매|익스트림"
+    }
+  },
+  "license": "오투리조트 오픈슬로프 (O2 Resort, operator's own slope status board)",
+  "notes": "Operator board https://www.o2resort.com/mobile/slope/open.jsp (mobile twin of /SKI/slopeOpen.jsp, which splits names and status icons into two parallel tables and is not row-readable). Four tables by difficulty (초급/중급/상급/최상급) hold 12 pistes: 드림1, 드림2, 헤드, 해피, 글로리1, 글로리2, 글로리3, 패션1, 패션2, 챌린지1, 챌린지2, 챌린지3. Each row: 슬로프명 | 연장(m) | 표고차(m) | 평균경사(%) | 평균폭원(m) | 오픈현황 주간 | 야간 | 심야 — the first of the three status cells (주간 = day) is read; status lives only in the icon filename icon_slope_open.jpg / icon_slope_closed.jpg. A fifth table '슬로프 부대시설' (하프 파이프, 눈 썰매장, 익스트림 파크) is filtered by skip. Operator publishes NO lift status: /SKI/slopeOpen.jsp and /mobile/slope/lift.jsp ('리프트') are static info (lift.jsp is a single JPEG lift_info.jpg), hence allow_no_lifts + piste-only report. OSM way/791217772 landuse=winter_sports name 오투리조트 (O2 Resort), Hoengseong, Gangwon-do; resort-search-index carries the id. OSM piste names differ from the board (OSM: 빅토리아/아폴로/아테나/헤라/제우스 1-6), so statuses will not name-match every OSM piste. Checked 19/12/2026: 2 of 12 pistes open in 주간 (드림1, 글로리2), 10 closed.",
+  "engine_needs": []
+}
