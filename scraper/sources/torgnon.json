@@ -1,0 +1,43 @@
+{
+ "id": "torgnon",
+ "name": "Torgnon",
+ "scope": "Torgnon, Valle d'Aosta, Italia — Torgnon (Chantorné, Col Fenêtre, Collet, Mongnod-Chantorné, Parco giochi, Principianti)",
+ "country": "it",
+ "timezone": "Europe/Rome",
+ "osmIDs": [
+  "way/1226505097"
+ ],
+ "url": "https://cervinia-data.devtherocks.it/piste",
+ "kind": "json",
+ "headers": {
+  "Accept": "application/json",
+  "Accept-Language": "it-IT,it;q=0.9"
+ },
+ "updated": "all.0.DATEINFO",
+ "extract": {
+  "lifts": {
+   "root": "all.0.ETATS.SECTEUR.7.REMONTEE[*]",
+   "name": "@attributes.nom",
+   "status": "@attributes.etat",
+   "kind": "@attributes.type",
+   "open": [
+    "O"
+   ],
+   "closed": [
+    "F",
+    "H",
+    "HP"
+   ],
+   "unknown": [
+    "P"
+   ]
+  }
+ },
+ "zero_open_ok": true,
+ "license": "Cervino S.p.A. — Board «Impianti e piste» (cervinia.it/impianti)",
+ "notes": "Betreiber-eigene Live-Tafel der Cervino S.p.A. (cervinia.it/impianti), abgerufen über denselben JSON-Store wie chamois.json: https://cervinia-data.devtherocks.it/piste, Sektor TORGNON (all[0].ETATS.SECTEUR[7]). Die Tafel führt 7 Zeilen: 'TORGNON' (Kabinenbahn), Mongnod-Chantorné, Chantorné, Col Fenetre, Collet, Parco giochi, Principianti. Davon decken Chantorné, Col Fenêtre, Collet und Mongnod-Chantorné vier OSM-Lifte des Way 1226505097; die beiden Teppiche entsprechen den OSM-Einträgen 'Tapis Roulant' und dem unbenannten Lift nicht namentlich. Pisten (Sektor hat ein PISTE-Array mit 4 Zeilen) werden bewusst nicht gemeldet, die Quelle liefert nur Lifte. Statuscodes aus der Legende der Tafel: O = Aperto, P = Apertura prevista (unknown), F = Chiuso, H/HP = Fuori servizio (closed). zero_open_ok, weil die Tafel vor Betriebsbeginn eine Prognose zeigt und der letzte Lift am Nachmittag fährt.",
+ "engine_needs": [
+  "json-Sektorauswahl über ein Attribut: Torgnon ist nur als SECTEUR-Index 7 erreichbar. Ein where auf der Elterngruppe (root \"all.0.ETATS.SECTEUR[*].REMONTEE[*]\" mit where {\"@attributes.nom\": \"TORGNON\"}) würde verhindern, stillschweigend die Zeilen eines anderen Gebiets zu lesen, falls der Betreiber die Sektoren umsortiert.",
+  "PHP-Element-Array-Eigenheit: Der Feed gibt REMONTEE als Objekt statt als Liste aus, wenn ein Sektor nur einen Lift hat; der [*]-Pfad liefert dann 0 Zeilen. Ein Normalisierungsschritt für Ein-Element-Sammlungen würde JSON-Feeds auf diesem XML-nach-JSON-Stapel verlässlich machen."
+ ]
+}
