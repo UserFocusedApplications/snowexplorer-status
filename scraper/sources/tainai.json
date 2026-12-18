@@ -1,0 +1,42 @@
+{
+  "id": "tainai",
+  "name": "胎内スキー場",
+  "scope": "胎内市, 新潟県, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1208479993"
+  ],
+  "url": "https://www.royal-tainai.jp/wp-json/skitheme/v1/ski-setting",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8",
+    "Referer": "https://tainairesort.jp/"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "fields.r_lift_operation",
+      "name": "cf_ski_liftname",
+      "status": "cf_lift_state",
+      "open": [
+        "state01"
+      ],
+      "closed": [
+        "state02"
+      ],
+      "unknown": [
+        "state03"
+      ],
+      "expand": {
+        "ロマンスリフトA・B線": [
+          "ロマンスリフトA線",
+          "ロマンスリフトB線"
+        ]
+      }
+    },
+    "updated": "fields.cf_ski_lastupdate"
+  },
+  "license": "胎内スキー場 / ロイヤル胎内パークホテル (tainairesort.jp, royal-tainai.jp) — リフト運転状況",
+  "notes": "Betreiber-Feed: tainairesort.jp ist eine statische Seite ohne Liftstatus im HTML; ihr eigenes assets/js/top.js holt die Live-Lage per fetch von https://www.royal-tainai.jp/wp-json/skitheme/v1/ski-setting (gleicher Betreiber, ロイヤル胎内パークホテル). fields.r_lift_operation listet immer alle Anlagen mit cf_lift_state. Bedeutung der Codes aus dem Betreiber-CSS/JS: state01 = is-ok / icon_lift_ok, gruen (#00AA83) -> 運転中 = open; state02 = is-ng / icon_lift_ng, grau -> 運休 = closed; state03 = is-triangle / icon_lift_triangle -> Dreieck, weder bestaetigt in Betrieb noch klar 運休, deshalb unknown (nicht geraten). Board fuehrt 7 Zeilen: カモシカペアリフト, ロマンスリフトA・B線, ラビットペアリフト, 小倉沢ペアリフト, 風倉ペアリフト, 風倉高原第1ペアリフト, スノーエスカレーター (Betreiberseite: '7本のリフトと1本のスノーエスカレーター' = 8 Anlagen, weil ロマンス A/B einzeln zaehlen). expand teilt die Gruppenzeile ロマンスリフトA・B線 in die beiden exakten OSM-Namen ロマンスリフトA線 und ロマンスリフトB線 -> 8 Report-Zeilen gegen 8 OSM-aerialway-Objekte. OSM schreibt ラビッドペアリフト (Tippfehler) statt ラビット, ein OSM-Lift ist 'Unnamed lift'; beide matchen nicht. Kein Pistenstatus im Feed (API liefert nur Lifte, Wetter und Schnee-Parsing-Felder sind leer), daher nur Lifte. 18./19.12.2026 Vorsaison (Betrieb ab 26.12.): alle 7 Zeilen state02, letzter Betreiber-Stempel 2026-03-09 08:00 (Saisonende war 8.3.2026) -> zero_open_ok."
+}
