@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:17:17+00:00",
-  "validUntil": "2026-12-23T22:17:17+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 2,
     "closed": 8,
-    "unknown": 4,
+    "unknown": 2,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 116,
+    "open": 13,
+    "closed": 117,
     "unknown": 0,
     "total": 130
   },
@@ -344,7 +344,7 @@
       "id": "stowe-mountain-resort-p30",
       "name": "North Slope",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1042,7 +1042,7 @@
     }
   ],
   "snow": {
-    "newCm": 2,
+    "newCm": 0,
     "depthCm": 30
   }
 }

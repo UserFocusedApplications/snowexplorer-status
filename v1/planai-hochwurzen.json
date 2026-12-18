@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T23:10:35+00:00",
-  "validUntil": "2026-12-23T23:10:35+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Planai & Hochwurzen",
     "url": "https://www.planai.at/de/info-service/bergbericht/planai_resort_6324",
@@ -20,8 +20,8 @@
     "license": "Planai-Hochwurzen-Bahnen GmbH — Bergbericht (Betreibermeldung, planai.at)"
   },
   "counts": {
-    "open": 20,
-    "closed": 2,
+    "open": 17,
+    "closed": 5,
     "unknown": 0,
     "total": 22
   },
@@ -76,7 +76,7 @@
     },
     {
       "id": "planai-hochwurzen-6",
-      "name": "Märchenwiesebahn",
+      "name": "Fahr Long",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -100,30 +100,6 @@
     },
     {
       "id": "planai-hochwurzen-9",
-      "name": "Burgstallalmbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planai-hochwurzen-10",
-      "name": "Mitterhausalm I",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planai-hochwurzen-11",
-      "name": "Mitterhausalm II",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "planai-hochwurzen-12",
       "name": "Fritz-Blitz",
       "status": "open",
       "reportedAt": null,
@@ -131,8 +107,32 @@
       "liftType": null
     },
     {
+      "id": "planai-hochwurzen-10",
+      "name": "Märchenwiesebahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "planai-hochwurzen-11",
+      "name": "Burgstallalmbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "planai-hochwurzen-12",
+      "name": "Mitterhausalm I",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "planai-hochwurzen-13",
-      "name": "Fahr Long",
+      "name": "Mitterhausalm II",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -204,8 +204,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 35,
-    "closed": 6,
+    "open": 33,
+    "closed": 8,
     "unknown": 0,
     "total": 41
   },
@@ -282,50 +282,50 @@
     },
     {
       "id": "planai-hochwurzen-p10",
-      "name": "Skiweg zur Jagerabfahrt",
+      "name": "Jagerabfahrt",
       "kind": "black",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "planai-hochwurzen-p11",
+      "name": "Skiweg zur Jagerabfahrt",
+      "kind": "black",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "planai-hochwurzen-p12",
       "name": "Märchenwieseabfahrt",
       "kind": "red",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "planai-hochwurzen-p12",
+      "id": "planai-hochwurzen-p13",
       "name": "Rittiserhang",
       "kind": "red",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "planai-hochwurzen-p13",
+      "id": "planai-hochwurzen-p14",
       "name": "Weitmoosabfahrt",
       "kind": "blue",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "planai-hochwurzen-p14",
+      "id": "planai-hochwurzen-p15",
       "name": "Weitmoosmittelabfahrt",
       "kind": "blue",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "planai-hochwurzen-p15",
+      "id": "planai-hochwurzen-p16",
       "name": "Lärchkogel Südabfahrt",
       "kind": "blue",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "planai-hochwurzen-p16",
-      "name": "Burgstallalmabfahrt",
-      "kind": "red",
       "status": "open",
       "reportedAt": null
     },
@@ -338,29 +338,29 @@
     },
     {
       "id": "planai-hochwurzen-p18",
-      "name": "Mitterhausabfahrt",
-      "kind": "red",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "planai-hochwurzen-p19",
-      "name": "Sonneckabfahrt",
-      "kind": "red",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "planai-hochwurzen-p20",
       "name": "Skiroute Burgstallalm",
       "kind": "skiroute",
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "planai-hochwurzen-p19",
+      "name": "Burgstallalmabfahrt",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "planai-hochwurzen-p20",
+      "name": "Mitterhausabfahrt",
+      "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "planai-hochwurzen-p21",
-      "name": "Jagerabfahrt",
-      "kind": "black",
+      "name": "Sonneckabfahrt",
+      "kind": "red",
       "status": "closed",
       "reportedAt": null
     },

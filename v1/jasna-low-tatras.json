@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Bratislava",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Jasná – Nízke Tatry",
     "url": "https://gopass.travel/api/shop/resort/homepage-data?resortSlug=jasna&language=sk",
@@ -20,8 +20,8 @@
     "license": "TMR / GOPASS – live resort info pre Jasnú"
   },
   "counts": {
-    "open": 11,
-    "closed": 10,
+    "open": 5,
+    "closed": 16,
     "unknown": 0,
     "total": 21
   },
@@ -45,7 +45,7 @@
     {
       "id": "jasna-low-tatras-2",
       "name": "Záhradky - Rovná Hoľa",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIR"
@@ -61,7 +61,7 @@
     {
       "id": "jasna-low-tatras-4",
       "name": "Kosodrevina - Chopok",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -85,7 +85,7 @@
     {
       "id": "jasna-low-tatras-7",
       "name": "Koliesko - Luková",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIR"
@@ -101,7 +101,7 @@
     {
       "id": "jasna-low-tatras-9",
       "name": "Otupné - Luková",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIR"
@@ -133,7 +133,7 @@
     {
       "id": "jasna-low-tatras-13",
       "name": "Grand - Brhliská",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -141,21 +141,13 @@
     {
       "id": "jasna-low-tatras-14",
       "name": "Srdiečko - Kosodrevina",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIR"
     },
     {
       "id": "jasna-low-tatras-15",
-      "name": "Funitel Priehyba - Chopok",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "GONDOLA"
-    },
-    {
-      "id": "jasna-low-tatras-16",
       "name": "Biela Púť - Koliesko",
       "status": "open",
       "reportedAt": null,
@@ -163,7 +155,7 @@
       "liftType": "CHAIR"
     },
     {
-      "id": "jasna-low-tatras-17",
+      "id": "jasna-low-tatras-16",
       "name": "Rovná Hoľa - Konský Grúň",
       "status": "closed",
       "reportedAt": null,
@@ -171,7 +163,7 @@
       "liftType": "CHAIR"
     },
     {
-      "id": "jasna-low-tatras-18",
+      "id": "jasna-low-tatras-17",
       "name": "Biela Púť - Priehyba",
       "status": "closed",
       "reportedAt": null,
@@ -179,25 +171,33 @@
       "liftType": "TWINLINER"
     },
     {
-      "id": "jasna-low-tatras-19",
+      "id": "jasna-low-tatras-18",
       "name": "Biela Púť - Priehyba (VISA)",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
     },
     {
-      "id": "jasna-low-tatras-20",
+      "id": "jasna-low-tatras-19",
       "name": "Krupová - Srdiečko",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SKI"
+    },
+    {
+      "id": "jasna-low-tatras-20",
+      "name": "Funitel Priehyba - Chopok",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "GONDOLA"
     }
   ],
   "pisteCounts": {
-    "open": 23,
-    "closed": 17,
+    "open": 24,
+    "closed": 16,
     "unknown": 0,
     "total": 40
   },
@@ -311,7 +311,7 @@
       "id": "jasna-low-tatras-p15",
       "name": "Obzor",
       "kind": "HARD",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

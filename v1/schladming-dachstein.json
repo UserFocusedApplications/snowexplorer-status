@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Schladming Dachstein",
     "url": "https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/planai_resort_6324",
@@ -20,8 +20,8 @@
     "license": "Planai-Hochwurzen-Bahnen und Hauser Kaibling Bergbahnen, Betriebsstatus über das Regionsportal schladming-dachstein.at"
   },
   "counts": {
-    "open": 33,
-    "closed": 2,
+    "open": 27,
+    "closed": 8,
     "unknown": 0,
     "total": 35
   },
@@ -76,7 +76,7 @@
     },
     {
       "id": "schladming-dachstein-6",
-      "name": "Märchenwiesebahn",
+      "name": "Fahr Long",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -100,30 +100,6 @@
     },
     {
       "id": "schladming-dachstein-9",
-      "name": "Burgstallalmbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-10",
-      "name": "Mitterhausalm I",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-11",
-      "name": "Mitterhausalm II",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-12",
       "name": "Fritz-Blitz",
       "status": "open",
       "reportedAt": null,
@@ -131,8 +107,32 @@
       "liftType": null
     },
     {
+      "id": "schladming-dachstein-10",
+      "name": "Märchenwiesebahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "schladming-dachstein-11",
+      "name": "Burgstallalmbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "schladming-dachstein-12",
+      "name": "Mitterhausalm I",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "schladming-dachstein-13",
-      "name": "Fahr Long",
+      "name": "Mitterhausalm II",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -236,30 +236,6 @@
     },
     {
       "id": "schladming-dachstein-26",
-      "name": "Gipfelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-27",
-      "name": "Alm 6er",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-28",
-      "name": "Senderbahn Hauser Kaibling",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "schladming-dachstein-29",
       "name": "Höfi-Express I",
       "status": "open",
       "reportedAt": null,
@@ -267,7 +243,7 @@
       "liftType": null
     },
     {
-      "id": "schladming-dachstein-30",
+      "id": "schladming-dachstein-27",
       "name": "Höfi-Express II",
       "status": "open",
       "reportedAt": null,
@@ -275,7 +251,7 @@
       "liftType": null
     },
     {
-      "id": "schladming-dachstein-31",
+      "id": "schladming-dachstein-28",
       "name": "Wollis Tellerlift",
       "status": "open",
       "reportedAt": null,
@@ -283,7 +259,7 @@
       "liftType": null
     },
     {
-      "id": "schladming-dachstein-32",
+      "id": "schladming-dachstein-29",
       "name": "Blöckis Zauberteppich",
       "status": "open",
       "reportedAt": null,
@@ -291,7 +267,7 @@
       "liftType": null
     },
     {
-      "id": "schladming-dachstein-33",
+      "id": "schladming-dachstein-30",
       "name": "Weidas Zauberteppich",
       "status": "open",
       "reportedAt": null,
@@ -299,17 +275,41 @@
       "liftType": null
     },
     {
-      "id": "schladming-dachstein-34",
+      "id": "schladming-dachstein-31",
       "name": "Lockis Zauberteppich",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "schladming-dachstein-32",
+      "name": "Gipfelbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "schladming-dachstein-33",
+      "name": "Alm 6er",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "schladming-dachstein-34",
+      "name": "Senderbahn Hauser Kaibling",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 55,
-    "closed": 10,
+    "open": 53,
+    "closed": 12,
     "unknown": 0,
     "total": 65
   },
@@ -386,49 +386,49 @@
     },
     {
       "id": "schladming-dachstein-p10",
-      "name": "Skiweg zur Jagerabfahrt",
+      "name": "Jagerabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p11",
-      "name": "Märchenwiesenabfahrt",
+      "name": "Skiweg zur Jagerabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p12",
-      "name": "Rittiserhang",
+      "name": "Märchenwiesenabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p13",
-      "name": "Weitmoosabfahrt",
+      "name": "Rittiserhang",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p14",
-      "name": "Weitmoosmittelabfahrt",
+      "name": "Weitmoosabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p15",
-      "name": "Lärchkogel Südabfahrt",
+      "name": "Weitmoosmittelabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "schladming-dachstein-p16",
-      "name": "Burgstallalmabfahrt",
+      "name": "Lärchkogel Südabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -442,28 +442,28 @@
     },
     {
       "id": "schladming-dachstein-p18",
-      "name": "Mitterhausabfahrt",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "schladming-dachstein-p19",
-      "name": "Sonneckabfahrt",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "schladming-dachstein-p20",
       "name": "Skiroute Burgstallalm",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "schladming-dachstein-p19",
+      "name": "Burgstallalmabfahrt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "schladming-dachstein-p20",
+      "name": "Mitterhausabfahrt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "schladming-dachstein-p21",
-      "name": "Jagerabfahrt",
+      "name": "Sonneckabfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null

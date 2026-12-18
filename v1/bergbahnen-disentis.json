@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Bergbahnen Disentis",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/disentis",
@@ -21,8 +21,8 @@
     "license": "A+S+D Live Dashboard (ASDM AG / Andermatt-Sedrun Sport AG)"
   },
   "counts": {
-    "open": 0,
-    "closed": 12,
+    "open": 4,
+    "closed": 8,
     "unknown": 0,
     "total": 12
   },
@@ -30,7 +30,7 @@
     {
       "id": "bergbahnen-disentis-0",
       "name": "Caischavedra Förderband",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Förderband"
@@ -46,7 +46,7 @@
     {
       "id": "bergbahnen-disentis-2",
       "name": "Disentis-Caischavedra",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -54,7 +54,7 @@
     {
       "id": "bergbahnen-disentis-3",
       "name": "Caischavedra-Gendusas",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -78,7 +78,7 @@
     {
       "id": "bergbahnen-disentis-6",
       "name": "Palius",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -125,8 +125,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 19,
+    "open": 2,
+    "closed": 17,
     "unknown": 0,
     "total": 19
   },
@@ -135,14 +135,14 @@
       "id": "bergbahnen-disentis-p0",
       "name": "Gendusas",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "bergbahnen-disentis-p1",
       "name": "La Paliu",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -266,7 +266,7 @@
     }
   ],
   "snow": {
-    "newCm": 5,
-    "depthCm": 15
+    "newCm": 0,
+    "depthCm": 5
   }
 }

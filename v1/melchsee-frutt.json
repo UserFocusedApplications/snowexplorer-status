@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Melchsee-Frutt",
     "url": "https://www.infosnow.ch/~apgmontagne/?id=117&tab=web-wi&lang=de",
@@ -21,16 +21,16 @@
     "license": "Anlagen- und Pistenbericht der Sportbahnen Melchsee-Frutt, veröffentlicht über infosnow.ch / APG Montagne (id=117)"
   },
   "counts": {
-    "open": 15,
-    "closed": 1,
-    "unknown": 0,
+    "open": 3,
+    "closed": 12,
+    "unknown": 1,
     "total": 16
   },
   "lifts": [
     {
       "id": "melchsee-frutt-0",
       "name": "Stöckalp - Melchsee-Frutt",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "melchsee-frutt-2",
       "name": "Jäst",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -54,7 +54,7 @@
     {
       "id": "melchsee-frutt-3",
       "name": "Bettenalp",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -70,7 +70,7 @@
     {
       "id": "melchsee-frutt-5",
       "name": "Distelboden - Bonistock",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -78,7 +78,7 @@
     {
       "id": "melchsee-frutt-6",
       "name": "Balmeregg",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -86,7 +86,7 @@
     {
       "id": "melchsee-frutt-7",
       "name": "Erzegg",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -94,7 +94,7 @@
     {
       "id": "melchsee-frutt-8",
       "name": "Vogelbüel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "melchsee-frutt-10",
       "name": "Verbindungslift Vogelbüel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "melchsee-frutt-11",
       "name": "Zauberteppich Fruttli-Land",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "melchsee-frutt-12",
       "name": "Kinderlift Fruttli-Land",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "melchsee-frutt-13",
       "name": "Dörfli-Lift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "melchsee-frutt-14",
       "name": "Pfideri-Lift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,9 +157,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 8,
-    "unknown": 9,
+    "open": 2,
+    "closed": 15,
+    "unknown": 0,
     "total": 17
   },
   "pistes": [
@@ -167,28 +167,28 @@
       "id": "melchsee-frutt-p0",
       "name": "Bonistock - Melchsee-Frutt",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p1",
       "name": "Paradiesli",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p2",
       "name": "Chrummegg",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p3",
       "name": "Jäst",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -202,7 +202,7 @@
       "id": "melchsee-frutt-p5",
       "name": "Cheselenfirst - Stöckalp",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -230,21 +230,21 @@
       "id": "melchsee-frutt-p9",
       "name": "Cheselenhang",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p10",
       "name": "Erzegg - Distelboden",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p11",
       "name": "Erzegg Rennpiste",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -258,21 +258,21 @@
       "id": "melchsee-frutt-p13",
       "name": "Täli",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p14",
       "name": "Balmeregg",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "melchsee-frutt-p15",
       "name": "Balmeregg Steilhang",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {

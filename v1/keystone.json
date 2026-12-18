@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:16:32+00:00",
-  "validUntil": "2026-12-23T22:16:32+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Keystone Resort",
     "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Keystone Resort terrain and lift status"
   },
   "counts": {
-    "open": 13,
+    "open": 0,
     "closed": 8,
-    "unknown": 1,
+    "unknown": 14,
     "total": 22
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "keystone-1",
       "name": "River Run Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -45,7 +45,7 @@
     {
       "id": "keystone-2",
       "name": "Montezuma Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -53,7 +53,7 @@
     {
       "id": "keystone-3",
       "name": "Peru Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,7 +61,7 @@
     {
       "id": "keystone-4",
       "name": "Ruby Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -69,7 +69,7 @@
     {
       "id": "keystone-5",
       "name": "Summit Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -77,7 +77,7 @@
     {
       "id": "keystone-6",
       "name": "Discovery",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -85,7 +85,7 @@
     {
       "id": "keystone-7",
       "name": "Ranger",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -101,7 +101,7 @@
     {
       "id": "keystone-9",
       "name": "Double Barrel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -109,7 +109,7 @@
     {
       "id": "keystone-10",
       "name": "Double Barrel 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -117,7 +117,7 @@
     {
       "id": "keystone-11",
       "name": "Kokomo",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -125,7 +125,7 @@
     {
       "id": "keystone-12",
       "name": "Mid-Station Ski School",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -157,7 +157,7 @@
     {
       "id": "keystone-16",
       "name": "Tubing Hill",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -173,7 +173,7 @@
     {
       "id": "keystone-18",
       "name": "Santiago Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -204,8 +204,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 32,
-    "closed": 112,
+    "open": 36,
+    "closed": 108,
     "unknown": 0,
     "total": 144
   },
@@ -529,7 +529,7 @@
       "id": "keystone-p45",
       "name": "Ballhooter",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -690,7 +690,7 @@
       "id": "keystone-p68",
       "name": "Whipsaw",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -725,7 +725,7 @@
       "id": "keystone-p73",
       "name": "IdaBelle",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -970,7 +970,7 @@
       "id": "keystone-p108",
       "name": "Starfire",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1220,7 +1220,7 @@
     }
   ],
   "snow": {
-    "newCm": 5,
+    "newCm": 0,
     "depthCm": 45
   }
 }

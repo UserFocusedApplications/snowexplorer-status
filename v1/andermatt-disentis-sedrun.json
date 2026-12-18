@@ -11,10 +11,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Andermatt+Disentis+Sedrun",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/gemsstock",
@@ -22,8 +22,8 @@
     "license": "Andermatt+Sedrun+Disentis Live Dashboard (ASDM AG)"
   },
   "counts": {
-    "open": 17,
-    "closed": 14,
+    "open": 13,
+    "closed": 18,
     "unknown": 0,
     "total": 31
   },
@@ -39,7 +39,7 @@
     {
       "id": "andermatt-disentis-sedrun-1",
       "name": "Gemsstock-Bahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -71,7 +71,7 @@
     {
       "id": "andermatt-disentis-sedrun-5",
       "name": "Gütsch-Express (Nätschen-Gütsch)",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -79,7 +79,7 @@
     {
       "id": "andermatt-disentis-sedrun-6",
       "name": "Gütsch-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -87,7 +87,7 @@
     {
       "id": "andermatt-disentis-sedrun-7",
       "name": "Lutersee-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -95,7 +95,7 @@
     {
       "id": "andermatt-disentis-sedrun-8",
       "name": "Schneehüenerstock-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -103,7 +103,7 @@
     {
       "id": "andermatt-disentis-sedrun-9",
       "name": "Schneehüenerstock-Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -111,7 +111,7 @@
     {
       "id": "andermatt-disentis-sedrun-10",
       "name": "Oberalp-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -119,7 +119,7 @@
     {
       "id": "andermatt-disentis-sedrun-11",
       "name": "Calmut-Flyer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -215,7 +215,7 @@
     {
       "id": "andermatt-disentis-sedrun-23",
       "name": "Caischavedra Förderband",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Förderband"
@@ -231,7 +231,7 @@
     {
       "id": "andermatt-disentis-sedrun-25",
       "name": "Disentis-Caischavedra",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -239,7 +239,7 @@
     {
       "id": "andermatt-disentis-sedrun-26",
       "name": "Caischavedra-Gendusas",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -263,7 +263,7 @@
     {
       "id": "andermatt-disentis-sedrun-29",
       "name": "25 Palius",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -278,9 +278,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 46,
-    "closed": 36,
-    "unknown": 0,
+    "open": 24,
+    "closed": 32,
+    "unknown": 26,
     "total": 82
   },
   "pistes": [
@@ -288,7 +288,7 @@
       "id": "andermatt-disentis-sedrun-p0",
       "name": "Sonnenpiste",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -358,21 +358,21 @@
       "id": "andermatt-disentis-sedrun-p10",
       "name": "71 Gletscherabfahrt / Bernhard Russi Run",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p11",
       "name": "Gletscherchele",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p12",
       "name": "Gurschenstock Abfahrtsroute",
       "kind": "Gelbe Freeride-Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -407,7 +407,7 @@
       "id": "andermatt-disentis-sedrun-p17",
       "name": "Passstrasse",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -428,42 +428,42 @@
       "id": "andermatt-disentis-sedrun-p20",
       "name": "1d Rüti",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p21",
       "name": "Lochbarake",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p22",
       "name": "Dürstelenhängli",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p23",
       "name": "Stümpeli",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p24",
       "name": "Lochstafel",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p25",
       "name": "Stöckli",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -491,77 +491,77 @@
       "id": "andermatt-disentis-sedrun-p29",
       "name": "Rennpiste Unterstafel",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p30",
       "name": "11a Zubringer Unterstafel",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p31",
       "name": "13 Grossboden rechts",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p32",
       "name": "Hinter Bördli",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p33",
       "name": "13b Grossboden links",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p34",
       "name": "Bördli",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p35",
       "name": "Mosaik",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p36",
       "name": "Dunkel Rot",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p37",
       "name": "Russengraben",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p38",
       "name": "Lutersee-Vorder Felli",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p39",
       "name": "Platten",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -575,35 +575,35 @@
       "id": "andermatt-disentis-sedrun-p41",
       "name": "Steilstufe",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p42",
       "name": "Transit",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p43",
       "name": "Alte Stäfel",
       "kind": "Blaue Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p44",
       "name": "Vorder Felli",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p45",
       "name": "Harte Plangge",
       "kind": "Gelbe Freeride-Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -624,7 +624,7 @@
       "id": "andermatt-disentis-sedrun-p48",
       "name": "Alpsu",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -729,14 +729,14 @@
       "id": "andermatt-disentis-sedrun-p63",
       "name": "Gendusas",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p64",
       "name": "La Paliu",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -860,7 +860,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
+    "newCm": 2,
     "depthCm": 90
   }
 }

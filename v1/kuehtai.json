@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Kühtai",
     "url": "https://kuehtai.info/winter/skigebiet/bahnen-lifte",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 10,
-    "closed": 2,
-    "unknown": 0,
+    "closed": 1,
+    "unknown": 1,
     "total": 12
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "kuehtai-3",
       "name": "HoheMutBahn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4er Sesselbahn"
@@ -77,7 +77,7 @@
     {
       "id": "kuehtai-6",
       "name": "KaiserBahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Einseilumlaufbahn"
@@ -93,7 +93,7 @@
     {
       "id": "kuehtai-8",
       "name": "Schwarzmooslift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -124,10 +124,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 19,
-    "closed": 14,
+    "open": 24,
+    "closed": 10,
     "unknown": 0,
-    "total": 33
+    "total": 34
   },
   "pistes": [
     {
@@ -239,7 +239,7 @@
       "id": "kuehtai-p15",
       "name": "HoheMut",
       "kind": "schwer",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -260,14 +260,14 @@
       "id": "kuehtai-p18",
       "name": "Schwarzmoos",
       "kind": "mittel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "kuehtai-p19",
       "name": "Schwarzmoos",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -316,14 +316,14 @@
       "id": "kuehtai-p26",
       "name": "Sonnenlift-Skiweg",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "kuehtai-p27",
       "name": "Sonnenlift-Übungshang",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -349,13 +349,20 @@
     },
     {
       "id": "kuehtai-p31",
+      "name": "Verbindung",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kuehtai-p32",
       "name": "WiesBerg-FreeStyle",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "kuehtai-p32",
+      "id": "kuehtai-p33",
       "name": "Wunderteppich-Übungshang",
       "kind": "leicht",
       "status": "open",

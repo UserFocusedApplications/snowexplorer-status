@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:16:17+00:00",
-  "validUntil": "2026-12-23T22:16:17+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Crested Butte Mountain Resort",
     "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Crested Butte Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 7,
+    "open": 0,
     "closed": 8,
-    "unknown": 0,
+    "unknown": 7,
     "total": 15
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "crested-butte-mountain-resort-1",
       "name": "Paradise Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "crested-butte-mountain-resort-2",
       "name": "Teocalli Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -53,7 +53,7 @@
     {
       "id": "crested-butte-mountain-resort-3",
       "name": "Red Lady Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -61,7 +61,7 @@
     {
       "id": "crested-butte-mountain-resort-4",
       "name": "Silver Queen Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -77,7 +77,7 @@
     {
       "id": "crested-butte-mountain-resort-6",
       "name": "Aspen Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -109,7 +109,7 @@
     {
       "id": "crested-butte-mountain-resort-10",
       "name": "Peachtree Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -133,7 +133,7 @@
     {
       "id": "crested-butte-mountain-resort-13",
       "name": "Painter Boy Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -148,8 +148,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 25,
-    "closed": 143,
+    "open": 34,
+    "closed": 134,
     "unknown": 0,
     "total": 168
   },
@@ -319,7 +319,7 @@
       "id": "crested-butte-mountain-resort-p23",
       "name": "Ruby Steep",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -361,7 +361,7 @@
       "id": "crested-butte-mountain-resort-p29",
       "name": "Upper Ruby Chief",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -508,7 +508,7 @@
       "id": "crested-butte-mountain-resort-p50",
       "name": "Kubler",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -529,7 +529,7 @@
       "id": "crested-butte-mountain-resort-p53",
       "name": "Mineral Point",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -543,14 +543,14 @@
       "id": "crested-butte-mountain-resort-p55",
       "name": "Poverty Gulch",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crested-butte-mountain-resort-p56",
       "name": "Roller Coaster",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -585,7 +585,7 @@
       "id": "crested-butte-mountain-resort-p61",
       "name": "Lower Smith Hill",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -599,7 +599,7 @@
       "id": "crested-butte-mountain-resort-p63",
       "name": "Tulsa",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -613,7 +613,7 @@
       "id": "crested-butte-mountain-resort-p65",
       "name": "Upper Smith Hill",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1332,7 +1332,7 @@
     }
   ],
   "snow": {
-    "newCm": 2,
+    "newCm": 0,
     "depthCm": 76
   }
 }

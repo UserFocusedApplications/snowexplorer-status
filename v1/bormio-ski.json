@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Bormio Ski",
     "url": "https://www.bormioski.eu/info-impianti-e-piste/",
@@ -20,8 +20,8 @@
     "license": "Bormioski (Bormio Ski S.p.A.) – stato impianti e piste"
   },
   "counts": {
-    "open": 10,
-    "closed": 2,
+    "open": 9,
+    "closed": 3,
     "unknown": 0,
     "total": 12
   },
@@ -117,7 +117,7 @@
     {
       "id": "bormio-ski-11",
       "name": "Valbella - Bormio 3000",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
@@ -125,8 +125,8 @@
   ],
   "pisteCounts": {
     "open": 16,
-    "closed": 14,
-    "unknown": 0,
+    "closed": 13,
+    "unknown": 1,
     "total": 30
   },
   "pistes": [
@@ -134,14 +134,14 @@
       "id": "bormio-ski-p0",
       "name": "Stelvio 1",
       "kind": "Rossa",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "bormio-ski-p1",
       "name": "Stelvio 2",
       "kind": "Nera",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

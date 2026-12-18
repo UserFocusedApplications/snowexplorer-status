@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -20,9 +20,9 @@
     "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)"
   },
   "counts": {
-    "open": 18,
-    "closed": 16,
-    "unknown": 9,
+    "open": 20,
+    "closed": 10,
+    "unknown": 13,
     "total": 43
   },
   "lifts": [
@@ -85,10 +85,11 @@
     {
       "id": "adelboden-lenk-7",
       "name": "Boden-Chuenisbärgli",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-8",
@@ -109,18 +110,20 @@
     {
       "id": "adelboden-lenk-10",
       "name": "Geils-Luegli",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-11",
       "name": "Bergläger - Höchsthorn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-12",
@@ -142,10 +145,11 @@
     {
       "id": "adelboden-lenk-14",
       "name": "Stand",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-15",
@@ -358,7 +362,7 @@
     {
       "id": "adelboden-lenk-40",
       "name": "Adelboden - TschentenAlp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -366,7 +370,7 @@
     {
       "id": "adelboden-lenk-41",
       "name": "Möser - TschentenAlp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -382,8 +386,8 @@
   ],
   "pisteCounts": {
     "open": 31,
-    "closed": 66,
-    "unknown": 16,
+    "closed": 56,
+    "unknown": 26,
     "total": 113
   },
   "pistes": [
@@ -412,7 +416,7 @@
       "id": "adelboden-lenk-p3",
       "name": "Sillerenbühl -Bergläger, Nr. 56a",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -580,14 +584,14 @@
       "id": "adelboden-lenk-p27",
       "name": "Talpiste Aebi - Oey, Nr. 69",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p28",
       "name": "Chuenis-Bergläger, Nr. 86",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -601,14 +605,14 @@
       "id": "adelboden-lenk-p30",
       "name": "Chummi",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p31",
       "name": "Chummi - Geils, Nr. 44",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -622,7 +626,7 @@
       "id": "adelboden-lenk-p33",
       "name": "Höchst - Chuenis",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -650,7 +654,7 @@
       "id": "adelboden-lenk-p37",
       "name": "Metschstand - Bergstation Brenggen, Nr. 28",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -720,14 +724,14 @@
       "id": "adelboden-lenk-p47",
       "name": "Stand - Sandige Boden",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p48",
       "name": "Täli",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -748,14 +752,14 @@
       "id": "adelboden-lenk-p51",
       "name": "Lägerpiste",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p52",
       "name": "Weltcup",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -811,7 +815,7 @@
       "id": "adelboden-lenk-p60",
       "name": "Rosshubel - sandige Boden, Nr. 63a",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1154,7 +1158,7 @@
       "id": "adelboden-lenk-p109",
       "name": "Piste blau, Nr. 72",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1168,7 +1172,7 @@
       "id": "adelboden-lenk-p111",
       "name": "Weltcup (Trainingspiste), Nr. 75",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

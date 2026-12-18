@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Skigebiet Garmisch-Classic",
     "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
@@ -21,8 +21,8 @@
     "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)"
   },
   "counts": {
-    "open": 6,
-    "closed": 10,
+    "open": 12,
+    "closed": 4,
     "unknown": 0,
     "total": 16
   },
@@ -30,7 +30,7 @@
     {
       "id": "skigebiet-garmisch-classic-0",
       "name": "Alpspitzbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -38,7 +38,7 @@
     {
       "id": "skigebiet-garmisch-classic-1",
       "name": "Hochalmbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "skigebiet-garmisch-classic-2",
       "name": "Kreuzeckbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -54,7 +54,7 @@
     {
       "id": "skigebiet-garmisch-classic-3",
       "name": "Adamswiesenlift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "skigebiet-garmisch-classic-10",
       "name": "Kandahar-Express",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "skigebiet-garmisch-classic-11",
       "name": "Hexenkesselbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,8 +157,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 6,
-    "closed": 18,
+    "open": 13,
+    "closed": 11,
     "unknown": 0,
     "total": 24
   },
@@ -195,14 +195,14 @@
       "id": "skigebiet-garmisch-classic-p4",
       "name": "Olympia Oben",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-garmisch-classic-p5",
       "name": "Olympia Unten",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -216,14 +216,14 @@
       "id": "skigebiet-garmisch-classic-p7",
       "name": "Kandahar 5a Unten",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-garmisch-classic-p8",
       "name": "Kandahar 5b Oben",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -265,14 +265,14 @@
       "id": "skigebiet-garmisch-classic-p14",
       "name": "Kreuzjoch-Hexenkessel",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-garmisch-classic-p15",
       "name": "Hexenkessel",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -293,7 +293,7 @@
       "id": "skigebiet-garmisch-classic-p18",
       "name": "Mittlerer Skiweg",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -334,6 +334,6 @@
   ],
   "snow": {
     "valleyCm": 0,
-    "mountainCm": 123
+    "mountainCm": 119
   }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T23:10:38+00:00",
-  "validUntil": "2026-12-23T23:10:38+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Silvretta Montafon",
     "url": "https://www.silvretta-montafon.at/de/info-service/lift-info",
@@ -20,8 +20,8 @@
     "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)"
   },
   "counts": {
-    "open": 16,
-    "closed": 20,
+    "open": 20,
+    "closed": 16,
     "unknown": 0,
     "total": 36
   },
@@ -69,7 +69,7 @@
     {
       "id": "silvretta-montafon-5",
       "name": "Kropfen Bahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "silvretta-montafon-19",
       "name": "Silvretta Bahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -213,7 +213,7 @@
     {
       "id": "silvretta-montafon-23",
       "name": "Jöchle Bahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "silvretta-montafon-27",
       "name": "Vermiel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,7 +253,7 @@
     {
       "id": "silvretta-montafon-28",
       "name": "Grandau",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -293,7 +293,7 @@
     {
       "id": "silvretta-montafon-33",
       "name": "Vallüla",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -316,8 +316,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 42,
-    "closed": 52,
+    "open": 44,
+    "closed": 50,
     "unknown": 1,
     "total": 95
   },
@@ -340,7 +340,7 @@
       "id": "silvretta-montafon-p2",
       "name": "1c",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -501,7 +501,7 @@
       "id": "silvretta-montafon-p25",
       "name": "R11",
       "kind": "mittel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -543,14 +543,14 @@
       "id": "silvretta-montafon-p31",
       "name": "20b",
       "kind": "leicht",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p32",
       "name": "20c",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -606,7 +606,7 @@
       "id": "silvretta-montafon-p40",
       "name": "24",
       "kind": "leicht",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -620,7 +620,7 @@
       "id": "silvretta-montafon-p42",
       "name": "26",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -634,7 +634,7 @@
       "id": "silvretta-montafon-p44",
       "name": "28",
       "kind": "leicht",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -676,7 +676,7 @@
       "id": "silvretta-montafon-p50",
       "name": "34",
       "kind": "mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -935,7 +935,7 @@
       "id": "silvretta-montafon-p87",
       "name": "R45 Rinderhütte",
       "kind": "schwer",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -989,7 +989,6 @@
     }
   ],
   "snow": {
-    "valleyCm": 10,
-    "mountainCm": 70
+    "valleyCm": 10
   }
 }

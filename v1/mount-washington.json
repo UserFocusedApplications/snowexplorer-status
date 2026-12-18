@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:18:11+00:00",
-  "validUntil": "2026-12-23T22:18:11+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Mount Washington Alpine Resort",
     "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
@@ -45,7 +45,7 @@
     {
       "id": "mount-washington-2",
       "name": "Eagle Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "mount-washington-4",
       "name": "Tube Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "mount-washington-5",
       "name": "Hawk Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "mount-washington-9",
       "name": "Whiskey Jack Chair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -116,9 +116,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 33,
-    "closed": 64,
-    "unknown": 0,
+    "open": 14,
+    "closed": 65,
+    "unknown": 18,
     "total": 97
   },
   "pistes": [
@@ -126,21 +126,21 @@
       "id": "mount-washington-p0",
       "name": "● Easy Street",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p1",
       "name": "● Big Easy ❄",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p2",
       "name": "● Easy Out",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -154,28 +154,28 @@
       "id": "mount-washington-p4",
       "name": "● Wedel's Way",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p5",
       "name": "● Home Run",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p6",
       "name": "● Marmot",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p7",
       "name": "◆ Washington Terrain Park ❄",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -196,14 +196,14 @@
       "id": "mount-washington-p10",
       "name": "■ Lower Whiskey Jack",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p11",
       "name": "Coaster",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -224,7 +224,7 @@
       "id": "mount-washington-p14",
       "name": "● Reverse Traverse",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -243,16 +243,16 @@
     },
     {
       "id": "mount-washington-p17",
-      "name": "■ Berries",
+      "name": "◆ Riptide",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p18",
-      "name": "◆ Riptide",
+      "name": "■ Berries",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -308,7 +308,7 @@
       "id": "mount-washington-p26",
       "name": "■ Parkview",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -364,7 +364,7 @@
       "id": "mount-washington-p34",
       "name": "Middle O'Henry",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -406,14 +406,14 @@
       "id": "mount-washington-p40",
       "name": "■ Linton's Loop",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p41",
       "name": "■ Milky Way",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -497,7 +497,7 @@
       "id": "mount-washington-p53",
       "name": "■ East Spring Road",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -532,7 +532,7 @@
       "id": "mount-washington-p58",
       "name": "■ Access Trail",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -616,7 +616,7 @@
       "id": "mount-washington-p70",
       "name": "■ Rainbow",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -803,6 +803,6 @@
     }
   ],
   "snow": {
-    "depthCm": 49
+    "depthCm": 54
   }
 }
