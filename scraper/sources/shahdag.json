@@ -1,0 +1,55 @@
+{
+  "id": "shahdag",
+  "name": "Şahdağ Xizək Kompleksi",
+  "scope": "Qusar, Aserbaidschan",
+  "country": "az",
+  "timezone": "Asia/Baku",
+  "osmIDs": [
+    "way/314688853"
+  ],
+  "url": "https://guest-shahdag-production.up.railway.app/api/status",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "az,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "fetchedAt",
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "type_code",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED",
+        "AWAITING"
+      ],
+      "unknown": [
+        "IN_PROGRESS",
+        "COMPETITION"
+      ]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "name",
+      "status": "status",
+      "kind": "difficulty",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED",
+        "AWAITING"
+      ],
+      "unknown": [
+        "IN_PROGRESS",
+        "COMPETITION"
+      ]
+    }
+  },
+  "license": "Şahdağ Turizm Mərkəzi QSC — eigene Live-Status-App (guest-shahdag-production.up.railway.app), eingebettet auf https://www.shahdag.az/canli-melumat",
+  "notes": "OSM way/314688853 ist das landuse=winter_sports Polygon 'Şahdağ Xizək Kompleksi' (Qusar, Aserbaidschan; 41.30 N 48.15 O). Die Betreiberseite shahdag.az hat keine Status-Tabelle im HTML; die Live-Seite https://www.shahdag.az/canli-melumat bettet drei iframes der eigenen Guest-App guest-shahdag-production.up.railway.app ein (view=weather-snow|map|status). Deren React-Bundle ruft /api/status (und /api/weather) — ein JSON mit genau einer Station (station_id f6b4dd91-...), ok/stale/fetchedAt, slopes[36], lifts[22], activities[29], conditions. Gelesen werden lifts (root lifts, name, status, type_code TC/TSD/TSF/TK/TBC/CARPET) und slopes (root slopes, name, status, difficulty GREEN/BLUE/RED/BLACK). Statuswerte der App: OPEN/AWAITING/CLOSED (Lifte) bzw. OPEN/AWAITING/CLOSED/IN_PROGRESS/COMPETITION (Pisten); AWAITING ('Gözləyir') ist jetzt nicht fahrbar und zaehlt wie CLOSED, IN_PROGRESS/COMPETITION bleiben unknown statt geraten. updated = fetchedAt der App (ISO-Z). Lifte heissen im Board '№1'..'№27' (Codes L1..L27, Luecken L14-16, L18-19, L21); OSM fuehrt 13 aerialways, davon nur vier nummeriert ('22','23','24','26') — diese vier passen typgleich zum Board (№22/№23 TSD = chair_lift, №24/№26 TC = gondola) und matchen ueber normalisedName, weil '№' kein Buchstabe/keine Ziffer ist; die uebrigen Board-Nummern (№1-13, 17, 20, 25, 27) haben in OSM keinen Namenspartner (5x 'Unnamed lift', 4x 'Kanat yolu …'), das ist eine OSM-Luecke, keine Auslassung — keine Namen erfunden. Pisten: Board 36 Zeilen, OSM-Pisten ueberwiegend 'Unnamed piste'; Treffer bei 11A/11B/11C/7/8/9/10/11 etc. Kopfzeile der Website zeigt einen alten statischen Zaehler '6 / 41' Chairlifts, die Guest-App fuehrt 22 Anlagen — massgeblich ist die App. zero_open_ok, weil das Board nachts (hier 03:30 Ortszeit) und ausserhalb der Saison alles auf CLOSED dreht; Aktivitaeten (Tubbing, Zip-line, Quad) bleiben dabei teils OPEN und werden nicht gemeldet."
+}
