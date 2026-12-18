@@ -1,49 +1,50 @@
 {
-  "id": "schatzalp-strela",
-  "name": "Schatzalp/Strela",
-  "scope": "Graubünden, Schweiz — Schatzalp/Strela (SlowMountain, Davos)",
-  "country": "ch",
-  "timezone": "Europe/Zurich",
-  "osmIDs": [
-    "way/601300156"
-  ],
-  "url": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht",
-  "kind": "html",
-  "headers": {
-    "Accept-Language": "de,en;q=0.8"
-  },
-  "zero_open_ok": true,
-  "extract": {
-    "lifts": {
-      "rows": "div[class*='_piste_']",
-      "context": {
-        "within": "div[class*='_accordion_']",
-        "contains": "Schatzalp"
-      },
-      "name": [
-        "h4",
-        "text"
-      ],
-      "status": [
-        "span[class*='_statusLabel_']",
-        "text"
-      ],
-      "open": [
-        "open"
-      ],
-      "closed": [
-        "closed"
-      ],
-      "unknown": [
-        "opening",
-        "soon",
-        "scheduled",
-        "expected",
-        "geplant",
-        "voraussichtlich"
-      ]
-    }
-  },
-  "license": "Destination Davos Klosters — Anlagen- und Pistenbericht (the board the operator links to)",
-  "notes": "schatzalp.ch/skigebiet-slowmountain carries no lift table: the operator explicitly directs guests to Destination Davos Klosters' 'Anlagen- & Pistenbericht' (davos.ch) for current lift and piste information, so that destination board is the status source. The page is Nuxt SSR with nine area accordions (Parsenn Davos 13, Parsenn Klosters 5, Jakobshorn 10, Schatzalp 4, Rinerhorn 5, Madrisa 9, Pischa 1, Tallifte Davos 3, Tallifte Klosters 3 = 53 lift rows); the Schatzalp accordion is scoped by context contains 'Schatzalp' and holds the header counter '1 von 4 in Betrieb' plus 4 rows. Status is the row's own status label text ('open'/'closed'); the page is English-labelled even on the German locale. Class names are CSS-module hashed (e.g. _piste_1qa2n_550, _pisteStatus_1qa2n_586), so selectors match on the stable local-name prefix. The Lifte/Pisten tabs switch client-side; only the default Lifte tab (server-rendered) is read, no pistes. The operator lists 4 lifts (Standseilbahn Davos Platz - Schatzalp, Schlepplift Strelaberg - Strelapass, Sessellift Schatzalp - Strelaberg, Strelapass Junior) against 8 OSM aerialway objects in way/601300156 (several unnamed drags/carpets and 'Top Secret' are not on the board). The identical-named relation/9326270 (Schatzalp/Strela) exists in the search index besides way/601300156. zero_open_ok because the board is day-operating and can legitimately show 0 open outside hours."
+ "id": "schatzalp-strela",
+ "name": "Schatzalp/Strela",
+ "scope": "Graubünden, Schweiz — Schatzalp/Strela (SlowMountain, Davos)",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "way/601300156",
+  "relation/9326270"
+ ],
+ "url": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht",
+ "kind": "html",
+ "headers": {
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "zero_open_ok": true,
+ "extract": {
+  "lifts": {
+   "rows": "div[class*='_piste_']",
+   "context": {
+    "within": "div[class*='_accordion_']",
+    "contains": "Schatzalp"
+   },
+   "name": [
+    "h4",
+    "text"
+   ],
+   "status": [
+    "span[class*='_statusLabel_']",
+    "text"
+   ],
+   "open": [
+    "open"
+   ],
+   "closed": [
+    "closed"
+   ],
+   "unknown": [
+    "opening",
+    "soon",
+    "scheduled",
+    "expected",
+    "geplant",
+    "voraussichtlich"
+   ]
+  }
+ },
+ "license": "Destination Davos Klosters — Anlagen- und Pistenbericht (the board the operator links to)",
+ "notes": "schatzalp.ch/skigebiet-slowmountain carries no lift table: the operator explicitly directs guests to Destination Davos Klosters' 'Anlagen- & Pistenbericht' (davos.ch) for current lift and piste information, so that destination board is the status source. The page is Nuxt SSR with nine area accordions (Parsenn Davos 13, Parsenn Klosters 5, Jakobshorn 10, Schatzalp 4, Rinerhorn 5, Madrisa 9, Pischa 1, Tallifte Davos 3, Tallifte Klosters 3 = 53 lift rows); the Schatzalp accordion is scoped by context contains 'Schatzalp' and holds the header counter '1 von 4 in Betrieb' plus 4 rows. Status is the row's own status label text ('open'/'closed'); the page is English-labelled even on the German locale. Class names are CSS-module hashed (e.g. _piste_1qa2n_550, _pisteStatus_1qa2n_586), so selectors match on the stable local-name prefix. The Lifte/Pisten tabs switch client-side; only the default Lifte tab (server-rendered) is read, no pistes. The operator lists 4 lifts (Standseilbahn Davos Platz - Schatzalp, Schlepplift Strelaberg - Strelapass, Sessellift Schatzalp - Strelaberg, Strelapass Junior) against 8 OSM aerialway objects in way/601300156 (several unnamed drags/carpets and 'Top Secret' are not on the board). The identical-named relation/9326270 (Schatzalp/Strela) exists in the search index besides way/601300156. zero_open_ok because the board is day-operating and can legitimately show 0 open outside hours. Zweite App-Eintragung desselben Gebiets (Schatzalp/Strela, relation/9326270) als osmID ergaenzt."
 }

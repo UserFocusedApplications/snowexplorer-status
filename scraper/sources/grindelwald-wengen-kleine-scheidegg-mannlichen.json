@@ -1,182 +1,183 @@
 {
-  "id": "grindelwald-wengen-kleine-scheidegg-mannlichen",
-  "name": "Grindelwald - Wengen (Kleine Scheidegg - Männlichen)",
-  "scope": "Berner Oberland, Schweiz",
-  "country": "ch",
-  "timezone": "Europe/Zurich",
-  "osmIDs": [
-    "relation/3412584"
-  ],
-  "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
-  "kind": "json",
-  "headers": {
-    "Accept": "application/json",
-    "Accept-Language": "de,en;q=0.8"
+ "id": "grindelwald-wengen-kleine-scheidegg-mannlichen",
+ "name": "Grindelwald - Wengen (Kleine Scheidegg - Männlichen)",
+ "scope": "Berner Oberland, Schweiz",
+ "country": "ch",
+ "timezone": "Europe/Zurich",
+ "osmIDs": [
+  "relation/3412584",
+  "way/1227173315"
+ ],
+ "url": "https://www.jungfrau.ch/api/live-data/resort?locale=de",
+ "kind": "json",
+ "headers": {
+  "Accept": "application/json",
+  "Accept-Language": "de,en;q=0.8"
+ },
+ "extract": {
+  "lifts": {
+   "root": "resorts[*].lifts",
+   "name": "name",
+   "status": "status",
+   "kind": "liftType",
+   "filter": {
+    "sismediaResortId": [
+     "1"
+    ],
+    "isSkiLift": [
+     true
+    ]
+   },
+   "open": [
+    "OPEN"
+   ],
+   "closed": [
+    "CLOSED"
+   ],
+   "unknown": [
+    "UNAVAILABLE"
+   ],
+   "expand": {
+    "Grindelwald Grund – Männlichen": [
+     "Männlichenbahn"
+    ],
+    "Holenstein – Männlichen": [
+     "Sesselbahn Männlichen"
+    ],
+    "Wengen – Männlichen": [
+     "Wengen LWM"
+    ],
+    "Figeler": [
+     "Figeller"
+    ]
+   }
   },
-  "extract": {
-    "lifts": {
-      "root": "resorts[*].lifts",
-      "name": "name",
-      "status": "status",
-      "kind": "liftType",
-      "filter": {
-        "sismediaResortId": [
-          "1"
-        ],
-        "isSkiLift": [
-          true
-        ]
-      },
-      "open": [
-        "OPEN"
-      ],
-      "closed": [
-        "CLOSED"
-      ],
-      "unknown": [
-        "UNAVAILABLE"
-      ],
-      "expand": {
-        "Grindelwald Grund – Männlichen": [
-          "Männlichenbahn"
-        ],
-        "Holenstein – Männlichen": [
-          "Sesselbahn Männlichen"
-        ],
-        "Wengen – Männlichen": [
-          "Wengen LWM"
-        ],
-        "Figeler": [
-          "Figeller"
-        ]
-      }
-    },
-    "pistes": {
-      "root": "resorts[*].tracks",
-      "name": "name",
-      "status": "status",
-      "kind": "trackType",
-      "filter": {
-        "sismediaResortId": [
-          "1"
-        ],
-        "trackType": [
-          "PISTE_EASY",
-          "PISTE_MEDIUM",
-          "PISTE_HARD",
-          "PISTE_VARIANT",
-          "PISTE_COMBINED",
-          "VALLEY_RUN"
-        ]
-      },
-      "open": [
-        "OPEN"
-      ],
-      "closed": [
-        "CLOSED"
-      ],
-      "unknown": [
-        "UNAVAILABLE"
-      ],
-      "expand": {
-        "3 Männlichen": [
-          "3"
-        ],
-        "21 Kleine Scheidegg - Grindelwald Grund": [
-          "21"
-        ],
-        "43 Standard Innerwengen": [
-          "Standard Innerwengen"
-        ],
-        "8 Gummi Süd": [
-          "8"
-        ],
-        "11 Bärhaag": [
-          "Bärhaag"
-        ],
-        "13 Honegg - Seeli": [
-          "13"
-        ],
-        "15 Inberg": [
-          "15"
-        ],
-        "23 Brandegg - Aspen": [
-          "23"
-        ],
-        "26 Punchball": [
-          "26"
-        ],
-        "34 Mittelegg": [
-          "Mittelegg"
-        ],
-        "35 Moos": [
-          "35"
-        ],
-        "44 Engi": [
-          "Engi"
-        ],
-        "46 Huussengg": [
-          "Huussengg"
-        ],
-        "16 Gummi Nord": [
-          "Gummi Nord"
-        ],
-        "4b Eggboden": [
-          "4b"
-        ],
-        "22 Grindelwald Grund via Mettlen➔Brandegg": [
-          "22"
-        ],
-        "36 Wengen": [
-          "36"
-        ],
-        "36 Allmend - Wengen Dorf": [
-          "Allmend - Wengen Dorf"
-        ],
-        "36 Wengernalp - Allmend": [
-          "Wengernalp - Allmend"
-        ],
-        "37 Wengernalp - Wixi": [
-          "Wengernalp - Wixi"
-        ],
-        "6 Läger": [
-          "6"
-        ],
-        "12 Rohr": [
-          "12"
-        ],
-        "24 Schattwald": [
-          "Schattwald"
-        ],
-        "25 Phenix": [
-          "Phenix"
-        ],
-        "31 Schwarzen": [
-          "Schwarzen"
-        ],
-        "32 Black - Rock": [
-          "Black - Rock"
-        ],
-        "41 Stöckipiste": [
-          "Stöckipiste"
-        ],
-        "45 Lauberhorn Weltcupstrecke": [
-          "Lauberhorn Weltcup-Abfahrt"
-        ],
-        "47 Lauberhorn Weltcup Slalom": [
-          "Lauberhorn Weltcup Slalom"
-        ],
-        "41a Einfahrtspiste": [
-          "Einfahrtspiste"
-        ]
-      }
-    },
-    "updated": "lastUpdated"
+  "pistes": {
+   "root": "resorts[*].tracks",
+   "name": "name",
+   "status": "status",
+   "kind": "trackType",
+   "filter": {
+    "sismediaResortId": [
+     "1"
+    ],
+    "trackType": [
+     "PISTE_EASY",
+     "PISTE_MEDIUM",
+     "PISTE_HARD",
+     "PISTE_VARIANT",
+     "PISTE_COMBINED",
+     "VALLEY_RUN"
+    ]
+   },
+   "open": [
+    "OPEN"
+   ],
+   "closed": [
+    "CLOSED"
+   ],
+   "unknown": [
+    "UNAVAILABLE"
+   ],
+   "expand": {
+    "3 Männlichen": [
+     "3"
+    ],
+    "21 Kleine Scheidegg - Grindelwald Grund": [
+     "21"
+    ],
+    "43 Standard Innerwengen": [
+     "Standard Innerwengen"
+    ],
+    "8 Gummi Süd": [
+     "8"
+    ],
+    "11 Bärhaag": [
+     "Bärhaag"
+    ],
+    "13 Honegg - Seeli": [
+     "13"
+    ],
+    "15 Inberg": [
+     "15"
+    ],
+    "23 Brandegg - Aspen": [
+     "23"
+    ],
+    "26 Punchball": [
+     "26"
+    ],
+    "34 Mittelegg": [
+     "Mittelegg"
+    ],
+    "35 Moos": [
+     "35"
+    ],
+    "44 Engi": [
+     "Engi"
+    ],
+    "46 Huussengg": [
+     "Huussengg"
+    ],
+    "16 Gummi Nord": [
+     "Gummi Nord"
+    ],
+    "4b Eggboden": [
+     "4b"
+    ],
+    "22 Grindelwald Grund via Mettlen➔Brandegg": [
+     "22"
+    ],
+    "36 Wengen": [
+     "36"
+    ],
+    "36 Allmend - Wengen Dorf": [
+     "Allmend - Wengen Dorf"
+    ],
+    "36 Wengernalp - Allmend": [
+     "Wengernalp - Allmend"
+    ],
+    "37 Wengernalp - Wixi": [
+     "Wengernalp - Wixi"
+    ],
+    "6 Läger": [
+     "6"
+    ],
+    "12 Rohr": [
+     "12"
+    ],
+    "24 Schattwald": [
+     "Schattwald"
+    ],
+    "25 Phenix": [
+     "Phenix"
+    ],
+    "31 Schwarzen": [
+     "Schwarzen"
+    ],
+    "32 Black - Rock": [
+     "Black - Rock"
+    ],
+    "41 Stöckipiste": [
+     "Stöckipiste"
+    ],
+    "45 Lauberhorn Weltcupstrecke": [
+     "Lauberhorn Weltcup-Abfahrt"
+    ],
+    "47 Lauberhorn Weltcup Slalom": [
+     "Lauberhorn Weltcup Slalom"
+    ],
+    "41a Einfahrtspiste": [
+     "Einfahrtspiste"
+    ]
+   }
   },
-  "zero_open_ok": true,
-  "engine_needs": [
-    "`updated` cannot be narrowed to one area of a multi-area feed: the stamps live at resorts[*].lastUpdated and dig_one takes no wildcard, so this file falls back to the feed-wide lastUpdated, which ran ~4 h ahead of this area's own stamp (11:45Z vs 07:35Z). A path-plus-filter for `updated` (the way `extract.*.filter` works for rows) would let it read the right one."
-  ],
-  "license": "Jungfraubahnen live report (jungfrau.ch)",
-  "notes": "One joint board for the whole Jungfrau region: https://www.jungfrau.ch/de-ch/live/pistendaten/?resort=grindelwald_wengen is a Nuxt page whose content comes entirely from /api/live-data/resort?locale=de. That feed carries all three ski areas as separate objects under resorts[] (grindelwald_wengen sismediaResortId 1, grindelwald_first 3, muerren_schilthorn 2) and ignores the resort query parameter server-side (tested: ?resort=grindelwald_wengen returns the same 144785-byte document with all three). So one source covers Grindelwald-Wengen, and Grindelwald-First can be added with kind json, the same url and filter sismediaResortId 3; muerren-schilthorn.json already reads this feed as text. Every lift and track repeats its area as sismediaResortId, which is what this file filters on — filter is an exact match, so no other area can leak in even if the array order changes. Lifts are additionally filtered to isSkiLift true: the feed also lists 10 rack-railway sections (Grund-Brandegg, Lauterbrunnen-Wengen, ...) and Kleine Scheidegg-Jungfraujoch with showInReport false, which would otherwise arrive as lifts; isSkiLift true gives exactly the 21 lifts the operator counts in summary.lifts.total. Pistes are the PISTE_* and VALLEY_RUN tracks; the same array also holds 40 hiking trails, 11 fun slopes, 18 toboggan runs, 2 via ferratas and 2 unnamed UNAVAILABLE rows (Blitzleuchte, Nachtschalter), which are not pistes. The operator's summary says 60 pistes while the PISTE_*/VALLEY_RUN rows total 62 (PISTE_VARIANT 2 are the difference); the open count matches at 16. zero_open_ok is set because the board is an operating-status report: outside the daily operating hours every lift reads CLOSED. Two lifts are both named \"Männlichen\" (the 4-seat chair and a 20 m ski lift) and both are carried, as the operator lists them separately. updated reads the feed-wide lastUpdated; the per-resort stamp sits at resorts[*].lastUpdated (07:35Z vs 11:45Z feed-wide when written) but the engine's dotted path cannot take a wildcard."
+  "updated": "lastUpdated"
+ },
+ "zero_open_ok": true,
+ "engine_needs": [
+  "`updated` cannot be narrowed to one area of a multi-area feed: the stamps live at resorts[*].lastUpdated and dig_one takes no wildcard, so this file falls back to the feed-wide lastUpdated, which ran ~4 h ahead of this area's own stamp (11:45Z vs 07:35Z). A path-plus-filter for `updated` (the way `extract.*.filter` works for rows) would let it read the right one."
+ ],
+ "license": "Jungfraubahnen live report (jungfrau.ch)",
+ "notes": "One joint board for the whole Jungfrau region: https://www.jungfrau.ch/de-ch/live/pistendaten/?resort=grindelwald_wengen is a Nuxt page whose content comes entirely from /api/live-data/resort?locale=de. That feed carries all three ski areas as separate objects under resorts[] (grindelwald_wengen sismediaResortId 1, grindelwald_first 3, muerren_schilthorn 2) and ignores the resort query parameter server-side (tested: ?resort=grindelwald_wengen returns the same 144785-byte document with all three). So one source covers Grindelwald-Wengen, and Grindelwald-First can be added with kind json, the same url and filter sismediaResortId 3; muerren-schilthorn.json already reads this feed as text. Every lift and track repeats its area as sismediaResortId, which is what this file filters on — filter is an exact match, so no other area can leak in even if the array order changes. Lifts are additionally filtered to isSkiLift true: the feed also lists 10 rack-railway sections (Grund-Brandegg, Lauterbrunnen-Wengen, ...) and Kleine Scheidegg-Jungfraujoch with showInReport false, which would otherwise arrive as lifts; isSkiLift true gives exactly the 21 lifts the operator counts in summary.lifts.total. Pistes are the PISTE_* and VALLEY_RUN tracks; the same array also holds 40 hiking trails, 11 fun slopes, 18 toboggan runs, 2 via ferratas and 2 unnamed UNAVAILABLE rows (Blitzleuchte, Nachtschalter), which are not pistes. The operator's summary says 60 pistes while the PISTE_*/VALLEY_RUN rows total 62 (PISTE_VARIANT 2 are the difference); the open count matches at 16. zero_open_ok is set because the board is an operating-status report: outside the daily operating hours every lift reads CLOSED. Two lifts are both named \"Männlichen\" (the 4-seat chair and a 20 m ski lift) and both are carried, as the operator lists them separately. updated reads the feed-wide lastUpdated; the per-resort stamp sits at resorts[*].lastUpdated (07:35Z vs 11:45Z feed-wide when written) but the engine's dotted path cannot take a wildcard. Zweite App-Eintragung desselben Gebiets (Grindelwald - Wengen, way/1227173315) als osmID ergaenzt; der Bericht fuehrt Maennlichenbahn, Wixi, Arven."
 }
