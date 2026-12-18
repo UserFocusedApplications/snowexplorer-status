@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T09:43:45+00:00",
-  "validUntil": "2026-12-25T09:43:45+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Park City Mountain Resort",
     "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Park City Mountain terrain and lift status"
   },
   "counts": {
-    "open": 1,
-    "closed": 22,
-    "unknown": 20,
+    "open": 0,
+    "closed": 21,
+    "unknown": 22,
     "total": 43
   },
   "lifts": [
@@ -181,7 +181,7 @@
     {
       "id": "park-city-mountain-resort-19",
       "name": "Skyway Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -309,7 +309,7 @@
     {
       "id": "park-city-mountain-resort-35",
       "name": "Mule Train",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2824,6 +2824,6 @@
   ],
   "snow": {
     "newCm": 0,
-    "depthCm": 83
+    "depthCm": 81
   }
 }
