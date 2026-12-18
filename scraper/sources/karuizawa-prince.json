@@ -1,0 +1,66 @@
+{
+  "id": "karuizawa-prince",
+  "name": "軽井沢プリンスホテルスキー場",
+  "scope": "軽井沢町, 長野県, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1202442731"
+  ],
+  "url": "https://www.princehotels.co.jp/ski/karuizawa/winter/coursemap/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lift-tab-cont div.area01 > div.cont",
+      "name": [
+        "div.body p.name",
+        "text",
+        "^\\s*\\d+\\s+(.+?)\\s*$"
+      ],
+      "status": [
+        "div.body p.status img",
+        "@src"
+      ],
+      "open": [
+        "ski_status_open"
+      ],
+      "closed": [
+        "ski_status_close"
+      ],
+      "unknown": [
+        "ski_status_part"
+      ]
+    },
+    "pistes": {
+      "rows": "div.course-tab-cont div.area0 > div.cont",
+      "name": [
+        "div.body p.name",
+        "text",
+        "^\\s*\\d+\\s+(.+?)\\s*$"
+      ],
+      "status": [
+        "div.body p.status img",
+        "@src"
+      ],
+      "kind": [
+        "div.body p.diff span",
+        "@class"
+      ],
+      "open": [
+        "ski_status_open"
+      ],
+      "closed": [
+        "ski_status_close"
+      ],
+      "unknown": [
+        "ski_status_part"
+      ]
+    }
+  },
+  "license": "軽井沢プリンスホテルスキー場 (princehotels.co.jp) — コースオープン・リフト運行状況",
+  "notes": "Server-gerendertes HTML der Betreiberseite /ski/karuizawa/winter/coursemap/ (alle Tabs stehen im selben Dokument; die Zähler oben 2/8 Lifte und 2/14 Kurse decken sich mit den 8 bzw. 14 Zeilen). Lifte: div.lift-tab-cont div.area01 > div.cont (8 Stück: A パラレルリフト, B くりの木, C イースト高速, D プリンス, E もみの木, F ウエスト高速, G うさぎ山, H アリエスカ — die Nummer im span.num wird per Regex entfernt, der Betreiber-Buchstabe bleibt). Status nur im Icon src von div.body p.status img: ski_status_open_02.png = 運行 (open), ski_status_close_02.png = 運休 (closed), ski_status_part = 準備 (unknown; Legende 運行/準備/運休). Die div.title-Kopfzeilen (リフト名/運行状況) wiederholen sich in einigen div.cont, werden aber durch den Selektor div.body p.name / div.body p.status img nicht gelesen; Popups (div.course-popup-cont) ebenfalls nicht. Pisten: 14 Kurse in div.course-tab-cont div.area0 > div.cont mit denselben Icons (Legende 滑走可/一部滑走可/不可; ski_status_part = 一部滑走可 -> unknown), Schwierigkeit aus span class (beginner/middle). Kein Update-Zeitstempel auf der Seite. 18.12.2026: 2/8 Lifte offen (B くりの木, D プリンス), 2/14 Kurse offen, Vorsaison -> zero_open_ok. OSM führt 8 aerialway-Wege (u.a. パノラマリフト statt Betreibername パラレルリフト); die 8 Board-Lifte sind die vollständige Betreiberliste. Schnee steht als '積雪量 山頂0 cm 山麓50 cm' auf der Seite, wird aber nicht extrahiert."
+}
