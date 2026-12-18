@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "4 Vallées",
     "url": "https://thyon4vallees.ch/en/live",
@@ -20,9 +20,9 @@
     "license": "Thyon 4 Vallées live bulletin"
   },
   "counts": {
-    "open": 33,
-    "closed": 32,
-    "unknown": 7,
+    "open": 46,
+    "closed": 26,
+    "unknown": 0,
     "total": 72
   },
   "lifts": [
@@ -101,7 +101,7 @@
     {
       "id": "quatre-vallees-9",
       "name": "Lac des Vaux 2",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "quatre-vallees-10",
       "name": "Tortin-Chassoure",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "quatre-vallees-11",
       "name": "Mont-Gelé",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "quatre-vallees-27",
       "name": "Combatseline",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,7 +253,7 @@
     {
       "id": "quatre-vallees-28",
       "name": "Greppon Blanc 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -261,7 +261,7 @@
     {
       "id": "quatre-vallees-29",
       "name": "Greppon Blanc 2",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -309,7 +309,7 @@
     {
       "id": "quatre-vallees-35",
       "name": "La Chaux-Col des Gentianes (Jumbo)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -317,7 +317,7 @@
     {
       "id": "quatre-vallees-36",
       "name": "Tortin - Col des Gentianes",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -325,7 +325,7 @@
     {
       "id": "quatre-vallees-37",
       "name": "Gentianes",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -333,7 +333,7 @@
     {
       "id": "quatre-vallees-38",
       "name": "Col des Gentianes-Mont Fort (Mont Fort 2)",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -565,7 +565,7 @@
     {
       "id": "quatre-vallees-67",
       "name": "Drus",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -581,7 +581,7 @@
     {
       "id": "quatre-vallees-69",
       "name": "Tsa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -589,7 +589,7 @@
     {
       "id": "quatre-vallees-70",
       "name": "Les Chottes-La Meina-Greppon Blanc",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -604,9 +604,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 49,
-    "closed": 43,
-    "unknown": 8,
+    "open": 67,
+    "closed": 33,
+    "unknown": 0,
     "total": 100
   },
   "pistes": [
@@ -775,14 +775,14 @@
       "id": "quatre-vallees-p23",
       "name": "Grande Journée",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p24",
       "name": "Mt-Gelé - Chaux",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -810,21 +810,21 @@
       "id": "quatre-vallees-p28",
       "name": "Greppon Blanc 1&2 sup.",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p29",
       "name": "Greppon Blanc 3",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p30",
       "name": "Greppon Blanc 1&2 inf.",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -873,14 +873,14 @@
       "id": "quatre-vallees-p37",
       "name": "La Meina",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p38",
       "name": "Combatseline",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -929,7 +929,7 @@
       "id": "quatre-vallees-p45",
       "name": "Greppon Blanc piste de liaison",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -964,49 +964,49 @@
       "id": "quatre-vallees-p50",
       "name": "Novelly",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p51",
       "name": "Mont-Fort",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p52",
       "name": "Gentianes téléski",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p53",
       "name": "Gentianes-Tortin",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p54",
       "name": "Cabane",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p55",
       "name": "Patiefray",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p56",
       "name": "Gentianes",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1286,7 +1286,7 @@
       "id": "quatre-vallees-p96",
       "name": "Les Drus",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1300,14 +1300,14 @@
       "id": "quatre-vallees-p98",
       "name": "Tsa",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p99",
       "name": "Les Chottes",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-17",
+  "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-17T13:38:56+00:00",
-  "validUntil": "2026-12-24T13:38:56+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Massif des Brasses",
     "url": "https://www.mole-brasses.com/fr/domaine-skiable/les-brasses",
@@ -22,21 +22,21 @@
   "counts": {
     "open": 0,
     "closed": 10,
-    "unknown": 2,
-    "total": 12
+    "unknown": 1,
+    "total": 11
   },
   "lifts": [
     {
       "id": "massif-des-brasses-0",
-      "name": "Télésiège de la Mouille",
-      "status": "unknown",
+      "name": "Rotys",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "massif-des-brasses-1",
-      "name": "Baby de Chaîne d'Or",
+      "name": "Lavoët",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "massif-des-brasses-2",
-      "name": "TROLL EXPRESS (TAPIS)",
+      "name": "Crépyr",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "massif-des-brasses-3",
-      "name": "Télésiège de Mont Méton",
+      "name": "Télésiège de la Pointe",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "massif-des-brasses-4",
-      "name": "TAPIS P'TITS LOUPS",
+      "name": "Baby de Chaîne d'Or",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "massif-des-brasses-5",
-      "name": "Chaîne d'Or",
+      "name": "Télésiège de Mont Méton",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "massif-des-brasses-7",
-      "name": "Crépyr",
+      "name": "TROLL EXPRESS (TAPIS)",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -92,7 +92,7 @@
     },
     {
       "id": "massif-des-brasses-8",
-      "name": "Lavoët",
+      "name": "TAPIS P'TITS LOUPS",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "massif-des-brasses-9",
-      "name": "Rotys",
+      "name": "Chaîne d'Or",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -108,15 +108,7 @@
     },
     {
       "id": "massif-des-brasses-10",
-      "name": "Télésiège de la Pointe",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "massif-des-brasses-11",
-      "name": "Chenevières",
+      "name": "Télésiège de la Mouille",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -124,164 +116,136 @@
     }
   ],
   "pisteCounts": {
-    "open": 1,
+    "open": 0,
     "closed": 17,
-    "unknown": 4,
-    "total": 22
+    "unknown": 1,
+    "total": 18
   },
   "pistes": [
     {
       "id": "massif-des-brasses-p0",
-      "name": "ROUGE LA MOUILLE",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p1",
-      "name": "LA MOUILLE",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p2",
-      "name": "P'ti Loup",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p3",
-      "name": "CHAÎNE D'OR",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p4",
-      "name": "LA RUÉE VERS L'OR",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p5",
-      "name": "BABY CHAÎNE D'OR",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p6",
-      "name": "BONNATRAIT",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p7",
-      "name": "BELLEVOUARDE",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p8",
-      "name": "LA LEMAN",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p9",
-      "name": "LES PLACES",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p10",
-      "name": "LES ROTYS",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p11",
-      "name": "LE CRÉPYR",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p12",
-      "name": "La Mt Blanc",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p13",
-      "name": "BABY LA POINTE",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p14",
-      "name": "LA POINTE",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p15",
-      "name": "LA BRASSES CUP",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p16",
-      "name": "La Chamois",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p17",
-      "name": "LES VERRETS",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p18",
-      "name": "LA PLAGNE",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p19",
-      "name": "LA JOUX",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p20",
       "name": "LA PANORAMIQUE",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "massif-des-brasses-p21",
+      "id": "massif-des-brasses-p1",
       "name": "LA VARDAFF",
       "kind": null,
       "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p2",
+      "name": "LA LEMAN",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p3",
+      "name": "LES PLACES",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p4",
+      "name": "LE CRÉPYR",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p5",
+      "name": "LES ROTYS",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p6",
+      "name": "BABY LA POINTE",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p7",
+      "name": "La Mt Blanc",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p8",
+      "name": "La Chamois",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p9",
+      "name": "LA POINTE",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p10",
+      "name": "LA BRASSES CUP",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p11",
+      "name": "BABY CHAÎNE D'OR",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p12",
+      "name": "P'ti Loup",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p13",
+      "name": "LA RUÉE VERS L'OR",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p14",
+      "name": "CHAÎNE D'OR",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p15",
+      "name": "BONNATRAIT",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p16",
+      "name": "BELLEVOUARDE",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p17",
+      "name": "ROUGE LA MOUILLE",
+      "kind": null,
+      "status": "unknown",
       "reportedAt": null
     }
   ],

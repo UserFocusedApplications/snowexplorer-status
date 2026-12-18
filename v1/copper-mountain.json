@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-18",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T08:18:44+00:00",
-  "validUntil": "2026-12-25T08:18:44+00:00",
+  "fetchedAt": "2026-12-18T13:33:35+00:00",
+  "validUntil": "2026-12-25T13:33:35+00:00",
   "source": {
     "name": "Copper Mountain",
     "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 13,
-    "closed": 10,
-    "unknown": 0,
+    "closed": 9,
+    "unknown": 1,
     "total": 23
   },
   "lifts": [
@@ -85,7 +85,7 @@
     {
       "id": "copper-mountain-7",
       "name": "Rendezvous",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -212,9 +212,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 46,
-    "closed": 116,
-    "unknown": 8,
+    "open": 52,
+    "closed": 109,
+    "unknown": 9,
     "total": 170
   },
   "pistes": [
@@ -229,14 +229,14 @@
       "id": "copper-mountain-p1",
       "name": "Too Much",
       "kind": "most_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p2",
       "name": "Triple Treat",
       "kind": "most_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -320,14 +320,14 @@
       "id": "copper-mountain-p14",
       "name": "Oh No",
       "kind": "more_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p15",
       "name": "Oh No (L)",
       "kind": "more_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -355,7 +355,7 @@
       "id": "copper-mountain-p19",
       "name": "Cabin Chute",
       "kind": "most_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -397,7 +397,7 @@
       "id": "copper-mountain-p25",
       "name": "Andy's Encore (L)",
       "kind": "more_difficult",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -698,7 +698,7 @@
       "id": "copper-mountain-p68",
       "name": "Loverly",
       "kind": "easiest",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -768,14 +768,14 @@
       "id": "copper-mountain-p78",
       "name": "Sno-Deal",
       "kind": "more_difficult",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p79",
       "name": "Easy Feelin'",
       "kind": "easiest",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1006,21 +1006,21 @@
       "id": "copper-mountain-p112",
       "name": "Wheeler Creek",
       "kind": "easiest",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p113",
       "name": "Union Gap",
       "kind": "more_difficult",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p114",
       "name": "Sluice",
       "kind": "easiest",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "id": "copper-mountain-p116",
       "name": "Union Park",
       "kind": "easiest",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1272,7 +1272,7 @@
       "id": "copper-mountain-p150",
       "name": "Kaboom",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
