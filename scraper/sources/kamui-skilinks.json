@@ -1,0 +1,66 @@
+{
+  "id": "kamui-skilinks",
+  "name": "カムイスキーリンクス (Kamui Ski Links)",
+  "scope": "旭川市 神居町, 北海道, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/479915906"
+  ],
+  "url": "https://www.kamui-skilinks.com/today/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.today-page__lift-item",
+      "name": [
+        "span.today-page__lift-name",
+        "text"
+      ],
+      "status": [
+        "span.today-page__lift-status",
+        "text"
+      ],
+      "open": [
+        "運行中"
+      ],
+      "closed": [
+        "運休",
+        "一時見合わせ"
+      ]
+    },
+    "pistes": {
+      "rows": "li.today-page__course-item",
+      "name": [
+        "span.today-page__course-name",
+        "text"
+      ],
+      "status": [
+        "span.today-page__course-status",
+        "text"
+      ],
+      "kind": [
+        "span.today-page__course-number",
+        "@class",
+        "today-page__course-number--([a-z]+)"
+      ],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "一部"
+      ]
+    },
+    "snow": {
+      "depth": "積雪\\s*(\\d{1,3})\\s*cm"
+    }
+  },
+  "license": "カムイスキーリンクス (kamui-skilinks.com) — 本日のゲレンデ（リフト運行状況・コース開放状況）",
+  "notes": "Betreiber ist die Kamui Ski Links Management Company (kamui-skilinks.com), Next.js-Seite /today/ serverseitig gerendert (RSC-Payload, aber Zeilen stehen im HTML; kein JSON nötig). Lifte: 6 li.today-page__lift-item in zwei ul.today-page__lift-list — カムイゴンドラ, 第1リフト, 第2リフト, 第3リフト, 第4リフト, 第5リフト (Betreiber-Legende: 運行中 = open, 一時見合わせ und 運休 = closed). Status per Text von span.today-page__lift-status; die Zeile trägt zusätzlich die Klasse --running/--closed und (bei Betrieb) '運行時間：9:00～15:00' plus Notiz '上り運行時刻は13:30まで' — der Text '運行中' matcht nicht in '運行時間', der Text-Spec ist also eindeutig. Pisten: li.today-page__course-item, 26 Zeilen = die 26 nummerierten Kurse (Nummer in span.today-page__course-number, Name in span.today-page__course-name, englisches Paar in .today-page__course-name-en wird nicht gelesen); die SVG-Karte teilt die Kurse 5/15/19 in Segmente -1/-2, die Liste führt sie als einen Kurs. Status OPEN/CLOSED, bei Kurs 5 '一部OPEN' = nur ein Teil offen -> unknown. Schwierigkeit aus span.today-page__course-number class --beginner/--intermediate/--advanced (Legende: 初級/中級/上級). Die Karte (SVG g[data-map-id=lift-*|course-*] aria-label '名称：状態') trägt denselben Stand und wird nicht gelesen. Betreiberstempel oben '2026.12.18 07:15 更新' — Format %Y.%m.%d %H:%M kennt DATE_FORMATS nicht, daher kein updated-Feld (wie tomamu). Schnee: '山の状況' zeigt 天気 曇り / 気温 -10 ℃ / 積雪 56 cm / 雪質 乾雪; die Heuristik erkennt 積雪 nicht, extract.snow.depth liest den einen unqualifizierten Wert (depthCm, keine Tal/Berg-Trennung auf der Seite). 18.12.2026 07:15: 6 Lifte (2 運行中: カムイゴンドラ, 第3リフト; 4 運休), 26 Kurse (1 OPEN, 24 CLOSED, 1 一部OPEN) — Vorsaison, zero_open_ok. OSM zählt ~6 aerialway-Objekte, deckt sich mit den 6 Betreiber-Liften."
+}
