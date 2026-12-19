@@ -1,0 +1,62 @@
+{
+  "id": "biberwier-marienberg",
+  "name": "Biberwier - Marienberg",
+  "scope": "Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/9068422"
+  ],
+  "url": "https://www.bergbahnen-langes.at/winter/anlagen-pisten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table tbody tr",
+      "context": {
+        "within": "table",
+        "contains": "Biberwier"
+      },
+      "name": [
+        "td:nth-child(2)",
+        "text",
+        "^B\\d+\\s+(.+?)\\s+\\("
+      ],
+      "status": [
+        "td:nth-child(3) img",
+        "@alt"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt"
+      ]
+    },
+    "pistes": {
+      "rows": "h2:-soup-contains('Pisten') + table tbody tr",
+      "skip": "Lermoos|Familyjet|Brotzeitboden",
+      "name": [
+        "td:nth-child(1)",
+        "text",
+        "^(.+?)\\*?\\s+\\(Piste"
+      ],
+      "status": [
+        "td:nth-child(2) img",
+        "@alt"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "gesperrt"
+      ]
+    }
+  },
+  "license": "Bergbahnen Langes (bergbahnen-langes.at) — Betreibermeldung",
+  "notes": "Die Seite 'Anlagen & Pisten' listet Lermoos und Biberwier gemeinsam: h2 Bahnen mit je einer Tabelle pro Gebiet (thead Lermoos/Biberwier, 3 Spalten: Typ-Icon, Name, Status-Icon on.svg/off.svg), h2 Pisten mit je einer Tabelle (2 Spalten). Gelesen wird nur die Biberwier-Tabelle über den context-Filter (within table + contains Biberwier) — in_section klettert vom tr zum table und prüft dessen Text. Liftnamen tragen das Anlagenkürzel ('B1 Marienbergbahn I (6er Sesselbahn)') — der Name-Regex matcht nur Zeilen, die mit 'B<Ziffer>' beginnen, und schneidet Kürzel und Typklammer ab (Lermoos-Zeilen L1..L9 fallen so weg; Pisten-Zeilen der Biberwier-Tabelle beginnen mit einer Ziffer und matchen den Lift-Regex nicht). B6 Biberland Förderband hat kein Pendant im OSM-Bundle (steht als ungematchte Zeile im Report). Pisten-Namen enden auf '(Piste leicht/mittel/schwer)' — Regex kürzt ab; Skirouten ('(Skiroute …') werden verworfen. Status sitzt im alt-Attribut des Ampel-Icons ('offen' vs 'gesperrt / geschlossen'). Schneereport-Tabelle enthält kein 'Biberwier' im Text und fällt durch den Kontextfilter.",
+  "engine_needs": []
+}
