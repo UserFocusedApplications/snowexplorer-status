@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Mount Washington Alpine Resort",
     "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
@@ -20,15 +20,15 @@
     "license": "Mount Washington daily dispatch and grooming report"
   },
   "counts": {
-    "open": 6,
-    "closed": 5,
+    "open": 7,
+    "closed": 4,
     "unknown": 0,
     "total": 11
   },
   "lifts": [
     {
       "id": "mount-washington-0",
-      "name": "Mid",
+      "name": "Eagle Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "mount-washington-1",
-      "name": "Upper",
+      "name": "Mid",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,8 +44,8 @@
     },
     {
       "id": "mount-washington-2",
-      "name": "Eagle Express",
-      "status": "closed",
+      "name": "Upper",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "mount-washington-5",
       "name": "Hawk Express",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -92,15 +92,15 @@
     },
     {
       "id": "mount-washington-8",
-      "name": "Lower",
-      "status": "open",
+      "name": "Whiskey Jack Chair",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "mount-washington-9",
-      "name": "Whiskey Jack Chair",
+      "name": "Lower",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -116,9 +116,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 65,
-    "unknown": 18,
+    "open": 15,
+    "closed": 62,
+    "unknown": 20,
     "total": 97
   },
   "pistes": [
@@ -257,51 +257,51 @@
     },
     {
       "id": "mount-washington-p19",
-      "name": "● Jacks",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mount-washington-p20",
       "name": "● Sunset",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p21",
-      "name": "Lower Westerley",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mount-washington-p22",
-      "name": "■ Easy Rider",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mount-washington-p23",
+      "id": "mount-washington-p20",
       "name": "Exhibition",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p24",
+      "id": "mount-washington-p21",
       "name": "■ Good Time Glades",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p25",
+      "id": "mount-washington-p22",
       "name": "■ Short Shot",
       "kind": null,
       "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p23",
+      "name": "● Jacks",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p24",
+      "name": "Lower Westerley",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p25",
+      "name": "■ Easy Rider",
+      "kind": null,
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -803,6 +803,6 @@
     }
   ],
   "snow": {
-    "depthCm": 54
+    "depthCm": 69
   }
 }

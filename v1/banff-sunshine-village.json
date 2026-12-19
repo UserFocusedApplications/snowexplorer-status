@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Edmonton",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Banff Sunshine Village",
     "url": "https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report",
@@ -20,9 +20,9 @@
     "license": "Banff Sunshine Village — Lifts & Trails Report (skibanff.com)"
   },
   "counts": {
-    "open": 10,
+    "open": 7,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 3,
     "total": 12
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "banff-sunshine-village-2",
       "name": "Great Divide Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "banff-sunshine-village-4",
       "name": "Mitey Mite Conveyor",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "banff-sunshine-village-7",
       "name": "Super Angel Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "banff-sunshine-village-8",
       "name": "Tee Pee Town Luxury Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "banff-sunshine-village-9",
       "name": "Tiny Tigers Conveyor",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 72,
-    "closed": 67,
+    "open": 75,
+    "closed": 64,
     "unknown": 0,
     "total": 139
   },
@@ -645,7 +645,7 @@
       "id": "banff-sunshine-village-p73",
       "name": "World Cup Downhill",
       "kind": "More Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -701,7 +701,7 @@
       "id": "banff-sunshine-village-p81",
       "name": "Gold Ecstasy",
       "kind": "Most Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -771,7 +771,7 @@
       "id": "banff-sunshine-village-p91",
       "name": "Silver Ecstasy",
       "kind": "Most Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1105,6 +1105,6 @@
     }
   ],
   "snow": {
-    "newCm": 5
+    "newCm": 9
   }
 }

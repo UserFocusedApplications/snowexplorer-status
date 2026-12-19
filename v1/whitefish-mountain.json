@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Whitefish Mountain Resort",
     "url": "https://skiwhitefish.com/snowreport",
@@ -20,8 +20,8 @@
     "license": "Whitefish Mountain Resort — Snow Report (wmr snow report plugin)"
   },
   "counts": {
-    "open": 8,
-    "closed": 5,
+    "open": 10,
+    "closed": 3,
     "unknown": 0,
     "total": 13
   },
@@ -85,7 +85,7 @@
     {
       "id": "whitefish-mountain-7",
       "name": "Chair 8 Hellroaring",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,15 +125,15 @@
     {
       "id": "whitefish-mountain-12",
       "name": "2 Easy Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 70,
-    "closed": 48,
+    "open": 84,
+    "closed": 34,
     "unknown": 0,
     "total": 118
   },
@@ -392,42 +392,42 @@
     },
     {
       "id": "whitefish-mountain-p36",
+      "name": "Hibernation",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "whitefish-mountain-p37",
       "name": "Home Again",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "whitefish-mountain-p37",
+      "id": "whitefish-mountain-p38",
       "name": "Interstate",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "whitefish-mountain-p38",
+      "id": "whitefish-mountain-p39",
       "name": "Mully's",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "whitefish-mountain-p39",
+      "id": "whitefish-mountain-p40",
       "name": "Swift Creek",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "whitefish-mountain-p40",
-      "name": "Heaven",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "whitefish-mountain-p41",
-      "name": "Hibernation",
+      "name": "Heaven",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -464,7 +464,7 @@
       "id": "whitefish-mountain-p46",
       "name": "Hailey's",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -716,14 +716,14 @@
       "id": "whitefish-mountain-p82",
       "name": "Glory Hole",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p83",
       "name": "Hell Fire",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -744,70 +744,70 @@
       "id": "whitefish-mountain-p86",
       "name": "Connie's Coulee",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p87",
       "name": "Gray's Golf Course",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p88",
       "name": "Pat's Ride",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p89",
       "name": "Picture Chutes",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p90",
       "name": "RadJack",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p91",
       "name": "Short but Sweet",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p92",
       "name": "Slingshot",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p93",
       "name": "Teepee",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p94",
       "name": "The Back 9",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p95",
       "name": "Wing and a Prayer",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -826,49 +826,49 @@
     },
     {
       "id": "whitefish-mountain-p98",
-      "name": "Big Creek",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "whitefish-mountain-p99",
-      "name": "Hidden Meadow",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "whitefish-mountain-p100",
       "name": "Inside Road",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "whitefish-mountain-p99",
+      "name": "Ridge Run",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "whitefish-mountain-p100",
+      "name": "Big Creek",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
       "id": "whitefish-mountain-p101",
-      "name": "North Fork",
+      "name": "Hidden Meadow",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p102",
-      "name": "One Grand Parade",
+      "name": "North Fork",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p103",
-      "name": "Outside Road",
+      "name": "One Grand Parade",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p104",
-      "name": "Ridge Run",
+      "name": "Outside Road",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -919,26 +919,26 @@
       "id": "whitefish-mountain-p111",
       "name": "2 Easy Carpet Area",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p112",
-      "name": "2nd Street Park",
+      "name": "Depot Terrain Park",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p113",
-      "name": "Central Avenue Park",
+      "name": "2nd Street Park",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "whitefish-mountain-p114",
-      "name": "Depot Terrain Park",
+      "name": "Central Avenue Park",
       "kind": null,
       "status": "closed",
       "reportedAt": null

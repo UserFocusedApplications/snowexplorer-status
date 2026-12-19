@@ -11,10 +11,10 @@
     ]
   },
   "timezone": "Europe/Prague",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Špindlerův Mlýn",
     "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
@@ -22,8 +22,8 @@
     "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek"
   },
   "counts": {
-    "open": 7,
-    "closed": 7,
+    "open": 8,
+    "closed": 6,
     "unknown": 0,
     "total": 14
   },
@@ -79,7 +79,7 @@
     {
       "id": "spindleruv-mlyn-6",
       "name": "Stoh",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -111,7 +111,7 @@
     {
       "id": "spindleruv-mlyn-10",
       "name": "Horní Mísečky - Louka",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -119,7 +119,7 @@
     {
       "id": "spindleruv-mlyn-11",
       "name": "Horní Mísečky - Hořec",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,8 +142,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 12,
+    "open": 12,
+    "closed": 11,
     "unknown": 1,
     "total": 24
   },
@@ -152,7 +152,7 @@
       "id": "spindleruv-mlyn-p0",
       "name": "Tréninková",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -187,7 +187,7 @@
       "id": "spindleruv-mlyn-p5",
       "name": "Vodovodní cesta - Vrcholová",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -257,7 +257,7 @@
       "id": "spindleruv-mlyn-p15",
       "name": "Svatý Petr - Stoh",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
