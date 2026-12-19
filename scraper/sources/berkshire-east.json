@@ -1,0 +1,41 @@
+{
+  "id": "berkshire-east",
+  "name": "Berkshire East Ski Resort",
+  "scope": "Berkshire East — Charlemont, Massachusetts, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/256781770"
+  ],
+  "url": "https://berkshireeast.com/winter/mountain-conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.accordion-body div.col-03",
+      "context": {
+        "selector": "h2",
+        "contains": "Lifts"
+      },
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "i",
+        "@class"
+      ],
+      "open": [
+        "check"
+      ],
+      "closed": [
+        "remove"
+      ]
+    }
+  },
+  "license": "Berkshire East — Mountain Conditions (berkshireeast.com)",
+  "notes": "OSM way/256781770 = Berkshire East Ski Resort (6 Lifte). Die Mountain-Conditions-Seite hat einen Accordion (h2.accordion-header 'Lifts', darunter div.accordion-body) mit div.col-03-Zeilen: <i class='fas fa-remove'></i>T-Bar Express Quad. Status aus der Icon-Klasse (@class: fa-remove = zu, fa-check = offen). context h2 'Lifts' schliesst den Trails-Accordion aus. Seite traegt einen Hinweis 'currently inaccurate, undergoing testing' — Betreiber-Status trotzdem. zero_open_ok."
+}

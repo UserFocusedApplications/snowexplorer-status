@@ -1,0 +1,56 @@
+{
+  "id": "javorinka",
+  "name": "Javorinka",
+  "scope": "Ski Čičmany – Javorinka — Čičmany, Žilinský kraj, Slowakei",
+  "country": "sk",
+  "timezone": "Europe/Bratislava",
+  "osmIDs": [
+    "way/1577244702"
+  ],
+  "url": "https://www.cicmany-ski.sk/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "sk-SK,sk;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.lifts div.item",
+      "name": [
+        "span:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "span:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "running",
+        "open"
+      ],
+      "closed": [
+        "not running",
+        "closed"
+      ]
+    },
+    "pistes": {
+      "rows": "div.ways div.item",
+      "name": [
+        "span:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "span:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "Ski Čičmany – Javorinka — Conditions (cicmany-ski.sk)",
+  "notes": "OSM way/1577244702 = Javorinka (5 Liftobjekte: F 12, H130, S, H 130, P). cicmany-ski.sk/conditions zeigt div.lifts (mehrere Bloecke) mit div.items > div.item: span1 = Nummer (1..5), span2 = Status ('Not running' bzw. 'closed'/'open'), span3 = Laenge. Ebenen: 'Tracks' in div.ways. closed-Liste enthaelt 'not running' (laenger als 'running', gewinnt daher). Liftnamen sind auf der Seite nur Nummern; OSM fuehrt andere Namen. zero_open_ok."
+}

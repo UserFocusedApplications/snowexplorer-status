@@ -23,6 +23,7 @@ import time
 import unicodedata
 import gzip
 import threading
+import ssl
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -102,11 +103,15 @@ def fetch(
     timeout: int = 30,
     method: str = "GET",
     body=None,
+    insecure: bool = False,
 ) -> str:
     """Fetch one URL.
 
     A few operators only answer a POST with a JSON body (Serre-Chevalier's Websenso widget); the
     method and body come from the rule so the source file says what it sends.
+
+    A handful of small operator sites serve an incomplete TLS chain; insecure=True turns certificate
+    verification off for that one source (source field "insecure_tls") instead of dropping the board.
     """
     data = None
     merged = {"User-Agent": USER_AGENT, "Accept-Language": "en,de;q=0.8", **(headers or {})}
@@ -125,7 +130,7 @@ def fetch(
     last = None
     for attempt in range(2):
         try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            with urllib.request.urlopen(request, timeout=timeout, context=ssl._create_unverified_context() if insecure else None) as response:
                 charset = response.headers.get_content_charset()
                 payload = response.read()
                 # One API sends gzip even to a client that never asked for it, and the JSON parse
@@ -549,7 +554,7 @@ def extract_join(source: dict) -> list[dict]:
     def by_id(part: dict) -> dict:
         if not part.get("url"):
             return {}
-        payload = json.loads(fetch(part["url"], headers, method=source.get("method", "GET"), body=source.get("body")))
+        payload = json.loads(fetch(part["url"], headers, method=source.get("method", "GET"), body=source.get("body"), insecure=source.get("insecure_tls", False)))
         node = dig_many(payload, split_path(part.get("root")))
         node = node[0] if len(node) == 1 and isinstance(node[0], list) else node
         if not isinstance(node, list):
@@ -927,7 +932,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
             # Whole-resort snow depths often sit on the overview page rather than on the part pages.
             try:
                 call = {"headers": source.get("headers"), "method": source.get("method", "GET"),
-                        "body": source.get("body")}
+                        "body": source.get("body"), "insecure": source.get("insecure_tls", False)}
                 page = fetch(source["url"], **call)
                 spec = rule.get("snow")
                 if isinstance(spec, dict):
@@ -947,7 +952,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
             None,
         )
     lift_urls = source.get("lifts_urls") or [source["url"]]
-    call = {"headers": source.get("headers"), "method": source.get("method", "GET"), "body": source.get("body")}
+    call = {"headers": source.get("headers"), "method": source.get("method", "GET"), "body": source.get("body"), "insecure": source.get("insecure_tls", False)}
     bodies = [fetch(url, **call) for url in lift_urls]
     piste_bodies = [bodies[-1]]
     if source.get("pistes_urls"):
@@ -1055,7 +1060,7 @@ def read_source(source: dict) -> tuple[list[dict], list[dict], str | None, dict 
         # A separate snow report page linked from the board, for boards whose main page hides
         # the depths.
         try:
-            page = fetch(source["snow_url"], headers=source.get("headers"), timeout=20)
+            page = fetch(source["snow_url"], headers=source.get("headers"), timeout=20, insecure=source.get("insecure_tls", False))
             spec = rule.get("snow")
             if isinstance(spec, dict):
                 snow = snow_from_spec(page_text(page), spec) or snow_from_spec(page, spec)

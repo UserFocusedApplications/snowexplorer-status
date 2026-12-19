@@ -1,0 +1,38 @@
+{
+  "id": "kirchschlag",
+  "name": "Kirchschlag",
+  "scope": "Schilifte Kirchschlag — Kirchschlag bei Linz, Oberösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/578776268"
+  ],
+  "url": "https://schilifte-kirchschlag.at/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "insecure_tls": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.lift-status li.lift-card",
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "span.lift-state",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Schilifte Kirchschlag — Pistenplan & Status (schilifte-kirchschlag.at)",
+  "notes": "OSM way/578776268 = Kirchschlag. Die Seite hat ul.lift-status mit li.lift-card: h3 Name (Lift 1/2/3), span.lift-state 'Heute geöffnet' bzw. 'Geschlossen', span.lift-hours Zeiten. Host www.schilifte-kirchschlag.at liefert unvollstaendige TLS-Kette (CN ohne www) — daher https://schilifte-kirchschlag.at/ und insecure_tls. zero_open_ok."
+}
