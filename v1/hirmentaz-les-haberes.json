@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T09:39:17+00:00",
-  "validUntil": "2026-12-26T09:39:17+00:00",
+  "fetchedAt": "2026-12-19T11:07:23+00:00",
+  "validUntil": "2026-12-26T11:07:23+00:00",
   "source": {
     "name": "Hirmentaz - Les Habères",
     "url": "https://www.alpesduleman.com/bulletin-neige-hirmentaz.html",
@@ -21,16 +21,16 @@
     "license": "SESAT-SAEML / Alpes du Léman — Bulletin neige Hirmentaz (Skiplan/Ingenie), eingebettet auf hirmentaz-bellevaux.com"
   },
   "counts": {
-    "open": 0,
+    "open": 4,
     "closed": 0,
-    "unknown": 21,
+    "unknown": 17,
     "total": 21
   },
   "lifts": [
     {
       "id": "hirmentaz-les-haberes-0",
       "name": "Rhodos",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "hirmentaz-les-haberes-2",
       "name": "Cheneau",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "hirmentaz-les-haberes-10",
       "name": "Sources",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "hirmentaz-les-haberes-13",
       "name": "Palet Roulant",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -197,9 +197,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
+    "open": 10,
     "closed": 0,
-    "unknown": 44,
+    "unknown": 34,
     "total": 44
   },
   "pistes": [
@@ -235,7 +235,7 @@
       "id": "hirmentaz-les-haberes-p4",
       "name": "Les Clus",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -249,21 +249,21 @@
       "id": "hirmentaz-les-haberes-p6",
       "name": "Les Marmottes",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hirmentaz-les-haberes-p7",
       "name": "Le Palet Roulant",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hirmentaz-les-haberes-p8",
       "name": "Les Grands PrÃ©s",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -298,21 +298,21 @@
       "id": "hirmentaz-les-haberes-p13",
       "name": "Les Ouergnes",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hirmentaz-les-haberes-p14",
       "name": "Les Tetraz",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hirmentaz-les-haberes-p15",
       "name": "Hirmentaz",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -340,14 +340,14 @@
       "id": "hirmentaz-les-haberes-p19",
       "name": "Les Airelles",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hirmentaz-les-haberes-p20",
       "name": "Les Brettaz",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -382,7 +382,7 @@
       "id": "hirmentaz-les-haberes-p25",
       "name": "Pin Sylvestre",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -511,5 +511,8 @@
       "status": "unknown",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "mountainCm": 20
+  }
 }
