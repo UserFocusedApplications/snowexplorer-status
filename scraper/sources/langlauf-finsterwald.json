@@ -1,0 +1,33 @@
+{
+  "id": "langlauf-finsterwald",
+  "name": "Langlauf Finsterwald",
+  "scope": "Langlaufnetz Gfellen-Finsterwald, Entlebuch, Luzern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1535481586"
+  ],
+  "url": "https://langlauf-finsterwald.ch/cms5/index.php",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "pattern": "<tr[^>]*>\\s*<td[^>]*>\\s*(?P<status>[^<]{1,4})\\s*</td>.*?<td[^>]*>(?:<!--.*?-->)?\\s*(?P<name>(?!Skiverleih|Schlittelbahn)[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß\\- ]{2,40}?)\\s*</td>\\s*</tr>",
+      "flags": "s",
+      "open": [
+        "✅",
+        "✔",
+        "✓"
+      ],
+      "closed": [
+        "❌"
+      ]
+    }
+  },
+  "license": "Langlauf Finsterwald — Loipenstatus (langlauf-finsterwald.ch)",
+  "notes": "Startseite index.php: Tabelle 'Loipenstatus' mit Symbolspalten (❌ = zu) und Loipe-Namen (Nesslenbrunnenboden, Wissenegg, Fuchsernwald, Schlaufe Lippern, Metteli). Skiverleih/Schlittelbahn per Lookahead ausgeschlossen. Zweite Tabelle darunter nennt je Loipe klassisch/skating km + 'geschlossen'. Open-Symbol derzeit nicht sichtbar (alles zu) daher offene Glyphen ✅✔✓."
+}
