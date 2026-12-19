@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T12:14:19+00:00",
+  "validUntil": "2026-12-26T12:14:19+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 2,
-    "closed": 8,
-    "unknown": 2,
+    "open": 0,
+    "closed": 5,
+    "unknown": 7,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "stowe-mountain-resort-2",
       "name": "Sunrise",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,7 +61,7 @@
     {
       "id": "stowe-mountain-resort-4",
       "name": "Mansfield Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -101,7 +101,7 @@
     {
       "id": "stowe-mountain-resort-9",
       "name": "Meadows Quad",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 117,
+    "open": 17,
+    "closed": 113,
     "unknown": 0,
     "total": 130
   },
@@ -344,7 +344,7 @@
       "id": "stowe-mountain-resort-p30",
       "name": "North Slope",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -799,14 +799,14 @@
       "id": "stowe-mountain-resort-p95",
       "name": "Catwalk",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "stowe-mountain-resort-p96",
       "name": "Easy Street",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1030,7 +1030,7 @@
       "id": "stowe-mountain-resort-p128",
       "name": "Midway Hike Terrain Park",
       "kind": "terrainpark",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1042,7 +1042,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
+    "newCm": 5,
     "depthCm": 30
   }
 }
