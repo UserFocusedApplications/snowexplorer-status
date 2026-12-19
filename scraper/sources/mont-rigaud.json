@@ -1,0 +1,39 @@
+{
+  "id": "mont-rigaud",
+  "name": "Ski Mont Rigaud",
+  "scope": "Ski Mont Rigaud — Rigaud, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/397906934"
+  ],
+  "url": "https://montrigaud.com/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".activite-remontee",
+      "name": [
+        "div.entete-piste p.elementor-heading-title",
+        "text"
+      ],
+      "status": [
+        "div.entete-piste > div:nth-of-type(2) p",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermée",
+        "ferme"
+      ]
+    }
+  },
+  "license": "Ski Mont Rigaud — Conditions (montrigaud.com)",
+  "notes": "Elementor-Loop: Lifte sind div.activite-remontee (Klasse activite-remontee), Kopfbereich div.entete-piste: erster p.elementor-heading-title = Name (Poma Express, Doppelmayr 🚲, Tapis Emmegi, Tapis Sunkid), directes Kind div:nth-of-type(2) traegt den Tages-Status ('Fermée'/'Ouverte'), Kind 3 den Abend-Status. rows .activite-remontee, name aus erstem p, status aus Kind 2. 4 Lifte. Der Small-Scan hatte hier einen Abruffehler (vermutlich TLS); mit normalem urllib laeuft es."
+}
