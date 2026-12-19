@@ -11,8 +11,8 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T12:14:13+00:00",
-  "validUntil": "2026-12-26T12:14:13+00:00",
+  "fetchedAt": "2026-12-19T13:21:37+00:00",
+  "validUntil": "2026-12-26T13:21:37+00:00",
   "source": {
     "name": "Glungezer",
     "url": "https://www.glungezerbahn.at/winter/oeffnungszeiten/",
@@ -20,8 +20,8 @@
     "license": "Glungezerbahn — Anlagen- und Pistenstatus (Betreiberbericht)"
   },
   "counts": {
-    "open": 4,
-    "closed": 1,
+    "open": 3,
+    "closed": 2,
     "unknown": 0,
     "total": 5
   },
@@ -37,7 +37,7 @@
     {
       "id": "glungezer-1",
       "name": "Tulfein Express (Glungezerbahn II)",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -144,5 +144,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 20,
+    "mountainCm": 70
+  }
 }
