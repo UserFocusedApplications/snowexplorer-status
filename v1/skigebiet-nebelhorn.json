@@ -3,59 +3,180 @@
   "resort": {
     "id": "skigebiet-nebelhorn",
     "name": "Skigebiet Nebelhorn",
-    "scope": null,
+    "scope": "Oberstdorf / Allgäu — OK Bergbahnen",
     "osmIDs": [
-      "relation/18841440"
+      "relation/18841440",
+      "way/539437472"
     ]
   },
-  "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-18",
-  "operatorUpdatedAt": "2026-12-11T00:11:01Z",
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "timezone": "Europe/Berlin",
+  "operatingDay": "2026-12-19",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-19T02:12:35+00:00",
+  "validUntil": "2026-12-26T02:12:35+00:00",
   "source": {
     "name": "Skigebiet Nebelhorn",
-    "url": "https://winter.intermaps.com/nebelhorn/data?lang=de",
+    "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
     "provider": "snowexplorer-status",
-    "license": "Skigebiet Nebelhorn — intermaps-Winterpanorama (Betreiber-Widget)"
+    "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 0,
+    "open": 7,
     "closed": 0,
-    "unknown": 3,
-    "total": 3
+    "unknown": 0,
+    "total": 7
   },
   "lifts": [
     {
       "id": "skigebiet-nebelhorn-0",
-      "name": "Nebelhornbahn Sektion III",
-      "status": "unknown",
-      "reportedAt": "2026-12-11T00:11:01Z",
+      "name": "Nebelhornbahn I",
+      "status": "open",
+      "reportedAt": null,
       "region": null,
-      "liftType": "Pendelbahn"
+      "liftType": null
     },
     {
       "id": "skigebiet-nebelhorn-1",
-      "name": "Nebelhornbahn Sektion I",
-      "status": "unknown",
-      "reportedAt": "2026-12-11T00:11:01Z",
+      "name": "Nebelhornbahn II",
+      "status": "open",
+      "reportedAt": null,
       "region": null,
-      "liftType": "Funitel"
+      "liftType": null
     },
     {
       "id": "skigebiet-nebelhorn-2",
-      "name": "Nebelhornbahn Sektion II",
-      "status": "unknown",
-      "reportedAt": "2026-12-11T00:11:01Z",
+      "name": "Nebelhorn Gipfelbahn",
+      "status": "open",
+      "reportedAt": null,
       "region": null,
-      "liftType": "Funitel"
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-3",
+      "name": "Koblat",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-4",
+      "name": "Sonngehren",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-5",
+      "name": "Förderband Rodelpark",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-6",
+      "name": "Seealp-Lift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 5,
+    "closed": 7,
     "unknown": 0,
-    "total": 0
+    "total": 12
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "skigebiet-nebelhorn-p0",
+      "name": "1a Nebelhorn-Gipfelskiweg",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p1",
+      "name": "2 Gipfelmulde",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p2",
+      "name": "5 Sonngehren",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p3",
+      "name": "6 Talabfahrt-Seealpe",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p4",
+      "name": "7 Talabfahrt Oberstdorf Skiroute",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p5",
+      "name": "1 Nebelhorn-Gipfelhang",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p6",
+      "name": "3 Lifttrasse",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p7",
+      "name": "4 Pfannenhölzle",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p8",
+      "name": "7 Talabfahrt Oberstdorf",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p9",
+      "name": "8 Seealp-Wintersportgelände",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p10",
+      "name": "4 Pfannenhölzle Skiroute",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p11",
+      "name": "10 Nebelhornclassic Skiroute",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    }
+  ],
+  "snow": {
+    "depthCm": 156
+  }
 }

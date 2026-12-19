@@ -1,83 +1,60 @@
 {
   "id": "skigebiet-nebelhorn",
   "name": "Skigebiet Nebelhorn",
+  "scope": "Oberstdorf / Allgäu — OK Bergbahnen",
+  "country": "de",
+  "timezone": "Europe/Berlin",
   "osmIDs": [
-    "relation/18841440"
+    "relation/18841440",
+    "way/539437472"
   ],
-  "url": "https://winter.intermaps.com/nebelhorn/data?lang=de",
-  "kind": "json",
-  "headers": {
-    "Accept-Language": "de-DE,de;q=0.9"
-  },
+  "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
+  "kind": "html",
+  "zero_open_ok": true,
   "extract": {
-    "updated": "lastUpdate",
     "lifts": {
-      "root": "lifts",
-      "name": "popup.title",
-      "status": "popup.status",
-      "kind": "popup.subtitle",
+      "rows": "#okb-status-panel-nebelhorn-nebelhorn li.okb-status__panel-row",
+      "context": {
+        "within": ".okb-status__panel-group",
+        "contains": "Lifte"
+      },
+      "name": [
+        "span.okb-status__panel-name",
+        "text"
+      ],
+      "status": [
+        "span.okb-status__tag",
+        "text"
+      ],
       "open": [
-        "open",
-        "offen",
         "geöffnet"
       ],
       "closed": [
-        "closed",
-        "geschlossen",
-        "closed_outoforder",
-        "außer Betrieb"
-      ],
-      "unknown": [
-        "unknown",
-        "nostatus",
-        "no status",
-        "in_preparation",
-        "scheduled",
-        "keine Meldung"
-      ],
-      "expand": {
-        "C Nebelhorn-Gipfelbahn Sektion III": [
-          "Nebelhornbahn Sektion III"
-        ],
-        "A Nebelhornbahn Sektion I": [
-          "Nebelhornbahn Sektion I"
-        ],
-        "B Nebelhornbahn Sektion II": [
-          "Nebelhornbahn Sektion II"
-        ]
-      },
-      "plannedOpen": [
-        "in_preparation",
-        "scheduled"
+        "geschlossen"
       ]
     },
     "pistes": {
-      "root": "slopes",
-      "name": "popup.title",
-      "status": "popup.status",
-      "kind": "popup.difficulty",
+      "rows": "#okb-status-panel-nebelhorn-nebelhorn li.okb-status__panel-row",
+      "context": {
+        "within": ".okb-status__panel-group",
+        "contains": "Pisten"
+      },
+      "name": [
+        "span.okb-status__panel-name",
+        "text"
+      ],
+      "status": [
+        "span.okb-status__tag",
+        "text"
+      ],
       "open": [
-        "open",
-        "offen",
         "geöffnet"
       ],
       "closed": [
-        "closed",
-        "geschlossen",
-        "closed_outoforder",
-        "außer Betrieb"
-      ],
-      "unknown": [
-        "unknown",
-        "nostatus",
-        "no status",
-        "in_preparation",
-        "scheduled",
-        "keine Meldung"
+        "geschlossen"
       ]
     }
   },
-  "zero_open_ok": true,
-  "license": "Skigebiet Nebelhorn — intermaps-Winterpanorama (Betreiber-Widget)",
-  "notes": "intermaps-Winter-Widget winter.intermaps.com/nebelhorn/data?lang=de (Slug per Namenssuche gefunden). Lifte: lifts[].popup.title/status/subtitle; Pisten: slopes[].popup.title/status/difficulty; Status deutsch/englisch. 3 Lifte im Board. OSM-Liftnamen heißen teils anders (Präfixe, Unnamed lift), Zuordnung über den Gebietsnamen geprüft."
+  "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal",
+  "notes": "Die OK-Bergbahnen-Seite traegt nebeneinander acht Gebiets-Panels (okb-status-panel-...). Nebelhorn ist #okb-status-panel-nebelhorn-nebelhorn: Gruppe Lifte (7: Nebelhornbahn I/II, Nebelhorn Gipfelbahn, Koblat, Sonngehren, Foerderband Rodelpark, Seealp-Lift) und Pisten (12), Status im span.okb-status__tag (geöffnet/geschlossen), Trennung per context (within .okb-status__panel-group, contains Lifte/Pisten). Ersetzt die fruehere intermaps-Quelle, die nur 3 Lifte ohne Status lieferte (alle unknown). OSM-fuehrt zusaetzlich die Way-Fassung way/539437472 ohne Status (n=2)."
 }
