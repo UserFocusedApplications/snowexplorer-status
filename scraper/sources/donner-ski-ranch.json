@@ -1,0 +1,40 @@
+{
+  "id": "donner-ski-ranch",
+  "name": "Donner Ski Ranch",
+  "scope": "Donner Ski Ranch — Norden, Kalifornien, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "relation/3184079"
+  ],
+  "url": "https://www.donnerskiranch.com/liftstatus",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p",
+      "name": [
+        "",
+        "text",
+        "^(.+?):\\s*(?:Open|Closed|Expected)$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed",
+        "expected"
+      ],
+      "skip": "Tubing|snow total|Side|Monday|Friday|10:00|Ski area"
+    }
+  },
+  "license": "Donner Ski Ranch — Lift Status (donnerskiranch.com/liftstatus)",
+  "notes": "OSM relation/3184079 = Donner Ski Ranch (8 Lifte). donnerskiranch.com/liftstatus listet die Lifte als Absaetze 'Chair 1: Open', 'Chair 2: Expected', 'Chair 5: Closed', 'Ski Moving Carpet: Open' (p-Elemente). Name per Regex vor dem ':', Status aus dem Absatztext (Open/Closed/Expected; Expected = noch zu). Tubing Hill wird per skip entfernt. zero_open_ok."
+}

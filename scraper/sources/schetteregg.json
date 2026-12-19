@@ -1,0 +1,39 @@
+{
+  "id": "schetteregg",
+  "name": "Skigebiet Schetteregg",
+  "scope": "Skigebiet Schetteregg — Egg, Bregenzerwald, Vorarlberg, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/7035160"
+  ],
+  "url": "https://www.schetteregg.at/wie-siehts-aus-in-schetteregg/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.liftlist__item",
+      "name": [
+        "h3.liftlist__name-text",
+        "text",
+        "^(.+?)\\s+(?:geschlossen|geöffnet|offen)$"
+      ],
+      "status": [
+        "h3.liftlist__name-text small",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Skigebiet Schetteregg — Lifte in Betrieb (schetteregg.at)",
+  "notes": "OSM relation/7035160 = Skigebiet Schetteregg (6 Liftobjekte). schetteregg.at/wie-siehts-aus-in-schetteregg hat ul.liftlist__list mit li.liftlist__item: h3.liftlist__name-text enthaelt Name + small-Status ('Doppelsesselbahn Schetteregg geschlossen', 'Brongen geöffnet', 'Schlepplift Kopach geschlossen'). Name per Regex vor dem Status, Status aus small. zero_open_ok."
+}

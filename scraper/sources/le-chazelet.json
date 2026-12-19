@@ -1,0 +1,37 @@
+{
+  "id": "le-chazelet",
+  "name": "Le Chazelet",
+  "scope": "Le Chazelet — La Grave, Hautes-Alpes, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/1254208731"
+  ],
+  "url": "https://chazelet.com/info-live/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div[data-elementor-type='loop-item']",
+      "name": [
+        "div.elementor-widget-text-editor",
+        "text"
+      ],
+      "status": [
+        "span.elementor-button-text",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ]
+    }
+  },
+  "license": "Le Chazelet — Info live (chazelet.com)",
+  "notes": "OSM way/1254208731 = Le Chazelet (7 Lifte). chazelet.com/info-live ist eine Elementor-Loop: jedes div[data-elementor-type='loop-item'] zeigt Name (div.elementor-widget-text-editor, z. B. 'TÉLÉCORDE', 'TK EMPARIS') und Status im Button-Span (span.elementor-button-text: 'Fermé'/'ouvert'). zero_open_ok."
+}

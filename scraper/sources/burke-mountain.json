@@ -1,0 +1,37 @@
+{
+  "id": "burke-mountain",
+  "name": "Burke Mountain Resort",
+  "scope": "Burke Mountain Resort — East Burke, Vermont, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1094524069"
+  ],
+  "url": "https://skiburke.com/the-mountain/weather-conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:-soup-contains(\"Lift Name\") tbody tr",
+      "name": [
+        "div.el-title",
+        "text"
+      ],
+      "status": [
+        "td.fs-table-column-1 span",
+        "@class"
+      ],
+      "open": [
+        "success"
+      ],
+      "closed": [
+        "danger"
+      ]
+    }
+  },
+  "license": "Burke Mountain Resort — Weather & Conditions (skiburke.com)",
+  "notes": "OSM way/1094524069 = Burke Mountain Resort (5 Lifte). Die Weather-Conditions-Seite hat eine Lift-Tabelle (thead 'Lift Name | Closed') mit 5 Zeilen: div.el-title = Name, Status-Spalte ein UK-Icon span mit Klasse uk-text-danger (x-square) fuer zu; offen waere uk-text-success. Status aus @class der Icon-Spanne. rows per :-soup-contains('Lift Name') auf die Lifttabelle begrenzt (Trail-Tabellen haben 'Trail Name'). zero_open_ok."
+}

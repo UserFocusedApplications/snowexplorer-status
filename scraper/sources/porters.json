@@ -1,0 +1,38 @@
+{
+  "id": "porters",
+  "name": "Porters Ski Area",
+  "scope": "Porters Alpine Resort — Springfield, Canterbury, Neuseeland",
+  "country": "nz",
+  "timezone": "Pacific/Auckland",
+  "osmIDs": [
+    "way/274760683"
+  ],
+  "url": "https://portersalpineresort.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.statusblock",
+      "name": [
+        "",
+        "text",
+        "^(.+?)\\s+-\\s+(?:Closed|Open)$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "Porters Alpine Resort — Snow Report (portersalpineresort.com)",
+  "notes": "OSM way/274760683 = Porters Ski Area (6 Lifte). Die Snow-Report-Seite hat div.statusblock-Eintraege 'Easy Rider Chair - Closed' (class 'statusblock closed'); Name per Regex vor ' - ', Status aus dem Text (Open/Closed). zero_open_ok."
+}

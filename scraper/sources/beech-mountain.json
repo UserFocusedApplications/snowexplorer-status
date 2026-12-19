@@ -1,0 +1,39 @@
+{
+  "id": "beech-mountain",
+  "name": "Beech Mountain Resort",
+  "scope": "Beech Mountain Resort — Beech Mountain, North Carolina, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "relation/5886546"
+  ],
+  "url": "https://www.beechmountainresort.com/mountain/winter-trail-map/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.lift-trail-report-table tbody tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text",
+        "^(.+?)\\s+(?:\\d{1,2}:\\d{2}|CLOSED|OPEN)"
+      ],
+      "status": [
+        "td:nth-of-type(2) i",
+        "@class"
+      ],
+      "open": [
+        "check"
+      ],
+      "closed": [
+        "window"
+      ],
+      "skip": "^(?!\\d+\\s*-)"
+    }
+  },
+  "license": "Beech Mountain Resort — Winter Trail Map (beechmountainresort.com)",
+  "notes": "OSM relation/5886546 = Beech Mountain Resort (7 Liftobjekte). Die Winter-Trail-Map-Seite hat eine Lift-Tabelle (table.lift-trail-report-table): Spalte 1 '1 - Quad Chair' mit darunter klebender Zeit ('09:00AM - 10:00PM' bzw. 'CLOSED'), Spalte 2 i-Icon (fa-check-square gruen = offen, fa-window-close rot = zu). Name per Regex vor der Uhrzeit/CLOSED, Status aus der Icon-Klasse (@class). skip '(?!\\d+\\s*-)' behaelt nur Liftzeilen, Trail-Tabellen derselben Klasse fallen weg. zero_open_ok."
+}
