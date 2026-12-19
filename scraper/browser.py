@@ -53,6 +53,40 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
     signal. `scroll` walks to the bottom so lazily loaded rows exist before the DOM is read.
     """
     from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import Error as PlaywrightError
+
+    for attempt in (1, 2):
+        try:
+            return _render_once(url, wait_for, timeout_ms, scroll)
+        except PlaywrightError as error:
+            # 'Target crashed' means the shared Chromium renderer died (seen on the runner after
+            # ~15 sources: the browser survives most pages, then one page kills the renderer).
+            # Restart the shared browser and give the page one fresh attempt before failing.
+            # Timeouts are left alone: a restart does not make a hanging page load, and the caller
+            # already treats them as a per-source failure it can retry.
+            if isinstance(error, PlaywrightTimeout):
+                raise
+            if attempt == 1:
+                _restart_browser()
+                continue
+            raise
+
+    # Unreachable: the loop returns or raises.
+    raise RuntimeError("render did not return")
+
+
+def _restart_browser() -> None:
+    global _BROWSER
+    if _BROWSER is not None:
+        try:
+            _BROWSER.close()
+        except Exception:
+            pass
+        _BROWSER = None
+
+
+def _render_once(url: str, wait_for: str | None, timeout_ms: int, scroll: bool) -> str:
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
 
     browser = _browser()
     # A fresh context per page, so cookies and cache from one resort cannot leak into the next.
