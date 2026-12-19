@@ -1,0 +1,30 @@
+{
+  "id": "powderhorn",
+  "name": "Powderhorn",
+  "scope": "Powderhorn Mountain Resort — Mesa, Colorado, USA",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": [
+    "relation/5617142"
+  ],
+  "url": "https://www.powderhorn.com/conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.pgri-clist__row",
+      "context": {
+        "within": "div.pgri-clist--lifts"
+      },
+      "name": ["span.pgri-clist__name", "text"],
+      "status": ["span.pgri-clist__pill", "text"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Powderhorn Mountain Resort — Conditions (powderhorn.com/conditions)",
+  "notes": "OSM relation/5617142 = Powderhorn (4 Lifte). Die Conditions-Seite liefert Lift-Status-Listen (div.pgri-clist--lifts) mit div.pgri-clist__row: span.pgri-clist__name + span.pgri-clist__pill (Text Open/Closed). Block per context within='div.pgri-clist--lifts' abgegrenzt (Trail-Liste hat eigene Klasse pgri-clist--trails). zero_open_ok."
+}

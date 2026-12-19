@@ -1,0 +1,68 @@
+{
+  "id": "mont-serein",
+  "name": "Mont Serein",
+  "scope": "Mont Serein / Ventoux Sud — Mont Ventoux, Vaucluse, Frankreich (Cap Ventoux Experiences)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/15099521"
+  ],
+  "url": "https://capventouxexperiences.com/nos-pistes",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section.__status li",
+      "context": {
+        "selector": "h3",
+        "contains": "Remontées"
+      },
+      "name": [
+        "p",
+        "text",
+        "^(.+?) - "
+      ],
+      "status": [
+        "strong",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermée",
+        "ferme"
+      ]
+    },
+    "pistes": {
+      "rows": "section.__status li",
+      "context": {
+        "selector": "h3",
+        "contains": "Pistes"
+      },
+      "name": [
+        "p",
+        "text",
+        "^(.+?) - "
+      ],
+      "status": [
+        "strong",
+        "text"
+      ],
+      "open": [
+        "ouverte",
+        "ouvert"
+      ],
+      "closed": [
+        "fermée",
+        "ferme"
+      ]
+    }
+  },
+  "license": "Cap Ventoux Experiences — Nos pistes / Situation de la station (capventouxexperiences.com)",
+  "notes": "OSM relation/15099521 = Mont Serein (7 Liftobjekte). Die Seite capventouxexperiences.com/nos-pistes hat section.__status mit zwei Sektoren (north = Mont Serein, south = Ventoux Sud), je h3 'Remontées' und h3 'Pistes' und li-Eintraege 'Name - <strong class=closed>Fermée</strong>' (offen: Ouverte). Name per Regex bis ' - ', Status aus strong-Text. context h3 'Remontées'/'Pistes' trennt die Listen. Beide Sektoren (Norden + Sued) werden gelesen. zero_open_ok."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "wexl-arena",
+  "name": "Wexl Arena",
+  "scope": "Wexl Arena — St. Corona am Wechsel, Niederösterreich, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/1245789590"
+  ],
+  "url": "https://www.wexlarena.at/de/statusinformationen-winter",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.group",
+      "context": {
+        "selector": "h2",
+        "contains": "Lifte"
+      },
+      "name": ["h3", "text"],
+      "status": ["div.status", "text"],
+      "open": ["geöffnet"],
+      "closed": ["geschlossen"],
+      "skip": "^de$"
+    }
+  },
+  "license": "Wexl Arena — Statusinformationen Winter (wexlarena.at)",
+  "notes": "OSM way/1245789590 = Wexl Arena (8 Liftobjekte). Die Statusseite (Nuxt/Vue) rendert Karten als div.group mit h3-Name und div.status ('Geöffnet'/'Geschlossen', Klassen status--open/status--closed). Abschnittsgrenze: naechste vorangehende h2 'Lifte' (Karten unter 'Rodelflächen' oder 'Winter-Angebote' werden so ausgeschlossen). Gelesen: 5 Lifte (Foerderband 40m/90m/100m, Tellerlift, Schlepplift). zero_open_ok."
+}

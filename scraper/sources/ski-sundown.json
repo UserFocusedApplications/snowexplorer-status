@@ -1,0 +1,28 @@
+{
+  "id": "ski-sundown",
+  "name": "Ski Sundown",
+  "scope": "Ski Sundown — New Hartford, Connecticut, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1236288779"
+  ],
+  "url": "https://skisundown.com/the-mountain/mountain-information/conditions-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "div.table-content.row",
+      "name": ["div.col-trail-name", "text"],
+      "status": ["div.col-open-closed img", "@alt"],
+      "open": ["yes"],
+      "closed": ["no"]
+    }
+  },
+  "license": "Ski Sundown — Conditions Report (skisundown.com)",
+  "notes": "OSM way/1236288779 = Ski Sundown (5 Liftobjekte). Die Conditions-Report-Seite hat eine Trail-Tabelle (div.table-content.row) mit div.col-trail-name und div.col-open-closed > img alt 'yes'/'no' (src icon-yes.svg/icon-no.svg). Kein Lift-Status auf der Seite (nur 'Num. of Lifts Open'-Zaehler ohne Wert) → allow_no_lifts, nur Pisten (17 Zeilen). zero_open_ok."
+}
