@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T09:39:17+00:00",
-  "validUntil": "2026-12-26T09:39:17+00:00",
+  "fetchedAt": "2026-12-19T11:07:23+00:00",
+  "validUntil": "2026-12-26T11:07:23+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,9 +21,9 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 21,
-    "closed": 9,
-    "unknown": 1,
+    "open": 24,
+    "closed": 7,
+    "unknown": 0,
     "total": 31
   },
   "lifts": [
@@ -79,10 +79,11 @@
     {
       "id": "laax-6",
       "name": "Pipe Lift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "technisches Problem"
     },
     {
       "id": "laax-7",
@@ -103,12 +104,11 @@
     {
       "id": "laax-9",
       "name": "Fuorcla-Crap Masegn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn",
-      "plannedOpen": true
+      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn"
     },
     {
       "id": "laax-10",
@@ -131,11 +131,10 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Nicht in Betrieb"
+      "liftType": "lift"
     },
     {
       "id": "laax-13",
@@ -189,12 +188,10 @@
     {
       "id": "laax-19",
       "name": "GB 8 Fuorcla - Vorab",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "verzögerte Betriebsaufnahme - technisches Problem",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-20",
@@ -215,12 +212,11 @@
     {
       "id": "laax-22",
       "name": "LSB 2 Crap Sogn Gion - Crap Masegn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn",
-      "plannedOpen": true
+      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn"
     },
     {
       "id": "laax-23",
@@ -270,8 +266,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "schlechte Sicht",
-      "plannedOpen": true
+      "statusNote": "schlechte Sicht"
     },
     {
       "id": "laax-29",
@@ -291,8 +286,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 55,
-    "closed": 93,
+    "open": 54,
+    "closed": 94,
     "unknown": 0,
     "total": 148
   },
@@ -413,7 +408,7 @@
       "id": "laax-p16",
       "name": "No Name Park",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
