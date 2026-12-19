@@ -1,0 +1,28 @@
+{
+  "id": "vallee-du-parc",
+  "name": "Vallée du Parc",
+  "scope": "Vallée du Parc — Shawinigan, Mauricie, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "overview/ca/vallee-du-parc-qc"
+  ],
+  "url": "https://www.valleeduparc.com/conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "div.table-row",
+      "name": ["span.trail-name", "text"],
+      "status": ["span.trail-day", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"]
+    }
+  },
+  "license": "Vallée du Parc — Conditions de la station (valleeduparc.com/conditions)",
+  "notes": "OSM overview/ca/vallee-du-parc-qc = Vallée du Parc (3 Liftobjekte). Die Conditions-Seite führt eine Pistenliste (div.table-row: span.trail-number, span.trail-difficulty, span.trail-name, span.trail-day, span.trail-night) mit Tages- und Abendstatus (Ouvert/Fermé); gelesen wird die Tages-Spalte span.trail-day. Kein Liftstatus auf der Seite → allow_no_lifts, nur Pisten (33 Zeilen). zero_open_ok."
+}

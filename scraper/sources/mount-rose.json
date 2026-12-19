@@ -1,0 +1,27 @@
+{
+  "id": "mount-rose",
+  "name": "Mount Rose Ski Tahoe",
+  "scope": "Mount Rose Ski Tahoe — Reno, Nevada, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "way/534160668"
+  ],
+  "url": "https://skirose.com/snow-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.rose-data.row.data",
+      "name": ["div.rose-name", "text"],
+      "status": ["div.column-status", "text"],
+      "open": ["open"],
+      "closed": ["closed", "scheduled"]
+    }
+  },
+  "license": "Mount Rose Ski Tahoe — Snow Report (skirose.com/snow-report)",
+  "notes": "OSM way/534160668 = Mount Rose Ski Tahoe (8 Lifte). Die Snow-Report-Seite hat eine Liftliste (div.rose-data.row.data) mit div.rose-name und div.column-status; Status ist Text ('Scheduled to open 9:00 am' / 'Closed' / 'Open'). 'Scheduled to open' ist jetzt geschlossen, nicht open — closed-Liste enthaelt 'scheduled', der laengere Treffer gewinnt gegen 'open'. Board zeigt 7 der 8 OSM-Lifte (Little Mule fehlt). zero_open_ok."
+}

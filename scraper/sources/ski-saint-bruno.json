@@ -1,0 +1,55 @@
+{
+  "id": "ski-saint-bruno",
+  "name": "Ski Saint-Bruno",
+  "scope": "Saint-Bruno-de-Montarville, Montérégie, Québec, Kanada (Ski Saint-Bruno)",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "relation/5303695"
+  ],
+  "url": "https://skisaintbruno.ca/conditions-de-glisse/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.track-element.lift:not(.listing-header)",
+      "name": [
+        "div.track-element-col.identifier",
+        "text"
+      ],
+      "status": [
+        "div.track-element-col.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "skip": "^(Nom|État|Nom de la remontée)$"
+    },
+    "pistes": {
+      "rows": "li.track-element.slope:not(.listing-header)",
+      "name": [
+        "div.track-element-col.name",
+        "text"
+      ],
+      "status": [
+        "div.track-element-col.status",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ]
+    }
+  },
+  "license": "Ski Saint-Bruno — Conditions de glisse (skisaintbruno.ca)",
+  "notes": "OSM relation/5303695 = Ski Saint-Bruno (7 Lifte: Tapis 1/2, Fil Neige 1, A, B, C, D). Die Seite skisaintbruno.ca/conditions-de-glisse/ fuehrt li.track-element-Listen: class 'lift' (8 Eintraege) und 'slope' (25) plus 'parc' (2, ignoriert) und 'listing-header' (Kopfzeilen, per :not ausgeschlossen). Name in div.track-element-col.name, Status in div.track-element-col.status ('Fermé'/'Ouvert'). zero_open_ok."
+}

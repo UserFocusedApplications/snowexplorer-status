@@ -1,0 +1,29 @@
+{
+  "id": "canaan-valley",
+  "name": "Canaan Valley Resort",
+  "scope": "Canaan Valley Resort — Davis, Tucker County, West Virginia, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "relation/12130404",
+    "way/908172888"
+  ],
+  "url": "https://www.canaanresort.com/trail-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "table tbody tr",
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:nth-of-type(2) img", "@alt"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Canaan Valley Resort — Trail Report (canaanresort.com/trail-report)",
+  "notes": "OSM relation/12130404 und way/908172888 = Canaan Valley Resort (3 Liftobjekte). Die Trail-Report-Seite hat drei Tabellen (Trail | Status) mit Bild-Status: img alt 'Open with Snowmaking' (bzw. 'Closed' o. ae.), src /assets/images/icons/open-with-snowmaking.svg. Kein Lift-Status auf der Seite → allow_no_lifts, nur Pisten. zero_open_ok."
+}

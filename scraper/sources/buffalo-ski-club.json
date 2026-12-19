@@ -1,0 +1,31 @@
+{
+  "id": "buffalo-ski-club",
+  "name": "Buffalo Ski Club",
+  "scope": "Buffalo Ski Club — Colden, New York, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1026073030"
+  ],
+  "url": "https://www.buffaloskicenter.com/trail-conditions/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.ski-resort-item",
+      "context": {
+        "selector": "div.ski-resort-header",
+        "contains": "Lifts"
+      },
+      "name": ["div.ski-resort-name", "text"],
+      "status": ["div.ski-resort-closed, div.ski-resort-open, div.ski-resort-status", "text"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Buffalo Ski Club — Trail Conditions (buffaloskicenter.com/trail-conditions)",
+  "notes": "OSM way/1026073030 = Buffalo Ski Club (6 Lifte: Magic Carpet, Multi-Star Handle Tow, Tamarack Chair, Old Sitz T-Bar, Sitzmarker Chair, Buffalo T-Bar). Die Seite nutzt das WP-Plugin ski-resort-trail-conditions: div.ski-resort-section mit div.ski-resort-header ('Lifts' / 'Trails') und div.ski-resort-item (div.ski-resort-lifttype, div.ski-resort-name, Status-Div ski-resort-closed mit Text 'closed'). Gelesen wird die Lifts-Sektion ueber context-Header; Status-Selektor nimmt ski-resort-closed/ski-resort-open/ski-resort-status. zero_open_ok."
+}

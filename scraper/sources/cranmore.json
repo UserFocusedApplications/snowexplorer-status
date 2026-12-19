@@ -1,0 +1,42 @@
+{
+  "id": "cranmore",
+  "name": "Cranmore Mountain Resort",
+  "scope": "North Conway, New Hampshire, USA (Cranmore Mountain Resort)",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/334089267"
+  ],
+  "url": "https://cranmore.com/snow-report",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.datatable div.row",
+      "context": {
+        "selector": "h2",
+        "contains": "Lifts"
+      },
+      "name": [
+        "div.col",
+        "text"
+      ],
+      "status": [
+        "span.status",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "^(Name|Status|Hours)$|Giant Swing|Mountain Coaster|Soaring Eagle|Tubing"
+    }
+  },
+  "license": "Cranmore Mountain Resort — Snow Report (cranmore.com/snow-report)",
+  "notes": "OSM way/334089267 = Cranmore Mountain Resort (7 Lifte: Lookout Triple, C-More Double, Flying Carpet, Magic Carpet, Skimobile Express, South Quad, Schneider Triple Chair). Die Snow-Report-Seite hat <h2>Lifts</h2> und darunter ein div.datatable mit div.row (div.col Name + span.status 'open'/'closed'). Trails-Datatable wird nicht gelesen (context h2 'Lifts' schliesst sie aus). zero_open_ok."
+}
