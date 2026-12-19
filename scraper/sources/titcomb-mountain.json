@@ -1,0 +1,42 @@
+{
+  "id": "titcomb-mountain",
+  "name": "Titcomb Mountain",
+  "scope": "Titcomb Mountain — Farmington, Maine, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/315562165"
+  ],
+  "url": "https://www.titcombmountain.com/the-mountain",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "p",
+      "context": {
+        "selector": "h3",
+        "contains": "Lifts"
+      },
+      "name": [
+        "",
+        "text",
+        "^(.+?):\\s*(?:CLOSED|OPEN)$"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "Titcomb Mountain — Mountain Info (titcombmountain.com)",
+  "notes": "OSM way/315562165 = Titcomb Mountain (3 Liftobjekte). Die Mountain-Info-Seite (Google Sites) hat h3 'Lifts' mit p-Absaetzen 'Lift 1: CLOSED', 'Lift 2: CLOSED', 'Pony: CLOSED' (dahinter h3 Beginner Trails etc.). rows p mit context h3 'Lifts' (in_section schliesst Trail-Absaetze aus); Name per Regex vor dem Doppelpunkt, Status aus dem Text. zero_open_ok."
+}

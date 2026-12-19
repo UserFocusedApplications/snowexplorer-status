@@ -1,0 +1,43 @@
+{
+  "id": "col-dornon",
+  "name": "Col d'Ornon",
+  "scope": "Col d'Ornon — Le Bourg-d'Oisans, Isère, Frankreich (Domaine skiable du Col d'Ornon)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/676485850"
+  ],
+  "url": "https://www.col-dornon.com/preparer/etat-des-pistes/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-FR,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li",
+      "context": {
+        "selector": "h4",
+        "contains": "Téléski"
+      },
+      "name": [
+        "",
+        "text",
+        "^(.+?)\\s*:"
+      ],
+      "status": [
+        "strong",
+        "text"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ],
+      "skip": "^(?:Dernier|Hauteur|Dernière|Piste|Circuits?)"
+    }
+  },
+  "license": "Col d'Ornon — État des pistes (col-dornon.com)",
+  "notes": "OSM way/676485850 = Col d'Ornon (4 Liftobjekte). col-dornon.com/preparer/etat-des-pistes hat je Sektor (Plan du Col, Hauts du Col) Spalten mit h4 'Pistes' und h4 'Téléski' (bzw. 'Téléskis'); li-Eintraege 'Côtes du Col : fermé' / 'Clos de la Mure : fermé' / 'Bois Barlet : fermé' (oder ouvert), Status in strong. context h4 contains 'Téléski' trennt die Liftliste von den Pisten. Aktuell Saison beendet, alles fermé. zero_open_ok."
+}

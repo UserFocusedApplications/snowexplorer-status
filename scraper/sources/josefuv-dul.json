@@ -1,0 +1,38 @@
+{
+  "id": "josefuv-dul",
+  "name": "Josefův Důl",
+  "scope": "Ski areál Josefův Důl (Ski Lucifer) — Josefův Důl, Jizera-Gebirge, Tschechien",
+  "country": "cz",
+  "timezone": "Europe/Prague",
+  "osmIDs": [
+    "relation/17571515"
+  ],
+  "url": "https://skilucifer.cz/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "cs-CZ,cs;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table#souhrn-vleku tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "ano"
+      ],
+      "closed": [
+        "ne"
+      ],
+      "skip": "^Název$|^Otevírací"
+    }
+  },
+  "license": "Ski areál Josefův Důl (Ski Lucifer) — Vleky (skilucifer.cz)",
+  "notes": "OSM relation/17571515 = Josefův Důl (Ski Lucifer). skilucifer.cz hat table#souhrn-vleku (btmspace-30): thead 'Název | Délka | V provozu', Zeilen 'Velký Lucifer | 500m | Ne', 'Malý Lucifer | 110m | Ne', 'Dětský pás | 35m | Ne' (Ne = nicht in Betrieb / rot, Ano = in Betrieb). Name aus td1, Status td3, Kopfzeile per skip. zero_open_ok."
+}

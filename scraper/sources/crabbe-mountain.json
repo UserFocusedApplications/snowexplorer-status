@@ -1,0 +1,37 @@
+{
+  "id": "crabbe-mountain",
+  "name": "Crabbe Mountain",
+  "scope": "Crabbe Mountain — Central Hainesville, New Brunswick, Kanada",
+  "country": "ca",
+  "timezone": "America/Moncton",
+  "osmIDs": [
+    "relation/4075272"
+  ],
+  "url": "https://www.crabbemountain.com/mountain-report/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-CA,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.rp-lifts li.rp-lift",
+      "name": [
+        "strong",
+        "text"
+      ],
+      "status": [
+        "span.rp-pill",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ]
+    }
+  },
+  "license": "Crabbe Mountain — Mountain Report (crabbemountain.com)",
+  "notes": "OSM relation/4075272 = Crabbe Mountain (3 Liftobjekte). Der Mountain Report hat ul.rp-lifts mit li.rp-lift (class is-open/is-closed): strong = Name (Handle Tow, T-Bar, Chair Lift), span.rp-pill = Status (Open/Closed). Die Trail-Map-Seite verweist fuer Status auf diese Seite. zero_open_ok."
+}
