@@ -1,0 +1,39 @@
+{
+  "id": "ski-garceau",
+  "name": "Ski Garceau",
+  "scope": "Ski Garceau — Saint-Donat, Lanaudière, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/485646186"
+  ],
+  "url": "https://skigarceau.com/conditions-de-ski/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "table tbody tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(4)",
+        "text"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "fermée"
+      ],
+      "skip": "^Nom$|^$"
+    }
+  },
+  "license": "Ski Garceau — Conditions de ski (skigarceau.com)",
+  "notes": "OSM way/485646186 = Ski Garceau (3 Liftobjekte). skigarceau.com/conditions-de-ski zeigt eine Pistentabelle (Spalten: th[scope=row] Nummer | td1 Nom | td2 Niveau | td3 Surface | td4 État) mit 'La route | Damée | Ouverte' / 'Chiquita I | Fermée'; Name td1, Status td4 (Ouverte/Fermée). Kein Liftstatus auf der Seite → allow_no_lifts, nur Pisten (37 Zeilen). zero_open_ok.",
+  "allow_no_lifts": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "suomutunturi",
+  "name": "Suomutunturi",
+  "scope": "Suomutunturi — Kemijärvi, Lappland, Finnland",
+  "country": "fi",
+  "timezone": "Europe/Helsinki",
+  "osmIDs": [
+    "way/447917557"
+  ],
+  "url": "https://www.suomutunturi.fi/en/rinteet/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-GB,en;q=0.9,fi;q=0.7"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table:-soup-contains(\"Elevator\") tr",
+      "name": [
+        "td:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "^Elevator$"
+    }
+  },
+  "license": "Suomutunturi — Rinteet / Slopes (suomutunturi.fi)",
+  "notes": "OSM way/447917557 = Suomutunturi (4 Liftobjekte). suomutunturi.fi/en/rinteet hat mehrere Tabellen class has-fixed-layout: 'Elevator | Opening hours' (Front lifts OPEN, East lift CLOSED, Children's lift OPEN) und 'Slopes | Opening hours'. rows per :-soup-contains('Elevator') auf die Lift-Tabellen begrenzt; Kopfzeile per skip. Status OPEN/CLOSED. zero_open_ok."
+}
