@@ -1,0 +1,38 @@
+{
+  "id": "nordic-zentrum-oberstdorf",
+  "name": "Nordic Zentrum Oberstdorf",
+  "scope": "Nordic Zentrum Oberstdorf — Oberstdorf, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1132486323"
+  ],
+  "url": "https://www.nordic-zentrum-oberstdorf.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "div.row.status-open, div.row.status-close",
+      "name": [
+        "div.elm.name > div:first-child",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "status-open"
+      ],
+      "closed": [
+        "status-close"
+      ]
+    }
+  },
+  "license": "Nordic Zentrum Oberstdorf — Loipenstatus (nordic-zentrum-oberstdorf.de)",
+  "notes": "Startseite: Statusblock 'col-status' mit div.row.status-open / div.row.status-close; Name in div.elm.name > div:first-child ('Loipe RIED 2.5 km', 'Loipe Riedwald 2.3km', ...), Zusatztext 'ist geöffnet/geschlossen' in div.info. rows=row-Oberklassen, Status aus @class. 7 Loipen (3 offen, 4 zu). Bundle-Gebiet way/1132486323 'Nordic Zentrum Oberstdorf' (101 Pisten)."
+}
