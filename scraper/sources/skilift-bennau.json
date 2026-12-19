@@ -1,0 +1,37 @@
+{
+  "id": "skilift-bennau",
+  "name": "Skilift Bennau",
+  "scope": "Skilift Bennau — Bennau, Einsiedeln, Schwyz, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1227288196"
+  ],
+  "url": "https://skiliftbennau.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "header",
+      "name": [
+        "h1",
+        "text"
+      ],
+      "status": [
+        "#pisten-text",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Skilift Bennau — Pistenbericht (skiliftbennau.ch)",
+  "notes": "OSM way/1227288196. Die Seite hat ein Status-Badge im header: <span id=pisten-text>Geöffnet|Geschlossen</span> neben <h1>Skilift Bennau</h1>. rows=header, name=h1, status=#pisten-text (Wert steht serverseitig im HTML). Ein Lift (Bügellift). zero_open_ok."
+}

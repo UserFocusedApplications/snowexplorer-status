@@ -1,0 +1,40 @@
+{
+  "id": "winterwelt-rehefeld",
+  "name": "Winterwelt Rehefeld",
+  "scope": "Winterwelt Rehefeld — Altenberg, Sachsen, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/662730834"
+  ],
+  "url": "https://www.winterwelt-rehefeld.de/index.htm",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "#aktuell2 .klein",
+      "name": [
+        "",
+        "text",
+        "^([A-Za-zÄÖÜäöüß]+)"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "skip": "^Motorschlitten|^Snowtubing|^Webcam"
+    }
+  },
+  "license": "Winterwelt Rehefeld — Statusleiste (winterwelt-rehefeld.de)",
+  "notes": "OSM way/662730834. Statusleiste #aktuell2: div.klein mit 'Sesselbahn geschlossen', 'Schlepplift geschlossen', 'Motorschlitten ...', 'Snowtubing ...', Webcam/5cm. rows #aktuell2 .klein; Name = erstes Wort per Regex; Status = Volltext (geschlossen/geoeffnet); skip entfernt Tubing/Motorschlitten/Webcam."
+}

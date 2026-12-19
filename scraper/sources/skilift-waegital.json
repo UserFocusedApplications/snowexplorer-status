@@ -1,0 +1,41 @@
+{
+  "id": "skilift-waegital",
+  "name": "Skilift Wägital",
+  "scope": "Skilift Wägital — Vorderthal, Schwyz, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9253699"
+  ],
+  "url": "https://skilift-waegital.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "body",
+      "name": [
+        "h2",
+        "text"
+      ],
+      "status": [
+        "article h3 a",
+        "text"
+      ],
+      "open": [
+        "offen",
+        "geöffnet",
+        "in betrieb"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser betrieb",
+        "außer betrieb"
+      ]
+    }
+  },
+  "license": "Skilift Wägital (skilift-waegital.ch)",
+  "notes": "OSM relation/9253699. Die Elementor-Posts (category status) tragen den Betriebsstatus als Titel ('🔴 Geschlossen' + Text 'Technischer Defekt'); die Seite hat nur einen Lift (h2 'Skilift Wägital'). rows=body (ein Lift), name = erstes h2, status = article h3 a. Status kommt aus dem Widget 'Status' der Seite — wenn nichts gemeldet, steht laut Seitentext 'geschlossen'. zero_open_ok."
+}

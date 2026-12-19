@@ -1,0 +1,38 @@
+{
+  "id": "mogno",
+  "name": "Sci Lift Mogno",
+  "scope": "Mogno — Lavizzara, Tessin, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9477691"
+  ],
+  "url": "https://mognofreetime.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "it-CH,it;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.wrapperActivity",
+      "name": [
+        ".nomeActivity h5",
+        "text"
+      ],
+      "status": [
+        ".openClosed",
+        "text"
+      ],
+      "open": [
+        "aperto"
+      ],
+      "closed": [
+        "chiuso"
+      ],
+      "skip": "^(?!Sci Lift$).*"
+    }
+  },
+  "license": "Mogno Freetime — Attività (mognofreetime.ch)",
+  "notes": "OSM relation/9477691 = Sci Lift Mogno. Startseite Widget 'Attivita': div.wrapperActivity mit h5 (Name) und div.openClosed (CHIUSO/APERTO; Klasse bgred/bggreen). skip behaelt nur den Sci Lift (die Seite listet im selben Widget auch Snow Tubing, Scuola Sci, Noleggio, Ristorante, Pernottamento - alles Dienste, keine Lifte). 1 Lift."
+}
