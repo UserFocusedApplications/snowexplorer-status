@@ -1,0 +1,42 @@
+{
+  "id": "manza-onsen",
+  "name": "万座温泉スキー場",
+  "scope": "Gunma, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1158882270"
+  ],
+  "url": "https://www.princehotels.co.jp/ski/manza/winter/coursemap/",
+  "kind": "browser",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "a.open-popup:has(img[src*='ski_status'])",
+      "name": [
+        "p.name",
+        "text",
+        "^[A-Z]\\s*(.+)"
+      ],
+      "status": [
+        "p.status img",
+        "@src"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "close"
+      ],
+      "expand": {
+        "パノラマリフト": [
+          "パノラマリフトA",
+          "パノラマリフトB"
+        ]
+      }
+    }
+  },
+  "license": "Resort's own report (princehotels.co.jp/ski/manza)",
+  "notes": "Die Coursemap-Seite listet die Lifte als a.open-popup-Links (Liftname in p.name mit Buchstaben-Präfix im span.num, Status-Icon in p.status als ski_status_open_02.png / ski_status_close_02.png). Die Seite sitzt hinter Incapsula (curl bekommt eine 897-Byte-Challenge, der echte Browser rendert normal) — deshalb kind browser. Der Name-Regex entfernt das Präfix ('Aプリンスリフト' → 'プリンスリフト'). Das Board fasst die beiden OSM-Panoramalifte als eine Zeile 'パノラマリフト' — expand mappt auf パノラマリフトA/B. 4 Board-Zeilen für 5 OSM-Lifte ist korrekt. zero_open_ok: Tagesskigebiet, vor Saisonstart alles closed.",
+  "engine_needs": []
+}
