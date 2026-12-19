@@ -1,0 +1,58 @@
+{
+  "id": "mount-southington",
+  "name": "Mount Southington Ski Area",
+  "scope": "Plantsville, Connecticut, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/390809151"
+  ],
+  "url": "https://mountsouthington.com/trails-and-conditions",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "li.trail",
+      "name": [
+        "",
+        "text",
+        "(?i)^(.+?):"
+      ],
+      "status": [
+        "",
+        "text",
+        ":\\s(.+)$"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "(?i)^(?!.*(?:chair|conveyor|tow|carpet|double|triple|quad))"
+    },
+    "pistes": {
+      "rows": "li.trail",
+      "name": [
+        "",
+        "text",
+        "(?i)^(.+?):"
+      ],
+      "status": [
+        "",
+        "text",
+        ":\\s(.+)$"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "(?i)(?:chair|conveyor|tow|carpet|double|triple|quad)"
+    }
+  },
+  "license": "Resort's own report (mountsouthington.com/trails-and-conditions)",
+  "notes": "Die Seite 'Trails & Conditions' listet Trails und Lifte in einer gemeinsamen li.trail-Liste: erst die 17 Trails (The Glacier, Dom's Way, Boomerang, …), dann die 8 Lifte (Glacier Conveyor, Whoopee Handle Tow, Northstar Triple Chair, Snowflake Carpet, Avalanche Double, Stardust Triple Chair, Thunderbolt Triple, Snowball Conveyor). Getrennt wird über das skip-Regex: Lifte = Zeilen mit Liftwort (chair/conveyor/tow/carpet/double/triple/quad), Pisten = Zeilen ohne. Status ist class trail open/closed plus ein .status-Div mit Open/Closed. Namen enden mit ':', der Status folgt danach ('Thunderbolt Triple: (Available to run if needed) Closed' liest der Status-Regex als closed, da Substring-Match). Snowball Conveyor hat kein Pendant im OSM-Bundle (nur im Report als ungematchte Zeile). Saisonstart ~20.12., vorher alles closed — zero_open_ok. Mount Southington ist ein Tagesskigebiet.",
+  "engine_needs": []
+}
