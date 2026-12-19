@@ -1,0 +1,41 @@
+{
+  "id": "alpenwelt-karwendel-loipen",
+  "name": "Mittenwald Riedboden (Alpenwelt Karwendel)",
+  "scope": "Alpenwelt Karwendel — Mittenwald, Krün, Wallgau, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "relation/19326575"
+  ],
+  "url": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "article.snowReport__section__item",
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "div[class*='itemStatus']",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "gesperrt"
+      ],
+      "skip": "^Skigebiet|^Kinder- und Familienlift|^Freeride|^K2 |^Rodelbahn|^Eisplatz|^Natureisplatz"
+    }
+  },
+  "license": "Alpenwelt Karwendel — Loipenbericht (alpenwelt-karwendel.de)",
+  "notes": "alpenwelt-karwendel.de/loipen-pistenbericht-bayern: artikel.snowReport__section__item mit div.snowReport__section__itemStatus--closed/open (Text Geschlossen/Geöffnet) und h3-Name. 31 Einträge, davon 22 Loipen (Rest Skigebiet/Rodelbahn/Eisplatz/Skitour -> skip). Gilt für die ganze Alpenwelt (Mittenwald/Krün/Wallgau); Bundle-Eintrag relation/19326575 heißt 'Mittenwald Riedboden'. zero_open_ok."
+}

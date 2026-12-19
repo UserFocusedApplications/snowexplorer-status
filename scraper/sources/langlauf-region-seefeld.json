@@ -1,0 +1,35 @@
+{
+  "id": "langlauf-region-seefeld",
+  "name": "Langlauf Region Seefeld",
+  "scope": "Langlauf Region Seefeld — Seefeld, Tirol, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "relation/19326564"
+  ],
+  "url": "https://www.seefeld.com/de/loipenbericht.html",
+  "kind": "text",
+  "headers": {
+    "Accept-Language": "de-AT,de;q=0.9,en;q=0.5"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "pattern": "-ECo6W_label\">\\s*(?P<status>[^<]+?)\\s*</p>.*?<a class=\"v6chJW_link\"[^>]*><span>(?P<name>[^<]+)</span>",
+      "flags": "s",
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "gesperrt",
+        "geschlossen"
+      ],
+      "unknown": [
+        "teilgeöffnet"
+      ]
+    }
+  },
+  "license": "Region Seefeld — Loipenbericht (seefeld.com)",
+  "notes": "seefeld.com/de/loipenbericht.html: Loipe-Status als Liste (Status/Titel/Typ/Schwierigkeit/Länge). Markup: div.-ECo6W_state mit p.-ECo6W_label (Geöffnet/Geschlossen/Teilgeöffnet) direkt gefolgt von div > a.v6chJW_link > span (Name). Kein Tabellen-Wrapper, daher kind=text mit Regex (DOTALL). 55 Loipen. Teilgeöffnet -> unknown."
+}
