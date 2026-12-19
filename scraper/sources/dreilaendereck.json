@@ -1,0 +1,37 @@
+{
+  "id": "dreilaendereck",
+  "name": "Dreiländereck - Arnoldstein",
+  "scope": "Dreiländereck — Arnoldstein, Kärnten, Österreich",
+  "country": "at",
+  "timezone": "Europe/Vienna",
+  "osmIDs": [
+    "way/341905962"
+  ],
+  "url": "https://winter.intermaps.com/dreilaendereck/data",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Dreiländereck Bahnen — intermaps-Datenfeed (winter.intermaps.com/dreilaendereck), eingebettet auf 3laendereck.at",
+  "notes": "OSM way/341905962 = Dreiländereck - Arnoldstein (7 Liftobjekte: Seltschach, 3-Länder-Jet, Hahnenwipfel, Taubenkogel Ost/West, Dreiländereck Ost, Stole). 3laendereck.at bindet die intermaps-Winterkarte ein (winter.intermaps.com/dreilaendereck); der JSON-Feed .../data liefert lifts[6] und slopes[9] mit popup.title/status (open/closed/closed_outoforder)/subtitle bzw. difficulty. closed_outoforder trifft die closed-Liste als Substring. zero_open_ok."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "les-marecottes",
+  "name": "Les Marecottes",
+  "scope": "Les Marécottes — Trient, Wallis, Schweiz (Télémarécottes: La Creusaz, Le Vélard, Le Luisin)",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1225714078"
+  ],
+  "url": "https://infosnow.ch/~apgmontagne/?type=ajax&tab=web-js&lang=de&id=80&saison=1",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Anlagen"
+      },
+      "name": ["div.isTxt", "text", "^(?:[^•]+•\\s*)?(.+)$"],
+      "status": ["img.isIco", "@alt"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"]
+    },
+    "pistes": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Pisten"
+      },
+      "name": ["div.isTxt", "text", "^(?:[^•]+•\\s*)?(.+)$"],
+      "status": ["img.isIco", "@alt"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"],
+      "skip": "La Creusaz - Les Mar"
+    }
+  },
+  "license": "Télémarécottes — Live-Status über infosnow.ch (Widget auf verticalp-lesmarecottes.ch eingebettet)",
+  "notes": "OSM way/1225714078 = Les Marecottes (4 Liftobjekte: Le Luisin, La Creusaz, Le Vélard, Les Marécottes - La Creusaz). Die Betreiberseite verticalp-lesmarecottes.ch verlinkt infosnow.ch id=80; per Ajax (?type=ajax&tab=web-js&id=80&saison=1) liefert infosnow Abschnitte als div.isH1 ('Anlagen (4/4 offen)', 'Pisten (7/9 offen)') und div.isRec-Zeilen; Status im alt des ersten img.isIco (offen/geschlossen/ausser Betrieb), Name in div.isTxt ('X • Le Vélard' bzw. ohne Praefix). Gelesen 4 Anlagen + 9 Pisten; die Rodelpiste im Abschnitt 'Schlittelpisten (geschlossen)' traegt keinen Schlittel-Namen und wird per skip entfernt. zero_open_ok."
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "czantoria",
+    "name": "Czantoria",
+    "scope": "Czantoria — Ustroń, Schlesien, Polen (Beskid Śląski; Kolej linowa Czantoria)",
+    "osmIDs": [
+      "way/972046512"
+    ]
+  },
+  "timezone": "Europe/Warsaw",
+  "operatingDay": "2026-12-19",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-19T01:39:00+00:00",
+  "validUntil": "2026-12-26T01:39:00+00:00",
+  "source": {
+    "name": "Czantoria",
+    "url": "https://api.skiportal.bergregions.pl/api/external/v1/widgets/690ce92f22f3fa5d505532f7",
+    "provider": "snowexplorer-status",
+    "license": "Czantoria (Ustroń) — SKIPORTAL-Widget (api.skiportal.bergregions.pl), eingebettet auf czantoria.net"
+  },
+  "counts": {
+    "open": 1,
+    "closed": 2,
+    "unknown": 0,
+    "total": 3
+  },
+  "lifts": [
+    {
+      "id": "czantoria-0",
+      "name": "Kolej 4 osobowa",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "czantoria-1",
+      "name": "2-osobowy wyciąg orczykowy „Faturka”",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "T_BAR_LIFT"
+    },
+    {
+      "id": "czantoria-2",
+      "name": "Wyciąg talerzykowy „Solisko”",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "PLATTER_LIFT"
+    }
+  ],
+  "pisteCounts": {
+    "open": 1,
+    "closed": 1,
+    "unknown": 2,
+    "total": 4
+  },
+  "pistes": [
+    {
+      "id": "czantoria-p0",
+      "name": "Trasa numer 1-(FIS)",
+      "kind": "RED",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "czantoria-p1",
+      "name": "Trasa numer 2",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "czantoria-p2",
+      "name": "Trasa wzdłuż wyciągu FATURKA",
+      "kind": "BLUE",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "czantoria-p3",
+      "name": "Trasa wzdłuż wyciągu SOLISKO",
+      "kind": "BLUE",
+      "status": "unknown",
+      "reportedAt": null
+    }
+  ]
+}

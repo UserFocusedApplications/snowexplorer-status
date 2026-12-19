@@ -1,0 +1,37 @@
+{
+  "id": "parc-du-mont-comi",
+  "name": "Parc du Mont-Comi",
+  "scope": "Parc du Mont-Comi — Saint-Donat, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "overview/ca/parc-du-mont-comi-qc"
+  ],
+  "url": "https://winter.intermaps.com/mont_comi/data",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "updated": "lastUpdate",
+    "lifts": {
+      "root": "lifts",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.subtitle",
+      "open": ["open"],
+      "closed": ["closed"]
+    },
+    "pistes": {
+      "root": "slopes",
+      "name": "popup.title",
+      "status": "popup.status",
+      "kind": "popup.difficulty",
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Parc du Mont-Comi — intermaps-Datenfeed (winter.intermaps.com/mont_comi), eingebettet auf mont-comi.ca",
+  "notes": "OSM overview/ca/parc-du-mont-comi-qc = Parc du Mont-Comi (4 Liftobjekte, davon 3 unnamed; OSM 'télé 1'). mont-comi.ca bindet die intermaps-Winterkarte ein; .../data liefert lifts[4] (B Télésiège double, C Télésiège Quadruple, A Arbalète, D Téléski) und slopes[31] mit popup.title/status (open/closed)/subtitle/difficulty. Die Board-Liftnamen sind die Betreibernamen, die OSM-Objekte sind teils namenlos — daher wenig Namensueberdeckung, das ist die OSM-Luecke. zero_open_ok."
+}

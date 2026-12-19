@@ -1,0 +1,37 @@
+{
+  "id": "czantoria",
+  "name": "Czantoria",
+  "scope": "Czantoria — Ustroń, Schlesien, Polen (Beskid Śląski; Kolej linowa Czantoria)",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/972046512"
+  ],
+  "url": "https://api.skiportal.bergregions.pl/api/external/v1/widgets/690ce92f22f3fa5d505532f7",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "pl,en;q=0.8",
+    "Origin": "https://widget.skiportal.bergregions.pl"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "liftType",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"]
+    },
+    "pistes": {
+      "root": "runs",
+      "name": "name",
+      "status": "state",
+      "kind": "category",
+      "open": ["OPEN"],
+      "closed": ["CLOSED"]
+    }
+  },
+  "license": "Czantoria (Ustroń) — SKIPORTAL-Widget (api.skiportal.bergregions.pl), eingebettet auf czantoria.net",
+  "notes": "OSM way/972046512 = Czantoria (7 Liftobjekte: Palenica, Solisko, Faturka, Stoklosica, Kolej linowa Czantoria, 2x Unnamed). czantoria.net bindet ein SKIPORTAL-Widget ein; das JSON von api.skiportal.bergregions.pl/api/external/v1/widgets/690ce92f22f3fa5d505532f7 hat lifts[3] (name/status OPEN/CLOSED/liftType) und runs[4] (name/state, u. a. IN_PREPARATION = unknown). Board-Liftnamen '2-osobowy wyciąg orczykowy „Faturka”' und 'Wyciąg talerzykowy „Solisko”' matchen OSM Faturka/Solisko über Token; 'Kolej 4 osobowa' ist der 4er-Sessel. zero_open_ok."
+}

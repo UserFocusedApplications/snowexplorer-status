@@ -5,7 +5,8 @@
   "country": "ch",
   "timezone": "Europe/Zurich",
   "osmIDs": [
-    "relation/9051527"
+    "relation/9051527",
+    "way/1226534484"
   ],
   "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=47",
   "kind": "parts",
@@ -181,7 +182,7 @@
   ],
   "zero_open_ok": true,
   "license": "Bulletin hiver de Pizol Bergbahnen AG, publié via infosnow.ch / APG Montagne (xid=47)",
-  "notes": "Infosnow-Bulletin von Pizol (xid=47), verlinkt von pizol.com (infosnow.ch/~apgmontagne/?lang=de&id=47&tab=map-wi). Serverseitig gerendertes HTML (tab=web, lang=fr), Kopfzeilen vom 14.12.2026: 'Installations (8 sur 12 Installations en service)' und 'Pistes (22 sur 40 Pistes ouvertes)'. Gleiches Layout wie vercorin: drei Anlagen/Pisten pro <tr>, daher parts mit Offsets 1/3, 4/6, 7/9; Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung (unbekannt), /0.gif keine Meldung (unbekannt). Queue relation/9051527 zählt 13 OSM-Lifte, der Betreiber führt 12 Anlagen. zero_open_ok wegen Betriebsschluss.",
+  "notes": "Infosnow-Bulletin von Pizol (xid=47), verlinkt von pizol.com (infosnow.ch/~apgmontagne/?lang=de&id=47&tab=map-wi). Serverseitig gerendertes HTML (tab=web, lang=fr), Kopfzeilen vom 14.12.2026: 'Installations (8 sur 12 Installations en service)' und 'Pistes (22 sur 40 Pistes ouvertes)'. Gleiches Layout wie vercorin: drei Anlagen/Pisten pro <tr>, daher parts mit Offsets 1/3, 4/6, 7/9; Status im Icon-Dateinamen data/status/8/1.gif offen, /3.gif geschlossen, /2.gif in Vorbereitung (unbekannt), /0.gif keine Meldung (unbekannt). Queue relation/9051527 zählt 13 OSM-Lifte, der Betreiber führt 12 Anlagen. zero_open_ok wegen Betriebsschluss. Seit 19.12.2026 auch way/1226534484 (Pizol Bad Ragaz, 5 Liftobjekte) in osmIDs — namensgleicher zweiter Bundle-Eintrag desselben Gebiets.",
   "engine_needs": [
     "parts: den Betreiber-Zeitstempel durchreichen; read_source() verwirft ihn für jeden Teil.",
     "table with several items per row: three items per <tr> (same need as zinal-grimentz)."
