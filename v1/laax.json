@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -30,20 +30,18 @@
     {
       "id": "laax-0",
       "name": "Crap Sogn Gion - Crap Masegn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "starker Wind"
+      "liftType": "lift"
     },
     {
       "id": "laax-1",
       "name": "Sogn Martin - La Siala",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "starker Wind"
+      "liftType": "lift"
     },
     {
       "id": "laax-2",
@@ -105,11 +103,12 @@
     {
       "id": "laax-9",
       "name": "Fuorcla-Crap Masegn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn"
+      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn",
+      "plannedOpen": true
     },
     {
       "id": "laax-10",
@@ -169,7 +168,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind"
+      "statusNote": "schlechte Sicht und starker Wind"
     },
     {
       "id": "laax-17",
@@ -190,10 +189,12 @@
     {
       "id": "laax-19",
       "name": "GB 8 Fuorcla - Vorab",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "verzögerte Betriebsaufnahme - technisches Problem",
+      "plannedOpen": true
     },
     {
       "id": "laax-20",
@@ -218,7 +219,8 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Öffnet morgen um 09:00 Uhr · Keine geöffneten Schneesportpisten ab Crap Masegn"
+      "statusNote": "Keine geöffneten Schneesportpisten ab Crap Masegn",
+      "plannedOpen": true
     },
     {
       "id": "laax-23",
@@ -268,7 +270,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "nur noch Talfahrten möglich - starker Wind",
+      "statusNote": "schlechte Sicht",
       "plannedOpen": true
     },
     {
@@ -289,10 +291,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 52,
-    "closed": 95,
+    "open": 55,
+    "closed": 93,
     "unknown": 0,
-    "total": 147
+    "total": 148
   },
   "pistes": [
     {
@@ -355,7 +357,7 @@
       "id": "laax-p8",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -558,7 +560,7 @@
       "id": "laax-p37",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1109,216 +1111,223 @@
     },
     {
       "id": "laax-p116",
-      "name": "La Siala West - Fuorcla",
+      "name": "P 60 Quickline",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p117",
-      "name": "P60",
+      "name": "La Siala West - Fuorcla",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p118",
+      "name": "P60",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p119",
       "name": "Kinderland Laax Murschetg",
       "kind": "slope",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "laax-p119",
+      "id": "laax-p120",
       "name": "Alp Dado - Curnius",
       "kind": "slope",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "laax-p120",
-      "name": "Mutta Rodunda - Scansinas",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "laax-p121",
-      "name": "Verbindung Vorab - Nagens",
+      "name": "Mutta Rodunda - Scansinas",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p122",
-      "name": "Mutta Rodunda - Segnes",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p123",
-      "name": "Crap Sogn Gion - Alp Dado",
-      "kind": "slope",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p124",
-      "name": "Vorab Glacier",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p125",
-      "name": "Verbindung Vorab - Scansinas",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p126",
-      "name": "Foppa - Spalegna",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p127",
-      "name": "Sogn Martin - Plaun",
-      "kind": "slope",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p128",
-      "name": "Verbindung Vorab - Scansinas",
-      "kind": "slope",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p129",
-      "name": "Ils Plauns - Alp Dado",
-      "kind": "slope",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "laax-p130",
       "name": "Verbindung Vorab - Nagens",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p131",
-      "name": "Whoop de Doo",
+      "id": "laax-p123",
+      "name": "Mutta Rodunda - Segnes",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p132",
-      "name": "Crest la Siala - Fuorcla",
+      "id": "laax-p124",
+      "name": "Crap Sogn Gion - Alp Dado",
       "kind": "slope",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "laax-p133",
-      "name": "Ils Plauns - Treis Palas",
+      "id": "laax-p125",
+      "name": "Vorab Glacier",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p134",
-      "name": "Mutta Rodunda - Scansinas",
+      "id": "laax-p126",
+      "name": "Verbindung Vorab - Scansinas",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p135",
+      "id": "laax-p127",
       "name": "Foppa - Spalegna",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
+      "id": "laax-p128",
+      "name": "Sogn Martin - Plaun",
+      "kind": "slope",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p129",
+      "name": "Verbindung Vorab - Scansinas",
+      "kind": "slope",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p130",
+      "name": "Ils Plauns - Alp Dado",
+      "kind": "slope",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p131",
+      "name": "Verbindung Vorab - Nagens",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p132",
+      "name": "Whoop de Doo",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p133",
+      "name": "Crest la Siala - Fuorcla",
+      "kind": "slope",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p134",
+      "name": "Ils Plauns - Treis Palas",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p135",
+      "name": "Mutta Rodunda - Scansinas",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "laax-p136",
-      "name": "La Siala West",
+      "name": "Foppa - Spalegna",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p137",
-      "name": "Nagens - Sogn Martin/Plaun",
+      "name": "La Siala West",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p138",
+      "name": "Nagens - Sogn Martin/Plaun",
+      "kind": "slope",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p139",
       "name": "Sogn Martin - Plaun",
       "kind": "slope",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "laax-p139",
+      "id": "laax-p140",
       "name": "Crap Masegn - Plaun",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p140",
+      "id": "laax-p141",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p141",
+      "id": "laax-p142",
       "name": "Crest la Siala - Treis Palas",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p142",
+      "id": "laax-p143",
       "name": "Punt Gronda - Flims Waldhaus (Variante Flims Waldhaus)",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p143",
-      "name": "La Siala - Mutta Rodunda",
-      "kind": "slope",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "laax-p144",
-      "name": "Sogn Martin - Plaun",
+      "name": "La Siala - Mutta Rodunda",
       "kind": "slope",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p145",
+      "name": "Sogn Martin - Plaun",
+      "kind": "slope",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "laax-p146",
       "name": "Flaschenhals",
       "kind": "slope",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "laax-p146",
+      "id": "laax-p147",
       "name": "Mutta Rodunda - Nagens Sura",
       "kind": "slope",
       "status": "open",

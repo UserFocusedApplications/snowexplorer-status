@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Les Orres",
     "url": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
@@ -20,9 +20,9 @@
     "license": "Betreiberbericht: Les Orres — 'Infos neige et ouverture des pistes en live' (lesorres.com, Modul ws_lesorres_infos_piste_meteo)"
   },
   "counts": {
-    "open": 8,
-    "closed": 9,
-    "unknown": 0,
+    "open": 10,
+    "closed": 6,
+    "unknown": 1,
     "total": 17
   },
   "lifts": [
@@ -93,7 +93,7 @@
     {
       "id": "les-orres-8",
       "name": "Bois Méan",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "les-orres-10",
       "name": "Champ Lacas",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "les-orres-13",
       "name": "Crêtes",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "les-orres-15",
       "name": "Pousterle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -164,9 +164,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 24,
-    "unknown": 0,
+    "open": 12,
+    "closed": 21,
+    "unknown": 4,
     "total": 37
   },
   "pistes": [
@@ -237,7 +237,7 @@
       "id": "les-orres-p9",
       "name": "Edelweiss 1",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -293,7 +293,7 @@
       "id": "les-orres-p17",
       "name": "Cairn",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -307,14 +307,14 @@
       "id": "les-orres-p19",
       "name": "Crêtes",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-orres-p20",
       "name": "Bergerie",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -349,7 +349,7 @@
       "id": "les-orres-p25",
       "name": "Soldanelle",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -377,7 +377,7 @@
       "id": "les-orres-p29",
       "name": "Clos Sereis",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

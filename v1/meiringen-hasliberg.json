@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Meiringen - Hasliberg",
     "url": "https://api.siscontrol.ch/api/webreport/meiringen",
@@ -21,16 +21,16 @@
     "license": "Bergbahnen Meiringen - Hasliberg AG — SISControl-Webreport (meiringen-hasliberg.ch)"
   },
   "counts": {
-    "open": 0,
-    "closed": 15,
-    "unknown": 0,
+    "open": 8,
+    "closed": 3,
+    "unknown": 4,
     "total": 15
   },
   "lifts": [
     {
       "id": "meiringen-hasliberg-0",
       "name": "Skilift Käserstatt-Balisalp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -38,7 +38,7 @@
     {
       "id": "meiringen-hasliberg-1",
       "name": "Sessellift Bidmi-Käserstatt",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -46,7 +46,7 @@
     {
       "id": "meiringen-hasliberg-2",
       "name": "Gondelbahn Bidmi-Mägisalp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -62,7 +62,7 @@
     {
       "id": "meiringen-hasliberg-4",
       "name": "Sessellift Käserstatt-Hohsträss (Sunne-Express)",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -70,7 +70,7 @@
     {
       "id": "meiringen-hasliberg-5",
       "name": "Skilift Käserstatt-Hohbiel",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -78,7 +78,7 @@
     {
       "id": "meiringen-hasliberg-6",
       "name": "Luftseilbahn Meiringen-Reuti",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -86,7 +86,7 @@
     {
       "id": "meiringen-hasliberg-7",
       "name": "Muggestutzlift Mägisalp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -94,7 +94,7 @@
     {
       "id": "meiringen-hasliberg-8",
       "name": "Mägisalp – Alpen tower",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -102,7 +102,7 @@
     {
       "id": "meiringen-hasliberg-9",
       "name": "Gondelbahn Reuti-Bidmi",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -126,7 +126,7 @@
     {
       "id": "meiringen-hasliberg-12",
       "name": "Skilift Tschuggi",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -134,7 +134,7 @@
     {
       "id": "meiringen-hasliberg-13",
       "name": "Twing – Lischen – Käserstatt",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -142,16 +142,16 @@
     {
       "id": "meiringen-hasliberg-14",
       "name": "Sessellift Mägisalp-Hääggen",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 23,
-    "unknown": 0,
+    "open": 7,
+    "closed": 9,
+    "unknown": 7,
     "total": 23
   },
   "pistes": [
@@ -173,56 +173,56 @@
       "id": "meiringen-hasliberg-p2",
       "name": "Nordpol",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p3",
       "name": "Skirennzentrum",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p4",
       "name": "Tschuggi",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p5",
       "name": "Lubrizen",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p6",
       "name": "Fleschbielen",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p7",
       "name": "Leiti",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p8",
       "name": "Neuenhag",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p9",
       "name": "Bidmi",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -257,42 +257,42 @@
       "id": "meiringen-hasliberg-p14",
       "name": "Ringture",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p15",
       "name": "Hochsträss",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p16",
       "name": "Wurf",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p17",
       "name": "Feldmoos",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p18",
       "name": "Balisalp",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p19",
       "name": "Älpeli",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

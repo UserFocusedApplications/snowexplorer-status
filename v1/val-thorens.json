@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Val Thorens - Orelle",
     "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens",
@@ -20,16 +20,16 @@
     "license": "Les 3 Vallées live opening page"
   },
   "counts": {
-    "open": 19,
-    "closed": 10,
-    "unknown": 0,
+    "open": 28,
+    "closed": 0,
+    "unknown": 1,
     "total": 29
   },
   "lifts": [
     {
       "id": "val-thorens-0",
       "name": "3 Vallées",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "val-thorens-1",
       "name": "3 Vallées",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "val-thorens-2",
       "name": "Boismint",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "val-thorens-3",
       "name": "Bouchet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "val-thorens-10",
       "name": "Deux Lacs",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "val-thorens-11",
       "name": "Face Nord",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "val-thorens-14",
       "name": "Moraine",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "val-thorens-17",
       "name": "Télécabine d'Orelle-Caron",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -197,7 +197,7 @@
     {
       "id": "val-thorens-21",
       "name": "Plateau.",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "val-thorens-27",
       "name": "Thorens",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -260,9 +260,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 62,
-    "closed": 24,
-    "unknown": 1,
+    "open": 74,
+    "closed": 13,
+    "unknown": 0,
     "total": 87
   },
   "pistes": [
@@ -291,7 +291,7 @@
       "id": "val-thorens-p3",
       "name": "Adrien Théaux",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -319,7 +319,7 @@
       "id": "val-thorens-p7",
       "name": "Asters",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -340,7 +340,7 @@
       "id": "val-thorens-p10",
       "name": "Boulevard du Téléphérique",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -354,7 +354,7 @@
       "id": "val-thorens-p12",
       "name": "Blanchot",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -375,7 +375,7 @@
       "id": "val-thorens-p15",
       "name": "Bouchet",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -431,7 +431,7 @@
       "id": "val-thorens-p23",
       "name": "Chocard",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -487,7 +487,7 @@
       "id": "val-thorens-p31",
       "name": "Coraia",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -557,14 +557,14 @@
       "id": "val-thorens-p41",
       "name": "Expérience spatiale",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "val-thorens-p42",
       "name": "Face Nord",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -620,7 +620,7 @@
       "id": "val-thorens-p50",
       "name": "Haute Combe",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -655,7 +655,7 @@
       "id": "val-thorens-p55",
       "name": "Lory",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -718,7 +718,7 @@
       "id": "val-thorens-p64",
       "name": "Piste de l'espace",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -795,7 +795,7 @@
       "id": "val-thorens-p75",
       "name": "Stade Chloé Trespeuch",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -875,5 +875,8 @@
       "status": "open",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 4
+  }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Megève",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
@@ -20,16 +20,16 @@
     "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève"
   },
   "counts": {
-    "open": 4,
-    "closed": 12,
-    "unknown": 15,
-    "total": 31
+    "open": 19,
+    "closed": 11,
+    "unknown": 0,
+    "total": 30
   },
   "lifts": [
     {
       "id": "megeve-0",
       "name": "Rocharbois",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "megeve-5",
       "name": "Petite Fontaine",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,7 +77,7 @@
     {
       "id": "megeve-6",
       "name": "Radaz",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "megeve-7",
       "name": "Côte 2000",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "megeve-8",
       "name": "Grands Champs",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "megeve-9",
       "name": "Jardin",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "megeve-11",
       "name": "Cabochon",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "megeve-12",
       "name": "Lanchettes",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "megeve-14",
       "name": "Rochefort",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "megeve-18",
       "name": "Schuss",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "megeve-19",
       "name": "Mont d'Arbois",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "megeve-20",
       "name": "Idéal",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "megeve-26",
       "name": "TP JARDINEIGE",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "megeve-27",
       "name": "Princesse",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,21 +253,13 @@
     {
       "id": "megeve-28",
       "name": "Mandarines",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "megeve-29",
-      "name": "TK PETIT BOIS",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "megeve-30",
       "name": "TP OURSON",
       "status": "closed",
       "reportedAt": null,
@@ -276,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 34,
-    "closed": 33,
+    "open": 33,
+    "closed": 34,
     "unknown": 0,
     "total": 67
   },
@@ -314,7 +306,7 @@
       "id": "megeve-p4",
       "name": "PAPILLON",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -398,7 +390,7 @@
       "id": "megeve-p16",
       "name": "RETOUR JARDIN",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -419,7 +411,7 @@
       "id": "megeve-p19",
       "name": "VARIANTE MOUILLETTES",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -468,7 +460,7 @@
       "id": "megeve-p26",
       "name": "MOUILLEBIOT",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -517,7 +509,7 @@
       "id": "megeve-p33",
       "name": "STADE SLALOM",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -648,56 +640,56 @@
     },
     {
       "id": "megeve-p52",
-      "name": "CALVAIRE",
+      "name": "BRUYERE",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p53",
-      "name": "ETUDIANTS",
+      "name": "CALVAIRE",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p54",
-      "name": "LA COMBE.",
+      "name": "ETUDIANTS",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p55",
-      "name": "RARE",
+      "name": "LA COMBE.",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p56",
-      "name": "SCHUSS",
+      "name": "RARE",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p57",
-      "name": "SANGLIER",
+      "name": "SCHUSS",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p58",
-      "name": "VOLTIGEURS",
+      "name": "SANGLIER",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p59",
-      "name": "Gd bois",
+      "name": "VOLTIGEURS",
       "kind": null,
       "status": "closed",
       "reportedAt": null
