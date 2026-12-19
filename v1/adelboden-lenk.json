@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -20,9 +20,9 @@
     "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)"
   },
   "counts": {
-    "open": 20,
+    "open": 31,
     "closed": 10,
-    "unknown": 13,
+    "unknown": 2,
     "total": 43
   },
   "lifts": [
@@ -85,11 +85,10 @@
     {
       "id": "adelboden-lenk-7",
       "name": "Boden-Chuenisbärgli",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-8",
@@ -102,10 +101,11 @@
     {
       "id": "adelboden-lenk-9",
       "name": "Geils-Lavey",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-10",
@@ -119,11 +119,10 @@
     {
       "id": "adelboden-lenk-11",
       "name": "Bergläger - Höchsthorn",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-12",
@@ -136,20 +135,18 @@
     {
       "id": "adelboden-lenk-13",
       "name": "Brenggen",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-14",
       "name": "Stand",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-15",
@@ -170,65 +167,58 @@
     {
       "id": "adelboden-lenk-17",
       "name": "Lenk - Stoss",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-18",
       "name": "Stoss - Leiterli",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-19",
       "name": "Lenk - Wallegg",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-20",
       "name": "Wallegg - Mülkerblatten",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-21",
       "name": "Balmen",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-22",
       "name": "Hasler",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-23",
       "name": "Leiterli",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-24",
@@ -249,16 +239,15 @@
     {
       "id": "adelboden-lenk-26",
       "name": "Kleinskilift Stoss",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-27",
       "name": "Unter dem Birg - Engstligenalp",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -378,17 +367,17 @@
     {
       "id": "adelboden-lenk-42",
       "name": "Skilift TschentenAlp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 31,
-    "closed": 56,
-    "unknown": 26,
-    "total": 113
+    "open": 57,
+    "closed": 55,
+    "unknown": 3,
+    "total": 115
   },
   "pistes": [
     {
@@ -416,7 +405,7 @@
       "id": "adelboden-lenk-p3",
       "name": "Sillerenbühl -Bergläger, Nr. 56a",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -577,21 +566,21 @@
       "id": "adelboden-lenk-p26",
       "name": "Sonnenhang",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p27",
       "name": "Talpiste Aebi - Oey, Nr. 69",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p28",
       "name": "Chuenis-Bergläger, Nr. 86",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -605,14 +594,14 @@
       "id": "adelboden-lenk-p30",
       "name": "Chummi",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p31",
       "name": "Chummi - Geils, Nr. 44",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -626,7 +615,7 @@
       "id": "adelboden-lenk-p33",
       "name": "Höchst - Chuenis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -654,7 +643,7 @@
       "id": "adelboden-lenk-p37",
       "name": "Metschstand - Bergstation Brenggen, Nr. 28",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -724,14 +713,14 @@
       "id": "adelboden-lenk-p47",
       "name": "Stand - Sandige Boden",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p48",
       "name": "Täli",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -752,21 +741,21 @@
       "id": "adelboden-lenk-p51",
       "name": "Lägerpiste",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p52",
       "name": "Weltcup",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p53",
       "name": "Holzegg, Nr. 30",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -815,28 +804,28 @@
       "id": "adelboden-lenk-p60",
       "name": "Rosshubel - sandige Boden, Nr. 63a",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p61",
       "name": "Balmen, Nr. 5",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p62",
       "name": "Hasler, Nr. 12",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p63",
       "name": "Hasler - Wallegg, Nr. 13",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -850,7 +839,7 @@
       "id": "adelboden-lenk-p65",
       "name": "Leiterli - Stoss, Nr. 1",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -864,21 +853,21 @@
       "id": "adelboden-lenk-p67",
       "name": "Mülkerblatten - Hasler, Nr. 11",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p68",
       "name": "Stoss - Lenk, Nr. 2",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p69",
       "name": "Zubringer Gondelbahn, Nr. 2a",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -892,21 +881,21 @@
       "id": "adelboden-lenk-p71",
       "name": "Mulkerblatten - Wallegg, Nr. 8",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p72",
       "name": "Tschuggen, Nr. 6",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p73",
       "name": "Wallegg - Lenk, Nr. 10",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -920,14 +909,14 @@
       "id": "adelboden-lenk-p75",
       "name": "Cross Park Betelberg, Nr. 15",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p76",
       "name": "Kinder Fun-Strecke Hasler, Nr. 7",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -946,240 +935,254 @@
     },
     {
       "id": "adelboden-lenk-p79",
-      "name": "Kinderpiste, Nr. 109",
+      "name": "Abfahrtsroute Dossen, Nr. 109",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p80",
-      "name": "Ponypiste, Nr. 110",
+      "name": "Abfahrtsroute Bockmatti, Nr. 110",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p81",
-      "name": "Bockmatti, Nr. 106",
+      "name": "Kinderpiste, Nr. 111",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p82",
-      "name": "Stäghorn, Nr. 107",
+      "name": "Ponypiste, Nr. 112",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p83",
-      "name": "Strubel, Nr. 102",
+      "name": "Bockmatti, Nr. 106",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p84",
-      "name": "Carving, Nr. 103",
+      "name": "Stäghorn, Nr. 107",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p85",
-      "name": "Gollet, Nr. 104",
+      "name": "Strubel, Nr. 102",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p86",
-      "name": "Dossen, Nr. 100",
+      "name": "Carving, Nr. 103",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p87",
-      "name": "Rennpiste, Nr. 101",
+      "name": "Gollet, Nr. 104",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p88",
-      "name": "Bockmatti, Nr. 105",
+      "name": "Dossen, Nr. 100",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p89",
-      "name": "Horä-Trail, Nr. 108",
+      "name": "Rennpiste, Nr. 101",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p90",
-      "name": "Kinderpiste, Nr. 127",
+      "name": "Bockmatti, Nr. 105",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p91",
-      "name": "Metschegga, Nr. 125",
+      "name": "Horä-Trail, Nr. 108",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p92",
-      "name": "Parsennpiste, Nr. 112",
+      "name": "Kinderpiste, Nr. 127",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p93",
+      "name": "Metschegga, Nr. 125",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "adelboden-lenk-p94",
+      "name": "Parsennpiste, Nr. 112",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "adelboden-lenk-p95",
       "name": "Talabfahrt, Nr. 126",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p94",
+      "id": "adelboden-lenk-p96",
       "name": "Weisse Perle, Nr. 120",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p95",
+      "id": "adelboden-lenk-p97",
       "name": "Carvingpiste, Nr. 110",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p96",
+      "id": "adelboden-lenk-p98",
       "name": "Elsighornpiste, Nr. 123",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p97",
+      "id": "adelboden-lenk-p99",
       "name": "Hohmattipiste, Nr. 118",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p98",
+      "id": "adelboden-lenk-p100",
       "name": "Mittelpiste, Nr. 111",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p99",
+      "id": "adelboden-lenk-p101",
       "name": "Panoramapiste, Nr. 114",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p100",
+      "id": "adelboden-lenk-p102",
       "name": "Senggipiste, Nr. 119",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p101",
+      "id": "adelboden-lenk-p103",
       "name": "Trainingspiste, Nr. 109",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p102",
+      "id": "adelboden-lenk-p104",
       "name": "Verbindungspiste Elsigen - Metsch, Nr. 117",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p103",
+      "id": "adelboden-lenk-p105",
       "name": "Verbindungspiste Metsch - Elsigen, Nr. 116",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p104",
+      "id": "adelboden-lenk-p106",
       "name": "Aeglerepiste, Nr. 124",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p105",
+      "id": "adelboden-lenk-p107",
       "name": "Chrindepiste, Nr. 122",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p106",
+      "id": "adelboden-lenk-p108",
       "name": "Steilhangpiste, Nr. 113",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p107",
+      "id": "adelboden-lenk-p109",
       "name": "Rennpiste Elsigenalp, Nr. 121",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p108",
+      "id": "adelboden-lenk-p110",
       "name": "Rennpiste Parsenn, Nr. 115",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p109",
+      "id": "adelboden-lenk-p111",
       "name": "Piste blau, Nr. 72",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p110",
+      "id": "adelboden-lenk-p112",
       "name": "Skilift rot, Nr. 74",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p111",
+      "id": "adelboden-lenk-p113",
       "name": "Weltcup (Trainingspiste), Nr. 75",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "adelboden-lenk-p112",
+      "id": "adelboden-lenk-p114",
       "name": "Freeride Gsür, Nr. 73",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

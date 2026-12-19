@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-18",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-18T13:33:35+00:00",
-  "validUntil": "2026-12-25T13:33:35+00:00",
+  "fetchedAt": "2026-12-19T09:39:17+00:00",
+  "validUntil": "2026-12-26T09:39:17+00:00",
   "source": {
     "name": "Corvatsch-Furtschellas",
     "url": "https://www.corvatsch-diavolezza.ch/betriebszeiten-tarife/anlagen-und-pisten",
@@ -21,9 +21,9 @@
     "license": "Corvatsch AG / Diavolezza Lagalb AG — Live-Status 'Anlagen & Pisten'"
   },
   "counts": {
-    "open": 7,
-    "closed": 3,
-    "unknown": 4,
+    "open": 12,
+    "closed": 2,
+    "unknown": 0,
     "total": 14
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "corvatsch-furtschellas-2",
       "name": "Sils-Furtschellas",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "LSB"
@@ -94,7 +94,7 @@
     {
       "id": "corvatsch-furtschellas-8",
       "name": "Furtschellas",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SSB 4"
@@ -102,7 +102,7 @@
     {
       "id": "corvatsch-furtschellas-9",
       "name": "Murtèl",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
@@ -118,7 +118,7 @@
     {
       "id": "corvatsch-furtschellas-11",
       "name": "Margun",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
@@ -126,7 +126,7 @@
     {
       "id": "corvatsch-furtschellas-12",
       "name": "Chüderun",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
@@ -134,16 +134,16 @@
     {
       "id": "corvatsch-furtschellas-13",
       "name": "Grialetsch",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skl"
     }
   ],
   "pisteCounts": {
-    "open": 11,
+    "open": 17,
     "closed": 9,
-    "unknown": 6,
+    "unknown": 0,
     "total": 26
   },
   "pistes": [
@@ -200,7 +200,7 @@
       "id": "corvatsch-furtschellas-p7",
       "name": "Arlas",
       "kind": "Rot",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -270,7 +270,7 @@
       "id": "corvatsch-furtschellas-p17",
       "name": "Valtellina",
       "kind": "Rot",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -284,14 +284,14 @@
       "id": "corvatsch-furtschellas-p19",
       "name": "Furtschellas",
       "kind": "Blau",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p20",
       "name": "Furtschellas unten",
       "kind": "Blau",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -312,21 +312,21 @@
       "id": "corvatsch-furtschellas-p23",
       "name": "Chüderun",
       "kind": "Rot",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p24",
       "name": "Grialetsch",
       "kind": "Rot",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "corvatsch-furtschellas-p25",
       "name": "Prasüra",
       "kind": "Rot",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     }
   ]
