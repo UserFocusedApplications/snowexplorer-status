@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T11:07:23+00:00",
-  "validUntil": "2026-12-26T11:07:23+00:00",
+  "fetchedAt": "2026-12-19T13:21:37+00:00",
+  "validUntil": "2026-12-26T13:21:37+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -21,14 +21,14 @@
   },
   "counts": {
     "open": 2,
-    "closed": 12,
-    "unknown": 2,
+    "closed": 13,
+    "unknown": 1,
     "total": 16
   },
   "lifts": [
     {
       "id": "la-molina-0",
-      "name": "TS Roc Blanc",
+      "name": "TSC Fontcanaleta",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -36,43 +36,43 @@
     },
     {
       "id": "la-molina-1",
-      "name": "TSC Fontcanaleta",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "boarding_chair_lift"
-    },
-    {
-      "id": "la-molina-2",
       "name": "TSC Pista Llarga",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-3",
+      "id": "la-molina-2",
       "name": "TSC Trampolí",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
+    },
+    {
+      "id": "la-molina-3",
+      "name": "TSC Torrent Negre",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-4",
-      "name": "TSC Torrent Negre",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "boarding_chair_lift"
-    },
-    {
-      "id": "la-molina-5",
       "name": "TSC El Llac",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
+    },
+    {
+      "id": "la-molina-5",
+      "name": "TS Roc Blanc",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-6",
@@ -80,7 +80,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-7",
@@ -88,7 +88,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-8",
@@ -96,7 +96,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-9",
@@ -104,7 +104,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-10",
@@ -112,7 +112,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "disengageable_chairlift"
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "la-molina-11",
@@ -120,7 +120,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "disengageable_chairlift"
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "la-molina-12",
@@ -128,7 +128,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-13",
@@ -136,7 +136,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-14",

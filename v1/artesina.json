@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T11:07:23+00:00",
-  "validUntil": "2026-12-26T11:07:23+00:00",
+  "fetchedAt": "2026-12-19T13:21:37+00:00",
+  "validUntil": "2026-12-26T13:21:37+00:00",
   "source": {
     "name": "Artesina",
     "url": "https://www.artesina.it/page.asp?pg=mondoleski",
@@ -20,14 +20,22 @@
     "license": "Artesina SpA — stato impianti e piste (artesina.it, pagina 'Impianti e Piste')"
   },
   "counts": {
-    "open": 3,
-    "closed": 8,
+    "open": 4,
+    "closed": 7,
     "unknown": 0,
     "total": 11
   },
   "lifts": [
     {
       "id": "artesina-0",
+      "name": "COSTABELLA",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tapis"
+    },
+    {
+      "id": "artesina-1",
       "name": "CASTELLINO",
       "status": "open",
       "reportedAt": null,
@@ -35,7 +43,7 @@
       "liftType": "SG 2P"
     },
     {
-      "id": "artesina-1",
+      "id": "artesina-2",
       "name": "TAPIS TURRA",
       "status": "open",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": "Tapis"
     },
     {
-      "id": "artesina-2",
+      "id": "artesina-3",
       "name": "Trucca Turra",
       "status": "open",
       "reportedAt": null,
@@ -51,20 +59,12 @@
       "liftType": "SGA 6P"
     },
     {
-      "id": "artesina-3",
+      "id": "artesina-4",
       "name": "COLLETTO",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SG 2p"
-    },
-    {
-      "id": "artesina-4",
-      "name": "COSTABELLA",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Tapis"
     },
     {
       "id": "artesina-5",
@@ -116,57 +116,57 @@
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 26,
+    "open": 3,
+    "closed": 25,
     "unknown": 0,
     "total": 28
   },
   "pistes": [
     {
       "id": "artesina-p0",
-      "name": "A16 TURRA CENTRALE",
+      "name": "A5 COSTABELLA",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "artesina-p1",
-      "name": "A19",
+      "name": "A16 TURRA CENTRALE",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "artesina-p2",
+      "name": "A19",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p3",
       "name": "A1 BOSCO DELLE FATE",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p3",
+      "id": "artesina-p4",
       "name": "17 Primavera",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p4",
+      "id": "artesina-p5",
       "name": "16 Colletto",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p5",
-      "name": "18 Gaviot",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "artesina-p6",
-      "name": "A5 COSTABELLA",
+      "name": "18 Gaviot",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
@@ -320,6 +320,6 @@
     }
   ],
   "snow": {
-    "newCm": 30
+    "newCm": 70
   }
 }
