@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:16:09+00:00",
-  "validUntil": "2026-12-23T22:16:09+00:00",
+  "fetchedAt": "2026-12-19T12:14:19+00:00",
+  "validUntil": "2026-12-26T12:14:19+00:00",
   "source": {
     "name": "Beaver Creek Resort",
     "url": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Beaver Creek Resort lift and terrain status"
   },
   "counts": {
-    "open": 12,
-    "closed": 13,
-    "unknown": 0,
+    "open": 1,
+    "closed": 12,
+    "unknown": 12,
     "total": 25
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "beaver-creek-resort-1",
       "name": "Bachelor Gulch Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "beaver-creek-resort-2",
       "name": "Lower Beaver Creek Mountain Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -53,7 +53,7 @@
     {
       "id": "beaver-creek-resort-3",
       "name": "Upper Beaver Creek Mountain Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -69,7 +69,7 @@
     {
       "id": "beaver-creek-resort-5",
       "name": "Riverfront Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -77,7 +77,7 @@
     {
       "id": "beaver-creek-resort-6",
       "name": "Haymeadow Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -85,7 +85,7 @@
     {
       "id": "beaver-creek-resort-7",
       "name": "Centennial Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -101,7 +101,7 @@
     {
       "id": "beaver-creek-resort-9",
       "name": "Bibber Bahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -125,7 +125,7 @@
     {
       "id": "beaver-creek-resort-12",
       "name": "Snowflake",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -141,7 +141,7 @@
     {
       "id": "beaver-creek-resort-14",
       "name": "Wagon Train",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -149,7 +149,7 @@
     {
       "id": "beaver-creek-resort-15",
       "name": "Cinch Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -157,7 +157,7 @@
     {
       "id": "beaver-creek-resort-16",
       "name": "Red Buffalo Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -165,7 +165,7 @@
     {
       "id": "beaver-creek-resort-17",
       "name": "Birds of Prey Express Lift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -221,15 +221,15 @@
     {
       "id": "beaver-creek-resort-24",
       "name": "Strawberry Park Express Lift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
     }
   ],
   "pisteCounts": {
-    "open": 33,
-    "closed": 149,
+    "open": 37,
+    "closed": 145,
     "unknown": 0,
     "total": 182
   },
@@ -350,14 +350,14 @@
       "id": "beaver-creek-resort-p16",
       "name": "Cabin Fever",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "beaver-creek-resort-p17",
       "name": "Cabin Fever Upper",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -378,7 +378,7 @@
       "id": "beaver-creek-resort-p20",
       "name": "Gunders",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -791,7 +791,7 @@
       "id": "beaver-creek-resort-p79",
       "name": "Redtail",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1510,7 +1510,7 @@
     }
   ],
   "snow": {
-    "newCm": 7,
+    "newCm": 0,
     "depthCm": 61
   }
 }
