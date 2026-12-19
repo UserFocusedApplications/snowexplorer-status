@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-19",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T09:39:17+00:00",
-  "validUntil": "2026-12-26T09:39:17+00:00",
+  "fetchedAt": "2026-12-19T11:07:23+00:00",
+  "validUntil": "2026-12-26T11:07:23+00:00",
   "source": {
     "name": "4 Vallées",
     "url": "https://thyon4vallees.ch/en/live",
@@ -20,9 +20,9 @@
     "license": "Thyon 4 Vallées live bulletin"
   },
   "counts": {
-    "open": 66,
+    "open": 65,
     "closed": 6,
-    "unknown": 0,
+    "unknown": 1,
     "total": 72
   },
   "lifts": [
@@ -117,7 +117,7 @@
     {
       "id": "quatre-vallees-11",
       "name": "Mont-Gelé",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -604,8 +604,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 82,
-    "closed": 17,
+    "open": 80,
+    "closed": 19,
     "unknown": 1,
     "total": 100
   },
@@ -775,14 +775,14 @@
       "id": "quatre-vallees-p23",
       "name": "Grande Journée",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "quatre-vallees-p24",
       "name": "Mt-Gelé - Chaux",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
