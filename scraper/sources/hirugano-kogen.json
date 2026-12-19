@@ -1,0 +1,36 @@
+{
+  "id": "hirugano-kogen",
+  "name": "ひるがの高原スキー場",
+  "scope": "Gifu, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1189279617"
+  ],
+  "url": "https://www.hiruganokogen.com/condition/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section#lift table.table_basic tr",
+      "name": [
+        "th.name",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "○"
+      ],
+      "closed": [
+        "×"
+      ],
+      "skip": "リフト名"
+    }
+  },
+  "license": "Resort's own report (hiruganokogen.com/condition)",
+  "notes": "Die Condition-Seite führt section#lift mit einer Tabelle (リフト名/運行時間/運行可否/お知らせ). Der Status ist ein Symbol in td:nth-child(3): ○ = 運行中, × = 運休. Die drei Board-Zeilen (第1クワッドリフト, 第2ペアリフト, 第3ペアリフト) entsprechen exakt den drei OSM-Liften. Vor Saisonstart (23.12.) ist alles ×. zero_open_ok: Tagesskigebiet.",
+  "engine_needs": []
+}
