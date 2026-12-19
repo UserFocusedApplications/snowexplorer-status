@@ -1,0 +1,54 @@
+{
+  "id": "shigakogen-giant",
+  "name": "志賀高原 ジャイアントスキー場",
+  "scope": "Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/937398573"
+  ],
+  "url": "https://www.shigakogen-ski.or.jp/lift/index.php",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "ja,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": ".live-list",
+      "name": [
+        "p.live-list-a",
+        "text"
+      ],
+      "status": [
+        ".live-list-b > p:nth-of-type(1)",
+        "text"
+      ],
+      "kind": [
+        ".live-list-b > p:nth-of-type(2)",
+        "text"
+      ],
+      "open": [
+        "運行中"
+      ],
+      "closed": [
+        "運休中",
+        "閉鎖中",
+        "滑走不可"
+      ],
+      "expand": {
+        "28 一の瀬第8クワッド Ichinose 8th Quad Lift": [
+          "一の瀬第8クワッド"
+        ],
+        "67 横手山第1スカイA線 Yokoteyama 1st Sky A": [
+          "横手山第1スカイリフトA,B線"
+        ],
+        "72 横手山第5 Yokoteyama 5th Single": [
+          "横手山第5リフト"
+        ]
+      },
+      "skip": "^(?!.*(?:ジャイアント|リゾートゴンドラ))"
+    }
+  },
+  "license": "Shiga Kogen lift status page (志賀高原索道協会)",
+  "notes": "Shiga Kogen is a union of 18 sub-areas with one pass; /lift/index.php lists every lift of all 18 areas on one page, one .live-list block per lift, server-rendered. There are no tables: the English-only legend also uses 運行中/準備中/運休中 in .lift-sq, but those are outside .live-list. Each lift block holds exactly two <p> elements in .live-list-b: status first (e.g. '× 運休中 Closed', class live-list-c/d/e), lift type second (クワッド/ペア/ゴンドラ). 準備中 is deliberately not in either word list, so a stand-by lift reads unknown instead of open. The per-area pages (/lift/yakebitayama/ etc.) carry the same lift names in .l-list-name but their status is only an <img> whose src is set by lift.js from https://system.shigakogen.gr.jp/api/lift/, so they cannot be read as HTML. That JSON API (18 areas, each with its own lift array, status 1=運行中 2=運休中 3=準備中 4=閉鎖中) has the cleanest names but the engine's json kind cannot flatten 18 nested lift arrays into one list, and it reads item['name'] as a flat key while the API nests name.ja — hence HTML here. Names carry the lift number from the piste map and the English name from the same element (e.g. '36 焼額山第1ゴンドラ Yakebitaiyama No.1 Gondola'). No piste status is server-rendered anywhere (courses are filled client-side too), so this source reports lifts only. Teilstrecke: skip behaelt nur Lifte, deren Name dem Gebietsmuster (ジャイアント|リゾートゴンドラ) entspricht."
+}
