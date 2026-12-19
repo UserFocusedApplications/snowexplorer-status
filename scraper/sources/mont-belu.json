@@ -1,0 +1,38 @@
+{
+  "id": "mont-belu",
+  "name": "Centre de ski Mont-Bélu",
+  "scope": "Centre de ski Mont-Bélu — Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/1580779695"
+  ],
+  "url": "https://www.montbelu.com/conditions",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "div.mb-trail-row",
+      "name": [
+        "div.mb-trail-row > span:nth-of-type(2) > span:nth-of-type(1)",
+        "text"
+      ],
+      "status": [
+        "div.mb-trail-row > span:nth-of-type(3)",
+        "text"
+      ],
+      "open": [
+        "ouverte"
+      ],
+      "closed": [
+        "fermée"
+      ]
+    }
+  },
+  "license": "Centre de ski Mont-Bélu — Conditions (montbelu.com)",
+  "notes": "OSM way/1580779695. Die Conditions-Seite listet Pisten als div.mb-trail-row (3 Geschwister-Spans: Icon, Name+Badges, Status). Name = erster innerer span in Span 2 ('Fréchette'), Status = Span 3 ('Fermée'/'Ouverte'). Remontées stehen nur als Zaehler (0/2) → keine Lifte, allow_no_lifts. 8 Pisten."
+}

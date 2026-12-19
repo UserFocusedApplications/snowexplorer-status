@@ -1,0 +1,60 @@
+{
+  "id": "schafmatt",
+  "name": "Skilift Schafmatt",
+  "scope": "Skiriege Oltingen — Schafmatt, Oltingen, Basel-Landschaft, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9244610"
+  ],
+  "url": "https://www.skiriege-oltingen.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "h3:-soup-contains('Liftbetrieb')",
+      "name": [
+        "",
+        "text",
+        "^(.+?):"
+      ],
+      "status": [
+        "strong",
+        "text"
+      ],
+      "open": [
+        "in betrieb",
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    },
+    "pistes": {
+      "rows": "p:-soup-contains('Piste ')",
+      "name": [
+        "",
+        "text",
+        "^(Piste\\s[^:]+)"
+      ],
+      "status": [
+        "strong",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "skip": "^Pistenzustand"
+    }
+  },
+  "license": "Skiriege Oltingen — Skilift/Pisten-Status (skiriege-oltingen.ch)",
+  "notes": "OSM relation/9244610 = Schafmatt (Tellerlift). Startseite: <h3>Liftbetrieb (Tellerlift): <strong>geschlossen</strong></h3> und <p>Piste Bärenacher: <strong>geschlossen</strong></p>. rows per :-soup-contains; Name per Regex bis zum Doppelpunkt; Status = strong-Text. skip schuetzt vor 'Pistenzustand: –'."
+}

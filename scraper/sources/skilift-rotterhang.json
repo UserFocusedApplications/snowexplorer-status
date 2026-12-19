@@ -1,0 +1,39 @@
+{
+  "id": "skilift-rotterhang",
+  "name": "Skilift am Rotterhang",
+  "scope": "Skilift am Rotterhang",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1469564315"
+  ],
+  "url": "https://skilift-rotterhang.de/oeffnungszeiten/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "span.skilift-sl__item.is-closed, span.skilift-sl__item.is-open",
+      "name": [
+        "span:last-of-type",
+        "text",
+        "^([A-Za-zÄÖÜäöü]+)"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "is-open"
+      ],
+      "closed": [
+        "is-closed"
+      ],
+      "skip": "^Alm$"
+    }
+  },
+  "license": "Skilift am Rotterhang — Öffnungszeiten (skilift-rotterhang.de)",
+  "notes": "Die Statusleiste der Seite (span.skilift-sl__item, Klasse is-open/is-closed) traegt 'Lift geschlossen/ooffen', 'Alm geschlossen' und Schneehoehe. rows = Statusobjekte; Name per Regex erster Buchstabenblock (Lift/Alm), Status aus der Klasse; Alm per skip entfernt. OSM way/1469564315."
+}
