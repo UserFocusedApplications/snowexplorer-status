@@ -1,0 +1,40 @@
+{
+  "id": "hofeck",
+  "name": "Skigebiet Hofeck",
+  "scope": "Skigebiet Hofeck — Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1452902418"
+  ],
+  "url": "https://hofeck.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "h2#hofeck-daily-news-heading",
+      "name": [
+        "",
+        "text",
+        "(Skilift)"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "in betrieb",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Skigebiet Hofeck — Tagesmeldung (hofeck.de)",
+  "notes": "Startseite zeigt eine Tagesmeldung: h2#hofeck-daily-news-heading mit Text 'Letzter bestätigter Stand: Skilift geschlossen' bzw. ... geoeffnet; Datum in .hofeck-daily-news-date. rows = dieses h2; Name per Regex (Skilift), Status = Volltext. OSM fuehrt zwei Lifte (Skilift Hofeck 1/2); die Seite meldet sie zusammen als 'Skilift'. 1 Lift im Report."
+}

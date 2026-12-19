@@ -1,0 +1,40 @@
+{
+  "id": "walterswil",
+  "name": "Skilift Walterswil",
+  "scope": "Skilift Walterswil — Walterswil, Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/19405505"
+  ],
+  "url": "https://walterswil-be.ch/skilift/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.entry-content strong:-soup-contains('Skilift ist')",
+      "name": [
+        "",
+        "text",
+        "(Skilift)"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "in betrieb",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Gemeinde Walterswil — Skilift (walterswil-be.ch)",
+  "notes": "WordPress-Seite des Skilifts: erster Absatz im entry-content ist <p><strong>Der Skilift ist geschlossen!</strong></p> (bzw. ... geoeffnet). rows = strong im entry-content, das 'Skilift ist' enthaelt; Name per Regex (Skilift), Status = Volltext. 1 Lift."
+}

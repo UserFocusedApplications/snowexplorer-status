@@ -1,0 +1,38 @@
+{
+  "id": "buron",
+  "name": "Buron",
+  "scope": "Skigebiet Buron — Pfronten, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "relation/10356626"
+  ],
+  "url": "https://www.buron-familienspass.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.attraction-status",
+      "name": [
+        "a.title",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "skip": "^Buron Stadl$|^WoMo"
+    }
+  },
+  "license": "Buron Familienspass — Status (buron-familienspass.de)",
+  "notes": "Startseite: Statuszeilen div.attraction-status mit a.title (Name) und Klasse open/closed. Neben Tallift und Happy Schleppi stehen Buron Stadl und WoMo Stellplatz in derselben Liste - per skip entfernt. Eintraege ohne a.title (leere divs) liefern leeren Namen. 2 Lifte."
+}

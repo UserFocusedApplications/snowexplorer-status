@@ -5,7 +5,8 @@
   "country": "ch",
   "timezone": "Europe/Zurich",
   "osmIDs": [
-    "way/1445265061"
+    "way/1445265061",
+    "relation/19402137"
   ],
   "url": "https://www.skilift-haetzingen.ch",
   "kind": "html",
@@ -35,5 +36,5 @@
     }
   },
   "license": "Skilift Hätzingen / Skiarena Loh (skilift-haetzingen.ch)",
-  "notes": "Wix-Seite: im header zwei h2-Statuszeilen ('SKistübli offen gemäss Öffnungszeiten', 'Skilift geschlossen'). rows per :-soup-contains('Skilift'); Name per Regex bis zum Statuswort (Skilift), Status = Volltext. checkt nur den einen Lift."
+  "notes": "Wix-Seite: im header zwei h2-Statuszeilen ('SKistübli offen gemäss Öffnungszeiten', 'Skilift geschlossen'). rows per :-soup-contains('Skilift'); Name per Regex bis zum Statuswort (Skilift), Status = Volltext. checkt nur den einen Lift. OSM fuehrt das Gebiet doppelt (way/1445265061 Skiarena Loh, relation/19402137 Haetzingen) - beide IDs in osmIDs."
 }
