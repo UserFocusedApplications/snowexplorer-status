@@ -1,0 +1,41 @@
+{
+  "id": "mont-edouard",
+  "name": "Station de ski Mont-Édouard",
+  "scope": "Mont-Édouard — L'Anse-Saint-Jean, Québec, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "relation/10672845"
+  ],
+  "url": "https://www.montedouard.com/fr/conditions-de-montagne",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr-CA,fr;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.sqs-html-content",
+      "name": [
+        "h3",
+        "text"
+      ],
+      "status": [
+        "p",
+        "text"
+      ],
+      "open": [
+        "ouvert",
+        "ouverte"
+      ],
+      "closed": [
+        "fermé- ouverture à venir",
+        "fermé - ouverture à venir",
+        "fermé"
+      ],
+      "skip": "^(?!Remontée|Tapis)"
+    }
+  },
+  "license": "Mont-Édouard — Conditions de montagne (montedouard.com)",
+  "notes": "Squarespace; Bloecke div.sqs-html-content mit h3 (Name) und p (Status): 'Remontée A - Sommet' + 'FERMÉ- OUVERTURE À VENIR' (closed-Phrase als laengster Treffer), 'Tapis magique' + 'FERMÉ - OUVERTURE À VENIR', 'Remontée Chlorophylle (B)' + 'DU 19 DÉCEMBRE AU 3 JANVIER 9H À 15H30' (unknown). skip behaelt nur Bloecke, deren h3 mit Remontée oder Tapis beginnt (die Seite hat auch Footer-Bloecke mit h3: INFO MONTAGNE, EXPLORER, SKIER ...). 3 Lifte."
+}

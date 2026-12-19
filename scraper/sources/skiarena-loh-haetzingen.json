@@ -1,0 +1,39 @@
+{
+  "id": "skiarena-loh-haetzingen",
+  "name": "Skiarena Loh Hätzingen",
+  "scope": "Skilift Hätzingen — Glarus Süd, Glarus, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1445265061"
+  ],
+  "url": "https://www.skilift-haetzingen.ch",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "h2:-soup-contains('Skilift')",
+      "name": [
+        "",
+        "text",
+        "^(.+?) (?:geschlossen|geöffnet|offen)"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Skilift Hätzingen / Skiarena Loh (skilift-haetzingen.ch)",
+  "notes": "Wix-Seite: im header zwei h2-Statuszeilen ('SKistübli offen gemäss Öffnungszeiten', 'Skilift geschlossen'). rows per :-soup-contains('Skilift'); Name per Regex bis zum Statuswort (Skilift), Status = Volltext. checkt nur den einen Lift."
+}

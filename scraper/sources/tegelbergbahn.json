@@ -1,0 +1,38 @@
+{
+  "id": "tegelbergbahn",
+  "name": "Tegelbergbahn",
+  "scope": "Tegelbergbahn — Schwangau, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "relation/19420827"
+  ],
+  "url": "https://www.tegelbergbahn.de/de",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": ".tracks-column-item",
+      "name": [
+        "strong",
+        "text"
+      ],
+      "status": [
+        "",
+        "@class"
+      ],
+      "open": [
+        "green"
+      ],
+      "closed": [
+        "red"
+      ],
+      "skip": "^Klettersteig"
+    }
+  },
+  "license": "Tegelbergbahn — Welche Bahnen sind heute geöffnet (tegelbergbahn.de)",
+  "notes": "Der Block 'Welche Bahnen sind heute geöffnet?' listet div.tracks-column-item: Klasse column-item green (geoeffnet) oder red (geschlossen); Name im strong ('Tegelbergbahn'), Text nennt Zeiten. Der zweite Eintrag betrifft Klettersteige (red) und wird per skip entfernt. Status aus der Klasse."
+}
