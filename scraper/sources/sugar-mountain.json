@@ -1,0 +1,35 @@
+{
+  "id": "sugar-mountain",
+  "name": "Sugar Mountain Resort",
+  "scope": "Sugar Mountain, North Carolina, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/529342856"
+  ],
+  "url": "https://skisugar.com/",
+  "kind": "text",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "pattern": "src=\"[^\"]*/(?P<status>Open|Closed)\\.png\"[^>]*/>\\s*(?P<name>Summit Express|Easy Street Express|GW Lift|Big Birch Lift|Oma's Express|Little Gray|Magic Carpet)(?=\\s*<br|\\s*</p>)",
+      "flags": "s",
+      "open": [
+        "Open"
+      ],
+      "closed": [
+        "Closed"
+      ],
+      "expand": {
+        "Easy Street Express": [
+          "Easy Street Lift"
+        ]
+      }
+    }
+  },
+  "license": "Resort's own report (skisugar.com, Day Session Report)",
+  "notes": "Die Startseite führt den 'Day Session Report' als Fließtext: pro Zeile ein Status-Icon (Open.png/Closed.png) gefolgt vom Namen und <br>. kind text läuft mit einem Regex über das rohe HTML, der Icon-Dateiname und den nachfolgenden Namen paarweise liest. Der Namens-Teil ist eine Whitelist der sieben Betreiber-Anlagen, weil die Pisten-Zeilen im selben Block exakt dasselbe Muster haben (Icon + Name + br) und der Lifts-Abschnitt im Text nicht strukturell abgrenzbar ist ('Slopes'-Heading taucht auch in alt-Texten davor auf). Der Lookahead (?=\\s*<br|\\s*</p>) verhindert, dass die Piste 'Magic Carpet Area*' als der Lift 'Magic Carpet' gematcht wird. Statusquelle ist der Dateiname, nicht das alt-Attribut: die GW-Lift-Zeile trägt Closed.png mit alt='Open' (Betreiber-Tippfehler); der Dateiname ist konsistent mit dem angezeigten Bild. OSM führt zwei Lifte, die das Board nicht listet (Handle Tow, Green Lift), und das Board einen Lift ohne OSM-Pendant (Big Birch Lift, bleibt ungematcht im Report). Pisten werden nicht gelesen: dieselbe Fließtextstruktur wie die Lifte, aber ohne stabile Namensliste — eine Pisten-Regel würde die Liftzeilen mitmatchen, und die Engine kennt kein skip unter kind text. Tagesskigebiet, vor Saisonstart/abends alles closed.",
+  "engine_needs": [
+    "text: eine Bereichsgrenze für Abschnitte (z.B. Zeilen nur zwischen den Headings 'Lifts' und 'Slopes') würde die Whitelist ersetzen und das Pistenlesen ermöglichen."
+  ]
+}
