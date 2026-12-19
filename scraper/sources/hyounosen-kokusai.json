@@ -1,0 +1,42 @@
+{
+  "id": "hyounosen-kokusai",
+  "name": "氷ノ山国際スキー場",
+  "scope": "Hyogo/Tottori, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/1220420792"
+  ],
+  "url": "https://www.hyounosen.jp/condition/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "h2:-soup-contains('リフト運行状況') + div.content_inner table tr",
+      "name": [
+        "th",
+        "text",
+        "^(.+?)（"
+      ],
+      "status": [
+        "td:nth-child(3)",
+        "text"
+      ],
+      "open": [
+        "○"
+      ],
+      "closed": [
+        "×"
+      ],
+      "skip": "リフト名",
+      "expand": {
+        "ビギナーリフト": [
+          "新ビギナーリフト"
+        ]
+      }
+    }
+  },
+  "license": "Resort's own report (hyounosen.jp/condition)",
+  "notes": "Die Condition-Seite führt h2 'リフト運行状況' direkt gefolgt von div.content_inner mit table.table_basic (リフト名/運行時間/運行可否/お知らせ). Der Status ist ein Symbol in td:nth-child(3): ○ = 運行中, × = 運休. Der Name-Regex schneidet den Typ in Vollbreite-Klammern ab ('ビギナーリフト（ペア）' → 'ビギナーリフト'). OSM nennt den Lift '新ビギナーリフト' (umbenannt) — expand mappt. Die zweite table.table_basic der Seite (Pisten) wird durch den h2+-Selektor nicht getroffen. Saisonstart ~19.12., aktuell alles ×. zero_open_ok: Tagesskigebiet.",
+  "engine_needs": []
+}
