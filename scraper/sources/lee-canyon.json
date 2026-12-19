@@ -1,0 +1,38 @@
+{
+  "id": "lee-canyon",
+  "name": "Lee Canyon",
+  "scope": "Las Vegas, Nevada, USA",
+  "country": "us",
+  "timezone": "America/Los_Angeles",
+  "osmIDs": [
+    "way/1257430570"
+  ],
+  "url": "https://www.leecanyonlv.com/weather/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "ul.m-lifts-list li[class*='m-lift-status']",
+      "name": [
+        "h3.m-lift-header",
+        "text",
+        "^(.+?)\\s*(?:\\(|Coming Soon|$)"
+      ],
+      "status_attr": "class",
+      "open": [
+        "m-lift-status-open"
+      ],
+      "closed": [
+        "m-lift-status-closed"
+      ],
+      "expand": {
+        "Alpenglow Surface Lift": [
+          "Alpenglow"
+        ]
+      }
+    }
+  },
+  "license": "Resort's own report (leecanyonlv.com/weather)",
+  "notes": "Die Weather-Seite listet unter 'Lifts' ein ul.m-lifts-list mit einem li pro Anlage; der Status steckt direkt in der li-Klasse (m-lift-status-open/closed), der Name im h3.m-lift-header. Der Name-Regex schneidet Zusätze ab: 'Sherwood (Temporarily down for maintenance, reopening TBD)' → 'Sherwood', 'Chipmunk Express Coming Soon' → 'Chipmunk Express'. OSM führt 'Snow Tubing', das die Seite nicht als Liftzeile listet; 'Wild West Bowl' (neue Sesselbahn) und 'Chipmunk Express' (coming soon) haben kein OSM-Pendant und bleiben ungematcht im Report. Betreiber markiert 'Coming Soon' als closed — korrekt als nicht fahrbar. Tagesskigebiet.",
+  "engine_needs": []
+}
