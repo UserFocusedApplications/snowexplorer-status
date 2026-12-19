@@ -1,0 +1,39 @@
+{
+  "id": "gurnigelbad",
+  "name": "Skilift Gurnigelbad",
+  "scope": "Skilift Gurnigel-Bad — Gurnigel, Rüschegg, Bern, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "way/1445288682"
+  ],
+  "url": "https://www.skilift-gurnigelbad.ch/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "html",
+      "name": [
+        "title",
+        "text",
+        "(Skilift Gurnigelbad)"
+      ],
+      "status": [
+        "h1",
+        "text"
+      ],
+      "open": [
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Skilift Gurnigelbad (skilift-gurnigelbad.ch)",
+  "notes": "Jimdo-Seite: der Betriebsstatus steht als einzige h1 im Inhalt ('Geschlossen' / 'Offen'), der Seitentitel lautet '<Status> - Skilift Gurnigelbad'. rows=html (eine Zeile), Name per Regex aus dem <title>, Status = h1-Text. 1 Lift."
+}

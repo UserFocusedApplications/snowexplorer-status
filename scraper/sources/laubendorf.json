@@ -1,0 +1,39 @@
+{
+  "id": "laubendorf",
+  "name": "Skilift Laubendorf",
+  "scope": "Sportfreunde Laubendorf — Laubendorf, Bayern, Deutschland",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1466273091"
+  ],
+  "url": "https://www.sf-laubendorf.de/skilift-geoeffent/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-DE,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "h1.entry-title",
+      "name": [
+        "",
+        "text",
+        "^(.+?) (?:geöffnet|geschlossen)"
+      ],
+      "status": [
+        "",
+        "text"
+      ],
+      "open": [
+        "geöffnet"
+      ],
+      "closed": [
+        "geschlossen"
+      ],
+      "skip": "^(?!Skilift)"
+    }
+  },
+  "license": "Sportfreunde Laubendorf e. V. — Skilift-Status (sf-laubendorf.de)",
+  "notes": "WordPress: der Beitrag /skilift-geoeffent/ traegt den Status in der Ueberschrift h1.entry-title ('Skilift geöffnet'). Achtung: Die Startseite listet andere Beitraege - die Quelle muss die Beitrags-URL sein. skip behaelt nur Titel, die mit Skilift beginnen. Der Beitrag wird offenbar bei Statuswechsel geaendert."
+}

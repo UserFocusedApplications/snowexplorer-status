@@ -1,0 +1,41 @@
+{
+  "id": "krinau",
+  "name": "Skilift Krinau",
+  "scope": "Skilift Krinau — Krinau, Kanton St. Gallen, Schweiz",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/9259670"
+  ],
+  "url": "https://krinau.ch/skilift/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de-CH,de;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "body",
+      "name": [
+        "strong:-soup-contains('Skilift')",
+        "text",
+        "(Skilift)"
+      ],
+      "status": [
+        "strong:-soup-contains('Skilift')",
+        "text"
+      ],
+      "open": [
+        "in betrieb",
+        "geöffnet",
+        "offen"
+      ],
+      "closed": [
+        "nicht in betrieb",
+        "geschlossen"
+      ]
+    }
+  },
+  "license": "Gemeinde Krinau — Skilift (krinau.ch)",
+  "notes": "krinau.ch/skilift: Status im ersten strong des Inhalts ('Skilift nicht in Betrieb' bzw. 'Skilift in Betrieb'), darunter Betriebszeiten-Tabellen. Name per Regex (Skilift), Status Volltext; closed-Phrase 'nicht in betrieb' ist laenger als 'in betrieb'. Die Seite enthaelt denselben strong-Status mehrfach (responsive Kopien) - deshalb rows=body (eine Zeile) und der erste Status-strong per :-soup-contains."
+}
