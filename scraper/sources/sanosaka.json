@@ -1,0 +1,81 @@
+{
+  "id": "sanosaka",
+  "name": "白馬さのさか",
+  "scope": "Nagano, Japan",
+  "country": "jp",
+  "timezone": "Asia/Tokyo",
+  "osmIDs": [
+    "way/936978931"
+  ],
+  "url": "https://sanosaka.jp/",
+  "kind": "html",
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "table.item_table tr",
+      "context": {
+        "within": "div.item",
+        "contains": "リフト運行情報"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text",
+        "^(第[0-9].*リフト)"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "営業中",
+        "運行中"
+      ],
+      "closed": [
+        "運休中",
+        "営業終了"
+      ],
+      "skip": "リフト名",
+      "expand": {
+        "第2クワッドリフト": [
+          "第２クワッド"
+        ],
+        "第3クワッドリフト": [
+          "第３クワッド"
+        ],
+        "第5ペアリフト": [
+          "第５ペア"
+        ],
+        "第6ペアリフト": [
+          "第６ペア"
+        ]
+      }
+    },
+    "pistes": {
+      "rows": "table.item_table tr",
+      "context": {
+        "within": "div.item",
+        "contains": "コース営業状況"
+      },
+      "name": [
+        "td:nth-child(1)",
+        "text"
+      ],
+      "status": [
+        "td:nth-child(2)",
+        "text"
+      ],
+      "open": [
+        "営業中"
+      ],
+      "closed": [
+        "本日営業終了",
+        "営業終了",
+        "運休中"
+      ],
+      "skip": "コース名"
+    }
+  },
+  "license": "Resort's own report (sanosaka.jp)",
+  "notes": "Die Startseite führt zwei Tabellen: 'リフト運行情報' (Lifte: リフト名/運行状況/営業時間/備考) und 'コース営業状況' (Pisten: コース名/コース状況/備考). Beide sind table.item_table in einem div.item, dessen Text die jeweilige h3-Überschrift enthält — getrennt über den context-Filter (in_section klettert vom tr zum div.item). Der Lift-Name-Regex '^(第[0-9].*リフト)' lässt nur echte Liftzeilen durch (Pistenzeilen wie パラダイスダウンヒル matchen nicht); der Pisten-Regex braucht das nicht, weil der Kontext die Tabelle trennt. Board-Namen nutzen Halbbreite-Ziffern, OSM Vollbreite — expand mappt 第2クワッドリフト→第２クワッド usw. Saisonstart ~20.12.: alles 運休中 (closed), Pisten '本日営業終了' (closed). Offene Werte sind aus der Vorlage '営業中/運行中' — falls das Board andere Wörter nutzt, unknown. zero_open_ok: Tagesskigebiet.",
+  "engine_needs": []
+}
