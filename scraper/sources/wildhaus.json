@@ -1,0 +1,43 @@
+{
+  "id": "wildhaus",
+  "name": "Wildhaus",
+  "scope": "Wildhaus — Obertoggenburg, St. Gallen, Schweiz (Bergbahnen Wildhaus AG: Oberdorf, Gamsalp, Gamserrugg)",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/12018854",
+    "way/1449877151"
+  ],
+  "url": "https://infosnow.ch/~apgmontagne/?type=ajax&tab=web-js&lang=de&id=76&saison=1",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Anlagen"
+      },
+      "name": ["div.isTxt", "text", "^[^•]+•\\s*(.+)$"],
+      "status": ["img.isIco", "@alt"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"]
+    },
+    "pistes": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Pisten"
+      },
+      "name": ["div.isTxt", "text", "^[^•]+•\\s*(.+)$"],
+      "status": ["img.isIco", "@alt"],
+      "open": ["offen"],
+      "closed": ["geschlossen", "ausser Betrieb"]
+    }
+  },
+  "license": "Bergbahnen Wildhaus AG — Live-Status über infosnow.ch (Widget auf wildhaus.ch eingebettet)",
+  "notes": "OSM relation/12018854 ist das Skigebiet Wildhaus (9 Liftobjekte, u. a. Sesselbahn Wildhaus-Oberdorf, Gamsalpbahn, Skilift Oberdorf, Gamserrugg, Freienalpbahn, Babylift Oberdorf), way/1449877151 ist der namensgleiche leere Zweiteintrag im Bundle. Die Betreiberseite wildhaus.ch bettet das infosnow-Board als iframe (id=76) ein; die iframe-Seite lädt ihren Inhalt per Ajax nach (?type=ajax&tab=web-js&id=76&saison=1). Das Ajax-HTML hat Abschnitte (div.isH1: 'Anlagen (6/6 offen)', 'Pisten (10/22 offen)', 'Funparks', 'Gastronomie' …) mit div.isRec-Zeilen; Status steht im alt/title des ersten img.isIco (offen/geschlossen/ausser Betrieb), Name in div.isTxt ('A • Oberdorfbahn'). Gelesen werden Anlagen (6 Lifte) und Pisten (22 Zeilen). Board-Namen weichen teils von OSM ab ('Oberdorfbahn' vs 'Sesselbahn Wildhaus-Oberdorf', 'Gamserrugglift' vs 'Gamserrugg', 'Oberdorflift' vs 'Skilift Oberdorf', 'Zauberteppich Oberdorf' vs 'Babylift Oberdorf') — Namensüberdeckung über das gemeinsame Token, keine erfundenen Zeilen. zero_open_ok, weil das Board nachts alles auf geschlossen dreht."
+}

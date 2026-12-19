@@ -1,0 +1,67 @@
+{
+  "id": "cos-szczyrk",
+  "name": "COS Szczyrk",
+  "scope": "Szczyrk — Beskid Śląski, Schlesien, Polen (COS Ośrodek Narciarski Skrzyczne)",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "relation/20372636",
+    "way/329357091"
+  ],
+  "url": "https://api.skiportal.bergregions.pl/api/external/v1/widgets/698c54452b67471c2b70c9f2",
+  "kind": "json",
+  "headers": {
+    "Accept-Language": "pl,en;q=0.8",
+    "Origin": "https://widget.skiportal.bergregions.pl"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "root": "lifts",
+      "name": "name",
+      "status": "status",
+      "kind": "liftType",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "skip": "Zjeżdżalnia",
+      "expand": {
+        "B3 Szczyrk-Jaworzyna (4os.)": [
+          "B3"
+        ],
+        "B4 Jaworzyna-Skrzyczne kolej (4os.)": [
+          "B4"
+        ],
+        "B6 Doliny-Skrzyczne kolej (6os.)": [
+          "B6"
+        ],
+        "C 10 Doliny orczyk-talerzyk (1os.)": [
+          "C10"
+        ],
+        "C 11 Jaworzyna wyciąg orczykowy (2 os)": [
+          "C11"
+        ],
+        "C12 Jaworzyna II taśma": [
+          "C12"
+        ]
+      }
+    },
+    "pistes": {
+      "root": "runs",
+      "name": "name",
+      "status": "state",
+      "kind": "category",
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ]
+    }
+  },
+  "license": "COS Szczyrk — SKIPORTAL-Widget (api.skiportal.bergregions.pl), eingebettet auf skrzyczne.cos.pl",
+  "notes": "OSM relation/20372636 ist 'COS Szczyrk' (9 Liftobjekte), way/329357091 der namensgleiche zweite Bundle-Eintrag (4 Lifte). skrzyczne.cos.pl bettet einen SKIPORTAL-Widget-iframe ein (widget.skiportal.bergregions.pl/?id=698c54452b67471c2b70c9f2); der Vue-Widget lädt sein JSON von api.skiportal.bergregions.pl/api/external/v1/widgets/<id> (das ist das eigene Status-System des Betreibers, kein Aggregator). Antwort: lifts[13] mit name/status (OPEN/CLOSED)/liftType, runs[26] mit name/state (OPEN/CLOSED)/category, plus announcement. 'Zjeżdżalnia grawitacyjna' (Gravitations-Rutsche) steht in lifts und wird per skip entfernt. Board-Namen tragen Typ-Praefixe ('B3 Szczyrk-Jaworzyna (4os.)'), OSM fuehrt Kurzcodes wie B3/B4/B6/C10/C11/C12 — Token-Überdeckung greift fuer die Kurzcodes. Announcement am 19.12.2026: 'Z powodu silnego wiatru koleje B3 i B4 są nieczynne' (Wind). zero_open_ok, weil das Board nachts/ausserhalb der Saison alles auf CLOSED dreht."
+}

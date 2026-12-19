@@ -1,0 +1,68 @@
+{
+  "id": "hoch-ybrig",
+  "name": "Hoch-Ybrig",
+  "scope": "Hoch-Ybrig — Unteriberg/Oberiberg, Schwyz, Schweiz (Weglosen, Sternen, Laucheren, Hesisbol, Spirstock)",
+  "country": "ch",
+  "timezone": "Europe/Zurich",
+  "osmIDs": [
+    "relation/8033576",
+    "way/601136474"
+  ],
+  "url": "https://infosnow.ch/~apgmontagne/?type=ajax&tab=web-js&lang=de&id=75&saison=1",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Anlagen"
+      },
+      "name": [
+        "div.isTxt",
+        "text",
+        "^(?:[^•]+•\\s*)?(.+)$"
+      ],
+      "status": [
+        "img.isIco",
+        "@alt"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb"
+      ]
+    },
+    "pistes": {
+      "rows": "div.isRec",
+      "context": {
+        "selector": "div.isH1",
+        "contains": "Pisten"
+      },
+      "name": [
+        "div.isTxt",
+        "text",
+        "^(?:[^•]+•\\s*)?(.+)$"
+      ],
+      "status": [
+        "img.isIco",
+        "@alt"
+      ],
+      "open": [
+        "offen"
+      ],
+      "closed": [
+        "geschlossen",
+        "ausser Betrieb"
+      ],
+      "skip": "Schlitten|Schlittel"
+    }
+  },
+  "license": "Hoch-Ybrig — Live-Status über infosnow.ch (Widget auf hoch-ybrig.ch eingebettet)",
+  "notes": "OSM relation/8033576 = Hoch-Ybrig (9 Liftobjekte), way/601136474 der namensgleiche zweite Bundle-Eintrag (3 Lifte). hoch-ybrig.ch bettet infosnow.ch id=75 als iframe ein; per Ajax (?type=ajax&tab=web-js&id=75&saison=1) liefert infosnow das Board mit Abschnitten als div.isH1 ('Anlagen (11/13 offen)', 'Pisten (12/22 offen)' …) und div.isRec-Zeilen. Status im alt des ersten img.isIco (offen/geschlossen), Name in div.isTxt ('A • Weglosen-Seebli'). Gelesen: 13 Anlagen und 22 Pisten. Board-Namen ('A • Weglosen-Seebli', 'C • Hesisbol', 'G • Laucheren') matchen die OSM-Namen ('TRI-Line Weglosen-Seebli', 'Sesselbahn Hesisbol', 'Sesselbahn Laucheren') über Wortüberlappung. zero_open_ok."
+}

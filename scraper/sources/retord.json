@@ -1,0 +1,28 @@
+{
+  "id": "retord",
+  "name": "Plateau de Retord",
+  "scope": "Plateau de Retord — Haut-Bugey / Pays Bellegardien, Ain, Frankreich (Nordisches und alpines Skigebiet: Les Plans d'Hotonnes, Hauteville, Le Clafond)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/9227575"
+  ],
+  "url": "https://www.plateauderetord.fr/fr/infos-pratiques/live",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.7"
+  },
+  "zero_open_ok": true,
+  "allow_no_lifts": true,
+  "extract": {
+    "pistes": {
+      "rows": "div.live__opening",
+      "name": ["p.font-size-smaller", "text"],
+      "status": ["div.opening__status", "text"],
+      "open": ["ouvert"],
+      "closed": ["fermé"]
+    }
+  },
+  "license": "Plateau de Retord — 'Conditions en direct / Ouverture des pistes' (plateauderetord.fr)",
+  "notes": "OSM relation/9227575 = Plateau de Retord (9 Liftobjekte, u. a. Bordet 1/2, Tours, La Culaz, Chèvre 1/2, Cabri 1/2, Bulloz). Die Live-Seite plateauderetord.fr/fr/infos-pratiques/live führt unter 'Ouvertures et bulletin des pistes' 35 div.live__opening-Karten mit div.opening__status (Fermé/Ouvert) und Namen (p.font-size-smaller, mit Farb-/Nummernsuffix z. B. 'Les Tours (A2-verte)'). Die Liste mischt alpine Pisten (A-Nummern), Nordloipen (N-Nummern), Verbindungen und Rodelpisten — genau das, was der Betreiber als 'pistes' veröffentlicht; ein Liftstatus ist auf der Seite nicht vorhanden (kein 'remontée' im HTML), daher allow_no_lifts und nur Pisten. Am 19.12.2026: 35 Zeilen, alle Fermé (Saison noch nicht offen; Banner: 'la date d'ouverture est reportée'). zero_open_ok."
+}

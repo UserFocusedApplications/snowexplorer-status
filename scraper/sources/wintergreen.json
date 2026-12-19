@@ -1,0 +1,31 @@
+{
+  "id": "wintergreen",
+  "name": "Wintergreen Ski Resort",
+  "scope": "Wintergreen Resort, Blue Ridge Mountains, Virginia, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": [
+    "way/1023791593"
+  ],
+  "url": "https://www.wintergreenresort.com/mountain-report-cams/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "div.table-shadow tbody tr",
+      "context": {
+        "selector": "h3",
+        "contains": "Lifts"
+      },
+      "name": ["td:nth-of-type(1)", "text"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "open": ["open"],
+      "closed": ["closed"]
+    }
+  },
+  "license": "Wintergreen Resort — Mountain Report (wintergreenresort.com)",
+  "notes": "OSM way/1023791593 = Wintergreen Ski Resort (Virginia). Die Mountain-Report-Seite hat eine Lifttabelle (h3 'Lifts', div.table-shadow table.table, tbody) mit Spalten Lift Name / Occupancy / Status / Hours of Operation; Status ist Text 'open'/'closed' in td:nth-of-type(3) (Klasse open/closed dazu). 6 Zeilen: Big Acorn, Potato Patch, Blue Ridge Express, Loggers Alley, Highlands, Teaching Conveyor. OSM: Highlands Express, Blue Ridge Express, Big Acorn, Loggers Alley, Treehouse Carpet, The Plunge, Potato Patch + 2x Unnamed lift — Board 'Highlands' matcht Highlands Express über Token, 'Teaching Conveyor' hat keinen OSM-Partner. Pisten-Tabellen haben in der Nebensaison leere Statuszellen und werden nicht gelesen. zero_open_ok, weil die Mesa nach Betriebsschluss alles auf closed setzt."
+}
