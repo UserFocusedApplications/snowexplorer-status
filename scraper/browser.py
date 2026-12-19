@@ -42,7 +42,15 @@ def _browser():
         ) from error
     if _PLAYWRIGHT is None:
         _PLAYWRIGHT = sync_playwright().start()
-    _BROWSER = _PLAYWRIGHT.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+    _BROWSER = _PLAYWRIGHT.chromium.launch(
+        args=[
+            "--disable-blink-features=AutomationControlled",
+            # The GitHub runner gives Chromium a tiny /dev/shm; pages with heavy canvases
+            # (map-heavy resort boards) crash the renderer with 'Target crashed' there.
+            "--disable-dev-shm-usage",
+            "--disable-gpu",
+        ]
+    )
     return _BROWSER
 
 
@@ -55,21 +63,26 @@ def render(url: str, wait_for: str | None = None, timeout_ms: int = 45000, scrol
     from playwright.sync_api import TimeoutError as PlaywrightTimeout
     from playwright.sync_api import Error as PlaywrightError
 
-    for attempt in (1, 2):
-        try:
-            return _render_once(url, wait_for, timeout_ms, scroll)
-        except PlaywrightError as error:
-            # 'Target crashed' means the shared Chromium renderer died (seen on the runner after
-            # ~15 sources: the browser survives most pages, then one page kills the renderer).
-            # Restart the shared browser and give the page one fresh attempt before failing.
-            # Timeouts are left alone: a restart does not make a hanging page load, and the caller
-            # already treats them as a per-source failure it can retry.
-            if isinstance(error, PlaywrightTimeout):
+    try:
+        for attempt in (1, 2):
+            try:
+                return _render_once(url, wait_for, timeout_ms, scroll)
+            except PlaywrightError as error:
+                # 'Target crashed' means the shared Chromium renderer died (seen on the runner after
+                # ~15 sources: the browser survives most pages, then one page kills the renderer).
+                # Restart the shared browser and give the page one fresh attempt before failing.
+                # Timeouts are left alone: a restart does not make a hanging page load.
+                if isinstance(error, PlaywrightTimeout):
+                    raise
+                if attempt == 1:
+                    _restart_browser()
+                    continue
                 raise
-            if attempt == 1:
-                _restart_browser()
-                continue
-            raise
+    except PlaywrightError as error:
+        # Playwright's exceptions do not inherit from the builtins build.py catches per source
+        # (TimeoutError, RuntimeError, …), so without this conversion a single dead page kills the
+        # whole job instead of being counted as one FAIL. Convert and let the caller decide.
+        raise RuntimeError(f"render failed: {error}") from error
 
     # Unreachable: the loop returns or raises.
     raise RuntimeError("render did not return")
