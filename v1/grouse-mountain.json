@@ -11,8 +11,8 @@
   "timezone": "America/Vancouver",
   "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T09:41:01+00:00",
-  "validUntil": "2026-12-27T09:41:01+00:00",
+  "fetchedAt": "2026-12-20T13:26:59+00:00",
+  "validUntil": "2026-12-27T13:26:59+00:00",
   "source": {
     "name": "Grouse Mountain",
     "url": "https://www.grousemountain.com/current_conditions",
@@ -20,9 +20,9 @@
     "license": "Current Conditions, Grouse Mountain (Betreiberbericht)"
   },
   "counts": {
-    "open": 3,
+    "open": 0,
     "closed": 3,
-    "unknown": 0,
+    "unknown": 3,
     "total": 6
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "grouse-mountain-1",
       "name": "Peak Chair",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "grouse-mountain-2",
       "name": "Screaming Eagle Chair",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "grouse-mountain-3",
       "name": "Greenway Chair",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -322,6 +322,6 @@
     }
   ],
   "snow": {
-    "newCm": 5
+    "newCm": 9
   }
 }

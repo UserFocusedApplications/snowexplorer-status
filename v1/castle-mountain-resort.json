@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Edmonton",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T13:26:59+00:00",
+  "validUntil": "2026-12-27T13:26:59+00:00",
   "source": {
     "name": "Castle Mountain Resort",
     "url": "https://www.skicastle.ca/snowreport/",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 7,
-    "unknown": 0,
+    "closed": 1,
+    "unknown": 6,
     "total": 7
   },
   "lifts": [
     {
       "id": "castle-mountain-resort-0",
       "name": "Green Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "castle-mountain-resort-1",
       "name": "Buckaroo Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "castle-mountain-resort-2",
       "name": "Huckleberry Triple Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "castle-mountain-resort-3",
       "name": "Stagecoach Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "castle-mountain-resort-4",
       "name": "Sundance Triple Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,15 +77,15 @@
     {
       "id": "castle-mountain-resort-6",
       "name": "Tamarack Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 18,
-    "closed": 101,
+    "open": 84,
+    "closed": 35,
     "unknown": 0,
     "total": 119
   },
@@ -220,35 +220,35 @@
       "id": "castle-mountain-resort-p18",
       "name": "Buffalo Flats",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p19",
       "name": "Round-Up Traverse",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p20",
       "name": "Stagecoach Alley",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p21",
       "name": "Tumbleweed",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p22",
       "name": "Almost Perfect",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -262,21 +262,21 @@
       "id": "castle-mountain-resort-p24",
       "name": "Outrider",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p25",
       "name": "Pony Express",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p26",
       "name": "Sidewinder",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -290,21 +290,21 @@
       "id": "castle-mountain-resort-p28",
       "name": "Ambush Glades",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p29",
       "name": "Ghost Rider Glades",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p30",
       "name": "Quick Draw",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -318,140 +318,140 @@
       "id": "castle-mountain-resort-p32",
       "name": "Mountainside Road",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p33",
       "name": "Ski-Daddle Trail",
       "kind": "green circle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p34",
       "name": "Boundary Road",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p35",
       "name": "Dirty Dozen",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p36",
       "name": "Giddy Up",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p37",
       "name": "Paradise",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p38",
       "name": "Avenger",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p39",
       "name": "Bears Paw",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p40",
       "name": "Bronco",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p41",
       "name": "Haig Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p42",
       "name": "Hobbit Hollow",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p43",
       "name": "Larch",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p44",
       "name": "Magnificent 7",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p45",
       "name": "Maverick",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p46",
       "name": "Picture Perfect",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p47",
       "name": "Rock It",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p48",
       "name": "Timber Time",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p49",
       "name": "Westcastle",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p50",
       "name": "Whitebark Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p51",
       "name": "Wild West",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -521,7 +521,7 @@
       "id": "castle-mountain-resort-p61",
       "name": "Backwoods",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -556,7 +556,7 @@
       "id": "castle-mountain-resort-p66",
       "name": "Lynx",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -612,7 +612,7 @@
       "id": "castle-mountain-resort-p74",
       "name": "The Q",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -626,14 +626,14 @@
       "id": "castle-mountain-resort-p76",
       "name": "Weasel",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p77",
       "name": "Wolverine",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -654,42 +654,42 @@
       "id": "castle-mountain-resort-p80",
       "name": "Bandito",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p81",
       "name": "Easy Ramp",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p82",
       "name": "Harker’s Highway",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p83",
       "name": "High Noon",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p84",
       "name": "Skyline Traverse North",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p85",
       "name": "South Bowl",
       "kind": "blue square",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -703,28 +703,28 @@
       "id": "castle-mountain-resort-p87",
       "name": "Chinook",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p88",
       "name": "Cinch Sluffs",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p89",
       "name": "Deputy",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p90",
       "name": "Double Exposure",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -745,21 +745,21 @@
       "id": "castle-mountain-resort-p93",
       "name": "Funk's Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p94",
       "name": "Goat Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p95",
       "name": "Goat Run",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -773,56 +773,56 @@
       "id": "castle-mountain-resort-p97",
       "name": "Huckleberry Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p98",
       "name": "Huckleberry Ridge",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p99",
       "name": "100 last Turns",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p100",
       "name": "Chinook Lower",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p101",
       "name": "North Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p102",
       "name": "North Star",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p103",
       "name": "Northern Delight",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p104",
       "name": "Northern Exposure",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -836,28 +836,28 @@
       "id": "castle-mountain-resort-p106",
       "name": "Off Ramp",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p107",
       "name": "Outlaw",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p108",
       "name": "Powder Horns",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p109",
       "name": "Sheriff",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -871,7 +871,7 @@
       "id": "castle-mountain-resort-p111",
       "name": "Showboat",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -899,33 +899,33 @@
       "id": "castle-mountain-resort-p115",
       "name": "Tamarack",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p116",
       "name": "Tamarack Bowl",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p117",
       "name": "Ugly Face",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "castle-mountain-resort-p118",
       "name": "Wammy",
       "kind": "black diamond",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ],
   "snow": {
-    "newCm": 25,
+    "newCm": 24,
     "depthCm": 67
   }
 }

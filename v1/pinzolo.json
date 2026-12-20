@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T09:41:01+00:00",
-  "validUntil": "2026-12-27T09:41:01+00:00",
+  "fetchedAt": "2026-12-20T13:26:59+00:00",
+  "validUntil": "2026-12-27T13:26:59+00:00",
   "source": {
     "name": "Pinzolo",
     "url": "https://www.ski.it/it/live/impianti-aperti",
@@ -20,8 +20,8 @@
     "license": "Resort's own report — Funivie Pinzolo S.p.A. / SkiArea Campiglio Dolomiti di Brenta (ski.it)"
   },
   "counts": {
-    "open": 10,
-    "closed": 5,
+    "open": 11,
+    "closed": 4,
     "unknown": 0,
     "total": 15
   },
@@ -36,6 +36,14 @@
     },
     {
       "id": "pinzolo-1",
+      "name": "Prà Rodont - Doss del Sabion",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Cabinovia"
+    },
+    {
+      "id": "pinzolo-2",
       "name": "Tapis Roulant - Fiocco di neve",
       "status": "open",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": "Tapis roulant"
     },
     {
-      "id": "pinzolo-2",
+      "id": "pinzolo-3",
       "name": "Fossadei - Malga Cioca",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-3",
+      "id": "pinzolo-4",
       "name": "Malga Grual - Doss del Sabion",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-4",
+      "id": "pinzolo-5",
       "name": "Grual - Monte Grual",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-5",
+      "id": "pinzolo-6",
       "name": "Puza dai Fò - Monte Grual",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-6",
+      "id": "pinzolo-7",
       "name": "Tulot - Malga Cioca",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "Cabinovia"
     },
     {
-      "id": "pinzolo-7",
+      "id": "pinzolo-8",
       "name": "Malga Cioca - Zapel",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-8",
+      "id": "pinzolo-9",
       "name": "Grual - Zapel",
       "status": "open",
       "reportedAt": null,
@@ -99,20 +107,12 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-9",
+      "id": "pinzolo-10",
       "name": "Tapis Roulant Biancaneve",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Tapis roulant"
-    },
-    {
-      "id": "pinzolo-10",
-      "name": "Prà Rodont - Doss del Sabion",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Cabinovia"
     },
     {
       "id": "pinzolo-11",
@@ -148,8 +148,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 9,
+    "open": 12,
+    "closed": 10,
     "unknown": 0,
     "total": 22
   },
@@ -233,16 +233,16 @@
     },
     {
       "id": "pinzolo-p11",
-      "name": "Campo primi passi",
-      "kind": "Pista blu",
+      "name": "Cioca 2",
+      "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "pinzolo-p12",
-      "name": "Cioca 2",
-      "kind": "Pista rossa",
-      "status": "open",
+      "name": "Campo primi passi",
+      "kind": "Pista blu",
+      "status": "closed",
       "reportedAt": null
     },
     {
