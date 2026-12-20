@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:32+00:00",
-  "validUntil": "2026-12-26T13:21:32+00:00",
+  "fetchedAt": "2026-12-20T08:00:48+00:00",
+  "validUntil": "2026-12-27T08:00:48+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,9 +21,9 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 3,
-    "closed": 18,
-    "unknown": 0,
+    "open": 0,
+    "closed": 15,
+    "unknown": 6,
     "total": 21
   },
   "lifts": [
@@ -38,7 +38,7 @@
     {
       "id": "okemo-mountain-1",
       "name": "F-10 Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -54,7 +54,7 @@
     {
       "id": "okemo-mountain-3",
       "name": "Snow Star Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -102,7 +102,7 @@
     {
       "id": "okemo-mountain-9",
       "name": "Evergreen Summit Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -110,7 +110,7 @@
     {
       "id": "okemo-mountain-10",
       "name": "Sunburst Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -126,7 +126,7 @@
     {
       "id": "okemo-mountain-12",
       "name": "Glades Peak Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -174,7 +174,7 @@
     {
       "id": "okemo-mountain-18",
       "name": "South Ridge Quad A",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -182,7 +182,7 @@
     {
       "id": "okemo-mountain-19",
       "name": "South Ridge Quad B",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 12,
-    "closed": 118,
+    "open": 19,
+    "closed": 111,
     "unknown": 0,
     "total": 130
   },
@@ -207,14 +207,14 @@
       "id": "okemo-mountain-p0",
       "name": "Fairway",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "okemo-mountain-p1",
       "name": "Galaxy Bowl",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -459,7 +459,7 @@
       "id": "okemo-mountain-p36",
       "name": "Lower Arrow",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -536,7 +536,7 @@
       "id": "okemo-mountain-p47",
       "name": "Double Dipper",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -613,7 +613,7 @@
       "id": "okemo-mountain-p58",
       "name": "Route 103",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -634,14 +634,14 @@
       "id": "okemo-mountain-p61",
       "name": "Upper Arrow",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "okemo-mountain-p62",
       "name": "Upper Sapphire",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
