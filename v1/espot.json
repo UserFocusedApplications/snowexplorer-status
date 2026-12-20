@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-20",
   "operatorUpdatedAt": "2026-12-20T07:35:00Z",
-  "fetchedAt": "2026-12-20T09:41:01+00:00",
-  "validUntil": "2026-12-27T09:41:01+00:00",
+  "fetchedAt": "2026-12-20T13:26:59+00:00",
+  "validUntil": "2026-12-27T13:26:59+00:00",
   "source": {
     "name": "Espot",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
@@ -28,16 +28,16 @@
   "lifts": [
     {
       "id": "espot-0",
-      "name": "Cinta Debutants II",
-      "status": "open",
+      "name": "Cinta Debutants I",
+      "status": "closed",
       "reportedAt": "2026-12-20T07:35:00Z",
       "region": null,
       "liftType": "Cinta transportadora"
     },
     {
       "id": "espot-1",
-      "name": "Cinta Debutants I",
-      "status": "closed",
+      "name": "Cinta Debutants II",
+      "status": "open",
       "reportedAt": "2026-12-20T07:35:00Z",
       "region": null,
       "liftType": "Cinta transportadora"
@@ -68,8 +68,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 20,
+    "open": 5,
+    "closed": 17,
     "unknown": 0,
     "total": 22
   },
@@ -99,14 +99,14 @@
       "id": "espot-p3",
       "name": "Accés cota 2000",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-20T07:35:00Z"
     },
     {
       "id": "espot-p4",
       "name": "Bruseres",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-20T07:35:00Z"
     },
     {
@@ -155,7 +155,7 @@
       "id": "espot-p11",
       "name": "La Solana",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-20T07:35:00Z"
     },
     {
