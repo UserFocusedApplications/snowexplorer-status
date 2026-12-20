@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T09:41:01+00:00",
+  "validUntil": "2026-12-27T09:41:01+00:00",
   "source": {
     "name": "Megève",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
@@ -20,9 +20,9 @@
     "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève"
   },
   "counts": {
-    "open": 19,
+    "open": 18,
     "closed": 11,
-    "unknown": 0,
+    "unknown": 1,
     "total": 30
   },
   "lifts": [
@@ -141,7 +141,7 @@
     {
       "id": "megeve-14",
       "name": "Rochefort",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -268,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 33,
-    "closed": 34,
+    "open": 34,
+    "closed": 33,
     "unknown": 0,
     "total": 67
   },
@@ -642,7 +642,7 @@
       "id": "megeve-p52",
       "name": "BRUYERE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

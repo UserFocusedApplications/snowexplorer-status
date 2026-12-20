@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T09:41:01+00:00",
+  "validUntil": "2026-12-27T09:41:01+00:00",
   "source": {
     "name": "Meiringen - Hasliberg",
     "url": "https://api.siscontrol.ch/api/webreport/meiringen",
@@ -21,8 +21,8 @@
     "license": "Bergbahnen Meiringen - Hasliberg AG — SISControl-Webreport (meiringen-hasliberg.ch)"
   },
   "counts": {
-    "open": 8,
-    "closed": 7,
+    "open": 14,
+    "closed": 1,
     "unknown": 0,
     "total": 15
   },
@@ -54,7 +54,7 @@
     {
       "id": "meiringen-hasliberg-3",
       "name": "Sessellift Hääggen-Glogghüs",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -62,7 +62,7 @@
     {
       "id": "meiringen-hasliberg-4",
       "name": "Sessellift Käserstatt-Hohsträss (Sunne-Express)",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -70,7 +70,7 @@
     {
       "id": "meiringen-hasliberg-5",
       "name": "Skilift Käserstatt-Hohbiel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -94,7 +94,7 @@
     {
       "id": "meiringen-hasliberg-8",
       "name": "Mägisalp – Alpen tower",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -110,7 +110,7 @@
     {
       "id": "meiringen-hasliberg-10",
       "name": "Skilift Seemad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -126,7 +126,7 @@
     {
       "id": "meiringen-hasliberg-12",
       "name": "Skilift Tschuggi",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -149,8 +149,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 7,
-    "closed": 16,
+    "open": 14,
+    "closed": 9,
     "unknown": 0,
     "total": 23
   },
@@ -173,21 +173,21 @@
       "id": "meiringen-hasliberg-p2",
       "name": "Nordpol",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p3",
       "name": "Skirennzentrum",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p4",
       "name": "Tschuggi",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -250,35 +250,35 @@
       "id": "meiringen-hasliberg-p13",
       "name": "Fulenberg",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p14",
       "name": "Ringture",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p15",
       "name": "Hochsträss",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p16",
       "name": "Wurf",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p17",
       "name": "Feldmoos",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -292,7 +292,7 @@
       "id": "meiringen-hasliberg-p19",
       "name": "Älpeli",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

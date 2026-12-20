@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T09:41:01+00:00",
+  "validUntil": "2026-12-27T09:41:01+00:00",
   "source": {
     "name": "Sattel-Hochstuckli",
     "url": "https://www.sattel-hochstuckli.ch/de/live/",
@@ -20,14 +20,22 @@
     "license": "Sattel-Hochstuckli — Betreiberbericht (automatisch erkannte Tabelle)"
   },
   "counts": {
-    "open": 15,
-    "closed": 14,
-    "unknown": 0,
-    "total": 29
+    "open": 13,
+    "closed": 16,
+    "unknown": 1,
+    "total": 30
   },
   "lifts": [
     {
       "id": "sattel-hochstuckli-0",
+      "name": "Schneehöhe 5cm",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sattel-hochstuckli-1",
       "name": "Drehgondelbahn Stuckli Rondo",
       "status": "open",
       "reportedAt": null,
@@ -35,7 +43,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-1",
+      "id": "sattel-hochstuckli-2",
       "name": "Engelstock",
       "status": "closed",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-2",
+      "id": "sattel-hochstuckli-3",
       "name": "Rückführtunnel",
       "status": "closed",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-3",
+      "id": "sattel-hochstuckli-4",
       "name": "Rondos Lern- und Spassland",
       "status": "closed",
       "reportedAt": null,
@@ -59,15 +67,15 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-4",
+      "id": "sattel-hochstuckli-5",
       "name": "Rodelbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-5",
+      "id": "sattel-hochstuckli-6",
       "name": "Trampolinanlage",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-6",
+      "id": "sattel-hochstuckli-7",
       "name": "Indoorspielplatz & Hüpfburgen",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-7",
+      "id": "sattel-hochstuckli-8",
       "name": "Engelstock blau",
       "status": "closed",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-8",
+      "id": "sattel-hochstuckli-9",
       "name": "Engelstock rot",
       "status": "closed",
       "reportedAt": null,
@@ -99,7 +107,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-9",
+      "id": "sattel-hochstuckli-10",
       "name": "Rondos Lern- und Spassland",
       "status": "closed",
       "reportedAt": null,
@@ -107,7 +115,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-10",
+      "id": "sattel-hochstuckli-11",
       "name": "Schlittelpiste Stuckli Alp – Herrenboden",
       "status": "closed",
       "reportedAt": null,
@@ -115,7 +123,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-11",
+      "id": "sattel-hochstuckli-12",
       "name": "Rondos Schlittelpiste Länge ca 200m",
       "status": "closed",
       "reportedAt": null,
@@ -123,7 +131,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-12",
+      "id": "sattel-hochstuckli-13",
       "name": "Schlittelpiste Talabfahrt",
       "status": "closed",
       "reportedAt": null,
@@ -131,7 +139,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-13",
+      "id": "sattel-hochstuckli-14",
       "name": "Hängebrücke \"Skywalk\"",
       "status": "open",
       "reportedAt": null,
@@ -139,16 +147,8 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-14",
-      "name": "Rodelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "sattel-hochstuckli-15",
-      "name": "SchneeschuhRUNDroute",
+      "name": "Rodelbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -156,7 +156,7 @@
     },
     {
       "id": "sattel-hochstuckli-16",
-      "name": "Schneeschuhroute Mostelberg - Biberegg",
+      "name": "SchneeschuhRUNDroute",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -164,7 +164,7 @@
     },
     {
       "id": "sattel-hochstuckli-17",
-      "name": "Schneeschuhroute Herrenboden – Hochstuckli",
+      "name": "Schneeschuhroute Mostelberg - Biberegg",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -172,6 +172,14 @@
     },
     {
       "id": "sattel-hochstuckli-18",
+      "name": "Schneeschuhroute Herrenboden – Hochstuckli",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sattel-hochstuckli-19",
       "name": "BrückenRUNDweg",
       "status": "open",
       "reportedAt": null,
@@ -179,7 +187,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-19",
+      "id": "sattel-hochstuckli-20",
       "name": "RUNDweg Engelstock",
       "status": "open",
       "reportedAt": null,
@@ -187,7 +195,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-20",
+      "id": "sattel-hochstuckli-21",
       "name": "Winterwanderweg Hochstuckli",
       "status": "closed",
       "reportedAt": null,
@@ -195,7 +203,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-21",
+      "id": "sattel-hochstuckli-22",
       "name": "Rondos Rätselpfad",
       "status": "open",
       "reportedAt": null,
@@ -203,7 +211,7 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-22",
+      "id": "sattel-hochstuckli-23",
       "name": "Berggasthaus Herrenboden Mittwoch & Donnerstag Ruhetag / Company Closed on Wednesdays and Thursdays",
       "status": "open",
       "reportedAt": null,
@@ -211,16 +219,8 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-23",
-      "name": "Berggasthaus Mostelberg Täglich geöffnet, - Daily open,",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "sattel-hochstuckli-24",
-      "name": "Blüemlisberg Offen Samstag, Sonntag u. Feiertage 11:00-17:00 Uhr. Hofststübli 24h - Open Saturday, Sunday, and public holidays 11:00 a.m. to 5:00 p.m. Hofststubli open 24h",
+      "name": "Berggasthaus Mostelberg Täglich geöffnet - Daily open",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -228,7 +228,7 @@
     },
     {
       "id": "sattel-hochstuckli-25",
-      "name": "Kiosk Bergstation",
+      "name": "Blüemlisberg Offen Samstag, Sonntag & Feiertage 11-17 Uhr / Hofststübli 7x24h - Open Saturday, Sunday and public holidays 11 a.m. to 5 p.m. / Hofststubli open 7x24h",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -236,7 +236,7 @@
     },
     {
       "id": "sattel-hochstuckli-26",
-      "name": "Mostlers Q-HOF Offen Mittwoch-Sonntag 09:00-17:00 Montag und Dienstag Ruhetag. - Open Wednesday-Sunday 09:00-17:00 Monday and Tuesday are closed.",
+      "name": "Kiosk Bergstation",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -244,6 +244,14 @@
     },
     {
       "id": "sattel-hochstuckli-27",
+      "name": "Mostlers Q-HOF Offen Mittwoch-Sonntag 09-17 Uhr, Montag und Dienstag Ruhetag. - Open Wednesday-Sunday 09 a.m. to 17 p.m., Monday and Tuesday are closed.",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sattel-hochstuckli-28",
       "name": "Rooftop-Bar",
       "status": "closed",
       "reportedAt": null,
@@ -251,8 +259,8 @@
       "liftType": null
     },
     {
-      "id": "sattel-hochstuckli-28",
-      "name": "Stuckli Alp SA & SO Wochenendbetrieb Samstag: 10 -22 Uhr Sonntag: 10 -15.30 Uhr Sat & Sun Weekend Hours Saturday: 10 a.m.–10 p.m. Sunday: 10 a.m.–3:30 p.m.",
+      "id": "sattel-hochstuckli-29",
+      "name": "Stuckli Alp Wochenendbetrieb Samstag 10-22 Uhr und Sonntag 10-15:30 Uhr - Weekend Hours Saturday 10 a.m. to 10 p.m. and Sunday 10 a.m. to 3:30 p.m.",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -268,13 +276,13 @@
   "pistes": [
     {
       "id": "sattel-hochstuckli-p0",
-      "name": "Sattel-Hochstuckli Live | Anlagen, Pisten & Webcams heute Startseite Live Anreise & Parking Tickets Gutscheine FAQ Suchen EN Suchen Erlebnisse Fahrplan & Preise Gasthäuser News Navigation Betriebsstatus, Webcams und Wetteraussichten Geniessen Sie erholsame Stunden in der Natur und an der frischen Luft bei uns auf Sattel-Hochstuckli. Verfolgen Sie jederzeit den aktuellen Betriebsstatus sowie die Wetterlage über unsere Webcams und erhalten Sie wichtige Informationen zu den Öffnungszeiten. Unsere detaillierten Wetteraussichten helfen Ihnen, Ihren Aufenthalt optimal zu planen. Vielen Dank für Ihren Besuch – wir wünschen Ihnen unvergessliche Erlebnisse und erholsame Stunden in den Bergen. Geöffnete Anlagen Öffnungszeiten Drehgondelbahn Interaktive Karte Samstag, 19. Dezember 2026, Zustand: 14:20 Offen In Vorbereitung Geschlossen Schneehöhe 10cm Schneezustand keine Meldung Letzter Schneefall 26.11.2026 Pistenzustand geschlossen Anlagen Drehgondelbahn Sattel - Mostelberg Skilift Engelstock Rückführtunnel Rondos Lern- und Spassland Rodelbahn Trampolinanlage Indoorspielplatz & Hüpfburgen Pisten Engelstock blau Engelstock rot Rondos Lern- und Spassland Schlittelpiste Stuckli Alp – Herrenboden Rondos Schlittelpiste Länge ca 200m Schlittelpiste Talabfahrt Wege Hängebrücke \"Skywalk\" Rodelbahn SchneeschuhRUNDroute Schneeschuhroute Mostelberg - Biberegg Schneeschuhroute Herrenboden – Hochstuckli BrückenRUNDweg RUNDweg Engelstock Winterwanderweg Hochstuckli Rondos Rätselpfad Gasthäuser Berggasthaus Herrenboden Mittwoch & Donnerstag Ruhetag / Company Closed on Wednesdays and Thursdays Berggasthaus Mostelberg Täglich geöffnet, - Daily open, Blüemlisberg Offen Samstag, Sonntag u. Feiertage 11:00-17:00 Uhr. Hofststübli 24h - Open Saturday, Sunday, and public holidays 11:00 a.m. to 5:00 p.m. Hofststubli open 24h Kiosk Bergstation Mostlers Q-HOF Offen Mittwoch-Sonntag 09:00-17:00 Montag und Dienstag Ruhetag. - Open Wednesday-Sunday 09:00-17:00 Monday and Tuesday are closed. Rooftop-Bar Stuckli Alp SA & SO Wochenendbetrieb Samstag: 10 -22 Uhr Sonntag: 10 -15.30 Uhr Sat & Sun Weekend Hours Saturday: 10 a.m.–10 p.m. Sunday: 10 a.m.–3:30 p.m. zum Schnee- & Pistenbericht Webcams 360° Panorama Engelstock Mostelberg – Ägerisee Mostelberg – Hochstuckli Hochstuckli Blüemlisberg Wetteraussichten Heute, 19.12.2026 Vormittag 0 °C Nachmittag 4 °C Niederschlag: 2 l/m² Morgen, 20.12.2026 Vormittag -0 °C Nachmittag 3 °C Niederschlag: 10 l/m² Montag, 21.12.2026 Vormittag -1 °C Nachmittag 1 °C Niederschlag: 5 l/m² Dienstag, 22.12.2026 Vormittag -4 °C Nachmittag 1 °C Niederschlag: 1 l/m² Mittwoch, 23.12.2026 Vormittag -2 °C Nachmittag -0 °C Niederschlag: 2 l/m² Kontakt Sattel-Hochstuckli AG Postfach 36 CH-6417 Sattel Auf Karte anzeigen +41 41 836 80 80 info@sattel-hochstuckli.ch SOS: 041 836 80 85 Informationen Rückmeldeformular Newsletter Über uns Sattel-Hochstuckli AG Aktiengesellschaft Nachhaltigkeit Werbeflächen Freie Stellen Unterstützung & Kooperationen Social Media Facebook Instagram Vimeo TripAdvisor Intranet Datenschutz AGB Impressum © 2026 Sattel-Hochstuckli AG Erlebnisse Fahrplan & Preise Gasthäuser News Live Anreise & Parking Tickets Gutscheine FAQ Suchen EN",
+      "name": "Sattel-Hochstuckli Live | Anlagen, Pisten & Webcams heute Startseite Live Anreise & Parking Tickets Gutscheine FAQ Suchen EN Suchen Erlebnisse Fahrplan & Preise Gasthäuser News Navigation Betriebsstatus, Webcams und Wetteraussichten Geniessen Sie erholsame Stunden in der Natur und an der frischen Luft bei uns auf Sattel-Hochstuckli. Verfolgen Sie jederzeit den aktuellen Betriebsstatus sowie die Wetterlage über unsere Webcams und erhalten Sie wichtige Informationen zu den Öffnungszeiten. Unsere detaillierten Wetteraussichten helfen Ihnen, Ihren Aufenthalt optimal zu planen. Vielen Dank für Ihren Besuch – wir wünschen Ihnen unvergessliche Erlebnisse und erholsame Stunden in den Bergen. Geöffnete Anlagen Öffnungszeiten Drehgondelbahn Interaktive Karte Sonntag, 20. Dezember 2026, Zustand: 11:30 Offen In Vorbereitung Geschlossen Schneehöhe 5cm Schneezustand keine Meldung Letzter Schneefall 26.11.2026 Pistenzustand geschlossen Anlagen Drehgondelbahn Sattel - Mostelberg Skilift Engelstock Rückführtunnel Rondos Lern- und Spassland Rodelbahn Trampolinanlage Indoorspielplatz & Hüpfburgen Pisten Engelstock blau Engelstock rot Rondos Lern- und Spassland Schlittelpiste Stuckli Alp – Herrenboden Rondos Schlittelpiste Länge ca 200m Schlittelpiste Talabfahrt Wege Hängebrücke \"Skywalk\" Rodelbahn SchneeschuhRUNDroute Schneeschuhroute Mostelberg - Biberegg Schneeschuhroute Herrenboden – Hochstuckli BrückenRUNDweg RUNDweg Engelstock Winterwanderweg Hochstuckli Rondos Rätselpfad Gasthäuser Berggasthaus Herrenboden Mittwoch & Donnerstag Ruhetag / Company Closed on Wednesdays and Thursdays Berggasthaus Mostelberg Täglich geöffnet - Daily open Blüemlisberg Offen Samstag, Sonntag & Feiertage 11-17 Uhr / Hofststübli 7x24h - Open Saturday, Sunday and public holidays 11 a.m. to 5 p.m. / Hofststubli open 7x24h Kiosk Bergstation Mostlers Q-HOF Offen Mittwoch-Sonntag 09-17 Uhr, Montag und Dienstag Ruhetag. - Open Wednesday-Sunday 09 a.m. to 17 p.m., Monday and Tuesday are closed. Rooftop-Bar Stuckli Alp Wochenendbetrieb Samstag 10-22 Uhr und Sonntag 10-15:30 Uhr - Weekend Hours Saturday 10 a.m. to 10 p.m. and Sunday 10 a.m. to 3:30 p.m. zum Schnee- & Pistenbericht Webcams 360° Panorama Engelstock Mostelberg – Ägerisee Mostelberg – Hochstuckli Hochstuckli Blüemlisberg Wetteraussichten Heute, 20.12.2026 Vormittag 1 °C Nachmittag 2 °C Niederschlag: 13 l/m² Morgen, 21.12.2026 Vormittag -1 °C Nachmittag 1 °C Niederschlag: 4 l/m² Dienstag, 22.12.2026 Vormittag -5 °C Nachmittag 1 °C Niederschlag: 0 l/m² Mittwoch, 23.12.2026 Vormittag -3 °C Nachmittag 0 °C Niederschlag: 1 l/m² Donnerstag, 24.12.2026 Vormittag -1 °C Nachmittag 3 °C Niederschlag: 7 l/m² Kontakt Sattel-Hochstuckli AG Postfach 36 CH-6417 Sattel Auf Karte anzeigen +41 41 836 80 80 info@sattel-hochstuckli.ch SOS: 041 836 80 85 Informationen Rückmeldeformular Newsletter Über uns Sattel-Hochstuckli AG Aktiengesellschaft Nachhaltigkeit Werbeflächen Freie Stellen Unterstützung & Kooperationen Social Media Facebook Instagram Vimeo TripAdvisor Intranet Datenschutz AGB Impressum © 2026 Sattel-Hochstuckli AG Erlebnisse Fahrplan & Preise Gasthäuser News Live Anreise & Parking Tickets Gutscheine FAQ Suchen EN",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     }
   ],
   "snow": {
-    "depthCm": 10
+    "depthCm": 5
   }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T09:41:01+00:00",
+  "validUntil": "2026-12-27T09:41:01+00:00",
   "source": {
     "name": "Mt Seymour",
     "url": "https://mtseymour.ca/the-mountain/todays-conditions-hours",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 2,
-    "unknown": 2,
+    "closed": 4,
+    "unknown": 0,
     "total": 4
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "mt-seymour-1",
       "name": "Mystery Peak Express",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,15 +53,15 @@
     {
       "id": "mt-seymour-3",
       "name": "Goldie Magic Carpet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 42,
+    "open": 3,
+    "closed": 39,
     "unknown": 0,
     "total": 42
   },
@@ -343,26 +343,26 @@
       "id": "mt-seymour-p39",
       "name": "Flower Basin",
       "kind": "Beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-seymour-p40",
       "name": "Goldie Meadows",
       "kind": "Beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-seymour-p41",
       "name": "Mushroom",
       "kind": "Beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ],
   "snow": {
-    "valleyCm": 45,
-    "mountainCm": 45
+    "valleyCm": 40,
+    "mountainCm": 65
   }
 }
