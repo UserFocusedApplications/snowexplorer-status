@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Toronto",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-20",
   "operatorUpdatedAt": "2026-12-19T07:36:34-05:00",
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-20T09:41:01+00:00",
+  "validUntil": "2026-12-27T09:41:01+00:00",
   "source": {
     "name": "Mont Tremblant Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=4",
@@ -20,19 +20,20 @@
     "license": "Mountain report of Tremblant (mtnpowder widget feed)"
   },
   "counts": {
-    "open": 8,
-    "closed": 7,
-    "unknown": 0,
+    "open": 1,
+    "closed": 6,
+    "unknown": 8,
     "total": 15
   },
   "lifts": [
     {
       "id": "mont-tremblant-resort-0",
       "name": "Télécabine Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "Gondola"
+      "liftType": "Gondola",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-1",
@@ -45,23 +46,25 @@
     {
       "id": "mont-tremblant-resort-2",
       "name": "TGV",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-3",
       "name": "Onésime",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "Magic Carpet"
+      "liftType": "Magic Carpet",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-4",
       "name": "Équilibre I",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
       "liftType": "Magic Carpet"
@@ -85,26 +88,29 @@
     {
       "id": "mont-tremblant-resort-7",
       "name": "Duncan Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-8",
       "name": "Expo Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-9",
       "name": "Lowell Thomas Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-10",
@@ -133,23 +139,25 @@
     {
       "id": "mont-tremblant-resort-13",
       "name": "Casino Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "Gondola"
+      "liftType": "Gondola",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-14",
       "name": "Cabriolet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-19T07:36:34-05:00",
       "region": null,
-      "liftType": "Cabriolet"
+      "liftType": "Cabriolet",
+      "plannedOpen": true
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 120,
+    "open": 18,
+    "closed": 112,
     "unknown": 0,
     "total": 130
   },
@@ -179,7 +187,7 @@
       "id": "mont-tremblant-resort-p3",
       "name": "Bière-en-Bas",
       "kind": "Easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -277,7 +285,7 @@
       "id": "mont-tremblant-resort-p17",
       "name": "Johannsen",
       "kind": "Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -354,7 +362,7 @@
       "id": "mont-tremblant-resort-p28",
       "name": "Nansen Haut",
       "kind": "Easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -382,7 +390,7 @@
       "id": "mont-tremblant-resort-p32",
       "name": "Progression",
       "kind": "Terrain Park",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -403,7 +411,7 @@
       "id": "mont-tremblant-resort-p35",
       "name": "Roy Scott",
       "kind": "Easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -571,7 +579,7 @@
       "id": "mont-tremblant-resort-p59",
       "name": "Détour",
       "kind": "Easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -697,7 +705,7 @@
       "id": "mont-tremblant-resort-p77",
       "name": "Lowell Thomas",
       "kind": "Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
@@ -732,7 +740,7 @@
       "id": "mont-tremblant-resort-p82",
       "name": "Rigodon",
       "kind": "Difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-19T07:36:34-05:00"
     },
     {
