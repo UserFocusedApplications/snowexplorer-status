@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T10:06:47+00:00",
-  "validUntil": "2026-12-28T10:06:47+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Folgarida-Marilleva",
     "url": "https://www.ski.it/it/live/impianti-aperti",
@@ -20,8 +20,8 @@
     "license": "Resort's own report — Funivie Folgarida Marilleva S.p.A. / SkiArea Madonna di Campiglio Pinzolo Folgarida Marilleva (ski.it)"
   },
   "counts": {
-    "open": 21,
-    "closed": 2,
+    "open": 20,
+    "closed": 3,
     "unknown": 0,
     "total": 23
   },
@@ -180,14 +180,6 @@
     },
     {
       "id": "folgarida-marilleva-19",
-      "name": "Doss della Pesa",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia"
-    },
-    {
-      "id": "folgarida-marilleva-20",
       "name": "Biancaneve",
       "status": "open",
       "reportedAt": null,
@@ -195,8 +187,16 @@
       "liftType": "Ski lift"
     },
     {
-      "id": "folgarida-marilleva-21",
+      "id": "folgarida-marilleva-20",
       "name": "Marilleva",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia"
+    },
+    {
+      "id": "folgarida-marilleva-21",
+      "name": "Doss della Pesa",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -212,8 +212,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 34,
-    "closed": 9,
+    "open": 33,
+    "closed": 10,
     "unknown": 0,
     "total": 43
   },
@@ -409,51 +409,51 @@
     },
     {
       "id": "folgarida-marilleva-p27",
-      "name": "Doss della Pesa",
-      "kind": "Pista rossa",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "folgarida-marilleva-p28",
       "name": "Orti",
       "kind": "Pista nera",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "folgarida-marilleva-p29",
+      "id": "folgarida-marilleva-p28",
       "name": "Skiweg Orti",
       "kind": "Pista nera",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "folgarida-marilleva-p30",
+      "id": "folgarida-marilleva-p29",
       "name": "Belvedere",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "folgarida-marilleva-p31",
+      "id": "folgarida-marilleva-p30",
       "name": "Biancaneve",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "folgarida-marilleva-p32",
+      "id": "folgarida-marilleva-p31",
       "name": "Skiweg Albarè",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "folgarida-marilleva-p33",
+      "id": "folgarida-marilleva-p32",
       "name": "Campo Primi Passi",
       "kind": "Pista blu",
       "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "folgarida-marilleva-p33",
+      "name": "Doss della Pesa",
+      "kind": "Pista rossa",
+      "status": "closed",
       "reportedAt": null
     },
     {

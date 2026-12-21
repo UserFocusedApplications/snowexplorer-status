@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T10:06:47+00:00",
-  "validUntil": "2026-12-28T10:06:47+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 26,
-    "closed": 5,
+    "open": 25,
+    "closed": 6,
     "unknown": 0,
     "total": 31
   },
@@ -161,10 +161,12 @@
     {
       "id": "laax-16",
       "name": "Fuorcla-Vorab",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet morgen um 09:15 Uhr",
+      "plannedOpen": true
     },
     {
       "id": "laax-17",
@@ -262,8 +264,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "schlechte Sicht",
-      "plannedOpen": true
+      "statusNote": "schlechte Sicht"
     },
     {
       "id": "laax-29",
@@ -283,8 +284,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 65,
-    "closed": 84,
+    "open": 64,
+    "closed": 85,
     "unknown": 0,
     "total": 149
   },
@@ -328,7 +329,7 @@
       "id": "laax-p5",
       "name": "Muladera",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -776,7 +777,7 @@
       "id": "laax-p69",
       "name": "Vivorak",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
