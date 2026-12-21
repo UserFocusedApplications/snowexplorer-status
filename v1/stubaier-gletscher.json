@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T10:06:47+00:00",
+  "validUntil": "2026-12-28T10:06:47+00:00",
   "source": {
     "name": "Stubaier Gletscher",
     "url": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
@@ -20,9 +20,9 @@
     "license": "Stubaier Gletscher Bergbahnen — eigene Statusseite (Geöffnete Anlagen)"
   },
   "counts": {
-    "open": 12,
-    "closed": 10,
-    "unknown": 1,
+    "open": 16,
+    "closed": 7,
+    "unknown": 0,
     "total": 23
   },
   "lifts": [
@@ -61,7 +61,7 @@
     {
       "id": "stubaier-gletscher-4",
       "name": "Schaufeljochbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "stubaier-gletscher-11",
       "name": "Doppelsesselbahn Wildspitz",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "stubaier-gletscher-13",
       "name": "Schlepplift Gaiskarferner",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,16 +205,16 @@
     {
       "id": "stubaier-gletscher-22",
       "name": "Schneekarussell",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 16,
-    "closed": 12,
-    "unknown": 1,
+    "open": 19,
+    "closed": 10,
+    "unknown": 0,
     "total": 29
   },
   "pistes": [
@@ -271,7 +271,7 @@
       "id": "stubaier-gletscher-p7",
       "name": "Daunenhang",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -285,14 +285,14 @@
       "id": "stubaier-gletscher-p9",
       "name": "Windachferner Nord",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "stubaier-gletscher-p10",
       "name": "Windachferner Süd",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -424,6 +424,6 @@
   ],
   "snow": {
     "mountainCm": 50,
-    "newCm": 0
+    "newCm": 10
   }
 }
