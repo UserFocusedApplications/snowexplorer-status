@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T10:07:22+00:00",
-  "validUntil": "2026-12-28T10:07:22+00:00",
+  "fetchedAt": "2026-12-21T13:41:41+00:00",
+  "validUntil": "2026-12-28T13:41:41+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 5,
     "closed": 5,
-    "unknown": 7,
+    "unknown": 2,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "stowe-mountain-resort-2",
       "name": "Sunrise",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -101,7 +101,7 @@
     {
       "id": "stowe-mountain-resort-9",
       "name": "Meadows Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -117,15 +117,15 @@
     {
       "id": "stowe-mountain-resort-11",
       "name": "Meadows Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     }
   ],
   "pisteCounts": {
-    "open": 16,
-    "closed": 114,
+    "open": 17,
+    "closed": 113,
     "unknown": 0,
     "total": 130
   },
@@ -1030,7 +1030,7 @@
       "id": "stowe-mountain-resort-p128",
       "name": "Midway Hike Terrain Park",
       "kind": "terrainpark",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1042,7 +1042,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
+    "newCm": 2,
     "depthCm": 30
   }
 }

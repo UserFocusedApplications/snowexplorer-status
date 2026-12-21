@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T10:06:47+00:00",
-  "validUntil": "2026-12-28T10:06:47+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,8 +20,8 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 35,
-    "closed": 0,
+    "open": 32,
+    "closed": 3,
     "unknown": 1,
     "total": 36
   },
@@ -92,14 +92,6 @@
     },
     {
       "id": "zermatt-8",
-      "name": "Findelbahn (Eja-Breitenboden)",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-9",
       "name": "Patrullarve",
       "status": "open",
       "reportedAt": null,
@@ -107,9 +99,17 @@
       "liftType": null
     },
     {
-      "id": "zermatt-10",
+      "id": "zermatt-9",
       "name": "Leisee-Shuttle",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-10",
+      "name": "Findelbahn (Eja-Breitenboden)",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "zermatt-19",
       "name": "Furggsattel Gletscherbahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "zermatt-20",
       "name": "Matterhorn Glacier Ride II",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "zermatt-26",
       "name": "Gant - Hohtälli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
