@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T08:33:42+00:00",
+  "validUntil": "2026-12-28T08:33:42+00:00",
   "source": {
     "name": "Val Thorens",
     "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens",
@@ -21,9 +21,9 @@
     "license": "Les 3 Vallées live opening page"
   },
   "counts": {
-    "open": 29,
+    "open": 28,
     "closed": 0,
-    "unknown": 0,
+    "unknown": 1,
     "total": 29
   },
   "lifts": [
@@ -246,7 +246,7 @@
     {
       "id": "val-thorens-2-27",
       "name": "Thorens",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -261,8 +261,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 76,
-    "closed": 11,
+    "open": 75,
+    "closed": 12,
     "unknown": 0,
     "total": 87
   },
@@ -292,7 +292,7 @@
       "id": "val-thorens-2-p3",
       "name": "Adrien Théaux",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -453,7 +453,7 @@
       "id": "val-thorens-2-p26",
       "name": "Col de l'Audzin",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -509,7 +509,7 @@
       "id": "val-thorens-2-p34",
       "name": "Croissant",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -796,7 +796,7 @@
       "id": "val-thorens-2-p75",
       "name": "Stade Chloé Trespeuch",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -838,7 +838,7 @@
       "id": "val-thorens-2-p81",
       "name": "VT Park",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -876,8 +876,5 @@
       "status": "open",
       "reportedAt": null
     }
-  ],
-  "snow": {
-    "newCm": 30
-  }
+  ]
 }
