@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T08:33:42+00:00",
+  "validUntil": "2026-12-28T08:33:42+00:00",
   "source": {
     "name": "Copper Mountain",
     "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
@@ -20,22 +20,30 @@
     "license": "Copper Mountain's own lift and trail report"
   },
   "counts": {
-    "open": 14,
+    "open": 16,
     "closed": 8,
-    "unknown": 1,
-    "total": 23
+    "unknown": 0,
+    "total": 24
   },
   "lifts": [
     {
       "id": "copper-mountain-0",
-      "name": "Super Bee",
+      "name": "Easy Rider",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "six_person"
+      "liftType": "carpet"
     },
     {
       "id": "copper-mountain-1",
+      "name": "Glide",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet"
+    },
+    {
+      "id": "copper-mountain-2",
       "name": "Mountain Chief",
       "status": "closed",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": "double"
     },
     {
-      "id": "copper-mountain-2",
+      "id": "copper-mountain-3",
       "name": "Blackjack",
       "status": "closed",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "double"
     },
     {
-      "id": "copper-mountain-3",
+      "id": "copper-mountain-4",
       "name": "Three Bears",
       "status": "closed",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "triple"
     },
     {
-      "id": "copper-mountain-4",
+      "id": "copper-mountain-5",
       "name": "Storm King",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "surface"
     },
     {
-      "id": "copper-mountain-5",
+      "id": "copper-mountain-6",
       "name": "Resolution",
       "status": "closed",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "triple"
     },
     {
-      "id": "copper-mountain-6",
+      "id": "copper-mountain-7",
       "name": "Sierra",
       "status": "open",
       "reportedAt": null,
@@ -83,15 +91,15 @@
       "liftType": "triple"
     },
     {
-      "id": "copper-mountain-7",
+      "id": "copper-mountain-8",
       "name": "Rendezvous",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
     },
     {
-      "id": "copper-mountain-8",
+      "id": "copper-mountain-9",
       "name": "Celebrity Ridge",
       "status": "closed",
       "reportedAt": null,
@@ -99,7 +107,7 @@
       "liftType": "surface"
     },
     {
-      "id": "copper-mountain-9",
+      "id": "copper-mountain-10",
       "name": "Pitchfork",
       "status": "open",
       "reportedAt": null,
@@ -107,20 +115,12 @@
       "liftType": "double"
     },
     {
-      "id": "copper-mountain-10",
+      "id": "copper-mountain-11",
       "name": "Gem",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "surface"
-    },
-    {
-      "id": "copper-mountain-11",
-      "name": "Easy Rider",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet"
     },
     {
       "id": "copper-mountain-12",
@@ -132,14 +132,22 @@
     },
     {
       "id": "copper-mountain-13",
-      "name": "Tubing Hill",
+      "name": "Super Bee",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "six_person"
+    },
+    {
+      "id": "copper-mountain-14",
+      "name": "Stinger/Tubing Hill",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet"
     },
     {
-      "id": "copper-mountain-14",
+      "id": "copper-mountain-15",
       "name": "Alpine",
       "status": "closed",
       "reportedAt": null,
@@ -147,7 +155,7 @@
       "liftType": "double"
     },
     {
-      "id": "copper-mountain-15",
+      "id": "copper-mountain-16",
       "name": "Woodward Express",
       "status": "open",
       "reportedAt": null,
@@ -155,7 +163,7 @@
       "liftType": "quad"
     },
     {
-      "id": "copper-mountain-16",
+      "id": "copper-mountain-17",
       "name": "Timberline Express",
       "status": "open",
       "reportedAt": null,
@@ -163,7 +171,7 @@
       "liftType": "six_person"
     },
     {
-      "id": "copper-mountain-17",
+      "id": "copper-mountain-18",
       "name": "Slingshot",
       "status": "open",
       "reportedAt": null,
@@ -171,7 +179,7 @@
       "liftType": "carpet"
     },
     {
-      "id": "copper-mountain-18",
+      "id": "copper-mountain-19",
       "name": "Rug Rat",
       "status": "open",
       "reportedAt": null,
@@ -179,7 +187,7 @@
       "liftType": "carpet"
     },
     {
-      "id": "copper-mountain-19",
+      "id": "copper-mountain-20",
       "name": "Lumberjack",
       "status": "closed",
       "reportedAt": null,
@@ -187,7 +195,7 @@
       "liftType": "triple"
     },
     {
-      "id": "copper-mountain-20",
+      "id": "copper-mountain-21",
       "name": "Kokomo Express",
       "status": "open",
       "reportedAt": null,
@@ -195,7 +203,7 @@
       "liftType": "quad"
     },
     {
-      "id": "copper-mountain-21",
+      "id": "copper-mountain-22",
       "name": "Excelerator",
       "status": "open",
       "reportedAt": null,
@@ -203,7 +211,7 @@
       "liftType": "quad"
     },
     {
-      "id": "copper-mountain-22",
+      "id": "copper-mountain-23",
       "name": "American Flyer",
       "status": "open",
       "reportedAt": null,
@@ -212,8 +220,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 62,
-    "closed": 100,
+    "open": 63,
+    "closed": 99,
     "unknown": 8,
     "total": 170
   },
@@ -1265,7 +1273,7 @@
       "id": "copper-mountain-p149",
       "name": "Union Peak",
       "kind": "most_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
