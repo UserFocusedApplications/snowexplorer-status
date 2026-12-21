@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:58+00:00",
-  "validUntil": "2026-12-27T13:26:58+00:00",
+  "fetchedAt": "2026-12-21T08:33:40+00:00",
+  "validUntil": "2026-12-28T08:33:40+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 3,
+    "open": 0,
     "closed": 5,
-    "unknown": 4,
+    "unknown": 7,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -61,7 +61,7 @@
     {
       "id": "stowe-mountain-resort-4",
       "name": "Mansfield Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 17,
-    "closed": 113,
+    "open": 16,
+    "closed": 114,
     "unknown": 0,
     "total": 130
   },
@@ -1030,7 +1030,7 @@
       "id": "stowe-mountain-resort-p128",
       "name": "Midway Hike Terrain Park",
       "kind": "terrainpark",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
