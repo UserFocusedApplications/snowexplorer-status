@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-20",
-  "operatorUpdatedAt": "2026-12-20T14:21:00Z",
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "operatingDay": "2026-12-21",
+  "operatorUpdatedAt": "2026-12-21T10:55:00Z",
+  "fetchedAt": "2026-12-21T10:06:47+00:00",
+  "validUntil": "2026-12-28T10:06:47+00:00",
   "source": {
     "name": "Val-Louron",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=val-louron&lang=fr&isSoir=false",
@@ -20,21 +20,245 @@
     "license": "Bulletin neige & ouverture, Les Angles (Lumiplan) — rapport officiel de l'exploitant"
   },
   "counts": {
-    "open": 0,
-    "closed": 0,
-    "unknown": 0,
-    "total": 0
+    "open": 1,
+    "closed": 7,
+    "unknown": 1,
+    "total": 9
   },
-  "lifts": [],
+  "lifts": [
+    {
+      "id": "val-louron-0",
+      "name": "Bruyères",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "SURFACE_LIFT"
+    },
+    {
+      "id": "val-louron-1",
+      "name": "Sources",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "SURFACE_LIFT"
+    },
+    {
+      "id": "val-louron-2",
+      "name": "Myrtilles",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "val-louron-3",
+      "name": "Rochers",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "val-louron-4",
+      "name": "Sapins",
+      "status": "unknown",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "val-louron-5",
+      "name": "Trounquet",
+      "status": "open",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "MAGIC_CARPET"
+    },
+    {
+      "id": "val-louron-6",
+      "name": "Ardounes",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "SURFACE_LIFT"
+    },
+    {
+      "id": "val-louron-7",
+      "name": "Cimes",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "SURFACE_LIFT"
+    },
+    {
+      "id": "val-louron-8",
+      "name": "Tuco",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z",
+      "region": null,
+      "liftType": "SURFACE_LIFT"
+    }
+  ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
-    "unknown": 0,
-    "total": 0
+    "open": 3,
+    "closed": 15,
+    "unknown": 4,
+    "total": 22
   },
-  "pistes": [],
-  "snow": {
-    "valleyCm": 0,
-    "mountainCm": 0
-  }
+  "pistes": [
+    {
+      "id": "val-louron-p0",
+      "name": "Bergers",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p1",
+      "name": "Toudous",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p2",
+      "name": "Bouleaux",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p3",
+      "name": "Combe d'Ardounes",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p4",
+      "name": "Laquette",
+      "kind": "GREEN",
+      "status": "open",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p5",
+      "name": "Sapins 1",
+      "kind": "GREEN",
+      "status": "unknown",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p6",
+      "name": "Sapins 2",
+      "kind": "GREEN",
+      "status": "unknown",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p7",
+      "name": "Sapins 3",
+      "kind": "GREEN",
+      "status": "unknown",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p8",
+      "name": "Sapins 4",
+      "kind": "GREEN",
+      "status": "unknown",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p9",
+      "name": "Trounquet 1",
+      "kind": "GREEN",
+      "status": "open",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p10",
+      "name": "Trounquet 2",
+      "kind": "GREEN",
+      "status": "open",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p11",
+      "name": "Rochers",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p12",
+      "name": "Arrouyettes",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p13",
+      "name": "Lapade",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p14",
+      "name": "Sarrouyes",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p15",
+      "name": "Tuco",
+      "kind": "BLUE",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p16",
+      "name": "Bassias",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p17",
+      "name": "Combe de Courret",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p18",
+      "name": "Gentianes",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p19",
+      "name": "Myrtilles",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p20",
+      "name": "Rhododendrons",
+      "kind": "RED",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    },
+    {
+      "id": "val-louron-p21",
+      "name": "Estos",
+      "kind": "BLACK",
+      "status": "closed",
+      "reportedAt": "2026-12-21T10:55:00Z"
+    }
+  ]
 }

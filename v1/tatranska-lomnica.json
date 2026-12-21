@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Bratislava",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T10:06:47+00:00",
+  "validUntil": "2026-12-28T10:06:47+00:00",
   "source": {
     "name": "Vysoké Tatry - Tatranská Lomnica",
     "url": "https://laravel.vt.sk/api/vt/lanovky?lang=sk",
@@ -20,8 +20,8 @@
     "license": "TMR – Vysoké Tatry (vt.sk) live stav lanoviek a zjazdoviek"
   },
   "counts": {
-    "open": 0,
-    "closed": 11,
+    "open": 8,
+    "closed": 3,
     "unknown": 0,
     "total": 11
   },
@@ -29,7 +29,7 @@
     {
       "id": "tatranska-lomnica-0",
       "name": "Tatranská Lomnica - Štart",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Kabínková lanovka"
@@ -37,7 +37,7 @@
     {
       "id": "tatranska-lomnica-1",
       "name": "Tatranská Lomnica - Štart",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sedačková lanovka"
@@ -45,7 +45,7 @@
     {
       "id": "tatranska-lomnica-2",
       "name": "Tatranská Lomnica - Buková Hora",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sedačková lanovka"
@@ -53,7 +53,7 @@
     {
       "id": "tatranska-lomnica-3",
       "name": "Štart - Skalnaté pleso",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Kabínková lanovka"
@@ -69,7 +69,7 @@
     {
       "id": "tatranska-lomnica-5",
       "name": "Štart - Čučoriedky",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sedačková lanovka"
@@ -93,7 +93,7 @@
     {
       "id": "tatranska-lomnica-8",
       "name": "Maxiland",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Lyžiarsky vlek"
@@ -101,7 +101,7 @@
     {
       "id": "tatranska-lomnica-9",
       "name": "Maxiland vlek",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Lyžiarsky vlek"
@@ -109,126 +109,119 @@
     {
       "id": "tatranska-lomnica-10",
       "name": "Junior II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Lyžiarsky vlek"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 16,
+    "open": 9,
+    "closed": 6,
     "unknown": 0,
-    "total": 16
+    "total": 15
   },
   "pistes": [
     {
       "id": "tatranska-lomnica-p0",
-      "name": "Skialp Tatranská Lomnica",
+      "name": "Štart západ",
       "kind": "Ľahká",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p1",
-      "name": "Štart západ",
+      "name": "Štart východ",
       "kind": "Ľahká",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p2",
-      "name": "Štart východ",
-      "kind": "Ľahká",
-      "status": "closed",
+      "name": "Čučoriedky západ",
+      "kind": "Stredná",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p3",
-      "name": "Čučoriedky západ",
+      "name": "Čučoriedky východ",
       "kind": "Stredná",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p4",
-      "name": "Čučoriedky východ",
-      "kind": "Stredná",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "tatranska-lomnica-p5",
       "name": "Generál",
       "kind": "Stredná",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "tatranska-lomnica-p6",
+      "id": "tatranska-lomnica-p5",
       "name": "Generál traverz",
       "kind": "Ľahká",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "tatranska-lomnica-p7",
+      "id": "tatranska-lomnica-p6",
       "name": "Esíčka",
       "kind": "Stredná",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "tatranska-lomnica-p8",
+      "id": "tatranska-lomnica-p7",
       "name": "Lomnické sedlo",
       "kind": "Ťažká",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "tatranska-lomnica-p9",
+      "id": "tatranska-lomnica-p8",
       "name": "Grand Slnečná",
       "kind": "Ľahká",
-      "status": "closed",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "tatranska-lomnica-p9",
+      "name": "Buková hora východ",
+      "kind": "Stredná",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p10",
-      "name": "Buková hora východ",
-      "kind": "Stredná",
-      "status": "closed",
+      "name": "Javorová cesta",
+      "kind": "Ľahká",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p11",
       "name": "Javorová cesta",
       "kind": "Ľahká",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p12",
-      "name": "Javorová cesta",
+      "name": "Buková hora západ",
       "kind": "Ľahká",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "tatranska-lomnica-p13",
-      "name": "Buková hora západ",
-      "kind": "Ľahká",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "tatranska-lomnica-p14",
       "name": "Francúzska mulda",
       "kind": "Ťažká",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "tatranska-lomnica-p15",
+      "id": "tatranska-lomnica-p14",
       "name": "Lyžiarska cesta Buková",
       "kind": "Ľahká",
       "status": "closed",

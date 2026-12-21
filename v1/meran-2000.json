@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T10:06:47+00:00",
+  "validUntil": "2026-12-28T10:06:47+00:00",
   "source": {
     "name": "Meran 2000",
     "url": "https://www.meran2000.com/de/infos/live-info/",
@@ -21,8 +21,8 @@
     "license": "Bergbahnen Meran 2000 AG — Lift- und Pistenstatus (Betreibermeldung, meran2000.com)"
   },
   "counts": {
-    "open": 4,
-    "closed": 3,
+    "open": 3,
+    "closed": 4,
     "unknown": 0,
     "total": 7
   },
@@ -54,7 +54,7 @@
     {
       "id": "meran-2000-3",
       "name": "Kabinenbahn Naifjoch",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Kabinenbahn"
@@ -168,5 +168,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 0,
+    "mountainCm": 73
+  }
 }

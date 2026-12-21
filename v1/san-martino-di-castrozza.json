@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T10:06:47+00:00",
+  "validUntil": "2026-12-28T10:06:47+00:00",
   "source": {
     "name": "San Martino di Castrozza",
     "url": "https://sanmartino.com/it/piste-impianti-live-info/impianti-aperti",
@@ -20,15 +20,15 @@
     "license": "Resort's own report — Ski Area San Martino di Castrozza - Passo Rolle (sanmartino.com)"
   },
   "counts": {
-    "open": 2,
-    "closed": 16,
+    "open": 13,
+    "closed": 5,
     "unknown": 0,
     "total": 18
   },
   "lifts": [
     {
       "id": "san-martino-di-castrozza-0",
-      "name": "Colbricon Express",
+      "name": "Tognola",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,14 +36,62 @@
     },
     {
       "id": "san-martino-di-castrozza-1",
-      "name": "Tognola",
-      "status": "closed",
+      "name": "Rododendro",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia 4 posti"
+    },
+    {
+      "id": "san-martino-di-castrozza-2",
+      "name": "Cigolera",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia 6 posti"
+    },
+    {
+      "id": "san-martino-di-castrozza-3",
+      "name": "Baby",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "san-martino-di-castrozza-4",
+      "name": "Tappeto primi passi Baby Tognola",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tappeto mobile"
+    },
+    {
+      "id": "san-martino-di-castrozza-5",
+      "name": "Colbricon Express",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Cabinovia"
     },
     {
-      "id": "san-martino-di-castrozza-2",
+      "id": "san-martino-di-castrozza-6",
+      "name": "Coston andata",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia 2posti"
+    },
+    {
+      "id": "san-martino-di-castrozza-7",
+      "name": "Coston ritorno",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia 2posti"
+    },
+    {
+      "id": "san-martino-di-castrozza-8",
       "name": "Scandola",
       "status": "closed",
       "reportedAt": null,
@@ -51,60 +99,12 @@
       "liftType": "Seggiovia 6 posti"
     },
     {
-      "id": "san-martino-di-castrozza-3",
-      "name": "Rododendro",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia 4 posti"
-    },
-    {
-      "id": "san-martino-di-castrozza-4",
-      "name": "Cigolera",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia 6 posti"
-    },
-    {
-      "id": "san-martino-di-castrozza-5",
-      "name": "Baby",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
-      "id": "san-martino-di-castrozza-6",
-      "name": "Tappeto primi passi Baby Tognola",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Tappeto mobile"
-    },
-    {
-      "id": "san-martino-di-castrozza-7",
+      "id": "san-martino-di-castrozza-9",
       "name": "Punta Ces",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti con cupola"
-    },
-    {
-      "id": "san-martino-di-castrozza-8",
-      "name": "Coston andata",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia 2posti"
-    },
-    {
-      "id": "san-martino-di-castrozza-9",
-      "name": "Coston ritorno",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia 2posti"
     },
     {
       "id": "san-martino-di-castrozza-10",
@@ -125,7 +125,7 @@
     {
       "id": "san-martino-di-castrozza-12",
       "name": "Prà delle Nasse 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -133,7 +133,7 @@
     {
       "id": "san-martino-di-castrozza-13",
       "name": "Prà delle Nasse 2",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -141,7 +141,7 @@
     {
       "id": "san-martino-di-castrozza-14",
       "name": "Nasse Park",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Tappeto mobile"
@@ -149,7 +149,7 @@
     {
       "id": "san-martino-di-castrozza-15",
       "name": "Tappeto primi passi Prà delle Nasse",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Tappeto mobile"
@@ -172,8 +172,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 3,
-    "closed": 25,
+    "open": 14,
+    "closed": 14,
     "unknown": 0,
     "total": 28
   },
@@ -187,162 +187,162 @@
     },
     {
       "id": "san-martino-di-castrozza-p1",
-      "name": "Valbonetta",
-      "kind": "Blu",
+      "name": "Coston",
+      "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "san-martino-di-castrozza-p2",
-      "name": "Malga Ces",
+      "name": "Ski Weg Coston",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "san-martino-di-castrozza-p3",
+      "name": "Valbonetta",
+      "kind": "Blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p4",
+      "name": "Malga Ces",
+      "kind": "Blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p5",
+      "name": "Tognola 1",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p6",
+      "name": "Variante 1 - 3",
+      "kind": "Blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p7",
+      "name": "Tognola 3",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p8",
+      "name": "Rododendro",
+      "kind": "Blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p9",
+      "name": "Cigolera",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p10",
+      "name": "Baby Tognola",
+      "kind": "Blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p11",
+      "name": "Variante Rekord-Coston",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "san-martino-di-castrozza-p12",
       "name": "Rekord",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p4",
-      "name": "Coston",
-      "kind": "Rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p5",
+      "id": "san-martino-di-castrozza-p13",
       "name": "Colbricon",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p6",
+      "id": "san-martino-di-castrozza-p14",
       "name": "Sole",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p7",
-      "name": "Ski Weg Coston",
-      "kind": "Blu",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p8",
+      "id": "san-martino-di-castrozza-p15",
       "name": "Cristiania",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p9",
-      "name": "Tognola 1",
-      "kind": "Rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p10",
+      "id": "san-martino-di-castrozza-p16",
       "name": "Tognola 1",
       "kind": "Nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p11",
-      "name": "Variante 1 - 3",
-      "kind": "Blu",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p12",
-      "name": "Tognola 3",
-      "kind": "Rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p13",
-      "name": "Rododendro",
-      "kind": "Blu",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p14",
+      "id": "san-martino-di-castrozza-p17",
       "name": "Conca",
       "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p15",
+      "id": "san-martino-di-castrozza-p18",
       "name": "Scandola",
       "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p16",
+      "id": "san-martino-di-castrozza-p19",
       "name": "Cima Tognola",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p17",
-      "name": "Cigolera",
-      "kind": "Rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p18",
-      "name": "Baby Tognola",
-      "kind": "Blu",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p19",
+      "id": "san-martino-di-castrozza-p20",
       "name": "Fantabosco",
       "kind": "Percorso sci",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p20",
+      "id": "san-martino-di-castrozza-p21",
       "name": "Fantasia2000",
       "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p21",
+      "id": "san-martino-di-castrozza-p22",
       "name": "Larici",
       "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "san-martino-di-castrozza-p22",
+      "id": "san-martino-di-castrozza-p23",
       "name": "Dolomia Fun Slope",
       "kind": "Percorso sci",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "san-martino-di-castrozza-p23",
-      "name": "Variante Rekord-Coston",
-      "kind": "Rossa",
       "status": "closed",
       "reportedAt": null
     },
@@ -364,14 +364,14 @@
       "id": "san-martino-di-castrozza-p26",
       "name": "Prà Nasse 1",
       "kind": "Blu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "san-martino-di-castrozza-p27",
       "name": "Prà Nasse 2",
       "kind": "Blu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]
