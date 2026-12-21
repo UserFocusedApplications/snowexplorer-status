@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Madrid",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T08:33:42+00:00",
+  "validUntil": "2026-12-28T08:33:42+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -32,7 +32,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-1",
@@ -56,7 +56,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-4",
@@ -64,7 +64,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-5",
@@ -80,7 +80,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-7",
@@ -88,7 +88,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-8",
@@ -120,7 +120,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "disengageable_chairlift"
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "la-molina-12",
@@ -128,7 +128,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-13",
@@ -144,7 +144,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-15",
@@ -156,9 +156,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 7,
+    "open": 6,
     "closed": 60,
-    "unknown": 0,
+    "unknown": 1,
     "total": 67
   },
   "pistes": [
@@ -509,7 +509,7 @@
       "id": "la-molina-p49",
       "name": "Els Plans",
       "kind": "Vermella",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {

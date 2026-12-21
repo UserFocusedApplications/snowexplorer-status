@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-20",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-20T13:26:59+00:00",
-  "validUntil": "2026-12-27T13:26:59+00:00",
+  "fetchedAt": "2026-12-21T08:33:42+00:00",
+  "validUntil": "2026-12-28T08:33:42+00:00",
   "source": {
     "name": "Sapporo Teine",
     "url": "https://sapporo-teine.com/snow/lang/en/trailstatus/",
@@ -20,9 +20,9 @@
     "license": "Sapporo Teine (Kamori Kanko Group) — offizielle Trail-Status-Seite"
   },
   "counts": {
-    "open": 0,
-    "closed": 1,
-    "unknown": 9,
+    "open": 1,
+    "closed": 2,
+    "unknown": 7,
     "total": 10
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "sapporo-teine-1",
       "name": "PANORAMA No.2",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "sapporo-teine-5",
       "name": "SHIRAKABA No.1",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,6 +117,6 @@
   "snow": {
     "valleyCm": 130,
     "mountainCm": 180,
-    "newCm": 5
+    "newCm": 1
   }
 }
