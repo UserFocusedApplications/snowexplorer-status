@@ -1,0 +1,37 @@
+{
+  "id": "ski-lakeridge",
+  "name": "Ski Lakeridge",
+  "scope": "Ontario, Kanada",
+  "country": "ca",
+  "timezone": "America/Toronto",
+  "osmIDs": [
+    "way/1266092792"
+  ],
+  "url": "https://ski-lakeridge.com/skiing-snowboarding/trail-status/",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8"
+  },
+  "kind": "html",
+  "extract": {
+    "pistes": {
+      "rows": "tr.price",
+      "name": ["td:nth-of-type(2)", "text"],
+      "status": ["td:nth-of-type(3)", "text"],
+      "open": [
+        "OPEN"
+      ],
+      "closed": [
+        "CLOSED"
+      ],
+      "unknown": [
+        "UNKNOWN"
+      ],
+      "skip": "Difficulty|Name|Status"
+    }
+  },
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "license": "Ski Lakeridge — Betreiberbericht (Pisten-Only)",
+  "notes": "Die Website ski-lakeridge.com listet 22 Pisten mit Namen und Status auf der Seite /skiing-snowboarding/trail-status/. Es gibt keine Individual-Lifte-Tabelle, keinen JS/API-Endpunkt f\u00fcr Lifte — nur ein Widget-Z\u00e4hler '0/3 Lifts' ohne einzelne Namen/Stati. OSM zeigt 10 aerialway-Objekte innerhalb des way/1266092792 Polygons. Der Betreiber \u00f6ffnet erst im Januar (Wochenende/Feiertagsbetrieb); Skien sind aktuell CLOSED. Piste-Only-Quelle mit allow_no_lifts=true; Liftabdeckung fehlt weil der Betreiber keine Liftstati ver\u00f6ffentlicht."
+}

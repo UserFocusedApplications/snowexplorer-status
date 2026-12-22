@@ -1,0 +1,56 @@
+{
+  "id": "vall-de-nuria",
+  "name": "Estació de muntanya Vall de Núria",
+  "scope": "Vall de Núria, Ripollès, Katalonien, Spanien",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": [
+    "relation/3949536"
+  ],
+  "url": "https://api.pirineu365.cat/api/v1/web/stations/16/report?days_offset=0&format=json&language=ca",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "license": "Betreiberbericht FGC / Pirineu365 (Vall de Núria, api.pirineu365.cat)",
+  "extract": {
+    "lifts": {
+      "root": "data.skilifts.items",
+      "name": "name",
+      "status": "open_status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "pending",
+        "preparation"
+      ],
+      "expand": {}
+    },
+    "pistes": {
+      "root": "data.skislopes.items",
+      "name": "name",
+      "status": "open_status",
+      "kind": "type",
+      "open": [
+        "open"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "unknown": [
+        "pending",
+        "preparation"
+      ],
+      "expand": {}
+    }
+  },
+  "updated": "data.updated",
+  "notes": "Betreiber-API des eigenen Pirineu365-Webauftritts (FGC, Station 16 = Vall de Núria): /api/v1/web/stations/16/report liefert den Infoneu-Bericht als JSON, dieselbe Quelle, aus der die Statusseite pirineu365.cat/ca/valldenuria/en-directe/infoneu/ ihre Tabellen füllt. Die Seite zeigt die Tabellen nur clientseitig und aktuell ohne Daten; die API liefert live Werte. Lifte data.skilifts.items (aktuell 5 Betriebseinträge), Pisten data.skislopes.items (11, Typen Verda/Blava/Vermella/Negra). Kopfzähler der API decken sich mit den Zeilen. updated ist Betreiberzeit. open_status: open/closed, alles andere bleibt unknown. zero_open_ok, weil außerhalb der Betriebszeiten alles geschlossen geführt wird."
+}

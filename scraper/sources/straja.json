@@ -1,0 +1,63 @@
+{
+  "id": "straja",
+  "name": "Straja",
+  "scope": "Vâlcan, Rumänien",
+  "country": "ro",
+  "timezone": "Europe/Bucharest",
+  "osmIDs": [
+    "way/262401139"
+  ],
+  "url": "https://prostraja.ro/en/slopes/",
+  "lifts_urls": [
+    "https://prostraja.ro/wp-content/uploads/prostraja/data/instalatii.json"
+  ],
+  "pistes_url": "https://prostraja.ro/wp-content/uploads/prostraja/data/partii.json",
+  "kind": "json",
+  "headers": {
+    "Accept": "application/json",
+    "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8,tr;q=0.7"
+  },
+  "extract": {
+    "lifts": {
+      "root": "",
+      "name": "nume",
+      "status": null,
+      "kind": "tip",
+      "filter": {
+        "tip": ["telegondolă", "telescaun", "teleschi"]
+      },
+      "open": [
+        "deschis"
+      ],
+      "closed": [
+        "inchis"
+      ],
+      "unknown": [
+        "necunoscut",
+        "nedeclarat"
+      ]
+    },
+    "pistes": {
+      "root": "",
+      "name": "nume",
+      "status": null,
+      "kind": "culoare",
+      "filter": {
+        "tip": ["partie"]
+      },
+      "open": [
+        "deschis"
+      ],
+      "closed": [
+        "inchis"
+      ],
+      "unknown": [
+        "necunoscut",
+        "nedeclarat"
+      ]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Asociația Pro Straja Lupeni (prostraja.ro) — betreibereigener Live-Status und Datenfeed",
+  "notes": "Betreiber: Asociația Pro Straja Lupeni / Comexim R. Die Website prostraja.ro ist eine MapLibre-basierte Kartenseite; die Daten kommen aus drei eigenen JSON-Dateien im Upload-Verzeichnis: instalatii.json (Lifte), partii.json (Pisten), status.json (Disponenten-Board mit deschis/inchis-Ständen). Das Status-JSON enthält aktuell leere Arrays, weil kein Disponent einen aktuellen Stand gemeldet hat. Die Lift-/Pisten-Daten selbst haben kein Stau-Feld — alle Lifte und Pisten werden daher als 'unknown' gelistet. zero_open_ok weil der Betrieb planmäßig montags 09:00-16:30, dienstags geschlossen (Wartung), mi-so 09:00-16:30 läuft."
+}

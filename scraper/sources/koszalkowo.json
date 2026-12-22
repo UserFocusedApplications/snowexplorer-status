@@ -1,0 +1,23 @@
+{
+  "id": "koszalkowo",
+  "name": "Koszałkowo-Wieżyca",
+  "scope": "Kaszuby, Polska",
+  "country": "pl",
+  "timezone": "Europe/Warsaw",
+  "osmIDs": [
+    "way/309185376"
+  ],
+  "url": "https://www.wiezyca.pl/",
+  "kind": "html",
+  "extract": {
+    "lifts": {
+      "rows": ".et_pb_blurb_container",
+      "name": ["h4 > span", "text"],
+      "status": [".et_pb_blurb_description p", "text"],
+      "open": ["czynny: TAK"],
+      "closed": ["NIECZYNNY"]
+    }
+  },
+  "license": "Centrum Aktywnego Wypoczynku Koszałkowo (wiezyca.pl) own report",
+  "notes": "Homepage publishes lift status as static Divi blurb blocks with Polish text 'Wyciągczynny: TAK' for open and 'Wyciąg: NIECZYNNY' for closed. No piste status page exists."
+}

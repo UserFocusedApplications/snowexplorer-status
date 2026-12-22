@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "resort": {
+    "id": "vall-de-nuria",
+    "name": "Estació de muntanya Vall de Núria",
+    "scope": "Vall de Núria, Ripollès, Katalonien, Spanien",
+    "osmIDs": [
+      "relation/3949536"
+    ]
+  },
+  "timezone": "Europe/Madrid",
+  "operatingDay": "2026-12-22",
+  "operatorUpdatedAt": null,
+  "fetchedAt": "2026-12-22T12:11:05+00:00",
+  "validUntil": "2026-12-29T12:11:05+00:00",
+  "source": {
+    "name": "Estació de muntanya Vall de Núria",
+    "url": "https://api.pirineu365.cat/api/v1/web/stations/16/report?days_offset=0&format=json&language=ca",
+    "provider": "snowexplorer-status",
+    "license": "Betreiberbericht FGC / Pirineu365 (Vall de Núria, api.pirineu365.cat)"
+  },
+  "counts": {
+    "open": 3,
+    "closed": 2,
+    "unknown": 0,
+    "total": 5
+  },
+  "lifts": [
+    {
+      "id": "vall-de-nuria-0",
+      "name": "Roc Malé",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Cinta transportadora"
+    },
+    {
+      "id": "vall-de-nuria-1",
+      "name": "TC De La Pala",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira"
+    },
+    {
+      "id": "vall-de-nuria-2",
+      "name": "Finestrelles",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Teleesquí"
+    },
+    {
+      "id": "vall-de-nuria-3",
+      "name": "Telefèric de la Coma del Clot",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecabina"
+    },
+    {
+      "id": "vall-de-nuria-4",
+      "name": "Cabana Pastors",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Remuntador"
+    }
+  ],
+  "pisteCounts": {
+    "open": 3,
+    "closed": 8,
+    "unknown": 0,
+    "total": 11
+  },
+  "pistes": [
+    {
+      "id": "vall-de-nuria-p0",
+      "name": "Eina",
+      "kind": "Verda",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p1",
+      "name": "Finestrelles",
+      "kind": "Verda",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p2",
+      "name": "Roc Malé",
+      "kind": "Verda",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p3",
+      "name": "Coma del Clot",
+      "kind": "Blava",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p4",
+      "name": "Funicular",
+      "kind": "Blava",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p5",
+      "name": "Les Creus",
+      "kind": "Blava",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p6",
+      "name": "Del Bac",
+      "kind": "Vermella",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p7",
+      "name": "Mulleres",
+      "kind": "Vermella",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p8",
+      "name": "Soleia",
+      "kind": "Vermella",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p9",
+      "name": "Pala Bèstia",
+      "kind": "Negra",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "vall-de-nuria-p10",
+      "name": "Pala Boja",
+      "kind": "Negra",
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
+}

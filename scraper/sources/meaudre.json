@@ -1,0 +1,51 @@
+{
+  "id": "meaudre",
+  "name": "Autrans-Méaudre en Vercors",
+  "scope": "Méaudre, Isère, Frankreich — Domaine alpin du Châtelard/La Forêt et secteur de la Sure",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/999478349"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=autrans-meaudre&lang=fr&isSoir=false",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info:has(img.img_type[src*='CHAIRLIFT'], img.img_type[src*='CABLELIFT'], img.img_type[src*='GONDOLA'], img.img_type[src*='SURFACE_LIFT'], img.img_type[src*='MAGIC_CARPET'], img.img_type[src*='T_BAR'], img.img_type[src*='PLATEAU'], img.img_type[src*='ROPE'], img.img_type[src*='JETFONDU'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "plannedOpen": ["lp_runway_trail_scheduled"]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'], img.img_type[src*='BOARDERCROSS'])",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "open": ["lp_runway_trail_opened"],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": ["lp_runway_trail_scheduled", "lp_runway_trail_delayed"],
+      "kind": ["img.img_type", "@src", "DOWNHILL_SKIING_([A-Z]+)\\.svg|BOARDERCROSS"]
+    },
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^< ]*)"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Bulletin météo & d'ouverture du domaine Autrans-Méaudre (Lumiplan)",
+  "notes": "Official opening bulletin served by Lumiplan for the full Autrans-Méaudre ski area. The resort's own page station.autrans-meaudre.fr embeds exactly this URL via <iframe>. Multiple meteo_card sections per sector (AUTRANS ALPIN, MEAUDRE ALPIN, MEAUDRE NORDIQUE, etc.), each containing 'Remontées Mécaniques' followed by 'Pistes et activités'; reading all cards via the selector gives the complete list. State exists only as icon filenames (lp_runway_trail_opened.svg / _closed / _scheduled / _out_period / _on_hold / _delayed). Alpine domain has two sectors: Autrans (La Sure) and Méaudre (Châtelard/La Forêt), combined into one Lumiplan station. Currently reports 14 lifts total, 37 downhill pistes across both sectors. This is a small family resort that operates seasonally."
+}

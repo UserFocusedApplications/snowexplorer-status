@@ -1,0 +1,25 @@
+{
+  "id": "sunburst-ski-area",
+  "name": "Sunburst Ski Area",
+  "scope": "Kewaskum, Wisconsin, USA",
+  "country": "us",
+  "timezone": "America/Chicago",
+  "osmIDs": [
+    "way/734696805"
+  ],
+  "url": "https://skisunburst.com/our-hills",
+  "kind": "html",
+  "allow_no_lifts": true,
+  "zero_open_ok": true,
+  "extract": {
+    "pistes": {
+      "rows": "table tr:has(td.bdt-static-body-row-cell)",
+      "name": [".bdt-static-body-row-cell:nth-of-type(1) .bdt-static-body-row-cell-text", "text"],
+      "status": [".bdt-static-body-row-cell:nth-of-type(2) .bdt-static-body-row-cell-text", "text"],
+      "open": ["Open"],
+      "closed": ["Closed"],
+      "skip": "[Oo]pen with"
+    }
+  },
+  "notes": "Operator's official site skisunburst.com. Die Statusseite /our-hills hat vier Elementor bdt-Tabellen im Block 'HILL CONDITION REPORT': BEGINNER Runs (WUNDERBERG, ZIG ZAG, FRIEDA'S RUN), INTERMEDIATE Runs (SECOND CHANCE, EDELWEISS, RIDGE RUNNER), EXPERT Runs (ECO ALLEY, WERNER'S WAY, THE OTHER WAY) und TERRAIN PARKS (RIDGE RUNNER, SOUTH PARK, NORTH PARK). Jede Zeile ist ein <tr> mit zwei <td class='bdt-static-body-row-cell'> (Name + Status). RIDGE RUNNER erscheint zweimal (Run + Park); Build-Dedup entfernt den Duplikat-Eintrag automatisch. Betreiber ver\u00f6ffentlicht KEINE Liftzeilen \u2014 nur Pistenboard. Daher: allow_no_lifts, pistes-only. zero_open_ok weil au\u00dferhalb der Offnungszeiten alle Anlagen dicht stehen. Ein 'Open with 25 lanes'-Footer getabbelt und mit skip gefiltert."
+}

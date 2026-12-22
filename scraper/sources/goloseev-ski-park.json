@@ -1,0 +1,32 @@
+{
+  "id": "goloseev-ski-park",
+  "name": "Горна гора Голосіїв Ski Park",
+  "scope": "Київ, Україна",
+  "country": "ua",
+  "timezone": "Europe/Kyiv",
+  "osmIDs": ["way/146284112"],
+  "url": "https://golosiyvskipark.com/",
+  "lifts_urls": [
+    "https://golosiyvskipark.com/assets/nichnyi/js/site.js?v=6"
+  ],
+  "pistes_url": "https://golosiyvskipark.com/trasy.html",
+  "kind": "text",
+  "extract": {
+    "lifts": {
+      "pattern": "n:\\d+,name:'(?P<name>[^']+)'",
+      "flags": "s",
+      "open": ["Відкрита"],
+      "closed": ["Закрита"]
+    },
+    "pistes": {
+      "pattern": "name:'(?P<name>[^']+)'",
+      "flags": "s",
+      "kind": null,
+      "open": ["Відкрита"],
+      "closed": ["Закрита"],
+      "unknown": ["—"]
+    }
+  },
+  "notes": "Урбанський комплекс у Голосіївському парку, Київ. Три траси на одному схилі з одним витягом 500 м. Траси: #1 Основний схил, #2 Лісова траса, #3 Чорна. Статус відкриття серверно-контролюється через атрибут body[data-trails-open]. Без офіційної таблиці стану витягів.",
+  "allow_no_lifts": true
+}

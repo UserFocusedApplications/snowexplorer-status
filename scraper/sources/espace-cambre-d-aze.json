@@ -1,0 +1,63 @@
+{
+  "id": "espace-cambre-d-aze",
+  "name": "Espace Cambre d'Aze",
+  "scope": "Cambre d'Aze, Pyrénées-Orientales, Frankreich — Eyne und Saint-Pierre-dels-Forcats",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/4638704"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=le-cambre-daze&lang=fr&isSoir=false",
+  "kind": "html",
+  "extract": {
+    "lifts": {
+      "rows": "div.POI_title:-soup-contains('Remontées Mécaniques') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/([A-Z_]+)\\.svg"],
+      "region": ["h2.bloc_title_text", "text"],
+      "open": [
+        "lp_runway_trail_opened",
+        "lp_runway_trail_delayed"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_temporary_stop",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_maintenance"
+      ]
+    },
+    "pistes": {
+      "rows": "div.POI_title:-soup-contains('Pistes et activités') + div.liaisons div.POI_info",
+      "name": ["span.nom", "text"],
+      "status": ["img[alt='statut ouverture']", "@src"],
+      "kind": ["img.img_type", "@src", "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"],
+      "region": ["h2.bloc_title_text", "text"],
+      "open": [
+        "lp_runway_trail_opened",
+        "lp_runway_trail_delayed"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_temporary_stop",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_maintenance"
+      ]
+    },
+    "updated": {
+      "selector": ".intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^<]*)"
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Lumiplan / Trio Pyrénées – Bulletin neige",
+  "notes": "Lumiplan bulletin (HTML). Uses -soup-contains() for section scoping: Remontées Mécaniques → lifts, Pistes et activités → pistes. Areas: Eyne, Le Pla du Cambre, Saint Pierre. Status images: src path ends with lp_runway_trail_{opened,closed,scheduled,out_period,temporary_stop,on_hold,maintenance,forecast}.svg. Lift types filtered by SURFACE_LIFT/DETACHABLE_CHAIRLIFT/GONDOLA etc in engine. non-lift items (BOARDERCROSS, SLEDDING_HILL_*, LINK/Promenade) not matching LIFT kind don't appear in lift output."
+}

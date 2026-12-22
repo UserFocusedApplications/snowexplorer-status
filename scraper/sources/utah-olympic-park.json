@@ -1,0 +1,30 @@
+{
+  "id": "utah-olympic-park",
+  "name": "Utah Olympic Park",
+  "scope": "Park City, Utah, Nordamerika",
+  "country": "us",
+  "timezone": "America/Denver",
+  "osmIDs": ["way/1266097009"],
+  "url": "https://utaholympiclegacy.org/utah-olympic-park-terrain-status/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "updated": {
+      "selector": "p.lift-trail-last-update",
+      "pattern": "(\\d{4}/\\d{2}/\\d{2} \\d{2}:\\d{2})"
+    },
+    "lifts": {
+      "rows": ".liftItem",
+      "name": ["h6", "text"],
+      "status": [".liftItemIcon", "@class"],
+      "open": ["icon-status-open"],
+      "closed": ["icon-status-closed"],
+      "unknown": ["icon-status-hold"]
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Utah Olympic Legacy Foundation — Betreiberbericht",
+  "notes": "PHP/WordPress Seite (medic52 WP Status Plugin). Serverseitig gerendert, kein JS nötig. Nur Liftstatus mit icon-status-X auf .liftItemIcon auswertbar. Trails haben kein Open/Closed-Status, nur gleichartige Grooming-Klassen; daher keine Pistenextraktion."
+}

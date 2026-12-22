@@ -1,0 +1,29 @@
+{
+  "id": "champ-du-feu",
+  "name": "Mont Champ du Feu",
+  "scope": "Champ du Feu, Belmont, Bas-Rhin, Grand Est, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": ["way/1254208633"],
+  "url": "https://destination.montchampdufeu.com/fr/webcams-champ-du-feu.html",
+  "kind": "json_script",
+  "json_selector": "script.js-feedJson",
+  "extract": {
+    "lifts": {
+      "root": "remontee[*]",
+      "name": "title",
+      "status": "open",
+      "open": ["true"],
+      "closed": ["false"]
+    },
+    "pistes": {
+      "root": "piste[*]",
+      "name": "title",
+      "status": "open",
+      "open": ["true"],
+      "closed": ["false"]
+    }
+  },
+  "license": "Destination Mont Champ du Feu – Betreiberbericht",
+  "notes": "JSON eingebettet im <script type='application/json' class='js-feedJson'> der Startseite. Stand 22.12.2026: alle Lifte/Pisten zu (Saisonbeginn, kein Schnee). OSM zählt 10 way-based Liftobjekte, Board publiziert 9."
+}

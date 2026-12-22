@@ -1,0 +1,57 @@
+{
+  "id": "roundtop-mountain",
+  "name": "Roundtop Mountain Resort",
+  "scope": "Pennsylvania, USA",
+  "country": "us",
+  "timezone": "America/New_York",
+  "osmIDs": ["way/390539624"],
+  "url": "https://skiroundtop.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+  "kind": "browser",
+  "scroll": true,
+  "headers": {
+    "Accept-Language": "en-US,en;q=0.9"
+  },
+  "extract": {
+    "snow": false,
+    "lifts": {
+      "rows": ".liftStatus__lifts__row",
+      "name": [
+        ".liftStatus__lifts__row__title",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']:nth-child(1)",
+        "@class"
+      ],
+      "kind": [
+        ".sr-only",
+        "text"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ]
+    },
+    "pistes": {
+      "rows": ".trailStatus__trails__row",
+      "name": [
+        ".trailStatus__trails__row--name",
+        "text"
+      ],
+      "status": [
+        "[class*='icon-status-']:nth-child(1)",
+        "@class"
+      ],
+      "open": [
+        "icon-status-open"
+      ],
+      "closed": [
+        "icon-status-closed"
+      ]
+    }
+  },
+  "license": "Roundtop Mountain Resort lift and terrain status",
+  "notes": "Vail Resorts platform behind Akamai bot protection; requires kind: browser to render the lift and trail tables. Same selector classes as Beaver Creek/Vail but different component IDs. Pistes have no snow report on the page (all values zero in off-season)."
+}

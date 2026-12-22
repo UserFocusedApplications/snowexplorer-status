@@ -1,0 +1,82 @@
+{
+  "id": "bernex",
+  "name": "Bernex Dent d'Oche",
+  "scope": "Bernex, Chablais, Haute-Savoie, Frankreich — domaine skiable au pied de la Dent d'Oche (1 000–1 900 m)",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "relation/5759124"
+  ],
+  "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=bernex&lang=fr&isSoir=false&displayBloc=0-2-3-4",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "span.intro_maj",
+      "pattern": "(\\d{2}/\\d{2}/\\d{4}[^< ]*)"
+    },
+    "lifts": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='LIFT']), div.liaisons div.POI_info:has(img.img_type[src*='GONDOLA']), div.liaisons div.POI_info:has(img.img_type[src*='MAGIC_CARPET']), div.liaisons div.POI_info:has(img.img_type[src*='CABLE_CAR']), div.liaisons div.POI_info:has(img.img_type[src*='ROPE_TOW'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/([A-Z_]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ],
+      "plannedOpen": [
+        "lp_runway_trail_scheduled"
+      ]
+    },
+    "pistes": {
+      "rows": "div.liaisons div.POI_info:has(img.img_type[src*='DOWNHILL_SKIING'])",
+      "name": [
+        "span.nom",
+        "text"
+      ],
+      "status": [
+        "img[alt='statut ouverture']",
+        "@src"
+      ],
+      "kind": [
+        "img.img_type",
+        "@src",
+        "image/type/DOWNHILL_SKIING_([A-Z]+)\\.svg"
+      ],
+      "open": [
+        "lp_runway_trail_opened"
+      ],
+      "closed": [
+        "lp_runway_trail_closed",
+        "lp_runway_trail_out_period",
+        "lp_runway_trail_on_hold"
+      ],
+      "unknown": [
+        "lp_runway_trail_scheduled",
+        "lp_runway_trail_delayed"
+      ]
+    }
+  },
+  "license": "Bulletin météo & d'ouverture du domaine, Station de Bernex (Lumiplan, bulletin pro)",
+  "notes": "Lumiplan-Bulletin bulletinv3.lumiplan.pro/bulletin.php?station=bernex&lang=fr — gleiche Struktur wie foret-blanche-vars-risoul (div.liaisons/div.POI_info, span.nom, img[alt='statut ouverture'] mit lp_runway_trail_opened/closed; Lifttyp aus img.img_type). Die Seite enthält zwei Bereiche: 'Remontées Mécaniques' (10 Lifte) und 'Pistes et activités' (17 Abfahrten). Keine JavaScript-Fähigkeit nötig, Server-rendered HTML."
+}

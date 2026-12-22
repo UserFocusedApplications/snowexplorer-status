@@ -1,0 +1,55 @@
+{
+  "id": "parang",
+  "name": "Parâng",
+  "scope": "Parâng, Petroșani, Hunedoara, Rumänien",
+  "country": "ro",
+  "timezone": "Europe/Bucharest",
+  "osmIDs": [
+    "way/762509621"
+  ],
+  "url": "https://undeschiem.ro/statiune/parang-petrosani",
+  "kind": "html",
+  "extract": {
+    "lifts": {
+      "rows": "div.instalatii-grid > div.instalatie-card",
+      "name": [
+        "span.instalatie-nume",
+        "text"
+      ],
+      "status": [
+        "span.instalatie-stari > span.pill",
+        "text"
+      ],
+      "open": [
+        "Funcțională"
+      ],
+      "closed": [
+        "Închisă"
+      ]
+    },
+    "pistes": {
+      "rows": "table.partii-table > tbody > tr",
+      "name": [
+        "td.partie-nume",
+        "text"
+      ],
+      "skip": "^Pârtie|^Stare|^[Tt]h",
+      "status": [
+        "td.partie-stare span.pill",
+        "@class"
+      ],
+      "open": [
+        "pill-open"
+      ],
+      "closed": [
+        "pill-closed"
+      ]
+    }
+  },
+  "updated": {
+    "selector": "div.dash-head h2",
+    "pattern": "\\d{2}\\.\\d{2}\\.\\d{4}"
+  },
+  "license": "UndeSchiem.ro – Piste und Lift Status für rumänische Skigebiete",
+  "notes": "Community-basierte Plattform undeSchiem.ro mit Lift- und Pistenstatus für rumänische Skiorte. Serverseitig gerendertes HTML, kein JavaScript notwendig. Lifte: div.instalatie-card, Name in span.instalatie-nume, Status-Klasse im Pill-Span innerhalb von div.instalatie-stari (pill-open = Funcționalâ / open, pill-closed = Închisâ / closed). Pisten: table.partii-table, Name in td.partie-nume, Status als class-Attribut des Pill-Spans in td.partie-stare (pill-closed = Închisâ, pill-open = Deschisâ). Die Plattform listet aktuell 4 Lifte und 5 Pisten; OSM (way/762509621) weist 13 Lifte aus. Betreiber ist Primăria Municipiuului Petroşani (zwei Telescaune + Babylift) + SC Omb Montana 2004 SRL (Teleschi EuroParâng), beide ohne eigene Online-Statusseite."
+}

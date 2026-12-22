@@ -1,0 +1,39 @@
+{
+  "id": "valdelinares",
+  "name": "Valdelinares",
+  "scope": "Sierra de Gúdar, Teruel, Aragón, España",
+  "country": "es",
+  "timezone": "Europe/Madrid",
+  "osmIDs": ["relation/8534693"],
+  "url": "https://www.aramon.com/valdelinares/partes/parteNieve",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "es-ES,es;q=0.9,en;q=0.5"
+  },
+  "extract": {
+    "lifts": {
+      "rows": "[id^=\"sector-panel-\"] .score-list:has(> .score-list__header:-soup-contains(\"Remontes\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    },
+    "pistes": {
+      "rows": "[id^=\"sector-panel-\"] .score-list:has(> .score-list__header:-soup-contains(\"Pistas\")) .score-item",
+      "name": ["span.score-item__text", "text"],
+      "status": ["div.tag-legend", "@class"],
+      "kind": ["div.tag-legend span.tag-legend__value-text", "text"],
+      "open": ["tag-legend--open", "tag-legend--warning"],
+      "closed": ["tag-legend--close"],
+      "unknown": ["tag-legend--process"]
+    }
+  },
+  "updated": {
+    "selector": ".intro-page__desc",
+    "pattern": "Emitido a las (?P<hours>\\d+):(?P<minutes>\\d+) h del (?P<day>\\d{1,2}) de (?P<month>\\w+) de (?P<year>\\d{4})"
+  },
+  "license": "Aramón — Parte de nieve diario Valdelinares (aramon.com)",
+  "notes": "Official Aramón board for Valdelinares/Javalambre. No valdelinares.com domain; resort has no independent website. Page is server-rendered HTML, no JS/API needed. Single sector panel (#sector-panel-0) with two sections inside one .score-list wrapper: Pistas then Remontes. Rows use .score-list__header > p.score-list__title as section headings. Status classes: tag-legend--open = Abierta, tag-legend--close = Cerrada, tag-legend--warning = Parcialmente abierta, tag-legend--process = En proceso de apertura. kind = lift type (TS/TQ/CT) or piste colour (Verde/Azul/Roja/Negra). On Dec 22 2026 operator reports 5/10 lifts open and 4/13 pistes open. Timestamp format: 'Emitido a las 9:37 h del 22 de diciembre de 2026'. Operator confirmed 10 lifts."
+}
