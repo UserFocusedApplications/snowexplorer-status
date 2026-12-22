@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-22T09:22:14+00:00",
-  "validUntil": "2026-12-29T09:22:14+00:00",
+  "fetchedAt": "2026-12-22T13:40:34+00:00",
+  "validUntil": "2026-12-29T13:40:34+00:00",
   "source": {
     "name": "Col d'Ornon",
     "url": "https://www.col-dornon.com/preparer/etat-des-pistes/",
@@ -20,8 +20,8 @@
     "license": "Col d'Ornon — État des pistes (col-dornon.com)"
   },
   "counts": {
-    "open": 0,
-    "closed": 3,
+    "open": 3,
+    "closed": 0,
     "unknown": 0,
     "total": 3
   },
@@ -29,7 +29,7 @@
     {
       "id": "col-dornon-0",
       "name": "Côtes du Col",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "col-dornon-1",
       "name": "Clos de la Mure",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "col-dornon-2",
       "name": "Bois Barlet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -59,6 +59,7 @@
   },
   "pistes": [],
   "snow": {
-    "depthCm": 15
+    "valleyCm": 20,
+    "mountainCm": 80
   }
 }
