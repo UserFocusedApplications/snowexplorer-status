@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T12:14:13+00:00",
-  "validUntil": "2026-12-26T12:14:13+00:00",
+  "fetchedAt": "2026-12-22T09:22:14+00:00",
+  "validUntil": "2026-12-29T09:22:14+00:00",
   "source": {
     "name": "Arabba",
     "url": "https://www.dolomitisuperski.com/it/live-info/impianti/arabba-marmolada",
@@ -20,9 +20,9 @@
     "license": "Resort's own report — Dolomiti Superski / Funivie Arabba S.p.A. Società Benefit (dolomitisuperski.com)"
   },
   "counts": {
-    "open": 14,
-    "closed": 2,
-    "unknown": 2,
+    "open": 17,
+    "closed": 1,
+    "unknown": 0,
     "total": 18
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "arabba-3",
       "name": "Sass de la Vegla",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 2"
@@ -61,7 +61,7 @@
     {
       "id": "arabba-4",
       "name": "Mesola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4"
@@ -165,17 +165,249 @@
     {
       "id": "arabba-17",
       "name": "Incisa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 25,
+    "closed": 8,
     "unknown": 0,
-    "total": 0
+    "total": 33
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "arabba-p0",
+      "name": "Alpenrose",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p1",
+      "name": "Arabba",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p2",
+      "name": "Avoie",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p3",
+      "name": "Le Pale",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p4",
+      "name": "Belvedere I",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p5",
+      "name": "Belvedere 2",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p6",
+      "name": "Burz",
+      "kind": "Difficile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p7",
+      "name": "Campolongo",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p8",
+      "name": "Cherz 1",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p9",
+      "name": "Cherz 2",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p10",
+      "name": "Fodoma",
+      "kind": "Difficile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p11",
+      "name": "Incisa",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p12",
+      "name": "Maria",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p13",
+      "name": "Mesola",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p14",
+      "name": "Ornella",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p15",
+      "name": "Variante Sole",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p16",
+      "name": "Pista del Sole",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p17",
+      "name": "Pordoi",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p18",
+      "name": "Portados",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p19",
+      "name": "Variante Ornella",
+      "kind": "Difficile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p20",
+      "name": "Rutort",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p21",
+      "name": "Salere",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p22",
+      "name": "Sass De La Vegla",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p23",
+      "name": "Sourasass",
+      "kind": "Difficile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p24",
+      "name": "Plan Boè",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p25",
+      "name": "Rientro",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p26",
+      "name": "Savinè",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p27",
+      "name": "La Vizza",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p28",
+      "name": "Variante Le Pale",
+      "kind": "Medio",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p29",
+      "name": "Rientro",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p30",
+      "name": "Raccordo Salere - Alpenrose",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p31",
+      "name": "Antercrëp",
+      "kind": "Medio",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arabba-p32",
+      "name": "Variante Avoie",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    }
+  ]
 }
