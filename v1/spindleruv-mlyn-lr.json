@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Prague",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Svatý Petr - Pláň",
     "url": "https://laravel.skiareal.cz/api/spindleruv-mlyn/lanovky?lang=cs",
@@ -20,8 +20,8 @@
     "license": "Skiareál Špindlerův Mlýn (TMR), provozní přehled lanovek a sjezdovek (Betreiberangabe)"
   },
   "counts": {
-    "open": 8,
-    "closed": 6,
+    "open": 9,
+    "closed": 5,
     "unknown": 0,
     "total": 14
   },
@@ -77,7 +77,7 @@
     {
       "id": "spindleruv-mlyn-lr-6",
       "name": "Stoh",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,9 +140,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 12,
-    "closed": 11,
-    "unknown": 1,
+    "open": 14,
+    "closed": 10,
+    "unknown": 0,
     "total": 24
   },
   "pistes": [
@@ -164,7 +164,7 @@
       "id": "spindleruv-mlyn-lr-p2",
       "name": "Lesní",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -255,7 +255,7 @@
       "id": "spindleruv-mlyn-lr-p15",
       "name": "Svatý Petr - Stoh",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

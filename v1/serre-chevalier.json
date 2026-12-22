@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Serre-Chevalier",
     "url": "https://serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactifs",
@@ -21,9 +21,9 @@
     "license": "Serre-Chevalier's own snow report (Websenso widget on serre-chevalier.com)"
   },
   "counts": {
-    "open": 40,
-    "closed": 17,
-    "unknown": 0,
+    "open": 45,
+    "closed": 11,
+    "unknown": 1,
     "total": 57
   },
   "lifts": [
@@ -142,7 +142,7 @@
     {
       "id": "serre-chevalier-14",
       "name": "Aya",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Télésiège"
@@ -246,7 +246,7 @@
     {
       "id": "serre-chevalier-27",
       "name": "Lauzières",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Télésiège"
@@ -286,7 +286,7 @@
     {
       "id": "serre-chevalier-32",
       "name": "Yret",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Télésiège"
@@ -374,7 +374,7 @@
     {
       "id": "serre-chevalier-43",
       "name": "École de Fréjus",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Téléski"
@@ -382,7 +382,7 @@
     {
       "id": "serre-chevalier-44",
       "name": "Clot de l'Étoile",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Téléski"
@@ -390,7 +390,7 @@
     {
       "id": "serre-chevalier-45",
       "name": "Téléski EYCHAUDA",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Téléski"
@@ -485,9 +485,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 47,
-    "closed": 2,
-    "unknown": 33,
+    "open": 50,
+    "closed": 30,
+    "unknown": 2,
     "total": 82
   },
   "pistes": [
@@ -495,14 +495,14 @@
       "id": "serre-chevalier-p0",
       "name": "AIGUILLETTE",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p1",
       "name": "AILEFROIDE",
       "kind": "Noire",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -516,7 +516,7 @@
       "id": "serre-chevalier-p3",
       "name": "AYA",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -558,14 +558,14 @@
       "id": "serre-chevalier-p9",
       "name": "BRETELLE CORVARIA",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p10",
       "name": "BRIANCE",
       "kind": "Verte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -579,14 +579,14 @@
       "id": "serre-chevalier-p12",
       "name": "CASSE DU BOEUF",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p13",
       "name": "CELVAN",
       "kind": "Verte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -614,28 +614,28 @@
       "id": "serre-chevalier-p17",
       "name": "CHEMIN",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p18",
       "name": "CHEMIN DE RONDE",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p19",
       "name": "CHENE",
       "kind": "Verte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p20",
       "name": "CLOT GAILLARD",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -649,14 +649,14 @@
       "id": "serre-chevalier-p22",
       "name": "COL DU VENT",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p23",
       "name": "COMBE RATEAU",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -670,42 +670,42 @@
       "id": "serre-chevalier-p25",
       "name": "CONDAMINE",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p26",
       "name": "CORVARIA",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p27",
       "name": "COULOIRS",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p28",
       "name": "CREUX DU LOUP",
       "kind": "Noire",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p29",
       "name": "CROCUS",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p30",
       "name": "CROIX MICHEL",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -733,7 +733,7 @@
       "id": "serre-chevalier-p34",
       "name": "EDUITS",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -803,21 +803,21 @@
       "id": "serre-chevalier-p44",
       "name": "GRANDE GARGOUILLE",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p45",
       "name": "ISOLEE",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p46",
       "name": "JARDIN",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -852,7 +852,7 @@
       "id": "serre-chevalier-p51",
       "name": "LUC ALPHAND",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -887,7 +887,7 @@
       "id": "serre-chevalier-p56",
       "name": "NOIRE CIBOUIT",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -915,14 +915,14 @@
       "id": "serre-chevalier-p60",
       "name": "PRAIRIES",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p61",
       "name": "PRE DE JEANNE",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -936,7 +936,7 @@
       "id": "serre-chevalier-p63",
       "name": "REMPARTS",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -971,21 +971,21 @@
       "id": "serre-chevalier-p68",
       "name": "Aravet",
       "kind": "Verte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p69",
       "name": "ROUTE DES ESPAGNOLS",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p70",
       "name": "ROUTE FREJUS",
       "kind": "Verte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1013,7 +1013,7 @@
       "id": "serre-chevalier-p74",
       "name": "TABUC",
       "kind": "Noire",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1034,7 +1034,7 @@
       "id": "serre-chevalier-p77",
       "name": "TRAVERSE",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1055,14 +1055,14 @@
       "id": "serre-chevalier-p80",
       "name": "VAUBAN",
       "kind": "Rouge",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "serre-chevalier-p81",
       "name": "YETI",
       "kind": "Bleue",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     }
   ]

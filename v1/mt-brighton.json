@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Detroit",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:32+00:00",
-  "validUntil": "2026-12-26T13:21:32+00:00",
+  "fetchedAt": "2026-12-22T08:21:57+00:00",
+  "validUntil": "2026-12-29T08:21:57+00:00",
   "source": {
     "name": "Mt. Brighton",
     "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,8 +20,8 @@
     "license": "Mt. Brighton's own lift and terrain status"
   },
   "counts": {
-    "open": 1,
-    "closed": 0,
+    "open": 0,
+    "closed": 1,
     "unknown": 2,
     "total": 3
   },
@@ -37,7 +37,7 @@
     {
       "id": "mt-brighton-1",
       "name": "Chair 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -53,9 +53,9 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 4,
+    "closed": 6,
     "unknown": 0,
-    "total": 4
+    "total": 6
   },
   "pistes": [
     {
@@ -74,13 +74,27 @@
     },
     {
       "id": "mt-brighton-p2",
+      "name": "Spike's Folly",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p3",
+      "name": "Thalacker's",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p4",
       "name": "Gasoline Alley",
       "kind": "terrainpark",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "mt-brighton-p3",
+      "id": "mt-brighton-p5",
       "name": "Sawtooth Ridge",
       "kind": "terrainpark",
       "status": "closed",
@@ -88,7 +102,7 @@
     }
   ],
   "snow": {
-    "newCm": 2,
+    "newCm": 0,
     "depthCm": 45
   }
 }

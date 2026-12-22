@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Val Cenis",
     "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
@@ -20,9 +20,9 @@
     "license": "Bulletin d'ouverture officiel Val Cenis (SkiOnLive)"
   },
   "counts": {
-    "open": 22,
-    "closed": 0,
-    "unknown": 6,
+    "open": 24,
+    "closed": 1,
+    "unknown": 3,
     "total": 28
   },
   "lifts": [
@@ -133,7 +133,7 @@
     {
       "id": "val-cenis-13",
       "name": "Essarts",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "val-cenis-18",
       "name": "Plan des Champs",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "val-cenis-20",
       "name": "Pont des Chèvres",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -252,10 +252,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 51,
-    "closed": 14,
+    "open": 49,
+    "closed": 17,
     "unknown": 1,
-    "total": 66
+    "total": 67
   },
   "pistes": [
     {
@@ -281,9 +281,9 @@
     },
     {
       "id": "val-cenis-p3",
-      "name": "Forestière",
+      "name": "Haut Forestière",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -584,7 +584,7 @@
       "id": "val-cenis-p46",
       "name": "Vers le Mont Cenis",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -647,7 +647,7 @@
       "id": "val-cenis-p55",
       "name": "Villeneuve",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -716,6 +716,13 @@
     {
       "id": "val-cenis-p65",
       "name": "Solert Bas",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "val-cenis-p66",
+      "name": "Bas Forestière",
       "kind": null,
       "status": "open",
       "reportedAt": null

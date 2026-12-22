@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:32+00:00",
-  "validUntil": "2026-12-26T13:21:32+00:00",
+  "fetchedAt": "2026-12-22T08:21:57+00:00",
+  "validUntil": "2026-12-29T08:21:57+00:00",
   "source": {
     "name": "Crested Butte Mountain Resort",
     "url": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 8,
-    "unknown": 7,
+    "closed": 5,
+    "unknown": 10,
     "total": 15
   },
   "lifts": [
@@ -69,7 +69,7 @@
     {
       "id": "crested-butte-mountain-resort-5",
       "name": "West Wall Lift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -85,7 +85,7 @@
     {
       "id": "crested-butte-mountain-resort-7",
       "name": "Pine Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -93,7 +93,7 @@
     {
       "id": "crested-butte-mountain-resort-8",
       "name": "Spruce Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -148,8 +148,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 41,
-    "closed": 127,
+    "open": 47,
+    "closed": 121,
     "unknown": 0,
     "total": 168
   },
@@ -452,7 +452,7 @@
       "id": "crested-butte-mountain-resort-p42",
       "name": "Ruby Road",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -557,7 +557,7 @@
       "id": "crested-butte-mountain-resort-p57",
       "name": "T-Bar Road",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -578,7 +578,7 @@
       "id": "crested-butte-mountain-resort-p60",
       "name": "Buckley",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -662,7 +662,7 @@
       "id": "crested-butte-mountain-resort-p72",
       "name": "Lower International",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -998,14 +998,14 @@
       "id": "crested-butte-mountain-resort-p120",
       "name": "Beginner Area - Pine Conveyor",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crested-butte-mountain-resort-p121",
       "name": "Beginner Area - Spruce Conveyor",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1333,6 +1333,6 @@
   ],
   "snow": {
     "newCm": 0,
-    "depthCm": 76
+    "depthCm": 68
   }
 }

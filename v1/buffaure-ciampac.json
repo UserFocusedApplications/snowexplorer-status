@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Buffaure - Ciampac",
     "url": "mqtt://None/None",
@@ -20,8 +20,8 @@
     "license": "Dolomiti Superski Open Data (tourism.api.opendatahub.com, source=dss) – Buffaure / Ciampac"
   },
   "counts": {
-    "open": 9,
-    "closed": 5,
+    "open": 12,
+    "closed": 2,
     "unknown": 0,
     "total": 14
   },
@@ -85,7 +85,7 @@
     {
       "id": "buffaure-ciampac-7",
       "name": "Pera-Pozza",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "buffaure-ciampac-10",
       "name": "Pozza-Campitello",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "buffaure-ciampac-11",
       "name": "Pozza-Pera",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 15,
-    "closed": 7,
+    "open": 12,
+    "closed": 10,
     "unknown": 0,
     "total": 22
   },
@@ -192,7 +192,7 @@
       "id": "buffaure-ciampac-p6",
       "name": "Delle Baite",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -227,14 +227,14 @@
       "id": "buffaure-ciampac-p11",
       "name": "Sasso di Rocca 1",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "buffaure-ciampac-p12",
       "name": "Sasso di Rocca 2",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

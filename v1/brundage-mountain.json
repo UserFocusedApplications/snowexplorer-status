@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Brundage Mountain",
     "url": "https://brundage.com/on-the-mountain/grooming-report/",
@@ -20,22 +20,30 @@
     "license": "Brundage Mountain — Betreiberbericht (automatisch erkannte Tabelle)"
   },
   "counts": {
-    "open": 16,
+    "open": 23,
     "closed": 1,
-    "unknown": 21,
-    "total": 38
+    "unknown": 15,
+    "total": 39
   },
   "lifts": [
     {
       "id": "brundage-mountain-0",
-      "name": "North",
-      "status": "unknown",
+      "name": "North Lodge Lane",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "brundage-mountain-1",
+      "name": "North",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "brundage-mountain-2",
       "name": "Rodeo",
       "status": "unknown",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-2",
+      "id": "brundage-mountain-3",
       "name": "Lower Rodeo",
       "status": "unknown",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-3",
+      "id": "brundage-mountain-4",
       "name": "Northwoods Way",
       "status": "unknown",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-4",
+      "id": "brundage-mountain-5",
       "name": "Stair Step",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-5",
+      "id": "brundage-mountain-6",
       "name": "Sidewinder",
       "status": "open",
       "reportedAt": null,
@@ -75,24 +83,16 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-6",
-      "name": "Main Street",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "brundage-mountain-7",
-      "name": "Upper Slobovia",
-      "status": "unknown",
+      "name": "Main Street",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "brundage-mountain-8",
-      "name": "Judd's Gem",
+      "name": "Upper Slobovia",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "brundage-mountain-9",
-      "name": "Ranger Trail",
+      "name": "Judd's Gem",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -108,7 +108,7 @@
     },
     {
       "id": "brundage-mountain-10",
-      "name": "The Face",
+      "name": "Ranger Trail",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -116,23 +116,23 @@
     },
     {
       "id": "brundage-mountain-11",
-      "name": "Upper Alpine",
-      "status": "unknown",
+      "name": "The Face",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "brundage-mountain-12",
-      "name": "Lower Alpine",
-      "status": "unknown",
+      "name": "Upper Alpine",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "brundage-mountain-13",
-      "name": "Beeline",
+      "name": "Lower Alpine",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -140,7 +140,7 @@
     },
     {
       "id": "brundage-mountain-14",
-      "name": "Warren's Way",
+      "name": "Beeline",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -148,15 +148,15 @@
     },
     {
       "id": "brundage-mountain-15",
-      "name": "Engen",
-      "status": "unknown",
+      "name": "Warren's Way",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "brundage-mountain-16",
-      "name": "Skid Row",
+      "name": "Engen",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -164,7 +164,7 @@
     },
     {
       "id": "brundage-mountain-17",
-      "name": "Meadow Bowl",
+      "name": "Skid Row",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -172,6 +172,14 @@
     },
     {
       "id": "brundage-mountain-18",
+      "name": "Meadow Bowl",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "brundage-mountain-19",
       "name": "45th Parallel",
       "status": "unknown",
       "reportedAt": null,
@@ -179,7 +187,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-19",
+      "id": "brundage-mountain-20",
       "name": "Dixie",
       "status": "open",
       "reportedAt": null,
@@ -187,7 +195,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-20",
+      "id": "brundage-mountain-21",
       "name": "Swinger",
       "status": "open",
       "reportedAt": null,
@@ -195,7 +203,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-21",
+      "id": "brundage-mountain-22",
       "name": "Stump",
       "status": "open",
       "reportedAt": null,
@@ -203,7 +211,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-22",
+      "id": "brundage-mountain-23",
       "name": "Lakeview Ridge",
       "status": "unknown",
       "reportedAt": null,
@@ -211,7 +219,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-23",
+      "id": "brundage-mountain-24",
       "name": "Easy Way",
       "status": "open",
       "reportedAt": null,
@@ -219,7 +227,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-24",
+      "id": "brundage-mountain-25",
       "name": "Temptation",
       "status": "unknown",
       "reportedAt": null,
@@ -227,7 +235,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-25",
+      "id": "brundage-mountain-26",
       "name": "Sensation",
       "status": "unknown",
       "reportedAt": null,
@@ -235,7 +243,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-26",
+      "id": "brundage-mountain-27",
       "name": "Celebration",
       "status": "unknown",
       "reportedAt": null,
@@ -243,7 +251,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-27",
+      "id": "brundage-mountain-28",
       "name": "Boydstun Lane",
       "status": "open",
       "reportedAt": null,
@@ -251,7 +259,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-28",
+      "id": "brundage-mountain-29",
       "name": "Johnny's Glade",
       "status": "closed",
       "reportedAt": null,
@@ -259,16 +267,8 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-29",
-      "name": "South Lodge Lane",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "brundage-mountain-30",
-      "name": "To Bear",
+      "name": "South Lodge Lane",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -276,6 +276,14 @@
     },
     {
       "id": "brundage-mountain-31",
+      "name": "To Bear",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "brundage-mountain-32",
       "name": "Centennial Lane",
       "status": "unknown",
       "reportedAt": null,
@@ -283,7 +291,7 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-32",
+      "id": "brundage-mountain-33",
       "name": "North of North",
       "status": "unknown",
       "reportedAt": null,
@@ -291,16 +299,8 @@
       "liftType": null
     },
     {
-      "id": "brundage-mountain-33",
-      "name": "NW Passage",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "brundage-mountain-34",
-      "name": "The Slots",
+      "name": "NW Passage",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -308,7 +308,7 @@
     },
     {
       "id": "brundage-mountain-35",
-      "name": "Lower Slots",
+      "name": "The Slots",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -316,7 +316,7 @@
     },
     {
       "id": "brundage-mountain-36",
-      "name": "Slots Gulley",
+      "name": "Lower Slots",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -324,6 +324,14 @@
     },
     {
       "id": "brundage-mountain-37",
+      "name": "Slots Gulley",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "brundage-mountain-38",
       "name": "Valley Girl",
       "status": "unknown",
       "reportedAt": null,

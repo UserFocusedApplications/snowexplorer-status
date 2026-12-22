@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:32+00:00",
-  "validUntil": "2026-12-26T13:21:32+00:00",
+  "fetchedAt": "2026-12-22T08:21:57+00:00",
+  "validUntil": "2026-12-29T08:21:57+00:00",
   "source": {
     "name": "Park City Mountain Resort",
     "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Park City Mountain terrain and lift status"
   },
   "counts": {
-    "open": 0,
-    "closed": 18,
-    "unknown": 25,
+    "open": 4,
+    "closed": 13,
+    "unknown": 26,
     "total": 43
   },
   "lifts": [
@@ -85,7 +85,7 @@
     {
       "id": "park-city-mountain-resort-7",
       "name": "Quicksilver CV Side",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "park-city-mountain-resort-8",
       "name": "Quicksilver MV Side",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "park-city-mountain-resort-9",
       "name": "Iron Mountain Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "park-city-mountain-resort-11",
       "name": "Timberline",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "park-city-mountain-resort-13",
       "name": "Jupiter Lift",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "park-city-mountain-resort-17",
       "name": "Frostwood Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "park-city-mountain-resort-18",
       "name": "Red Pine Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "park-city-mountain-resort-19",
       "name": "Skyway Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "park-city-mountain-resort-20",
       "name": "Sunrise Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -372,8 +372,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 105,
-    "closed": 244,
+    "open": 125,
+    "closed": 224,
     "unknown": 0,
     "total": 349
   },
@@ -403,14 +403,14 @@
       "id": "park-city-mountain-resort-p3",
       "name": "Mid-Mountain",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p4",
       "name": "Mid-Mountain Cutoff",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -473,7 +473,7 @@
       "id": "park-city-mountain-resort-p13",
       "name": "Mid-Mountain Meadows",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -599,14 +599,14 @@
       "id": "park-city-mountain-resort-p31",
       "name": "P-Zone",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p32",
       "name": "Pinyon Ridge",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1103,14 +1103,14 @@
       "id": "park-city-mountain-resort-p103",
       "name": "Cascade",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p104",
       "name": "Chrome Alley",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1194,7 +1194,7 @@
       "id": "park-city-mountain-resort-p116",
       "name": "White Pine",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1236,14 +1236,14 @@
       "id": "park-city-mountain-resort-p122",
       "name": "1st Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p123",
       "name": "6 Bells",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1257,14 +1257,14 @@
       "id": "park-city-mountain-resort-p125",
       "name": "Dead Tree",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p126",
       "name": "Fortune Teller",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1285,7 +1285,7 @@
       "id": "park-city-mountain-resort-p129",
       "name": "Indicator",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1306,7 +1306,7 @@
       "id": "park-city-mountain-resort-p132",
       "name": "Main Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1334,7 +1334,7 @@
       "id": "park-city-mountain-resort-p136",
       "name": "Portuguese Gap",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1348,7 +1348,7 @@
       "id": "park-city-mountain-resort-p138",
       "name": "Rhino",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1362,21 +1362,21 @@
       "id": "park-city-mountain-resort-p140",
       "name": "Scott's Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p141",
       "name": "Shadow Ridge",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p142",
       "name": "Silver Cliff",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1390,21 +1390,21 @@
       "id": "park-city-mountain-resort-p144",
       "name": "War Zone",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p145",
       "name": "West Face",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p146",
       "name": "West Scott's Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1418,7 +1418,7 @@
       "id": "park-city-mountain-resort-p148",
       "name": "King Con Access",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1432,7 +1432,7 @@
       "id": "park-city-mountain-resort-p150",
       "name": "Rosebud",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1649,7 +1649,7 @@
       "id": "park-city-mountain-resort-p181",
       "name": "Badger's Bypass",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1782,7 +1782,7 @@
       "id": "park-city-mountain-resort-p200",
       "name": "Snow Dancer",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2048,7 +2048,7 @@
       "id": "park-city-mountain-resort-p238",
       "name": "Drift",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2111,7 +2111,7 @@
       "id": "park-city-mountain-resort-p247",
       "name": "Dividend",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2181,7 +2181,7 @@
       "id": "park-city-mountain-resort-p257",
       "name": "Treasure Hollow",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2671,7 +2671,7 @@
       "id": "park-city-mountain-resort-p327",
       "name": "Jupiter Access",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2824,6 +2824,6 @@
   ],
   "snow": {
     "newCm": 0,
-    "depthCm": 76
+    "depthCm": 73
   }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Schmittenhöhe Zell am See",
     "url": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
@@ -20,8 +20,8 @@
     "license": "Schmittenhöhe Bergbahnen – schmitten.at, Öffnungszeiten der Anlagen & Pisten"
   },
   "counts": {
-    "open": 23,
-    "closed": 4,
+    "open": 25,
+    "closed": 2,
     "unknown": 0,
     "total": 27
   },
@@ -180,6 +180,14 @@
     },
     {
       "id": "schmittenhohe-zell-am-see-19",
+      "name": "Schmiedhoflift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Schlepplift"
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-20",
       "name": "Hochmaisbahn",
       "status": "open",
       "reportedAt": null,
@@ -187,16 +195,8 @@
       "liftType": "6er Sesselbahn"
     },
     {
-      "id": "schmittenhohe-zell-am-see-20",
-      "name": "Schmidolins Zauberteppich",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Förderband"
-    },
-    {
       "id": "schmittenhohe-zell-am-see-21",
-      "name": "Enzianlift",
+      "name": "23 Bambilift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -204,14 +204,30 @@
     },
     {
       "id": "schmittenhohe-zell-am-see-22",
-      "name": "Ebenbergbahn",
+      "name": "Schmidolins Zauberteppich",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "2er Sesselbahn"
+      "liftType": "Förderband"
     },
     {
       "id": "schmittenhohe-zell-am-see-23",
+      "name": "Enzianlift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Schlepplift"
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-24",
+      "name": "Schidolins Drachentunnel",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Förderband"
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-25",
       "name": "Sonnenalmbahn",
       "status": "closed",
       "reportedAt": null,
@@ -219,33 +235,17 @@
       "liftType": "Tragseilbahn, Pendelbahn"
     },
     {
-      "id": "schmittenhohe-zell-am-see-24",
-      "name": "Schmiedhoflift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Schlepplift"
-    },
-    {
-      "id": "schmittenhohe-zell-am-see-25",
-      "name": "23 Bambilift",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Schlepplift"
-    },
-    {
       "id": "schmittenhohe-zell-am-see-26",
-      "name": "Schidolins Drachentunnel",
+      "name": "Ebenbergbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Förderband"
+      "liftType": "2er Sesselbahn"
     }
   ],
   "pisteCounts": {
-    "open": 37,
-    "closed": 15,
+    "open": 41,
+    "closed": 11,
     "unknown": 0,
     "total": 52
   },
@@ -490,113 +490,113 @@
     },
     {
       "id": "schmittenhohe-zell-am-see-p34",
+      "name": "X1 Breiteck Route",
+      "kind": "skiroute",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-p35",
+      "name": "Eiskanal Route",
+      "kind": "skiroute",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-p36",
       "name": "Piste Fallegglift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p35",
+      "id": "schmittenhohe-zell-am-see-p37",
       "name": "Piste Enzianlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p36",
+      "id": "schmittenhohe-zell-am-see-p38",
+      "name": "Piste Drachentunnel",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-p39",
       "name": "Piste Zauberteppich",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p37",
+      "id": "schmittenhohe-zell-am-see-p40",
+      "name": "Piste Bambilift",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "schmittenhohe-zell-am-see-p41",
       "name": "5b Skiweg Nord",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p38",
+      "id": "schmittenhohe-zell-am-see-p42",
       "name": "Slalomhang",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p39",
+      "id": "schmittenhohe-zell-am-see-p43",
       "name": "7 Zeller Skiweg",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p40",
-      "name": "X1 Breiteck Route",
-      "kind": "skiroute",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "schmittenhohe-zell-am-see-p41",
+      "id": "schmittenhohe-zell-am-see-p44",
       "name": "Ketting Route",
       "kind": "skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p42",
+      "id": "schmittenhohe-zell-am-see-p45",
       "name": "Sonnengrat Route",
       "kind": "skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p43",
+      "id": "schmittenhohe-zell-am-see-p46",
       "name": "Viehhofen-Abfahrt (Skiroute)",
       "kind": "skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p44",
+      "id": "schmittenhohe-zell-am-see-p47",
       "name": "Sonnenkogel Route",
       "kind": "skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p45",
+      "id": "schmittenhohe-zell-am-see-p48",
       "name": "Rodeo Buckelpiste",
       "kind": "skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "schmittenhohe-zell-am-see-p46",
-      "name": "Eiskanal Route",
-      "kind": "skiroute",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "schmittenhohe-zell-am-see-p47",
+      "id": "schmittenhohe-zell-am-see-p49",
       "name": "Kanonenrohr Route",
       "kind": "skiroute",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "schmittenhohe-zell-am-see-p48",
-      "name": "Piste Drachentunnel",
-      "kind": "leicht",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "schmittenhohe-zell-am-see-p49",
-      "name": "Piste Bambilift",
-      "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },

@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Savognin",
     "url": "https://winter.intermaps.com/savognin_bivio_albula/snow-report/20039?lang=de",
@@ -21,9 +21,9 @@
     "license": "Savognin Bergbahnen AG — intermaps-Wintersportbericht (winter.intermaps.com/savognin_bivio_albula), eingebettet auf valsurses.ch/de/savognin"
   },
   "counts": {
-    "open": 4,
-    "closed": 8,
-    "unknown": 0,
+    "open": 6,
+    "closed": 3,
+    "unknown": 3,
     "total": 12
   },
   "lifts": [
@@ -62,10 +62,11 @@
     {
       "id": "savognin-4",
       "name": "Laritg",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "t-bar"
+      "liftType": "t-bar",
+      "plannedOpen": true
     },
     {
       "id": "savognin-5",
@@ -78,15 +79,16 @@
     {
       "id": "savognin-6",
       "name": "Piz Cartas I",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "t-bar"
+      "liftType": "t-bar",
+      "plannedOpen": true
     },
     {
       "id": "savognin-7",
       "name": "Piz Cartas II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -94,7 +96,7 @@
     {
       "id": "savognin-8",
       "name": "Radons I",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -102,10 +104,11 @@
     {
       "id": "savognin-9",
       "name": "Radons II",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "t-bar"
+      "liftType": "t-bar",
+      "plannedOpen": true
     },
     {
       "id": "savognin-10",
@@ -125,9 +128,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 9,
-    "closed": 14,
-    "unknown": 2,
+    "open": 13,
+    "closed": 6,
+    "unknown": 6,
     "total": 25
   },
   "pistes": [
@@ -191,14 +194,14 @@
       "id": "savognin-p8",
       "name": "Colms",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "savognin-p9",
       "name": "Laritg",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -212,21 +215,21 @@
       "id": "savognin-p11",
       "name": "10b Lai Lung (bis Piste 6)",
       "kind": "easy",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "savognin-p12",
       "name": "Somtgant",
       "kind": "easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "savognin-p13",
       "name": "11b Somtgant",
       "kind": "easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -268,28 +271,28 @@
       "id": "savognin-p19",
       "name": "Scargneras",
       "kind": "easy",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "savognin-p20",
       "name": "Cartas",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "savognin-p21",
       "name": "Tiem",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "savognin-p22",
       "name": "Heidipiste",
       "kind": "intermediate",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {

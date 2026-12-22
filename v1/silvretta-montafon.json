@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-19",
+  "operatingDay": "2026-12-21",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-19T13:21:37+00:00",
-  "validUntil": "2026-12-26T13:21:37+00:00",
+  "fetchedAt": "2026-12-21T13:41:37+00:00",
+  "validUntil": "2026-12-28T13:41:37+00:00",
   "source": {
     "name": "Silvretta Montafon",
     "url": "https://www.silvretta-montafon.at/de/info-service/lift-info",
@@ -20,8 +20,8 @@
     "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)"
   },
   "counts": {
-    "open": 29,
-    "closed": 7,
+    "open": 31,
+    "closed": 5,
     "unknown": 0,
     "total": 36
   },
@@ -53,7 +53,7 @@
     {
       "id": "silvretta-montafon-3",
       "name": "Hochjoch Bahn I",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "silvretta-montafon-4",
       "name": "Hochjoch Bahn II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -316,8 +316,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 56,
-    "closed": 39,
+    "open": 57,
+    "closed": 38,
     "unknown": 0,
     "total": 95
   },
@@ -480,7 +480,7 @@
       "id": "silvretta-montafon-p22",
       "name": "R3",
       "kind": "schwer",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -989,6 +989,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 10
+    "valleyCm": 10,
+    "mountainCm": 15
   }
 }
