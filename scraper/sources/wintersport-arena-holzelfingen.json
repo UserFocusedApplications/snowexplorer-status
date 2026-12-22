@@ -1,0 +1,52 @@
+{
+  "id": "wintersport-arena-holzelfingen",
+  "name": "Wintersport-Arena Holzelfingen",
+  "scope": "Schwäbische Alb, Lichtenstein-Holzelfingen, Baden-Württemberg",
+  "country": "de",
+  "timezone": "Europe/Berlin",
+  "osmIDs": [
+    "way/1578456909"
+  ],
+  "url": "https://skilifte-heutal.de/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "de,en;q=0.8"
+  },
+  "extract": {
+    "lifts": {
+      "rows": ".status-row",
+      "name": [
+        "strong",
+        "text"
+      ],
+      "status": [
+        "span.status-light",
+        "@class"
+      ],
+      "open": [
+        "green"
+      ],
+      "closed": [
+        "red"
+      ],
+      "unknown": [
+        "yellow",
+        "gray"
+      ],
+      "skip": "Hütte|Schirm|Hüttle|Snowpark|Rodelpiste|Verleih|Zipfelbob",
+      "expand": {
+        "Heutal-Lifte": [
+          "Heutal I",
+          "Heutal II"
+        ],
+        "Partner Skilifte der Herz'l Alm": [
+          "Salach I",
+          "Salach II"
+        ]
+      }
+    }
+  },
+  "zero_open_ok": true,
+  "license": "Skilifte Heutal / Herz'l Alm — Betreiber-Statusboard 'Heute im Heutal' (skilifte-heutal.de)",
+  "notes": "way/1578456909 ist die Wintersport-Arena Holzelfingen (landuse=winter_sports), der Liftverbund aus Skilifte Heutal und den Salach-Liften an der Herz'l Alm. wintersport-arena.com ist nur noch eine Weiterleitungsseite auf die beiden Betreiber; die zugewiesene Website skilift-genkingen.de gehoert zu einem anderen Skigebiet (Skilift Genkingen, 72820 Sonnenbuehl) und wird deshalb nicht gelesen. Das Statusboard 'Heute im Heutal' auf der Startseite von skilifte-heutal.de fuehrt beide Gruppen in einer Liste: 'Heutal-Lifte' und 'Partner Skilifte der Herz'l Alm'. Zeilen sind div.status-row, Name in strong, Ampel in span.status-light (red/green; Text daneben 'geschlossen/geoeffnet · vorgesehene Zeit ...'), deshalb wird die Klasse gelesen und nicht der Text. Beide Gruppenzeilen werden per expand auf die einzelnen Lifte aufgeteilt (Heutal I/II, Salach I/II — dieselben Namen wie in skilifte-heutal.json und herzl-alm.json, Alias in der App). skip entfernt Hütte, Schirm, Skidoo-Hüttle, Snowpark, Rodelpiste und Verleih. Kein Pistenstatus im Board (nur Snowpark/Rodelpiste, beides keine Skipiste) und kein Betreiber-Zeitstempel. Ausserhalb der Betriebszeiten und vor Saisonstart steht die ganze Ampel auf rot, daher zero_open_ok."
+}

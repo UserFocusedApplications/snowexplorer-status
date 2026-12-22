@@ -1,0 +1,62 @@
+{
+  "id": "radika",
+  "name": "Хотел Радика",
+  "scope": "Ски Центар Маврово (Заре Лазаревски), Бистра, Маврово и Ростуше, Северна Македонија",
+  "country": "mk",
+  "timezone": "Europe/Skopje",
+  "osmIDs": [
+    "way/1573416465"
+  ],
+  "url": "https://skimacedonia.mk/skilifts/mavrovo/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "mk,en;q=0.8",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36"
+  },
+  "zero_open_ok": true,
+  "extract": {
+    "lifts": {
+      "rows": "section[data-center-id=\"25\"] table.skim-ls-live__table:not(.skim-ls-live__table--slopes) tbody tr",
+      "name": [
+        "td strong",
+        "text"
+      ],
+      "status": [
+        "span.skim-ls-badge",
+        "text"
+      ],
+      "open": [
+        "ОТВОРЕНО"
+      ],
+      "closed": [
+        "ЗАТВОРЕНО"
+      ],
+      "unknown": [
+        "ДЕЛУМНО"
+      ]
+    },
+    "pistes": {
+      "rows": "section[data-center-id=\"25\"] table.skim-ls-live__table--slopes tbody tr",
+      "name": [
+        "td strong",
+        "text",
+        "^\\d+\\s*·\\s*(.+)$"
+      ],
+      "status": [
+        "span.skim-ls-badge",
+        "text"
+      ],
+      "open": [
+        "ОТВОРЕНО"
+      ],
+      "closed": [
+        "ЗАТВОРЕНО"
+      ],
+      "unknown": [
+        "ДЕЛУМНО"
+      ]
+    }
+  },
+  "license": "SkiMacedonia (skimacedonia.mk) — Live-Board des nationalen Skiportals Mazedoniens mit den Daten der Betreiber; Betreiberseite skicentarmavrovo.com ist geparkt, Hotelsite radikaresort.com fuehrt keinen Liftstatus",
+  "notes": "way/1573416465 (landuse=winter_sports, 'Хотел Радика', Leunovo) ist das Gelaende des Ski Centar Mavrovo (Zare Lazarevski); die Bundle-Liftnamen (A1 Mavrovo 1, A2 Mavrovo 2, A3 Korja, A4 Crven, B5 Plav, B6 Mirna Dolina, B7 Detska Radost, B8 Zolt, B9/B10 Bacilo, C11-C13 Galicki/Belicki) stehen identisch auf dem Board. Betreiberwebseite skicentarmavrovo.com leitet auf eine Hostinger-Parkseite (/lander); skipass.skicentarmavrovo.com ist nur der Ticketshop; radikaresort.com (Hotel) hat keine Statusseite. Das Live-Board liegt bei skimacedonia.mk, das alle mazedonischen Zentren in EINEM Dokument als Tab-Panels ausliefert (serverseitig gerendert, kein JS-Render noetig); Mavrovo ist section[data-center-id=\"25\"], Lift- und Pistentabelle werden ueber die Klasse skim-ls-live__table--slopes getrennt. Kopfzaehler 22.12.2026: lifte 0/13, pateki 0/3 — Board fuehrt 13 Lifte (3 Zubringer, 10 Schlepplifte) und nur 3 Pisten, obwohl das Bundle 15 OSM-Liftobjekte (2 davon unbenannt) und 24 Pistengeometrien fuehrt; die Luecke ist eine Betreiber-/Portalgrenze, kein Extraktionsfehler. Statuswoerter: ЗАТВОРЕНО (closed), ОТВОРЕНО (open), ДЕЛУМНО (teilweise, als unknown). zero_open_ok, weil ausserhalb der Betriebszeiten (z. B. 09:00-15:30) alle Lifte geschlossen sind; im Dezember 2026 ist der Betrieb laut Presse noch gar nicht aufgenommen."
+}
