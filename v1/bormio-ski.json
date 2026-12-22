@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Bormio Ski",
     "url": "https://www.bormioski.eu/info-impianti-e-piste/",
@@ -20,8 +20,8 @@
     "license": "Bormioski (Bormio Ski S.p.A.) – stato impianti e piste"
   },
   "counts": {
-    "open": 7,
-    "closed": 5,
+    "open": 9,
+    "closed": 3,
     "unknown": 0,
     "total": 12
   },
@@ -37,7 +37,7 @@
     {
       "id": "bormio-ski-1",
       "name": "Bormio 2000 - Cima Bianca",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Funivia"
@@ -45,7 +45,7 @@
     {
       "id": "bormio-ski-2",
       "name": "Bormio 2000 - Cimino",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
@@ -101,7 +101,7 @@
     {
       "id": "bormio-ski-9",
       "name": "Ciuk - Laghetti",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
@@ -117,16 +117,16 @@
     {
       "id": "bormio-ski-11",
       "name": "Valbella - Bormio 3000",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 19,
-    "unknown": 0,
+    "open": 16,
+    "closed": 13,
+    "unknown": 1,
     "total": 30
   },
   "pistes": [
@@ -162,14 +162,14 @@
       "id": "bormio-ski-p4",
       "name": "B1 Heaven 3000",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "bormio-ski-p5",
       "name": "B2 Muro Heaven 3000",
       "kind": "Nera",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -190,7 +190,7 @@
       "id": "bormio-ski-p8",
       "name": "Bimbi al Sole 3",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -204,7 +204,7 @@
       "id": "bormio-ski-p10",
       "name": "E Ortles",
       "kind": "Blu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -218,7 +218,7 @@
       "id": "bormio-ski-p12",
       "name": "Praimont 2",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -246,7 +246,7 @@
       "id": "bormio-ski-p16",
       "name": "I Variante Praimont 3",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

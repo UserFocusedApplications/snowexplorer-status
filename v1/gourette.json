@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-21",
-  "operatorUpdatedAt": "2026-12-21T13:58:00Z",
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "operatingDay": "2026-12-22",
+  "operatorUpdatedAt": "2026-12-22T08:37:00Z",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Gourette",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=gourette&lang=fr&isSoir=false",
@@ -20,17 +20,17 @@
     "license": "Bulletin neige & ouverture, Les Angles (Lumiplan) — rapport officiel de l'exploitant"
   },
   "counts": {
-    "open": 6,
+    "open": 7,
     "closed": 0,
-    "unknown": 0,
-    "total": 6
+    "unknown": 1,
+    "total": 8
   },
   "lifts": [
     {
       "id": "gourette-0",
       "name": "Ley",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
       "liftType": "GONDOLA"
     },
@@ -38,98 +38,121 @@
       "id": "gourette-1",
       "name": "Cotch",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
       "liftType": "GONDOLA"
     },
     {
       "id": "gourette-2",
-      "name": "Bezou",
-      "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "name": "Sarriere",
+      "status": "unknown",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
-      "liftType": "GONDOLA"
+      "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
       "id": "gourette-3",
-      "name": "Pitchounes",
+      "name": "Les Bosses",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
       "liftType": "CHAIRLIFT"
     },
     {
       "id": "gourette-4",
+      "name": "Bezou",
+      "status": "open",
+      "reportedAt": "2026-12-22T08:37:00Z",
+      "region": null,
+      "liftType": "GONDOLA"
+    },
+    {
+      "id": "gourette-5",
+      "name": "Pitchounes",
+      "status": "open",
+      "reportedAt": "2026-12-22T08:37:00Z",
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "gourette-6",
       "name": "Lievre",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
       "liftType": "MAGIC_CARPET"
     },
     {
-      "id": "gourette-5",
+      "id": "gourette-7",
       "name": "Tétras",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z",
+      "reportedAt": "2026-12-22T08:37:00Z",
       "region": null,
       "liftType": "MAGIC_CARPET"
     }
   ],
   "pisteCounts": {
-    "open": 6,
+    "open": 7,
     "closed": 0,
     "unknown": 1,
-    "total": 7
+    "total": 8
   },
   "pistes": [
     {
       "id": "gourette-p0",
       "name": "Les Rhododendrons",
       "kind": "BLUE",
-      "status": "unknown",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "status": "open",
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p1",
-      "name": "Bouy",
-      "kind": "GREEN",
-      "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "name": "La Préhistoire",
+      "kind": "BLUE",
+      "status": "unknown",
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p2",
-      "name": "Hakuna Matata",
+      "name": "Bouy",
       "kind": "GREEN",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p3",
-      "name": "La Balade",
+      "name": "Hakuna Matata",
       "kind": "GREEN",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p4",
-      "name": "La Cabane",
+      "name": "La Balade",
       "kind": "GREEN",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p5",
-      "name": "Iris",
+      "name": "La Cabane",
       "kind": "GREEN",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "reportedAt": "2026-12-22T08:37:00Z"
     },
     {
       "id": "gourette-p6",
+      "name": "Iris",
+      "kind": "GREEN",
+      "status": "open",
+      "reportedAt": "2026-12-22T08:37:00Z"
+    },
+    {
+      "id": "gourette-p7",
       "name": "Les Pitchouns",
       "kind": "BLUE",
       "status": "open",
-      "reportedAt": "2026-12-21T13:58:00Z"
+      "reportedAt": "2026-12-22T08:37:00Z"
     }
   ]
 }

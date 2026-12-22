@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Toronto",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": "2026-12-21T06:41:36-05:00",
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Mont Tremblant Resort",
     "url": "https://www.mtnpowder.com/feed?resortId=4",
@@ -20,19 +20,20 @@
     "license": "Mountain report of Tremblant (mtnpowder widget feed)"
   },
   "counts": {
-    "open": 10,
+    "open": 4,
     "closed": 5,
-    "unknown": 0,
+    "unknown": 6,
     "total": 15
   },
   "lifts": [
     {
       "id": "mont-tremblant-resort-0",
       "name": "Télécabine Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "Gondola"
+      "liftType": "Gondola",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-1",
@@ -45,18 +46,20 @@
     {
       "id": "mont-tremblant-resort-2",
       "name": "TGV",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-3",
       "name": "Onésime",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "Magic Carpet"
+      "liftType": "Magic Carpet",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-4",
@@ -85,10 +88,11 @@
     {
       "id": "mont-tremblant-resort-7",
       "name": "Duncan Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-8",
@@ -101,10 +105,11 @@
     {
       "id": "mont-tremblant-resort-9",
       "name": "Lowell Thomas Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "mont-tremblant-resort-10",
@@ -141,15 +146,16 @@
     {
       "id": "mont-tremblant-resort-14",
       "name": "Cabriolet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-21T06:41:36-05:00",
       "region": null,
-      "liftType": "Cabriolet"
+      "liftType": "Cabriolet",
+      "plannedOpen": true
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 108,
+    "open": 23,
+    "closed": 107,
     "unknown": 0,
     "total": 130
   },
@@ -158,7 +164,7 @@
       "id": "mont-tremblant-resort-p0",
       "name": "Beauvallon Bas",
       "kind": "Easy",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-21T06:41:36-05:00"
     },
     {
