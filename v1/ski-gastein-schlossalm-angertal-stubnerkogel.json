@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Ski Gastein - Schlossalm/Angertal/Stubnerkogel",
     "url": "https://www.skigastein.com/lifte-pisten-winter/",
@@ -20,8 +20,8 @@
     "license": "Lift- und Pistenstatus der Gasteiner Bergbahnen AG (skigastein.com)"
   },
   "counts": {
-    "open": 15,
-    "closed": 2,
+    "open": 16,
+    "closed": 1,
     "unknown": 0,
     "total": 17
   },
@@ -69,7 +69,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-5",
       "name": "Weitmoser",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "6erSessellift"
@@ -164,10 +164,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 23,
-    "closed": 8,
+    "open": 26,
+    "closed": 12,
     "unknown": 0,
-    "total": 31
+    "total": 38
   },
   "pistes": [
     {
@@ -216,7 +216,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p6",
       "name": "Hohe Scharte Süd",
       "kind": "Rote",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -307,7 +307,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p19",
       "name": "Ahorn",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -321,7 +321,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p21",
       "name": "Sender",
       "kind": "Rote",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -382,8 +382,57 @@
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p30",
-      "name": "Schlossalm-Aeroplan",
-      "kind": "Pistentouren-Route",
+      "name": "Graukogel",
+      "kind": "pistentourenroute",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p31",
+      "name": "Zirbenroas",
+      "kind": "pistentourenroute",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p32",
+      "name": "Jungeralm",
+      "kind": "pistentourenroute",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p33",
+      "name": "Stubneralm",
+      "kind": "pistentourenroute",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p34",
+      "name": "Sender",
+      "kind": "pistentourenroute",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p35",
+      "name": "Schlossalm Aeroplan",
+      "kind": "pistentourenroute",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p36",
+      "name": "Haitzingalm",
+      "kind": "pistentourenroute",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p37",
+      "name": "Schlossalm Kamin",
+      "kind": "pistentourenroute",
       "status": "closed",
       "reportedAt": null
     }

@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Sörenberg",
     "url": "https://api.siscontrol.ch/api/webreport/soerenberg-winter",
@@ -21,16 +21,16 @@
     "license": "Bergbahnen Sörenberg AG — SISControl-Pistenbericht (soerenberg.ch)"
   },
   "counts": {
-    "open": 10,
+    "open": 9,
     "closed": 4,
-    "unknown": 0,
+    "unknown": 1,
     "total": 14
   },
   "lifts": [
     {
       "id": "sorenberg-0",
-      "name": "Eisee - Brienzer Rothorn",
-      "status": "open",
+      "name": "Eisee – Brienzer Rothorn (Momentan starker Wind)",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"

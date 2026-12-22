@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Detroit",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:41+00:00",
-  "validUntil": "2026-12-28T13:41:41+00:00",
+  "fetchedAt": "2026-12-22T08:21:57+00:00",
+  "validUntil": "2026-12-29T08:21:57+00:00",
   "source": {
     "name": "Mt. Brighton",
     "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -36,16 +36,16 @@
     },
     {
       "id": "mt-brighton-1",
-      "name": "Rope Tow 8",
-      "status": "unknown",
+      "name": "Chair 2",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "tow"
+      "liftType": "triple"
     },
     {
       "id": "mt-brighton-2",
-      "name": "Rope Tow 9",
-      "status": "closed",
+      "name": "Rope Tow 8",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "tow"
@@ -53,9 +53,9 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 2,
+    "closed": 6,
     "unknown": 0,
-    "total": 2
+    "total": 6
   },
   "pistes": [
     {
@@ -67,6 +67,34 @@
     },
     {
       "id": "mt-brighton-p1",
+      "name": "Larkspur",
+      "kind": "beginner",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p2",
+      "name": "Spike's Folly",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p3",
+      "name": "Thalacker's",
+      "kind": "intermediate",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p4",
+      "name": "Gasoline Alley",
+      "kind": "terrainpark",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p5",
       "name": "Sawtooth Ridge",
       "kind": "terrainpark",
       "status": "closed",

@@ -1,0 +1,65 @@
+{
+  "id": "snowkite-markstein",
+  "name": "Snowkite Markstein",
+  "scope": "Oderen, Markstein, Vogesen, Frankreich",
+  "country": "fr",
+  "timezone": "Europe/Paris",
+  "osmIDs": [
+    "way/1233831147"
+  ],
+  "url": "https://www.lemarkstein.net/fr/markstein/",
+  "kind": "html",
+  "headers": {
+    "Accept-Language": "fr,en;q=0.8"
+  },
+  "extract": {
+    "updated": {
+      "selector": "div#info_neige table:nth-of-type(1) td",
+      "pattern": "(\\\\d{2}/\\\\d{2}/\\\\d{4}[^<]*)"
+    },
+    "lifts": {
+      "rows": "div#info_neige > table:nth-of-type(3) tr",
+      "skip": "Téléski",
+      "name": [
+        "",
+        "text"
+      ],
+      "status": [
+        "td:last-child img",
+        "@alt"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ]
+    },
+    "pistes": {
+      "rows": "div#info_neige > table:nth-of-type(2) tr",
+      "skip": "Noms des pistes",
+      "name": [
+        "td:first-child",
+        "text"
+      ],
+      "status": [
+        "td:last-child img",
+        "@alt"
+      ],
+      "kind": [
+        "td:first-child img",
+        "@src",
+        "pistes/(verte|bleue|rouge|noire)\\.png"
+      ],
+      "open": [
+        "ouvert"
+      ],
+      "closed": [
+        "fermé"
+      ]
+    }
+  },
+  "notes": "Station SMMGB concrete5-CMS, statisches HTML ohne JS. div#info_neige enthält drei Tabellen: #1=table1 Wetter, #2=table2 Pisten (14 mit Schwierigkeitsbildern), #3=table2 Telequis (8). Status aus img alt='ouvert'/'fermé'. Skip für Header-Reihen.",
+  "zero_open_ok": true,
+  "license": "Bulletin d'enneigement et d'ouverture, SMMGB Markstein"
+}

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-22",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-22T08:22:02+00:00",
+  "validUntil": "2026-12-29T08:22:02+00:00",
   "source": {
     "name": "Drei Zinnen - Tre Cime",
     "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&rawfilter=or(eq(Mapping.dss.regionId,%227%22),eq(Mapping.dss.skiresort_pid,%22152%22))&language=de&fields=Id,Shortname,IsOpen",
@@ -20,8 +20,8 @@
     "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dreizinnen.com, 3 Zinnen AG)"
   },
   "counts": {
-    "open": 29,
-    "closed": 1,
+    "open": 30,
+    "closed": 0,
     "unknown": 0,
     "total": 30
   },
@@ -53,7 +53,7 @@
     {
       "id": "drei-zinnen-tre-cime-3",
       "name": "Doris",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -268,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 76,
-    "closed": 10,
+    "open": 78,
+    "closed": 8,
     "unknown": 0,
     "total": 86
   },
@@ -334,7 +334,7 @@
       "id": "drei-zinnen-tre-cime-p8",
       "name": "20 - Doris",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -761,7 +761,7 @@
       "id": "drei-zinnen-tre-cime-p69",
       "name": "Trainingspiste - Untertal",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
