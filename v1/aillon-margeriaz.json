@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-22",
+  "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-22T13:40:34+00:00",
-  "validUntil": "2026-12-29T13:40:34+00:00",
+  "fetchedAt": "2026-12-23T08:23:51+00:00",
+  "validUntil": "2026-12-30T08:23:51+00:00",
   "source": {
     "name": "Aillon-Margériaz",
     "url": "https://reservation.chamberymontagnes.com/pistes-iframe.html",
@@ -21,9 +21,9 @@
     "license": "SEM des Bauges — Aillons-Margériaz, « Ouverture des pistes » live board (RESADISPO), eingebettet auf aillons-margeriaz.com/plan-pistes"
   },
   "counts": {
-    "open": 8,
+    "open": 6,
     "closed": 1,
-    "unknown": 1,
+    "unknown": 3,
     "total": 10
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "aillon-margeriaz-2",
       "name": "Golet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "teleski"
@@ -54,7 +54,7 @@
     {
       "id": "aillon-margeriaz-3",
       "name": "Biolles",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "teleski"
@@ -109,9 +109,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 23,
-    "closed": 5,
-    "unknown": 0,
+    "open": 22,
+    "closed": 3,
+    "unknown": 3,
     "total": 28
   },
   "pistes": [
@@ -147,7 +147,7 @@
       "id": "aillon-margeriaz-p4",
       "name": "Le P'tit Lynx",
       "kind": "BLEUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -175,7 +175,7 @@
       "id": "aillon-margeriaz-p8",
       "name": "Les Coqs",
       "kind": "BLEUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -294,21 +294,21 @@
       "id": "aillon-margeriaz-p25",
       "name": "Le Mur du Golet",
       "kind": "ROUGE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "aillon-margeriaz-p26",
       "name": "La Pacot Rassat",
       "kind": "NOIRE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "aillon-margeriaz-p27",
       "name": "Le Mur des Biolles",
       "kind": "NOIRE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     }
   ]
