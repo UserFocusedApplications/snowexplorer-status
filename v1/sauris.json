@@ -10,9 +10,9 @@
   },
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-23",
-  "operatorUpdatedAt": "2026-12-11T11:45:39Z",
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "operatorUpdatedAt": "2026-12-23T13:54:57Z",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Sauris",
     "url": "https://winter.intermaps.com/sauris/data?lang=de",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 4,
-    "unknown": 0,
+    "closed": 3,
+    "unknown": 1,
     "total": 4
   },
   "lifts": [
@@ -30,7 +30,7 @@
       "id": "sauris-0",
       "name": "Sciovia Richelan",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z",
+      "reportedAt": "2026-12-23T13:54:57Z",
       "region": null,
       "liftType": "T-bar"
     },
@@ -38,31 +38,32 @@
       "id": "sauris-1",
       "name": "Sciovia Sauris di Sotto",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z",
+      "reportedAt": "2026-12-23T13:54:57Z",
       "region": null,
       "liftType": "T-bar"
     },
     {
       "id": "sauris-2",
       "name": "Tappeto Sauris di Sopra",
-      "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z",
+      "status": "unknown",
+      "reportedAt": "2026-12-23T13:54:57Z",
       "region": null,
-      "liftType": "magic carpet"
+      "liftType": "magic carpet",
+      "plannedOpen": true
     },
     {
       "id": "sauris-3",
       "name": "Tappeto Sauris di Sotto",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z",
+      "reportedAt": "2026-12-23T13:54:57Z",
       "region": null,
       "liftType": "magic carpet"
     }
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 5,
-    "unknown": 0,
+    "closed": 4,
+    "unknown": 1,
     "total": 5
   },
   "pistes": [
@@ -70,36 +71,36 @@
       "id": "sauris-p0",
       "name": "Campo Scuola Sauris di Sopra",
       "kind": "None",
-      "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z"
+      "status": "unknown",
+      "reportedAt": "2026-12-23T13:54:57Z"
     },
     {
       "id": "sauris-p1",
       "name": "Sauris di Sotto",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z"
+      "reportedAt": "2026-12-23T13:54:57Z"
     },
     {
       "id": "sauris-p2",
       "name": "Campo Scuola Sauris di Sotto",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z"
+      "reportedAt": "2026-12-23T13:54:57Z"
     },
     {
       "id": "sauris-p3",
       "name": "Richelan",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z"
+      "reportedAt": "2026-12-23T13:54:57Z"
     },
     {
       "id": "sauris-p4",
       "name": "Zheile",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2026-12-11T11:45:39Z"
+      "reportedAt": "2026-12-23T13:54:57Z"
     }
   ]
 }

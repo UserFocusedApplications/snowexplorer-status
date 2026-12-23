@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Aprica",
     "url": "https://www.apricaonline.com/it/situazione-neve-e-piste",
@@ -20,8 +20,8 @@
     "license": "S.I.T.A. – Società Industrie Turistiche dell'Aprica S.p.A. — Situazione neve e piste (apricaonline.com)"
   },
   "counts": {
-    "open": 12,
-    "closed": 2,
+    "open": 13,
+    "closed": 1,
     "unknown": 0,
     "total": 14
   },
@@ -68,7 +68,7 @@
     },
     {
       "id": "aprica-5",
-      "name": "SALINA",
+      "name": "DOSSO PASÒ",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,6 +76,14 @@
     },
     {
       "id": "aprica-6",
+      "name": "SALINA",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "aprica-7",
       "name": "PALABIONE",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "Tappeto Carpet"
     },
     {
-      "id": "aprica-7",
+      "id": "aprica-8",
       "name": "ALPE VAGO",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": "Seggiovia Chairlift"
     },
     {
-      "id": "aprica-8",
+      "id": "aprica-9",
       "name": "CUCCIOLO",
       "status": "open",
       "reportedAt": null,
@@ -99,7 +107,7 @@
       "liftType": "Tappeto Carpet"
     },
     {
-      "id": "aprica-9",
+      "id": "aprica-10",
       "name": "QUADRI",
       "status": "open",
       "reportedAt": null,
@@ -107,7 +115,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "aprica-10",
+      "id": "aprica-11",
       "name": "SAN PIETRO",
       "status": "open",
       "reportedAt": null,
@@ -115,20 +123,12 @@
       "liftType": "Skilift"
     },
     {
-      "id": "aprica-11",
+      "id": "aprica-12",
       "name": "BARADELLO - PIANA GALLI",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia Chairlift"
-    },
-    {
-      "id": "aprica-12",
-      "name": "DOSSO PASÒ",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
     },
     {
       "id": "aprica-13",
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 19,
-    "closed": 10,
+    "open": 21,
+    "closed": 8,
     "unknown": 0,
     "total": 29
   },
@@ -176,141 +176,141 @@
     },
     {
       "id": "aprica-p4",
+      "name": "Dosso Pasò (Valletta)",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "aprica-p5",
       "name": "Collegamento Granvia del Gallo Palabione - Magnolta",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p5",
+      "id": "aprica-p6",
       "name": "Benedetti Superiore",
       "kind": "Nera",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p6",
+      "id": "aprica-p7",
       "name": "Lago Palabione",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p7",
+      "id": "aprica-p8",
       "name": "Salina",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p8",
-      "name": "B del Palabione",
-      "kind": "Rossa",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
       "id": "aprica-p9",
-      "name": "Coll. \"B\"-Magnolta",
+      "name": "Medici",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "aprica-p10",
-      "name": "C del Palabione",
+      "name": "B del Palabione",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "aprica-p11",
-      "name": "Variante dell'Orso",
-      "kind": "Rossa",
+      "name": "Coll. \"B\"-Magnolta",
+      "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "aprica-p12",
-      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "name": "C del Palabione",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "aprica-p13",
+      "name": "Variante dell'Orso",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "aprica-p14",
+      "name": "Collegamento alto Palabione - Baradello - Palabione",
+      "kind": "Rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "aprica-p15",
       "name": "Collegamento A Palabione-Baradello",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p14",
+      "id": "aprica-p16",
       "name": "Superpanoramica",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p15",
+      "id": "aprica-p17",
       "name": "Valscesa Est",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p16",
+      "id": "aprica-p18",
       "name": "Campetti",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p17",
+      "id": "aprica-p19",
       "name": "Collegamento Campetti-Baradello",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p18",
+      "id": "aprica-p20",
       "name": "Collegamento Baradello - Campetti",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p19",
+      "id": "aprica-p21",
       "name": "Magnolta Inferiore",
       "kind": "Nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "aprica-p20",
+      "id": "aprica-p22",
       "name": "Collegamento Magnolta - B",
       "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "aprica-p21",
-      "name": "Dosso Pasò (Valletta)",
-      "kind": "Rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "aprica-p22",
+      "id": "aprica-p23",
       "name": "Benedetti Inferiore",
       "kind": "Nera",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "aprica-p23",
-      "name": "Medici",
-      "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
@@ -352,6 +352,6 @@
   ],
   "snow": {
     "valleyCm": 25,
-    "mountainCm": 135
+    "mountainCm": 122
   }
 }
