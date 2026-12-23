@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Chicago",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:16:06+00:00",
-  "validUntil": "2026-12-23T22:16:06+00:00",
+  "fetchedAt": "2026-12-23T08:23:52+00:00",
+  "validUntil": "2026-12-30T08:23:52+00:00",
   "source": {
     "name": "Afton Alps",
     "url": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Afton Alps lift and terrain status"
   },
   "counts": {
-    "open": 4,
-    "closed": 13,
-    "unknown": 0,
+    "open": 2,
+    "closed": 10,
+    "unknown": 5,
     "total": 17
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "afton-alps-1",
       "name": "2",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "afton-alps-2",
       "name": "3",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "afton-alps-3",
       "name": "4",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "afton-alps-11",
       "name": "6",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "afton-alps-14",
       "name": "West Rope",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -164,8 +164,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 5,
-    "closed": 30,
+    "open": 1,
+    "closed": 34,
     "unknown": 0,
     "total": 35
   },
@@ -202,7 +202,7 @@
       "id": "afton-alps-p4",
       "name": "Nancy's Nursery",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -244,7 +244,7 @@
       "id": "afton-alps-p10",
       "name": "Teresa's Trail",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -391,7 +391,7 @@
       "id": "afton-alps-p31",
       "name": "West",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -405,7 +405,7 @@
       "id": "afton-alps-p33",
       "name": "Kitty's Garden",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -417,7 +417,7 @@
     }
   ],
   "snow": {
-    "newCm": 1,
+    "newCm": 0,
     "depthCm": 0
   }
 }
