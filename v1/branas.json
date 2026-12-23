@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Stockholm",
-  "operatingDay": "2026-12-22",
+  "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-22T13:40:34+00:00",
-  "validUntil": "2026-12-29T13:40:34+00:00",
+  "fetchedAt": "2026-12-23T08:23:51+00:00",
+  "validUntil": "2026-12-30T08:23:51+00:00",
   "source": {
     "name": "Branäs",
     "url": "https://www.branas.se/skidakning-i-branas/backar-och-vader/",
@@ -20,16 +20,16 @@
     "license": "Branäs – lift- och backstatus"
   },
   "counts": {
-    "open": 24,
-    "closed": 6,
-    "unknown": 3,
+    "open": 26,
+    "closed": 2,
+    "unknown": 5,
     "total": 33
   },
   "lifts": [
     {
       "id": "branas-0",
       "name": "Parkliften",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Ankarlift"
@@ -37,7 +37,7 @@
     {
       "id": "branas-1",
       "name": "Motvinden",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Knapplift"
@@ -117,7 +117,7 @@
     {
       "id": "branas-11",
       "name": "Lilla Björn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Knapplift"
@@ -125,7 +125,7 @@
     {
       "id": "branas-12",
       "name": "Stora Knappen",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Knapplift"
@@ -213,7 +213,7 @@
     {
       "id": "branas-23",
       "name": "Strömmen",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Knapplift"
@@ -292,10 +292,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 36,
-    "closed": 5,
-    "unknown": 12,
-    "total": 53
+    "open": 43,
+    "closed": 10,
+    "unknown": 5,
+    "total": 58
   },
   "pistes": [
     {
@@ -440,233 +440,268 @@
     },
     {
       "id": "branas-p20",
-      "name": "Granen",
+      "name": "Mattesgapet",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "branas-p21",
-      "name": "Sydsvängen",
+      "name": "Granen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "branas-p22",
-      "name": "Säterdalen",
+      "name": "Sydsvängen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "branas-p23",
-      "name": "Björnbacken",
+      "name": "Säterdalen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "branas-p24",
-      "name": "Nordsjöbacken",
+      "name": "Björnbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "branas-p25",
+      "name": "Nordsjöbacken",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p26",
       "name": "Ovansjöbacken (SIA Funslope)",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "branas-p26",
+      "id": "branas-p27",
       "name": "Västersjöbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p27",
+      "id": "branas-p28",
       "name": "Långsvängen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p28",
+      "id": "branas-p29",
       "name": "Mattesbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p29",
+      "id": "branas-p30",
       "name": "Kroken",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "branas-p30",
+      "id": "branas-p31",
       "name": "Stora Amundsbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p31",
+      "id": "branas-p32",
       "name": "Storbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p32",
+      "id": "branas-p33",
       "name": "Vargbacken",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "branas-p33",
+      "id": "branas-p34",
       "name": "Gerremobranten",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "branas-p34",
-      "name": "Mattesgapet",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
       "id": "branas-p35",
-      "name": "Pepsi Snowpark",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p36",
-      "name": "Minipark Västersjöbacken",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p37",
-      "name": "SIA Glass Funslope",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p38",
-      "name": "Helly Hansen Selftimer",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p39",
-      "name": "Branäs snowracerland berg",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p40",
-      "name": "Elan Skicross",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p41",
-      "name": "Kvdbil Vrålåket Airbag",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p42",
-      "name": "Speedski",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p43",
-      "name": "Björnbusebana Lobacken",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p44",
-      "name": "Björnbusebana nedre Storbacken",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p45",
-      "name": "Branäs snowracerland dal",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p46",
-      "name": "Logläntan Karusell",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p47",
-      "name": "Gondoltorget Karusell",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "branas-p48",
       "name": "Skidväg Vargen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "branas-p49",
+      "id": "branas-p36",
       "name": "Skidväg Björnen",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "branas-p50",
+      "id": "branas-p37",
       "name": "Skidväg Hjorten",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "branas-p51",
+      "id": "branas-p38",
       "name": "Skidväg Räven",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "branas-p52",
+      "id": "branas-p39",
       "name": "Skidväg Aspen",
       "kind": null,
       "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p40",
+      "name": "Pepsi Snowpark",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p41",
+      "name": "Minipark Västersjö",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p42",
+      "name": "SIA Glass Funslope",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p43",
+      "name": "Helly Hansen Selftimer",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p44",
+      "name": "Branäs Snowracerland berg",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p45",
+      "name": "Elan Skicross",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p46",
+      "name": "Kvdbil Vrålåket AirBag",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p47",
+      "name": "Speedski",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p48",
+      "name": "Björnbusebana Lobacken",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p49",
+      "name": "Björnbusebana nedre Storbacken",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p50",
+      "name": "Branäs Snowracerland Dal",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p51",
+      "name": "Puckelpist",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p52",
+      "name": "Logläntan Karusell",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p53",
+      "name": "Gondoltorget Karusell",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p54",
+      "name": "Nintendoland",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p55",
+      "name": "Björnbuseland Berget",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p56",
+      "name": "Lekrum",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "branas-p57",
+      "name": "Björnbuseland Dalen",
+      "kind": null,
+      "status": "open",
       "reportedAt": null
     }
   ],

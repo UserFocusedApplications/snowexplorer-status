@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-22",
+  "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-22T13:40:34+00:00",
-  "validUntil": "2026-12-29T13:40:34+00:00",
+  "fetchedAt": "2026-12-23T08:23:51+00:00",
+  "validUntil": "2026-12-30T08:23:51+00:00",
   "source": {
     "name": "Brigels-Waltensburg-Andiast",
     "url": "https://api.siscontrol.ch/api/webreport/brigels",
@@ -22,45 +22,13 @@
   },
   "counts": {
     "open": 9,
-    "closed": 3,
-    "unknown": 0,
+    "closed": 2,
+    "unknown": 1,
     "total": 12
   },
   "lifts": [
     {
       "id": "brigels-waltensburg-andiast-0",
-      "name": "Brigels - Crest Falla",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Sesselbahn 4er"
-    },
-    {
-      "id": "brigels-waltensburg-andiast-1",
-      "name": "Waltensburg - Alp Dado",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Sesselbahn 4er"
-    },
-    {
-      "id": "brigels-waltensburg-andiast-2",
-      "name": "Parli - Alp Dado",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
-      "id": "brigels-waltensburg-andiast-3",
-      "name": "Alp Dado - Fil",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Sesselbahn 4er"
-    },
-    {
-      "id": "brigels-waltensburg-andiast-4",
       "name": "Miret - Fil",
       "status": "open",
       "reportedAt": null,
@@ -68,7 +36,31 @@
       "liftType": "Skilift"
     },
     {
-      "id": "brigels-waltensburg-andiast-5",
+      "id": "brigels-waltensburg-andiast-1",
+      "name": "Förderband Alp Dado",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Förderband"
+    },
+    {
+      "id": "brigels-waltensburg-andiast-2",
+      "name": "Zauberteppich Waltensburg Schneesportschule",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Förderband"
+    },
+    {
+      "id": "brigels-waltensburg-andiast-3",
+      "name": "Taulift Waltensburg Schneesportschule",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "brigels-waltensburg-andiast-4",
       "name": "Zauberteppich",
       "status": "open",
       "reportedAt": null,
@@ -76,8 +68,16 @@
       "liftType": "Förderband"
     },
     {
+      "id": "brigels-waltensburg-andiast-5",
+      "name": "Taulift Pradas Brigels Schneesportschule",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
       "id": "brigels-waltensburg-andiast-6",
-      "name": "Tellerlift Schneesportschule Brigels",
+      "name": "Parli - Alp Dado",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -85,19 +85,19 @@
     },
     {
       "id": "brigels-waltensburg-andiast-7",
-      "name": "Förderband Alp Dado",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Förderband"
-    },
-    {
-      "id": "brigels-waltensburg-andiast-8",
-      "name": "Taulift Pradas Brigels Schneesportschule",
+      "name": "Alp Dado - Fil",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Skilift"
+      "liftType": "Sesselbahn 4er"
+    },
+    {
+      "id": "brigels-waltensburg-andiast-8",
+      "name": "Waltensburg - Alp Dado",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Sesselbahn 4er"
     },
     {
       "id": "brigels-waltensburg-andiast-9",
@@ -109,16 +109,16 @@
     },
     {
       "id": "brigels-waltensburg-andiast-10",
-      "name": "Zauberteppich Waltensburg Schneesportschule",
-      "status": "closed",
+      "name": "Brigels - Crest Falla",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Förderband"
+      "liftType": "Sesselbahn 4er"
     },
     {
       "id": "brigels-waltensburg-andiast-11",
-      "name": "Taulift Waltensburg Schneesportschule",
-      "status": "closed",
+      "name": "Tellerlift Schneesportschule Brigels",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -126,8 +126,8 @@
   ],
   "pisteCounts": {
     "open": 12,
-    "closed": 12,
-    "unknown": 0,
+    "closed": 10,
+    "unknown": 2,
     "total": 24
   },
   "pistes": [
@@ -156,7 +156,7 @@
       "id": "brigels-waltensburg-andiast-p3",
       "name": "Rennstrecke Intersport Menzli Sport",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -268,7 +268,7 @@
       "id": "brigels-waltensburg-andiast-p19",
       "name": "Um Crap",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
