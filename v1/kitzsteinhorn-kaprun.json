@@ -11,8 +11,8 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T09:22:45+00:00",
-  "validUntil": "2026-12-30T09:22:45+00:00",
+  "fetchedAt": "2026-12-23T12:57:48+00:00",
+  "validUntil": "2026-12-30T12:57:48+00:00",
   "source": {
     "name": "Kitzsteinhorn / Kaprun",
     "url": "https://www.kitzsteinhorn.at/de/winter/informationen/pistenplan-oeffnungszeiten",
@@ -20,9 +20,9 @@
     "license": "Gletscherbahnen Kaprun AG — Pistenplan und geöffnete Anlagen"
   },
   "counts": {
-    "open": 17,
+    "open": 16,
     "closed": 0,
-    "unknown": 0,
+    "unknown": 1,
     "total": 17
   },
   "lifts": [
@@ -149,7 +149,7 @@
     {
       "id": "kitzsteinhorn-kaprun-15",
       "name": "Maurerlift",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -166,8 +166,8 @@
   "pisteCounts": {
     "open": 15,
     "closed": 0,
-    "unknown": 3,
-    "total": 18
+    "unknown": 5,
+    "total": 20
   },
   "pistes": [
     {
@@ -228,69 +228,83 @@
     },
     {
       "id": "kitzsteinhorn-kaprun-p8",
+      "name": "5a Maurerpiste 1",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "kitzsteinhorn-kaprun-p9",
+      "name": "5b Maurerpiste 2",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "kitzsteinhorn-kaprun-p10",
       "name": "Easy Run",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p9",
+      "id": "kitzsteinhorn-kaprun-p11",
       "name": "7 Schmiedingerschwung",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p10",
+      "id": "kitzsteinhorn-kaprun-p12",
       "name": "8b",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p11",
+      "id": "kitzsteinhorn-kaprun-p13",
       "name": "10 Rettenwandpiste 1",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p12",
+      "id": "kitzsteinhorn-kaprun-p14",
       "name": "10a Rettenwandpiste 2",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p13",
+      "id": "kitzsteinhorn-kaprun-p15",
       "name": "11 Langwiedpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p14",
+      "id": "kitzsteinhorn-kaprun-p16",
       "name": "12 Kristallpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p15",
+      "id": "kitzsteinhorn-kaprun-p17",
       "name": "Krefelderpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p16",
+      "id": "kitzsteinhorn-kaprun-p18",
       "name": "Black Mamba",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "kitzsteinhorn-kaprun-p17",
+      "id": "kitzsteinhorn-kaprun-p19",
       "name": "Schneehasenpiste",
       "kind": null,
       "status": "open",
