@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T12:57:49+00:00",
+  "validUntil": "2026-12-30T12:57:49+00:00",
   "source": {
     "name": "Megève",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
@@ -20,9 +20,9 @@
     "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève"
   },
   "counts": {
-    "open": 21,
+    "open": 23,
     "closed": 7,
-    "unknown": 2,
+    "unknown": 0,
     "total": 30
   },
   "lifts": [
@@ -101,7 +101,7 @@
     {
       "id": "megeve-9",
       "name": "Jardin",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "megeve-22",
       "name": "Étudiants",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -268,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 46,
-    "closed": 21,
+    "open": 47,
+    "closed": 20,
     "unknown": 0,
     "total": 67
   },
@@ -544,7 +544,7 @@
       "id": "megeve-p38",
       "name": "SOLEIL",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "id": "megeve-p55",
-      "name": "LA COMBE.",
+      "name": "LA COMBE",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -684,7 +684,7 @@
       "id": "megeve-p58",
       "name": "SANGLIER",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -733,7 +733,7 @@
       "id": "megeve-p65",
       "name": "BRIDANS",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

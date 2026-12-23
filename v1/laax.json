@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T12:57:49+00:00",
+  "validUntil": "2026-12-30T12:57:49+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -38,10 +38,11 @@
     {
       "id": "laax-1",
       "name": "Sogn Martin - La Siala",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "schlechte Sicht"
     },
     {
       "id": "laax-2",
@@ -129,11 +130,10 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Öffnet heute um 10:00 Uhr"
+      "liftType": "lift"
     },
     {
       "id": "laax-13",
@@ -166,8 +166,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "verzögerte Betriebsaufnahme - schlechte Sicht",
-      "plannedOpen": true
+      "statusNote": "schlechte Sicht"
     },
     {
       "id": "laax-17",
@@ -265,8 +264,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "verzögerte Betriebsaufnahme - schlechte Sicht und starken Windböen",
-      "plannedOpen": true
+      "statusNote": "schlechte Sicht"
     },
     {
       "id": "laax-29",
@@ -286,8 +284,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 66,
-    "closed": 83,
+    "open": 57,
+    "closed": 92,
     "unknown": 0,
     "total": 149
   },
@@ -310,7 +308,7 @@
       "id": "laax-p2",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -352,7 +350,7 @@
       "id": "laax-p8",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -450,14 +448,14 @@
       "id": "laax-p22",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p23",
       "name": "La Siala West",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -492,14 +490,14 @@
       "id": "laax-p28",
       "name": "Vorab Glacier Right",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p29",
       "name": "Kinderland Falera",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -555,7 +553,7 @@
       "id": "laax-p37",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -779,7 +777,7 @@
       "id": "laax-p69",
       "name": "Vivorak",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1059,7 +1057,7 @@
       "id": "laax-p109",
       "name": "Vorab Glacier",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1178,7 +1176,7 @@
       "id": "laax-p126",
       "name": "Vorab Glacier",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1311,7 +1309,7 @@
       "id": "laax-p145",
       "name": "La Siala - Mutta Rodunda",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T12:57:49+00:00",
+  "validUntil": "2026-12-30T12:57:49+00:00",
   "source": {
     "name": "Skigebiet Nebelhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,9 +21,9 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 6,
+    "open": 7,
     "closed": 0,
-    "unknown": 1,
+    "unknown": 0,
     "total": 7
   },
   "lifts": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "skigebiet-nebelhorn-5",
-      "name": "Seealp-Lift",
+      "name": "Förderband Rodelpark",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -77,16 +77,16 @@
     },
     {
       "id": "skigebiet-nebelhorn-6",
-      "name": "Förderband Rodelpark",
-      "status": "unknown",
+      "name": "Seealp-Lift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 5,
-    "closed": 7,
+    "open": 6,
+    "closed": 6,
     "unknown": 0,
     "total": 12
   },
@@ -128,55 +128,55 @@
     },
     {
       "id": "skigebiet-nebelhorn-p5",
+      "name": "7 Talabfahrt Oberstdorf Skiroute",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p6",
       "name": "1 Nebelhorn-Gipfelhang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p6",
+      "id": "skigebiet-nebelhorn-p7",
       "name": "3 Lifttrasse",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p7",
+      "id": "skigebiet-nebelhorn-p8",
       "name": "4 Pfannenhölzle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p8",
+      "id": "skigebiet-nebelhorn-p9",
       "name": "7 Talabfahrt Oberstdorf",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p9",
+      "id": "skigebiet-nebelhorn-p10",
       "name": "4 Pfannenhölzle Skiroute",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p10",
-      "name": "10 Nebelhornclassic Skiroute",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "skigebiet-nebelhorn-p11",
-      "name": "7 Talabfahrt Oberstdorf Skiroute",
+      "name": "10 Nebelhornclassic Skiroute",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     }
   ],
   "snow": {
-    "depthCm": 164
+    "depthCm": 165
   }
 }
