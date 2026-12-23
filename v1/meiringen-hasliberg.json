@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Meiringen - Hasliberg",
     "url": "https://api.siscontrol.ch/api/webreport/meiringen",
@@ -22,8 +22,8 @@
   },
   "counts": {
     "open": 13,
-    "closed": 1,
-    "unknown": 1,
+    "closed": 2,
+    "unknown": 0,
     "total": 15
   },
   "lifts": [
@@ -54,7 +54,7 @@
     {
       "id": "meiringen-hasliberg-3",
       "name": "Sessellift Hääggen-Glogghüs",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -149,9 +149,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 10,
-    "unknown": 3,
+    "open": 12,
+    "closed": 11,
+    "unknown": 0,
     "total": 23
   },
   "pistes": [
@@ -173,7 +173,7 @@
       "id": "meiringen-hasliberg-p2",
       "name": "Nordpol",
       "kind": "Schwarze Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -250,14 +250,14 @@
       "id": "meiringen-hasliberg-p13",
       "name": "Fulenberg",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p14",
       "name": "Ringture",
       "kind": "Schwarze Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {

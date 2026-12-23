@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Les Orres",
     "url": "https://www.lesorres.com/infos-pratiques/infos-neige-et-ouverture-des-pistes",
@@ -20,9 +20,9 @@
     "license": "Betreiberbericht: Les Orres — 'Infos neige et ouverture des pistes en live' (lesorres.com, Modul ws_lesorres_infos_piste_meteo)"
   },
   "counts": {
-    "open": 13,
+    "open": 14,
     "closed": 3,
-    "unknown": 1,
+    "unknown": 0,
     "total": 17
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "les-orres-3",
       "name": "Stade",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -164,9 +164,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 24,
-    "closed": 12,
-    "unknown": 1,
+    "open": 21,
+    "closed": 16,
+    "unknown": 0,
     "total": 37
   },
   "pistes": [
@@ -195,7 +195,7 @@
       "id": "les-orres-p3",
       "name": "Stade",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -286,7 +286,7 @@
       "id": "les-orres-p16",
       "name": "Ecureuil",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -307,14 +307,14 @@
       "id": "les-orres-p19",
       "name": "Crêtes",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-orres-p20",
       "name": "Bergerie",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -356,7 +356,7 @@
       "id": "les-orres-p26",
       "name": "Blanchon",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

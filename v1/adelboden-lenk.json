@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 38,
-    "closed": 4,
-    "unknown": 1,
+    "closed": 3,
+    "unknown": 2,
     "total": 43
   },
   "lifts": [
@@ -230,10 +230,11 @@
     {
       "id": "adelboden-lenk-25",
       "name": "Kleinskilift Mauren",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-26",

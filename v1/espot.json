@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-23",
   "operatorUpdatedAt": "2026-12-23T07:35:00Z",
-  "fetchedAt": "2026-12-23T08:23:51+00:00",
-  "validUntil": "2026-12-30T08:23:51+00:00",
+  "fetchedAt": "2026-12-23T13:43:12+00:00",
+  "validUntil": "2026-12-30T13:43:12+00:00",
   "source": {
     "name": "Espot",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
@@ -28,7 +28,7 @@
   "lifts": [
     {
       "id": "espot-0",
-      "name": "Cinta Debutants I",
+      "name": "Cinta Debutants II",
       "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z",
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "espot-1",
-      "name": "Cinta Debutants II",
+      "name": "Cinta Debutants I",
       "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z",
       "region": null,
@@ -48,7 +48,7 @@
       "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z",
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "disengageable_chairlift"
     },
     {
       "id": "espot-3",
@@ -64,13 +64,13 @@
       "status": "closed",
       "reportedAt": "2026-12-23T07:35:00Z",
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     }
   ],
   "pisteCounts": {
-    "open": 3,
+    "open": 6,
     "closed": 16,
-    "unknown": 3,
+    "unknown": 0,
     "total": 22
   },
   "pistes": [
@@ -99,14 +99,14 @@
       "id": "espot-p3",
       "name": "Accés cota 2000",
       "kind": "Blava",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z"
     },
     {
       "id": "espot-p4",
       "name": "Bruseres",
       "kind": "Blava",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z"
     },
     {
@@ -155,7 +155,7 @@
       "id": "espot-p11",
       "name": "La Solana",
       "kind": "Blava",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-23T07:35:00Z"
     },
     {
