@@ -38,9 +38,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
@@ -53,10 +53,14 @@ jobs:
       - name: Install the browser the firewalled sources need
         run: playwright install --with-deps chromium
 
+      - name: Test HTTP error handling
+        run: python -m unittest discover -s scraper -p test_fetch.py
       - name: Read the sources
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
-          if [ -n "${{ inputs.only }}" ]; then
-            python scraper/build.py --out v1 --only "${{ inputs.only }}"
+          if [ -n "$ONLY" ]; then
+            python scraper/build.py --out v1 --only "$ONLY"
           else
             python scraper/build.py --out v1 --pause 0.15 --kind '!browser'
           fi
@@ -68,9 +72,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
@@ -99,9 +103,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 

@@ -22,6 +22,8 @@ import sys
 import time
 import unicodedata
 import gzip
+import http.client
+import zlib
 import threading
 import ssl
 import urllib.error
@@ -140,8 +142,13 @@ def fetch(
                 return decode_payload(payload, charset)
         except (TimeoutError, urllib.error.URLError) as error:
             last = error
-            if attempt == 0:
-                time.sleep(3)
+        except (ConnectionError, http.client.HTTPException, ssl.SSLError,
+                gzip.BadGzipFile, EOFError, zlib.error) as error:
+            # urlopen/read can fail outside URLError, e.g. RemoteDisconnected.
+            # Normalize at the transport boundary so nested sources also recover.
+            last = urllib.error.URLError(error)
+        if attempt == 0:
+            time.sleep(3)
     raise last
 
 
