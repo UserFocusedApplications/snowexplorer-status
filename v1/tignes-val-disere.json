@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Tignes - Val d'Isère",
     "url": "https://www.tignes.net/wp-admin/admin-ajax.php?action=get_lumiplan_data_pistes&saison=hiver&station=all&type=details&lang=fr_FR",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 4,
-    "unknown": 70,
+    "closed": 10,
+    "unknown": 64,
     "total": 74
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "tignes-val-disere-1",
       "name": "TP DE GRANDE MOTTE - Téléphérique",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "tignes-val-disere-2",
       "name": "Vanoise",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -245,7 +245,7 @@
     {
       "id": "tignes-val-disere-27",
       "name": "TSD DU MARAIS - Télésiège débrayable",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -437,7 +437,7 @@
     {
       "id": "tignes-val-disere-51",
       "name": "Vallon de l'Iseran",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -469,7 +469,7 @@
     {
       "id": "tignes-val-disere-55",
       "name": "Céma",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -485,7 +485,7 @@
     {
       "id": "tignes-val-disere-57",
       "name": "Pays Désert",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -621,8 +621,8 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 13,
-    "unknown": 144,
+    "closed": 12,
+    "unknown": 145,
     "total": 157
   },
   "pistes": [
@@ -1351,7 +1351,7 @@
       "id": "tignes-val-disere-p103",
       "name": "Épaule du Charvet",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {

@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Eldora Mountain Resort",
     "url": "https://api.eldora.com/api/v1/dor/agent-friendly/lifts",
@@ -20,16 +20,16 @@
     "license": "Eldora Mountain Resort – agent-friendly snow report (api.eldora.com/api/v1/dor/agent-friendly)"
   },
   "counts": {
-    "open": 8,
-    "closed": 2,
-    "unknown": 0,
+    "open": 6,
+    "closed": 3,
+    "unknown": 1,
     "total": 10
   },
   "lifts": [
     {
       "id": "eldora-0",
       "name": "Caribou",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -101,7 +101,7 @@
     {
       "id": "eldora-9",
       "name": "Tenderfoot",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet"

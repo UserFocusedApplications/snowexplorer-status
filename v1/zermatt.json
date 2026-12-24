@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,9 +20,9 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 18,
-    "closed": 10,
-    "unknown": 8,
+    "open": 17,
+    "closed": 17,
+    "unknown": 2,
     "total": 36
   },
   "lifts": [
@@ -101,7 +101,7 @@
     {
       "id": "zermatt-9",
       "name": "Tuftern - Tufternkumme",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "zermatt-10",
       "name": "Tufternkumme - Rothorn",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "zermatt-26",
       "name": "Gant - Hohtälli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -252,7 +252,7 @@
     },
     {
       "id": "zermatt-28",
-      "name": "Plan Maison",
+      "name": "Cretaz",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -260,38 +260,6 @@
     },
     {
       "id": "zermatt-29",
-      "name": "Plan Maison - Cime Bianche Laghi",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-30",
-      "name": "Cime Bianche Laghi - Plateau Rosa",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-31",
-      "name": "Fornet",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-32",
-      "name": "Bontadini",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-33",
       "name": "Pancheron",
       "status": "unknown",
       "reportedAt": null,
@@ -299,8 +267,40 @@
       "liftType": null
     },
     {
+      "id": "zermatt-30",
+      "name": "Plan Maison",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-31",
+      "name": "Plan Maison - Cime Bianche Laghi",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-32",
+      "name": "Cime Bianche Laghi - Plateau Rosa",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-33",
+      "name": "Fornet",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "zermatt-34",
-      "name": "Cretaz",
+      "name": "Bontadini",
       "status": "closed",
       "reportedAt": null,
       "region": null,

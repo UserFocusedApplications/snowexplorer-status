@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Le Grand Domaine",
     "url": "https://stfrancois.labellemontagne.com/fr/hiver/infos-station/ouverture-des-pistes",
@@ -22,8 +22,8 @@
   },
   "counts": {
     "open": 37,
-    "closed": 9,
-    "unknown": 1,
+    "closed": 10,
+    "unknown": 0,
     "total": 47
   },
   "lifts": [
@@ -110,7 +110,7 @@
     {
       "id": "le-grand-domaine-10",
       "name": "Lauzière",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -350,7 +350,7 @@
     {
       "id": "le-grand-domaine-40",
       "name": "Riondet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -405,8 +405,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 71,
-    "closed": 23,
+    "open": 69,
+    "closed": 25,
     "unknown": 0,
     "total": 94
   },
@@ -1059,14 +1059,14 @@
       "id": "le-grand-domaine-p92",
       "name": "Free ride du Riondet",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p93",
       "name": "RIONDET",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ]
