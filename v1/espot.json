@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": "2026-12-24T07:35:00Z",
-  "fetchedAt": "2026-12-24T08:25:41+00:00",
-  "validUntil": "2026-12-31T08:25:41+00:00",
+  "fetchedAt": "2026-12-24T09:22:36+00:00",
+  "validUntil": "2026-12-31T09:22:36+00:00",
   "source": {
     "name": "Espot",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
@@ -28,14 +28,6 @@
   "lifts": [
     {
       "id": "espot-0",
-      "name": "Cinta Debutants II",
-      "status": "open",
-      "reportedAt": "2026-12-24T07:35:00Z",
-      "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "espot-1",
       "name": "Cinta Debutants I",
       "status": "open",
       "reportedAt": "2026-12-24T07:35:00Z",
@@ -43,8 +35,16 @@
       "liftType": "Cinta transportadora"
     },
     {
+      "id": "espot-1",
+      "name": "Cinta Debutants II",
+      "status": "open",
+      "reportedAt": "2026-12-24T07:35:00Z",
+      "region": null,
+      "liftType": "Cinta transportadora"
+    },
+    {
       "id": "espot-2",
-      "name": "Telecadira la Roca",
+      "name": "Telecadira Bosc",
       "status": "open",
       "reportedAt": "2026-12-24T07:35:00Z",
       "region": null,
@@ -52,11 +52,11 @@
     },
     {
       "id": "espot-3",
-      "name": "Telecadira Bosc",
+      "name": "Telecadira la Roca",
       "status": "open",
       "reportedAt": "2026-12-24T07:35:00Z",
       "region": null,
-      "liftType": "disengageable_chairlift"
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "espot-4",
@@ -68,8 +68,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 6,
-    "closed": 16,
+    "open": 7,
+    "closed": 15,
     "unknown": 0,
     "total": 22
   },
@@ -162,7 +162,7 @@
       "id": "espot-p12",
       "name": "Estadi",
       "kind": "Vermella",
-      "status": "closed",
+      "status": "open",
       "reportedAt": "2026-12-24T07:35:00Z"
     },
     {
