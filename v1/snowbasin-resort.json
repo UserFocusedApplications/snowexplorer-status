@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Snowbasin Resort",
     "url": "https://www.snowbasin.com/The-Mountain/Mountain-Report",
@@ -20,9 +20,9 @@
     "license": "Snowbasin Resort's own Mountain Report"
   },
   "counts": {
-    "open": 13,
+    "open": 11,
     "closed": 0,
-    "unknown": 0,
+    "unknown": 2,
     "total": 13
   },
   "lifts": [
@@ -109,7 +109,7 @@
     {
       "id": "snowbasin-resort-10",
       "name": "Grizzly Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Conveyor Lift"
@@ -117,7 +117,7 @@
     {
       "id": "snowbasin-resort-11",
       "name": "Wildflower Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Conveyor Lift"
@@ -132,8 +132,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 99,
-    "closed": 23,
+    "open": 101,
+    "closed": 21,
     "unknown": 0,
     "total": 122
   },
@@ -245,63 +245,63 @@
     },
     {
       "id": "snowbasin-resort-p15",
-      "name": "Shooting Star",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "snowbasin-resort-p16",
       "name": "Snow King",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p17",
+      "id": "snowbasin-resort-p16",
       "name": "The Burn",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p18",
+      "id": "snowbasin-resort-p17",
       "name": "The Jungle",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p19",
+      "id": "snowbasin-resort-p18",
       "name": "Wildflower Downhill",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p20",
+      "id": "snowbasin-resort-p19",
       "name": "Wildflower Finish",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p21",
+      "id": "snowbasin-resort-p20",
       "name": "Wildflower Start",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p22",
+      "id": "snowbasin-resort-p21",
       "name": "Lower Pyramids",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p23",
+      "id": "snowbasin-resort-p22",
       "name": "Mt. Ogden Bowl",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "snowbasin-resort-p23",
+      "name": "Shooting Star",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -441,259 +441,259 @@
     },
     {
       "id": "snowbasin-resort-p43",
-      "name": "Herbert's",
+      "name": "Harold's",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p44",
-      "name": "Littlecat",
+      "name": "Herbert's",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p45",
-      "name": "Lo Fro Zone",
+      "name": "Littlecat",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p46",
-      "name": "Lower Moose Mound",
+      "name": "Lo Fro Zone",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p47",
-      "name": "Moose Mound",
+      "name": "Lower Moose Mound",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p48",
-      "name": "Needles Run",
+      "name": "Moose Mound",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p49",
-      "name": "Needles' Way",
+      "name": "Needles Run",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p50",
-      "name": "Penny Lane",
+      "name": "Needles' Way",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p51",
-      "name": "Pfeffalina",
+      "name": "Penny Lane",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p52",
-      "name": "Philpot Ridge",
+      "name": "Pfeffalina",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p53",
-      "name": "Pineview",
+      "name": "Philpot Ridge",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p54",
-      "name": "Porcupine Traverse",
+      "name": "Pineview",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p55",
-      "name": "Pork Barrel",
+      "name": "Porcupine Traverse",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p56",
-      "name": "Powder Puff",
+      "name": "Pork Barrel",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p57",
-      "name": "Rocky J",
+      "name": "Powder Puff",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p58",
-      "name": "School Hill",
+      "name": "Rocky J",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p59",
-      "name": "Showboat",
+      "name": "School Hill",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p60",
-      "name": "Slo Road",
+      "name": "Showboat",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p61",
-      "name": "Snowshoe",
+      "name": "Slo Road",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p62",
-      "name": "Strawberry Traverse",
+      "name": "Snowshoe",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p63",
-      "name": "Sunny Side",
+      "name": "Strawberry Traverse",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p64",
-      "name": "Sunshine",
+      "name": "Sunny Side",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p65",
-      "name": "Sunshine Bowl",
+      "name": "Sunshine",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p66",
-      "name": "Sweet Revenge",
+      "name": "Sunshine Bowl",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p67",
-      "name": "Two Bit Street",
+      "name": "Sweet Revenge",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p68",
-      "name": "Upper 119",
+      "name": "Two Bit Street",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p69",
-      "name": "Utah Express",
+      "name": "Upper 119",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p70",
-      "name": "Wildcat Bowl",
+      "name": "Utah Express",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p71",
-      "name": "Wildcat Ridge",
+      "name": "Wildcat Bowl",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p72",
-      "name": "Women's GS",
+      "name": "Wildcat Ridge",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p73",
+      "name": "Wildcat Traverse",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "snowbasin-resort-p74",
+      "name": "Women's GS",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "snowbasin-resort-p75",
       "name": "Becker Face",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p74",
+      "id": "snowbasin-resort-p76",
       "name": "Bobcat Ridge",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p75",
-      "name": "Harold's",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "snowbasin-resort-p76",
+      "id": "snowbasin-resort-p77",
       "name": "Squirrel",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p77",
+      "id": "snowbasin-resort-p78",
       "name": "Stein's",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p78",
-      "name": "Bear Wallow",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "snowbasin-resort-p79",
-      "name": "Wildcat Traverse",
+      "name": "Bear Wallow",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -805,147 +805,147 @@
     },
     {
       "id": "snowbasin-resort-p95",
-      "name": "Moonshine Bowl",
+      "name": "Middle Bowl Cirque",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p96",
-      "name": "Smokey's",
+      "name": "Moonshine Bowl",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p97",
-      "name": "Sowback",
+      "name": "Smokey's",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p98",
-      "name": "Strawberry Fields",
+      "name": "Sowback",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p99",
-      "name": "Sun King",
+      "name": "Strawberry Fields",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p100",
-      "name": "The Diamond",
+      "name": "Sun King",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p101",
-      "name": "The Walrus",
+      "name": "The Diamond",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p102",
-      "name": "Trappers Trail",
+      "name": "The Walrus",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p103",
-      "name": "Twist and Shout",
+      "name": "Trappers Trail",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p104",
-      "name": "Upper Bear Springs",
+      "name": "Twist and Shout",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p105",
-      "name": "Upper Elk Ridge",
+      "name": "Upper Bear Springs",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p106",
-      "name": "Upper Main Street",
+      "name": "Upper Elk Ridge",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p107",
-      "name": "WFO",
+      "name": "Upper Main Street",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p108",
-      "name": "White Lightning",
+      "name": "WFO",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p109",
-      "name": "White Room",
+      "name": "White Lightning",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p110",
+      "name": "White Room",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "snowbasin-resort-p111",
       "name": "Carnhan's",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p111",
+      "id": "snowbasin-resort-p112",
       "name": "Coyote Bowl",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p112",
+      "id": "snowbasin-resort-p113",
       "name": "Hohmann's",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p113",
+      "id": "snowbasin-resort-p114",
       "name": "Lone Tree",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "snowbasin-resort-p114",
-      "name": "Lower Elk Ridge",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "snowbasin-resort-p115",
-      "name": "Middle Bowl Cirque",
+      "name": "Lower Elk Ridge",
       "kind": null,
       "status": "closed",
       "reportedAt": null

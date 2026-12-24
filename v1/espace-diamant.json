@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Espace Diamant",
     "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
@@ -20,9 +20,9 @@
     "license": "Espace Diamant interactive map (Lumiplan)"
   },
   "counts": {
-    "open": 58,
+    "open": 57,
     "closed": 18,
-    "unknown": 0,
+    "unknown": 1,
     "total": 76
   },
   "lifts": [
@@ -565,10 +565,11 @@
     {
       "id": "espace-diamant-67",
       "name": "3 Coins",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-68",
@@ -636,8 +637,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 159,
-    "closed": 76,
+    "open": 158,
+    "closed": 77,
     "unknown": 68,
     "total": 303
   },
@@ -1017,7 +1018,7 @@
       "id": "espace-diamant-p53",
       "name": "LUGE’N’TROLL",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1157,7 +1158,7 @@
       "id": "espace-diamant-p73",
       "name": "ACCES MARMOTTES-TK GENTIANES",
       "kind": "TRAIL",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1402,7 +1403,7 @@
       "id": "espace-diamant-p108",
       "name": "MARIE BOCHET",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1542,7 +1543,7 @@
       "id": "espace-diamant-p128",
       "name": "FRANCK PICCARD",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

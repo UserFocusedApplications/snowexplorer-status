@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Corviglia",
     "url": "https://www.mountains.ch/api/infosnow/facilities",
@@ -21,9 +21,9 @@
     "license": "Engadin St. Moritz Mountains AG — Live-Status (infosnow.ch feed behind mountains.ch/de/anlagen)"
   },
   "counts": {
-    "open": 21,
+    "open": 17,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 4,
     "total": 23
   },
   "lifts": [
@@ -54,7 +54,7 @@
     {
       "id": "corviglia-3",
       "name": "Corviglia-Piz Nair",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -102,7 +102,7 @@
     {
       "id": "corviglia-9",
       "name": "Salastrains",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "corviglia-10",
       "name": "FIS",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "corviglia-14",
       "name": "Plateau Nair",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -213,8 +213,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 21,
-    "closed": 13,
+    "open": 22,
+    "closed": 12,
     "unknown": 0,
     "total": 34
   },
@@ -405,7 +405,7 @@
       "id": "corviglia-p26",
       "name": "Talabfahrt Christolais-Samedan",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

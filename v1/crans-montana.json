@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Crans-Montana",
     "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
@@ -21,9 +21,9 @@
     "license": "Crans-Montana Tourisme & Congrès / Crans-Montana Aminona (CMA) SA"
   },
   "counts": {
-    "open": 17,
-    "closed": 6,
-    "unknown": 2,
+    "open": 22,
+    "closed": 3,
+    "unknown": 0,
     "total": 25
   },
   "lifts": [
@@ -174,7 +174,7 @@
     {
       "id": "crans-montana-18",
       "name": "Télésiège Toula Supérieur",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -182,7 +182,7 @@
     {
       "id": "crans-montana-19",
       "name": "Tsa",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -190,7 +190,7 @@
     {
       "id": "crans-montana-20",
       "name": "Tapis roulant SNOW ISLAND Tapis Driving 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -214,7 +214,7 @@
     {
       "id": "crans-montana-23",
       "name": "Tapis roulant SNOW ISLAND Tapis Driving 2",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -222,16 +222,16 @@
     {
       "id": "crans-montana-24",
       "name": "Tapis roulant SNOW ISLAND Tapis Sporting",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 32,
-    "closed": 41,
-    "unknown": 0,
+    "open": 34,
+    "closed": 36,
+    "unknown": 3,
     "total": 73
   },
   "pistes": [
@@ -372,7 +372,7 @@
       "id": "crans-montana-p19",
       "name": "Etoile-Marolires",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -386,7 +386,7 @@
       "id": "crans-montana-p21",
       "name": "Mont Lachaux",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -400,7 +400,7 @@
       "id": "crans-montana-p23",
       "name": "Mérignou",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -428,7 +428,7 @@
       "id": "crans-montana-p27",
       "name": "Bellalui",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -498,7 +498,7 @@
       "id": "crans-montana-p37",
       "name": "Nationale 2",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -624,14 +624,14 @@
       "id": "crans-montana-p55",
       "name": "La Tsa",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p56",
       "name": "Petit Mont Bonvin",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -743,7 +743,7 @@
       "id": "crans-montana-p72",
       "name": "SNOW ISLAND Golf",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

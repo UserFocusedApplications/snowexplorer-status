@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Stubaier Gletscher",
     "url": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
@@ -20,9 +20,9 @@
     "license": "Stubaier Gletscher Bergbahnen — eigene Statusseite (Geöffnete Anlagen)"
   },
   "counts": {
-    "open": 17,
-    "closed": 6,
-    "unknown": 0,
+    "open": 11,
+    "closed": 11,
+    "unknown": 1,
     "total": 23
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "stubaier-gletscher-2",
       "name": "Gamsgartenbahn I",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "stubaier-gletscher-4",
       "name": "Schaufeljochbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "stubaier-gletscher-7",
       "name": "6er Sesselbahn Fernau",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "stubaier-gletscher-10",
       "name": "Doppelsesselbahn Pfaffengrat",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "stubaier-gletscher-11",
       "name": "Doppelsesselbahn Wildspitz",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "stubaier-gletscher-13",
       "name": "Schlepplift Gaiskarferner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -212,8 +212,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 19,
-    "closed": 10,
+    "open": 15,
+    "closed": 14,
     "unknown": 0,
     "total": 29
   },
@@ -278,28 +278,28 @@
       "id": "stubaier-gletscher-p8",
       "name": "Kogelferner",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stubaier-gletscher-p9",
       "name": "Windachferner Nord",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stubaier-gletscher-p10",
       "name": "Windachferner Süd",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "stubaier-gletscher-p11",
       "name": "Gaiskarferner",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -424,6 +424,6 @@
   ],
   "snow": {
     "mountainCm": 60,
-    "newCm": 15
+    "newCm": 0
   }
 }

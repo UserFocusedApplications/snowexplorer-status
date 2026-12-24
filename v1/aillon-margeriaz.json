@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Aillon-Margériaz",
     "url": "https://reservation.chamberymontagnes.com/pistes-iframe.html",
@@ -21,9 +21,9 @@
     "license": "SEM des Bauges — Aillons-Margériaz, « Ouverture des pistes » live board (RESADISPO), eingebettet auf aillons-margeriaz.com/plan-pistes"
   },
   "counts": {
-    "open": 9,
-    "closed": 1,
-    "unknown": 0,
+    "open": 8,
+    "closed": 0,
+    "unknown": 2,
     "total": 10
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "aillon-margeriaz-2",
       "name": "Golet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "teleski"
@@ -54,7 +54,7 @@
     {
       "id": "aillon-margeriaz-3",
       "name": "Biolles",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "teleski"
@@ -94,7 +94,7 @@
     {
       "id": "aillon-margeriaz-8",
       "name": "P'tiou",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "tapis"
@@ -110,8 +110,8 @@
   ],
   "pisteCounts": {
     "open": 25,
-    "closed": 3,
-    "unknown": 0,
+    "closed": 0,
+    "unknown": 3,
     "total": 28
   },
   "pistes": [
@@ -119,14 +119,14 @@
       "id": "aillon-margeriaz-p0",
       "name": "Jardin d'enfants ESF",
       "kind": "VERTE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "aillon-margeriaz-p1",
       "name": "Le P'tiou",
       "kind": "VERTE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -231,7 +231,7 @@
       "id": "aillon-margeriaz-p16",
       "name": "Le Lapiaz",
       "kind": "BLEUE",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -294,14 +294,14 @@
       "id": "aillon-margeriaz-p25",
       "name": "Le Mur du Golet",
       "kind": "ROUGE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "aillon-margeriaz-p26",
       "name": "La Pacot Rassat",
       "kind": "NOIRE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {

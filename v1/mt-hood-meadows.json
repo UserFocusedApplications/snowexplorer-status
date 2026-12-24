@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Mt. Hood Meadows",
     "url": "https://www.skihood.com/api/weather/poi?include=Lifts",
@@ -21,21 +21,13 @@
   },
   "counts": {
     "open": 0,
-    "closed": 4,
-    "unknown": 7,
+    "closed": 8,
+    "unknown": 3,
     "total": 11
   },
   "lifts": [
     {
       "id": "mt-hood-meadows-0",
-      "name": "Mount Hood Express",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "DETACHABLE_CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-1",
       "name": "Shooting Star Express",
       "status": "unknown",
       "reportedAt": null,
@@ -43,7 +35,7 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-2",
+      "id": "mt-hood-meadows-1",
       "name": "Stadium Express",
       "status": "unknown",
       "reportedAt": null,
@@ -51,15 +43,7 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-3",
-      "name": "Buttercup",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-4",
+      "id": "mt-hood-meadows-2",
       "name": "Daisy",
       "status": "unknown",
       "reportedAt": null,
@@ -67,23 +51,7 @@
       "liftType": "CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-5",
-      "name": "Easy Rider",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-6",
-      "name": "Ballroom Carpet",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "MAGIC_CARPET"
-    },
-    {
-      "id": "mt-hood-meadows-7",
+      "id": "mt-hood-meadows-3",
       "name": "Cascade Express",
       "status": "closed",
       "reportedAt": null,
@@ -91,7 +59,7 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-8",
+      "id": "mt-hood-meadows-4",
       "name": "Hood River Express",
       "status": "closed",
       "reportedAt": null,
@@ -99,7 +67,15 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-9",
+      "id": "mt-hood-meadows-5",
+      "name": "Mount Hood Express",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "DETACHABLE_CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-6",
       "name": "Vista Express",
       "status": "closed",
       "reportedAt": null,
@@ -107,17 +83,41 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-10",
+      "id": "mt-hood-meadows-7",
+      "name": "Buttercup",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-8",
+      "name": "Easy Rider",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-9",
       "name": "Heather",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-10",
+      "name": "Ballroom Carpet",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "MAGIC_CARPET"
     }
   ],
   "pisteCounts": {
-    "open": 45,
-    "closed": 143,
+    "open": 49,
+    "closed": 139,
     "unknown": 0,
     "total": 188
   },
@@ -406,14 +406,14 @@
       "id": "mt-hood-meadows-p40",
       "name": "Ballroom Learning Features",
       "kind": "TERRAIN_PARKS",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p41",
       "name": "Banked Slalom",
       "kind": "TERRAIN_PARKS",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -427,7 +427,7 @@
       "id": "mt-hood-meadows-p43",
       "name": "Buttercup Learning Features",
       "kind": "TERRAIN_PARKS",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -749,7 +749,7 @@
       "id": "mt-hood-meadows-p89",
       "name": "The Zoo",
       "kind": "TERRAIN_PARKS",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

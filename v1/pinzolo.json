@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Pinzolo",
     "url": "https://www.ski.it/it/live/impianti-aperti",
@@ -20,8 +20,8 @@
     "license": "Resort's own report — Funivie Pinzolo S.p.A. / SkiArea Campiglio Dolomiti di Brenta (ski.it)"
   },
   "counts": {
-    "open": 10,
-    "closed": 5,
+    "open": 14,
+    "closed": 1,
     "unknown": 0,
     "total": 15
   },
@@ -52,7 +52,7 @@
     },
     {
       "id": "pinzolo-3",
-      "name": "Tapis Roulant - Fiocco di neve",
+      "name": "Tapis Roulant Biancaneve",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -60,6 +60,14 @@
     },
     {
       "id": "pinzolo-4",
+      "name": "Tapis Roulant - Fiocco di neve",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tapis roulant"
+    },
+    {
+      "id": "pinzolo-5",
       "name": "Fossadei - Malga Cioca",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-5",
+      "id": "pinzolo-6",
       "name": "Malga Cioca - Zapel",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-6",
+      "id": "pinzolo-7",
       "name": "Grual - Zapel",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-7",
+      "id": "pinzolo-8",
       "name": "Malga Grual - Doss del Sabion",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-8",
+      "id": "pinzolo-9",
       "name": "Grual - Monte Grual",
       "status": "open",
       "reportedAt": null,
@@ -99,7 +107,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-9",
+      "id": "pinzolo-10",
       "name": "Puza dai Fò - Monte Grual",
       "status": "open",
       "reportedAt": null,
@@ -107,17 +115,9 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "pinzolo-10",
-      "name": "Tapis Roulant Biancaneve",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Tapis roulant"
-    },
-    {
       "id": "pinzolo-11",
       "name": "Pinzolo Campiglio express I Puza dai Fo-Plaza",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Cabinovia"
@@ -125,7 +125,7 @@
     {
       "id": "pinzolo-12",
       "name": "Pinzolo Campiglio express II Plaza-Colarin",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Cabinovia"
@@ -133,7 +133,7 @@
     {
       "id": "pinzolo-13",
       "name": "Pinzolo Campiglio express III Colarin-Patascoss",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Cabinovia"
@@ -148,8 +148,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 9,
+    "open": 16,
+    "closed": 6,
     "unknown": 0,
     "total": 22
   },
@@ -163,141 +163,141 @@
     },
     {
       "id": "pinzolo-p1",
-      "name": "Grual nera",
+      "name": "Competition",
       "kind": "Pista nera",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "pinzolo-p2",
+      "name": "Grual nera",
+      "kind": "Pista nera",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "pinzolo-p3",
       "name": "Grual rossa",
       "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p3",
+      "id": "pinzolo-p4",
       "name": "Valagola",
       "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p4",
+      "id": "pinzolo-p5",
       "name": "Mandrel",
       "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p5",
+      "id": "pinzolo-p6",
       "name": "Cioca 1",
       "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p6",
+      "id": "pinzolo-p7",
+      "name": "Cioca 2",
+      "kind": "Pista rossa",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "pinzolo-p8",
       "name": "Fossadei",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p7",
+      "id": "pinzolo-p9",
       "name": "Campo scuola",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p8",
+      "id": "pinzolo-p10",
       "name": "Clump",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p9",
+      "id": "pinzolo-p11",
       "name": "Brenta",
       "kind": "Pista rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p10",
+      "id": "pinzolo-p12",
       "name": "Skiweg Fossadei - Rododendro",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p11",
+      "id": "pinzolo-p13",
       "name": "Variante Rododendro - Fossadei",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p12",
+      "id": "pinzolo-p14",
       "name": "Skiweg Fossadei - Cioca 2",
       "kind": "Pista blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p13",
+      "id": "pinzolo-p15",
+      "name": "Campo primi passi",
+      "kind": "Pista blu",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "pinzolo-p16",
       "name": "Tulot B",
       "kind": "Pista nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p14",
+      "id": "pinzolo-p17",
       "name": "Tulot A",
       "kind": "Pista nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p15",
-      "name": "Competition",
-      "kind": "Pista nera",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "pinzolo-p16",
-      "name": "Cioca 2",
-      "kind": "Pista rossa",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "pinzolo-p17",
+      "id": "pinzolo-p18",
       "name": "Variante Rododendro - Cioca 2",
       "kind": "Pista nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p18",
+      "id": "pinzolo-p19",
       "name": "Brenta Snowpark",
       "kind": "Snowpark",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "pinzolo-p19",
+      "id": "pinzolo-p20",
       "name": "Variante Tulot",
       "kind": "Pista nera",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "pinzolo-p20",
-      "name": "Campo primi passi",
-      "kind": "Pista blu",
       "status": "closed",
       "reportedAt": null
     },

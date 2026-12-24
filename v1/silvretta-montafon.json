@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Silvretta Montafon",
     "url": "https://www.silvretta-montafon.at/de/info-service/lift-info",
@@ -20,8 +20,8 @@
     "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)"
   },
   "counts": {
-    "open": 32,
-    "closed": 4,
+    "open": 35,
+    "closed": 1,
     "unknown": 0,
     "total": 36
   },
@@ -101,7 +101,7 @@
     {
       "id": "silvretta-montafon-9",
       "name": "Jägerlift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,7 +221,7 @@
     {
       "id": "silvretta-montafon-24",
       "name": "Heimspitz",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,7 +229,7 @@
     {
       "id": "silvretta-montafon-25",
       "name": "Schwarzköpfle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -317,8 +317,8 @@
   ],
   "pisteCounts": {
     "open": 65,
-    "closed": 30,
-    "unknown": 0,
+    "closed": 28,
+    "unknown": 2,
     "total": 95
   },
   "pistes": [
@@ -368,7 +368,7 @@
       "id": "silvretta-montafon-p6",
       "name": "2b",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -396,7 +396,7 @@
       "id": "silvretta-montafon-p10",
       "name": "6",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -452,7 +452,7 @@
       "id": "silvretta-montafon-p18",
       "name": "19",
       "kind": "schwer",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -599,7 +599,7 @@
       "id": "silvretta-montafon-p39",
       "name": "23",
       "kind": "mittel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -989,7 +989,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 10,
+    "valleyCm": 5,
     "mountainCm": 0
   }
 }

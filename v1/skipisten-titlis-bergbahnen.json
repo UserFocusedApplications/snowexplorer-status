@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Titlis Bergbahnen",
     "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
@@ -20,16 +20,16 @@
     "license": "Titlis Bergbahnen AG — Live-Status, SisControl/SisMedia-Export der Betreiber-Website"
   },
   "counts": {
-    "open": 15,
+    "open": 13,
     "closed": 3,
-    "unknown": 0,
-    "total": 18
+    "unknown": 3,
+    "total": 19
   },
   "lifts": [
     {
       "id": "skipisten-titlis-bergbahnen-0",
       "name": "Älplerseil (Luftseilbahn Untertrübsee-Trübsee)",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-1",
       "name": "Skilift Gerschnialp",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-3",
       "name": "Engstlenalp – Jochpass",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,32 +149,40 @@
     {
       "id": "skipisten-titlis-bergbahnen-15",
       "name": "Luftseilbahn Titlis-Rotair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-16",
-      "name": "Sessellift Ice Flyer",
-      "status": "open",
+      "name": "Trübsee – Stand",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-17",
+      "name": "Sessellift Ice Flyer",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skipisten-titlis-bergbahnen-18",
       "name": "TITLIS Connect Stand – Titlis",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 19,
-    "closed": 7,
-    "unknown": 0,
+    "open": 18,
+    "closed": 6,
+    "unknown": 2,
     "total": 26
   },
   "pistes": [
@@ -252,7 +260,7 @@
       "id": "skipisten-titlis-bergbahnen-p10",
       "name": "12 Jochpass - Engstlenalp",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -301,7 +309,7 @@
       "id": "skipisten-titlis-bergbahnen-p17",
       "name": "4b Erika Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {

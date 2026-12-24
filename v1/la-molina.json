@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Madrid",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-1",
@@ -48,7 +48,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-3",
@@ -56,7 +56,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-4",
@@ -64,7 +64,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-5",
@@ -76,14 +76,6 @@
     },
     {
       "id": "la-molina-6",
-      "name": "CT Johan Cruyff",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "la-molina-7",
       "name": "CT Debutants",
       "status": "closed",
       "reportedAt": null,
@@ -91,31 +83,31 @@
       "liftType": "Cinta transportadora"
     },
     {
-      "id": "la-molina-8",
+      "id": "la-molina-7",
       "name": "CT Comabella",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
-      "id": "la-molina-9",
+      "id": "la-molina-8",
       "name": "CT Pista Llarga - Jardí de Neu",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
-      "id": "la-molina-10",
-      "name": "TSD Alabaus",
+      "id": "la-molina-9",
+      "name": "CT Johan Cruyff",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "carpet_lift"
     },
     {
-      "id": "la-molina-11",
+      "id": "la-molina-10",
       "name": "TSD Cap de Comella",
       "status": "open",
       "reportedAt": null,
@@ -123,20 +115,36 @@
       "liftType": "disengageable_chairlift"
     },
     {
-      "id": "la-molina-12",
-      "name": "TQ Set Fonts",
+      "id": "la-molina-11",
+      "name": "TSD Alabaus",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "disengageable_chairlift"
     },
     {
-      "id": "la-molina-14",
+      "id": "la-molina-12",
       "name": "TQ Sant Jordi",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "drag_lift"
+    },
+    {
+      "id": "la-molina-13",
+      "name": "TQ Set Fonts",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "drag_lift"
+    },
+    {
+      "id": "la-molina-14",
+      "name": "TQ Pedró",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-15",
@@ -148,9 +156,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 10,
-    "closed": 57,
-    "unknown": 0,
+    "open": 14,
+    "closed": 52,
+    "unknown": 1,
     "total": 67
   },
   "pistes": [
@@ -207,7 +215,7 @@
       "id": "la-molina-p7",
       "name": "Els Pins",
       "kind": "Verda",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -221,7 +229,7 @@
       "id": "la-molina-p9",
       "name": "Fontcanaleta",
       "kind": "Verda",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -403,7 +411,7 @@
       "id": "la-molina-p35",
       "name": "Quatre Camins",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -466,14 +474,14 @@
       "id": "la-molina-p44",
       "name": "Comella I",
       "kind": "Vermella",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "la-molina-p45",
       "name": "Comella II",
       "kind": "Vermella",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -501,7 +509,7 @@
       "id": "la-molina-p49",
       "name": "Els Plans",
       "kind": "Vermella",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
