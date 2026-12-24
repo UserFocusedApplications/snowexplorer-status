@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Nesselwang - Alpspitzbahnen",
     "url": "https://www.alpspitzbahn.de",
@@ -20,15 +20,15 @@
     "license": "Nesselwang - Alpspitzbahnen — Betreiberbericht (automatisch erkannte Tabelle)"
   },
   "counts": {
-    "open": 2,
-    "closed": 1,
+    "open": 0,
+    "closed": 2,
     "unknown": 19,
-    "total": 22
+    "total": 21
   },
   "lifts": [
     {
       "id": "nesselwang-alpspitzbahnen-0",
-      "name": "Information: Bis voraussichtlich 23.12. nur Flutlichtbetrieb von 18 bis 21 Uhr - aktuell Skibetrieb nur am großen Schlepplift möglich.",
+      "name": "Information: Alle Anlagen am 24.12. & 25.12. geschlossen - ab 26.12. tägl. von 9 bis 16 Uhr geöffnet***Stadlalm ab 25.12. tägl. geöffnet.",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-1",
-      "name": "Bahnen & Lifte Kombibahn 1 nicht in Betrieb 9 bis 16 Uhr (Fußgängerbetrieb) Kombibahn 2 nicht in Betrieb 09:15 bis 15:45 Uhr (Fußgängerbetrieb) Stellenbichllift in Betrieb 18 bis 21 Uhr Nachtskifahren Flutlichtbetrieb von 18-21 Uhr geöffnet Familienlift nicht in Betrieb geschlossen Übungslifte der Skischule nicht in Betrieb geschlossen",
+      "name": "Bahnen & Lifte Kombibahn 1 nicht in Betrieb geöffnet ab 26.12. tägl. v. 9 bis 16 Uhr Kombibahn 2 nicht in Betrieb geöffnet ab 26.12. tägl. v. 9:15 bis 15:45 Uhr Stellenbichllift nicht in Betrieb geöffnet ab 26.12. Flutlichtbetrieb von 18-21 Uhr geschlossen Familienlift nicht in Betrieb geschlossen Übungslifte der Skischule nicht in Betrieb geschlossen",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -44,7 +44,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-2",
-      "name": "nicht in Betrieb 9 bis 16 Uhr (Fußgängerbetrieb)",
+      "name": "nicht in Betrieb geöffnet ab 26.12. tägl. v. 9 bis 16 Uhr",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-3",
-      "name": "nicht in Betrieb 09:15 bis 15:45 Uhr (Fußgängerbetrieb)",
+      "name": "nicht in Betrieb geöffnet ab 26.12. tägl. v. 9:15 bis 15:45 Uhr",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -60,7 +60,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-4",
-      "name": "in Betrieb 18 bis 21 Uhr Nachtskifahren",
+      "name": "nicht in Betrieb geöffnet ab 26.12.",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-5",
-      "name": "geöffnet",
+      "name": "geschlossen",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -92,22 +92,14 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-8",
-      "name": "Anlagen Snowpark geöffnet 18 bis 21 Uhr AlpspitzCOASTER geschlossen geschlossen Rodelhang an der Bergstation geschlossen Winterwanderweg zur Alpspitze geöffnet präpariert",
-      "status": "open",
+      "name": "Anlagen Snowpark geschlossen geschlossen AlpspitzCOASTER geschlossen geöffnet ab 26.12. tägl. um 11 Uhr Rodelhang an der Bergstation geschlossen geöffnet ab 26.12. Winterwanderweg zur Alpspitze geschlossen geöffnet ab 26.12.",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "nesselwang-alpspitzbahnen-9",
-      "name": "geöffnet 18 bis 21 Uhr",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "nesselwang-alpspitzbahnen-10",
       "name": "geschlossen geschlossen",
       "status": "unknown",
       "reportedAt": null,
@@ -115,8 +107,16 @@
       "liftType": null
     },
     {
+      "id": "nesselwang-alpspitzbahnen-10",
+      "name": "geschlossen geöffnet ab 26.12. tägl. um 11 Uhr",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "nesselwang-alpspitzbahnen-11",
-      "name": "geschlossen",
+      "name": "geschlossen geöffnet ab 26.12.",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -124,7 +124,7 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-12",
-      "name": "geöffnet präpariert",
+      "name": "geschlossen geöffnet ab 26.12.",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -132,15 +132,15 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-13",
-      "name": "Gastronomie Sportheim Böck geöffnet Enzianstube geschlossen Kronenhütte geschlossen Hänsel & Gretel geschlossen Stadlalm geöffnet Schirmbar geöffnet Panoramahütte Alpspitz geschlossen",
-      "status": "open",
+      "name": "geschlossen",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "nesselwang-alpspitzbahnen-14",
-      "name": "geöffnet",
+      "name": "geschlossen",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -172,22 +172,6 @@
     },
     {
       "id": "nesselwang-alpspitzbahnen-18",
-      "name": "geöffnet",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "nesselwang-alpspitzbahnen-19",
-      "name": "geöffnet",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "nesselwang-alpspitzbahnen-20",
       "name": "geschlossen",
       "status": "unknown",
       "reportedAt": null,
@@ -195,8 +179,16 @@
       "liftType": null
     },
     {
-      "id": "nesselwang-alpspitzbahnen-21",
-      "name": "Bis voraussichtlich 23.12. nur Flutlichtbetrieb von 18 bis 21 Uhr - aktuell Skibetrieb nur am großen Schlepplift möglich. Stadlalm & Schirmbar ab 18 Uhr geöffnet.",
+      "id": "nesselwang-alpspitzbahnen-19",
+      "name": "geschlossen",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "nesselwang-alpspitzbahnen-20",
+      "name": "Alle Anlagen am 24.12. & 25.12. geschlossen - ab 26.12. tägl. von 9 bis 16 Uhr geöffnet***Stadlalm ab 25.12. tägl. geöffnet.",
       "status": "unknown",
       "reportedAt": null,
       "region": null,

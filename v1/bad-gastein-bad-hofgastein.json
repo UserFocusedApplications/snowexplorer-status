@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Ski Gastein - Stubnerkogel/Schlossalm",
     "url": "https://www.skigastein.com/lifte-pisten-winter/",
@@ -20,9 +20,9 @@
     "license": "Lift- und Pistenstatus der Gasteiner Bergbahnen AG (skigastein.com)"
   },
   "counts": {
-    "open": 15,
+    "open": 14,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 16
   },
   "lifts": [
@@ -141,7 +141,7 @@
     {
       "id": "bad-gastein-bad-hofgastein-14",
       "name": "19 Jungeralm",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4erSessellift"
@@ -156,8 +156,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 26,
-    "closed": 12,
+    "open": 28,
+    "closed": 10,
     "unknown": 0,
     "total": 38
   },
@@ -257,7 +257,7 @@
       "id": "bad-gastein-bad-hofgastein-p13",
       "name": "Burgstallabfahrt",
       "kind": "Rote",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -313,7 +313,7 @@
       "id": "bad-gastein-bad-hofgastein-p21",
       "name": "Sender",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -390,14 +390,14 @@
       "id": "bad-gastein-bad-hofgastein-p32",
       "name": "Jungeralm",
       "kind": "pistentourenroute",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "bad-gastein-bad-hofgastein-p33",
       "name": "Stubneralm",
       "kind": "pistentourenroute",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

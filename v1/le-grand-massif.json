@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Le Grand Massif",
     "url": "https://www.grand-massif.com/infos-ouverture-pistes/",
@@ -21,9 +21,9 @@
     "license": "Grand Massif / Les Carroz live snow report"
   },
   "counts": {
-    "open": 45,
+    "open": 33,
     "closed": 17,
-    "unknown": 0,
+    "unknown": 12,
     "total": 62
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "le-grand-massif-2",
       "name": "Aujon",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -214,7 +214,7 @@
     {
       "id": "le-grand-massif-23",
       "name": "Molliets",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -222,7 +222,7 @@
     {
       "id": "le-grand-massif-24",
       "name": "Tête des Saix",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -230,7 +230,7 @@
     {
       "id": "le-grand-massif-25",
       "name": "Oasis",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -238,7 +238,7 @@
     {
       "id": "le-grand-massif-26",
       "name": "TAPIS LOUVETEAU",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -254,7 +254,7 @@
     {
       "id": "le-grand-massif-28",
       "name": "Kédeuze",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -262,7 +262,7 @@
     {
       "id": "le-grand-massif-29",
       "name": "Gron",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -270,7 +270,7 @@
     {
       "id": "le-grand-massif-30",
       "name": "Plein Soleil",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -278,7 +278,7 @@
     {
       "id": "le-grand-massif-31",
       "name": "Crêtes",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -302,7 +302,7 @@
     {
       "id": "le-grand-massif-34",
       "name": "TK PLEIN SOLEIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -310,7 +310,7 @@
     {
       "id": "le-grand-massif-35",
       "name": "TAPIS DES CRETES",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -318,7 +318,7 @@
     {
       "id": "le-grand-massif-36",
       "name": "Figaro",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -525,9 +525,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 93,
-    "closed": 57,
-    "unknown": 1,
+    "open": 84,
+    "closed": 62,
+    "unknown": 5,
     "total": 151
   },
   "pistes": [
@@ -563,7 +563,7 @@
       "id": "le-grand-massif-p4",
       "name": "calcedoine",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -577,7 +577,7 @@
       "id": "le-grand-massif-p6",
       "name": "cornaline",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -591,14 +591,14 @@
       "id": "le-grand-massif-p8",
       "name": "rubis",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "le-grand-massif-p9",
       "name": "Traversée Diamant Noir",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -647,7 +647,7 @@
       "id": "le-grand-massif-p16",
       "name": "jade",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1109,7 +1109,7 @@
       "id": "le-grand-massif-p82",
       "name": "TIMALETS",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1228,7 +1228,7 @@
       "id": "le-grand-massif-p99",
       "name": "etoiles",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1242,7 +1242,7 @@
       "id": "le-grand-massif-p101",
       "name": "les chars haut",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1417,7 +1417,7 @@
       "id": "le-grand-massif-p126",
       "name": "stade plateau",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1438,7 +1438,7 @@
       "id": "le-grand-massif-p129",
       "name": "chemin a moccand",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1452,21 +1452,21 @@
       "id": "le-grand-massif-p131",
       "name": "gouilles",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-grand-massif-p132",
       "name": "verosse",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-grand-massif-p133",
       "name": "verosse direct",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1515,14 +1515,14 @@
       "id": "le-grand-massif-p140",
       "name": "aigle noir bas",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-massif-p141",
       "name": "aigle noir haut",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

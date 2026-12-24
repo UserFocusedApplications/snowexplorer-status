@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Flumserberg",
     "url": "https://www.flumserberg.ch/de/informationen/Geoeffnete-Anlagen/Winter",
@@ -21,9 +21,9 @@
     "license": "Live-Anlagenstatus der Bergbahnen Flumserberg AG"
   },
   "counts": {
-    "open": 16,
+    "open": 15,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 17
   },
   "lifts": [
@@ -86,7 +86,7 @@
     {
       "id": "flumserberg-7",
       "name": "Leist",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "6er-Sessellift"
@@ -572,8 +572,8 @@
     }
   ],
   "snow": {
-    "valleyCm": 50,
-    "mountainCm": 90,
+    "valleyCm": 47,
+    "mountainCm": 85,
     "newCm": 5
   }
 }

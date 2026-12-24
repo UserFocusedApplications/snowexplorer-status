@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Artesina",
     "url": "https://www.artesina.it/page.asp?pg=mondoleski",
@@ -20,8 +20,8 @@
     "license": "Artesina SpA — stato impianti e piste (artesina.it, pagina 'Impianti e Piste')"
   },
   "counts": {
-    "open": 7,
-    "closed": 4,
+    "open": 9,
+    "closed": 2,
     "unknown": 0,
     "total": 11
   },
@@ -44,6 +44,14 @@
     },
     {
       "id": "artesina-2",
+      "name": "MIRAFIORI",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "SG 4p"
+    },
+    {
+      "id": "artesina-3",
       "name": "CASTELLINO",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "SG 2P"
     },
     {
-      "id": "artesina-3",
+      "id": "artesina-4",
       "name": "TAPIS TURRA",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "Tapis"
     },
     {
-      "id": "artesina-4",
+      "id": "artesina-5",
       "name": "Trucca Turra",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,15 @@
       "liftType": "SGA 6P"
     },
     {
-      "id": "artesina-5",
+      "id": "artesina-6",
+      "name": "BELVEDERE",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tapis"
+    },
+    {
+      "id": "artesina-7",
       "name": "BORRELLO",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +91,7 @@
       "liftType": "SG 2P"
     },
     {
-      "id": "artesina-6",
+      "id": "artesina-8",
       "name": "RASTELLO",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +99,7 @@
       "liftType": "SG 2P"
     },
     {
-      "id": "artesina-7",
+      "id": "artesina-9",
       "name": "GIOCOMONDO",
       "status": "closed",
       "reportedAt": null,
@@ -91,33 +107,17 @@
       "liftType": "Tapis"
     },
     {
-      "id": "artesina-8",
-      "name": "MIRAFIORI",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "SG 4p"
-    },
-    {
-      "id": "artesina-9",
+      "id": "artesina-10",
       "name": "ROCCHE GIARDINA",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SG 4p"
-    },
-    {
-      "id": "artesina-10",
-      "name": "BELVEDERE",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Tapis"
     }
   ],
   "pisteCounts": {
-    "open": 4,
-    "closed": 24,
+    "open": 9,
+    "closed": 19,
     "unknown": 0,
     "total": 28
   },
@@ -138,169 +138,169 @@
     },
     {
       "id": "artesina-p2",
-      "name": "A16 TURRA CENTRALE",
+      "name": "A6 QUARTI BASSA",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "artesina-p3",
-      "name": "A19",
+      "name": "A13 BELVEDERE",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "artesina-p4",
+      "name": "A16 TURRA CENTRALE",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p5",
+      "name": "29 Turra Ellero",
+      "kind": "Media",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p6",
+      "name": "A18 TURRA RACE",
+      "kind": "Media",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p7",
+      "name": "A19",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p8",
+      "name": "A25",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "artesina-p9",
       "name": "A1 BOSCO DELLE FATE",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p5",
+      "id": "artesina-p10",
       "name": "17 Primavera",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p6",
+      "id": "artesina-p11",
       "name": "18 Gaviot",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p7",
-      "name": "A6 QUARTI BASSA",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "artesina-p8",
+      "id": "artesina-p12",
       "name": "19 Mirafiori",
       "kind": "Esperti",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p9",
+      "id": "artesina-p13",
       "name": "A8 LIBERA",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p10",
+      "id": "artesina-p14",
       "name": "23 Canalone",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p11",
+      "id": "artesina-p15",
       "name": "A9bis CANALONE MURO",
       "kind": "Esperti",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p12",
+      "id": "artesina-p16",
       "name": "24 Maudagna",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p13",
+      "id": "artesina-p17",
       "name": "A11 CIMA DURAND",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p14",
+      "id": "artesina-p18",
       "name": "A12 CIMA DURAND RACCORDO",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p15",
-      "name": "A13 BELVEDERE",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "artesina-p16",
+      "id": "artesina-p19",
       "name": "27 Turra Panoramica",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p17",
+      "id": "artesina-p20",
       "name": "A15",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p18",
-      "name": "29 Turra Ellero",
-      "kind": "Media",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "artesina-p19",
-      "name": "A18 TURRA RACE",
-      "kind": "Media",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "artesina-p20",
+      "id": "artesina-p21",
       "name": "31 Borrello",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p21",
+      "id": "artesina-p22",
       "name": "30 Selletta",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p22",
+      "id": "artesina-p23",
       "name": "A22 RASTELLO PERCORSO MISTO",
       "kind": "Esperti",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p23",
+      "id": "artesina-p24",
       "name": "15 Rocche Giardina",
       "kind": "Media",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "artesina-p24",
+      "id": "artesina-p25",
       "name": "A24 COLLEGAMENTO MONDOLESKI",
       "kind": "Media",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "artesina-p25",
-      "name": "A25",
-      "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },

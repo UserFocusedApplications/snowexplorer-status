@@ -11,10 +11,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Skigebiet Heuberg Arena/Walmendingerhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -22,8 +22,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus"
   },
   "counts": {
-    "open": 17,
-    "closed": 2,
+    "open": 15,
+    "closed": 4,
     "unknown": 0,
     "total": 19
   },
@@ -110,7 +110,7 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-10",
-      "name": "Ifen II",
+      "name": "Gaisbühllift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -118,16 +118,16 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-11",
-      "name": "Olympiabahn",
-      "status": "open",
+      "name": "Ifen II",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "heuberg-arena-walmendingerhorn-12",
-      "name": "Gaisbühllift",
-      "status": "open",
+      "name": "Olympiabahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -182,8 +182,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 22,
+    "open": 20,
+    "closed": 24,
     "unknown": 0,
     "total": 44
   },
@@ -295,56 +295,56 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p15",
-      "name": "IF2a Hahnenköpfle-Abfahrt (obere Sektion)",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p16",
       "name": "IF2b Hahnenköpfle-Abfahrt (untere Sektion)",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p17",
-      "name": "IF4 Schäfalp-Abfahrt (blau)",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p18",
+      "id": "heuberg-arena-walmendingerhorn-p16",
       "name": "IF6 Ski-Gleitweg Küren",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p19",
+      "id": "heuberg-arena-walmendingerhorn-p17",
       "name": "Gaisbühl-Pisten",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p20",
+      "id": "heuberg-arena-walmendingerhorn-p18",
       "name": "IF1 Ifen-Abfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p21",
+      "id": "heuberg-arena-walmendingerhorn-p19",
       "name": "IF1a Olympiaabfahrt & Olympiahang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p22",
+      "id": "heuberg-arena-walmendingerhorn-p20",
+      "name": "IF2a Hahnenköpfle-Abfahrt (obere Sektion)",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p21",
       "name": "IF3 Kellerloch-Abfahrt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p22",
+      "name": "IF4 Schäfalp-Abfahrt (blau)",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -498,6 +498,6 @@
     }
   ],
   "snow": {
-    "depthCm": 165
+    "depthCm": 159
   }
 }

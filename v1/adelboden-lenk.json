@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -20,9 +20,9 @@
     "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)"
   },
   "counts": {
-    "open": 38,
-    "closed": 3,
-    "unknown": 2,
+    "open": 40,
+    "closed": 2,
+    "unknown": 1,
     "total": 43
   },
   "lifts": [
@@ -221,20 +221,18 @@
     {
       "id": "adelboden-lenk-24",
       "name": "Mauren",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-25",
       "name": "Kleinskilift Mauren",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-26",
@@ -311,10 +309,11 @@
     {
       "id": "adelboden-lenk-35",
       "name": "Elsighorn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     },
     {
       "id": "adelboden-lenk-36",
@@ -374,9 +373,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 67,
-    "closed": 47,
-    "unknown": 1,
+    "open": 71,
+    "closed": 40,
+    "unknown": 4,
     "total": 115
   },
   "pistes": [
@@ -412,7 +411,7 @@
       "id": "adelboden-lenk-p4",
       "name": "Sillerenbühl - Sandige Boden - Aebi",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -496,14 +495,14 @@
       "id": "adelboden-lenk-p16",
       "name": "Guetfläck",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p17",
       "name": "Metschberg - Guetfläck",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -531,7 +530,7 @@
       "id": "adelboden-lenk-p21",
       "name": "Sumpfbach, Nr. 24",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -783,14 +782,14 @@
       "id": "adelboden-lenk-p57",
       "name": "Speedmessstrecke Luegli, Nr. 54",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p58",
       "name": "Vogellisi Piste",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -846,7 +845,7 @@
       "id": "adelboden-lenk-p66",
       "name": "Mauren, Nr. 16",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1070,7 +1069,7 @@
       "id": "adelboden-lenk-p98",
       "name": "Elsighornpiste, Nr. 123",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {

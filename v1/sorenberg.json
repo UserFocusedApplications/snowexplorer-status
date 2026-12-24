@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-23",
+  "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-23T13:43:12+00:00",
-  "validUntil": "2026-12-30T13:43:12+00:00",
+  "fetchedAt": "2026-12-24T08:25:41+00:00",
+  "validUntil": "2026-12-31T08:25:41+00:00",
   "source": {
     "name": "Sörenberg",
     "url": "https://api.siscontrol.ch/api/webreport/soerenberg-winter",
@@ -21,24 +21,24 @@
     "license": "Bergbahnen Sörenberg AG — SISControl-Pistenbericht (soerenberg.ch)"
   },
   "counts": {
-    "open": 10,
-    "closed": 4,
+    "open": 8,
+    "closed": 6,
     "unknown": 0,
     "total": 14
   },
   "lifts": [
     {
       "id": "sorenberg-0",
-      "name": "Eisee – Brienzer Rothorn (Momentan starker Wind)",
-      "status": "open",
+      "name": "Eisee – Brienzer Rothorn (starker Wind)",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
     },
     {
       "id": "sorenberg-1",
-      "name": "Luftseilbahn Sörenberg-Brienzer Rothorn",
-      "status": "open",
+      "name": "Sörenberg – Brienzer Rothorn (starker Wind)",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -141,8 +141,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 8,
+    "open": 11,
+    "closed": 11,
     "unknown": 0,
     "total": 22
   },
@@ -151,21 +151,21 @@
       "id": "sorenberg-p0",
       "name": "Sonnenpiste Eisee",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "sorenberg-p1",
       "name": "Eisee",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "sorenberg-p2",
       "name": "Talabfahrt Rothorn",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
