@@ -11,8 +11,8 @@
   "timezone": "America/Vancouver",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Grouse Mountain",
     "url": "https://www.grousemountain.com/current_conditions",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 6,
-    "unknown": 0,
+    "closed": 1,
+    "unknown": 5,
     "total": 6
   },
   "lifts": [
     {
       "id": "grouse-mountain-0",
       "name": "Olympic Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "grouse-mountain-1",
       "name": "Peak Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "grouse-mountain-2",
       "name": "Screaming Eagle Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "grouse-mountain-3",
       "name": "Greenway Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "grouse-mountain-4",
       "name": "Magic Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -322,6 +322,6 @@
     }
   ],
   "snow": {
-    "newCm": 29
+    "newCm": 45
   }
 }

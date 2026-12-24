@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Macugnaga – Monterosa Ski",
     "url": "https://macugnagamonterosaski.com/impianti/",
@@ -20,17 +20,156 @@
     "license": "Macugnaga Trasporti e Servizi (MTS) — stato impianti e piste (macugnagamonterosaski.com/impianti/)"
   },
   "counts": {
-    "open": 0,
-    "closed": 0,
+    "open": 1,
+    "closed": 3,
     "unknown": 0,
-    "total": 0
+    "total": 4
   },
-  "lifts": [],
+  "lifts": [
+    {
+      "id": "macugnaga-0",
+      "name": "Pecetto - Burki",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "seggiovia"
+    },
+    {
+      "id": "macugnaga-1",
+      "name": "Burki - Belvedere",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "seggiovia"
+    },
+    {
+      "id": "macugnaga-2",
+      "name": "Burki III",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "skilift"
+    },
+    {
+      "id": "macugnaga-3",
+      "name": "Tappeti Campo Scuola",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "tappeto"
+    }
+  ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 0,
+    "open": 1,
+    "closed": 14,
     "unknown": 0,
-    "total": 0
+    "total": 15
   },
-  "pistes": []
+  "pistes": [
+    {
+      "id": "macugnaga-p0",
+      "name": "A - Campo Scuola",
+      "kind": "Principianti",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p1",
+      "name": "D - Fontanone",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p2",
+      "name": "G - Scoiattoli",
+      "kind": "Facile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p3",
+      "name": "C - Belvedere",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p4",
+      "name": "B - Ruonograbe",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p5",
+      "name": "B - Muro Ruonograbe",
+      "kind": "Difficile",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p6",
+      "name": "E - Prato",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p7",
+      "name": "F - Burki",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p8",
+      "name": "Q - San Pietro",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p9",
+      "name": "I - Ruppenstein",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p10",
+      "name": "M - Gare",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p11",
+      "name": "N - Joder",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p12",
+      "name": "H - Moro - Bill",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p13",
+      "name": "L - Meccia",
+      "kind": "Intermedia",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "macugnaga-p14",
+      "name": "O/P - Roccette",
+      "kind": "Difficile",
+      "status": "closed",
+      "reportedAt": null
+    }
+  ]
 }

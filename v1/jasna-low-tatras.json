@@ -11,8 +11,8 @@
   "timezone": "Europe/Bratislava",
   "operatingDay": "2026-12-24",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T09:22:36+00:00",
-  "validUntil": "2026-12-31T09:22:36+00:00",
+  "fetchedAt": "2026-12-24T13:40:24+00:00",
+  "validUntil": "2026-12-31T13:40:24+00:00",
   "source": {
     "name": "Jasná – Nízke Tatry",
     "url": "https://gopass.travel/api/shop/resort/homepage-data?resortSlug=jasna&language=sk",
@@ -20,15 +20,15 @@
     "license": "TMR / GOPASS – live resort info pre Jasnú"
   },
   "counts": {
-    "open": 9,
-    "closed": 12,
+    "open": 11,
+    "closed": 10,
     "unknown": 0,
     "total": 21
   },
   "lifts": [
     {
       "id": "jasna-low-tatras-0",
-      "name": "Lúčky - Vyhliadka",
+      "name": "Koliesko - Luková",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,6 +36,14 @@
     },
     {
       "id": "jasna-low-tatras-1",
+      "name": "Lúčky - Vyhliadka",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIR"
+    },
+    {
+      "id": "jasna-low-tatras-2",
       "name": "Kosodrevina - Lúčka",
       "status": "closed",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-2",
+      "id": "jasna-low-tatras-3",
       "name": "Záhradky - Rovná Hoľa",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "CHAIR"
     },
     {
-      "id": "jasna-low-tatras-3",
+      "id": "jasna-low-tatras-4",
       "name": "Otupné - Zrkadlo",
       "status": "closed",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-4",
+      "id": "jasna-low-tatras-5",
       "name": "Kosodrevina - Chopok",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "GONDOLA"
     },
     {
-      "id": "jasna-low-tatras-5",
+      "id": "jasna-low-tatras-6",
       "name": "Zadné Dereše",
       "status": "closed",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-6",
+      "id": "jasna-low-tatras-7",
       "name": "Brhliská",
       "status": "closed",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-7",
+      "id": "jasna-low-tatras-8",
       "name": "Koliesko - Luková",
       "status": "closed",
       "reportedAt": null,
@@ -91,15 +99,15 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-8",
+      "id": "jasna-low-tatras-9",
       "name": "Otupné - Luková",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIR"
     },
     {
-      "id": "jasna-low-tatras-9",
+      "id": "jasna-low-tatras-10",
       "name": "Krupová",
       "status": "closed",
       "reportedAt": null,
@@ -107,7 +115,7 @@
       "liftType": "SKI"
     },
     {
-      "id": "jasna-low-tatras-10",
+      "id": "jasna-low-tatras-11",
       "name": "Krupová - Kosodrevina",
       "status": "open",
       "reportedAt": null,
@@ -115,7 +123,7 @@
       "liftType": "GONDOLA"
     },
     {
-      "id": "jasna-low-tatras-11",
+      "id": "jasna-low-tatras-12",
       "name": "Záhradky - Priehyba",
       "status": "open",
       "reportedAt": null,
@@ -123,7 +131,7 @@
       "liftType": "CHAIR"
     },
     {
-      "id": "jasna-low-tatras-12",
+      "id": "jasna-low-tatras-13",
       "name": "Grand - Brhliská",
       "status": "open",
       "reportedAt": null,
@@ -131,16 +139,8 @@
       "liftType": "GONDOLA"
     },
     {
-      "id": "jasna-low-tatras-13",
-      "name": "Srdiečko - Kosodrevina",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIR"
-    },
-    {
       "id": "jasna-low-tatras-14",
-      "name": "Koliesko - Luková",
+      "name": "Srdiečko - Kosodrevina",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -196,114 +196,114 @@
     }
   ],
   "pisteCounts": {
-    "open": 29,
-    "closed": 11,
+    "open": 27,
+    "closed": 13,
     "unknown": 0,
     "total": 40
   },
   "pistes": [
     {
       "id": "jasna-low-tatras-p0",
-      "name": "Turistická Konský Grúň - Luková",
-      "kind": "EASY",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jasna-low-tatras-p1",
       "name": "Májová Rovná Hoľa - Priehyba",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p2",
+      "id": "jasna-low-tatras-p1",
       "name": "FIS Rovná Hoľa - Záhradky",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p3",
+      "id": "jasna-low-tatras-p2",
       "name": "Turistická Luková - Rovná Hoľa",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p4",
+      "id": "jasna-low-tatras-p3",
       "name": "Happy End",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p5",
+      "id": "jasna-low-tatras-p4",
       "name": "Rodinná",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p6",
+      "id": "jasna-low-tatras-p5",
       "name": "Von Roll",
       "kind": "MEDIUM",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p7",
+      "id": "jasna-low-tatras-p6",
       "name": "Májová Priehyba - Koliesko",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p8",
+      "id": "jasna-low-tatras-p7",
       "name": "Zadné Dereše",
       "kind": "MEDIUM",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p9",
+      "id": "jasna-low-tatras-p8",
       "name": "Krupová",
       "kind": "MEDIUM",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p10",
+      "id": "jasna-low-tatras-p9",
       "name": "Derešská",
       "kind": "MEDIUM",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p11",
+      "id": "jasna-low-tatras-p10",
       "name": "Vyhliadková",
       "kind": "HARD",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p12",
+      "id": "jasna-low-tatras-p11",
       "name": "Tréningová",
       "kind": "MEDIUM",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p13",
+      "id": "jasna-low-tatras-p12",
       "name": "Zjazdárska Predné Dereše - Krupová",
       "kind": "MEDIUM",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p14",
+      "id": "jasna-low-tatras-p13",
       "name": "FIS Rovná Hoľa - Záhradky",
       "kind": "MEDIUM",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "jasna-low-tatras-p14",
+      "name": "Panoráma Predné Dereše - Kosodrevina",
+      "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
@@ -316,120 +316,120 @@
     },
     {
       "id": "jasna-low-tatras-p16",
-      "name": "Panoráma Predné Dereše - Kosodrevina",
-      "kind": "EASY",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jasna-low-tatras-p17",
       "name": "Panoráma Kosodrevina – Srdiečko",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p18",
+      "id": "jasna-low-tatras-p17",
       "name": "FIS Konský Grúň - Rovná Hoľa",
       "kind": "HARD",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p19",
+      "id": "jasna-low-tatras-p18",
       "name": "Lutonského",
       "kind": "EASY",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p20",
+      "id": "jasna-low-tatras-p19",
       "name": "Vrcholová Chopok - západ",
       "kind": "MEDIUM",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p21",
+      "id": "jasna-low-tatras-p20",
       "name": "Slalomák",
       "kind": "HARD",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p22",
+      "id": "jasna-low-tatras-p21",
       "name": "Lúčky",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p23",
+      "id": "jasna-low-tatras-p22",
       "name": "Habarka",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p24",
+      "id": "jasna-low-tatras-p23",
       "name": "Panoráma Srdiečko – Krupová",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p25",
+      "id": "jasna-low-tatras-p24",
       "name": "Zalomená",
       "kind": "EASY",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p26",
+      "id": "jasna-low-tatras-p25",
       "name": "Otupné",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p27",
-      "name": "Vrcholová Chopok - Luková",
-      "kind": "MEDIUM",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "jasna-low-tatras-p28",
+      "id": "jasna-low-tatras-p26",
       "name": "Panoráma Chopok – Predné Dereše",
       "kind": "HARD",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p29",
+      "id": "jasna-low-tatras-p27",
       "name": "Panoráma Chopok – Predné Dereše",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p30",
+      "id": "jasna-low-tatras-p28",
       "name": "Ploštínska",
       "kind": "MEDIUM",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p31",
+      "id": "jasna-low-tatras-p29",
       "name": "Chaletová",
       "kind": "EASY",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "jasna-low-tatras-p32",
+      "id": "jasna-low-tatras-p30",
       "name": "Hotelová",
       "kind": "EASY",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "jasna-low-tatras-p31",
+      "name": "Turistická Konský Grúň - Luková",
+      "kind": "EASY",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "jasna-low-tatras-p32",
+      "name": "Vrcholová Chopok - Luková",
+      "kind": "MEDIUM",
       "status": "closed",
       "reportedAt": null
     },
