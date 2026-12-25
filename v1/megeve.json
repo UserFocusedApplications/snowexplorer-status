@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Megève",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
@@ -20,9 +20,9 @@
     "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève"
   },
   "counts": {
-    "open": 23,
+    "open": 22,
     "closed": 7,
-    "unknown": 0,
+    "unknown": 1,
     "total": 30
   },
   "lifts": [
@@ -205,7 +205,7 @@
     {
       "id": "megeve-22",
       "name": "Étudiants",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -268,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 48,
-    "closed": 19,
+    "open": 55,
+    "closed": 12,
     "unknown": 0,
     "total": 67
   },
@@ -432,7 +432,7 @@
       "id": "megeve-p22",
       "name": "CHALET",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -523,7 +523,7 @@
       "id": "megeve-p35",
       "name": "BOSSES ALPETTE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -537,7 +537,7 @@
       "id": "megeve-p37",
       "name": "MARMOTTE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -572,14 +572,14 @@
       "id": "megeve-p42",
       "name": "DEBUTANTE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "megeve-p43",
       "name": "LANCHES D'ARBOIS",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -607,7 +607,7 @@
       "id": "megeve-p47",
       "name": "IDEAL",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -621,7 +621,7 @@
       "id": "megeve-p49",
       "name": "ORATOIRE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -733,14 +733,14 @@
       "id": "megeve-p65",
       "name": "BRIDANS",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "megeve-p66",
       "name": "PRINCESSE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

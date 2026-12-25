@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Eldora Mountain Resort",
     "url": "https://api.eldora.com/api/v1/dor/agent-friendly/lifts",
@@ -20,9 +20,9 @@
     "license": "Eldora Mountain Resort – agent-friendly snow report (api.eldora.com/api/v1/dor/agent-friendly)"
   },
   "counts": {
-    "open": 6,
+    "open": 4,
     "closed": 3,
-    "unknown": 1,
+    "unknown": 3,
     "total": 10
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "eldora-3",
       "name": "Corona",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -69,7 +69,7 @@
     {
       "id": "eldora-5",
       "name": "Sun Kid",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet"

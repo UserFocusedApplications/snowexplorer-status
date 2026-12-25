@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Silvretta Montafon",
     "url": "https://www.silvretta-montafon.at/de/info-service/lift-info",
@@ -20,9 +20,9 @@
     "license": "Silvretta Montafon Live-Status (eigener Betriebsbericht)"
   },
   "counts": {
-    "open": 35,
+    "open": 29,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 6,
     "total": 36
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "silvretta-montafon-2",
       "name": "Panorama Bahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,7 +77,7 @@
     {
       "id": "silvretta-montafon-6",
       "name": "Sennigrat Bahn I",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "silvretta-montafon-7",
       "name": "Sennigrat Bahn II",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "silvretta-montafon-12",
       "name": "Valiserabahn I",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "silvretta-montafon-13",
       "name": "Valiserabahn II",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,7 +141,7 @@
     {
       "id": "silvretta-montafon-14",
       "name": "Grasjochbahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -316,9 +316,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 68,
-    "closed": 27,
-    "unknown": 0,
+    "open": 44,
+    "closed": 29,
+    "unknown": 22,
     "total": 95
   },
   "pistes": [
@@ -326,14 +326,14 @@
       "id": "silvretta-montafon-p0",
       "name": "1a",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p1",
       "name": "1b",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -361,21 +361,21 @@
       "id": "silvretta-montafon-p5",
       "name": "2a",
       "kind": "schwer",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p6",
       "name": "2b",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p7",
       "name": "3",
       "kind": "schwer",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -417,21 +417,21 @@
       "id": "silvretta-montafon-p13",
       "name": "10",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p14",
       "name": "11",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p15",
       "name": "12",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -445,7 +445,7 @@
       "id": "silvretta-montafon-p17",
       "name": "14",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -501,14 +501,14 @@
       "id": "silvretta-montafon-p25",
       "name": "R11",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p26",
       "name": "R13",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -585,7 +585,7 @@
       "id": "silvretta-montafon-p37",
       "name": "21",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -606,7 +606,7 @@
       "id": "silvretta-montafon-p40",
       "name": "24",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -669,7 +669,7 @@
       "id": "silvretta-montafon-p49",
       "name": "33",
       "kind": "mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -697,14 +697,14 @@
       "id": "silvretta-montafon-p53",
       "name": "40",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p54",
       "name": "40",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -718,7 +718,7 @@
       "id": "silvretta-montafon-p56",
       "name": "42",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -746,7 +746,7 @@
       "id": "silvretta-montafon-p60",
       "name": "45",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -767,14 +767,14 @@
       "id": "silvretta-montafon-p63",
       "name": "50",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p64",
       "name": "51",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -837,7 +837,7 @@
       "id": "silvretta-montafon-p73",
       "name": "62",
       "kind": "leicht",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -851,14 +851,14 @@
       "id": "silvretta-montafon-p75",
       "name": "64",
       "kind": "mittel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "silvretta-montafon-p76",
       "name": "65",
       "kind": "schwer",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -963,7 +963,7 @@
       "id": "silvretta-montafon-p91",
       "name": "Skiroute R60a Burg",
       "kind": "schwer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -990,6 +990,6 @@
   ],
   "snow": {
     "valleyCm": 5,
-    "mountainCm": 0
+    "mountainCm": 15
   }
 }

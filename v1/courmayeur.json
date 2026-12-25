@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Courmayeur",
     "url": "https://public.lumiplay.link/bulletin/v1/bulletin/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT",
@@ -20,9 +20,9 @@
     "license": "Courmayeur Mont Blanc Funivie — Bollettino invernale «Piste e impianti di risalita» (Lumiplay/PublicSoft bulletin)"
   },
   "counts": {
-    "open": 20,
+    "open": 18,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 2,
     "total": 22
   },
   "lifts": [
@@ -141,7 +141,7 @@
     {
       "id": "courmayeur-14",
       "name": "Le Greye",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -157,7 +157,7 @@
     {
       "id": "courmayeur-16",
       "name": "Tizaly",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -204,8 +204,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 25,
-    "closed": 13,
+    "open": 19,
+    "closed": 19,
     "unknown": 0,
     "total": 38
   },
@@ -263,7 +263,7 @@
       "id": "courmayeur-p7",
       "name": "Diretta",
       "kind": "BLACK",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -347,21 +347,21 @@
       "id": "courmayeur-p19",
       "name": "Internazionale",
       "kind": "RED",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p20",
       "name": "Comba Moretta",
       "kind": "RED",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p21",
       "name": "Raccordo",
       "kind": "RED",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -403,14 +403,14 @@
       "id": "courmayeur-p27",
       "name": "Des Eves",
       "kind": "BLACK",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p28",
       "name": "Rocce Bianche",
       "kind": "BLACK",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

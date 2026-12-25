@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Bergeralm",
     "url": "https://www.bergeralm.net/",
@@ -20,8 +20,8 @@
     "license": "Bergeralm — Anlagen- und Pistenstatus (Betreiberbericht)"
   },
   "counts": {
-    "open": 8,
-    "closed": 0,
+    "open": 7,
+    "closed": 1,
     "unknown": 0,
     "total": 8
   },
@@ -45,7 +45,7 @@
     {
       "id": "bergeralm-2",
       "name": "Hochsonnlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -92,8 +92,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 3,
+    "open": 8,
+    "closed": 6,
     "unknown": 0,
     "total": 14
   },
@@ -116,21 +116,21 @@
       "id": "bergeralm-p2",
       "name": "6 - Sonnboden",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bergeralm-p3",
       "name": "6a - Hochmahd",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "bergeralm-p4",
       "name": "Zufahrt Hochsonnlift",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -198,6 +198,6 @@
     }
   ],
   "snow": {
-    "depthCm": 70
+    "depthCm": 100
   }
 }
