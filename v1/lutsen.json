@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Chicago",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Lutsen Mountains",
     "url": "https://www.lutsen.com/mountain-info/mountain-report",
@@ -22,8 +22,8 @@
   "counts": {
     "open": 0,
     "closed": 4,
-    "unknown": 5,
-    "total": 9
+    "unknown": 6,
+    "total": 10
   },
   "lifts": [
     {
@@ -36,6 +36,14 @@
     },
     {
       "id": "lutsen-1",
+      "name": "Timberjack Tow",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "closed"
+    },
+    {
+      "id": "lutsen-2",
       "name": "Ullr Chair",
       "status": "unknown",
       "reportedAt": null,
@@ -43,15 +51,15 @@
       "liftType": "projected"
     },
     {
-      "id": "lutsen-2",
+      "id": "lutsen-3",
       "name": "Bridge Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "closed"
+      "liftType": "on"
     },
     {
-      "id": "lutsen-3",
+      "id": "lutsen-4",
       "name": "Raptor Express",
       "status": "unknown",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "projected"
     },
     {
-      "id": "lutsen-4",
+      "id": "lutsen-5",
       "name": "Caribou Express",
       "status": "unknown",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "projected"
     },
     {
-      "id": "lutsen-5",
+      "id": "lutsen-6",
       "name": "Summit Express Gondola",
       "status": "unknown",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "projected"
     },
     {
-      "id": "lutsen-6",
+      "id": "lutsen-7",
       "name": "Timberwolf Chair",
       "status": "closed",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "closed"
     },
     {
-      "id": "lutsen-7",
+      "id": "lutsen-8",
       "name": "Mystery Mountain Chair",
       "status": "closed",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": "closed"
     },
     {
-      "id": "lutsen-8",
+      "id": "lutsen-9",
       "name": "Ullr (Nordic)",
       "status": "closed",
       "reportedAt": null,
@@ -100,9 +108,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 15,
-    "closed": 73,
-    "unknown": 0,
+    "open": 3,
+    "closed": 71,
+    "unknown": 14,
     "total": 88
   },
   "pistes": [
@@ -173,21 +181,21 @@
       "id": "lutsen-p9",
       "name": "Brule",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "lutsen-p10",
       "name": "Lodge Run",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "lutsen-p11",
       "name": "Lower Bridge Run",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -208,14 +216,14 @@
       "id": "lutsen-p14",
       "name": "River Run",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "lutsen-p15",
       "name": "Short Shot",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -229,7 +237,7 @@
       "id": "lutsen-p17",
       "name": "Upper Bridge Run",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -271,7 +279,7 @@
       "id": "lutsen-p23",
       "name": "Koo Koo",
       "kind": "Advanced",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -376,7 +384,7 @@
       "id": "lutsen-p38",
       "name": "Cascade",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -418,14 +426,14 @@
       "id": "lutsen-p44",
       "name": "Lower Meadows",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "lutsen-p45",
       "name": "Mark's Run",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -446,7 +454,7 @@
       "id": "lutsen-p48",
       "name": "Moose Glade",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -460,7 +468,7 @@
       "id": "lutsen-p50",
       "name": "Ridgeline",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -488,14 +496,14 @@
       "id": "lutsen-p54",
       "name": "Lower Bull Run",
       "kind": "Advanced",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "lutsen-p55",
       "name": "Upper Bull Run",
       "kind": "Advanced",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -724,6 +732,6 @@
     }
   ],
   "snow": {
-    "newCm": 0
+    "newCm": 15
   }
 }

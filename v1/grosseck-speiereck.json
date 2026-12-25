@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:20+00:00",
-  "validUntil": "2026-12-31T13:40:20+00:00",
+  "fetchedAt": "2026-12-25T08:23:14+00:00",
+  "validUntil": "2027-01-01T08:23:14+00:00",
   "source": {
     "name": "Großeck-Speiereck",
     "url": "https://speiereck.at/live",
@@ -20,8 +20,8 @@
     "license": "Bergbahnen Lungau GmbH & Co KG — Lift- und Pistenstatus des eigenen Live-Berichts auf speiereck.at"
   },
   "counts": {
-    "open": 10,
-    "closed": 0,
+    "open": 9,
+    "closed": 1,
     "unknown": 0,
     "total": 10
   },
@@ -53,7 +53,7 @@
     {
       "id": "grosseck-speiereck-3",
       "name": "Speiereck-Gipfelbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -108,8 +108,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 15,
-    "closed": 4,
+    "open": 13,
+    "closed": 6,
     "unknown": 0,
     "total": 19
   },
@@ -160,7 +160,7 @@
       "id": "grosseck-speiereck-p6",
       "name": "Panorama Abfahrt",
       "kind": "mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -181,7 +181,7 @@
       "id": "grosseck-speiereck-p9",
       "name": "Speiereckmulde",
       "kind": "mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -249,7 +249,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 45,
-    "mountainCm": 70
+    "valleyCm": 50,
+    "mountainCm": 110
   }
 }

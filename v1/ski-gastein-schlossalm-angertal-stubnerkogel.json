@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Ski Gastein - Schlossalm/Angertal/Stubnerkogel",
     "url": "https://www.skigastein.com/lifte-pisten-winter/",
@@ -20,9 +20,9 @@
     "license": "Lift- und Pistenstatus der Gasteiner Bergbahnen AG (skigastein.com)"
   },
   "counts": {
-    "open": 14,
-    "closed": 3,
-    "unknown": 0,
+    "open": 6,
+    "closed": 10,
+    "unknown": 1,
     "total": 17
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-1",
       "name": "Schlossalmbahn II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -53,7 +53,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-3",
       "name": "Stubnerkogelbahn II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -61,7 +61,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-4",
       "name": "Sendleitenbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "4erSessellift"
@@ -93,7 +93,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-8",
       "name": "Angertalbahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4erSessellift"
@@ -101,7 +101,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-9",
       "name": "Kaserebenbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -117,7 +117,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-11",
       "name": "Senderbahn II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -133,7 +133,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-13",
       "name": "Burgstalllift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
@@ -141,7 +141,7 @@
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-14",
       "name": "Jungeralmbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "4erSessellift"
@@ -164,8 +164,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 27,
-    "closed": 11,
+    "open": 8,
+    "closed": 30,
     "unknown": 0,
     "total": 38
   },
@@ -181,7 +181,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p1",
       "name": "Kleine Scharte",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -195,21 +195,21 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p3",
       "name": "Hamburger",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p4",
       "name": "Hamburger Graben",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p5",
       "name": "Sendleiten",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -223,14 +223,14 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p7",
       "name": "Weitmoser",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p8",
       "name": "Hochalm",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -244,14 +244,14 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p10",
       "name": "Kasereben",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p11",
       "name": "Käferstall",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -265,7 +265,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p13",
       "name": "Burgstallabfahrt",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -286,21 +286,21 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p16",
       "name": "Glackfeld",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p17",
       "name": "Zur Mittelstation Stubnerkogel",
       "kind": "Blaue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p18",
       "name": "Ahorn",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -321,7 +321,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p21",
       "name": "Sender",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -335,7 +335,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p23",
       "name": "Jungeralm",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -356,7 +356,7 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p26",
       "name": "Fleischleiten",
       "kind": "Rote",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -398,14 +398,14 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p32",
       "name": "Jungeralm",
       "kind": "pistentourenroute",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p33",
       "name": "Stubneralm",
       "kind": "pistentourenroute",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -419,14 +419,14 @@
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p35",
       "name": "Schlossalm Aeroplan",
       "kind": "pistentourenroute",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "ski-gastein-schlossalm-angertal-stubnerkogel-p36",
       "name": "Haitzingalm",
       "kind": "pistentourenroute",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

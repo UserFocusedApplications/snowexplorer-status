@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Bergbahnen Disentis",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/disentis",
@@ -21,9 +21,9 @@
     "license": "A+S+D Live Dashboard (ASDM AG / Andermatt-Sedrun Sport AG)"
   },
   "counts": {
-    "open": 10,
+    "open": 7,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 3,
     "total": 12
   },
   "lifts": [
@@ -62,7 +62,7 @@
     {
       "id": "bergbahnen-disentis-4",
       "name": "Gendusas-Lai Alv",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -110,7 +110,7 @@
     {
       "id": "bergbahnen-disentis-10",
       "name": "Gendusas-Dadens",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -118,16 +118,16 @@
     {
       "id": "bergbahnen-disentis-11",
       "name": "Parlets",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
     }
   ],
   "pisteCounts": {
-    "open": 7,
+    "open": 5,
     "closed": 13,
-    "unknown": 0,
+    "unknown": 2,
     "total": 20
   },
   "pistes": [
@@ -163,7 +163,7 @@
       "id": "bergbahnen-disentis-p4",
       "name": "Dadens",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -184,7 +184,7 @@
       "id": "bergbahnen-disentis-p7",
       "name": "150 Parlets",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -273,7 +273,7 @@
     }
   ],
   "snow": {
-    "newCm": 1,
+    "newCm": 0,
     "depthCm": 5
   }
 }

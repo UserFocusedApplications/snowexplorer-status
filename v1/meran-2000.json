@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Meran 2000",
     "url": "https://www.meran2000.com/de/infos/live-info/",
@@ -21,8 +21,8 @@
     "license": "Bergbahnen Meran 2000 AG — Lift- und Pistenstatus (Betreibermeldung, meran2000.com)"
   },
   "counts": {
-    "open": 6,
-    "closed": 1,
+    "open": 3,
+    "closed": 4,
     "unknown": 0,
     "total": 7
   },
@@ -54,7 +54,7 @@
     {
       "id": "meran-2000-3",
       "name": "Kabinenbahn Naifjoch",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Kabinenbahn"
@@ -62,7 +62,7 @@
     {
       "id": "meran-2000-4",
       "name": "St. Oswald - S. Osvaldo",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sessellift"
@@ -78,15 +78,15 @@
     {
       "id": "meran-2000-6",
       "name": "Kesselberg - Costa Valcanova",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Sessellift"
     }
   ],
   "pisteCounts": {
-    "open": 9,
-    "closed": 2,
+    "open": 6,
+    "closed": 5,
     "unknown": 0,
     "total": 11
   },
@@ -137,21 +137,21 @@
       "id": "meran-2000-p6",
       "name": "Oswald 1 - Osvaldo 1",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "meran-2000-p7",
       "name": "Oswald 2 - - Osvaldo 2",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "meran-2000-p8",
       "name": "Kesselberg 1 - Costa Valcanova 1",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -170,7 +170,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 0,
-    "mountainCm": 61
+    "valleyCm": 6,
+    "mountainCm": 87
   }
 }

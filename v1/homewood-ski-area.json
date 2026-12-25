@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Homewood Mountain Resort",
     "url": "https://skihomewood.com/snowreport/",
@@ -20,16 +20,16 @@
     "license": "Homewood Mountain Resort's own Snow & Conditions report"
   },
   "counts": {
-    "open": 4,
-    "closed": 3,
-    "unknown": 0,
+    "open": 0,
+    "closed": 6,
+    "unknown": 1,
     "total": 7
   },
   "lifts": [
     {
       "id": "homewood-ski-area-0",
       "name": "Ellis Chair",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Chairlift"
@@ -37,7 +37,7 @@
     {
       "id": "homewood-ski-area-1",
       "name": "Homewood Gondola",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -45,7 +45,7 @@
     {
       "id": "homewood-ski-area-2",
       "name": "Old Homewood Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "High-speed chairlift"
@@ -61,7 +61,7 @@
     {
       "id": "homewood-ski-area-4",
       "name": "South Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Magic carpet"
@@ -84,8 +84,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 18,
-    "closed": 50,
+    "open": 20,
+    "closed": 48,
     "unknown": 0,
     "total": 68
   },
@@ -332,14 +332,14 @@
       "id": "homewood-ski-area-p34",
       "name": "Shaft",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p35",
       "name": "Tailings",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

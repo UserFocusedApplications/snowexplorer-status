@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Parsenn",
     "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
@@ -21,9 +21,9 @@
     "license": "Davos Klosters Mountains live info"
   },
   "counts": {
-    "open": 12,
-    "closed": 6,
-    "unknown": 0,
+    "open": 6,
+    "closed": 10,
+    "unknown": 2,
     "total": 18
   },
   "lifts": [
@@ -45,46 +45,22 @@
     },
     {
       "id": "parsenn-2",
-      "name": "Gipfelbahn",
-      "status": "open",
+      "name": "Parsennhüttenbahn",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola-lift-6"
     },
     {
       "id": "parsenn-3",
-      "name": "Parsennhüttenbahn",
-      "status": "open",
+      "name": "Gipfelbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola-lift-6"
     },
     {
       "id": "parsenn-4",
-      "name": "Parsenn Rapid",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift-6"
-    },
-    {
-      "id": "parsenn-5",
-      "name": "Hauptertäli",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "parsenn-6",
-      "name": "Kreuzweg",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "parsenn-7",
       "name": "Schiferbahn 1",
       "status": "closed",
       "reportedAt": null,
@@ -92,7 +68,7 @@
       "liftType": "cable-car"
     },
     {
-      "id": "parsenn-8",
+      "id": "parsenn-5",
       "name": "Schiferbahn 2",
       "status": "closed",
       "reportedAt": null,
@@ -100,7 +76,15 @@
       "liftType": "cable-car"
     },
     {
-      "id": "parsenn-9",
+      "id": "parsenn-6",
+      "name": "Parsenn Rapid",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chairlift-6"
+    },
+    {
+      "id": "parsenn-7",
       "name": "Furka Zipper",
       "status": "closed",
       "reportedAt": null,
@@ -108,7 +92,7 @@
       "liftType": "chairlift-6"
     },
     {
-      "id": "parsenn-10",
+      "id": "parsenn-8",
       "name": "Totalp",
       "status": "closed",
       "reportedAt": null,
@@ -116,12 +100,28 @@
       "liftType": "chairlift-4"
     },
     {
-      "id": "parsenn-11",
+      "id": "parsenn-9",
       "name": "Meierhofertäli",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "chairlift-4"
+    },
+    {
+      "id": "parsenn-10",
+      "name": "Hauptertäli",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
+    },
+    {
+      "id": "parsenn-11",
+      "name": "Kreuzweg",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
     },
     {
       "id": "parsenn-12",
@@ -142,7 +142,7 @@
     {
       "id": "parsenn-14",
       "name": "Gruobenalp",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "chairlift-4"
@@ -173,211 +173,211 @@
     }
   ],
   "pisteCounts": {
-    "open": 20,
-    "closed": 9,
+    "open": 9,
+    "closed": 20,
     "unknown": 0,
     "total": 29
   },
   "pistes": [
     {
       "id": "parsenn-p0",
-      "name": "40 Gruobenalp",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p1",
-      "name": "41 Gruobenalp - Rechts",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p2",
-      "name": "Parsennhütte - Gruobenalp",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p3",
-      "name": "Mäder Rechts",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p4",
-      "name": "Mäder Direkt",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p5",
-      "name": "Hirtenhütte - Schwarzseealp",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p6",
-      "name": "45a Schwarzseealp",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p7",
-      "name": "Hochroute - Casanna Alp",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p8",
-      "name": "Schwarzseealp - Klosters",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p9",
-      "name": "Gipfel Nord - Kreuzweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p10",
-      "name": "Gipfel Ost - Wasserscheide",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p11",
-      "name": "3 Hauptertäli",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p12",
       "name": "Standard - Höhenweg",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p13",
+      "id": "parsenn-p1",
       "name": "Höhenweg - Davos",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p14",
-      "name": "Weissfluhjoch - Parsennhütte",
+      "id": "parsenn-p2",
+      "name": "Gipfel Nord - Kreuzweg",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p15",
-      "name": "Gruobenalp - Wolfgang",
+      "id": "parsenn-p3",
+      "name": "Gipfel Ost - Wasserscheide",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p16",
-      "name": "Weissfluhjoch - Kreuzweg",
+      "id": "parsenn-p4",
+      "name": "3 Hauptertäli",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p17",
-      "name": "Furka - Kreuzweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p18",
-      "name": "Furka Rechts",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p19",
-      "name": "Kreuzweg - Klosters",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "parsenn-p20",
+      "id": "parsenn-p5",
       "name": "Skischul Run",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p21",
+      "id": "parsenn-p6",
       "name": "11 Meierhofertäli",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p22",
+      "id": "parsenn-p7",
       "name": "Meierhof - Wolfgang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p23",
+      "id": "parsenn-p8",
+      "name": "Weissfluhjoch - Parsennhütte",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p9",
+      "name": "Gruobenalp - Wolfgang",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p10",
+      "name": "Weissfluhjoch - Kreuzweg",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p11",
+      "name": "Furka - Kreuzweg",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p12",
+      "name": "Furka Rechts",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p13",
       "name": "Furka Links",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p24",
+      "id": "parsenn-p14",
+      "name": "Kreuzweg - Klosters",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p15",
       "name": "Obersäss - Schifer",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p25",
+      "id": "parsenn-p16",
       "name": "22a Verbindungspiste 22/21 Klosters",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p26",
+      "id": "parsenn-p17",
       "name": "Casanna Alp - Schifer",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p27",
+      "id": "parsenn-p18",
       "name": "Kreuzweg - Gauder - Schifer",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "parsenn-p28",
+      "id": "parsenn-p19",
       "name": "30 Seetäli",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p20",
+      "name": "40 Gruobenalp",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p21",
+      "name": "41 Gruobenalp - Rechts",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p22",
+      "name": "Mäder Rechts",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p23",
+      "name": "Mäder Direkt",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p24",
+      "name": "Hirtenhütte - Schwarzseealp",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p25",
+      "name": "45a Schwarzseealp",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p26",
+      "name": "Schwarzseealp - Klosters",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p27",
+      "name": "Parsennhütte - Gruobenalp",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "parsenn-p28",
+      "name": "Hochroute - Casanna Alp",
       "kind": null,
       "status": "closed",
       "reportedAt": null

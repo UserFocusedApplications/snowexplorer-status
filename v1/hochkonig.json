@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Hochkönig",
     "url": "https://www.hochkoenig.at/de/winter/skigebiet/lift-und-pistenstatus.html",
@@ -20,10 +20,10 @@
     "license": "Hochkönig Tourismus / Bergbahnen Hochkönig — Lift- & Pistenstatus (eigener Live-Bericht auf hochkoenig.at)"
   },
   "counts": {
-    "open": 30,
-    "closed": 2,
+    "open": 29,
+    "closed": 5,
     "unknown": 0,
-    "total": 32
+    "total": 34
   },
   "lifts": [
     {
@@ -93,7 +93,7 @@
     {
       "id": "hochkonig-8",
       "name": "Karlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
@@ -109,7 +109,7 @@
     {
       "id": "hochkonig-10",
       "name": "Schwarzeckalm",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "6er Sesselbahn"
@@ -117,7 +117,7 @@
     {
       "id": "hochkonig-11",
       "name": "Sinalcobahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "8er Kabinenbahn"
@@ -196,7 +196,7 @@
     },
     {
       "id": "hochkonig-21",
-      "name": "Zachhof Babylift",
+      "name": "Wastlhöhelift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -204,6 +204,14 @@
     },
     {
       "id": "hochkonig-22",
+      "name": "Zachhof Babylift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Schlepplift"
+    },
+    {
+      "id": "hochkonig-23",
       "name": "Gabühelbahn",
       "status": "open",
       "reportedAt": null,
@@ -211,7 +219,15 @@
       "liftType": "10er Kabinenbahn"
     },
     {
-      "id": "hochkonig-23",
+      "id": "hochkonig-24",
+      "name": "Bürglalm",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "6er Sesselbahn"
+    },
+    {
+      "id": "hochkonig-25",
       "name": "Zauberteppich Zachhof Babylift",
       "status": "open",
       "reportedAt": null,
@@ -219,7 +235,7 @@
       "liftType": "Förderband"
     },
     {
-      "id": "hochkonig-24",
+      "id": "hochkonig-26",
       "name": "Karbachalm",
       "status": "open",
       "reportedAt": null,
@@ -227,7 +243,7 @@
       "liftType": "6er Kabinenbahn"
     },
     {
-      "id": "hochkonig-25",
+      "id": "hochkonig-27",
       "name": "Fellersbach",
       "status": "closed",
       "reportedAt": null,
@@ -235,7 +251,7 @@
       "liftType": "6er Sesselbahn"
     },
     {
-      "id": "hochkonig-26",
+      "id": "hochkonig-28",
       "name": "Kings Cab",
       "status": "open",
       "reportedAt": null,
@@ -243,7 +259,7 @@
       "liftType": "8er Kabinenbahn"
     },
     {
-      "id": "hochkonig-27",
+      "id": "hochkonig-29",
       "name": "Roßwieslift - Hochkeil",
       "status": "open",
       "reportedAt": null,
@@ -251,7 +267,7 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "hochkonig-28",
+      "id": "hochkonig-30",
       "name": "Arthurhauslift - Hochkeil",
       "status": "open",
       "reportedAt": null,
@@ -259,7 +275,7 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "hochkonig-29",
+      "id": "hochkonig-31",
       "name": "Mahdlift - Hochkeil",
       "status": "open",
       "reportedAt": null,
@@ -267,7 +283,7 @@
       "liftType": "Babylift"
     },
     {
-      "id": "hochkonig-30",
+      "id": "hochkonig-32",
       "name": "Saukarlift - Hochkeil",
       "status": "open",
       "reportedAt": null,
@@ -275,7 +291,7 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "hochkonig-31",
+      "id": "hochkonig-33",
       "name": "Grießfeldlift - Hochkeil",
       "status": "open",
       "reportedAt": null,
@@ -284,8 +300,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 46,
-    "closed": 5,
+    "open": 38,
+    "closed": 13,
     "unknown": 0,
     "total": 51
   },
@@ -315,35 +331,35 @@
       "id": "hochkonig-p3",
       "name": "Karlift Nr.23 Oberer Teil",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "hochkonig-p4",
       "name": "Karliftabfahrt a",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "hochkonig-p5",
       "name": "Karliftabfahrt b",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "hochkonig-p6",
       "name": "Steile Viererabfahrt",
       "kind": "Piste schwer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "hochkonig-p7",
       "name": "Schreinerlochabfahrt",
       "kind": "Piste schwer",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -357,7 +373,7 @@
       "id": "hochkonig-p9",
       "name": "Schwarzeckalmabfahrt",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -371,7 +387,7 @@
       "id": "hochkonig-p11",
       "name": "Hintermoosabfahrt",
       "kind": "Piste mittel",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -406,7 +422,7 @@
       "id": "hochkonig-p16",
       "name": "Skiweg Natrun",
       "kind": "Piste leicht",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -649,7 +665,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 70,
-    "mountainCm": 130
+    "valleyCm": 80,
+    "mountainCm": 180
   }
 }

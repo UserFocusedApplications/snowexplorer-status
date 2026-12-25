@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Serfaus-Fiss-Ladis",
     "url": "https://www.serfaus-fiss-ladis.at/de/winterurlaub/skigebietsstatus-und-pistenplan",
@@ -21,14 +21,22 @@
     "license": "Resort's own report"
   },
   "counts": {
-    "open": 30,
-    "closed": 8,
-    "unknown": 0,
+    "open": 32,
+    "closed": 1,
+    "unknown": 5,
     "total": 38
   },
   "lifts": [
     {
       "id": "serfaus-fiss-ladis-0",
+      "name": "12-er Bahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "8er Sesselbahn"
+    },
+    {
+      "id": "serfaus-fiss-ladis-1",
       "name": "Alpkopf",
       "status": "open",
       "reportedAt": null,
@@ -36,7 +44,7 @@
       "liftType": "4er Sesselbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-1",
+      "id": "serfaus-fiss-ladis-2",
       "name": "Alpkopfbahn",
       "status": "open",
       "reportedAt": null,
@@ -44,7 +52,7 @@
       "liftType": "Kabinenbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-2",
+      "id": "serfaus-fiss-ladis-3",
       "name": "Familienbahn Gampen",
       "status": "open",
       "reportedAt": null,
@@ -52,7 +60,7 @@
       "liftType": "8er Sesselbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-3",
+      "id": "serfaus-fiss-ladis-4",
       "name": "Gamplelift",
       "status": "open",
       "reportedAt": null,
@@ -60,7 +68,7 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "serfaus-fiss-ladis-4",
+      "id": "serfaus-fiss-ladis-5",
       "name": "Kleinlift Laustal",
       "status": "open",
       "reportedAt": null,
@@ -68,7 +76,7 @@
       "liftType": "Stricklift"
     },
     {
-      "id": "serfaus-fiss-ladis-5",
+      "id": "serfaus-fiss-ladis-6",
       "name": "Kleinlift Lazid",
       "status": "open",
       "reportedAt": null,
@@ -76,7 +84,7 @@
       "liftType": "Stricklift"
     },
     {
-      "id": "serfaus-fiss-ladis-6",
+      "id": "serfaus-fiss-ladis-7",
       "name": "Komperdellbahn",
       "status": "open",
       "reportedAt": null,
@@ -84,7 +92,7 @@
       "liftType": "Kabinenbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-7",
+      "id": "serfaus-fiss-ladis-8",
       "name": "Königsleithebahn",
       "status": "open",
       "reportedAt": null,
@@ -92,7 +100,7 @@
       "liftType": "6er Sesselbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-8",
+      "id": "serfaus-fiss-ladis-9",
       "name": "Laustalbahn",
       "status": "open",
       "reportedAt": null,
@@ -100,7 +108,7 @@
       "liftType": "4er Sesselbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-9",
+      "id": "serfaus-fiss-ladis-10",
       "name": "Lawensbahn",
       "status": "open",
       "reportedAt": null,
@@ -108,7 +116,7 @@
       "liftType": "6er Sesselbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-10",
+      "id": "serfaus-fiss-ladis-11",
       "name": "Lazidbahn",
       "status": "open",
       "reportedAt": null,
@@ -116,7 +124,7 @@
       "liftType": "Kabinenbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-11",
+      "id": "serfaus-fiss-ladis-12",
       "name": "Lazidlift",
       "status": "open",
       "reportedAt": null,
@@ -124,7 +132,7 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "serfaus-fiss-ladis-12",
+      "id": "serfaus-fiss-ladis-13",
       "name": "Möseralmbahn",
       "status": "open",
       "reportedAt": null,
@@ -132,20 +140,12 @@
       "liftType": "Kabinenbahn"
     },
     {
-      "id": "serfaus-fiss-ladis-13",
+      "id": "serfaus-fiss-ladis-14",
       "name": "Möserlift",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Schlepplift"
-    },
-    {
-      "id": "serfaus-fiss-ladis-14",
-      "name": "Obere Scheidbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "4er Sesselbahn"
     },
     {
       "id": "serfaus-fiss-ladis-15",
@@ -221,7 +221,7 @@
     },
     {
       "id": "serfaus-fiss-ladis-24",
-      "name": "Sonnenbahn Ladis-Fiss",
+      "name": "Schönjochbahn II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -229,7 +229,7 @@
     },
     {
       "id": "serfaus-fiss-ladis-25",
-      "name": "Stierlerhüttelift",
+      "name": "Schönjöchllift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -237,7 +237,7 @@
     },
     {
       "id": "serfaus-fiss-ladis-26",
-      "name": "Sunliner",
+      "name": "Sonnenbahn Ladis-Fiss",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -245,15 +245,15 @@
     },
     {
       "id": "serfaus-fiss-ladis-27",
-      "name": "U-Bahn Serfaus",
+      "name": "Stierlerhüttelift",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "U-Bahn"
+      "liftType": "Schlepplift"
     },
     {
       "id": "serfaus-fiss-ladis-28",
-      "name": "Waldbahn",
+      "name": "Sunliner",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -261,6 +261,22 @@
     },
     {
       "id": "serfaus-fiss-ladis-29",
+      "name": "U-Bahn Serfaus",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "U-Bahn"
+    },
+    {
+      "id": "serfaus-fiss-ladis-30",
+      "name": "Waldbahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Kabinenbahn"
+    },
+    {
+      "id": "serfaus-fiss-ladis-31",
       "name": "Wonnelift",
       "status": "open",
       "reportedAt": null,
@@ -268,25 +284,9 @@
       "liftType": "Schlepplift"
     },
     {
-      "id": "serfaus-fiss-ladis-30",
-      "name": "12-er Bahn",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "8er Sesselbahn"
-    },
-    {
-      "id": "serfaus-fiss-ladis-31",
-      "name": "Almbahn",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Kabinenbahn"
-    },
-    {
       "id": "serfaus-fiss-ladis-32",
       "name": "Arrezjochbahn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "6er Sesselbahn"
@@ -294,7 +294,7 @@
     {
       "id": "serfaus-fiss-ladis-33",
       "name": "Masnerkopfbahn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "6er Sesselbahn"
@@ -302,40 +302,40 @@
     {
       "id": "serfaus-fiss-ladis-34",
       "name": "Moosbahn",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "6er Sesselbahn"
     },
     {
       "id": "serfaus-fiss-ladis-35",
-      "name": "Pezidbahn",
-      "status": "closed",
+      "name": "Obere Scheidbahn",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "Kabinenbahn"
+      "liftType": "4er Sesselbahn"
     },
     {
       "id": "serfaus-fiss-ladis-36",
-      "name": "Schönjochbahn II",
-      "status": "closed",
+      "name": "Pezidbahn",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Kabinenbahn"
     },
     {
       "id": "serfaus-fiss-ladis-37",
-      "name": "Schönjöchllift",
+      "name": "Almbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Schlepplift"
+      "liftType": "Kabinenbahn"
     }
   ],
   "pisteCounts": {
-    "open": 56,
-    "closed": 43,
-    "unknown": 5,
+    "open": 55,
+    "closed": 34,
+    "unknown": 15,
     "total": 104
   },
   "pistes": [
@@ -453,49 +453,49 @@
     },
     {
       "id": "serfaus-fiss-ladis-p16",
-      "name": "Kuhalmroute",
-      "kind": "Skiroute mittelschwierig",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p17",
       "name": "Langwieseabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p18",
+      "id": "serfaus-fiss-ladis-p17",
       "name": "Zwischenholzabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p19",
+      "id": "serfaus-fiss-ladis-p18",
       "name": "Wonneabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p20",
+      "id": "serfaus-fiss-ladis-p19",
       "name": "Schönjochabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p21",
+      "id": "serfaus-fiss-ladis-p20",
       "name": "Kerbboden (Variante)",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p22",
+      "id": "serfaus-fiss-ladis-p21",
       "name": "Steinegg-Möseralm",
+      "kind": "Leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p22",
+      "name": "Möser-Wonne",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
@@ -516,547 +516,547 @@
     },
     {
       "id": "serfaus-fiss-ladis-p25",
-      "name": "Powder Nose",
-      "kind": "Skiroute mittelschwierig",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p26",
       "name": "Gondeabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p27",
-      "name": "Old Sattel",
-      "kind": "Skiroute mittelschwierig",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p28",
+      "id": "serfaus-fiss-ladis-p26",
       "name": "Waldabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p29",
+      "id": "serfaus-fiss-ladis-p27",
       "name": "Fissabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p30",
+      "id": "serfaus-fiss-ladis-p28",
       "name": "Sattelabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p31",
+      "id": "serfaus-fiss-ladis-p29",
       "name": "Sattel-Süd Abfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p32",
+      "id": "serfaus-fiss-ladis-p30",
+      "name": "Puinzabfahrt",
+      "kind": "Mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p31",
       "name": "Jochabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p33",
+      "id": "serfaus-fiss-ladis-p32",
       "name": "Sattel-Süd-Serfaus",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p34",
-      "name": "Südabfahrt",
-      "kind": "Leicht",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p35",
+      "id": "serfaus-fiss-ladis-p33",
       "name": "Mittelabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p36",
+      "id": "serfaus-fiss-ladis-p34",
       "name": "92 Waldabfahrt Serfaus",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p37",
+      "id": "serfaus-fiss-ladis-p35",
       "name": "Albkopfabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p38",
+      "id": "serfaus-fiss-ladis-p36",
       "name": "98 Stierlehütteabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p39",
+      "id": "serfaus-fiss-ladis-p37",
       "name": "Gampenabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p40",
+      "id": "serfaus-fiss-ladis-p38",
       "name": "Zanbodenabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p41",
+      "id": "serfaus-fiss-ladis-p39",
       "name": "Plansegg-Direkt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p42",
+      "id": "serfaus-fiss-ladis-p40",
       "name": "Planseggabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p43",
+      "id": "serfaus-fiss-ladis-p41",
       "name": "Malfristabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p44",
+      "id": "serfaus-fiss-ladis-p42",
       "name": "110 Kerbabfahrt",
       "kind": "Schwer",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p45",
+      "id": "serfaus-fiss-ladis-p43",
       "name": "Skiweg Laustal",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p46",
-      "name": "Obere Scheidabfahrt",
-      "kind": "Schwer",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p47",
+      "id": "serfaus-fiss-ladis-p44",
       "name": "Scheidabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p48",
+      "id": "serfaus-fiss-ladis-p45",
       "name": "Böderkopfabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p49",
+      "id": "serfaus-fiss-ladis-p46",
       "name": "Arzköpflabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p50",
+      "id": "serfaus-fiss-ladis-p47",
+      "name": "Lazidabfahrt",
+      "kind": "Schwer",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p48",
       "name": "Gampleabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p51",
+      "id": "serfaus-fiss-ladis-p49",
       "name": "Lawensabfahrt",
       "kind": "Leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p52",
+      "id": "serfaus-fiss-ladis-p50",
       "name": "Lawens Direkt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p53",
+      "id": "serfaus-fiss-ladis-p51",
       "name": "Peischlkopfabfahrt",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p54",
+      "id": "serfaus-fiss-ladis-p52",
+      "name": "Skiweg Scheid-Lazid",
+      "kind": "Leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p53",
       "name": "Speedstrecke",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p55",
+      "id": "serfaus-fiss-ladis-p54",
       "name": "Verbindungstrecke Plazör",
       "kind": "Mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p56",
+      "id": "serfaus-fiss-ladis-p55",
       "name": "9 Frommes Extrem",
       "kind": "Schwer",
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p57",
-      "name": "Skyline",
-      "kind": "Skiroute mittelschwierig",
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p58",
+      "id": "serfaus-fiss-ladis-p56",
       "name": "Genussabfahrt",
       "kind": "Mittel",
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p59",
-      "name": "Möser-Wonne",
-      "kind": "Leicht",
+      "id": "serfaus-fiss-ladis-p57",
+      "name": "Obere Scheidabfahrt",
+      "kind": "Schwer",
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p60",
-      "name": "Puinzabfahrt",
+      "id": "serfaus-fiss-ladis-p58",
+      "name": "Moosabfahrt",
       "kind": "Mittel",
       "status": "unknown",
       "reportedAt": null
     },
     {
+      "id": "serfaus-fiss-ladis-p59",
+      "name": "Pezid-Abfahrt",
+      "kind": "Schwer",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p60",
+      "name": "Pezidroute",
+      "kind": "Skiroute schwierig",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
       "id": "serfaus-fiss-ladis-p61",
+      "name": "Arrez-Non-Stop",
+      "kind": "Leicht",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p62",
+      "name": "Arrezjochabfahrt",
+      "kind": "Mittel",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p63",
+      "name": "Masner-Alm-Abfahrt",
+      "kind": "Schwer",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p64",
+      "name": "Masnerjochabfahrt",
+      "kind": "Schwer",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p65",
+      "name": "Masnerabfahrt",
+      "kind": "Mittel",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p66",
+      "name": "Hexenseeabfahrt",
+      "kind": "Mittel",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p67",
+      "name": "Masnerkopfabfahrt",
+      "kind": "Schwer",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p68",
+      "name": "Mindersabfahrt",
+      "kind": "Mittel",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p69",
+      "name": "Mindersjochabfahrt",
+      "kind": "Mittel",
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p70",
       "name": "Lange Abfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p62",
+      "id": "serfaus-fiss-ladis-p71",
+      "name": "Skyline",
+      "kind": "Skiroute mittelschwierig",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p72",
       "name": "Naggalunabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p63",
+      "id": "serfaus-fiss-ladis-p73",
       "name": "Adlerpiste",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p64",
+      "id": "serfaus-fiss-ladis-p74",
       "name": "Adlerroute",
       "kind": "Skiroute mittelschwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p65",
+      "id": "serfaus-fiss-ladis-p75",
+      "name": "Kuhalmroute",
+      "kind": "Skiroute mittelschwierig",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p76",
       "name": "Schiltiroute",
       "kind": "Skiroute mittelschwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p66",
+      "id": "serfaus-fiss-ladis-p77",
       "name": "Schönjochabfahrt West",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p67",
+      "id": "serfaus-fiss-ladis-p78",
       "name": "Direttissima",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p68",
+      "id": "serfaus-fiss-ladis-p79",
       "name": "Kamikaze",
       "kind": "Skiroute schwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p69",
+      "id": "serfaus-fiss-ladis-p80",
       "name": "Kerbboden Süd",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p70",
+      "id": "serfaus-fiss-ladis-p81",
+      "name": "Powder Nose",
+      "kind": "Skiroute mittelschwierig",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p82",
       "name": "Gfallabfahrt",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p71",
+      "id": "serfaus-fiss-ladis-p83",
+      "name": "Old Sattel",
+      "kind": "Skiroute mittelschwierig",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p84",
       "name": "Harbalobabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p72",
+      "id": "serfaus-fiss-ladis-p85",
       "name": "Edelbachroute",
       "kind": "Skiroute mittelschwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p73",
+      "id": "serfaus-fiss-ladis-p86",
       "name": "Gristabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p74",
+      "id": "serfaus-fiss-ladis-p87",
       "name": "Königsleithe-Abfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p75",
+      "id": "serfaus-fiss-ladis-p88",
+      "name": "Südabfahrt",
+      "kind": "Leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "serfaus-fiss-ladis-p89",
       "name": "Seableabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p76",
+      "id": "serfaus-fiss-ladis-p90",
       "name": "Planseggroute",
       "kind": "Skiroute mittelschwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p77",
+      "id": "serfaus-fiss-ladis-p91",
       "name": "Schleifplattenroute",
       "kind": "Skiroute schwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p78",
+      "id": "serfaus-fiss-ladis-p92",
       "name": "Mittlere Scheidabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p79",
-      "name": "Lazidabfahrt",
-      "kind": "Schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p80",
+      "id": "serfaus-fiss-ladis-p93",
       "name": "Lazid-Nord-Abfahrt",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p81",
+      "id": "serfaus-fiss-ladis-p94",
       "name": "Tscheinabfahrt",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p82",
+      "id": "serfaus-fiss-ladis-p95",
       "name": "Lazid x-dream",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p83",
+      "id": "serfaus-fiss-ladis-p96",
       "name": "Hohe-Pleis-Abfahrt",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p84",
+      "id": "serfaus-fiss-ladis-p97",
       "name": "Trujeabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p85",
+      "id": "serfaus-fiss-ladis-p98",
       "name": "Plötzaabfahrt",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p86",
-      "name": "Moosabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p87",
+      "id": "serfaus-fiss-ladis-p99",
       "name": "139 Moosroute",
       "kind": "Skiroute schwierig",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p88",
-      "name": "Pezid-Abfahrt",
-      "kind": "Schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p89",
-      "name": "Pezidroute",
-      "kind": "Skiroute schwierig",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p90",
+      "id": "serfaus-fiss-ladis-p100",
       "name": "Pezid-Vertikal",
       "kind": "Schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p91",
-      "name": "Arrez-Non-Stop",
-      "kind": "Leicht",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p92",
-      "name": "Arrezjochabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p93",
-      "name": "Masner-Alm-Abfahrt",
-      "kind": "Schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p94",
-      "name": "Masnerjochabfahrt",
-      "kind": "Schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p95",
-      "name": "Masnerabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p96",
-      "name": "Hexenseeabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p97",
-      "name": "Masnerkopfabfahrt",
-      "kind": "Schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p98",
-      "name": "Mindersabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p99",
-      "name": "Mindersjochabfahrt",
-      "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p100",
+      "id": "serfaus-fiss-ladis-p101",
       "name": "FIS-Strecke",
       "kind": "Mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "serfaus-fiss-ladis-p101",
+      "id": "serfaus-fiss-ladis-p102",
       "name": "Kids-Trainingsstrecke",
       "kind": "Mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "serfaus-fiss-ladis-p102",
-      "name": "Skiweg Scheid-Lazid",
-      "kind": "Leicht",
       "status": "closed",
       "reportedAt": null
     },

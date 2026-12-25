@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Hauser Kaibling",
     "url": "https://www.hauser-kaibling.at/de/info-service/bergbericht/hauser-kaibling_resort_6323",
@@ -20,9 +20,9 @@
     "license": "Hauser Kaibling / Ski amadé — Bergbericht (Betreibermeldung, hauser-kaibling.at)"
   },
   "counts": {
-    "open": 13,
-    "closed": 1,
-    "unknown": 0,
+    "open": 11,
+    "closed": 2,
+    "unknown": 1,
     "total": 14
   },
   "lifts": [
@@ -60,22 +60,6 @@
     },
     {
       "id": "hauser-kaibling-4",
-      "name": "Gipfelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "hauser-kaibling-5",
-      "name": "Alm 6er",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "hauser-kaibling-6",
       "name": "Senderbahn",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +67,7 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-7",
+      "id": "hauser-kaibling-5",
       "name": "Höfi-Express I",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +75,7 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-8",
+      "id": "hauser-kaibling-6",
       "name": "Höfi-Express II",
       "status": "open",
       "reportedAt": null,
@@ -99,7 +83,7 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-9",
+      "id": "hauser-kaibling-7",
       "name": "Wollis Tellerlift",
       "status": "open",
       "reportedAt": null,
@@ -107,7 +91,7 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-10",
+      "id": "hauser-kaibling-8",
       "name": "Blöckis Zauberteppich",
       "status": "open",
       "reportedAt": null,
@@ -115,7 +99,7 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-11",
+      "id": "hauser-kaibling-9",
       "name": "Weidas Zauberteppich",
       "status": "open",
       "reportedAt": null,
@@ -123,9 +107,25 @@
       "liftType": null
     },
     {
-      "id": "hauser-kaibling-12",
+      "id": "hauser-kaibling-10",
       "name": "Lockis Zauberteppich",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "hauser-kaibling-11",
+      "name": "Gipfelbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "hauser-kaibling-12",
+      "name": "Alm 6er",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,8 +140,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 2,
+    "open": 20,
+    "closed": 4,
     "unknown": 0,
     "total": 24
   },
@@ -281,36 +281,36 @@
     },
     {
       "id": "hauser-kaibling-p19",
-      "name": "Panorama-Abfahrt",
-      "kind": "black",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "hauser-kaibling-p20",
       "name": "Kaiblingalm-Abfahrt",
       "kind": "blue",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "hauser-kaibling-p21",
-      "name": "9A Osthang",
-      "kind": "black",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "hauser-kaibling-p22",
+      "id": "hauser-kaibling-p20",
       "name": "Skiweg Prenner-FIS",
       "kind": "red",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "hauser-kaibling-p23",
+      "id": "hauser-kaibling-p21",
       "name": "Skiweg Prenner-Talabfahrt",
       "kind": "red",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "hauser-kaibling-p22",
+      "name": "Panorama-Abfahrt",
+      "kind": "black",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "hauser-kaibling-p23",
+      "name": "9A Osthang",
+      "kind": "black",
       "status": "closed",
       "reportedAt": null
     }

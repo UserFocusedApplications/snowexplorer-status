@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -20,9 +20,9 @@
     "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)"
   },
   "counts": {
-    "open": 40,
+    "open": 41,
     "closed": 2,
-    "unknown": 1,
+    "unknown": 0,
     "total": 43
   },
   "lifts": [
@@ -309,11 +309,10 @@
     {
       "id": "adelboden-lenk-35",
       "name": "Elsighorn",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": null,
-      "plannedOpen": true
+      "liftType": null
     },
     {
       "id": "adelboden-lenk-36",
@@ -342,7 +341,7 @@
     {
       "id": "adelboden-lenk-39",
       "name": "Widerhubel",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -366,16 +365,16 @@
     {
       "id": "adelboden-lenk-42",
       "name": "Skilift TschentenAlp",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 71,
-    "closed": 39,
-    "unknown": 5,
+    "open": 79,
+    "closed": 30,
+    "unknown": 6,
     "total": 115
   },
   "pistes": [
@@ -621,7 +620,7 @@
       "id": "adelboden-lenk-p34",
       "name": "Juskila",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -768,7 +767,7 @@
       "id": "adelboden-lenk-p55",
       "name": "Brenggen-Piste GMP Beginner, Nr. 23",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -908,7 +907,7 @@
       "id": "adelboden-lenk-p75",
       "name": "Cross Park Betelberg, Nr. 15",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1041,7 +1040,7 @@
       "id": "adelboden-lenk-p94",
       "name": "Parsennpiste, Nr. 112",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1062,14 +1061,14 @@
       "id": "adelboden-lenk-p97",
       "name": "Carvingpiste, Nr. 110",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p98",
       "name": "Elsighornpiste, Nr. 123",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1090,7 +1089,7 @@
       "id": "adelboden-lenk-p101",
       "name": "Panoramapiste, Nr. 114",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1104,7 +1103,7 @@
       "id": "adelboden-lenk-p103",
       "name": "Trainingspiste, Nr. 109",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1132,14 +1131,14 @@
       "id": "adelboden-lenk-p107",
       "name": "Chrindepiste, Nr. 122",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p108",
       "name": "Steilhangpiste, Nr. 113",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Kappl",
     "url": "https://www.kappl-see.com/de/winter/skigebiet/geoeffnete-anlagen?type=lift",
@@ -20,8 +20,8 @@
     "license": "Bergbahnen Kappl AG — Live-Status auf kappl-see.com"
   },
   "counts": {
-    "open": 9,
-    "closed": 1,
+    "open": 10,
+    "closed": 0,
     "unknown": 0,
     "total": 10
   },
@@ -44,6 +44,14 @@
     },
     {
       "id": "kappl-2",
+      "name": "Alblittkopfbahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "sessel4"
+    },
+    {
+      "id": "kappl-3",
       "name": "Gongallbahn",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "sessel2"
     },
     {
-      "id": "kappl-3",
+      "id": "kappl-4",
       "name": "Mardinalift",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "schlep"
     },
     {
-      "id": "kappl-4",
+      "id": "kappl-5",
       "name": "Alblittlift",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +75,7 @@
       "liftType": "schlep"
     },
     {
-      "id": "kappl-5",
+      "id": "kappl-6",
       "name": "Förderband Sunny I",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "band"
     },
     {
-      "id": "kappl-6",
+      "id": "kappl-7",
       "name": "Förderband Sunny II",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "band"
     },
     {
-      "id": "kappl-7",
+      "id": "kappl-8",
       "name": "Förderband Sunny III",
       "status": "open",
       "reportedAt": null,
@@ -91,25 +99,17 @@
       "liftType": "band"
     },
     {
-      "id": "kappl-8",
+      "id": "kappl-9",
       "name": "Förderband Sunny IV",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "band"
-    },
-    {
-      "id": "kappl-9",
-      "name": "Alblittkopfbahn",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "sessel4"
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 1,
+    "open": 13,
+    "closed": 10,
     "unknown": 0,
     "total": 23
   },
@@ -123,149 +123,149 @@
     },
     {
       "id": "kappl-p1",
-      "name": "Gongallabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "kappl-p2",
-      "name": "Gongallwiesenabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "kappl-p3",
       "name": "Bergwiesenabfahrt",
       "kind": "difficult",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p4",
+      "id": "kappl-p2",
       "name": "Talabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p5",
+      "id": "kappl-p3",
       "name": "Almabfahrt",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p6",
+      "id": "kappl-p4",
       "name": "Alblitt Diasabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p7",
+      "id": "kappl-p5",
       "name": "Alblittabfahrt",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p8",
+      "id": "kappl-p6",
       "name": "Alblittkopfabfahrt",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p9",
+      "id": "kappl-p7",
       "name": "Panoramaabfahrt",
       "kind": "difficult",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p10",
-      "name": "Kanonenrohrabfahrt",
-      "kind": "difficult",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "kappl-p11",
-      "name": "Lattenabfahrt",
-      "kind": "medium",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "kappl-p12",
-      "name": "Bergwiesen-Skiweg",
-      "kind": "easy",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "kappl-p13",
+      "id": "kappl-p8",
       "name": "Almstüberlabfahrt",
       "kind": "difficult",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p14",
+      "id": "kappl-p9",
       "name": "Mardinaabfahrt Ost",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p15",
+      "id": "kappl-p10",
       "name": "Rennstrecke",
       "kind": "medium",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p16",
+      "id": "kappl-p11",
       "name": "Sunny Waveline",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "kappl-p17",
+      "id": "kappl-p12",
       "name": "Sunny Funline",
       "kind": "easy",
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "kappl-p13",
+      "name": "Gongallabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kappl-p14",
+      "name": "Gongallwiesenabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kappl-p15",
+      "name": "Kanonenrohrabfahrt",
+      "kind": "difficult",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kappl-p16",
+      "name": "Lattenabfahrt",
+      "kind": "medium",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "kappl-p17",
+      "name": "Bergwiesen-Skiweg",
+      "kind": "easy",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "kappl-p18",
       "name": "Oberhaus Hof",
       "kind": "skiroute-orange",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kappl-p19",
       "name": "Blanka",
       "kind": "skiroute-orange",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kappl-p20",
       "name": "Alblittkopf",
       "kind": "skiroute-orange",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kappl-p21",
       "name": "Gonda",
       "kind": "skiroute-orange",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -278,7 +278,7 @@
   ],
   "snow": {
     "valleyCm": 20,
-    "mountainCm": 130,
-    "newCm": 15
+    "mountainCm": 150,
+    "newCm": 40
   }
 }

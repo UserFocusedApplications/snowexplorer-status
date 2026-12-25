@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-24",
+  "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-24T13:40:24+00:00",
-  "validUntil": "2026-12-31T13:40:24+00:00",
+  "fetchedAt": "2026-12-25T08:22:39+00:00",
+  "validUntil": "2027-01-01T08:22:39+00:00",
   "source": {
     "name": "Tignes - Val d'Isère",
     "url": "https://www.tignes.net/wp-admin/admin-ajax.php?action=get_lumiplan_data_pistes&saison=hiver&station=all&type=details&lang=fr_FR",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 0,
-    "closed": 10,
-    "unknown": 64,
+    "closed": 4,
+    "unknown": 70,
     "total": 74
   },
   "lifts": [
@@ -245,7 +245,7 @@
     {
       "id": "tignes-val-disere-27",
       "name": "TSD DU MARAIS - Télésiège débrayable",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -437,7 +437,7 @@
     {
       "id": "tignes-val-disere-51",
       "name": "Vallon de l'Iseran",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -461,7 +461,7 @@
     {
       "id": "tignes-val-disere-54",
       "name": "Cascade",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -469,7 +469,7 @@
     {
       "id": "tignes-val-disere-55",
       "name": "Céma",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -485,7 +485,7 @@
     {
       "id": "tignes-val-disere-57",
       "name": "Pays Désert",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -517,7 +517,7 @@
     {
       "id": "tignes-val-disere-61",
       "name": "Leissières",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -621,8 +621,8 @@
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 12,
-    "unknown": 145,
+    "closed": 14,
+    "unknown": 143,
     "total": 157
   },
   "pistes": [
@@ -693,7 +693,7 @@
       "id": "tignes-val-disere-p9",
       "name": "GLACIER - Ski Alpin",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -707,7 +707,7 @@
       "id": "tignes-val-disere-p11",
       "name": "Rimaye",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
