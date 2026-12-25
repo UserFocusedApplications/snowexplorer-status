@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T08:22:39+00:00",
-  "validUntil": "2027-01-01T08:22:39+00:00",
+  "fetchedAt": "2026-12-25T09:19:13+00:00",
+  "validUntil": "2027-01-01T09:19:13+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 41,
-    "closed": 2,
-    "unknown": 0,
+    "closed": 1,
+    "unknown": 1,
     "total": 43
   },
   "lifts": [
@@ -365,15 +365,16 @@
     {
       "id": "adelboden-lenk-42",
       "name": "Skilift TschentenAlp",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     }
   ],
   "pisteCounts": {
-    "open": 79,
-    "closed": 30,
+    "open": 80,
+    "closed": 29,
     "unknown": 6,
     "total": 115
   },
@@ -690,7 +691,7 @@
       "id": "adelboden-lenk-p44",
       "name": "Murbipiste, Nr. 56",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
