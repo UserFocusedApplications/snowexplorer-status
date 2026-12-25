@@ -11,8 +11,8 @@
   "timezone": "Europe/Vienna",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "Rossfeld",
     "url": "https://www.rossfeld.info/wetter/schneebericht/",
@@ -20,10 +20,10 @@
     "license": "Rossfeld — Betreiberbericht (automatisch erkannte Tabelle)"
   },
   "counts": {
-    "open": 4,
+    "open": 5,
     "closed": 0,
     "unknown": 3,
-    "total": 7
+    "total": 8
   },
   "lifts": [
     {
@@ -44,6 +44,14 @@
     },
     {
       "id": "rossfeld-2",
+      "name": "Familien Lift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "rossfeld-3",
       "name": "Großer Lift (Steilhang)",
       "status": "unknown",
       "reportedAt": null,
@@ -51,16 +59,8 @@
       "liftType": null
     },
     {
-      "id": "rossfeld-3",
-      "name": "C Waldlift",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "rossfeld-4",
-      "name": "Familien Lift",
+      "name": "Wald Lift",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
@@ -68,15 +68,23 @@
     },
     {
       "id": "rossfeld-5",
-      "name": "Rossfeld-Mautstelle 9:30-16:30 Uhr",
-      "status": "open",
+      "name": "Familien Lift",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "rossfeld-6",
-      "name": "Maustelle - Oberau 9:30-16:30 Uhr",
+      "name": "Familien Lift -Mautstelle 9:30-16:30 Uhr",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "rossfeld-7",
+      "name": "Mautstelle - Oberau 9:30-16:30 Uhr",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -91,7 +99,7 @@
   },
   "pistes": [],
   "snow": {
-    "valleyCm": 150,
+    "valleyCm": 0,
     "mountainCm": 150
   }
 }

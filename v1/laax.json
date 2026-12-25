@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 19,
-    "closed": 12,
+    "open": 6,
+    "closed": 25,
     "unknown": 0,
     "total": 31
   },
@@ -34,7 +34,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-1",
@@ -43,7 +43,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-2",
@@ -57,18 +57,21 @@
     {
       "id": "laax-3",
       "name": "Arena Express Flims - Plaun",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "für Talfaahrten und Langlauf in Plaun",
+      "plannedOpen": true
     },
     {
       "id": "laax-4",
       "name": "Arena Express Scansinas - Nagens",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-5",
@@ -81,26 +84,29 @@
     {
       "id": "laax-6",
       "name": "Pipe Lift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-7",
       "name": "Arena Express Plaun - Scansinas",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-8",
       "name": "Nagens",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-9",
@@ -109,7 +115,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-10",
@@ -118,7 +124,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-11",
@@ -140,10 +146,12 @@
     {
       "id": "laax-13",
       "name": "Plaun - Crap Sogn Gion",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-14",
@@ -156,10 +164,12 @@
     {
       "id": "laax-15",
       "name": "FlemXpress Startgels - Segnes",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-16",
@@ -168,7 +178,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-17",
@@ -177,15 +187,17 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-18",
       "name": "Curnius - Crap Sogn Gion",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-19",
@@ -194,7 +206,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-20",
@@ -219,31 +231,35 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Öffnet morgen um 09:00 Uhr"
     },
     {
       "id": "laax-23",
       "name": "Ils Plauns I",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-24",
       "name": "Craplift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-25",
       "name": "FlemXpress Segnes - Nagens Sura",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-26",
@@ -257,10 +273,12 @@
     {
       "id": "laax-27",
       "name": "LAAX - Crap Sogn Gion",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-28",
@@ -269,15 +287,16 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind und schlechte Sicht"
+      "statusNote": "Geschlossen"
     },
     {
       "id": "laax-29",
       "name": "Ils Plauns II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-30",
