@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "Brigels-Waltensburg-Andiast",
     "url": "https://api.siscontrol.ch/api/webreport/brigels",
@@ -21,9 +21,9 @@
     "license": "Bergbahnen Brigels Waltensburg Andiast AG — SISControl-Wintersportbericht (brigels-bergbahnen.ch)"
   },
   "counts": {
-    "open": 7,
+    "open": 8,
     "closed": 4,
-    "unknown": 1,
+    "unknown": 0,
     "total": 12
   },
   "lifts": [
@@ -38,7 +38,7 @@
     {
       "id": "brigels-waltensburg-andiast-1",
       "name": "Förderband Alp Dado",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Förderband"
@@ -125,9 +125,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 7,
+    "open": 8,
     "closed": 10,
-    "unknown": 7,
+    "unknown": 6,
     "total": 24
   },
   "pistes": [
@@ -156,7 +156,7 @@
       "id": "brigels-waltensburg-andiast-p3",
       "name": "Rennstrecke Intersport Menzli Sport",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "Skigebiet Nebelhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,9 +21,9 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 4,
+    "open": 6,
     "closed": 1,
-    "unknown": 2,
+    "unknown": 0,
     "total": 7
   },
   "lifts": [
@@ -45,7 +45,7 @@
     },
     {
       "id": "skigebiet-nebelhorn-2",
-      "name": "Sonngehren",
+      "name": "Koblat",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -53,7 +53,7 @@
     },
     {
       "id": "skigebiet-nebelhorn-3",
-      "name": "Seealp-Lift",
+      "name": "Sonngehren",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -61,16 +61,16 @@
     },
     {
       "id": "skigebiet-nebelhorn-4",
-      "name": "Koblat",
-      "status": "unknown",
+      "name": "Förderband Rodelpark",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "skigebiet-nebelhorn-5",
-      "name": "Förderband Rodelpark",
-      "status": "unknown",
+      "name": "Seealp-Lift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,45 +85,45 @@
     }
   ],
   "pisteCounts": {
-    "open": 4,
+    "open": 5,
     "closed": 7,
-    "unknown": 1,
+    "unknown": 0,
     "total": 12
   },
   "pistes": [
     {
       "id": "skigebiet-nebelhorn-p0",
-      "name": "5 Sonngehren",
+      "name": "2 Gipfelmulde",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-nebelhorn-p1",
-      "name": "6 Talabfahrt-Seealpe",
+      "name": "5 Sonngehren",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-nebelhorn-p2",
-      "name": "8 Seealp-Wintersportgelände",
+      "name": "6 Talabfahrt-Seealpe",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-nebelhorn-p3",
-      "name": "7 Talabfahrt Oberstdorf Skiroute",
+      "name": "8 Seealp-Wintersportgelände",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "skigebiet-nebelhorn-p4",
-      "name": "2 Gipfelmulde",
+      "name": "7 Talabfahrt Oberstdorf Skiroute",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -177,6 +177,6 @@
     }
   ],
   "snow": {
-    "depthCm": 188
+    "depthCm": 186
   }
 }

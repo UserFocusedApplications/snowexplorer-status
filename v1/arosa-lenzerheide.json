@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "Arosa Lenzerheide",
     "url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergbahnen/Wintersportbericht",
@@ -21,9 +21,9 @@
     "license": "Arosa Lenzerheide Wintersportbericht"
   },
   "counts": {
-    "open": 35,
-    "closed": 7,
-    "unknown": 1,
+    "open": 38,
+    "closed": 5,
+    "unknown": 0,
     "total": 43
   },
   "lifts": [
@@ -77,6 +77,14 @@
     },
     {
       "id": "arosa-lenzerheide-6",
+      "name": "Carmenna",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "4er-Sesselbahn"
+    },
+    {
+      "id": "arosa-lenzerheide-7",
       "name": "Kulm",
       "status": "open",
       "reportedAt": null,
@@ -84,7 +92,7 @@
       "liftType": "Gondelbahn"
     },
     {
-      "id": "arosa-lenzerheide-7",
+      "id": "arosa-lenzerheide-8",
       "name": "Tschuggen Ost",
       "status": "open",
       "reportedAt": null,
@@ -92,7 +100,15 @@
       "liftType": "3er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-8",
+      "id": "arosa-lenzerheide-9",
+      "name": "Brüggerhorn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "6er-Sesselbahn"
+    },
+    {
+      "id": "arosa-lenzerheide-10",
       "name": "Tomeli",
       "status": "open",
       "reportedAt": null,
@@ -100,7 +116,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-9",
+      "id": "arosa-lenzerheide-11",
       "name": "Tschuggen-West",
       "status": "open",
       "reportedAt": null,
@@ -108,7 +124,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-10",
+      "id": "arosa-lenzerheide-12",
       "name": "Ried",
       "status": "open",
       "reportedAt": null,
@@ -116,28 +132,12 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-11",
+      "id": "arosa-lenzerheide-13",
       "name": "Prätschli",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
-    },
-    {
-      "id": "arosa-lenzerheide-12",
-      "name": "Brüggerhorn",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "6er-Sesselbahn"
-    },
-    {
-      "id": "arosa-lenzerheide-13",
-      "name": "Carmenna",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "4er-Sesselbahn"
     },
     {
       "id": "arosa-lenzerheide-14",
@@ -157,14 +157,6 @@
     },
     {
       "id": "arosa-lenzerheide-16",
-      "name": "Scalottas",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "3er-Sesselbahn"
-    },
-    {
-      "id": "arosa-lenzerheide-17",
       "name": "Fadail I",
       "status": "open",
       "reportedAt": null,
@@ -172,7 +164,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-18",
+      "id": "arosa-lenzerheide-17",
       "name": "Fadail II",
       "status": "open",
       "reportedAt": null,
@@ -180,7 +172,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-19",
+      "id": "arosa-lenzerheide-18",
       "name": "Pedra Grossa",
       "status": "open",
       "reportedAt": null,
@@ -188,7 +180,7 @@
       "liftType": "4er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-20",
+      "id": "arosa-lenzerheide-19",
       "name": "Lavoz",
       "status": "open",
       "reportedAt": null,
@@ -196,12 +188,20 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-21",
+      "id": "arosa-lenzerheide-20",
       "name": "Valbella",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
+    },
+    {
+      "id": "arosa-lenzerheide-21",
+      "name": "Cumascheals",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "4er-Sesselbahn"
     },
     {
       "id": "arosa-lenzerheide-22",
@@ -277,6 +277,14 @@
     },
     {
       "id": "arosa-lenzerheide-31",
+      "name": "Rothorn 2. Sektion",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Luftseilbahn"
+    },
+    {
+      "id": "arosa-lenzerheide-32",
       "name": "Scharmoin",
       "status": "open",
       "reportedAt": null,
@@ -284,7 +292,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-32",
+      "id": "arosa-lenzerheide-33",
       "name": "Heimberg",
       "status": "open",
       "reportedAt": null,
@@ -292,7 +300,7 @@
       "liftType": "4er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-33",
+      "id": "arosa-lenzerheide-34",
       "name": "Motta",
       "status": "open",
       "reportedAt": null,
@@ -300,7 +308,7 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-34",
+      "id": "arosa-lenzerheide-35",
       "name": "Urdenfürggli",
       "status": "open",
       "reportedAt": null,
@@ -308,7 +316,7 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "arosa-lenzerheide-35",
+      "id": "arosa-lenzerheide-36",
       "name": "Fastatsch",
       "status": "open",
       "reportedAt": null,
@@ -316,7 +324,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-36",
+      "id": "arosa-lenzerheide-37",
       "name": "Dieschen",
       "status": "open",
       "reportedAt": null,
@@ -324,28 +332,20 @@
       "liftType": "Skilift"
     },
     {
-      "id": "arosa-lenzerheide-37",
+      "id": "arosa-lenzerheide-38",
+      "name": "Scalottas",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "3er-Sesselbahn"
+    },
+    {
+      "id": "arosa-lenzerheide-39",
       "name": "Gertrud",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
-    },
-    {
-      "id": "arosa-lenzerheide-38",
-      "name": "Cumascheals",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "4er-Sesselbahn"
-    },
-    {
-      "id": "arosa-lenzerheide-39",
-      "name": "Rothorn 2. Sektion",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Luftseilbahn"
     },
     {
       "id": "arosa-lenzerheide-40",
@@ -373,8 +373,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 70,
-    "closed": 70,
+    "open": 72,
+    "closed": 68,
     "unknown": 0,
     "total": 140
   },
@@ -458,169 +458,169 @@
     },
     {
       "id": "arosa-lenzerheide-p11",
+      "name": "Obersässpiste",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p12",
       "name": "Carmenna Mitte-Briggerhang Traverse-Ried Berg",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p12",
+      "id": "arosa-lenzerheide-p13",
       "name": "Carmenna Mitte-Emsla",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p13",
+      "id": "arosa-lenzerheide-p14",
       "name": "9d Donauwellen",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p14",
+      "id": "arosa-lenzerheide-p15",
       "name": "Weisshorngipfel-Sattelhütte-LAW Mitte",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p15",
+      "id": "arosa-lenzerheide-p16",
       "name": "11h Heimfahrtspiste Valsana",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p16",
+      "id": "arosa-lenzerheide-p17",
       "name": "Ried Berg-Gondelbahn Kulm Tal",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p17",
+      "id": "arosa-lenzerheide-p18",
       "name": "Carmenna Tal - Hörnli-Express Tal",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p18",
+      "id": "arosa-lenzerheide-p19",
       "name": "Gondelbahn Kulm Berg-Tschuggenhütte-Ried Tal",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p19",
+      "id": "arosa-lenzerheide-p20",
       "name": "Gondelbahn Kulm Berg - Ried Berg",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p20",
+      "id": "arosa-lenzerheide-p21",
       "name": "14h Heimfahrtspiste Tschuggen",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p21",
+      "id": "arosa-lenzerheide-p22",
       "name": "Tomelisteilhang",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p22",
+      "id": "arosa-lenzerheide-p23",
       "name": "LAW Mittelstation - Tomeli Tal - Vetter",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p23",
+      "id": "arosa-lenzerheide-p24",
       "name": "Prätschli Pisten",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p24",
+      "id": "arosa-lenzerheide-p25",
       "name": "Permanete Rennstrecke",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p25",
+      "id": "arosa-lenzerheide-p26",
       "name": "Hintere Piste oberer Teil",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p26",
+      "id": "arosa-lenzerheide-p27",
       "name": "1a Hintere Piste unterer Teil",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p27",
+      "id": "arosa-lenzerheide-p28",
       "name": "Skibob Piste",
       "kind": "Skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p28",
+      "id": "arosa-lenzerheide-p29",
       "name": "Herrenbächli - Hundschopf - Alpenblick",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p29",
+      "id": "arosa-lenzerheide-p30",
       "name": "Alpenblick - Hörnli-Express Tal",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p30",
+      "id": "arosa-lenzerheide-p31",
       "name": "Direttisima",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p31",
+      "id": "arosa-lenzerheide-p32",
       "name": "Piste 3",
       "kind": "Skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p32",
+      "id": "arosa-lenzerheide-p33",
       "name": "Skiclub Piste",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p33",
+      "id": "arosa-lenzerheide-p34",
       "name": "Klempen - Alpentobel",
       "kind": "leicht",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p34",
-      "name": "Obersässpiste",
-      "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
@@ -752,78 +752,78 @@
     },
     {
       "id": "arosa-lenzerheide-p53",
-      "name": "Plam da Bots",
-      "kind": "leicht",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p54",
-      "name": "FIS",
-      "kind": "mittel",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p55",
       "name": "FIS Traverse",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p56",
+      "id": "arosa-lenzerheide-p54",
       "name": "Ravugn",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p57",
+      "id": "arosa-lenzerheide-p55",
       "name": "Nova-Lavoz",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p58",
+      "id": "arosa-lenzerheide-p56",
       "name": "Livia Piste",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p59",
+      "id": "arosa-lenzerheide-p57",
       "name": "Sisseala",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p60",
+      "id": "arosa-lenzerheide-p58",
       "name": "Originale Lavoz Abschnitt 1",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p61",
+      "id": "arosa-lenzerheide-p59",
       "name": "60b Originale Lavoz Abschnitt 2",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p62",
+      "id": "arosa-lenzerheide-p60",
+      "name": "Cumascheals Alter Rennhang",
+      "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p61",
       "name": "Cresta",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p63",
+      "id": "arosa-lenzerheide-p62",
       "name": "Lavoz ↦ Stätz",
       "kind": "leicht",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p63",
+      "name": "Chumascheals rot",
+      "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
@@ -948,316 +948,316 @@
     },
     {
       "id": "arosa-lenzerheide-p81",
-      "name": "Slalomhang Crappa Grossa",
+      "name": "Heimberg",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p82",
-      "name": "Scharmoin",
+      "name": "Slalomhang Crappa Grossa",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p83",
-      "name": "Älpliweg / Schluocht",
+      "name": "Scharmoin",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p84",
+      "name": "Älpliweg / Schluocht",
+      "kind": "mittel",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p85",
       "name": "Fastatsch",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p85",
+      "id": "arosa-lenzerheide-p86",
       "name": "Dieschen",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p86",
+      "id": "arosa-lenzerheide-p87",
       "name": "Aufstiegsroute Skitourenpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p87",
+      "id": "arosa-lenzerheide-p88",
       "name": "Grünbühl",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p88",
+      "id": "arosa-lenzerheide-p89",
       "name": "81 Schrägrot",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p89",
+      "id": "arosa-lenzerheide-p90",
       "name": "Rot zur Alp",
       "kind": "mittel",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p90",
+      "id": "arosa-lenzerheide-p91",
       "name": "82 Schwarz",
       "kind": "schwer",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p91",
+      "id": "arosa-lenzerheide-p92",
       "name": "Pradafenz",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p92",
+      "id": "arosa-lenzerheide-p93",
       "name": "Val Sporz",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p93",
+      "id": "arosa-lenzerheide-p94",
       "name": "Friedman",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p94",
+      "id": "arosa-lenzerheide-p95",
       "name": "45 Madlainas",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p95",
+      "id": "arosa-lenzerheide-p96",
       "name": "Schäfermulde",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p96",
-      "name": "Permanente Rennstrecke Pedra Grossa",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
       "id": "arosa-lenzerheide-p97",
-      "name": "Alte FIS",
-      "kind": "mittel",
+      "name": "Plam da Bots",
+      "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p98",
-      "name": "Pedra Grossa Abfahrt",
+      "name": "FIS",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p99",
-      "name": "Jammeri",
-      "kind": "leicht",
+      "name": "Permanente Rennstrecke Pedra Grossa",
+      "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p100",
-      "name": "Nova",
-      "kind": "leicht",
+      "name": "Alte FIS",
+      "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p101",
-      "name": "Danis",
+      "name": "Pedra Grossa Abfahrt",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p102",
-      "name": "Verbindung Danis Lavoz",
+      "name": "Jammeri",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p103",
-      "name": "Sissi",
+      "name": "Nova",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p104",
-      "name": "Foppa",
-      "kind": "schwer",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p105",
-      "name": "Mulde",
+      "name": "Danis",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
+      "id": "arosa-lenzerheide-p105",
+      "name": "Verbindung Danis Lavoz",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "arosa-lenzerheide-p106",
-      "name": "Netzpiste",
+      "name": "Sissi",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p107",
-      "name": "Cumascheals Alter Rennhang",
-      "kind": "leicht",
+      "name": "Foppa",
+      "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "arosa-lenzerheide-p108",
+      "name": "Mulde",
+      "kind": "mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p109",
+      "name": "Netzpiste",
+      "kind": "leicht",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "arosa-lenzerheide-p110",
       "name": "Cumascheals blau",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p109",
-      "name": "Chumascheals rot",
-      "kind": "mittel",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p110",
+      "id": "arosa-lenzerheide-p111",
       "name": "Valetta",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p111",
+      "id": "arosa-lenzerheide-p112",
       "name": "Milchstrasse/Hochstand",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p112",
+      "id": "arosa-lenzerheide-p113",
       "name": "Black Viper",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p113",
+      "id": "arosa-lenzerheide-p114",
       "name": "Zündhölzli",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p114",
+      "id": "arosa-lenzerheide-p115",
       "name": "Stallpiste",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p115",
+      "id": "arosa-lenzerheide-p116",
       "name": "Bananen Wald",
       "kind": "Skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p116",
+      "id": "arosa-lenzerheide-p117",
       "name": "Riedboden",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p117",
+      "id": "arosa-lenzerheide-p118",
       "name": "Farbela/Churwalden",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p118",
+      "id": "arosa-lenzerheide-p119",
       "name": "Proschieri/Churwalden",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p119",
+      "id": "arosa-lenzerheide-p120",
       "name": "Totälpli",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p120",
+      "id": "arosa-lenzerheide-p121",
       "name": "Lunar Lane",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p121",
+      "id": "arosa-lenzerheide-p122",
       "name": "Caracciola-Weg",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p122",
+      "id": "arosa-lenzerheide-p123",
       "name": "Hansruedisträumli",
       "kind": "schwer / mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p123",
+      "id": "arosa-lenzerheide-p124",
       "name": "Plams",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "arosa-lenzerheide-p124",
+      "id": "arosa-lenzerheide-p125",
       "name": "Verbindung Motta - Caracciolaweg",
       "kind": "Skiroute",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "arosa-lenzerheide-p125",
-      "name": "Heimberg",
-      "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },

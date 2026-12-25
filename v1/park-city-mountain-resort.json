@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:25+00:00",
-  "validUntil": "2027-01-01T09:19:25+00:00",
+  "fetchedAt": "2026-12-25T13:33:07+00:00",
+  "validUntil": "2027-01-01T13:33:07+00:00",
   "source": {
     "name": "Park City Mountain Resort",
     "url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Park City Mountain terrain and lift status"
   },
   "counts": {
-    "open": 2,
+    "open": 0,
     "closed": 10,
-    "unknown": 30,
+    "unknown": 32,
     "total": 42
   },
   "lifts": [
@@ -157,7 +157,7 @@
     {
       "id": "park-city-mountain-resort-16",
       "name": "Frostwood Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -165,7 +165,7 @@
     {
       "id": "park-city-mountain-resort-17",
       "name": "Red Pine Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -364,8 +364,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 147,
-    "closed": 202,
+    "open": 154,
+    "closed": 195,
     "unknown": 0,
     "total": 349
   },
@@ -584,21 +584,21 @@
       "id": "park-city-mountain-resort-p30",
       "name": "O-Zone",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p31",
       "name": "P-Zone",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p32",
       "name": "Pinyon Ridge",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -612,14 +612,14 @@
       "id": "park-city-mountain-resort-p34",
       "name": "Puma Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "park-city-mountain-resort-p35",
       "name": "The Chutes",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1319,7 +1319,7 @@
       "id": "park-city-mountain-resort-p135",
       "name": "Pinecone Ridge",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "park-city-mountain-resort-p165",
       "name": "Temptation",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2816,6 +2816,6 @@
   ],
   "snow": {
     "newCm": 0,
-    "depthCm": 94
+    "depthCm": 88
   }
 }

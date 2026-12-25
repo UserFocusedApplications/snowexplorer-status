@@ -11,8 +11,8 @@
   "timezone": "America/Toronto",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:13+00:00",
-  "validUntil": "2027-01-01T09:19:13+00:00",
+  "fetchedAt": "2026-12-25T13:33:11+00:00",
+  "validUntil": "2027-01-01T13:33:11+00:00",
   "source": {
     "name": "Le Massif de Charlevoix",
     "url": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
@@ -20,9 +20,9 @@
     "license": "Remontées, pistes et damage, Le Massif de Charlevoix (lemassif.com) — Betreiberbericht"
   },
   "counts": {
-    "open": 3,
+    "open": 2,
     "closed": 5,
-    "unknown": 0,
+    "unknown": 1,
     "total": 8
   },
   "lifts": [
@@ -85,7 +85,7 @@
     {
       "id": "le-massif-7",
       "name": "Téléski secteur débutant sommet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,8 +93,8 @@
   ],
   "pisteCounts": {
     "open": 5,
-    "closed": 45,
-    "unknown": 8,
+    "closed": 51,
+    "unknown": 2,
     "total": 58
   },
   "pistes": [
@@ -144,21 +144,21 @@
       "id": "le-massif-p6",
       "name": "La Bouchard",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-massif-p7",
       "name": "La Desjardins (Haut)",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-massif-p8",
       "name": "La Grande-Pointe",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -177,9 +177,9 @@
     },
     {
       "id": "le-massif-p11",
-      "name": "La Simard",
+      "name": "La Simard (Bretelle vers chalet sommet seulement)",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -221,14 +221,14 @@
       "id": "le-massif-p17",
       "name": "La Combe",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-massif-p18",
       "name": "La Coulée",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -298,7 +298,7 @@
       "id": "le-massif-p28",
       "name": "La Petite-Rivière",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {

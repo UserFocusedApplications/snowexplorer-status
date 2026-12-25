@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-25",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T09:19:25+00:00",
-  "validUntil": "2027-01-01T09:19:25+00:00",
+  "fetchedAt": "2026-12-25T13:33:07+00:00",
+  "validUntil": "2027-01-01T13:33:07+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 1,
     "closed": 4,
-    "unknown": 8,
+    "unknown": 7,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 17,
-    "closed": 113,
+    "open": 18,
+    "closed": 112,
     "unknown": 0,
     "total": 130
   },
@@ -1030,7 +1030,7 @@
       "id": "stowe-mountain-resort-p128",
       "name": "Midway Hike Terrain Park",
       "kind": "terrainpark",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
