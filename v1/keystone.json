@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:07+00:00",
-  "validUntil": "2027-01-01T13:33:07+00:00",
+  "fetchedAt": "2026-12-26T08:06:17+00:00",
+  "validUntil": "2027-01-02T08:06:17+00:00",
   "source": {
     "name": "Keystone Resort",
     "url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Keystone Resort terrain and lift status"
   },
   "counts": {
-    "open": 1,
+    "open": 0,
     "closed": 2,
-    "unknown": 19,
+    "unknown": 20,
     "total": 22
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "keystone-1",
       "name": "River Run Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -529,7 +529,7 @@
       "id": "keystone-p45",
       "name": "Ballhooter",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -683,14 +683,14 @@
       "id": "keystone-p67",
       "name": "Swandyke",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "keystone-p68",
       "name": "Whipsaw",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -998,7 +998,7 @@
       "id": "keystone-p112",
       "name": "Oh, Bob",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1131,14 +1131,14 @@
       "id": "keystone-p131",
       "name": "The Trap",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "keystone-p132",
       "name": "The Wolf Den",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
