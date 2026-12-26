@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/Toronto",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:07+00:00",
-  "validUntil": "2027-01-01T13:33:07+00:00",
+  "fetchedAt": "2026-12-26T08:06:17+00:00",
+  "validUntil": "2027-01-02T08:06:17+00:00",
   "source": {
     "name": "Sommet Saint-Sauveur",
     "url": "https://www.sommets.com/fr/quoi-faire/ski-et-planche/conditions-des-pistes/?isNight=false",
@@ -21,15 +21,15 @@
     "license": "Sommet Saint-Sauveur — conditions des pistes et remontées, Les Sommets"
   },
   "counts": {
-    "open": 2,
-    "closed": 7,
+    "open": 6,
+    "closed": 3,
     "unknown": 0,
     "total": 9
   },
   "lifts": [
     {
       "id": "sommet-saint-sauveur-0",
-      "name": "Sommet Express",
+      "name": "La Flèche d’Argent",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -37,7 +37,7 @@
     },
     {
       "id": "sommet-saint-sauveur-1",
-      "name": "Petit Viking",
+      "name": "Sommet Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -45,22 +45,38 @@
     },
     {
       "id": "sommet-saint-sauveur-2",
-      "name": "La Flèche d’Argent",
-      "status": "closed",
+      "name": "L'Étoile",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "sommet-saint-sauveur-3",
-      "name": "L'Étoile",
-      "status": "closed",
+      "name": "Petit Viking",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "sommet-saint-sauveur-4",
+      "name": "Avila Express",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sommet-saint-sauveur-5",
+      "name": "Babalou",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "sommet-saint-sauveur-6",
       "name": "Côte 71",
       "status": "closed",
       "reportedAt": null,
@@ -68,24 +84,8 @@
       "liftType": null
     },
     {
-      "id": "sommet-saint-sauveur-5",
-      "name": "Le Piedmont",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "sommet-saint-sauveur-6",
-      "name": "Avila Express",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "sommet-saint-sauveur-7",
-      "name": "Babalou",
+      "name": "Le Piedmont",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -101,275 +101,275 @@
     }
   ],
   "pisteCounts": {
-    "open": 4,
-    "closed": 37,
+    "open": 11,
+    "closed": 30,
     "unknown": 0,
     "total": 41
   },
   "pistes": [
     {
       "id": "sommet-saint-sauveur-p0",
+      "name": "Dévaleuse",
+      "kind": "Difficile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p1",
       "name": "Petit Viking",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p1",
+      "id": "sommet-saint-sauveur-p2",
+      "name": "Transit versant Avila",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p3",
       "name": "Red Bird",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p2",
+      "id": "sommet-saint-sauveur-p4",
+      "name": "Kingsbury",
+      "kind": "Très difficile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p5",
       "name": "Côte 70 Ouest",
       "kind": "Très difficile",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p3",
+      "id": "sommet-saint-sauveur-p6",
       "name": "Transit La Plagne",
       "kind": "Facile",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p4",
+      "id": "sommet-saint-sauveur-p7",
+      "name": "Pingouin",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p8",
+      "name": "Express Ouest",
+      "kind": "Très difficile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p9",
+      "name": "Babalou",
+      "kind": "Facile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p10",
+      "name": "Transit versant Sommet St-Sauveur",
+      "kind": "Difficile",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "sommet-saint-sauveur-p11",
       "name": "Nordique",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p5",
-      "name": "Dévaleuse",
-      "kind": "Difficile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p6",
+      "id": "sommet-saint-sauveur-p12",
       "name": "Saint-Sauveur",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p7",
+      "id": "sommet-saint-sauveur-p13",
       "name": "Côte 71",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p8",
+      "id": "sommet-saint-sauveur-p14",
       "name": "Côte 72",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p9",
+      "id": "sommet-saint-sauveur-p15",
       "name": "La Plagne",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p10",
-      "name": "Transit versant Avila",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p11",
+      "id": "sommet-saint-sauveur-p16",
       "name": "Chute",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p12",
+      "id": "sommet-saint-sauveur-p17",
       "name": "Côte 68",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p13",
+      "id": "sommet-saint-sauveur-p18",
       "name": "Grand Élan",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p14",
+      "id": "sommet-saint-sauveur-p19",
       "name": "Tom Barbeau",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p15",
+      "id": "sommet-saint-sauveur-p20",
       "name": "Épervier",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p16",
+      "id": "sommet-saint-sauveur-p21",
       "name": "Côte 69",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p17",
+      "id": "sommet-saint-sauveur-p22",
       "name": "Jay",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p18",
-      "name": "Kingsbury",
-      "kind": "Très difficile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p19",
+      "id": "sommet-saint-sauveur-p23",
       "name": "La Flèche",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p20",
-      "name": "Pingouin",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p21",
+      "id": "sommet-saint-sauveur-p24",
       "name": "La Coureur-des-bois",
       "kind": "Extrême",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p22",
+      "id": "sommet-saint-sauveur-p25",
       "name": "La Pic-bois",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p23",
+      "id": "sommet-saint-sauveur-p26",
       "name": "SNOPRK Secteur Silver",
       "kind": "Parc à neige",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p24",
+      "id": "sommet-saint-sauveur-p27",
       "name": "Avenue des Champions",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p25",
+      "id": "sommet-saint-sauveur-p28",
       "name": "L'Étoile",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p26",
+      "id": "sommet-saint-sauveur-p29",
       "name": "Jack Rabbit",
       "kind": "Facile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p27",
+      "id": "sommet-saint-sauveur-p30",
       "name": "Express Est",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p28",
-      "name": "Express Ouest",
-      "kind": "Très difficile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p29",
-      "name": "Babalou",
-      "kind": "Facile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p30",
+      "id": "sommet-saint-sauveur-p31",
       "name": "Pronto",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p31",
+      "id": "sommet-saint-sauveur-p32",
       "name": "Côte 67",
       "kind": "Très difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p32",
+      "id": "sommet-saint-sauveur-p33",
       "name": "Sous-Bois",
       "kind": "Extrême",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p33",
+      "id": "sommet-saint-sauveur-p34",
       "name": "Ski de Chalet",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p34",
+      "id": "sommet-saint-sauveur-p35",
       "name": "Grande Ourse",
       "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p35",
+      "id": "sommet-saint-sauveur-p36",
       "name": "SNOPRK Express Ouest",
       "kind": "Parc à neige",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "sommet-saint-sauveur-p36",
+      "id": "sommet-saint-sauveur-p37",
       "name": "Piedmont",
       "kind": "Très difficile",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "sommet-saint-sauveur-p37",
-      "name": "Transit versant Sommet St-Sauveur",
-      "kind": "Difficile",
       "status": "closed",
       "reportedAt": null
     },

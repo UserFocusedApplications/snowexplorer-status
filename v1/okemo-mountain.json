@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:07+00:00",
-  "validUntil": "2027-01-01T13:33:07+00:00",
+  "fetchedAt": "2026-12-26T08:06:17+00:00",
+  "validUntil": "2027-01-02T08:06:17+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,9 +21,9 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 0,
-    "closed": 11,
-    "unknown": 10,
+    "open": 3,
+    "closed": 16,
+    "unknown": 2,
     "total": 21
   },
   "lifts": [
@@ -38,7 +38,7 @@
     {
       "id": "okemo-mountain-1",
       "name": "F-10 Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -46,7 +46,7 @@
     {
       "id": "okemo-mountain-2",
       "name": "Skywalker Carpet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -54,7 +54,7 @@
     {
       "id": "okemo-mountain-3",
       "name": "Snow Star Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -62,7 +62,7 @@
     {
       "id": "okemo-mountain-4",
       "name": "Coleman Brook Express Quad",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -70,7 +70,7 @@
     {
       "id": "okemo-mountain-5",
       "name": "Quantum Six",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -86,7 +86,7 @@
     {
       "id": "okemo-mountain-7",
       "name": "Stargazer Carpet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -102,7 +102,7 @@
     {
       "id": "okemo-mountain-9",
       "name": "Evergreen Summit Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -118,7 +118,7 @@
     {
       "id": "okemo-mountain-11",
       "name": "Black Ridge Triple",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -142,7 +142,7 @@
     {
       "id": "okemo-mountain-14",
       "name": "Solitude Express Quad",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -174,7 +174,7 @@
     {
       "id": "okemo-mountain-18",
       "name": "South Ridge Quad A",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 25,
-    "closed": 105,
+    "open": 12,
+    "closed": 118,
     "unknown": 0,
     "total": 130
   },
@@ -207,7 +207,7 @@
       "id": "okemo-mountain-p0",
       "name": "Fairway",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -263,7 +263,7 @@
       "id": "okemo-mountain-p8",
       "name": "Ski School Slope",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -445,7 +445,7 @@
       "id": "okemo-mountain-p34",
       "name": "Green Link",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -459,7 +459,7 @@
       "id": "okemo-mountain-p36",
       "name": "Lower Arrow",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -543,7 +543,7 @@
       "id": "okemo-mountain-p48",
       "name": "Drop Off",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -571,7 +571,7 @@
       "id": "okemo-mountain-p52",
       "name": "Link",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -774,7 +774,7 @@
       "id": "okemo-mountain-p81",
       "name": "Turkey Shoot",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -872,21 +872,21 @@
       "id": "okemo-mountain-p95",
       "name": "Roundhouse Run",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "okemo-mountain-p96",
       "name": "Sweet Solitude",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "okemo-mountain-p97",
       "name": "Village Run",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -900,7 +900,7 @@
       "id": "okemo-mountain-p99",
       "name": "Express Lane",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1019,7 +1019,7 @@
       "id": "okemo-mountain-p116",
       "name": "Moment's Rest",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "id": "okemo-mountain-p120",
       "name": "Sprint",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

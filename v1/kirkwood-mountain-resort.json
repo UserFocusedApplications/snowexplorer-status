@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T22:16:32+00:00",
-  "validUntil": "2026-12-23T22:16:32+00:00",
+  "fetchedAt": "2026-12-26T08:06:17+00:00",
+  "validUntil": "2027-01-02T08:06:17+00:00",
   "source": {
     "name": "Kirkwood Mountain Resort",
     "url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Kirkwood Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 12,
-    "closed": 0,
-    "unknown": 0,
+    "open": 0,
+    "closed": 3,
+    "unknown": 9,
     "total": 12
   },
   "lifts": [
     {
       "id": "kirkwood-mountain-resort-0",
       "name": "Caples Crest",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -37,7 +37,7 @@
     {
       "id": "kirkwood-mountain-resort-1",
       "name": "Iron Horse",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -45,7 +45,7 @@
     {
       "id": "kirkwood-mountain-resort-2",
       "name": "Sunrise (4)",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -53,7 +53,7 @@
     {
       "id": "kirkwood-mountain-resort-3",
       "name": "Cornice Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -61,7 +61,7 @@
     {
       "id": "kirkwood-mountain-resort-4",
       "name": "Snowkirk",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -69,7 +69,7 @@
     {
       "id": "kirkwood-mountain-resort-5",
       "name": "Solitude",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -77,7 +77,7 @@
     {
       "id": "kirkwood-mountain-resort-6",
       "name": "The Wall",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -85,7 +85,7 @@
     {
       "id": "kirkwood-mountain-resort-7",
       "name": "The Reut",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -93,7 +93,7 @@
     {
       "id": "kirkwood-mountain-resort-8",
       "name": "TC Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -101,7 +101,7 @@
     {
       "id": "kirkwood-mountain-resort-9",
       "name": "Bunny",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -109,7 +109,7 @@
     {
       "id": "kirkwood-mountain-resort-10",
       "name": "#12 Ski School Magic Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -117,15 +117,15 @@
     {
       "id": "kirkwood-mountain-resort-11",
       "name": "#13 Public Magic Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     }
   ],
   "pisteCounts": {
-    "open": 89,
-    "closed": 2,
+    "open": 75,
+    "closed": 16,
     "unknown": 0,
     "total": 91
   },
@@ -253,28 +253,28 @@
       "id": "kirkwood-mountain-resort-p17",
       "name": "Thimble Peak",
       "kind": "expert",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p18",
       "name": "Eagle Bowl",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p19",
       "name": "Palisades Bowl",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p20",
       "name": "Reuter Bowl",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -323,7 +323,7 @@
       "id": "kirkwood-mountain-resort-p27",
       "name": "Devil's Corral",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -386,7 +386,7 @@
       "id": "kirkwood-mountain-resort-p36",
       "name": "Scott's Run",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -428,7 +428,7 @@
       "id": "kirkwood-mountain-resort-p42",
       "name": "Jeff's Line",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -442,7 +442,7 @@
       "id": "kirkwood-mountain-resort-p44",
       "name": "KGF",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -540,7 +540,7 @@
       "id": "kirkwood-mountain-resort-p58",
       "name": "Thunder Saddle",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -568,14 +568,14 @@
       "id": "kirkwood-mountain-resort-p62",
       "name": "Bogie's Slide",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p63",
       "name": "Boylermaker",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -610,7 +610,7 @@
       "id": "kirkwood-mountain-resort-p68",
       "name": "Glove Rock",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -624,7 +624,7 @@
       "id": "kirkwood-mountain-resort-p70",
       "name": "Norm's Nose",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -638,7 +638,7 @@
       "id": "kirkwood-mountain-resort-p72",
       "name": "One Man Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -652,7 +652,7 @@
       "id": "kirkwood-mountain-resort-p74",
       "name": "Shot 5",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -673,7 +673,7 @@
       "id": "kirkwood-mountain-resort-p77",
       "name": "Two Man Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -769,7 +769,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
-    "depthCm": 76
+    "newCm": 12,
+    "depthCm": 99
   }
 }
