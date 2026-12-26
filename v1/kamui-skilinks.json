@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "カムイスキーリンクス (Kamui Ski Links)",
     "url": "https://www.kamui-skilinks.com/today/",
@@ -20,8 +20,8 @@
     "license": "カムイスキーリンクス (kamui-skilinks.com) — 本日のゲレンデ（リフト運行状況・コース開放状況）"
   },
   "counts": {
-    "open": 4,
-    "closed": 2,
+    "open": 5,
+    "closed": 1,
     "unknown": 0,
     "total": 6
   },
@@ -45,7 +45,7 @@
     {
       "id": "kamui-skilinks-2",
       "name": "第2リフト",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -76,9 +76,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 4,
-    "closed": 20,
-    "unknown": 2,
+    "open": 7,
+    "closed": 19,
+    "unknown": 0,
     "total": 26
   },
   "pistes": [
@@ -93,7 +93,7 @@
       "id": "kamui-skilinks-p1",
       "name": "レッスン",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -114,7 +114,7 @@
       "id": "kamui-skilinks-p4",
       "name": "初心者コース",
       "kind": "beginner",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -128,7 +128,7 @@
       "id": "kamui-skilinks-p6",
       "name": "白樺1",
       "kind": "beginner",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -170,7 +170,7 @@
       "id": "kamui-skilinks-p12",
       "name": "白樺2",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -266,6 +266,6 @@
     }
   ],
   "snow": {
-    "depthCm": 106
+    "depthCm": 120
   }
 }

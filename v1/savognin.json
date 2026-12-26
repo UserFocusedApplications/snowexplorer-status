@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Savognin",
     "url": "https://winter.intermaps.com/savognin_bivio_albula/snow-report/20039?lang=de",
@@ -21,16 +21,16 @@
     "license": "Savognin Bergbahnen AG — intermaps-Wintersportbericht (winter.intermaps.com/savognin_bivio_albula), eingebettet auf valsurses.ch/de/savognin"
   },
   "counts": {
-    "open": 5,
-    "closed": 6,
-    "unknown": 1,
+    "open": 9,
+    "closed": 1,
+    "unknown": 2,
     "total": 12
   },
   "lifts": [
     {
       "id": "savognin-0",
       "name": "6er Sessel Piz Martegnas",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "sixpack_chairlift"
@@ -62,7 +62,7 @@
     {
       "id": "savognin-4",
       "name": "Laritg",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -78,7 +78,7 @@
     {
       "id": "savognin-6",
       "name": "Piz Cartas I",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -86,7 +86,7 @@
     {
       "id": "savognin-7",
       "name": "Piz Cartas II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -111,10 +111,11 @@
     {
       "id": "savognin-10",
       "name": "Tigignas - Park",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "t-bar"
+      "liftType": "t-bar",
+      "plannedOpen": true
     },
     {
       "id": "savognin-11",
@@ -126,9 +127,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 19,
+    "open": 21,
     "closed": 3,
-    "unknown": 3,
+    "unknown": 1,
     "total": 25
   },
   "pistes": [
@@ -178,7 +179,7 @@
       "id": "savognin-p6",
       "name": "6c Monas (Kinderpiste Flurin)",
       "kind": "easy",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -262,7 +263,7 @@
       "id": "savognin-p18",
       "name": "16 Traumpiste",
       "kind": "intermediate",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {

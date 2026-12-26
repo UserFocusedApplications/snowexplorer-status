@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Skigebiet Garmisch-Classic",
     "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
@@ -21,8 +21,8 @@
     "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)"
   },
   "counts": {
-    "open": 10,
-    "closed": 6,
+    "open": 12,
+    "closed": 4,
     "unknown": 0,
     "total": 16
   },
@@ -30,7 +30,7 @@
     {
       "id": "skigebiet-garmisch-classic-0",
       "name": "Alpspitzbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -38,7 +38,7 @@
     {
       "id": "skigebiet-garmisch-classic-1",
       "name": "Hochalmbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -334,6 +334,6 @@
   ],
   "snow": {
     "valleyCm": 0,
-    "mountainCm": 141
+    "mountainCm": 163
   }
 }

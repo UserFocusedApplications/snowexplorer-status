@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Adelboden - Lenk",
     "url": "https://www.adelboden-lenk.ch/de/Service/Anlagen-Pisten",
@@ -20,9 +20,9 @@
     "license": "Adelboden-Lenk Bergbahnen — Anlagen & Pisten, Fahrplan (adelboden-lenk.ch)"
   },
   "counts": {
-    "open": 42,
+    "open": 41,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 43
   },
   "lifts": [
@@ -365,16 +365,17 @@
     {
       "id": "adelboden-lenk-42",
       "name": "Skilift TschentenAlp",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": null
+      "liftType": null,
+      "plannedOpen": true
     }
   ],
   "pisteCounts": {
-    "open": 80,
-    "closed": 29,
-    "unknown": 6,
+    "open": 86,
+    "closed": 28,
+    "unknown": 1,
     "total": 115
   },
   "pistes": [
@@ -459,7 +460,7 @@
       "id": "adelboden-lenk-p11",
       "name": "Bühlberg Nord",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -494,14 +495,14 @@
       "id": "adelboden-lenk-p16",
       "name": "Guetfläck",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "adelboden-lenk-p17",
       "name": "Metschberg - Guetfläck",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -529,7 +530,7 @@
       "id": "adelboden-lenk-p21",
       "name": "Sumpfbach, Nr. 24",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -620,7 +621,7 @@
       "id": "adelboden-lenk-p34",
       "name": "Juskila",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -774,7 +775,7 @@
       "id": "adelboden-lenk-p56",
       "name": "FunSlope Bühlberg, Nr. 19",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -928,7 +929,7 @@
       "id": "adelboden-lenk-p78",
       "name": "Joana Hählen Skimovie, Nr. 9",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Hakuba Iwatake",
     "url": "https://yukiyama-web.com/skiarea/228",
@@ -20,22 +20,30 @@
     "license": "Yukiyama (web-api.yukiyama.biz) own report"
   },
   "counts": {
-    "open": 0,
-    "closed": 10,
+    "open": 2,
+    "closed": 8,
     "unknown": 0,
     "total": 10
   },
   "lifts": [
     {
       "id": "hakuba-iwatake-0",
-      "name": "ビュー2",
-      "status": "closed",
+      "name": "ゴンドラリフト",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "hakuba-iwatake-1",
+      "name": "５線サウス",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "hakuba-iwatake-2",
       "name": "３線ノース",
       "status": "closed",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": null
     },
     {
-      "id": "hakuba-iwatake-2",
+      "id": "hakuba-iwatake-3",
       "name": "４線イースト",
       "status": "closed",
       "reportedAt": null,
@@ -51,16 +59,8 @@
       "liftType": null
     },
     {
-      "id": "hakuba-iwatake-3",
-      "name": "５線サウス",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "hakuba-iwatake-4",
-      "name": "沢",
+      "name": "ビュー2",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,7 +68,7 @@
     },
     {
       "id": "hakuba-iwatake-5",
-      "name": "ゴンドラ「ノア」",
+      "name": "沢",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -76,14 +76,6 @@
     },
     {
       "id": "hakuba-iwatake-6",
-      "name": "パラダイストリプル",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "hakuba-iwatake-7",
       "name": "かも　１",
       "status": "closed",
       "reportedAt": null,
@@ -91,8 +83,16 @@
       "liftType": null
     },
     {
+      "id": "hakuba-iwatake-7",
+      "name": "らいペア",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "hakuba-iwatake-8",
-      "name": "中央高速",
+      "name": "パラダイストリプル",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -100,7 +100,7 @@
     },
     {
       "id": "hakuba-iwatake-9",
-      "name": "らいペア",
+      "name": "中央高速",
       "status": "closed",
       "reportedAt": null,
       "region": null,

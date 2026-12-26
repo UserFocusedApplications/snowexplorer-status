@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Madrid",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Estació de muntanya Vall de Núria",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/16/report?days_offset=0&format=json&language=ca",
@@ -20,8 +20,8 @@
     "license": "Betreiberbericht FGC / Pirineu365 (Vall de Núria, api.pirineu365.cat)"
   },
   "counts": {
-    "open": 3,
-    "closed": 2,
+    "open": 5,
+    "closed": 0,
     "unknown": 0,
     "total": 5
   },
@@ -32,15 +32,15 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "carpet_lift"
+      "liftType": "Cinta transportadora"
     },
     {
       "id": "vall-de-nuria-1",
       "name": "TC De La Pala",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift"
+      "liftType": "Telecadira"
     },
     {
       "id": "vall-de-nuria-2",
@@ -48,15 +48,15 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "vall-de-nuria-3",
       "name": "Telefèric de la Coma del Clot",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola_lift"
+      "liftType": "Telecabina"
     },
     {
       "id": "vall-de-nuria-4",
@@ -64,12 +64,12 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "ski_lift"
+      "liftType": "Remuntador"
     }
   ],
   "pisteCounts": {
-    "open": 3,
-    "closed": 8,
+    "open": 7,
+    "closed": 4,
     "unknown": 0,
     "total": 11
   },
@@ -99,21 +99,21 @@
       "id": "vall-de-nuria-p3",
       "name": "Coma del Clot",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "vall-de-nuria-p4",
       "name": "Funicular",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "vall-de-nuria-p5",
       "name": "Les Creus",
       "kind": "Blava",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -134,7 +134,7 @@
       "id": "vall-de-nuria-p8",
       "name": "Soleia",
       "kind": "Vermella",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
