@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Massif des Brasses",
     "url": "https://www.mole-brasses.com/fr/domaine-skiable/les-brasses",
@@ -28,14 +28,6 @@
   "lifts": [
     {
       "id": "massif-des-brasses-0",
-      "name": "Rotys",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "massif-des-brasses-1",
       "name": "Crépyr",
       "status": "closed",
       "reportedAt": null,
@@ -43,9 +35,17 @@
       "liftType": null
     },
     {
-      "id": "massif-des-brasses-2",
+      "id": "massif-des-brasses-1",
       "name": "Lavoët",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "massif-des-brasses-2",
+      "name": "Rotys",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -60,30 +60,6 @@
     },
     {
       "id": "massif-des-brasses-4",
-      "name": "Télésiège de Mont Méton",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "massif-des-brasses-5",
-      "name": "TAPIS P'TITS LOUPS",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "massif-des-brasses-6",
-      "name": "TROLL EXPRESS (TAPIS)",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "massif-des-brasses-7",
       "name": "Bonnatrait",
       "status": "open",
       "reportedAt": null,
@@ -91,9 +67,33 @@
       "liftType": null
     },
     {
-      "id": "massif-des-brasses-8",
+      "id": "massif-des-brasses-5",
+      "name": "TROLL EXPRESS (TAPIS)",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "massif-des-brasses-6",
       "name": "Chaîne d'Or",
       "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "massif-des-brasses-7",
+      "name": "Télésiège de Mont Méton",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "massif-des-brasses-8",
+      "name": "TAPIS P'TITS LOUPS",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -124,16 +124,16 @@
   "pistes": [
     {
       "id": "massif-des-brasses-p0",
-      "name": "LA LÉMAN",
+      "name": "LES PLACES",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "massif-des-brasses-p1",
-      "name": "LES PLACES",
+      "name": "LA LÉMAN",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -159,16 +159,16 @@
     },
     {
       "id": "massif-des-brasses-p5",
-      "name": "LA VERTE DE CHAÎNE D'OR",
+      "name": "P'ti Loup",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "massif-des-brasses-p6",
-      "name": "P'ti Loup",
+      "name": "LA VERTE DE CHAÎNE D'OR",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -194,65 +194,65 @@
     },
     {
       "id": "massif-des-brasses-p10",
-      "name": "BABY LA POINTE",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p11",
-      "name": "La Mt Blanc",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p12",
-      "name": "La Chamois",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p13",
-      "name": "LA POINTE",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p14",
-      "name": "LA BRASSES CUP",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "massif-des-brasses-p15",
       "name": "LA PANORAMIQUE",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "massif-des-brasses-p16",
+      "id": "massif-des-brasses-p11",
       "name": "LA VARDAFF",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "massif-des-brasses-p17",
-      "name": "LA MOUILLE",
+      "id": "massif-des-brasses-p12",
+      "name": "BABY LA POINTE",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p13",
+      "name": "La Mt Blanc",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p14",
+      "name": "LA POINTE",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p15",
+      "name": "LA BRASSES CUP",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p16",
+      "name": "La Chamois",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "massif-des-brasses-p17",
+      "name": "LE STADE",
+      "kind": null,
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "massif-des-brasses-p18",
-      "name": "LE STADE",
+      "name": "LA MOUILLE",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     }
   ],

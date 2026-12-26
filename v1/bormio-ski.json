@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Bormio Ski",
     "url": "https://www.bormioski.eu/info-impianti-e-piste/",
@@ -20,8 +20,8 @@
     "license": "Bormioski (Bormio Ski S.p.A.) – stato impianti e piste"
   },
   "counts": {
-    "open": 7,
-    "closed": 5,
+    "open": 11,
+    "closed": 1,
     "unknown": 0,
     "total": 12
   },
@@ -37,7 +37,7 @@
     {
       "id": "bormio-ski-1",
       "name": "Bormio 2000 - Cima Bianca",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Funivia"
@@ -45,7 +45,7 @@
     {
       "id": "bormio-ski-2",
       "name": "Bormio 2000 - Cimino",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
@@ -93,7 +93,7 @@
     {
       "id": "bormio-ski-8",
       "name": "Lepre Bianca",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Tappeto"
@@ -117,16 +117,16 @@
     {
       "id": "bormio-ski-11",
       "name": "Valbella - Bormio 3000",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia 4 posti"
     }
   ],
   "pisteCounts": {
-    "open": 19,
-    "closed": 11,
-    "unknown": 0,
+    "open": 20,
+    "closed": 7,
+    "unknown": 3,
     "total": 30
   },
   "pistes": [
@@ -176,7 +176,7 @@
       "id": "bormio-ski-p6",
       "name": "Bimbi al Sole 1",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -232,7 +232,7 @@
       "id": "bormio-ski-p14",
       "name": "Variante Praimont 1",
       "kind": "Blu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -267,7 +267,7 @@
       "id": "bormio-ski-p19",
       "name": "Stella Alpina",
       "kind": "Rossa",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -281,7 +281,7 @@
       "id": "bormio-ski-p21",
       "name": "N Panoramica",
       "kind": "Blu",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -309,7 +309,7 @@
       "id": "bormio-ski-p25",
       "name": "S Canalino Fontanalonga",
       "kind": "Rossa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -337,7 +337,7 @@
       "id": "bormio-ski-p29",
       "name": "Bosco Basso",
       "kind": "Blu",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     }
   ]

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Espace Diamant",
     "url": "https://public.lumiplay.link/interactive-map/v1/map/34135e70-3287-415f-b07b-7379678ce89e/staticPoiData?lang=fr",
@@ -20,9 +20,9 @@
     "license": "Espace Diamant interactive map (Lumiplan)"
   },
   "counts": {
-    "open": 58,
+    "open": 56,
     "closed": 18,
-    "unknown": 0,
+    "unknown": 2,
     "total": 76
   },
   "lifts": [
@@ -149,10 +149,11 @@
     {
       "id": "espace-diamant-15",
       "name": "Bellasta",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-16",
@@ -565,10 +566,11 @@
     {
       "id": "espace-diamant-67",
       "name": "3 Coins",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "LIFT"
+      "liftType": "LIFT",
+      "plannedOpen": true
     },
     {
       "id": "espace-diamant-68",
@@ -636,9 +638,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 194,
-    "closed": 73,
-    "unknown": 36,
+    "open": 159,
+    "closed": 76,
+    "unknown": 68,
     "total": 303
   },
   "pistes": [
@@ -807,7 +809,7 @@
       "id": "espace-diamant-p23",
       "name": "Les Auges",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1262,7 +1264,7 @@
       "id": "espace-diamant-p88",
       "name": "DROSERA",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1325,7 +1327,7 @@
       "id": "espace-diamant-p97",
       "name": "LES ESSERTS",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1353,7 +1355,7 @@
       "id": "espace-diamant-p101",
       "name": "LIAISON CREST VOLAND LE CERNIX",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1381,7 +1383,7 @@
       "id": "espace-diamant-p105",
       "name": "LIAISON RUAN-DROSERA",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1507,7 +1509,7 @@
       "id": "espace-diamant-p123",
       "name": "CAVE",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1542,7 +1544,7 @@
       "id": "espace-diamant-p128",
       "name": "FRANCK PICCARD",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1577,7 +1579,7 @@
       "id": "espace-diamant-p133",
       "name": "LIAISON BELLEVUE-CAVE",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1591,14 +1593,14 @@
       "id": "espace-diamant-p135",
       "name": "Ruan",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p136",
       "name": "RUAN PARTIE HAUTE",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1619,7 +1621,7 @@
       "id": "espace-diamant-p139",
       "name": "STADE HIRONDELLES",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1654,14 +1656,14 @@
       "id": "espace-diamant-p144",
       "name": "Plan",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p145",
       "name": "PLAN PARTIE HAUTE",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1724,7 +1726,7 @@
       "id": "espace-diamant-p154",
       "name": "FORET DES ELFES",
       "kind": "TRAIL",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -2256,14 +2258,14 @@
       "id": "espace-diamant-p230",
       "name": "Arête",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p231",
       "name": "Bleue des Gueux",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2284,7 +2286,7 @@
       "id": "espace-diamant-p234",
       "name": "Bleue du Vores",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2298,7 +2300,7 @@
       "id": "espace-diamant-p236",
       "name": "Jonction Praz",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2312,7 +2314,7 @@
       "id": "espace-diamant-p238",
       "name": "Les Crozats",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2361,7 +2363,7 @@
       "id": "espace-diamant-p245",
       "name": "Cascades haut",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2375,14 +2377,14 @@
       "id": "espace-diamant-p247",
       "name": "Grande Roche",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p248",
       "name": "L'Alpage",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2403,7 +2405,7 @@
       "id": "espace-diamant-p251",
       "name": "Rouge du Vores",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2438,7 +2440,7 @@
       "id": "espace-diamant-p256",
       "name": "Noire des Gueux",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2459,7 +2461,7 @@
       "id": "espace-diamant-p259",
       "name": "Baby",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2487,14 +2489,14 @@
       "id": "espace-diamant-p263",
       "name": "Basse Combe",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p264",
       "name": "Combe Blanche",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2515,7 +2517,7 @@
       "id": "espace-diamant-p267",
       "name": "Les 3 Coins",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2543,14 +2545,14 @@
       "id": "espace-diamant-p271",
       "name": "Petit Tétras",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p272",
       "name": "Serasson",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2571,28 +2573,28 @@
       "id": "espace-diamant-p275",
       "name": "Ban. Rouge",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p276",
       "name": "Cret du Midi",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p277",
       "name": "Boute",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "espace-diamant-p278",
       "name": "La Pierre",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2606,7 +2608,7 @@
       "id": "espace-diamant-p280",
       "name": "Les Rhodos",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2620,7 +2622,7 @@
       "id": "espace-diamant-p282",
       "name": "Quezet",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -2634,7 +2636,7 @@
       "id": "espace-diamant-p284",
       "name": "Ban Rouge",
       "kind": "TRAIL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {

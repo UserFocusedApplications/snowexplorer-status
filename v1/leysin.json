@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Leysin",
     "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=32",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 7,
-    "closed": 4,
-    "unknown": 0,
+    "closed": 3,
+    "unknown": 1,
     "total": 11
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "leysin-1",
       "name": "Choulet - Le Fer",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -116,9 +116,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 9,
-    "unknown": 0,
+    "open": 12,
+    "closed": 8,
+    "unknown": 2,
     "total": 22
   },
   "pistes": [
@@ -126,7 +126,7 @@
       "id": "leysin-p0",
       "name": "Chaux de Mont sup",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -210,7 +210,7 @@
       "id": "leysin-p12",
       "name": "Choulet",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -279,6 +279,6 @@
   ],
   "snow": {
     "mountainCm": 100,
-    "newCm": 5
+    "newCm": 0
   }
 }

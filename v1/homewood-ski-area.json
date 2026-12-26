@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Homewood Mountain Resort",
     "url": "https://skihomewood.com/snowreport/",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 6,
-    "unknown": 1,
+    "closed": 2,
+    "unknown": 5,
     "total": 7
   },
   "lifts": [
     {
       "id": "homewood-ski-area-0",
       "name": "Ellis Chair",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Chairlift"
@@ -37,7 +37,7 @@
     {
       "id": "homewood-ski-area-1",
       "name": "Homewood Gondola",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -45,7 +45,7 @@
     {
       "id": "homewood-ski-area-2",
       "name": "Old Homewood Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "High-speed chairlift"
@@ -77,15 +77,15 @@
     {
       "id": "homewood-ski-area-6",
       "name": "Bear Cub",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Magic carpet"
     }
   ],
   "pisteCounts": {
-    "open": 20,
-    "closed": 48,
+    "open": 27,
+    "closed": 41,
     "unknown": 0,
     "total": 68
   },
@@ -423,35 +423,35 @@
       "id": "homewood-ski-area-p47",
       "name": "Juniper",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p48",
       "name": "Lasky Lane",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p49",
       "name": "Lower Lake Louise",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p50",
       "name": "Nugget",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p51",
       "name": "Woody Fellers",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -556,14 +556,14 @@
       "id": "homewood-ski-area-p66",
       "name": "Easy Slider",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "homewood-ski-area-p67",
       "name": "Easy Slider",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

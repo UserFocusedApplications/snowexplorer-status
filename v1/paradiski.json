@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T08:05:58+00:00",
+  "validUntil": "2027-01-02T08:05:58+00:00",
   "source": {
     "name": "Paradiski",
     "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/domaines-et-remontees-mecaniques",
@@ -21,9 +21,9 @@
     "license": "Les Arcs live domain page and La Plagne opening data"
   },
   "counts": {
-    "open": 122,
-    "closed": 7,
-    "unknown": 0,
+    "open": 115,
+    "closed": 12,
+    "unknown": 2,
     "total": 129
   },
   "lifts": [
@@ -174,7 +174,7 @@
     {
       "id": "paradiski-18",
       "name": "1800",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -190,7 +190,7 @@
     {
       "id": "paradiski-20",
       "name": "Aiguille Rouge",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -246,7 +246,7 @@
     {
       "id": "paradiski-27",
       "name": "Plagnettes",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -502,7 +502,7 @@
     {
       "id": "paradiski-59",
       "name": "Glaciers 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -510,7 +510,7 @@
     {
       "id": "paradiski-60",
       "name": "GLACIERS 1 - Vers Live3000",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -518,7 +518,7 @@
     {
       "id": "paradiski-61",
       "name": "GLACIERS 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -526,7 +526,7 @@
     {
       "id": "paradiski-62",
       "name": "CHALET DE BELLECÔTE",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -1061,8 +1061,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 293,
-    "closed": 57,
+    "open": 278,
+    "closed": 72,
     "unknown": 5,
     "total": 355
   },
@@ -1211,14 +1211,14 @@
       "id": "paradiski-p20",
       "name": "Rouelles",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p21",
       "name": "1Ere Glisse 1800",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1526,7 +1526,7 @@
       "id": "paradiski-p65",
       "name": "Arandelieres 2",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1582,7 +1582,7 @@
       "id": "paradiski-p73",
       "name": "Aiguille Rouge",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1883,21 +1883,21 @@
       "id": "paradiski-p116",
       "name": "Spark (Ligne Verte)",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p117",
       "name": "Spark (Ligne Bleue)",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p118",
       "name": "Spark (Ligne Rouge)",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1925,21 +1925,21 @@
       "id": "paradiski-p122",
       "name": "Boarder 2000 Rouge",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p123",
       "name": "Luge Villards",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p124",
       "name": "Luge 2000",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -2597,14 +2597,14 @@
       "id": "paradiski-p218",
       "name": "La Frête",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "paradiski-p219",
       "name": "COMBE",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -2639,7 +2639,7 @@
       "id": "paradiski-p224",
       "name": "DECOUVERTE 3000",
       "kind": "PEDESTRIAN",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -3024,7 +3024,7 @@
       "id": "paradiski-p279",
       "name": "SLALOM YUGE",
       "kind": "FUN_ZONE",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -3388,7 +3388,7 @@
       "id": "paradiski-p331",
       "name": "Colorado Park",
       "kind": "FUN_ZONE",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
