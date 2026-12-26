@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Aprica",
     "url": "https://www.apricaonline.com/it/situazione-neve-e-piste",
@@ -20,8 +20,8 @@
     "license": "S.I.T.A. – Società Industrie Turistiche dell'Aprica S.p.A. — Situazione neve e piste (apricaonline.com)"
   },
   "counts": {
-    "open": 13,
-    "closed": 1,
+    "open": 14,
+    "closed": 0,
     "unknown": 0,
     "total": 14
   },
@@ -124,24 +124,24 @@
     },
     {
       "id": "aprica-12",
+      "name": "FANTASKI",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Tappeto Carpet"
+    },
+    {
+      "id": "aprica-13",
       "name": "BARADELLO - PIANA GALLI",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Seggiovia Chairlift"
-    },
-    {
-      "id": "aprica-13",
-      "name": "FANTASKI",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Tappeto Carpet"
     }
   ],
   "pisteCounts": {
-    "open": 25,
-    "closed": 4,
+    "open": 23,
+    "closed": 6,
     "unknown": 0,
     "total": 29
   },
@@ -267,91 +267,91 @@
     },
     {
       "id": "aprica-p17",
-      "name": "Direttissima superiore",
-      "kind": "Nera",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "aprica-p18",
-      "name": "Direttissima inferiore",
-      "kind": "Nera",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "aprica-p19",
       "name": "Valscesa Est",
       "kind": "Rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p20",
+      "id": "aprica-p18",
       "name": "Valscesa Ovest",
       "kind": "Nera",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p21",
+      "id": "aprica-p19",
       "name": "Campetti",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p22",
+      "id": "aprica-p20",
       "name": "Collegamento Campetti - Palabione",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p23",
+      "id": "aprica-p21",
       "name": "Collegamento Campetti-Baradello",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p24",
+      "id": "aprica-p22",
       "name": "Collegamento Baradello - Campetti",
       "kind": "Blu",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "aprica-p25",
+      "id": "aprica-p23",
       "name": "Magnolta Inferiore",
       "kind": "Nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "aprica-p26",
+      "id": "aprica-p24",
       "name": "Collegamento Magnolta - B",
       "kind": "Blu",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "aprica-p27",
+      "id": "aprica-p25",
       "name": "Benedetti Inferiore",
       "kind": "Nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "aprica-p28",
+      "id": "aprica-p26",
       "name": "K",
       "kind": "Rossa",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "aprica-p27",
+      "name": "Direttissima superiore",
+      "kind": "Nera",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "aprica-p28",
+      "name": "Direttissima inferiore",
+      "kind": "Nera",
       "status": "closed",
       "reportedAt": null
     }
   ],
   "snow": {
     "valleyCm": 25,
-    "mountainCm": 122
+    "mountainCm": 111
   }
 }

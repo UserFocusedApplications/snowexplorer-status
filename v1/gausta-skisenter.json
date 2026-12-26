@@ -11,8 +11,8 @@
   "timezone": "Europe/Oslo",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Gausta Skisenter",
     "url": "https://connect.spotlio.com/integration/skitude/v2/integrationsData?api=&resortUuid=109ed450e49a99c6731d797151a97a8e5a3843eeba686b53ddd26b015093d135",
@@ -20,8 +20,8 @@
     "license": "Gausta Skisenter – Status for heis (gausta.com/Statusforheis, Spotlio open-status board)"
   },
   "counts": {
-    "open": 7,
-    "closed": 6,
+    "open": 2,
+    "closed": 11,
     "unknown": 0,
     "total": 13
   },
@@ -37,7 +37,7 @@
     {
       "id": "gausta-skisenter-1",
       "name": "Skipsheisen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -77,7 +77,7 @@
     {
       "id": "gausta-skisenter-6",
       "name": "Gaustablikk Ekspressen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "chair_lift"
@@ -85,7 +85,7 @@
     {
       "id": "gausta-skisenter-7",
       "name": "Brendstaulheisen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -93,7 +93,7 @@
     {
       "id": "gausta-skisenter-8",
       "name": "Fyrieggheisen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar"
@@ -125,15 +125,15 @@
     {
       "id": "gausta-skisenter-12",
       "name": "I. Ronnyheisen",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "chair_lift"
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 24,
+    "open": 2,
+    "closed": 44,
     "unknown": 0,
     "total": 46
   },
@@ -142,7 +142,7 @@
       "id": "gausta-skisenter-p0",
       "name": "01. Hotellbakken",
       "kind": "red",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -156,7 +156,7 @@
       "id": "gausta-skisenter-p2",
       "name": "03. Kofferten",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -233,14 +233,14 @@
       "id": "gausta-skisenter-p13",
       "name": "Telemarksvingen",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p14",
       "name": "15. Sondreløypa",
       "kind": "red",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -261,28 +261,28 @@
       "id": "gausta-skisenter-p17",
       "name": "18. Svart'n",
       "kind": "black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p18",
       "name": "19a. Linken",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p19",
       "name": "19b. Linken",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p20",
       "name": "19c. Linken",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -296,42 +296,42 @@
       "id": "gausta-skisenter-p22",
       "name": "21a. Kvitå",
       "kind": "black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p23",
       "name": "21b. Kvitå",
       "kind": "red",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p24",
       "name": "22a. Grimmern",
       "kind": "black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p25",
       "name": "22b. Grimmern",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p26",
       "name": "23. Fyriegglinken",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p27",
       "name": "24a. Brendstaullia",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -345,14 +345,14 @@
       "id": "gausta-skisenter-p29",
       "name": "26. Dalelinken",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p30",
       "name": "27a. Fyrieggen",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -408,7 +408,7 @@
       "id": "gausta-skisenter-p38",
       "name": "34b. Hovdestaulløypa",
       "kind": "red",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -436,14 +436,14 @@
       "id": "gausta-skisenter-p42",
       "name": "24b. Brendstaullia",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "gausta-skisenter-p43",
       "name": "27b. Fyrieggen",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -457,7 +457,7 @@
       "id": "gausta-skisenter-p45",
       "name": "39. Transporten",
       "kind": "green",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ]

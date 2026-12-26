@@ -11,8 +11,8 @@
   "timezone": "Europe/Warsaw",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Rusiń-Ski",
     "url": "https://api.skiportal.bergregions.pl/api/external/v1/widgets/60098ce5fcca6d1d17202926",
@@ -20,8 +20,8 @@
     "license": "Rusiń-Ski / Tatry Super Ski – Betreiber-Widget (widget.bergregions.pl, Skiportal API), eingebunden auf rusin-ski.pl"
   },
   "counts": {
-    "open": 2,
-    "closed": 2,
+    "open": 3,
+    "closed": 1,
     "unknown": 0,
     "total": 4
   },
@@ -44,25 +44,25 @@
     },
     {
       "id": "rusin-ski-2",
+      "name": "Porsche Bartholet 6os.",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "rusin-ski-3",
       "name": "Orczyk Mały",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "T_BAR_LIFT"
-    },
-    {
-      "id": "rusin-ski-3",
-      "name": "Porsche Bartholet 6os.",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIRLIFT"
     }
   ],
   "pisteCounts": {
-    "open": 3,
+    "open": 4,
     "closed": 1,
-    "unknown": 1,
+    "unknown": 0,
     "total": 5
   },
   "pistes": [
@@ -89,16 +89,16 @@
     },
     {
       "id": "rusin-ski-p3",
-      "name": "C",
+      "name": "E",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "rusin-ski-p4",
-      "name": "E",
+      "name": "C",
       "kind": "BLUE",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     }
   ]

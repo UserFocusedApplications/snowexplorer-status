@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Copper Mountain",
     "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
@@ -20,9 +20,9 @@
     "license": "Copper Mountain's own lift and trail report"
   },
   "counts": {
-    "open": 20,
-    "closed": 4,
-    "unknown": 0,
+    "open": 22,
+    "closed": 1,
+    "unknown": 1,
     "total": 24
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "copper-mountain-2",
       "name": "Mountain Chief",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -53,7 +53,7 @@
     {
       "id": "copper-mountain-3",
       "name": "Blackjack",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "double"
@@ -61,7 +61,7 @@
     {
       "id": "copper-mountain-4",
       "name": "Three Bears",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -220,8 +220,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 116,
-    "closed": 54,
+    "open": 127,
+    "closed": 43,
     "unknown": 0,
     "total": 170
   },
@@ -685,7 +685,7 @@
       "id": "copper-mountain-p65",
       "name": "Carefree (L)",
       "kind": "more_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -741,7 +741,7 @@
       "id": "copper-mountain-p73",
       "name": "Scooter",
       "kind": "easiest",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1182,21 +1182,21 @@
       "id": "copper-mountain-p136",
       "name": "Rattler",
       "kind": "most_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p137",
       "name": "Alicante",
       "kind": "most_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p138",
       "name": "Colorado Boulevard",
       "kind": "more_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1259,7 +1259,7 @@
       "id": "copper-mountain-p147",
       "name": "Otto Bahn",
       "kind": "more_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1364,28 +1364,28 @@
       "id": "copper-mountain-p162",
       "name": "Denverite",
       "kind": "extreme_terrain",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p163",
       "name": "The Springs",
       "kind": "extreme_terrain",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p164",
       "name": "Ram's Run",
       "kind": "extreme_terrain",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p165",
       "name": "Buffalo Stampede",
       "kind": "extreme_terrain",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1413,7 +1413,7 @@
       "id": "copper-mountain-p169",
       "name": "Summit Stash",
       "kind": "most_difficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

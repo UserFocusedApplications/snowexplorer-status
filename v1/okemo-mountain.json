@@ -12,8 +12,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T09:13:52+00:00",
-  "validUntil": "2027-01-02T09:13:52+00:00",
+  "fetchedAt": "2026-12-26T13:26:16+00:00",
+  "validUntil": "2027-01-02T13:26:16+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,16 +21,16 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 3,
-    "closed": 16,
-    "unknown": 2,
+    "open": 6,
+    "closed": 12,
+    "unknown": 3,
     "total": 21
   },
   "lifts": [
     {
       "id": "okemo-mountain-0",
       "name": "Sachem Quad",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -110,7 +110,7 @@
     {
       "id": "okemo-mountain-10",
       "name": "Sunburst Six",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -118,7 +118,7 @@
     {
       "id": "okemo-mountain-11",
       "name": "Black Ridge Triple",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -142,7 +142,7 @@
     {
       "id": "okemo-mountain-14",
       "name": "Solitude Express Quad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -182,7 +182,7 @@
     {
       "id": "okemo-mountain-19",
       "name": "South Ridge Quad B",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 12,
-    "closed": 118,
+    "open": 16,
+    "closed": 114,
     "unknown": 0,
     "total": 130
   },
@@ -459,7 +459,7 @@
       "id": "okemo-mountain-p36",
       "name": "Lower Arrow",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -571,7 +571,7 @@
       "id": "okemo-mountain-p52",
       "name": "Link",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -886,7 +886,7 @@
       "id": "okemo-mountain-p97",
       "name": "Village Run",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -900,7 +900,7 @@
       "id": "okemo-mountain-p99",
       "name": "Express Lane",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

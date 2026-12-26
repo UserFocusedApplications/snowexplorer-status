@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-25",
+  "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-25T13:33:11+00:00",
-  "validUntil": "2027-01-01T13:33:11+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Shizukuishi Ski Resort",
     "url": "https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/",
@@ -20,8 +20,8 @@
     "license": "雫石スキー場 (princehotels.co.jp) — コースオープン・リフト運行状況"
   },
   "counts": {
-    "open": 0,
-    "closed": 6,
+    "open": 2,
+    "closed": 4,
     "unknown": 0,
     "total": 6
   },
@@ -29,7 +29,7 @@
     {
       "id": "shizukuishi-0",
       "name": "ロープウェー",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "shizukuishi-2",
       "name": "初級ロマンスリフト",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -76,9 +76,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 20,
-    "unknown": 0,
+    "open": 1,
+    "closed": 18,
+    "unknown": 1,
     "total": 20
   },
   "pistes": [
@@ -86,14 +86,14 @@
       "id": "shizukuishi-p0",
       "name": "ファミリーゲレンデ",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "shizukuishi-p1",
       "name": "クリスタルコース",
       "kind": "beginner",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -224,6 +224,6 @@
     }
   ],
   "snow": {
-    "mountainCm": 10
+    "mountainCm": 25
   }
 }
