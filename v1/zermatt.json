@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-26",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-26T13:26:08+00:00",
+  "validUntil": "2027-01-02T13:26:08+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,9 +20,9 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 34,
-    "closed": 0,
-    "unknown": 2,
+    "open": 33,
+    "closed": 3,
+    "unknown": 0,
     "total": 36
   },
   "lifts": [
@@ -92,14 +92,6 @@
     },
     {
       "id": "zermatt-8",
-      "name": "Findelbahn (Eja-Breitenboden)",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-9",
       "name": "Patrullarve",
       "status": "open",
       "reportedAt": null,
@@ -107,9 +99,17 @@
       "liftType": null
     },
     {
-      "id": "zermatt-10",
+      "id": "zermatt-9",
       "name": "Leisee-Shuttle",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-10",
+      "name": "Findelbahn (Eja-Breitenboden)",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "zermatt-20",
       "name": "Furggsattel Gletscherbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "zermatt-26",
       "name": "Gant - Hohtälli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -284,7 +284,7 @@
     },
     {
       "id": "zermatt-32",
-      "name": "Cretaz",
+      "name": "Bontadini",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -292,7 +292,7 @@
     },
     {
       "id": "zermatt-33",
-      "name": "Pancheron",
+      "name": "Cretaz",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -300,8 +300,8 @@
     },
     {
       "id": "zermatt-34",
-      "name": "Bontadini",
-      "status": "unknown",
+      "name": "Pancheron",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -309,7 +309,7 @@
     {
       "id": "zermatt-35",
       "name": "Gran Sometta",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
