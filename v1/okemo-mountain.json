@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:16+00:00",
-  "validUntil": "2027-01-02T13:26:16+00:00",
+  "fetchedAt": "2026-12-27T08:06:32+00:00",
+  "validUntil": "2027-01-03T08:06:32+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,9 +21,9 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 6,
+    "open": 0,
     "closed": 12,
-    "unknown": 3,
+    "unknown": 9,
     "total": 21
   },
   "lifts": [
@@ -38,7 +38,7 @@
     {
       "id": "okemo-mountain-1",
       "name": "F-10 Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -54,7 +54,7 @@
     {
       "id": "okemo-mountain-3",
       "name": "Snow Star Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -110,7 +110,7 @@
     {
       "id": "okemo-mountain-10",
       "name": "Sunburst Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -142,7 +142,7 @@
     {
       "id": "okemo-mountain-14",
       "name": "Solitude Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -174,7 +174,7 @@
     {
       "id": "okemo-mountain-18",
       "name": "South Ridge Quad A",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -182,7 +182,7 @@
     {
       "id": "okemo-mountain-19",
       "name": "South Ridge Quad B",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 16,
-    "closed": 114,
+    "open": 20,
+    "closed": 110,
     "unknown": 0,
     "total": 130
   },
@@ -207,7 +207,7 @@
       "id": "okemo-mountain-p0",
       "name": "Fairway",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -445,7 +445,7 @@
       "id": "okemo-mountain-p34",
       "name": "Green Link",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -543,7 +543,7 @@
       "id": "okemo-mountain-p48",
       "name": "Drop Off",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -872,7 +872,7 @@
       "id": "okemo-mountain-p95",
       "name": "Roundhouse Run",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1113,9 +1113,5 @@
       "status": "closed",
       "reportedAt": null
     }
-  ],
-  "snow": {
-    "newCm": 0,
-    "depthCm": 0
-  }
+  ]
 }
