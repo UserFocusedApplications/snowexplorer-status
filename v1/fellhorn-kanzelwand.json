@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T09:14:56+00:00",
-  "validUntil": "2027-01-03T09:14:56+00:00",
+  "fetchedAt": "2026-12-27T13:27:55+00:00",
+  "validUntil": "2027-01-03T13:27:55+00:00",
   "source": {
     "name": "Skigebiet Fellhorn/Kanzelwand",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,8 +21,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 12,
-    "closed": 2,
+    "open": 11,
+    "closed": 3,
     "unknown": 0,
     "total": 14
   },
@@ -61,14 +61,6 @@
     },
     {
       "id": "fellhorn-kanzelwand-4",
-      "name": "Scheidtobelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-5",
       "name": "Möserbahn",
       "status": "open",
       "reportedAt": null,
@@ -76,7 +68,7 @@
       "liftType": null
     },
     {
-      "id": "fellhorn-kanzelwand-6",
+      "id": "fellhorn-kanzelwand-5",
       "name": "Swisscord",
       "status": "open",
       "reportedAt": null,
@@ -84,8 +76,16 @@
       "liftType": null
     },
     {
-      "id": "fellhorn-kanzelwand-7",
+      "id": "fellhorn-kanzelwand-6",
       "name": "Fellhornbahn I",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-7",
+      "name": "Scheidtobelbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -345,6 +345,6 @@
     }
   ],
   "snow": {
-    "depthCm": 180
+    "depthCm": 189
   }
 }

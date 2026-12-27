@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T09:14:56+00:00",
-  "validUntil": "2027-01-03T09:14:56+00:00",
+  "fetchedAt": "2026-12-27T13:27:55+00:00",
+  "validUntil": "2027-01-03T13:27:55+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -28,6 +28,14 @@
   "lifts": [
     {
       "id": "la-molina-0",
+      "name": "TSC Fontcanaleta",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "boarding_chair_lift"
+    },
+    {
+      "id": "la-molina-1",
       "name": "TSC Pista Llarga",
       "status": "open",
       "reportedAt": null,
@@ -35,23 +43,23 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-1",
+      "id": "la-molina-2",
       "name": "TSC Trampolí",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
-      "id": "la-molina-2",
+      "id": "la-molina-3",
       "name": "TSC Torrent Negre",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
-      "id": "la-molina-3",
+      "id": "la-molina-4",
       "name": "TSC El Llac",
       "status": "closed",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-4",
+      "id": "la-molina-5",
       "name": "TS Roc Blanc",
       "status": "closed",
       "reportedAt": null,
@@ -67,44 +75,36 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-5",
-      "name": "TSC Fontcanaleta",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
       "id": "la-molina-6",
-      "name": "CT Pista Llarga - Jardí de Neu",
-      "status": "open",
+      "name": "CT Comabella",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Cinta transportadora"
     },
     {
       "id": "la-molina-7",
+      "name": "CT Pista Llarga - Jardí de Neu",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet_lift"
+    },
+    {
+      "id": "la-molina-8",
       "name": "CT Johan Cruyff",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
-      "id": "la-molina-8",
+      "id": "la-molina-9",
       "name": "CT Debutants",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "la-molina-9",
-      "name": "CT Comabella",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "la-molina-10",
@@ -128,7 +128,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-13",
@@ -136,7 +136,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-14",
@@ -144,7 +144,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-15",
@@ -152,13 +152,13 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecabina"
+      "liftType": "gondola_lift"
     }
   ],
   "pisteCounts": {
-    "open": 16,
-    "closed": 50,
-    "unknown": 1,
+    "open": 18,
+    "closed": 49,
+    "unknown": 0,
     "total": 67
   },
   "pistes": [
@@ -243,7 +243,7 @@
       "id": "la-molina-p11",
       "name": "Parc Infantil Pista Llarga",
       "kind": "Verda",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -509,7 +509,7 @@
       "id": "la-molina-p49",
       "name": "Els Plans",
       "kind": "Vermella",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
