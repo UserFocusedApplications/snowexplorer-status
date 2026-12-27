@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T08:06:42+00:00",
-  "validUntil": "2027-01-03T08:06:42+00:00",
+  "fetchedAt": "2026-12-27T09:14:56+00:00",
+  "validUntil": "2027-01-03T09:14:56+00:00",
   "source": {
     "name": "Meiringen - Hasliberg",
     "url": "https://api.siscontrol.ch/api/webreport/meiringen",
@@ -21,9 +21,9 @@
     "license": "Bergbahnen Meiringen - Hasliberg AG — SISControl-Webreport (meiringen-hasliberg.ch)"
   },
   "counts": {
-    "open": 14,
+    "open": 13,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 15
   },
   "lifts": [
@@ -54,7 +54,7 @@
     {
       "id": "meiringen-hasliberg-3",
       "name": "Sessellift Hääggen-Glogghüs",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -149,9 +149,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 15,
+    "open": 13,
     "closed": 8,
-    "unknown": 0,
+    "unknown": 2,
     "total": 23
   },
   "pistes": [
@@ -243,14 +243,14 @@
       "id": "meiringen-hasliberg-p12",
       "name": "Glogghüs",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p13",
       "name": "Fulenberg",
       "kind": "Rote Piste",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
