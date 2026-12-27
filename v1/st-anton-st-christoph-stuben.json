@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:08+00:00",
-  "validUntil": "2027-01-02T13:26:08+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "St. Anton/St. Christoph/Stuben",
     "url": "https://www.skiarlberg.at/de/st-anton/live-infos/anlagen",
@@ -28,11 +28,11 @@
   "lifts": [
     {
       "id": "st-anton-st-christoph-stuben-0",
-      "name": "Übungslift-Nasserein-Kinderpark",
+      "name": "Albonagratbahn",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Skilift"
+      "liftType": "2er-Sesselbahn"
     },
     {
       "id": "st-anton-st-christoph-stuben-1",
@@ -52,14 +52,6 @@
     },
     {
       "id": "st-anton-st-christoph-stuben-3",
-      "name": "Albonagratbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "2er-Sesselbahn"
-    },
-    {
-      "id": "st-anton-st-christoph-stuben-4",
       "name": "Angerlift",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +59,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "st-anton-st-christoph-stuben-5",
+      "id": "st-anton-st-christoph-stuben-4",
       "name": "Arlenmähderbahn",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +67,7 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-6",
+      "id": "st-anton-st-christoph-stuben-5",
       "name": "Fangbahn",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +75,7 @@
       "liftType": "4er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-7",
+      "id": "st-anton-st-christoph-stuben-6",
       "name": "Galzigbahn",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +83,7 @@
       "liftType": "Funitel"
     },
     {
-      "id": "st-anton-st-christoph-stuben-8",
+      "id": "st-anton-st-christoph-stuben-7",
       "name": "Gampbergbahn",
       "status": "open",
       "reportedAt": null,
@@ -99,7 +91,7 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-9",
+      "id": "st-anton-st-christoph-stuben-8",
       "name": "Gampenbahn",
       "status": "open",
       "reportedAt": null,
@@ -107,7 +99,7 @@
       "liftType": "4er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-10",
+      "id": "st-anton-st-christoph-stuben-9",
       "name": "Kapallbahn",
       "status": "open",
       "reportedAt": null,
@@ -115,7 +107,7 @@
       "liftType": "6er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-11",
+      "id": "st-anton-st-christoph-stuben-10",
       "name": "Kindlisfeldlift",
       "status": "open",
       "reportedAt": null,
@@ -123,7 +115,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "st-anton-st-christoph-stuben-12",
+      "id": "st-anton-st-christoph-stuben-11",
       "name": "Maassbahn",
       "status": "open",
       "reportedAt": null,
@@ -131,8 +123,16 @@
       "liftType": "2er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-13",
+      "id": "st-anton-st-christoph-stuben-12",
       "name": "Maienseelift I",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "st-anton-st-christoph-stuben-13",
+      "name": "Maienseelift II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -148,14 +148,6 @@
     },
     {
       "id": "st-anton-st-christoph-stuben-15",
-      "name": "Maienseelift II",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
-      "id": "st-anton-st-christoph-stuben-16",
       "name": "Mattunbahn",
       "status": "open",
       "reportedAt": null,
@@ -163,8 +155,16 @@
       "liftType": "4er-Sesselbahn"
     },
     {
-      "id": "st-anton-st-christoph-stuben-17",
+      "id": "st-anton-st-christoph-stuben-16",
       "name": "Muldenlift",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "st-anton-st-christoph-stuben-17",
+      "name": "Übungslift-Nasserein-Kinderpark",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -356,8 +356,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 68,
-    "closed": 13,
+    "open": 67,
+    "closed": 14,
     "unknown": 0,
     "total": 81
   },
@@ -770,147 +770,147 @@
     },
     {
       "id": "st-anton-st-christoph-stuben-p58",
-      "name": "Sonnleiten",
-      "kind": "mittel",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "st-anton-st-christoph-stuben-p59",
       "name": "Piste Angerlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p60",
+      "id": "st-anton-st-christoph-stuben-p59",
       "name": "Piste Walchlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p61",
+      "id": "st-anton-st-christoph-stuben-p60",
       "name": "Piste Rauzlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p62",
+      "id": "st-anton-st-christoph-stuben-p61",
       "name": "Piste Fun Slope",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p63",
+      "id": "st-anton-st-christoph-stuben-p62",
       "name": "Piste Kindlisfeldlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p64",
+      "id": "st-anton-st-christoph-stuben-p63",
       "name": "Piste Muldenlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p65",
+      "id": "st-anton-st-christoph-stuben-p64",
       "name": "Piste Nassereinlift",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p66",
+      "id": "st-anton-st-christoph-stuben-p65",
       "name": "Piste Übungslifte Gampen I + II",
       "kind": "leicht",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p67",
+      "id": "st-anton-st-christoph-stuben-p66",
       "name": "67 Bachseite",
       "kind": "Skiroute extrem",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p68",
+      "id": "st-anton-st-christoph-stuben-p67",
       "name": "Tobel",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p69",
+      "id": "st-anton-st-christoph-stuben-p68",
       "name": "Skiroute - Tobelroute",
       "kind": "Skiroute",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p70",
+      "id": "st-anton-st-christoph-stuben-p69",
       "name": "Stanton Speed",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p71",
+      "id": "st-anton-st-christoph-stuben-p70",
       "name": "Platti Standard",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p72",
+      "id": "st-anton-st-christoph-stuben-p71",
       "name": "Skiroute - Eisfall (nur während Rennen präpariert)",
       "kind": "Skiroute extrem",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p73",
+      "id": "st-anton-st-christoph-stuben-p72",
       "name": "Fang",
       "kind": "schwer",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p74",
+      "id": "st-anton-st-christoph-stuben-p73",
       "name": "Skiroute - Kapall",
       "kind": "Skiroute extrem",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p75",
+      "id": "st-anton-st-christoph-stuben-p74",
       "name": "Skiroute 101 - Pfannenköpfe",
       "kind": "Skiroute extrem",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p76",
+      "id": "st-anton-st-christoph-stuben-p75",
       "name": "Mittelstation - Rauz - Stuben",
       "kind": "leicht",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p77",
+      "id": "st-anton-st-christoph-stuben-p76",
       "name": "Mittelstation - Passage - Stuben",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "st-anton-st-christoph-stuben-p78",
+      "id": "st-anton-st-christoph-stuben-p77",
       "name": "Seelehang",
+      "kind": "mittel",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "st-anton-st-christoph-stuben-p78",
+      "name": "Sonnleiten",
       "kind": "mittel",
       "status": "closed",
       "reportedAt": null

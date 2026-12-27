@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:08+00:00",
-  "validUntil": "2027-01-02T13:26:08+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "Killington Resort",
     "url": "https://killington.com/lifts-and-trails-status",
@@ -20,16 +20,16 @@
     "license": "Killington Resort's own Lifts & Trails Status report"
   },
   "counts": {
-    "open": 9,
+    "open": 0,
     "closed": 6,
-    "unknown": 4,
+    "unknown": 13,
     "total": 19
   },
   "lifts": [
     {
       "id": "killington-resort-0",
       "name": "North Ridge Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -37,7 +37,7 @@
     {
       "id": "killington-resort-1",
       "name": "Learn To Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Carpet"
@@ -53,7 +53,7 @@
     {
       "id": "killington-resort-3",
       "name": "Snowshed Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -61,7 +61,7 @@
     {
       "id": "killington-resort-4",
       "name": "Progression Carpet I",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Carpet"
@@ -69,7 +69,7 @@
     {
       "id": "killington-resort-5",
       "name": "Ramshead Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -77,7 +77,7 @@
     {
       "id": "killington-resort-6",
       "name": "K-1 Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -133,7 +133,7 @@
     {
       "id": "killington-resort-13",
       "name": "Skyeship Express Gondola Stage 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -141,7 +141,7 @@
     {
       "id": "killington-resort-14",
       "name": "Superstar Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Six Person"
@@ -173,15 +173,15 @@
     {
       "id": "killington-resort-18",
       "name": "Snowdon Six Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Bubble"
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 133,
+    "open": 25,
+    "closed": 130,
     "unknown": 0,
     "total": 155
   },
@@ -442,7 +442,7 @@
       "id": "killington-resort-p36",
       "name": "Double Dipper - Upper",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -659,7 +659,7 @@
       "id": "killington-resort-p67",
       "name": "Bittersweet - Upper",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -715,7 +715,7 @@
       "id": "killington-resort-p75",
       "name": "Great Eastern - Upper",
       "kind": "green",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

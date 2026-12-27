@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:08+00:00",
-  "validUntil": "2027-01-02T13:26:08+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 29,
-    "closed": 2,
+    "open": 27,
+    "closed": 4,
     "unknown": 0,
     "total": 31
   },
@@ -128,10 +128,12 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet heute um 10:00 Uhr",
+      "plannedOpen": true
     },
     {
       "id": "laax-13",
@@ -160,10 +162,12 @@
     {
       "id": "laax-16",
       "name": "Fuorcla-Vorab",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Schlechte Sicht",
+      "plannedOpen": true
     },
     {
       "id": "laax-17",
@@ -279,8 +283,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 89,
-    "closed": 60,
+    "open": 86,
+    "closed": 63,
     "unknown": 0,
     "total": 149
   },
@@ -303,7 +307,7 @@
       "id": "laax-p2",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -443,14 +447,14 @@
       "id": "laax-p22",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p23",
       "name": "La Siala West",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

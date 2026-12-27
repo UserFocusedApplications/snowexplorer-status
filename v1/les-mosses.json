@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:08+00:00",
-  "validUntil": "2027-01-02T13:26:08+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "Les Mosses",
     "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=97",
@@ -20,9 +20,9 @@
     "license": "Infosnow-Bulletin Les Mosses (xid=97), publié via infosnow.ch / APG Montagne"
   },
   "counts": {
-    "open": 12,
+    "open": 11,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 1,
     "total": 14
   },
   "lifts": [
@@ -93,7 +93,7 @@
     {
       "id": "les-mosses-8",
       "name": "Pra Cornet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -140,9 +140,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 20,
-    "closed": 4,
-    "unknown": 0,
+    "open": 19,
+    "closed": 3,
+    "unknown": 2,
     "total": 24
   },
   "pistes": [
@@ -192,7 +192,7 @@
       "id": "les-mosses-p6",
       "name": "Praz-Cornet - Lécherette",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -262,7 +262,7 @@
       "id": "les-mosses-p16",
       "name": "La Lécherette-Baby",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -297,7 +297,7 @@
       "id": "les-mosses-p21",
       "name": "Praz-Cornet",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -316,7 +316,7 @@
     }
   ],
   "snow": {
-    "mountainCm": 80,
+    "mountainCm": 70,
     "newCm": 30
   }
 }

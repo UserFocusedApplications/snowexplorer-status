@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:08+00:00",
-  "validUntil": "2027-01-02T13:26:08+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "Hakuba Norikura Onsen",
     "url": "https://yukiyama-web.com/skiarea/226",
@@ -20,16 +20,16 @@
     "license": "Yukiyama (web-api.yukiyama.biz) own report"
   },
   "counts": {
-    "open": 1,
+    "open": 0,
     "closed": 3,
-    "unknown": 5,
+    "unknown": 6,
     "total": 9
   },
   "lifts": [
     {
       "id": "hakuba-norikura-0",
       "name": "アルプス第1ペアリフト",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "hakuba-norikura-2",
       "name": "アルプス第4ペアリフト",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "hakuba-norikura-3",
       "name": "アルプス第5高速ペアリフト",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "hakuba-norikura-4",
       "name": "アルプス第6高速ペアリフト",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "hakuba-norikura-7",
       "name": "アルプス第10ペアリフト",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,16 +93,16 @@
     {
       "id": "hakuba-norikura-8",
       "name": "アルプス第11ペアリフト山岳観光リフト",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 1,
+    "open": 5,
     "closed": 0,
-    "unknown": 14,
+    "unknown": 10,
     "total": 15
   },
   "pistes": [
@@ -145,21 +145,21 @@
       "id": "hakuba-norikura-p5",
       "name": "若栗林間コース",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hakuba-norikura-p6",
       "name": "ラビットコース",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "hakuba-norikura-p7",
       "name": "若栗中央ゲレンデ",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -208,7 +208,7 @@
       "id": "hakuba-norikura-p14",
       "name": "ちびっこ広場",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     }
   ]
