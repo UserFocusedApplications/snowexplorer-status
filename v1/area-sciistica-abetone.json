@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T08:05:58+00:00",
-  "validUntil": "2027-01-02T08:05:58+00:00",
+  "fetchedAt": "2026-12-27T08:06:42+00:00",
+  "validUntil": "2027-01-03T08:06:42+00:00",
   "source": {
     "name": "Abetone – Val di Luce",
     "url": "https://multipassabetone.it/stato-impianti",
@@ -21,14 +21,14 @@
   },
   "counts": {
     "open": 7,
-    "closed": 7,
+    "closed": 6,
     "unknown": 0,
-    "total": 14
+    "total": 13
   },
   "lifts": [
     {
       "id": "area-sciistica-abetone-0",
-      "name": "Seggiovia campo scuola Abetone",
+      "name": "Abetone - Selletta (Buca della Terra)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "area-sciistica-abetone-1",
-      "name": "Campo Tennis",
+      "name": "Seggiovia campo scuola Abetone",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,6 +44,14 @@
     },
     {
       "id": "area-sciistica-abetone-2",
+      "name": "Campo Tennis",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia"
+    },
+    {
+      "id": "area-sciistica-abetone-3",
       "name": "Campo Scuola Ovovia",
       "status": "open",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": "Tapis Roulant"
     },
     {
-      "id": "area-sciistica-abetone-3",
+      "id": "area-sciistica-abetone-4",
       "name": "Casa Cantoniera - Monte Gomito",
       "status": "open",
       "reportedAt": null,
@@ -59,7 +67,7 @@
       "liftType": "Telecabina"
     },
     {
-      "id": "area-sciistica-abetone-4",
+      "id": "area-sciistica-abetone-5",
       "name": "Ca' del Cucco - Pulicchio",
       "status": "open",
       "reportedAt": null,
@@ -67,16 +75,8 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "area-sciistica-abetone-5",
-      "name": "Val di Luce - Monte Gomito",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia"
-    },
-    {
       "id": "area-sciistica-abetone-6",
-      "name": "Passo d'Annibale",
+      "name": "Val di Luce - Monte Gomito",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -100,14 +100,6 @@
     },
     {
       "id": "area-sciistica-abetone-9",
-      "name": "Abetone - Selletta (Buca della Terra)",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Seggiovia"
-    },
-    {
-      "id": "area-sciistica-abetone-10",
       "name": "Villa Imperatori - Selletta",
       "status": "closed",
       "reportedAt": null,
@@ -115,7 +107,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "area-sciistica-abetone-11",
+      "id": "area-sciistica-abetone-10",
       "name": "Monte Gomito",
       "status": "closed",
       "reportedAt": null,
@@ -123,7 +115,7 @@
       "liftType": "Sciovia"
     },
     {
-      "id": "area-sciistica-abetone-12",
+      "id": "area-sciistica-abetone-11",
       "name": "Sciovia Zeno 3",
       "status": "closed",
       "reportedAt": null,
@@ -131,7 +123,7 @@
       "liftType": "Sciovia"
     },
     {
-      "id": "area-sciistica-abetone-13",
+      "id": "area-sciistica-abetone-12",
       "name": "Tre Potenze",
       "status": "closed",
       "reportedAt": null,
@@ -141,56 +133,56 @@
   ],
   "pisteCounts": {
     "open": 7,
-    "closed": 14,
+    "closed": 13,
     "unknown": 0,
-    "total": 21
+    "total": 20
   },
   "pistes": [
     {
       "id": "area-sciistica-abetone-p0",
-      "name": "Campo Scuola Giulio Ferrari",
+      "name": "Selletta",
       "kind": "azzurra",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p1",
-      "name": "Campo scuola Abetone",
+      "name": "Campo Scuola Giulio Ferrari",
       "kind": "azzurra",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p2",
-      "name": "Campo scuola Ovovia",
+      "name": "Campo scuola Abetone",
       "kind": "azzurra",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p3",
+      "name": "Campo scuola Ovovia",
+      "kind": "azzurra",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "area-sciistica-abetone-p4",
       "name": "Zeno 3",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p4",
+      "id": "area-sciistica-abetone-p5",
       "name": "Stadio Slalom",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p5",
-      "name": "Raccordo Pulicchio-Zeno3",
-      "kind": "rossa",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
       "id": "area-sciistica-abetone-p6",
-      "name": "Celina Seghi",
+      "name": "Raccordo Pulicchio-Zeno3",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
@@ -204,90 +196,83 @@
     },
     {
       "id": "area-sciistica-abetone-p8",
-      "name": "Selletta",
-      "kind": "azzurra",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "area-sciistica-abetone-p9",
       "name": "Riva",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p10",
+      "id": "area-sciistica-abetone-p9",
       "name": "Stucchi",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p11",
+      "id": "area-sciistica-abetone-p10",
       "name": "Pista del Lago",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p12",
+      "id": "area-sciistica-abetone-p11",
       "name": "Monte Gomito 1",
       "kind": "azzurra",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p13",
+      "id": "area-sciistica-abetone-p12",
       "name": "Monte Gomito 2",
       "kind": "azzurra",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p14",
+      "id": "area-sciistica-abetone-p13",
       "name": "Zeno 1",
       "kind": "nera",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p15",
+      "id": "area-sciistica-abetone-p14",
       "name": "Zeno 2",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p16",
+      "id": "area-sciistica-abetone-p15",
       "name": "Variante Zeno 3-Zeno2",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p17",
+      "id": "area-sciistica-abetone-p16",
       "name": "Coppi 1",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p18",
+      "id": "area-sciistica-abetone-p17",
       "name": "Coppi 2",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p19",
+      "id": "area-sciistica-abetone-p18",
       "name": "Farinati",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "area-sciistica-abetone-p20",
+      "id": "area-sciistica-abetone-p19",
       "name": "Tre Potenze",
       "kind": "rossa",
       "status": "closed",
