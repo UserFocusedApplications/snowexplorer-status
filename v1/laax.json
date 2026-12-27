@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T08:06:42+00:00",
-  "validUntil": "2027-01-03T08:06:42+00:00",
+  "fetchedAt": "2026-12-27T09:14:56+00:00",
+  "validUntil": "2027-01-03T09:14:56+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,9 +21,9 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 27,
-    "closed": 4,
-    "unknown": 0,
+    "open": 25,
+    "closed": 5,
+    "unknown": 1,
     "total": 31
   },
   "lifts": [
@@ -38,10 +38,12 @@
     {
       "id": "laax-1",
       "name": "Sogn Martin - La Siala",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-2",
@@ -128,12 +130,11 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Öffnet heute um 10:00 Uhr",
-      "plannedOpen": true
+      "statusNote": "Nicht in Betrieb"
     },
     {
       "id": "laax-13",
@@ -260,10 +261,12 @@
     {
       "id": "laax-28",
       "name": "FlemX Segnes - Cassons",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Nur noch Talfahrten",
+      "plannedOpen": true
     },
     {
       "id": "laax-29",
@@ -283,8 +286,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 86,
-    "closed": 63,
+    "open": 83,
+    "closed": 66,
     "unknown": 0,
     "total": 149
   },
@@ -776,14 +779,14 @@
       "id": "laax-p69",
       "name": "Vivorak",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p70",
       "name": "Uno",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1021,7 +1024,7 @@
       "id": "laax-p104",
       "name": "Ofen",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
