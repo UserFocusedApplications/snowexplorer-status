@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-27",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T09:14:54+00:00",
-  "validUntil": "2027-01-03T09:14:54+00:00",
+  "fetchedAt": "2026-12-27T13:28:14+00:00",
+  "validUntil": "2027-01-03T13:28:14+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 3,
     "closed": 3,
-    "unknown": 9,
+    "unknown": 6,
     "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "stowe-mountain-resort-2",
       "name": "Sunrise",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -124,8 +124,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 18,
-    "closed": 112,
+    "open": 22,
+    "closed": 108,
     "unknown": 0,
     "total": 130
   },
@@ -428,7 +428,7 @@
       "id": "stowe-mountain-resort-p42",
       "name": "Centerline",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -666,7 +666,7 @@
       "id": "stowe-mountain-resort-p76",
       "name": "Lower Perry Merrill",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -680,7 +680,7 @@
       "id": "stowe-mountain-resort-p78",
       "name": "Perry Merrill",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -701,7 +701,7 @@
       "id": "stowe-mountain-resort-p81",
       "name": "Upper Perry Merrill",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -953,7 +953,7 @@
       "id": "stowe-mountain-resort-p117",
       "name": "West Slope",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1030,7 +1030,7 @@
       "id": "stowe-mountain-resort-p128",
       "name": "Midway Hike Terrain Park",
       "kind": "terrainpark",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1042,7 +1042,7 @@
     }
   ],
   "snow": {
-    "newCm": 2,
+    "newCm": 0,
     "depthCm": 30
   }
 }
