@@ -12,8 +12,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T09:37:14+00:00",
-  "validUntil": "2027-01-04T09:37:14+00:00",
+  "fetchedAt": "2026-12-28T13:45:08+00:00",
+  "validUntil": "2027-01-04T13:45:08+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,16 +21,16 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 11,
+    "open": 8,
     "closed": 10,
-    "unknown": 0,
+    "unknown": 3,
     "total": 21
   },
   "lifts": [
     {
       "id": "okemo-mountain-0",
       "name": "Sachem Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -102,7 +102,7 @@
     {
       "id": "okemo-mountain-9",
       "name": "Evergreen Summit Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -118,7 +118,7 @@
     {
       "id": "okemo-mountain-11",
       "name": "Black Ridge Triple",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 28,
-    "closed": 102,
+    "open": 29,
+    "closed": 101,
     "unknown": 0,
     "total": 130
   },
@@ -774,7 +774,7 @@
       "id": "okemo-mountain-p81",
       "name": "Turkey Shoot",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
