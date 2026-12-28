@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 20,
-    "closed": 11,
+    "open": 14,
+    "closed": 17,
     "unknown": 0,
     "total": 31
   },
@@ -30,10 +30,12 @@
     {
       "id": "laax-0",
       "name": "Crap Sogn Gion - Crap Masegn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-1",
@@ -42,7 +44,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Starker Wind und schlechte Sicht"
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-2",
@@ -51,7 +53,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Geschlossen"
+      "statusNote": "Öffnet Mittwoch um 09:15 Uhr"
     },
     {
       "id": "laax-3",
@@ -64,10 +66,12 @@
     {
       "id": "laax-4",
       "name": "Arena Express Scansinas - Nagens",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-5",
@@ -88,10 +92,12 @@
     {
       "id": "laax-7",
       "name": "Arena Express Plaun - Scansinas",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-8",
@@ -117,7 +123,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Starker Wind"
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-11",
@@ -131,10 +137,12 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet heute um 10:00 Uhr",
+      "plannedOpen": true
     },
     {
       "id": "laax-13",
@@ -167,7 +175,7 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Schlechte Sicht und starker Wind"
+      "statusNote": "schlechte Sicht und stürmischem Wind"
     },
     {
       "id": "laax-17",
@@ -176,7 +184,8 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "starker Wind"
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-18",
@@ -218,15 +227,17 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Öffnet morgen um 09:00 Uhr"
+      "statusNote": "starker Wind"
     },
     {
       "id": "laax-23",
       "name": "Ils Plauns I",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-24",
@@ -239,19 +250,20 @@
     {
       "id": "laax-25",
       "name": "FlemXpress Segnes - Nagens Sura",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "lift"
-    },
-    {
-      "id": "laax-26",
-      "name": "Mughels",
       "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Geschlossen"
+      "statusNote": "starker Wind",
+      "plannedOpen": true
+    },
+    {
+      "id": "laax-26",
+      "name": "Mughels",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "lift"
     },
     {
       "id": "laax-27",
@@ -268,15 +280,18 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "Nur noch Talfahrten"
+      "statusNote": "starker Wind und schlechte Sicht",
+      "plannedOpen": true
     },
     {
       "id": "laax-29",
       "name": "Ils Plauns II",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-30",
@@ -288,8 +303,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 55,
-    "closed": 94,
+    "open": 84,
+    "closed": 65,
     "unknown": 0,
     "total": 149
   },
@@ -312,14 +327,14 @@
       "id": "laax-p2",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p3",
       "name": "Vorab - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -354,7 +369,7 @@
       "id": "laax-p8",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -368,14 +383,14 @@
       "id": "laax-p10",
       "name": "Vorab - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p11",
       "name": "Verbindung Vorab - Scansinas",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -452,14 +467,14 @@
       "id": "laax-p22",
       "name": "La Siala - Vorab",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p23",
       "name": "La Siala West",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -529,14 +544,14 @@
       "id": "laax-p33",
       "name": "Mutta Rodunda - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p34",
       "name": "Verbindung Vorab - Scansinas",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -557,7 +572,7 @@
       "id": "laax-p37",
       "name": "La Siala - Nagens/Segnes",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -599,7 +614,7 @@
       "id": "laax-p43",
       "name": "Nagens - Sogn Martin/Plaun",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -613,35 +628,35 @@
       "id": "laax-p45",
       "name": "Mutta Rodunda - Nagens",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p46",
       "name": "Nagens - Plaun",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p47",
       "name": "Mutta Rodunda - Nagens Sura",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p48",
       "name": "Vorab - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p49",
       "name": "Mutta Rodunda - Nagens Sura",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -662,7 +677,7 @@
       "id": "laax-p52",
       "name": "Vorab - Fuorcla",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -718,7 +733,7 @@
       "id": "laax-p60",
       "name": "Sogn Martin - Plaun",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -732,7 +747,7 @@
       "id": "laax-p62",
       "name": "Mutta Rodunda - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -753,7 +768,7 @@
       "id": "laax-p65",
       "name": "Mutta Rodunda - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -865,7 +880,7 @@
       "id": "laax-p81",
       "name": "Mutta Rodunda - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -886,7 +901,7 @@
       "id": "laax-p84",
       "name": "Vorab - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -921,7 +936,7 @@
       "id": "laax-p89",
       "name": "Nagens - Sogn Martin/Plaun",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -942,7 +957,7 @@
       "id": "laax-p92",
       "name": "Vorab - Fuorcla",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1166,7 +1181,7 @@
       "id": "laax-p124",
       "name": "Mutta Rodunda - Segnes",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1201,14 +1216,14 @@
       "id": "laax-p129",
       "name": "Sogn Martin - Plaun",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p130",
       "name": "Verbindung Vorab - Scansinas",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1264,7 +1279,7 @@
       "id": "laax-p138",
       "name": "La Siala West",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1313,14 +1328,14 @@
       "id": "laax-p145",
       "name": "La Siala - Mutta Rodunda",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "laax-p146",
       "name": "Sogn Martin - Plaun",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1334,7 +1349,7 @@
       "id": "laax-p148",
       "name": "Mutta Rodunda - Nagens Sura",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

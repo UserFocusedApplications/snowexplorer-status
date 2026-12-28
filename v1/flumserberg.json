@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Flumserberg",
     "url": "https://www.flumserberg.ch/de/informationen/Geoeffnete-Anlagen/Winter",
@@ -21,9 +21,9 @@
     "license": "Live-Anlagenstatus der Bergbahnen Flumserberg AG"
   },
   "counts": {
-    "open": 16,
+    "open": 15,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 17
   },
   "lifts": [
@@ -126,7 +126,7 @@
     {
       "id": "flumserberg-12",
       "name": "Twärchamm",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "4er-Sessellift"
@@ -558,8 +558,8 @@
     }
   ],
   "snow": {
-    "valleyCm": 45,
-    "mountainCm": 80,
-    "newCm": 0
+    "valleyCm": 40,
+    "mountainCm": 75,
+    "newCm": 5
   }
 }

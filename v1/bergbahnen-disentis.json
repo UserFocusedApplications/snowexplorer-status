@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Bergbahnen Disentis",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/disentis",
@@ -21,14 +21,22 @@
     "license": "A+S+D Live Dashboard (ASDM AG / Andermatt-Sedrun Sport AG)"
   },
   "counts": {
-    "open": 10,
-    "closed": 2,
-    "unknown": 0,
+    "open": 9,
+    "closed": 1,
+    "unknown": 2,
     "total": 12
   },
   "lifts": [
     {
       "id": "bergbahnen-disentis-0",
+      "name": "Disentis-Caischavedra",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Pendelbahn"
+    },
+    {
+      "id": "bergbahnen-disentis-1",
       "name": "Caischavedra Förderband",
       "status": "open",
       "reportedAt": null,
@@ -36,20 +44,12 @@
       "liftType": "Förderband"
     },
     {
-      "id": "bergbahnen-disentis-1",
+      "id": "bergbahnen-disentis-2",
       "name": "Skischullift und Snowly Kinderland",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Kinderlift"
-    },
-    {
-      "id": "bergbahnen-disentis-2",
-      "name": "Disentis-Caischavedra",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Pendelbahn"
     },
     {
       "id": "bergbahnen-disentis-3",
@@ -61,22 +61,6 @@
     },
     {
       "id": "bergbahnen-disentis-4",
-      "name": "Gendusas-Lai Alv",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Sesselbahn 4er"
-    },
-    {
-      "id": "bergbahnen-disentis-5",
-      "name": "Lai Alv - Péz Ault",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
-      "id": "bergbahnen-disentis-6",
       "name": "Palius",
       "status": "open",
       "reportedAt": null,
@@ -84,7 +68,7 @@
       "liftType": "Skilift"
     },
     {
-      "id": "bergbahnen-disentis-7",
+      "id": "bergbahnen-disentis-5",
       "name": "Ponylift",
       "status": "open",
       "reportedAt": null,
@@ -92,7 +76,31 @@
       "liftType": "Skilift"
     },
     {
+      "id": "bergbahnen-disentis-6",
+      "name": "Gendusas-Lai Alv",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Sesselbahn 4er"
+    },
+    {
+      "id": "bergbahnen-disentis-7",
+      "name": "Lai Alv - Péz Ault",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
       "id": "bergbahnen-disentis-8",
+      "name": "Gendusas-Dadens",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Skilift"
+    },
+    {
+      "id": "bergbahnen-disentis-9",
       "name": "Salins - Cuolm da Vi",
       "status": "open",
       "reportedAt": null,
@@ -100,16 +108,8 @@
       "liftType": "Pendelbahn"
     },
     {
-      "id": "bergbahnen-disentis-9",
-      "name": "Skilift Cuolm da Vi",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Skilift"
-    },
-    {
       "id": "bergbahnen-disentis-10",
-      "name": "Gendusas-Dadens",
+      "name": "Skilift Cuolm da Vi",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -118,15 +118,15 @@
     {
       "id": "bergbahnen-disentis-11",
       "name": "Parlets",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
     }
   ],
   "pisteCounts": {
-    "open": 7,
-    "closed": 13,
+    "open": 8,
+    "closed": 12,
     "unknown": 0,
     "total": 20
   },
@@ -184,7 +184,7 @@
       "id": "bergbahnen-disentis-p7",
       "name": "150 Parlets",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -203,29 +203,29 @@
     },
     {
       "id": "bergbahnen-disentis-p10",
-      "name": "100 La Val - Talabfahrt (Abschnitt Caischavedra bis Plaun Menisch)",
-      "kind": "Schwarze Piste",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "bergbahnen-disentis-p11",
       "name": "101 La Val - Talabfahrt (Abschnitt Plaun Menisch - S. Catrina)",
       "kind": "Schwarze Piste",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "bergbahnen-disentis-p12",
+      "id": "bergbahnen-disentis-p11",
       "name": "104 Pardi/Acletta - Talabfahrt (Variante Pardi bis Acletta)",
       "kind": "Gelbe Freeride-Piste",
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "bergbahnen-disentis-p13",
+      "id": "bergbahnen-disentis-p12",
       "name": "Val Segnas",
       "kind": "Blaue Piste",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "bergbahnen-disentis-p13",
+      "name": "100 La Val - Talabfahrt (Abschnitt Caischavedra bis Plaun Menisch)",
+      "kind": "Schwarze Piste",
       "status": "closed",
       "reportedAt": null
     },
@@ -273,7 +273,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
-    "depthCm": 0
+    "newCm": 2,
+    "depthCm": 2
   }
 }

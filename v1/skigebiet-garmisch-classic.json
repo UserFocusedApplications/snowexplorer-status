@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Skigebiet Garmisch-Classic",
     "url": "https://zugspitze.de/de/Service-Informationen/Anlagen",
@@ -21,8 +21,8 @@
     "license": "Anlagen- und Pistenstatus der Bayerischen Zugspitzbahn Bergbahn AG (zugspitze.de)"
   },
   "counts": {
-    "open": 12,
-    "closed": 4,
+    "open": 10,
+    "closed": 6,
     "unknown": 0,
     "total": 16
   },
@@ -30,7 +30,7 @@
     {
       "id": "skigebiet-garmisch-classic-0",
       "name": "Alpspitzbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -38,7 +38,7 @@
     {
       "id": "skigebiet-garmisch-classic-1",
       "name": "Hochalmbahn",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,8 +157,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 15,
-    "closed": 9,
+    "open": 16,
+    "closed": 8,
     "unknown": 0,
     "total": 24
   },
@@ -237,7 +237,7 @@
       "id": "skigebiet-garmisch-classic-p10",
       "name": "Bayernhaus-Abfahrt",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -334,6 +334,6 @@
   ],
   "snow": {
     "valleyCm": 0,
-    "mountainCm": 156
+    "mountainCm": 155
   }
 }
