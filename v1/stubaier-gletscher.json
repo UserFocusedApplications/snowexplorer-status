@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Stubaier Gletscher",
     "url": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
@@ -20,16 +20,16 @@
     "license": "Stubaier Gletscher Bergbahnen — eigene Statusseite (Geöffnete Anlagen)"
   },
   "counts": {
-    "open": 16,
-    "closed": 7,
-    "unknown": 0,
+    "open": 14,
+    "closed": 6,
+    "unknown": 3,
     "total": 23
   },
   "lifts": [
     {
       "id": "stubaier-gletscher-0",
       "name": "Eisgratbahn 1",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "stubaier-gletscher-4",
       "name": "Schaufeljochbahn",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "stubaier-gletscher-10",
       "name": "Doppelsesselbahn Pfaffengrat",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "stubaier-gletscher-11",
       "name": "Doppelsesselbahn Wildspitz",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "stubaier-gletscher-15",
       "name": "Schlepplift Daunferner I",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -157,7 +157,7 @@
     {
       "id": "stubaier-gletscher-16",
       "name": "Schlepplift Daunferner II",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -212,8 +212,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 22,
-    "closed": 7,
+    "open": 23,
+    "closed": 6,
     "unknown": 0,
     "total": 29
   },
@@ -397,7 +397,7 @@
       "id": "stubaier-gletscher-p25",
       "name": "Daunfernerschuss",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -424,6 +424,6 @@
   ],
   "snow": {
     "mountainCm": 60,
-    "newCm": 60
+    "newCm": 0
   }
 }

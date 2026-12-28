@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-27",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-27T13:27:55+00:00",
-  "validUntil": "2027-01-03T13:27:55+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Skigebiet Nebelhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,8 +21,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 7,
-    "closed": 0,
+    "open": 6,
+    "closed": 1,
     "unknown": 0,
     "total": 7
   },
@@ -45,14 +45,6 @@
     },
     {
       "id": "skigebiet-nebelhorn-2",
-      "name": "Nebelhorn Gipfelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-3",
       "name": "Koblat",
       "status": "open",
       "reportedAt": null,
@@ -60,7 +52,7 @@
       "liftType": null
     },
     {
-      "id": "skigebiet-nebelhorn-4",
+      "id": "skigebiet-nebelhorn-3",
       "name": "Sonngehren",
       "status": "open",
       "reportedAt": null,
@@ -68,7 +60,7 @@
       "liftType": null
     },
     {
-      "id": "skigebiet-nebelhorn-5",
+      "id": "skigebiet-nebelhorn-4",
       "name": "Förderband Rodelpark",
       "status": "open",
       "reportedAt": null,
@@ -76,9 +68,17 @@
       "liftType": null
     },
     {
-      "id": "skigebiet-nebelhorn-6",
+      "id": "skigebiet-nebelhorn-5",
       "name": "Seealp-Lift",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-6",
+      "name": "Nebelhorn Gipfelbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -177,6 +177,6 @@
     }
   ],
   "snow": {
-    "depthCm": 190
+    "depthCm": 187
   }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-21",
+  "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-21T13:41:37+00:00",
-  "validUntil": "2026-12-28T13:41:37+00:00",
+  "fetchedAt": "2026-12-28T08:36:41+00:00",
+  "validUntil": "2027-01-04T08:36:41+00:00",
   "source": {
     "name": "Snowbird",
     "url": "https://api.snowbird.com/api/v1/dor/agent-friendly/lifts",
@@ -20,9 +20,9 @@
     "license": "Resort's own lift and trail report"
   },
   "counts": {
-    "open": 0,
-    "closed": 2,
-    "unknown": 12,
+    "open": 1,
+    "closed": 0,
+    "unknown": 13,
     "total": 14
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "snowbird-3",
       "name": "Chickadee Lift",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "snowbird-12",
       "name": "Baby Thunder",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,15 +133,15 @@
     {
       "id": "snowbird-13",
       "name": "Baby Thunder Conveyor",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 146,
-    "closed": 53,
+    "open": 170,
+    "closed": 29,
     "unknown": 0,
     "total": 199
   },
@@ -164,7 +164,7 @@
       "id": "snowbird-p2",
       "name": "Alice Avenue",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -451,7 +451,7 @@
       "id": "snowbird-p43",
       "name": "Bluebell",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -465,21 +465,21 @@
       "id": "snowbird-p45",
       "name": "Tiny Tiger",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p46",
       "name": "Lazy Susan",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p47",
       "name": "Mini Miners' Camp",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -493,21 +493,21 @@
       "id": "snowbird-p49",
       "name": "West 2nd Short",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p50",
       "name": "Easy Street",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p51",
       "name": "Thunder Junction",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -591,63 +591,63 @@
       "id": "snowbird-p63",
       "name": "Low Saddle",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p64",
       "name": "Exit Gully",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p65",
       "name": "High Saddle",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p66",
       "name": "Mushroom Land",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p67",
       "name": "White Rabbit",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p68",
       "name": "Defiance Ledge",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p69",
       "name": "Figure 8 Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p70",
       "name": "Thunder Alley",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p71",
       "name": "Temptation Chutes",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -661,14 +661,14 @@
       "id": "snowbird-p73",
       "name": "Upper Tiger Tail",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p74",
       "name": "Middle Tiger Tail",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -689,7 +689,7 @@
       "id": "snowbird-p77",
       "name": "Red Lens Line",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -703,7 +703,7 @@
       "id": "snowbird-p79",
       "name": "Thunder Bowl",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -864,14 +864,14 @@
       "id": "snowbird-p102",
       "name": "Get Serious Chutes",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "snowbird-p103",
       "name": "Jones Avenue",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1536,7 +1536,7 @@
       "id": "snowbird-p198",
       "name": "The Fin",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]
