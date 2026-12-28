@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T08:36:41+00:00",
-  "validUntil": "2027-01-04T08:36:41+00:00",
+  "fetchedAt": "2026-12-28T09:37:21+00:00",
+  "validUntil": "2027-01-04T09:37:21+00:00",
   "source": {
     "name": "Titlis Bergbahnen",
     "url": "https://export.siscontrol.ch/sismedia/json/EFCA0DF3-C1FC-4932-9F8F-B1911C5DBAD7",
@@ -20,10 +20,10 @@
     "license": "Titlis Bergbahnen AG — Live-Status, SisControl/SisMedia-Export der Betreiber-Website"
   },
   "counts": {
-    "open": 11,
-    "closed": 1,
-    "unknown": 6,
-    "total": 18
+    "open": 13,
+    "closed": 2,
+    "unknown": 4,
+    "total": 19
   },
   "lifts": [
     {
@@ -101,7 +101,7 @@
     {
       "id": "skipisten-titlis-bergbahnen-9",
       "name": "TITLIS Xpress Trübsee – Stand",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,13 +149,21 @@
     {
       "id": "skipisten-titlis-bergbahnen-15",
       "name": "Luftseilbahn Titlis-Rotair",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-16",
+      "name": "Trübsee – Stand",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skipisten-titlis-bergbahnen-17",
       "name": "Sessellift Ice Flyer",
       "status": "unknown",
       "reportedAt": null,
@@ -163,7 +171,7 @@
       "liftType": null
     },
     {
-      "id": "skipisten-titlis-bergbahnen-17",
+      "id": "skipisten-titlis-bergbahnen-18",
       "name": "TITLIS Connect Stand – Titlis",
       "status": "unknown",
       "reportedAt": null,
@@ -172,9 +180,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 7,
+    "open": 20,
     "closed": 6,
-    "unknown": 13,
+    "unknown": 0,
     "total": 26
   },
   "pistes": [
@@ -182,35 +190,35 @@
       "id": "skipisten-titlis-bergbahnen-p0",
       "name": "1 Gletscher",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p1",
       "name": "1a Ice Flyer",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p2",
       "name": "1 Marco-Odermatt-Piste Rotegg",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p3",
       "name": "2 Stand - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p4",
       "name": "2b Rindertitlis - Trübsee",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -280,28 +288,28 @@
       "id": "skipisten-titlis-bergbahnen-p14",
       "name": "3a Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p15",
       "name": "3b Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p16",
       "name": "4a Erika Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p17",
       "name": "4b Erika Laubersgrat - Rindertitlis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -336,28 +344,28 @@
       "id": "skipisten-titlis-bergbahnen-p22",
       "name": "2 Laubersgrat - Stand",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p23",
       "name": "1c Galti",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p24",
       "name": "2 Stand - Rindertitlis (Zubringer)",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "skipisten-titlis-bergbahnen-p25",
       "name": "Stand",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     }
   ]
