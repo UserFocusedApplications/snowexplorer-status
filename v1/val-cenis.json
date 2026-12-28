@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T09:37:21+00:00",
-  "validUntil": "2027-01-04T09:37:21+00:00",
+  "fetchedAt": "2026-12-28T13:45:04+00:00",
+  "validUntil": "2027-01-04T13:45:04+00:00",
   "source": {
     "name": "Val Cenis",
     "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 25,
-    "closed": 2,
-    "unknown": 1,
+    "closed": 1,
+    "unknown": 2,
     "total": 28
   },
   "lifts": [
     {
       "id": "val-cenis-0",
       "name": "Arcellins",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "val-cenis-1",
       "name": "Met",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -252,8 +252,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 50,
-    "closed": 17,
+    "open": 52,
+    "closed": 15,
     "unknown": 0,
     "total": 67
   },
@@ -409,7 +409,7 @@
       "id": "val-cenis-p21",
       "name": "Met",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -584,7 +584,7 @@
       "id": "val-cenis-p46",
       "name": "Vers le Mont Cenis",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-28",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T09:37:21+00:00",
-  "validUntil": "2027-01-04T09:37:21+00:00",
+  "fetchedAt": "2026-12-28T13:45:04+00:00",
+  "validUntil": "2027-01-04T13:45:04+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 23,
-    "closed": 0,
-    "unknown": 13,
+    "closed": 10,
+    "unknown": 3,
     "total": 36
   },
   "lifts": [
@@ -52,22 +52,6 @@
     },
     {
       "id": "zermatt-3",
-      "name": "Tuftern - Tufternkumme",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-4",
-      "name": "Tufternkumme - Rothorn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-5",
       "name": "Hublot-Express (Gant - Blauherd)",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +59,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-6",
+      "id": "zermatt-4",
       "name": "Eisfluh",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +67,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-7",
+      "id": "zermatt-5",
       "name": "Findelbahn (Eja-Sunnegga)",
       "status": "open",
       "reportedAt": null,
@@ -91,15 +75,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-8",
-      "name": "Findelbahn (Eja-Breitenboden)",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-9",
+      "id": "zermatt-6",
       "name": "Patrullarve",
       "status": "open",
       "reportedAt": null,
@@ -107,9 +83,33 @@
       "liftType": null
     },
     {
-      "id": "zermatt-10",
+      "id": "zermatt-7",
       "name": "Leisee-Shuttle",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-8",
+      "name": "Tuftern - Tufternkumme",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-9",
+      "name": "Tufternkumme - Rothorn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-10",
+      "name": "Findelbahn (Eja-Breitenboden)",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -124,7 +124,7 @@
     },
     {
       "id": "zermatt-12",
-      "name": "Furi - Riffelberg",
+      "name": "Furi - Schwarzsee",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -132,7 +132,7 @@
     },
     {
       "id": "zermatt-13",
-      "name": "Matterhorn Glacier Ride I",
+      "name": "Schwarzsee - Furgg",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -140,40 +140,40 @@
     },
     {
       "id": "zermatt-14",
-      "name": "Furi - Schwarzsee",
-      "status": "unknown",
+      "name": "Furgg - Trockener Steg",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-15",
-      "name": "Schwarzsee - Furgg",
-      "status": "unknown",
+      "name": "Furi - Riffelberg",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-16",
-      "name": "Furgg - Trockener Steg",
-      "status": "unknown",
+      "name": "Matterhorn Glacier Ride I",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-17",
-      "name": "Matterhorn Glacier Ride II",
-      "status": "unknown",
+      "name": "Furgg - Sandiger Boden",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-18",
-      "name": "Furgg - Sandiger Boden",
-      "status": "unknown",
+      "name": "Matterhorn Glacier Ride II",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "zermatt-19",
       "name": "Hirli",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "zermatt-20",
       "name": "Furggsattel Gletscherbahn",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,7 +237,7 @@
     {
       "id": "zermatt-26",
       "name": "Gant - Hohtälli",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -276,22 +276,6 @@
     },
     {
       "id": "zermatt-31",
-      "name": "Plan Maison - Cime Bianche Laghi",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-32",
-      "name": "Cime Bianche Laghi - Plateau Rosa",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "zermatt-33",
       "name": "Fornet",
       "status": "unknown",
       "reportedAt": null,
@@ -299,7 +283,7 @@
       "liftType": null
     },
     {
-      "id": "zermatt-34",
+      "id": "zermatt-32",
       "name": "Bontadini",
       "status": "unknown",
       "reportedAt": null,
@@ -307,9 +291,25 @@
       "liftType": null
     },
     {
+      "id": "zermatt-33",
+      "name": "Plan Maison - Cime Bianche Laghi",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "zermatt-34",
+      "name": "Cime Bianche Laghi - Plateau Rosa",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "zermatt-35",
       "name": "Gran Sometta",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
