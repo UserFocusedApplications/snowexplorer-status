@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T09:27:36+00:00",
-  "validUntil": "2027-01-05T09:27:36+00:00",
+  "fetchedAt": "2026-12-29T13:41:50+00:00",
+  "validUntil": "2027-01-05T13:41:50+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 24,
-    "closed": 7,
+    "open": 28,
+    "closed": 3,
     "unknown": 0,
     "total": 31
   },
@@ -71,12 +71,10 @@
     {
       "id": "laax-5",
       "name": "FlemXpress Foppa - Startgels",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "technisches Problem",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-6",
@@ -154,20 +152,20 @@
     {
       "id": "laax-15",
       "name": "FlemXpress Startgels - Segnes",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "lift",
-      "statusNote": "technisches Problem",
-      "plannedOpen": true
-    },
-    {
-      "id": "laax-16",
-      "name": "Fuorcla-Vorab",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
+    },
+    {
+      "id": "laax-16",
+      "name": "Fuorcla-Vorab",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "lift",
+      "statusNote": "Öffnet morgen um 09:15 Uhr",
+      "plannedOpen": true
     },
     {
       "id": "laax-17",
@@ -236,12 +234,10 @@
     {
       "id": "laax-25",
       "name": "FlemXpress Segnes - Nagens Sura",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "technisches Problem",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-26",
@@ -262,12 +258,10 @@
     {
       "id": "laax-28",
       "name": "FlemX Segnes - Cassons",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Starker Wind",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-29",
@@ -280,17 +274,15 @@
     {
       "id": "laax-30",
       "name": "FlemXpress Flims - Foppa",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "technisches Problem",
-      "plannedOpen": true
+      "liftType": "lift"
     }
   ],
   "pisteCounts": {
-    "open": 93,
-    "closed": 56,
+    "open": 94,
+    "closed": 55,
     "unknown": 0,
     "total": 149
   },
@@ -782,7 +774,7 @@
       "id": "laax-p69",
       "name": "Vivorak",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

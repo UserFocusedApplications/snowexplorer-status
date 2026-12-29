@@ -11,8 +11,8 @@
   "timezone": "Asia/Tokyo",
   "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T09:27:36+00:00",
-  "validUntil": "2027-01-05T09:27:36+00:00",
+  "fetchedAt": "2026-12-29T13:41:50+00:00",
+  "validUntil": "2027-01-05T13:41:50+00:00",
   "source": {
     "name": "Daisen White Resort",
     "url": "https://tjzihd4sucjd8j9l7bnd.helloreaddy.com/rest/v1/lift_status?select=*&order=sort_order.asc",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "open": 5,
-    "closed": 4,
+    "closed": 5,
     "unknown": 0,
-    "total": 9
+    "total": 10
   },
   "lifts": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "id": "daisen-mountain-4",
-      "name": "K3 / K4リフト",
+      "name": "K3リフト",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -68,6 +68,14 @@
     },
     {
       "id": "daisen-mountain-5",
+      "name": "K4リフト",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "daisen-mountain-6",
       "name": "アクセスリフトA・B（ペア）",
       "status": "open",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": null
     },
     {
-      "id": "daisen-mountain-6",
+      "id": "daisen-mountain-7",
       "name": "アローラサンド ゆきやまひみつ基地（キッズ）",
       "status": "open",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": null
     },
     {
-      "id": "daisen-mountain-7",
+      "id": "daisen-mountain-8",
       "name": "G1 リフト",
       "status": "open",
       "reportedAt": null,
@@ -91,7 +99,7 @@
       "liftType": null
     },
     {
-      "id": "daisen-mountain-8",
+      "id": "daisen-mountain-9",
       "name": "G2 リフト",
       "status": "closed",
       "reportedAt": null,
@@ -108,56 +116,56 @@
   "pistes": [
     {
       "id": "daisen-mountain-p0",
-      "name": "kokusai-main",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "daisen-mountain-p1",
-      "name": "kokusai-woods",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "daisen-mountain-p2",
       "name": "nakanohara-central",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "daisen-mountain-p3",
-      "name": "kokusai-forest",
+      "id": "daisen-mountain-p1",
+      "name": "gouenzan",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "daisen-mountain-p4",
+      "id": "daisen-mountain-p2",
       "name": "uenohara-panorama",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "daisen-mountain-p5",
-      "name": "uenohara-paradise",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "daisen-mountain-p6",
+      "id": "daisen-mountain-p3",
       "name": "kokusai-family",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
+      "id": "daisen-mountain-p4",
+      "name": "kokusai-forest",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "daisen-mountain-p5",
+      "name": "kokusai-main",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "daisen-mountain-p6",
+      "name": "kokusai-woods",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "daisen-mountain-p7",
-      "name": "gouenzan",
+      "name": "uenohara-paradise",
       "kind": null,
       "status": "closed",
       "reportedAt": null

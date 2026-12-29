@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T09:27:36+00:00",
-  "validUntil": "2027-01-05T09:27:36+00:00",
+  "fetchedAt": "2026-12-29T13:41:50+00:00",
+  "validUntil": "2027-01-05T13:41:50+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -28,7 +28,7 @@
   "lifts": [
     {
       "id": "la-molina-0",
-      "name": "TSC Pista Llarga",
+      "name": "TSC Trampolí",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,14 +36,6 @@
     },
     {
       "id": "la-molina-1",
-      "name": "TSC Trampolí",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-2",
       "name": "TSC Torrent Negre",
       "status": "open",
       "reportedAt": null,
@@ -51,25 +43,33 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-3",
+      "id": "la-molina-2",
       "name": "TSC El Llac",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
-      "id": "la-molina-4",
+      "id": "la-molina-3",
       "name": "TS Roc Blanc",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
+    },
+    {
+      "id": "la-molina-4",
+      "name": "TSC Fontcanaleta",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-5",
-      "name": "TSC Fontcanaleta",
-      "status": "closed",
+      "name": "TSC Pista Llarga",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "boarding_chair_lift"
@@ -88,7 +88,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "la-molina-8",
@@ -96,7 +96,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
     },
     {
       "id": "la-molina-9",
@@ -120,18 +120,10 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "disengageable_chairlift"
+      "liftType": "Telecadira desembragable"
     },
     {
       "id": "la-molina-12",
-      "name": "TQ Pedró",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Teleesquí"
-    },
-    {
-      "id": "la-molina-13",
       "name": "TQ Sant Jordi",
       "status": "closed",
       "reportedAt": null,
@@ -139,7 +131,7 @@
       "liftType": "Teleesquí"
     },
     {
-      "id": "la-molina-14",
+      "id": "la-molina-13",
       "name": "TQ Set Fonts",
       "status": "closed",
       "reportedAt": null,
@@ -147,12 +139,20 @@
       "liftType": "Teleesquí"
     },
     {
+      "id": "la-molina-14",
+      "name": "TQ Pedró",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "drag_lift"
+    },
+    {
       "id": "la-molina-15",
       "name": "TCB Cadí-Moixeró",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola_lift"
+      "liftType": "Telecabina"
     }
   ],
   "pisteCounts": {
