@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Asia/Tokyo",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T09:37:21+00:00",
-  "validUntil": "2027-01-04T09:37:21+00:00",
+  "fetchedAt": "2026-12-29T09:27:36+00:00",
+  "validUntil": "2027-01-05T09:27:36+00:00",
   "source": {
     "name": "Shizukuishi Ski Resort",
     "url": "https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/",
@@ -20,8 +20,8 @@
     "license": "雫石スキー場 (princehotels.co.jp) — コースオープン・リフト運行状況"
   },
   "counts": {
-    "open": 3,
-    "closed": 3,
+    "open": 4,
+    "closed": 2,
     "unknown": 0,
     "total": 6
   },
@@ -53,7 +53,7 @@
     {
       "id": "shizukuishi-3",
       "name": "サンシャインリフト",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -76,9 +76,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 7,
-    "closed": 13,
-    "unknown": 0,
+    "open": 11,
+    "closed": 8,
+    "unknown": 1,
     "total": 20
   },
   "pistes": [
@@ -149,14 +149,14 @@
       "id": "shizukuishi-p9",
       "name": "クリスタルバイパス",
       "kind": "middle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "shizukuishi-p10",
       "name": "クリスタルコース上部",
       "kind": "middle",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -170,7 +170,7 @@
       "id": "shizukuishi-p12",
       "name": "ダウンヒルコース",
       "kind": "middle",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -198,14 +198,14 @@
       "id": "shizukuishi-p16",
       "name": "スラロームバーン",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "shizukuishi-p17",
       "name": "サンシャインコース",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -224,6 +224,6 @@
     }
   ],
   "snow": {
-    "mountainCm": 40
+    "mountainCm": 55
   }
 }
