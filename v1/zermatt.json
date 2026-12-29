@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T13:45:04+00:00",
-  "validUntil": "2027-01-04T13:45:04+00:00",
+  "fetchedAt": "2026-12-29T08:21:18+00:00",
+  "validUntil": "2027-01-05T08:21:18+00:00",
   "source": {
     "name": "Zermatt - Breuil-Cervinia",
     "url": "https://www.matterhornparadise.ch/en/facility-tab?tab=3000415&date=",
@@ -20,9 +20,9 @@
     "license": "Matterhorn Paradise / Zermatt Bergbahnen live facility report"
   },
   "counts": {
-    "open": 23,
-    "closed": 10,
-    "unknown": 3,
+    "open": 34,
+    "closed": 0,
+    "unknown": 2,
     "total": 36
   },
   "lifts": [
@@ -44,7 +44,7 @@
     },
     {
       "id": "zermatt-2",
-      "name": "Blauherd - Rothorn",
+      "name": "Tuftern - Tufternkumme",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "zermatt-3",
-      "name": "Hublot-Express (Gant - Blauherd)",
+      "name": "Tufternkumme - Rothorn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "zermatt-6",
-      "name": "Patrullarve",
+      "name": "Findelbahn (Eja-Breitenboden)",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -84,7 +84,7 @@
     },
     {
       "id": "zermatt-7",
-      "name": "Leisee-Shuttle",
+      "name": "Patrullarve",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -92,24 +92,24 @@
     },
     {
       "id": "zermatt-8",
-      "name": "Tuftern - Tufternkumme",
-      "status": "closed",
+      "name": "Leisee-Shuttle",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-9",
-      "name": "Tufternkumme - Rothorn",
-      "status": "closed",
+      "name": "Blauherd - Rothorn",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-10",
-      "name": "Findelbahn (Eja-Breitenboden)",
-      "status": "closed",
+      "name": "Hublot-Express (Gant - Blauherd)",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -164,7 +164,7 @@
     },
     {
       "id": "zermatt-17",
-      "name": "Furgg - Sandiger Boden",
+      "name": "Matterhorn Glacier Ride II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -172,8 +172,8 @@
     },
     {
       "id": "zermatt-18",
-      "name": "Matterhorn Glacier Ride II",
-      "status": "closed",
+      "name": "Furgg - Sandiger Boden",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "zermatt-19",
       "name": "Hirli",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -189,7 +189,7 @@
     {
       "id": "zermatt-20",
       "name": "Furggsattel Gletscherbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -237,14 +237,14 @@
     {
       "id": "zermatt-26",
       "name": "Gant - Hohtälli",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-27",
-      "name": "Breuil-Cervinia - Plan Maison",
+      "name": "Plan Maison",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -252,7 +252,7 @@
     },
     {
       "id": "zermatt-28",
-      "name": "Cretaz",
+      "name": "Breuil-Cervinia - Plan Maison",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -260,7 +260,7 @@
     },
     {
       "id": "zermatt-29",
-      "name": "Pancheron",
+      "name": "Plan Maison - Cime Bianche Laghi",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -268,8 +268,8 @@
     },
     {
       "id": "zermatt-30",
-      "name": "Plan Maison",
-      "status": "unknown",
+      "name": "Cime Bianche Laghi - Plateau Rosa",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -277,7 +277,7 @@
     {
       "id": "zermatt-31",
       "name": "Fornet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -285,23 +285,23 @@
     {
       "id": "zermatt-32",
       "name": "Bontadini",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-33",
-      "name": "Plan Maison - Cime Bianche Laghi",
-      "status": "closed",
+      "name": "Cretaz",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "zermatt-34",
-      "name": "Cime Bianche Laghi - Plateau Rosa",
-      "status": "closed",
+      "name": "Pancheron",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -309,7 +309,7 @@
     {
       "id": "zermatt-35",
       "name": "Gran Sometta",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
