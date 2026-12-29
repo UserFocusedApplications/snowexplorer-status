@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T08:21:18+00:00",
-  "validUntil": "2027-01-05T08:21:18+00:00",
+  "fetchedAt": "2026-12-29T09:27:36+00:00",
+  "validUntil": "2027-01-05T09:27:36+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 27,
-    "closed": 4,
+    "open": 24,
+    "closed": 7,
     "unknown": 0,
     "total": 31
   },
@@ -71,10 +71,12 @@
     {
       "id": "laax-5",
       "name": "FlemXpress Foppa - Startgels",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "technisches Problem",
+      "plannedOpen": true
     },
     {
       "id": "laax-6",
@@ -128,12 +130,10 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Öffnet heute um 10:00 Uhr",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-13",
@@ -154,10 +154,12 @@
     {
       "id": "laax-15",
       "name": "FlemXpress Startgels - Segnes",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "technisches Problem",
+      "plannedOpen": true
     },
     {
       "id": "laax-16",
@@ -234,10 +236,12 @@
     {
       "id": "laax-25",
       "name": "FlemXpress Segnes - Nagens Sura",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "technisches Problem",
+      "plannedOpen": true
     },
     {
       "id": "laax-26",
@@ -276,10 +280,12 @@
     {
       "id": "laax-30",
       "name": "FlemXpress Flims - Foppa",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "technisches Problem",
+      "plannedOpen": true
     }
   ],
   "pisteCounts": {
