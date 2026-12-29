@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T13:45:04+00:00",
-  "validUntil": "2027-01-04T13:45:04+00:00",
+  "fetchedAt": "2026-12-29T08:21:18+00:00",
+  "validUntil": "2027-01-05T08:21:18+00:00",
   "source": {
     "name": "Skigebiet Fellhorn/Kanzelwand",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,9 +21,9 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 12,
+    "open": 11,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 1,
     "total": 14
   },
   "lifts": [
@@ -78,7 +78,7 @@
     {
       "id": "fellhorn-kanzelwand-6",
       "name": "Swisscord",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -345,6 +345,6 @@
     }
   ],
   "snow": {
-    "depthCm": 187
+    "depthCm": 196
   }
 }

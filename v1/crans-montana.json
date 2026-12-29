@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2026-12-29",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T13:45:04+00:00",
-  "validUntil": "2027-01-04T13:45:04+00:00",
+  "fetchedAt": "2026-12-29T08:21:18+00:00",
+  "validUntil": "2027-01-05T08:21:18+00:00",
   "source": {
     "name": "Crans-Montana",
     "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
@@ -21,9 +21,9 @@
     "license": "Crans-Montana Tourisme & Congrès / Crans-Montana Aminona (CMA) SA"
   },
   "counts": {
-    "open": 23,
+    "open": 20,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 3,
     "total": 25
   },
   "lifts": [
@@ -190,7 +190,7 @@
     {
       "id": "crans-montana-20",
       "name": "Tapis roulant SNOW ISLAND Tapis Driving 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -198,7 +198,7 @@
     {
       "id": "crans-montana-21",
       "name": "Téléski SNOW ISLAND Golf 2",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -206,7 +206,7 @@
     {
       "id": "crans-montana-22",
       "name": "Téléski SNOW ISLAND Golf Baby",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -214,7 +214,7 @@
     {
       "id": "crans-montana-23",
       "name": "Tapis roulant SNOW ISLAND Tapis Driving 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -222,16 +222,16 @@
     {
       "id": "crans-montana-24",
       "name": "Tapis roulant SNOW ISLAND Tapis Sporting",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 36,
-    "closed": 33,
-    "unknown": 4,
+    "open": 39,
+    "closed": 32,
+    "unknown": 2,
     "total": 73
   },
   "pistes": [
@@ -463,7 +463,7 @@
       "id": "crans-montana-p32",
       "name": "Col du pochet",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -589,7 +589,7 @@
       "id": "crans-montana-p50",
       "name": "Tonossi",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -603,21 +603,21 @@
       "id": "crans-montana-p52",
       "name": "Kandahar",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p53",
       "name": "Kandahar",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p54",
       "name": "Le Lac",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
