@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2026-12-30",
   "operatorUpdatedAt": "2026-12-30T07:35:00Z",
-  "fetchedAt": "2026-12-30T08:22:52+00:00",
-  "validUntil": "2027-01-06T08:22:52+00:00",
+  "fetchedAt": "2026-12-30T13:39:11+00:00",
+  "validUntil": "2027-01-06T13:39:11+00:00",
   "source": {
     "name": "Espot",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/18/report?days_offset=0&format=json&language=ca",
@@ -28,19 +28,19 @@
   "lifts": [
     {
       "id": "espot-0",
-      "name": "Cinta Debutants I",
-      "status": "open",
-      "reportedAt": "2026-12-30T07:35:00Z",
-      "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "espot-1",
       "name": "Cinta Debutants II",
       "status": "open",
       "reportedAt": "2026-12-30T07:35:00Z",
       "region": null,
-      "liftType": "Cinta transportadora"
+      "liftType": "carpet_lift"
+    },
+    {
+      "id": "espot-1",
+      "name": "Cinta Debutants I",
+      "status": "open",
+      "reportedAt": "2026-12-30T07:35:00Z",
+      "region": null,
+      "liftType": "carpet_lift"
     },
     {
       "id": "espot-2",
@@ -48,7 +48,7 @@
       "status": "open",
       "reportedAt": "2026-12-30T07:35:00Z",
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "disengageable_chairlift"
     },
     {
       "id": "espot-3",
@@ -68,8 +68,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 11,
+    "open": 10,
+    "closed": 12,
     "unknown": 0,
     "total": 22
   },
@@ -127,7 +127,7 @@
       "id": "espot-p7",
       "name": "L'Obaga",
       "kind": "Blava",
-      "status": "open",
+      "status": "closed",
       "reportedAt": "2026-12-30T07:35:00Z"
     },
     {

@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T08:22:52+00:00",
-  "validUntil": "2027-01-06T08:22:52+00:00",
+  "fetchedAt": "2026-12-30T13:39:11+00:00",
+  "validUntil": "2027-01-06T13:39:11+00:00",
   "source": {
     "name": "Abetone – Val di Luce",
     "url": "https://multipassabetone.it/stato-impianti",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "open": 7,
-    "closed": 7,
+    "closed": 8,
     "unknown": 0,
-    "total": 14
+    "total": 15
   },
   "lifts": [
     {
@@ -52,14 +52,6 @@
     },
     {
       "id": "area-sciistica-abetone-3",
-      "name": "Casa Cantoniera - Monte Gomito",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecabina"
-    },
-    {
-      "id": "area-sciistica-abetone-4",
       "name": "Ca' del Cucco - Pulicchio",
       "status": "open",
       "reportedAt": null,
@@ -67,7 +59,7 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "area-sciistica-abetone-5",
+      "id": "area-sciistica-abetone-4",
       "name": "Val di Luce - Monte Gomito",
       "status": "open",
       "reportedAt": null,
@@ -75,8 +67,16 @@
       "liftType": "Seggiovia"
     },
     {
-      "id": "area-sciistica-abetone-6",
+      "id": "area-sciistica-abetone-5",
       "name": "Passo d'Annibale",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Seggiovia"
+    },
+    {
+      "id": "area-sciistica-abetone-6",
+      "name": "Pian della Sprella",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -124,6 +124,14 @@
     },
     {
       "id": "area-sciistica-abetone-12",
+      "name": "Casa Cantoniera - Monte Gomito",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecabina"
+    },
+    {
+      "id": "area-sciistica-abetone-13",
       "name": "Sciovia Zeno 3",
       "status": "closed",
       "reportedAt": null,
@@ -131,7 +139,7 @@
       "liftType": "Sciovia"
     },
     {
-      "id": "area-sciistica-abetone-13",
+      "id": "area-sciistica-abetone-14",
       "name": "Tre Potenze",
       "status": "closed",
       "reportedAt": null,
@@ -141,9 +149,9 @@
   ],
   "pisteCounts": {
     "open": 7,
-    "closed": 15,
+    "closed": 18,
     "unknown": 0,
-    "total": 22
+    "total": 25
   },
   "pistes": [
     {
@@ -162,36 +170,36 @@
     },
     {
       "id": "area-sciistica-abetone-p2",
-      "name": "Campo scuola Ovovia",
-      "kind": "azzurra",
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "area-sciistica-abetone-p3",
       "name": "Zeno 3",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "area-sciistica-abetone-p3",
+      "name": "Campo scuola Ovovia",
+      "kind": "azzurra",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
       "id": "area-sciistica-abetone-p4",
-      "name": "Stadio Slalom",
+      "name": "Celina Seghi",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p5",
-      "name": "Raccordo Pulicchio-Zeno3",
+      "name": "Passo d'Annibale",
       "kind": "rossa",
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p6",
-      "name": "Celina Seghi",
-      "kind": "rossa",
+      "name": "Abetina",
+      "kind": "azzurra",
       "status": "open",
       "reportedAt": null
     },
@@ -267,34 +275,55 @@
     },
     {
       "id": "area-sciistica-abetone-p17",
-      "name": "Coppi 1",
+      "name": "Stadio Slalom",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p18",
-      "name": "Coppi 2",
+      "name": "Raccordo Pulicchio-Zeno3",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p19",
-      "name": "Farinati",
+      "name": "Coppi 1",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p20",
-      "name": "Tre Potenze",
+      "name": "Coppi 2",
       "kind": "rossa",
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "area-sciistica-abetone-p21",
+      "name": "Raccordo Zeno 3-Pulicchio",
+      "kind": "rossa",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "area-sciistica-abetone-p22",
+      "name": "Farinati",
+      "kind": "rossa",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "area-sciistica-abetone-p23",
+      "name": "Tre Potenze",
+      "kind": "rossa",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "area-sciistica-abetone-p24",
       "name": "Celina Seghi",
       "kind": "rossa",
       "status": "closed",

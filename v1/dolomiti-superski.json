@@ -11,8 +11,8 @@
   "timezone": "Europe/Rome",
   "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T08:22:52+00:00",
-  "validUntil": "2027-01-06T08:22:52+00:00",
+  "fetchedAt": "2026-12-30T13:39:11+00:00",
+  "validUntil": "2027-01-06T13:39:11+00:00",
   "source": {
     "name": "Dolomiti Superski",
     "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi?source=dss&tagfilter=and(lifts)&active=true&pagesize=1000&language=en&fields=Id,Shortname,IsOpen",
@@ -20,10 +20,10 @@
     "license": "CC0 — Open Data Hub South Tyrol / Dolomiti Superski (dolomitisuperski.com)"
   },
   "counts": {
-    "open": 424,
-    "closed": 13,
+    "open": 426,
+    "closed": 12,
     "unknown": 0,
-    "total": 437
+    "total": 438
   },
   "lifts": [
     {
@@ -853,7 +853,7 @@
     {
       "id": "dolomiti-superski-103",
       "name": "Comici I",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -2669,7 +2669,7 @@
     {
       "id": "dolomiti-superski-330",
       "name": "Pudra",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -3101,14 +3101,14 @@
     {
       "id": "dolomiti-superski-384",
       "name": "Skyline Cortina",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "dolomiti-superski-385",
-      "name": "Sochers",
+      "name": "Skyline Cortina",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3116,7 +3116,7 @@
     },
     {
       "id": "dolomiti-superski-386",
-      "name": "Sochers - Ciampinoi",
+      "name": "Sochers",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3124,7 +3124,7 @@
     },
     {
       "id": "dolomiti-superski-387",
-      "name": "Sodlisia",
+      "name": "Sochers - Ciampinoi",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3132,7 +3132,7 @@
     },
     {
       "id": "dolomiti-superski-388",
-      "name": "Sompunt/Sponata-Piculin",
+      "name": "Sodlisia",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3140,7 +3140,7 @@
     },
     {
       "id": "dolomiti-superski-389",
-      "name": "Sole",
+      "name": "Sompunt/Sponata-Piculin",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3148,7 +3148,7 @@
     },
     {
       "id": "dolomiti-superski-390",
-      "name": "Sonnleiten",
+      "name": "Sole",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3156,7 +3156,7 @@
     },
     {
       "id": "dolomiti-superski-391",
-      "name": "Sotsaslong",
+      "name": "Sonnleiten",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3164,7 +3164,7 @@
     },
     {
       "id": "dolomiti-superski-392",
-      "name": "Spitzbühl",
+      "name": "Sotsaslong",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3172,7 +3172,7 @@
     },
     {
       "id": "dolomiti-superski-393",
-      "name": "Sponata",
+      "name": "Spitzbühl",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3180,7 +3180,7 @@
     },
     {
       "id": "dolomiti-superski-394",
-      "name": "Santa Cristina - Monte Pana",
+      "name": "Sponata",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3188,7 +3188,7 @@
     },
     {
       "id": "dolomiti-superski-395",
-      "name": "Steger/Dellai",
+      "name": "Santa Cristina - Monte Pana",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3196,7 +3196,7 @@
     },
     {
       "id": "dolomiti-superski-396",
-      "name": "Steinermandl",
+      "name": "Steger/Dellai",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3204,7 +3204,7 @@
     },
     {
       "id": "dolomiti-superski-397",
-      "name": "Stella Alpina",
+      "name": "Steinermandl",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3212,7 +3212,7 @@
     },
     {
       "id": "dolomiti-superski-398",
-      "name": "Stiergarten",
+      "name": "Stella Alpina",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3220,7 +3220,7 @@
     },
     {
       "id": "dolomiti-superski-399",
-      "name": "Ortisei - Furnes",
+      "name": "Stiergarten",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3228,7 +3228,7 @@
     },
     {
       "id": "dolomiti-superski-400",
-      "name": "St. Ulrich - Seiser Alm",
+      "name": "Ortisei - Furnes",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3236,7 +3236,7 @@
     },
     {
       "id": "dolomiti-superski-401",
-      "name": "Taiarezze/Malon",
+      "name": "St. Ulrich - Seiser Alm",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3244,7 +3244,7 @@
     },
     {
       "id": "dolomiti-superski-402",
-      "name": "Tramans",
+      "name": "Taiarezze/Malon",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3252,86 +3252,6 @@
     },
     {
       "id": "dolomiti-superski-403",
-      "name": "Tappeto primi passi Baby Tognola",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-404",
-      "name": "Tappeto primi passi Prà delle Nasse",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-405",
-      "name": "Tappeto trasferimento segg. Castellazzo",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-406",
-      "name": "Tasa",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-407",
-      "name": "Terenten",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-408",
-      "name": "Terza punta",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-409",
-      "name": "Tiers",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-410",
-      "name": "Toè",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-411",
-      "name": "Tofana Express",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-412",
-      "name": "Tognola",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "dolomiti-superski-413",
       "name": "Tramans",
       "status": "open",
       "reportedAt": null,
@@ -3339,8 +3259,88 @@
       "liftType": null
     },
     {
+      "id": "dolomiti-superski-404",
+      "name": "Tappeto primi passi Baby Tognola",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-405",
+      "name": "Tappeto primi passi Prà delle Nasse",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-406",
+      "name": "Tappeto trasferimento segg. Castellazzo",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-407",
+      "name": "Tasa",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-408",
+      "name": "Terenten",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-409",
+      "name": "Terza punta",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-410",
+      "name": "Tiers",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-411",
+      "name": "Toè",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-412",
+      "name": "Tofana Express",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-413",
+      "name": "Tognola",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "dolomiti-superski-414",
-      "name": "Trenker",
+      "name": "Tramans",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3348,7 +3348,7 @@
     },
     {
       "id": "dolomiti-superski-415",
-      "name": "Tresca",
+      "name": "Trenker",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3356,7 +3356,7 @@
     },
     {
       "id": "dolomiti-superski-416",
-      "name": "Tschein",
+      "name": "Tresca",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3364,7 +3364,7 @@
     },
     {
       "id": "dolomiti-superski-417",
-      "name": "Tschucky",
+      "name": "Tschein",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3372,7 +3372,7 @@
     },
     {
       "id": "dolomiti-superski-418",
-      "name": "Uebungslift",
+      "name": "Tschucky",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3380,7 +3380,7 @@
     },
     {
       "id": "dolomiti-superski-419",
-      "name": "Untertal",
+      "name": "Uebungslift",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3388,7 +3388,7 @@
     },
     {
       "id": "dolomiti-superski-420",
-      "name": "Vajolet 1",
+      "name": "Untertal",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3396,7 +3396,7 @@
     },
     {
       "id": "dolomiti-superski-421",
-      "name": "Vajolet 2",
+      "name": "Vajolet 1",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3404,7 +3404,7 @@
     },
     {
       "id": "dolomiti-superski-422",
-      "name": "Val",
+      "name": "Vajolet 2",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3412,7 +3412,7 @@
     },
     {
       "id": "dolomiti-superski-423",
-      "name": "Valbona - Le Cune",
+      "name": "Val",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3420,7 +3420,7 @@
     },
     {
       "id": "dolomiti-superski-424",
-      "name": "Valcigolera",
+      "name": "Valbona - Le Cune",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3428,7 +3428,7 @@
     },
     {
       "id": "dolomiti-superski-425",
-      "name": "Valgranda-Col de la Grava",
+      "name": "Valcigolera",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3436,7 +3436,7 @@
     },
     {
       "id": "dolomiti-superski-426",
-      "name": "Vallon",
+      "name": "Valgranda-Col de la Grava",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3444,7 +3444,7 @@
     },
     {
       "id": "dolomiti-superski-427",
-      "name": "Val Setus",
+      "name": "Vallon",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3452,7 +3452,7 @@
     },
     {
       "id": "dolomiti-superski-428",
-      "name": "Vigo - Ciampedie",
+      "name": "Val Setus",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3460,7 +3460,7 @@
     },
     {
       "id": "dolomiti-superski-429",
-      "name": "Vigo - Karerpass",
+      "name": "Vigo - Ciampedie",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3468,7 +3468,7 @@
     },
     {
       "id": "dolomiti-superski-430",
-      "name": "Vitelli",
+      "name": "Vigo - Karerpass",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3476,7 +3476,7 @@
     },
     {
       "id": "dolomiti-superski-431",
-      "name": "Waldheim",
+      "name": "Vitelli",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3492,7 +3492,7 @@
     },
     {
       "id": "dolomiti-superski-433",
-      "name": "Welschnofen – Frommer Alm",
+      "name": "Waldheim",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3500,7 +3500,7 @@
     },
     {
       "id": "dolomiti-superski-434",
-      "name": "Wiese",
+      "name": "Welschnofen – Frommer Alm",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3508,7 +3508,7 @@
     },
     {
       "id": "dolomiti-superski-435",
-      "name": "Zug Versciaco - Perca",
+      "name": "Wiese",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -3516,6 +3516,14 @@
     },
     {
       "id": "dolomiti-superski-436",
+      "name": "Zug Versciaco - Perca",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "dolomiti-superski-437",
       "name": "Zur Sonne",
       "status": "open",
       "reportedAt": null,
@@ -3524,8 +3532,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 837,
-    "closed": 120,
+    "open": 839,
+    "closed": 118,
     "unknown": 0,
     "total": 957
   },
@@ -5130,7 +5138,7 @@
       "id": "dolomiti-superski-p228",
       "name": "Crazy Horse",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -9855,7 +9863,7 @@
       "id": "dolomiti-superski-p903",
       "name": "Verbindung Freina - Costabella",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

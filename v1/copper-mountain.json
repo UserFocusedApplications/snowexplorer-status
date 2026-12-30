@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T08:22:52+00:00",
-  "validUntil": "2027-01-06T08:22:52+00:00",
+  "fetchedAt": "2026-12-30T13:39:11+00:00",
+  "validUntil": "2027-01-06T13:39:11+00:00",
   "source": {
     "name": "Copper Mountain",
     "url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/",
@@ -20,9 +20,9 @@
     "license": "Copper Mountain's own lift and trail report"
   },
   "counts": {
-    "open": 23,
+    "open": 22,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 24
   },
   "lifts": [
@@ -61,7 +61,7 @@
     {
       "id": "copper-mountain-4",
       "name": "Three Bears",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -220,9 +220,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 137,
-    "closed": 33,
-    "unknown": 0,
+    "open": 123,
+    "closed": 34,
+    "unknown": 13,
     "total": 170
   },
   "pistes": [
@@ -391,7 +391,7 @@
       "id": "copper-mountain-p23",
       "name": "Spaulding Glades",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -552,35 +552,35 @@
       "id": "copper-mountain-p46",
       "name": "Boardwalk",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p47",
       "name": "Park Place",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p48",
       "name": "Marvin Gardens",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p49",
       "name": "Calendar Chute",
       "kind": "extreme",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p50",
       "name": "Patrol Chute",
       "kind": "extreme",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1224,7 +1224,7 @@
       "id": "copper-mountain-p142",
       "name": "Matchless",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1364,42 +1364,42 @@
       "id": "copper-mountain-p162",
       "name": "Denverite",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p163",
       "name": "The Springs",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p164",
       "name": "Ram's Run",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p165",
       "name": "Buffalo Stampede",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p166",
       "name": "The Taco / Curecanti",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "copper-mountain-p167",
       "name": "Western Slope",
       "kind": "extreme_terrain",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1413,7 +1413,7 @@
       "id": "copper-mountain-p169",
       "name": "Summit Stash",
       "kind": "most_difficult",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     }
   ]
