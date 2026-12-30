@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-29",
+  "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T13:41:50+00:00",
-  "validUntil": "2027-01-05T13:41:50+00:00",
+  "fetchedAt": "2026-12-30T08:22:52+00:00",
+  "validUntil": "2027-01-06T08:22:52+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 28,
-    "closed": 3,
+    "open": 29,
+    "closed": 2,
     "unknown": 0,
     "total": 31
   },
@@ -46,11 +46,10 @@
     {
       "id": "laax-2",
       "name": "Lavadinas - Fuorcla da Sagogn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Öffnet morgen um 09:15 Uhr"
+      "liftType": "lift"
     },
     {
       "id": "laax-3",
@@ -128,10 +127,12 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet heute um 10:00 Uhr",
+      "plannedOpen": true
     },
     {
       "id": "laax-13",
@@ -160,12 +161,10 @@
     {
       "id": "laax-16",
       "name": "Fuorcla-Vorab",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Öffnet morgen um 09:15 Uhr",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-17",
@@ -281,8 +280,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 94,
-    "closed": 55,
+    "open": 103,
+    "closed": 46,
     "unknown": 0,
     "total": 149
   },
@@ -396,7 +395,7 @@
       "id": "laax-p15",
       "name": "Viwalti",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -683,7 +682,7 @@
       "id": "laax-p56",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -718,7 +717,7 @@
       "id": "laax-p61",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -802,7 +801,7 @@
       "id": "laax-p73",
       "name": "Fuorcla da Sagogn - Fuorcla",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1012,7 +1011,7 @@
       "id": "laax-p103",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1026,7 +1025,7 @@
       "id": "laax-p105",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1047,7 +1046,7 @@
       "id": "laax-p108",
       "name": "Crap Masegn - Lavadinas",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1061,7 +1060,7 @@
       "id": "laax-p110",
       "name": "Altes Trasse",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1285,7 +1284,7 @@
       "id": "laax-p142",
       "name": "Fuorcla da Sagogn - Sogn Martin",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
