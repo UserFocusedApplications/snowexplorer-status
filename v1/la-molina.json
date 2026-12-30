@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Madrid",
-  "operatingDay": "2026-12-29",
+  "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T13:41:50+00:00",
-  "validUntil": "2027-01-05T13:41:50+00:00",
+  "fetchedAt": "2026-12-30T08:22:52+00:00",
+  "validUntil": "2027-01-06T08:22:52+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -32,7 +32,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "boarding_chair_lift"
+      "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-1",
@@ -40,7 +40,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-2",
@@ -48,7 +48,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-3",
@@ -56,7 +56,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-4",
@@ -76,7 +76,7 @@
     },
     {
       "id": "la-molina-6",
-      "name": "CT Pista Llarga - Jardí de Neu",
+      "name": "CT Johan Cruyff",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -84,14 +84,6 @@
     },
     {
       "id": "la-molina-7",
-      "name": "CT Johan Cruyff",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "carpet_lift"
-    },
-    {
-      "id": "la-molina-8",
       "name": "CT Debutants",
       "status": "open",
       "reportedAt": null,
@@ -99,9 +91,17 @@
       "liftType": "carpet_lift"
     },
     {
-      "id": "la-molina-9",
+      "id": "la-molina-8",
       "name": "CT Comabella",
       "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet_lift"
+    },
+    {
+      "id": "la-molina-9",
+      "name": "CT Pista Llarga - Jardí de Neu",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet_lift"
@@ -120,7 +120,7 @@
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "disengageable_chairlift"
     },
     {
       "id": "la-molina-12",
@@ -136,7 +136,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-14",
@@ -144,7 +144,7 @@
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "drag_lift"
+      "liftType": "Teleesquí"
     },
     {
       "id": "la-molina-15",

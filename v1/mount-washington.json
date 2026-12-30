@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-29",
+  "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-29T13:41:50+00:00",
-  "validUntil": "2027-01-05T13:41:50+00:00",
+  "fetchedAt": "2026-12-30T08:22:52+00:00",
+  "validUntil": "2027-01-06T08:22:52+00:00",
   "source": {
     "name": "Mount Washington Alpine Resort",
     "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
@@ -20,8 +20,8 @@
     "license": "Mount Washington daily dispatch and grooming report"
   },
   "counts": {
-    "open": 8,
-    "closed": 3,
+    "open": 2,
+    "closed": 9,
     "unknown": 0,
     "total": 11
   },
@@ -37,7 +37,7 @@
     {
       "id": "mount-washington-1",
       "name": "Mid",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "mount-washington-2",
       "name": "Upper",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "mount-washington-3",
       "name": "Teaching Carpet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "mount-washington-4",
       "name": "Tube Carpet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -92,16 +92,16 @@
     },
     {
       "id": "mount-washington-8",
-      "name": "Whiskey Jack Chair",
-      "status": "open",
+      "name": "Lower",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "mount-washington-9",
-      "name": "Lower",
-      "status": "open",
+      "name": "Whiskey Jack Chair",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -116,8 +116,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 30,
-    "closed": 31,
+    "open": 37,
+    "closed": 24,
     "unknown": 36,
     "total": 97
   },
@@ -238,7 +238,7 @@
       "id": "mount-washington-p16",
       "name": "Tyee",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -259,7 +259,7 @@
       "id": "mount-washington-p19",
       "name": "■ Short Shot",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -490,7 +490,7 @@
       "id": "mount-washington-p52",
       "name": "◆ Schum's Glades",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -504,21 +504,21 @@
       "id": "mount-washington-p54",
       "name": "Rick's Ride",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p55",
       "name": "Schum's Delight",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p56",
       "name": "◆ Sunrise",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -530,44 +530,44 @@
     },
     {
       "id": "mount-washington-p58",
-      "name": "Rainbow",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
-      "id": "mount-washington-p59",
       "name": "■ Access Trail",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p60",
-      "name": "■ Fantastic Upper",
+      "id": "mount-washington-p59",
+      "name": "■ Schum's Delight Lower",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p60",
+      "name": "◆ Rick's Ride Upper",
+      "kind": null,
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p61",
-      "name": "Invitation",
+      "name": "■ Fantastic Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p62",
-      "name": "■ Schum's Delight Lower",
+      "name": "Rainbow",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p63",
-      "name": "◆ Rick's Ride Upper",
+      "name": "Invitation",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -803,6 +803,6 @@
     }
   ],
   "snow": {
-    "depthCm": 175
+    "depthCm": 295
   }
 }
