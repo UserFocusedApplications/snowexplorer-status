@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-30",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T09:21:21+00:00",
-  "validUntil": "2027-01-06T09:21:21+00:00",
+  "fetchedAt": "2026-12-30T13:38:59+00:00",
+  "validUntil": "2027-01-06T13:38:59+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 6,
     "closed": 1,
-    "unknown": 10,
+    "unknown": 4,
     "total": 11
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "stowe-mountain-resort-2",
       "name": "Sunrise",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,7 +61,7 @@
     {
       "id": "stowe-mountain-resort-4",
       "name": "Mansfield Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -93,7 +93,7 @@
     {
       "id": "stowe-mountain-resort-8",
       "name": "Meadows Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -109,15 +109,15 @@
     {
       "id": "stowe-mountain-resort-10",
       "name": "Meadows Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     }
   ],
   "pisteCounts": {
-    "open": 26,
-    "closed": 104,
+    "open": 27,
+    "closed": 103,
     "unknown": 0,
     "total": 130
   },
@@ -413,7 +413,7 @@
       "id": "stowe-mountain-resort-p41",
       "name": "Upper Toll Road",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
