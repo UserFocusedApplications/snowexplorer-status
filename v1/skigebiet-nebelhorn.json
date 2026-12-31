@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T09:22:58+00:00",
-  "validUntil": "2027-01-07T09:22:58+00:00",
+  "fetchedAt": "2026-12-31T10:52:48+00:00",
+  "validUntil": "2027-01-07T10:52:48+00:00",
   "source": {
     "name": "Skigebiet Nebelhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,8 +21,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 7,
-    "closed": 0,
+    "open": 4,
+    "closed": 3,
     "unknown": 0,
     "total": 7
   },
@@ -45,30 +45,6 @@
     },
     {
       "id": "skigebiet-nebelhorn-2",
-      "name": "Nebelhorn Gipfelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-3",
-      "name": "Koblat",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-4",
-      "name": "Sonngehren",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-5",
       "name": "Förderband Rodelpark",
       "status": "open",
       "reportedAt": null,
@@ -76,73 +52,97 @@
       "liftType": null
     },
     {
-      "id": "skigebiet-nebelhorn-6",
+      "id": "skigebiet-nebelhorn-3",
       "name": "Seealp-Lift",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-4",
+      "name": "Nebelhorn Gipfelbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-5",
+      "name": "Koblat",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-6",
+      "name": "Sonngehren",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 7,
-    "closed": 5,
+    "open": 3,
+    "closed": 9,
     "unknown": 0,
     "total": 12
   },
   "pistes": [
     {
       "id": "skigebiet-nebelhorn-p0",
-      "name": "1 Nebelhorn-Gipfelhang",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-p1",
-      "name": "1a Nebelhorn-Gipfelskiweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-p2",
-      "name": "2 Gipfelmulde",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-p3",
-      "name": "4 Pfannenhölzle",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "skigebiet-nebelhorn-p4",
       "name": "5 Sonngehren",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p5",
+      "id": "skigebiet-nebelhorn-p1",
       "name": "6 Talabfahrt-Seealpe",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p6",
+      "id": "skigebiet-nebelhorn-p2",
       "name": "8 Seealp-Wintersportgelände",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "skigebiet-nebelhorn-p7",
+      "id": "skigebiet-nebelhorn-p3",
+      "name": "1 Nebelhorn-Gipfelhang",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p4",
+      "name": "1a Nebelhorn-Gipfelskiweg",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p5",
+      "name": "2 Gipfelmulde",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p6",
       "name": "3 Lifttrasse",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "skigebiet-nebelhorn-p7",
+      "name": "4 Pfannenhölzle",
       "kind": null,
       "status": "closed",
       "reportedAt": null
@@ -177,6 +177,6 @@
     }
   ],
   "snow": {
-    "depthCm": 190
+    "depthCm": 194
   }
 }
