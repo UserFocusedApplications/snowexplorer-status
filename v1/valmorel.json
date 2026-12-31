@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T08:21:54+00:00",
-  "validUntil": "2027-01-07T08:21:54+00:00",
+  "fetchedAt": "2026-12-31T09:22:58+00:00",
+  "validUntil": "2027-01-07T09:22:58+00:00",
   "source": {
     "name": "Valmorel",
     "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
@@ -20,9 +20,9 @@
     "license": "Domaine Skiable de Valmorel, données Lumiplan"
   },
   "counts": {
-    "open": 20,
+    "open": 18,
     "closed": 7,
-    "unknown": 2,
+    "unknown": 4,
     "total": 29
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "valmorel-2",
       "name": "Morel",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
@@ -125,7 +125,7 @@
     {
       "id": "valmorel-12",
       "name": "Madeleine",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
@@ -133,7 +133,7 @@
     {
       "id": "valmorel-13",
       "name": "Roset",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -229,7 +229,7 @@
     {
       "id": "valmorel-25",
       "name": "Malatrai",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -260,8 +260,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 37,
-    "closed": 20,
+    "open": 38,
+    "closed": 19,
     "unknown": 0,
     "total": 57
   },
@@ -648,7 +648,7 @@
       "id": "valmorel-p54",
       "name": "Free Ride du Mottet",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

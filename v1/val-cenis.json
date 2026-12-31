@@ -11,8 +11,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T08:21:54+00:00",
-  "validUntil": "2027-01-07T08:21:54+00:00",
+  "fetchedAt": "2026-12-31T09:22:58+00:00",
+  "validUntil": "2027-01-07T09:22:58+00:00",
   "source": {
     "name": "Val Cenis",
     "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 25,
-    "closed": 1,
-    "unknown": 2,
+    "closed": 2,
+    "unknown": 1,
     "total": 28
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "val-cenis-2",
       "name": "Buffa",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "val-cenis-8",
       "name": "Plan Cardinal",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -332,7 +332,7 @@
       "id": "val-cenis-p10",
       "name": "Le Goulet",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -437,7 +437,7 @@
       "id": "val-cenis-p25",
       "name": "Les Cupules",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
