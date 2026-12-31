@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Valmorel",
     "url": "https://lbm-lumiplan-api.vercel.app/pois?resort=884",
@@ -20,9 +20,9 @@
     "license": "Domaine Skiable de Valmorel, données Lumiplan"
   },
   "counts": {
-    "open": 23,
-    "closed": 6,
-    "unknown": 0,
+    "open": 20,
+    "closed": 7,
+    "unknown": 2,
     "total": 29
   },
   "lifts": [
@@ -69,7 +69,7 @@
     {
       "id": "valmorel-5",
       "name": "Lanchettes",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -213,7 +213,7 @@
     {
       "id": "valmorel-23",
       "name": "Riondet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -229,7 +229,7 @@
     {
       "id": "valmorel-25",
       "name": "Malatrai",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -260,8 +260,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 42,
-    "closed": 15,
+    "open": 37,
+    "closed": 20,
     "unknown": 0,
     "total": 57
   },
@@ -417,7 +417,7 @@
       "id": "valmorel-p21",
       "name": "LES LANCHETTES",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -613,7 +613,7 @@
       "id": "valmorel-p49",
       "name": "COL DU MOTTET",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -648,21 +648,21 @@
       "id": "valmorel-p54",
       "name": "Free Ride du Mottet",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmorel-p55",
       "name": "Free ride du Riondet",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "valmorel-p56",
       "name": "RIONDET",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ]

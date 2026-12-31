@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -21,8 +21,8 @@
     "license": "LAAX / Weisse Arena Gruppe live Betriebsstatus (xplores map API)"
   },
   "counts": {
-    "open": 28,
-    "closed": 3,
+    "open": 26,
+    "closed": 5,
     "unknown": 0,
     "total": 31
   },
@@ -127,10 +127,12 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "Öffnet heute um 10:00 Uhr · technische Störung",
+      "plannedOpen": true
     },
     {
       "id": "laax-13",
@@ -159,10 +161,12 @@
     {
       "id": "laax-16",
       "name": "Fuorcla-Vorab",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "schlechte Sicht und starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-17",
@@ -187,7 +191,8 @@
       "reportedAt": null,
       "region": null,
       "liftType": "lift",
-      "statusNote": "technisches Problem"
+      "statusNote": "voraussichtlich verzögerte Betriebsaufnahme - technisches Problem",
+      "plannedOpen": true
     },
     {
       "id": "laax-20",
@@ -248,20 +253,19 @@
     {
       "id": "laax-27",
       "name": "LAAX - Crap Sogn Gion",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "lift",
-      "statusNote": "technisches Problem",
-      "plannedOpen": true
-    },
-    {
-      "id": "laax-28",
-      "name": "FlemX Segnes - Cassons",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "lift"
+    },
+    {
+      "id": "laax-28",
+      "name": "FlemX Segnes - Cassons",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "lift",
+      "statusNote": "Am 31.12.2026 aufgrund Wettervorhersage geschlossen"
     },
     {
       "id": "laax-29",
@@ -281,8 +285,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 104,
-    "closed": 45,
+    "open": 98,
+    "closed": 51,
     "unknown": 0,
     "total": 149
   },
@@ -396,7 +400,7 @@
       "id": "laax-p15",
       "name": "Viwalti",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -774,14 +778,14 @@
       "id": "laax-p69",
       "name": "Vivorak",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "laax-p70",
       "name": "Uno",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1005,7 +1009,7 @@
       "id": "laax-p102",
       "name": "Crest la Siala - Plaun (Japanese)",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1019,7 +1023,7 @@
       "id": "laax-p104",
       "name": "Ofen",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1061,7 +1065,7 @@
       "id": "laax-p110",
       "name": "Altes Trasse",
       "kind": "slope",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

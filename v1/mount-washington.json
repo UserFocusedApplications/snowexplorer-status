@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Mount Washington Alpine Resort",
     "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
@@ -28,14 +28,6 @@
   "lifts": [
     {
       "id": "mount-washington-0",
-      "name": "Eagle Express",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "mount-washington-1",
       "name": "Mid",
       "status": "open",
       "reportedAt": null,
@@ -43,9 +35,17 @@
       "liftType": null
     },
     {
-      "id": "mount-washington-2",
+      "id": "mount-washington-1",
       "name": "Upper",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "mount-washington-2",
+      "name": "Eagle Express",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -116,9 +116,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 37,
-    "closed": 24,
-    "unknown": 36,
+    "open": 24,
+    "closed": 41,
+    "unknown": 32,
     "total": 97
   },
   "pistes": [
@@ -238,7 +238,7 @@
       "id": "mount-washington-p16",
       "name": "Tyee",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -271,58 +271,58 @@
     },
     {
       "id": "mount-washington-p21",
-      "name": "■ Parkview",
+      "name": "■ Easy Rider",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p22",
-      "name": "● Jacks",
+      "name": "Exhibition",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p23",
-      "name": "Exhibition",
+      "name": "■ Parkview",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p24",
+      "name": "● Jacks",
+      "kind": null,
+      "status": "unknown",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p25",
       "name": "■ Good Time Glades",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p25",
+      "id": "mount-washington-p26",
       "name": "◆ Exhibition Upper",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p26",
+      "id": "mount-washington-p27",
       "name": "◆ Old Red",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p27",
+      "id": "mount-washington-p28",
       "name": "◆ White Cap",
       "kind": null,
       "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "mount-washington-p28",
-      "name": "■ Easy Rider",
-      "kind": null,
-      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -336,7 +336,7 @@
       "id": "mount-washington-p30",
       "name": "Upper Coaster",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -350,28 +350,28 @@
       "id": "mount-washington-p32",
       "name": "Upper East Bull",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p33",
       "name": "◆ Chimney",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p34",
       "name": "■ Cassie's Gold",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p35",
       "name": "Upper Hawk",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -390,91 +390,91 @@
     },
     {
       "id": "mount-washington-p38",
-      "name": "◆ Tyee Upper",
+      "name": "◆◆ West Basin",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p39",
-      "name": "◆◆ West Basin",
+      "name": "◆ Tyee Upper",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p40",
+      "name": "■ Milky Way",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "mount-washington-p41",
       "name": "Lower O'Henry",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p41",
+      "id": "mount-washington-p42",
       "name": "■ Linton's Loop",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "mount-washington-p42",
-      "name": "■ Milky Way",
-      "kind": null,
-      "status": "unknown",
-      "reportedAt": null
-    },
-    {
       "id": "mount-washington-p43",
-      "name": "◆ Eagle",
+      "name": "◆◆ Top of the World Chutes",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p44",
-      "name": "Upper O'Henry",
+      "name": "◆ Powder Face",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p45",
-      "name": "◆ Powder Face",
+      "name": "Upper O'Henry",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p46",
-      "name": "■ Upper Whiskey Jack",
+      "name": "◆ Harry's Trees",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p47",
-      "name": "◆ Harry's Trees",
+      "name": "◆ Eagle",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p48",
       "name": "■ Upper Retirement",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p49",
-      "name": "◆ Hawk",
+      "name": "■ Upper Whiskey Jack",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p50",
-      "name": "◆◆ Top of the World Chutes",
+      "name": "◆ Hawk",
       "kind": null,
       "status": "open",
       "reportedAt": null
@@ -483,7 +483,7 @@
       "id": "mount-washington-p51",
       "name": "Upper Westerley",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -623,7 +623,7 @@
       "id": "mount-washington-p71",
       "name": "Parkview",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -663,142 +663,142 @@
     },
     {
       "id": "mount-washington-p77",
-      "name": "◆◆ Crikey",
+      "name": "■ Dingo",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p78",
-      "name": "● Fools Gold",
+      "name": "◆◆ Crikey",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p79",
-      "name": "◆◆ Billabong",
+      "name": "● Fools Gold",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p80",
-      "name": "◆◆ Boomerang",
+      "name": "◆◆ Billabong",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p81",
-      "name": "◆◆ Brumbys",
+      "name": "◆◆ Boomerang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p82",
-      "name": "◆◆ Copper",
+      "name": "◆◆ Brumbys",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p83",
-      "name": "◆◆ Head Wall",
+      "name": "◆◆ Copper",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p84",
-      "name": "◆◆ Mangroves",
+      "name": "◆◆ Head Wall",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p85",
-      "name": "◆◆ North Bowl",
+      "name": "◆◆ Mangroves",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p86",
-      "name": "◆◆ North Glades",
+      "name": "◆◆ North Bowl",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p87",
-      "name": "◆◆ Sucker Chutes",
+      "name": "◆◆ North Glades",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p88",
-      "name": "◆◆ Thunderdome",
+      "name": "◆◆ Sucker Chutes",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p89",
-      "name": "◆ Bonanza",
+      "name": "◆◆ Thunderdome",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p90",
-      "name": "◆ Boom Front",
+      "name": "◆ Bonanza",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p91",
-      "name": "◆ Gateway Glades",
+      "name": "◆ Boom Front",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p92",
-      "name": "◆ Gold Digger",
+      "name": "◆ Gateway Glades",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p93",
-      "name": "◆ Midas",
+      "name": "◆ Gold Digger",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p94",
-      "name": "◆ Paydirt",
+      "name": "◆ Midas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p95",
-      "name": "◆ The Miner",
+      "name": "◆ Paydirt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mount-washington-p96",
-      "name": "■ Dingo",
+      "name": "◆ The Miner",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ],
