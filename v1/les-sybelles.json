@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T09:22:58+00:00",
-  "validUntil": "2027-01-07T09:22:58+00:00",
+  "fetchedAt": "2026-12-31T10:52:48+00:00",
+  "validUntil": "2027-01-07T10:52:48+00:00",
   "source": {
     "name": "Les Sybelles",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
@@ -21,9 +21,9 @@
     "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)"
   },
   "counts": {
-    "open": 42,
-    "closed": 9,
-    "unknown": 7,
+    "open": 37,
+    "closed": 16,
+    "unknown": 5,
     "total": 58
   },
   "lifts": [
@@ -190,7 +190,7 @@
     {
       "id": "les-sybelles-20",
       "name": "Pierre du Turc",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -198,7 +198,7 @@
     {
       "id": "les-sybelles-21",
       "name": "Deux Croix",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -206,7 +206,7 @@
     {
       "id": "les-sybelles-22",
       "name": "21-TK 2 CROIX",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -214,7 +214,7 @@
     {
       "id": "les-sybelles-23",
       "name": "Chamois 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -222,7 +222,7 @@
     {
       "id": "les-sybelles-24",
       "name": "Chamois 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -230,7 +230,7 @@
     {
       "id": "les-sybelles-25",
       "name": "Plan de la Combe",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -286,7 +286,7 @@
     {
       "id": "les-sybelles-32",
       "name": "Grand Truc",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -398,7 +398,7 @@
     {
       "id": "les-sybelles-46",
       "name": "Blanchards",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -406,7 +406,7 @@
     {
       "id": "les-sybelles-47",
       "name": "69-TSF BALME",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -493,9 +493,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 77,
-    "closed": 29,
-    "unknown": 15,
+    "open": 73,
+    "closed": 38,
+    "unknown": 10,
     "total": 121
   },
   "pistes": [
@@ -790,21 +790,21 @@
       "id": "les-sybelles-p41",
       "name": "BoarderCross",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p42",
       "name": "CHAMOIS",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p43",
       "name": "COMBE ABBESSE",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -818,14 +818,14 @@
       "id": "les-sybelles-p45",
       "name": "LES DEUX CROIX",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p46",
       "name": "PLAN DE LA COMBE",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -937,7 +937,7 @@
       "id": "les-sybelles-p62",
       "name": "GRAND TRUC",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -986,7 +986,7 @@
       "id": "les-sybelles-p69",
       "name": "LOUIS BUISSON",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1028,7 +1028,7 @@
       "id": "les-sybelles-p75",
       "name": "La Villarine",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1210,7 +1210,7 @@
       "id": "les-sybelles-p101",
       "name": "MARMOTTES",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {

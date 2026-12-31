@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T09:22:58+00:00",
-  "validUntil": "2027-01-07T09:22:58+00:00",
+  "fetchedAt": "2026-12-31T10:52:48+00:00",
+  "validUntil": "2027-01-07T10:52:48+00:00",
   "source": {
     "name": "Le Grand Massif",
     "url": "https://www.grand-massif.com/infos-ouverture-pistes/",
@@ -21,16 +21,16 @@
     "license": "Grand Massif / Les Carroz live snow report"
   },
   "counts": {
-    "open": 35,
-    "closed": 23,
-    "unknown": 4,
+    "open": 29,
+    "closed": 27,
+    "unknown": 6,
     "total": 62
   },
   "lifts": [
     {
       "id": "le-grand-massif-0",
       "name": "Aup de Véran",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "le-grand-massif-2",
       "name": "Aujon",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -70,7 +70,7 @@
     {
       "id": "le-grand-massif-5",
       "name": "tk stade de slalom",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "le-grand-massif-12",
       "name": "Grandes Platières",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -174,7 +174,7 @@
     {
       "id": "le-grand-massif-18",
       "name": "Grand Vans",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -206,7 +206,7 @@
     {
       "id": "le-grand-massif-22",
       "name": "Bissac",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -398,7 +398,7 @@
     {
       "id": "le-grand-massif-46",
       "name": "Grand Massif Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -406,7 +406,7 @@
     {
       "id": "le-grand-massif-47",
       "name": "Vercland",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -414,7 +414,7 @@
     {
       "id": "le-grand-massif-48",
       "name": "Damoiseaux",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -422,7 +422,7 @@
     {
       "id": "le-grand-massif-49",
       "name": "Demoiselles",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -462,7 +462,7 @@
     {
       "id": "le-grand-massif-54",
       "name": "Soleil",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -525,10 +525,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 61,
-    "closed": 80,
+    "open": 59,
+    "closed": 81,
     "unknown": 10,
-    "total": 151
+    "total": 150
   },
   "pistes": [
     {
@@ -619,7 +619,7 @@
       "id": "le-grand-massif-p12",
       "name": "calcite",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -927,7 +927,7 @@
       "id": "le-grand-massif-p56",
       "name": "tourmaline",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1149,440 +1149,433 @@
     },
     {
       "id": "le-grand-massif-p88",
-      "name": "BOARDER PLEIN SOLEIL",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "le-grand-massif-p89",
       "name": "debutant",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p90",
+      "id": "le-grand-massif-p89",
       "name": "essertoux",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p91",
+      "id": "le-grand-massif-p90",
       "name": "marvel bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p92",
+      "id": "le-grand-massif-p91",
       "name": "marvel haut",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p93",
+      "id": "le-grand-massif-p92",
       "name": "marveline",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p94",
+      "id": "le-grand-massif-p93",
       "name": "chalets bas",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p95",
+      "id": "le-grand-massif-p94",
       "name": "chalets haut",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p96",
+      "id": "le-grand-massif-p95",
       "name": "charnia bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p97",
+      "id": "le-grand-massif-p96",
       "name": "charnia haut",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p98",
+      "id": "le-grand-massif-p97",
       "name": "doina",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p99",
+      "id": "le-grand-massif-p98",
       "name": "etoiles",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p100",
+      "id": "le-grand-massif-p99",
       "name": "les chars bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p101",
+      "id": "le-grand-massif-p100",
       "name": "les chars haut",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p102",
+      "id": "le-grand-massif-p101",
       "name": "sairon",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p103",
+      "id": "le-grand-massif-p102",
       "name": "Les 7 Frères",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p104",
+      "id": "le-grand-massif-p103",
       "name": "vieille",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p105",
+      "id": "le-grand-massif-p104",
       "name": "bergin",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p106",
+      "id": "le-grand-massif-p105",
       "name": "crete bas",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p107",
+      "id": "le-grand-massif-p106",
       "name": "crete haut",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p108",
+      "id": "le-grand-massif-p107",
       "name": "laberieu",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p109",
+      "id": "le-grand-massif-p108",
       "name": "stade morillon",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p110",
+      "id": "le-grand-massif-p109",
       "name": "itineraire lanche",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p111",
+      "id": "le-grand-massif-p110",
       "name": "paccoty",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p112",
+      "id": "le-grand-massif-p111",
       "name": "babuche",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p113",
+      "id": "le-grand-massif-p112",
       "name": "chateau",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p114",
+      "id": "le-grand-massif-p113",
       "name": "demoiselles",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p115",
+      "id": "le-grand-massif-p114",
       "name": "lesiere",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p116",
+      "id": "le-grand-massif-p115",
       "name": "pendants",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p117",
+      "id": "le-grand-massif-p116",
       "name": "aouia bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p118",
+      "id": "le-grand-massif-p117",
       "name": "aouia haut",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p119",
+      "id": "le-grand-massif-p118",
       "name": "Écureuil",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p120",
+      "id": "le-grand-massif-p119",
       "name": "oratoire bas",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p121",
+      "id": "le-grand-massif-p120",
       "name": "oratoire haut",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p122",
+      "id": "le-grand-massif-p121",
       "name": "soleil",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p123",
+      "id": "le-grand-massif-p122",
       "name": "bouquetin",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p124",
+      "id": "le-grand-massif-p123",
       "name": "grand cret",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p125",
+      "id": "le-grand-massif-p124",
       "name": "plateau",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p126",
+      "id": "le-grand-massif-p125",
       "name": "stade plateau",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p127",
+      "id": "le-grand-massif-p126",
       "name": "stade soleil",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p128",
+      "id": "le-grand-massif-p127",
       "name": "blanchot",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p129",
+      "id": "le-grand-massif-p128",
       "name": "chemin a moccand",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p130",
+      "id": "le-grand-massif-p129",
       "name": "dahu",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p131",
+      "id": "le-grand-massif-p130",
       "name": "gouilles",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p132",
+      "id": "le-grand-massif-p131",
       "name": "verosse",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p133",
+      "id": "le-grand-massif-p132",
       "name": "verosse direct",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p134",
+      "id": "le-grand-massif-p133",
       "name": "zone pedagogique",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p135",
+      "id": "le-grand-massif-p134",
       "name": "lac",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p136",
+      "id": "le-grand-massif-p135",
       "name": "marmotte bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p137",
+      "id": "le-grand-massif-p136",
       "name": "marmotte haut",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p138",
+      "id": "le-grand-massif-p137",
       "name": "parements",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p139",
+      "id": "le-grand-massif-p138",
       "name": "stade de la croix",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p140",
+      "id": "le-grand-massif-p139",
       "name": "aigle noir bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p141",
+      "id": "le-grand-massif-p140",
       "name": "aigle noir haut",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p142",
+      "id": "le-grand-massif-p141",
       "name": "chamois",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p143",
+      "id": "le-grand-massif-p142",
       "name": "corne bas",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p144",
+      "id": "le-grand-massif-p143",
       "name": "corne haut",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p145",
+      "id": "le-grand-massif-p144",
       "name": "combe",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p146",
+      "id": "le-grand-massif-p145",
       "name": "Fontaine",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p147",
+      "id": "le-grand-massif-p146",
       "name": "balme",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p148",
+      "id": "le-grand-massif-p147",
       "name": "feulatiere",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p149",
+      "id": "le-grand-massif-p148",
       "name": "salvagny",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "le-grand-massif-p150",
+      "id": "le-grand-massif-p149",
       "name": "pepiniere",
       "kind": null,
       "status": "closed",
