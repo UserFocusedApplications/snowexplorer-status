@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:48+00:00",
-  "validUntil": "2027-01-07T10:52:48+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Skigebiet Fellhorn/Kanzelwand",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -21,15 +21,15 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus Oberstdorf/Kleinwalsertal"
   },
   "counts": {
-    "open": 12,
-    "closed": 2,
+    "open": 4,
+    "closed": 10,
     "unknown": 0,
     "total": 14
   },
   "lifts": [
     {
       "id": "fellhorn-kanzelwand-0",
-      "name": "Fellhornbahn II Lower",
+      "name": "Fellhornbahn I",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -37,22 +37,6 @@
     },
     {
       "id": "fellhorn-kanzelwand-1",
-      "name": "Fellhornbahn II Upper",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-2",
-      "name": "Fellhorn-Gipfelbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-3",
       "name": "See-Eckbahn",
       "status": "open",
       "reportedAt": null,
@@ -60,32 +44,48 @@
       "liftType": null
     },
     {
+      "id": "fellhorn-kanzelwand-2",
+      "name": "Fellhornbahn II Lower",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-3",
+      "name": "Fellhornbahn II Upper",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
       "id": "fellhorn-kanzelwand-4",
-      "name": "Scheidtobelbahn",
-      "status": "open",
+      "name": "Fellhorn-Gipfelbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "fellhorn-kanzelwand-5",
-      "name": "Möserbahn",
-      "status": "open",
+      "name": "Scheidtobelbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "fellhorn-kanzelwand-6",
-      "name": "Swisscord",
-      "status": "open",
+      "name": "Möserbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "fellhorn-kanzelwand-7",
-      "name": "Fellhornbahn I",
+      "name": "Swisscord",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -93,30 +93,6 @@
     },
     {
       "id": "fellhorn-kanzelwand-8",
-      "name": "Kanzelwandbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-9",
-      "name": "Zweiländerbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-10",
-      "name": "Zwerenalpbahn",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-11",
       "name": "Kesslerlift",
       "status": "open",
       "reportedAt": null,
@@ -124,9 +100,33 @@
       "liftType": null
     },
     {
-      "id": "fellhorn-kanzelwand-12",
+      "id": "fellhorn-kanzelwand-9",
       "name": "Ideallift",
       "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-10",
+      "name": "Kanzelwandbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-11",
+      "name": "Zweiländerbahn",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-12",
+      "name": "Zwerenalpbahn",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,8 +141,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 20,
-    "closed": 7,
+    "open": 10,
+    "closed": 17,
     "unknown": 1,
     "total": 28
   },
@@ -177,149 +177,149 @@
     },
     {
       "id": "fellhorn-kanzelwand-p4",
-      "name": "Heubichl-Piste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p5",
-      "name": "Möser-Piste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p6",
-      "name": "Damen-Abfahrt",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p7",
-      "name": "Obere Geren-Piste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p8",
-      "name": "Walsergund-Piste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p9",
-      "name": "Standard-Piste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p10",
       "name": "a Buckelpiste Haushang",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p11",
+      "id": "fellhorn-kanzelwand-p5",
       "name": "b Route Stieralp",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p12",
-      "name": "Möserroute",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p13",
-      "name": "Route Katzenkopf",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p14",
-      "name": "Bierenwangpiste",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-p15",
+      "id": "fellhorn-kanzelwand-p6",
       "name": "Faistenoy-Abfahrt",
       "kind": null,
       "status": "unknown",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p16",
+      "id": "fellhorn-kanzelwand-p7",
       "name": "Branntwein-Piste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p17",
+      "id": "fellhorn-kanzelwand-p8",
+      "name": "Heubichl-Piste",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p9",
+      "name": "Möser-Piste",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p10",
+      "name": "Damen-Abfahrt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p11",
       "name": "Katzenkopf-Piste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p18",
+      "id": "fellhorn-kanzelwand-p12",
+      "name": "Obere Geren-Piste",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p13",
+      "name": "Walsergund-Piste",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p14",
+      "name": "Standard-Piste",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p15",
+      "name": "Möserroute",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p16",
+      "name": "Route Katzenkopf",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p17",
       "name": "Fellhorn-Steilhang",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p19",
+      "id": "fellhorn-kanzelwand-p18",
       "name": "Lifttrasse",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p20",
-      "name": "2-Länder-Piste",
+      "id": "fellhorn-kanzelwand-p19",
+      "name": "Bierenwangpiste",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p21",
+      "id": "fellhorn-kanzelwand-p20",
       "name": "Zwerenalp-Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p22",
+      "id": "fellhorn-kanzelwand-p21",
       "name": "Talabfahrt Kanzelwand",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p23",
+      "id": "fellhorn-kanzelwand-p22",
       "name": "Kessler-Hang",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "fellhorn-kanzelwand-p24",
+      "id": "fellhorn-kanzelwand-p23",
       "name": "Ideallift-Abfahrt",
       "kind": null,
       "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-p24",
+      "name": "2-Länder-Piste",
+      "kind": null,
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -345,6 +345,6 @@
     }
   ],
   "snow": {
-    "depthCm": 193
+    "depthCm": 205
   }
 }

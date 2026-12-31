@@ -11,8 +11,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:48+00:00",
-  "validUntil": "2027-01-07T10:52:48+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Tegelbergbahn",
     "url": "https://www.tegelbergbahn.de/de",
@@ -20,10 +20,10 @@
     "license": "Tegelbergbahn — Welche Bahnen sind heute geöffnet (tegelbergbahn.de)"
   },
   "counts": {
-    "open": 1,
+    "open": 2,
     "closed": 3,
     "unknown": 0,
-    "total": 4
+    "total": 5
   },
   "lifts": [
     {
@@ -36,6 +36,14 @@
     },
     {
       "id": "tegelbergbahn-1",
+      "name": "Tegelbergbahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "tegelbergbahn-2",
       "name": "Falkenlift",
       "status": "closed",
       "reportedAt": null,
@@ -43,7 +51,7 @@
       "liftType": null
     },
     {
-      "id": "tegelbergbahn-2",
+      "id": "tegelbergbahn-3",
       "name": "Adlerlift",
       "status": "closed",
       "reportedAt": null,
@@ -51,7 +59,7 @@
       "liftType": null
     },
     {
-      "id": "tegelbergbahn-3",
+      "id": "tegelbergbahn-4",
       "name": "Sommerrodelbahn",
       "status": "closed",
       "reportedAt": null,

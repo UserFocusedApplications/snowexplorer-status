@@ -11,8 +11,8 @@
   "timezone": "America/Edmonton",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:48+00:00",
-  "validUntil": "2027-01-07T10:52:48+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Panorama Mountain Resort",
     "url": "https://www.panoramaresort.com/snow-report/",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 9,
-    "closed": 2,
-    "unknown": 0,
+    "closed": 1,
+    "unknown": 1,
     "total": 11
   },
   "lifts": [
@@ -45,7 +45,7 @@
     {
       "id": "panorama-mountain-resort-2",
       "name": "Red Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -116,9 +116,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 113,
+    "open": 114,
     "closed": 28,
-    "unknown": 1,
+    "unknown": 0,
     "total": 142
   },
   "pistes": [
@@ -252,7 +252,7 @@
       "id": "panorama-mountain-resort-p18",
       "name": "Eagle Glide",
       "kind": "beginner",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1118,7 +1118,7 @@
     }
   ],
   "snow": {
-    "valleyCm": 41,
-    "mountainCm": 66
+    "valleyCm": 43,
+    "mountainCm": 68
   }
 }

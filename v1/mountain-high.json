@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T13:45:04+00:00",
-  "validUntil": "2027-01-04T13:45:04+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Mountain High",
     "url": "https://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
@@ -21,9 +21,9 @@
   },
   "counts": {
     "open": 0,
-    "closed": 3,
-    "unknown": 7,
-    "total": 10
+    "closed": 2,
+    "unknown": 4,
+    "total": 6
   },
   "lifts": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "mountain-high-1",
       "name": "Conquest",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -69,49 +69,17 @@
     {
       "id": "mountain-high-5",
       "name": "Snowflake",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
-    },
-    {
-      "id": "mountain-high-6",
-      "name": "Competition",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "double"
-    },
-    {
-      "id": "mountain-high-7",
-      "name": "Discovery",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "quad"
-    },
-    {
-      "id": "mountain-high-8",
-      "name": "Easy Rider",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "double"
-    },
-    {
-      "id": "mountain-high-9",
-      "name": "Mtn High Express",
-      "status": "unknown",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "quad"
     }
   ],
   "pisteCounts": {
     "open": 0,
-    "closed": 39,
-    "unknown": 11,
-    "total": 50
+    "closed": 24,
+    "unknown": 10,
+    "total": 34
   },
   "pistes": [
     {
@@ -167,7 +135,7 @@
       "id": "mountain-high-p7",
       "name": "Conquest",
       "kind": "intermediate",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -351,122 +319,10 @@
       "kind": "intermediate",
       "status": "unknown",
       "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p34",
-      "name": "Boardwalk",
-      "kind": "beginner",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p35",
-      "name": "Canyon",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p36",
-      "name": "Catalina",
-      "kind": "beginner",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p37",
-      "name": "Colt 45",
-      "kind": "advanced",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p38",
-      "name": "Cut Off",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p39",
-      "name": "First Tracks",
-      "kind": "beginner",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p40",
-      "name": "Goldrush",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p41",
-      "name": "Magnum",
-      "kind": "advanced",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p42",
-      "name": "Olympic Bowl",
-      "kind": "expert",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p43",
-      "name": "Rangers",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p44",
-      "name": "Route 66",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p45",
-      "name": "Sepp's",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p46",
-      "name": "Stampede",
-      "kind": "intermediate",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p47",
-      "name": "Sundance",
-      "kind": "advanced",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p48",
-      "name": "Sunset",
-      "kind": "beginner",
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "mountain-high-p49",
-      "name": "Wildcard",
-      "kind": "advanced",
-      "status": "closed",
-      "reportedAt": null
     }
   ],
   "snow": {
-    "valleyCm": 3,
-    "newCm": 7
+    "valleyCm": 7,
+    "newCm": 1
   }
 }

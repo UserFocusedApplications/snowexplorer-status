@@ -11,8 +11,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:48+00:00",
-  "validUntil": "2027-01-07T10:52:48+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Leysin",
     "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=32",
@@ -21,15 +21,15 @@
   },
   "counts": {
     "open": 0,
-    "closed": 5,
-    "unknown": 6,
+    "closed": 11,
+    "unknown": 0,
     "total": 11
   },
   "lifts": [
     {
       "id": "leysin-0",
       "name": "Aï-Chaux-de-Mont",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "leysin-1",
       "name": "Choulet - Le Fer",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "leysin-4",
       "name": "Leysin - Tête d'Aï",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "leysin-7",
       "name": "Aï - Berneuse",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "leysin-8",
       "name": "Fer-Brion-Tête d'Aï",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,16 +109,16 @@
     {
       "id": "leysin-10",
       "name": "Télécorde d'Aï",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 4,
-    "closed": 9,
-    "unknown": 9,
+    "open": 0,
+    "closed": 22,
+    "unknown": 0,
     "total": 22
   },
   "pistes": [
@@ -126,21 +126,21 @@
       "id": "leysin-p0",
       "name": "Chaux de Mont sup",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p1",
       "name": "Rouge Leysin",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p2",
       "name": "Bleue Berneuse",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -154,7 +154,7 @@
       "id": "leysin-p4",
       "name": "Le Fer",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -182,35 +182,35 @@
       "id": "leysin-p8",
       "name": "Bleue Leysin",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p9",
       "name": "Rouge LTA",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p10",
       "name": "Bleue Chaux-de-Mont",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p11",
       "name": "Rte de Mayen",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p12",
       "name": "Choulet",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -238,21 +238,21 @@
       "id": "leysin-p16",
       "name": "Rouge Berneuse",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p17",
       "name": "Bleue Mayen",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "leysin-p18",
       "name": "Brion",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -273,7 +273,7 @@
       "id": "leysin-p21",
       "name": "Télécorde Aï",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     }
   ],

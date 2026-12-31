@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:45+00:00",
-  "validUntil": "2027-01-07T10:52:45+00:00",
+  "fetchedAt": "2026-12-31T13:39:57+00:00",
+  "validUntil": "2027-01-07T13:39:57+00:00",
   "source": {
     "name": "Stowe Mountain Resort",
     "url": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Stowe Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 7,
     "closed": 1,
-    "unknown": 10,
-    "total": 11
+    "unknown": 4,
+    "total": 12
   },
   "lifts": [
     {
       "id": "stowe-mountain-resort-0",
       "name": "Over Easy Transfer Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
@@ -37,7 +37,7 @@
     {
       "id": "stowe-mountain-resort-1",
       "name": "FourRunner Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "stowe-mountain-resort-2",
       "name": "Sunrise",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -61,13 +61,21 @@
     {
       "id": "stowe-mountain-resort-4",
       "name": "Mansfield Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "gondola"
     },
     {
       "id": "stowe-mountain-resort-5",
+      "name": "Toll House Double",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "double"
+    },
+    {
+      "id": "stowe-mountain-resort-6",
       "name": "Sensation Quad",
       "status": "unknown",
       "reportedAt": null,
@@ -75,7 +83,7 @@
       "liftType": "quad"
     },
     {
-      "id": "stowe-mountain-resort-6",
+      "id": "stowe-mountain-resort-7",
       "name": "Sunny Spruce Quad",
       "status": "unknown",
       "reportedAt": null,
@@ -83,7 +91,7 @@
       "liftType": "quad"
     },
     {
-      "id": "stowe-mountain-resort-7",
+      "id": "stowe-mountain-resort-8",
       "name": "Adventure Triple",
       "status": "unknown",
       "reportedAt": null,
@@ -91,15 +99,15 @@
       "liftType": "triple"
     },
     {
-      "id": "stowe-mountain-resort-8",
+      "id": "stowe-mountain-resort-9",
       "name": "Meadows Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
     },
     {
-      "id": "stowe-mountain-resort-9",
+      "id": "stowe-mountain-resort-10",
       "name": "Adventure Carpet",
       "status": "unknown",
       "reportedAt": null,
@@ -107,9 +115,9 @@
       "liftType": "conveyor"
     },
     {
-      "id": "stowe-mountain-resort-10",
+      "id": "stowe-mountain-resort-11",
       "name": "Meadows Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
