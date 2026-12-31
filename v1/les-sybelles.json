@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:48+00:00",
-  "validUntil": "2027-01-07T10:52:48+00:00",
+  "fetchedAt": "2026-12-31T13:40:07+00:00",
+  "validUntil": "2027-01-07T13:40:07+00:00",
   "source": {
     "name": "Les Sybelles",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
@@ -21,9 +21,9 @@
     "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)"
   },
   "counts": {
-    "open": 37,
-    "closed": 16,
-    "unknown": 5,
+    "open": 36,
+    "closed": 20,
+    "unknown": 2,
     "total": 58
   },
   "lifts": [
@@ -294,7 +294,7 @@
     {
       "id": "les-sybelles-33",
       "name": "Liaison",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -374,7 +374,7 @@
     {
       "id": "les-sybelles-43",
       "name": "Rouet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -382,7 +382,7 @@
     {
       "id": "les-sybelles-44",
       "name": "Eau d'Olle Express",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -398,7 +398,7 @@
     {
       "id": "les-sybelles-46",
       "name": "Blanchards",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -406,7 +406,7 @@
     {
       "id": "les-sybelles-47",
       "name": "69-TSF BALME",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -414,7 +414,7 @@
     {
       "id": "les-sybelles-48",
       "name": "Trois Lacs",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -422,7 +422,7 @@
     {
       "id": "les-sybelles-49",
       "name": "Petit Perron",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -493,9 +493,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 73,
-    "closed": 38,
-    "unknown": 10,
+    "open": 72,
+    "closed": 48,
+    "unknown": 1,
     "total": 121
   },
   "pistes": [
@@ -1154,7 +1154,7 @@
       "id": "les-sybelles-p93",
       "name": "BLANCHONS",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1175,14 +1175,14 @@
       "id": "les-sybelles-p96",
       "name": "CHALETS",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p97",
       "name": "COL DES LACS",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1203,7 +1203,7 @@
       "id": "les-sybelles-p100",
       "name": "LONGE COMBE",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1224,7 +1224,7 @@
       "id": "les-sybelles-p103",
       "name": "Panoramique",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1238,14 +1238,14 @@
       "id": "les-sybelles-p105",
       "name": "VALLONS",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p106",
       "name": "AIGUILLE",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1259,7 +1259,7 @@
       "id": "les-sybelles-p108",
       "name": "EDELWEISS",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1294,7 +1294,7 @@
       "id": "les-sybelles-p113",
       "name": "TUFS",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1308,7 +1308,7 @@
       "id": "les-sybelles-p115",
       "name": "ETENDARD",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
