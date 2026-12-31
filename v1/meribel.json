@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Méribel",
     "url": "https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/meribel",
@@ -20,9 +20,9 @@
     "license": "Les 3 Vallées live opening page"
   },
   "counts": {
-    "open": 41,
-    "closed": 0,
-    "unknown": 0,
+    "open": 36,
+    "closed": 2,
+    "unknown": 3,
     "total": 41
   },
   "lifts": [
@@ -77,7 +77,7 @@
     {
       "id": "meribel-6",
       "name": "Caves",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "meribel-9",
       "name": "Cherferie",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "meribel-12",
       "name": "Cote Brune",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -181,7 +181,7 @@
     {
       "id": "meribel-19",
       "name": "Legends",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "meribel-22",
       "name": "Mont Vallon",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -356,9 +356,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 73,
-    "closed": 17,
-    "unknown": 2,
+    "open": 69,
+    "closed": 20,
+    "unknown": 3,
     "total": 92
   },
   "pistes": [
@@ -415,7 +415,7 @@
       "id": "meribel-p7",
       "name": "Boulevard de la Loze",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -457,7 +457,7 @@
       "id": "meribel-p13",
       "name": "Campagnol",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -513,7 +513,7 @@
       "id": "meribel-p21",
       "name": "Combe du Vallon",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -583,7 +583,7 @@
       "id": "meribel-p31",
       "name": "Eterlou",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -618,7 +618,7 @@
       "id": "meribel-p36",
       "name": "Funny Run - Bump'N'Jump",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -653,7 +653,7 @@
       "id": "meribel-p41",
       "name": "Gypaète",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -926,14 +926,14 @@
       "id": "meribel-p80",
       "name": "Snowpark - Parcours noir",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "meribel-p81",
       "name": "Snowpark - Parcours rouge",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Splügen-Tambo",
     "url": "https://www.spluegen.ch/bergbahnen/status/",
@@ -20,9 +20,9 @@
     "license": "Bergbahnen Splügen-Tambo — eigener Wintersportbericht"
   },
   "counts": {
-    "open": 7,
+    "open": 6,
     "closed": 1,
-    "unknown": 0,
+    "unknown": 1,
     "total": 8
   },
   "lifts": [
@@ -69,7 +69,7 @@
     {
       "id": "spluegen-tambo-5",
       "name": "Zauberteppich lang",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -212,7 +212,8 @@
     }
   ],
   "snow": {
-    "valleyCm": 36,
-    "mountainCm": 62
+    "valleyCm": 39,
+    "mountainCm": 62,
+    "newCm": 3
   }
 }

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Snowbasin Resort",
     "url": "https://www.snowbasin.com/The-Mountain/Mountain-Report",
@@ -20,16 +20,16 @@
     "license": "Snowbasin Resort's own Mountain Report"
   },
   "counts": {
-    "open": 11,
-    "closed": 2,
-    "unknown": 0,
+    "open": 9,
+    "closed": 0,
+    "unknown": 4,
     "total": 13
   },
   "lifts": [
     {
       "id": "snowbasin-resort-0",
       "name": "Allen Peak Tram",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Tram"
@@ -37,7 +37,7 @@
     {
       "id": "snowbasin-resort-1",
       "name": "Needles Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -45,7 +45,7 @@
     {
       "id": "snowbasin-resort-2",
       "name": "Strawberry Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -61,7 +61,7 @@
     {
       "id": "snowbasin-resort-4",
       "name": "John Paul Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Detachable Chairlift"
@@ -109,7 +109,7 @@
     {
       "id": "snowbasin-resort-10",
       "name": "Grizzly Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Conveyor Lift"
@@ -132,8 +132,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 112,
-    "closed": 10,
+    "open": 110,
+    "closed": 12,
     "unknown": 0,
     "total": 122
   },
@@ -737,14 +737,14 @@
       "id": "snowbasin-resort-p85",
       "name": "Surprise",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "snowbasin-resort-p86",
       "name": "The Flank",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

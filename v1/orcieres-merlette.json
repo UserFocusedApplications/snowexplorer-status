@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Orcières Merlette 1850",
     "url": "https://pass.orcieres.com/fr/ouverture",
@@ -20,8 +20,8 @@
     "license": "Remontées Mécaniques d'Orcières — rapport d'ouvertures en direct (pass.orcieres.com)"
   },
   "counts": {
-    "open": 24,
-    "closed": 2,
+    "open": 22,
+    "closed": 4,
     "unknown": 0,
     "total": 26
   },
@@ -77,7 +77,7 @@
     {
       "id": "orcieres-merlette-6",
       "name": "Soleil",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,7 +173,7 @@
     {
       "id": "orcieres-merlette-18",
       "name": "Meollion 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -205,7 +205,7 @@
     {
       "id": "orcieres-merlette-22",
       "name": "Croze des Hommes",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -213,7 +213,7 @@
     {
       "id": "orcieres-merlette-23",
       "name": "Manrouse",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -236,9 +236,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 41,
-    "closed": 10,
-    "unknown": 1,
+    "open": 35,
+    "closed": 12,
+    "unknown": 5,
     "total": 52
   },
   "pistes": [
@@ -253,21 +253,21 @@
       "id": "orcieres-merlette-p1",
       "name": "Camille Ricou",
       "kind": "R",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p2",
       "name": "FAVUE",
       "kind": "R",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p3",
       "name": "LES LAUZIERES",
       "kind": "R",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -309,21 +309,21 @@
       "id": "orcieres-merlette-p9",
       "name": "FREISSINIERES",
       "kind": "B",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p10",
       "name": "Piste du Gnourou",
       "kind": "B",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p11",
       "name": "PRELLES",
       "kind": "B",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -337,14 +337,14 @@
       "id": "orcieres-merlette-p13",
       "name": "SIRENES",
       "kind": "B",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p14",
       "name": "BOARDERCROSS ALIZÉE BARON",
       "kind": "R",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -365,14 +365,14 @@
       "id": "orcieres-merlette-p17",
       "name": "STADE DE ROCHASSON",
       "kind": "R",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "orcieres-merlette-p18",
       "name": "CHEMIN DES LACS",
       "kind": "B",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -484,7 +484,7 @@
       "id": "orcieres-merlette-p34",
       "name": "BOTTE CROZE",
       "kind": "B",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -589,7 +589,7 @@
       "id": "orcieres-merlette-p49",
       "name": "LES HOMMES",
       "kind": "N",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

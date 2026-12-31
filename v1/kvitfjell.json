@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Oslo",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T08:21:54+00:00",
+  "validUntil": "2027-01-07T08:21:54+00:00",
   "source": {
     "name": "Kvitfjell",
     "url": "https://www.fnugg.no/kvitfjell/",
@@ -20,8 +20,8 @@
     "license": "fnugg.no — Hafjell heiser og løyper"
   },
   "counts": {
-    "open": 12,
-    "closed": 2,
+    "open": 11,
+    "closed": 3,
     "unknown": 0,
     "total": 14
   },
@@ -45,7 +45,7 @@
     {
       "id": "kvitfjell-2",
       "name": "Vestsiden Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -398,5 +398,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 10
+  }
 }
