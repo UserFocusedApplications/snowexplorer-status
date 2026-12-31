@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-30",
+  "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-30T13:39:11+00:00",
-  "validUntil": "2027-01-06T13:39:11+00:00",
+  "fetchedAt": "2026-12-31T09:22:58+00:00",
+  "validUntil": "2027-01-07T09:22:58+00:00",
   "source": {
     "name": "Les Contamines",
     "url": "https://lescontamines.net/ouverture.html",
@@ -21,10 +21,10 @@
     "license": "Resort's own report (SECMH live map, Les Contamines-Montjoie / Hauteluce)"
   },
   "counts": {
-    "open": 19,
-    "closed": 2,
-    "unknown": 0,
-    "total": 21
+    "open": 12,
+    "closed": 3,
+    "unknown": 2,
+    "total": 17
   },
   "lifts": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "les-contamines-4",
-      "name": "TC DE MONTJOIE LAY",
+      "name": "Plans",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -69,7 +69,7 @@
     },
     {
       "id": "les-contamines-5",
-      "name": "TC DE LA GORGE",
+      "name": "TC DE MONTJOIE LAY",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -77,7 +77,7 @@
     },
     {
       "id": "les-contamines-6",
-      "name": "Signal",
+      "name": "TC DE LA GORGE",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -85,6 +85,14 @@
     },
     {
       "id": "les-contamines-7",
+      "name": "Signal",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "les-contamines-8",
       "name": "Montjoie",
       "status": "open",
       "reportedAt": null,
@@ -92,7 +100,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-8",
+      "id": "les-contamines-9",
       "name": "Foyères",
       "status": "open",
       "reportedAt": null,
@@ -100,25 +108,17 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-9",
-      "name": "Olympique",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
       "id": "les-contamines-10",
-      "name": "Bûche Croisée",
-      "status": "open",
+      "name": "Olympique",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "les-contamines-11",
-      "name": "TK DU SIGNAL",
-      "status": "open",
+      "name": "Bûche Croisée",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,22 +141,6 @@
     },
     {
       "id": "les-contamines-14",
-      "name": "Tierces",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-15",
-      "name": "Nant Rouge",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-16",
       "name": "Jonction",
       "status": "open",
       "reportedAt": null,
@@ -164,23 +148,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-17",
-      "name": "Aiguille Croche",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-18",
-      "name": "Monument",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "les-contamines-19",
+      "id": "les-contamines-15",
       "name": "Véleray",
       "status": "closed",
       "reportedAt": null,
@@ -188,7 +156,7 @@
       "liftType": null
     },
     {
-      "id": "les-contamines-20",
+      "id": "les-contamines-16",
       "name": "Feux",
       "status": "closed",
       "reportedAt": null,
@@ -197,10 +165,10 @@
     }
   ],
   "pisteCounts": {
-    "open": 39,
-    "closed": 9,
+    "open": 33,
+    "closed": 14,
     "unknown": 0,
-    "total": 48
+    "total": 47
   },
   "pistes": [
     {
@@ -277,7 +245,7 @@
       "id": "les-contamines-p10",
       "name": "Prés",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -408,136 +376,132 @@
     },
     {
       "id": "les-contamines-p29",
-      "name": "OLYMPIQUE",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "les-contamines-p30",
       "name": "TOBOGAN",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p31",
+      "id": "les-contamines-p30",
       "name": "LES COINS BAS",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p32",
+      "id": "les-contamines-p31",
       "name": "LES COINS HAUT",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p33",
+      "id": "les-contamines-p32",
       "name": "MONUMENT",
       "kind": null,
-      "status": "open",
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "les-contamines-p33",
+      "name": "LES TIERCES",
+      "kind": null,
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-contamines-p34",
-      "name": "LES TIERCES",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "les-contamines-p35",
       "name": "NANT ROUGE",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p36",
+      "id": "les-contamines-p35",
       "name": "Besoens",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p37",
+      "id": "les-contamines-p36",
       "name": "BARTAVELLE",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p38",
+      "id": "les-contamines-p37",
       "name": "Rhodos",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p39",
+      "id": "les-contamines-p38",
       "name": "AIGUILLE",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p40",
+      "id": "les-contamines-p39",
       "name": "LA GREVETTAZ",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p41",
+      "id": "les-contamines-p40",
       "name": "Croche",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p42",
+      "id": "les-contamines-p41",
       "name": "LIAISON",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p43",
+      "id": "les-contamines-p42",
       "name": "REBANS BAS",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p44",
+      "id": "les-contamines-p43",
       "name": "REBANS HAUT",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p45",
+      "id": "les-contamines-p44",
       "name": "DAHU",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p46",
+      "id": "les-contamines-p45",
       "name": "Morgiers",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "les-contamines-p47",
+      "id": "les-contamines-p46",
       "name": "VERDASSES",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 27
+  }
 }

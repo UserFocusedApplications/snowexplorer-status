@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T08:21:54+00:00",
-  "validUntil": "2027-01-07T08:21:54+00:00",
+  "fetchedAt": "2026-12-31T09:22:58+00:00",
+  "validUntil": "2027-01-07T09:22:58+00:00",
   "source": {
     "name": "Crans-Montana",
     "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
@@ -21,9 +21,9 @@
     "license": "Crans-Montana Tourisme & Congrès / Crans-Montana Aminona (CMA) SA"
   },
   "counts": {
-    "open": 6,
-    "closed": 6,
-    "unknown": 13,
+    "open": 9,
+    "closed": 11,
+    "unknown": 5,
     "total": 25
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "crans-montana-2",
       "name": "Verdets",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -70,7 +70,7 @@
     {
       "id": "crans-montana-5",
       "name": "Nationale Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -78,7 +78,7 @@
     {
       "id": "crans-montana-6",
       "name": "Tapis roulant Espace découverte",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "crans-montana-11",
       "name": "Mérignou",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "crans-montana-14",
       "name": "Funitel Violettes-Plaine Morte",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -166,7 +166,7 @@
     {
       "id": "crans-montana-17",
       "name": "Télésiège Toula Inférieur",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -174,7 +174,7 @@
     {
       "id": "crans-montana-18",
       "name": "Télésiège Toula Supérieur",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -182,7 +182,7 @@
     {
       "id": "crans-montana-19",
       "name": "Tsa",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,9 +229,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 0,
+    "open": 11,
     "closed": 35,
-    "unknown": 38,
+    "unknown": 27,
     "total": 73
   },
   "pistes": [
@@ -281,7 +281,7 @@
       "id": "crans-montana-p6",
       "name": "Merbé",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -295,7 +295,7 @@
       "id": "crans-montana-p8",
       "name": "Cry d'Er",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -323,14 +323,14 @@
       "id": "crans-montana-p12",
       "name": "Chemin des dames",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p13",
       "name": "Verdets",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -358,7 +358,7 @@
       "id": "crans-montana-p17",
       "name": "Pas du loup",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -372,35 +372,35 @@
       "id": "crans-montana-p19",
       "name": "Etoile-Marolires",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p20",
       "name": "Mont Lachaux",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p21",
       "name": "Mont Lachaux",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p22",
       "name": "Mont-Lachaux Slalom",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p23",
       "name": "Mérignou",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -743,7 +743,7 @@
       "id": "crans-montana-p72",
       "name": "SNOW ISLAND Golf",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     }
   ]

@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T08:21:54+00:00",
-  "validUntil": "2027-01-07T08:21:54+00:00",
+  "fetchedAt": "2026-12-31T09:22:58+00:00",
+  "validUntil": "2027-01-07T09:22:58+00:00",
   "source": {
     "name": "Les Sybelles",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
@@ -21,9 +21,9 @@
     "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)"
   },
   "counts": {
-    "open": 44,
-    "closed": 4,
-    "unknown": 10,
+    "open": 42,
+    "closed": 9,
+    "unknown": 7,
     "total": 58
   },
   "lifts": [
@@ -78,7 +78,7 @@
     {
       "id": "les-sybelles-6",
       "name": "Gaston Express",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "les-sybelles-11",
       "name": "Nieblais 0",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "les-sybelles-12",
       "name": "Nieblais 1",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "les-sybelles-13",
       "name": "Nieblais 2",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "les-sybelles-14",
       "name": "Nieblais 3",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -294,7 +294,7 @@
     {
       "id": "les-sybelles-33",
       "name": "Liaison",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -358,7 +358,7 @@
     {
       "id": "les-sybelles-41",
       "name": "Plan du Moulin Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -398,7 +398,7 @@
     {
       "id": "les-sybelles-46",
       "name": "Blanchards",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -406,7 +406,7 @@
     {
       "id": "les-sybelles-47",
       "name": "69-TSF BALME",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -493,9 +493,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 79,
-    "closed": 25,
-    "unknown": 17,
+    "open": 77,
+    "closed": 29,
+    "unknown": 15,
     "total": 121
   },
   "pistes": [
@@ -538,7 +538,7 @@
       "id": "les-sybelles-p5",
       "name": "PLAN DE LA GUERRE",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -580,7 +580,7 @@
       "id": "les-sybelles-p11",
       "name": "OUILLON 2",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -811,7 +811,7 @@
       "id": "les-sybelles-p44",
       "name": "KL",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1266,7 +1266,7 @@
       "id": "les-sybelles-p109",
       "name": "GRANGES",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
