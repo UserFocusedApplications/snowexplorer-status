@@ -12,8 +12,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2026-12-31",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T10:52:45+00:00",
-  "validUntil": "2027-01-07T10:52:45+00:00",
+  "fetchedAt": "2026-12-31T13:39:57+00:00",
+  "validUntil": "2027-01-07T13:39:57+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,16 +21,16 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 0,
+    "open": 9,
     "closed": 10,
-    "unknown": 11,
+    "unknown": 2,
     "total": 21
   },
   "lifts": [
     {
       "id": "okemo-mountain-0",
       "name": "Sachem Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -38,7 +38,7 @@
     {
       "id": "okemo-mountain-1",
       "name": "F-10 Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -62,7 +62,7 @@
     {
       "id": "okemo-mountain-4",
       "name": "Coleman Brook Express Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -70,7 +70,7 @@
     {
       "id": "okemo-mountain-5",
       "name": "Quantum Six",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -110,7 +110,7 @@
     {
       "id": "okemo-mountain-10",
       "name": "Sunburst Six",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -118,7 +118,7 @@
     {
       "id": "okemo-mountain-11",
       "name": "Black Ridge Triple",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -142,7 +142,7 @@
     {
       "id": "okemo-mountain-14",
       "name": "Solitude Express Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -174,7 +174,7 @@
     {
       "id": "okemo-mountain-18",
       "name": "South Ridge Quad A",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -182,7 +182,7 @@
     {
       "id": "okemo-mountain-19",
       "name": "South Ridge Quad B",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 31,
-    "closed": 99,
+    "open": 35,
+    "closed": 95,
     "unknown": 0,
     "total": 130
   },
@@ -557,7 +557,7 @@
       "id": "okemo-mountain-p50",
       "name": "Fall Line",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -627,7 +627,7 @@
       "id": "okemo-mountain-p60",
       "name": "Scooter",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -837,7 +837,7 @@
       "id": "okemo-mountain-p90",
       "name": "Coleman Brook",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1047,7 +1047,7 @@
       "id": "okemo-mountain-p120",
       "name": "Sprint",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
