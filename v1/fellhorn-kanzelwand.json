@@ -12,8 +12,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T08:21:41+00:00",
-  "validUntil": "2027-01-08T08:21:41+00:00",
+  "fetchedAt": "2027-01-01T09:24:57+00:00",
+  "validUntil": "2027-01-08T09:24:57+00:00",
   "source": {
     "name": "Skigebiet Fellhorn/Kanzelwand",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -22,21 +22,13 @@
   },
   "counts": {
     "open": 12,
-    "closed": 1,
-    "unknown": 1,
+    "closed": 2,
+    "unknown": 0,
     "total": 14
   },
   "lifts": [
     {
       "id": "fellhorn-kanzelwand-0",
-      "name": "Fellhornbahn I",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "fellhorn-kanzelwand-1",
       "name": "Fellhornbahn II Lower",
       "status": "open",
       "reportedAt": null,
@@ -44,8 +36,16 @@
       "liftType": null
     },
     {
-      "id": "fellhorn-kanzelwand-2",
+      "id": "fellhorn-kanzelwand-1",
       "name": "Fellhornbahn II Upper",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "fellhorn-kanzelwand-2",
+      "name": "Fellhorn-Gipfelbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -85,8 +85,8 @@
     },
     {
       "id": "fellhorn-kanzelwand-7",
-      "name": "Fellhorn-Gipfelbahn",
-      "status": "unknown",
+      "name": "Fellhornbahn I",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -345,6 +345,6 @@
     }
   ],
   "snow": {
-    "depthCm": 200
+    "depthCm": 199
   }
 }
