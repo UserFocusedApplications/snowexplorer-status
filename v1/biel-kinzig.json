@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Biel - Kinzig",
     "url": "https://www.biel-kinzigag.ch/informationen/anlagenstatus/",
@@ -21,8 +21,8 @@
     "license": "Biel-Kinzig AG – Anlagenstatus (biel-kinzigag.ch)"
   },
   "counts": {
-    "open": 4,
-    "closed": 1,
+    "open": 5,
+    "closed": 0,
     "unknown": 0,
     "total": 5
   },
@@ -62,15 +62,15 @@
     {
       "id": "biel-kinzig-4",
       "name": "Zopfen - Eggen",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "sesselbahn2"
     }
   ],
   "pisteCounts": {
-    "open": 8,
-    "closed": 1,
+    "open": 7,
+    "closed": 2,
     "unknown": 0,
     "total": 9
   },
@@ -128,7 +128,7 @@
       "id": "biel-kinzig-p7",
       "name": "Hinter Weissenboden",
       "kind": "red",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -140,7 +140,7 @@
     }
   ],
   "snow": {
-    "newCm": 0,
-    "depthCm": 45
+    "newCm": 15,
+    "depthCm": 50
   }
 }

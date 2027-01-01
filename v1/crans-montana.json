@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Crans-Montana",
     "url": "https://www.crans-montana.ch/fr/etat_des_pistes_et_installations",
@@ -21,9 +21,9 @@
     "license": "Crans-Montana Tourisme & Congrès / Crans-Montana Aminona (CMA) SA"
   },
   "counts": {
-    "open": 8,
-    "closed": 15,
-    "unknown": 2,
+    "open": 15,
+    "closed": 3,
+    "unknown": 7,
     "total": 25
   },
   "lifts": [
@@ -54,7 +54,7 @@
     {
       "id": "crans-montana-3",
       "name": "Bellalui",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -62,7 +62,7 @@
     {
       "id": "crans-montana-4",
       "name": "Zabona",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -86,7 +86,7 @@
     {
       "id": "crans-montana-7",
       "name": "Snowpark",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -94,7 +94,7 @@
     {
       "id": "crans-montana-8",
       "name": "Crans-Merbé-Cry d'Er",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -102,7 +102,7 @@
     {
       "id": "crans-montana-9",
       "name": "Chetseron",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "crans-montana-10",
       "name": "Cry-d'Er",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "crans-montana-11",
       "name": "Mérignou",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "crans-montana-12",
       "name": "Barzettes - Marolires (Violettes Express)",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "crans-montana-13",
       "name": "Marolires - Violettes (Violettes Express)",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "crans-montana-14",
       "name": "Funitel Violettes-Plaine Morte",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -150,7 +150,7 @@
     {
       "id": "crans-montana-15",
       "name": "Cabane de bois",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -166,7 +166,7 @@
     {
       "id": "crans-montana-17",
       "name": "Télésiège Toula Inférieur",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -174,7 +174,7 @@
     {
       "id": "crans-montana-18",
       "name": "Télésiège Toula Supérieur",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -182,7 +182,7 @@
     {
       "id": "crans-montana-19",
       "name": "Tsa",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,9 +229,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 11,
-    "closed": 35,
-    "unknown": 27,
+    "open": 22,
+    "closed": 33,
+    "unknown": 18,
     "total": 73
   },
   "pistes": [
@@ -239,7 +239,7 @@
       "id": "crans-montana-p0",
       "name": "Boulevard",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -379,21 +379,21 @@
       "id": "crans-montana-p20",
       "name": "Mont Lachaux",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p21",
       "name": "Mont Lachaux",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p22",
       "name": "Mont-Lachaux Slalom",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -442,7 +442,7 @@
       "id": "crans-montana-p29",
       "name": "T2",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -463,42 +463,42 @@
       "id": "crans-montana-p32",
       "name": "Col du pochet",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p33",
       "name": "Nationale",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p34",
       "name": "Nationale intermédiaire",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p35",
       "name": "Nationale inférieure (stade)",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p36",
       "name": "Marmottes",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p37",
       "name": "Nationale 2",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -512,7 +512,7 @@
       "id": "crans-montana-p39",
       "name": "Ancienne Nationale",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -533,14 +533,14 @@
       "id": "crans-montana-p42",
       "name": "Brigitte",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "crans-montana-p43",
       "name": "Brigitte inférieure",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -554,7 +554,7 @@
       "id": "crans-montana-p45",
       "name": "Cabane de bois",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -568,7 +568,7 @@
       "id": "crans-montana-p47",
       "name": "Le Geiger",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -582,7 +582,7 @@
       "id": "crans-montana-p49",
       "name": "Barmaz",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -596,7 +596,7 @@
       "id": "crans-montana-p51",
       "name": "Le Plat",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {

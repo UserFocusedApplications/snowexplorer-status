@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Berlin",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Skigebiet Söllereck",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -20,15 +20,15 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus"
   },
   "counts": {
-    "open": 2,
-    "closed": 6,
+    "open": 7,
+    "closed": 1,
     "unknown": 0,
     "total": 8
   },
   "lifts": [
     {
       "id": "soellereck-0",
-      "name": "Söllis Winterwelt 1",
+      "name": "Söllereckbahn I",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "soellereck-1",
-      "name": "Söllis Winterwelt 2",
+      "name": "Söllereckbahn II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,40 +44,40 @@
     },
     {
       "id": "soellereck-2",
-      "name": "Söllereckbahn I",
-      "status": "closed",
+      "name": "Höllwieslift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "soellereck-3",
-      "name": "Söllereckbahn II",
-      "status": "closed",
+      "name": "Schrattenwangbahn",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "soellereck-4",
-      "name": "Höllwieslift",
-      "status": "closed",
+      "name": "Ochsenhöflelift",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "soellereck-5",
-      "name": "Schrattenwangbahn",
-      "status": "closed",
+      "name": "Söllis Winterwelt 1",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     },
     {
       "id": "soellereck-6",
-      "name": "Ochsenhöflelift",
-      "status": "closed",
+      "name": "Söllis Winterwelt 2",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -191,6 +191,6 @@
     }
   ],
   "snow": {
-    "depthCm": 206
+    "depthCm": 199
   }
 }

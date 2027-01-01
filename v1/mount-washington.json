@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Mount Washington Alpine Resort",
     "url": "https://www.mountwashington.ca/the-mountain/daily-dispatch/",
@@ -20,15 +20,15 @@
     "license": "Mount Washington daily dispatch and grooming report"
   },
   "counts": {
-    "open": 8,
-    "closed": 3,
+    "open": 9,
+    "closed": 2,
     "unknown": 0,
     "total": 11
   },
   "lifts": [
     {
       "id": "mount-washington-0",
-      "name": "Mid",
+      "name": "Eagle Express",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -36,7 +36,7 @@
     },
     {
       "id": "mount-washington-1",
-      "name": "Upper",
+      "name": "Mid",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -44,8 +44,8 @@
     },
     {
       "id": "mount-washington-2",
-      "name": "Eagle Express",
-      "status": "closed",
+      "name": "Upper",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -803,6 +803,6 @@
     }
   ],
   "snow": {
-    "depthCm": 295
+    "depthCm": 304
   }
 }

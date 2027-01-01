@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Killington Resort",
     "url": "https://killington.com/lifts-and-trails-status",
@@ -20,16 +20,16 @@
     "license": "Killington Resort's own Lifts & Trails Status report"
   },
   "counts": {
-    "open": 8,
+    "open": 0,
     "closed": 5,
-    "unknown": 6,
+    "unknown": 14,
     "total": 19
   },
   "lifts": [
     {
       "id": "killington-resort-0",
       "name": "North Ridge Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -53,7 +53,7 @@
     {
       "id": "killington-resort-3",
       "name": "Snowshed Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -61,7 +61,7 @@
     {
       "id": "killington-resort-4",
       "name": "Progression Carpet I",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Carpet"
@@ -69,7 +69,7 @@
     {
       "id": "killington-resort-5",
       "name": "Ramshead Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -77,7 +77,7 @@
     {
       "id": "killington-resort-6",
       "name": "K-1 Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -109,7 +109,7 @@
     {
       "id": "killington-resort-10",
       "name": "Northbrook Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -141,7 +141,7 @@
     {
       "id": "killington-resort-14",
       "name": "Superstar Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Six Person"
@@ -173,15 +173,15 @@
     {
       "id": "killington-resort-18",
       "name": "Snowdon Six Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Bubble"
     }
   ],
   "pisteCounts": {
-    "open": 54,
-    "closed": 101,
+    "open": 66,
+    "closed": 89,
     "unknown": 0,
     "total": 155
   },
@@ -260,7 +260,7 @@
       "id": "killington-resort-p10",
       "name": "Yodeler",
       "kind": "green",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -302,7 +302,7 @@
       "id": "killington-resort-p16",
       "name": "Timberline",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -771,14 +771,14 @@
       "id": "killington-resort-p83",
       "name": "Low Road",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "killington-resort-p84",
       "name": "Needles Eye - Lower",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -792,7 +792,7 @@
       "id": "killington-resort-p86",
       "name": "Needles Eye - Upper",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -848,7 +848,7 @@
       "id": "killington-resort-p94",
       "name": "Panic Button",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -890,7 +890,7 @@
       "id": "killington-resort-p100",
       "name": "Skyewalker",
       "kind": "green",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1016,7 +1016,7 @@
       "id": "killington-resort-p118",
       "name": "Escape",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1030,7 +1030,7 @@
       "id": "killington-resort-p120",
       "name": "Pipe Dream - Upper",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1121,14 +1121,14 @@
       "id": "killington-resort-p133",
       "name": "Conclusion - Lower",
       "kind": "double_black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "killington-resort-p134",
       "name": "Conclusion - Upper",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1177,7 +1177,7 @@
       "id": "killington-resort-p141",
       "name": "Highline Race Trail",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1226,14 +1226,14 @@
       "id": "killington-resort-p148",
       "name": "Racer's Edge",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "killington-resort-p149",
       "name": "Royal Flush - Lower",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

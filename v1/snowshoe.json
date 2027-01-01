@@ -11,10 +11,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": "2026-12-31T07:16:38-05:00",
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Snowshoe Mountain",
     "url": "https://www.mtnpowder.com/feed?resortId=2",
@@ -22,59 +22,65 @@
     "license": "Snowshoe Mountain mountain report (Alterra mtnfeed/mtnpowder widget feed)"
   },
   "counts": {
-    "open": 8,
+    "open": 0,
     "closed": 6,
-    "unknown": 0,
+    "unknown": 8,
     "total": 14
   },
   "lifts": [
     {
       "id": "snowshoe-0",
       "name": "Ballhooter High Speed Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-1",
       "name": "Grabhammer",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Triple Chair"
+      "liftType": "Triple Chair",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-2",
       "name": "Powderidge",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Triple Chair"
+      "liftType": "Triple Chair",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-3",
       "name": "Powder Monkey",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Quad Chair"
+      "liftType": "Quad Chair",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-4",
       "name": "Skidder",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Triple Chair"
+      "liftType": "Triple Chair",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-5",
       "name": "Soaring Eagle Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "High-Speed Quad"
+      "liftType": "High-Speed Quad",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-6",
@@ -87,18 +93,20 @@
     {
       "id": "snowshoe-7",
       "name": "Wonder Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Magic Carpet"
+      "liftType": "Magic Carpet",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-8",
       "name": "Cascade",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": "2026-12-31T07:16:38-05:00",
       "region": null,
-      "liftType": "Triple Chair"
+      "liftType": "Triple Chair",
+      "plannedOpen": true
     },
     {
       "id": "snowshoe-9",
@@ -142,9 +150,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 24,
+    "open": 25,
     "closed": 36,
-    "unknown": 1,
+    "unknown": 0,
     "total": 61
   },
   "pistes": [
@@ -453,7 +461,7 @@
       "id": "snowshoe-p43",
       "name": "Widowmaker",
       "kind": "Expert",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": "2026-12-31T07:16:38-05:00"
     },
     {

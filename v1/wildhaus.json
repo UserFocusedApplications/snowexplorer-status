@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Wildhaus",
     "url": "https://infosnow.ch/~apgmontagne/?type=ajax&tab=web-js&lang=de&id=76&saison=1",
@@ -21,8 +21,8 @@
     "license": "Bergbahnen Wildhaus AG — Live-Status über infosnow.ch (Widget auf wildhaus.ch eingebettet)"
   },
   "counts": {
-    "open": 0,
-    "closed": 6,
+    "open": 5,
+    "closed": 1,
     "unknown": 0,
     "total": 6
   },
@@ -30,7 +30,7 @@
     {
       "id": "wildhaus-0",
       "name": "Oberdorfbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -38,7 +38,7 @@
     {
       "id": "wildhaus-1",
       "name": "Freienalpbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "wildhaus-2",
       "name": "Gamsalpbahn",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -62,7 +62,7 @@
     {
       "id": "wildhaus-4",
       "name": "Oberdorflift",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -70,15 +70,15 @@
     {
       "id": "wildhaus-5",
       "name": "Zauberteppich Oberdorf",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 22,
+    "open": 11,
+    "closed": 11,
     "unknown": 0,
     "total": 22
   },
@@ -115,14 +115,14 @@
       "id": "wildhaus-p4",
       "name": "Oberdorf (0.6 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p5",
       "name": "Familienpiste (2.4 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -157,28 +157,28 @@
       "id": "wildhaus-p10",
       "name": "Gamsalp-Freienalp (1.5 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p11",
       "name": "Gamsalp-Freienalp (0.3 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p12",
       "name": "Gamsalp-Freienalp (0.3 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p13",
       "name": "Munggepfiff (1.4 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -192,35 +192,35 @@
       "id": "wildhaus-p15",
       "name": "Gamserrugg (2.3 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p16",
       "name": "Gamserrugg (0.4 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p17",
       "name": "Gamserrugg (0.5 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p18",
       "name": "Yeti (1.5 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "wildhaus-p19",
       "name": "Yeti (0.3 km)",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -239,7 +239,8 @@
     }
   ],
   "snow": {
-    "valleyCm": 20,
-    "mountainCm": 60
+    "valleyCm": 5,
+    "mountainCm": 60,
+    "newCm": 5
   }
 }
