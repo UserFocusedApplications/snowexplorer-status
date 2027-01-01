@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Detroit",
-  "operatingDay": "2026-12-28",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-28T09:37:14+00:00",
-  "validUntil": "2027-01-04T09:37:14+00:00",
+  "fetchedAt": "2027-01-01T20:28:19+00:00",
+  "validUntil": "2027-01-08T20:28:19+00:00",
   "source": {
     "name": "Mt. Brighton",
     "url": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -20,75 +20,90 @@
     "license": "Mt. Brighton's own lift and terrain status"
   },
   "counts": {
-    "open": 0,
-    "closed": 3,
-    "unknown": 0,
-    "total": 3
+    "open": 3,
+    "closed": 0,
+    "unknown": 1,
+    "total": 4
   },
   "lifts": [
     {
       "id": "mt-brighton-0",
       "name": "Carpet 10",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     },
     {
       "id": "mt-brighton-1",
-      "name": "Chair 2",
-      "status": "closed",
+      "name": "Chair 1",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
     },
     {
       "id": "mt-brighton-2",
+      "name": "Chair 2",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "triple"
+    },
+    {
+      "id": "mt-brighton-3",
       "name": "Rope Tow 8",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "tow"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 4,
+    "open": 5,
+    "closed": 0,
     "unknown": 0,
-    "total": 4
+    "total": 5
   },
   "pistes": [
     {
       "id": "mt-brighton-p0",
-      "name": "Spike's Folly",
-      "kind": "intermediate",
-      "status": "closed",
+      "name": "Larry's Way",
+      "kind": "beginner",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-brighton-p1",
-      "name": "Thalacker's",
+      "name": "Spike's Folly",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-brighton-p2",
-      "name": "Gasoline Alley",
-      "kind": "terrainpark",
-      "status": "closed",
+      "name": "Thalacker's",
+      "kind": "intermediate",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "mt-brighton-p3",
+      "name": "Gasoline Alley",
+      "kind": "terrainpark",
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "mt-brighton-p4",
       "name": "Sawtooth Ridge",
       "kind": "terrainpark",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ],
   "snow": {
     "newCm": 0,
-    "depthCm": 40
+    "depthCm": 45
   }
 }
