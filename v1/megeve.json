@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Megève",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=megeve&lang=fr&isSoir=false",
@@ -20,9 +20,9 @@
     "license": "Bulletin neige et ouvertures de Megève (Lumiplan), publié par les Remontées Mécaniques de Megève"
   },
   "counts": {
-    "open": 23,
+    "open": 22,
     "closed": 7,
-    "unknown": 0,
+    "unknown": 1,
     "total": 30
   },
   "lifts": [
@@ -85,7 +85,7 @@
     {
       "id": "megeve-7",
       "name": "Côte 2000",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -268,8 +268,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 52,
-    "closed": 15,
+    "open": 55,
+    "closed": 12,
     "unknown": 0,
     "total": 67
   },
@@ -509,7 +509,7 @@
       "id": "megeve-p33",
       "name": "STADE SLALOM",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -537,7 +537,7 @@
       "id": "megeve-p37",
       "name": "MARMOTTE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -572,7 +572,7 @@
       "id": "megeve-p42",
       "name": "DEBUTANTE",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Val Cenis",
     "url": "https://api.skionlive.com/api/v1/external-skolbox/feed-content-preview/151",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 26,
-    "closed": 1,
-    "unknown": 1,
+    "closed": 0,
+    "unknown": 2,
     "total": 28
   },
   "lifts": [
@@ -133,7 +133,7 @@
     {
       "id": "val-cenis-13",
       "name": "Essarts",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -149,7 +149,7 @@
     {
       "id": "val-cenis-15",
       "name": "Pont Noir",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -252,8 +252,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 52,
-    "closed": 15,
+    "open": 53,
+    "closed": 14,
     "unknown": 0,
     "total": 67
   },
@@ -640,7 +640,7 @@
       "id": "val-cenis-p54",
       "name": "Pont Noir",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

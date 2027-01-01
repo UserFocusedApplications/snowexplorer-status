@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Edmonton",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:40:07+00:00",
-  "validUntil": "2027-01-07T13:40:07+00:00",
+  "fetchedAt": "2027-01-01T08:21:41+00:00",
+  "validUntil": "2027-01-08T08:21:41+00:00",
   "source": {
     "name": "Lake Louise Ski Area",
     "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
@@ -132,8 +132,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 106,
-    "closed": 70,
+    "open": 108,
+    "closed": 68,
     "unknown": 0,
     "total": 176
   },
@@ -1171,14 +1171,14 @@
       "id": "lake-louise-ski-area-p147",
       "name": "Prunepickers",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "lake-louise-ski-area-p148",
       "name": "Ski Out",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1370,5 +1370,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 4
+  }
 }
