@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:56+00:00",
-  "validUntil": "2027-01-08T09:24:56+00:00",
+  "fetchedAt": "2027-01-01T20:28:19+00:00",
+  "validUntil": "2027-01-08T20:28:19+00:00",
   "source": {
     "name": "Mount Snow",
     "url": "https://www.mountsnow.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,16 +20,16 @@
     "license": "Mount Snow lift and terrain status"
   },
   "counts": {
-    "open": 1,
-    "closed": 9,
-    "unknown": 8,
+    "open": 8,
+    "closed": 8,
+    "unknown": 2,
     "total": 18
   },
   "lifts": [
     {
       "id": "mount-snow-0",
       "name": "Nitro Express #2",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "mount-snow-2",
       "name": "Grommet #1",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -53,7 +53,7 @@
     {
       "id": "mount-snow-3",
       "name": "Bluebird Express #17",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -77,7 +77,7 @@
     {
       "id": "mount-snow-6",
       "name": "Sundance Express #7",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -85,7 +85,7 @@
     {
       "id": "mount-snow-7",
       "name": "Discovery Shuttle #28",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -101,7 +101,7 @@
     {
       "id": "mount-snow-9",
       "name": "Apollo #27",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -109,7 +109,7 @@
     {
       "id": "mount-snow-10",
       "name": "Covered Bridge #4",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -172,8 +172,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 12,
-    "closed": 74,
+    "open": 14,
+    "closed": 72,
     "unknown": 0,
     "total": 86
   },
@@ -287,7 +287,7 @@
       "id": "mount-snow-p15",
       "name": "Cooper's Junction",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -469,7 +469,7 @@
       "id": "mount-snow-p41",
       "name": "Little John",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

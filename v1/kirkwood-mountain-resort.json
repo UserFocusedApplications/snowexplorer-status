@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2026-12-26",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-26T13:26:16+00:00",
-  "validUntil": "2027-01-02T13:26:16+00:00",
+  "fetchedAt": "2027-01-01T20:28:19+00:00",
+  "validUntil": "2027-01-08T20:28:19+00:00",
   "source": {
     "name": "Kirkwood Mountain Resort",
     "url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Kirkwood Mountain Resort lift and terrain status"
   },
   "counts": {
-    "open": 0,
-    "closed": 3,
-    "unknown": 9,
+    "open": 3,
+    "closed": 7,
+    "unknown": 2,
     "total": 12
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "kirkwood-mountain-resort-3",
       "name": "Cornice Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -61,7 +61,7 @@
     {
       "id": "kirkwood-mountain-resort-4",
       "name": "Snowkirk",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -69,7 +69,7 @@
     {
       "id": "kirkwood-mountain-resort-5",
       "name": "Solitude",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -93,7 +93,7 @@
     {
       "id": "kirkwood-mountain-resort-8",
       "name": "TC Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -101,7 +101,7 @@
     {
       "id": "kirkwood-mountain-resort-9",
       "name": "Bunny",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -109,7 +109,7 @@
     {
       "id": "kirkwood-mountain-resort-10",
       "name": "#12 Ski School Magic Carpet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -117,15 +117,15 @@
     {
       "id": "kirkwood-mountain-resort-11",
       "name": "#13 Public Magic Carpet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     }
   ],
   "pisteCounts": {
-    "open": 75,
-    "closed": 16,
+    "open": 26,
+    "closed": 65,
     "unknown": 0,
     "total": 91
   },
@@ -134,126 +134,126 @@
       "id": "kirkwood-mountain-resort-p0",
       "name": "Bud's Alley",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p1",
       "name": "Devil's Draw",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p2",
       "name": "Easy Rider",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p3",
       "name": "Happiness is",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p4",
       "name": "Herringbone Straight",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p5",
       "name": "Lower Elevator Shaft",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p6",
       "name": "Upper Elevator Shaft",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p7",
       "name": "Button Bowl",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p8",
       "name": "Cold Shoulder",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p9",
       "name": "Covered Wagon",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p10",
       "name": "Coyote",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p11",
       "name": "Deadwood Spur",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p12",
       "name": "Hully Gully",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p13",
       "name": "Larry's Lip",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p14",
       "name": "Sunnyside",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p15",
       "name": "The Wave",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p16",
       "name": "Upper Devil's Draw",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p17",
       "name": "Thimble Peak",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -288,35 +288,35 @@
       "id": "kirkwood-mountain-resort-p22",
       "name": "Wagon Wheel Bowl",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p23",
       "name": "Hay Flat",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p24",
       "name": "Snowkirk",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p25",
       "name": "Bark Shanty",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p26",
       "name": "Buckboard",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -330,7 +330,7 @@
       "id": "kirkwood-mountain-resort-p28",
       "name": "Flying Carpet",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -344,14 +344,14 @@
       "id": "kirkwood-mountain-resort-p30",
       "name": "Juniper",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p31",
       "name": "Low Whiskey",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -393,14 +393,14 @@
       "id": "kirkwood-mountain-resort-p37",
       "name": "Whiskey Slide",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p38",
       "name": "Conestoga",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -414,14 +414,14 @@
       "id": "kirkwood-mountain-resort-p40",
       "name": "Headwaters",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p41",
       "name": "High Whiskey",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -463,7 +463,7 @@
       "id": "kirkwood-mountain-resort-p47",
       "name": "Lost Cabin",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -505,21 +505,21 @@
       "id": "kirkwood-mountain-resort-p53",
       "name": "Short Spoke",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p54",
       "name": "Shotgun",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p55",
       "name": "Snowsnake Gully",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -533,7 +533,7 @@
       "id": "kirkwood-mountain-resort-p57",
       "name": "The Drain",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -547,7 +547,7 @@
       "id": "kirkwood-mountain-resort-p59",
       "name": "Wagon Trail",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -561,7 +561,7 @@
       "id": "kirkwood-mountain-resort-p61",
       "name": "All The Way",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -589,21 +589,21 @@
       "id": "kirkwood-mountain-resort-p65",
       "name": "Cliff Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p66",
       "name": "Dick's Drop",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p67",
       "name": "False Peak",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -631,7 +631,7 @@
       "id": "kirkwood-mountain-resort-p71",
       "name": "Notch Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -645,7 +645,7 @@
       "id": "kirkwood-mountain-resort-p73",
       "name": "Saddle Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -659,14 +659,14 @@
       "id": "kirkwood-mountain-resort-p75",
       "name": "Sisters' Chute",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p76",
       "name": "The Wall",
       "kind": "expert",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -680,35 +680,35 @@
       "id": "kirkwood-mountain-resort-p78",
       "name": "Funny Bunny",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p79",
       "name": "Gold Rush",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p80",
       "name": "Graduation",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p81",
       "name": "Hide and Seek",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "kirkwood-mountain-resort-p82",
       "name": "School Run",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -769,7 +769,7 @@
     }
   ],
   "snow": {
-    "newCm": 17,
-    "depthCm": 99
+    "newCm": 48,
+    "depthCm": 223
   }
 }
