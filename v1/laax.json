@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T08:21:41+00:00",
-  "validUntil": "2027-01-08T08:21:41+00:00",
+  "fetchedAt": "2027-01-01T09:24:57+00:00",
+  "validUntil": "2027-01-08T09:24:57+00:00",
   "source": {
     "name": "LAAX",
     "url": "https://www.laax.com/de/map",
@@ -129,12 +129,10 @@
     {
       "id": "laax-12",
       "name": "Caumasee",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift",
-      "statusNote": "Öffnet heute um 10:00 Uhr",
-      "plannedOpen": true
+      "liftType": "lift"
     },
     {
       "id": "laax-13",
@@ -163,10 +161,12 @@
     {
       "id": "laax-16",
       "name": "Fuorcla-Vorab",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "lift"
+      "liftType": "lift",
+      "statusNote": "starker Wind",
+      "plannedOpen": true
     },
     {
       "id": "laax-17",
@@ -282,8 +282,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 102,
-    "closed": 47,
+    "open": 103,
+    "closed": 46,
     "unknown": 0,
     "total": 149
   },
@@ -1062,7 +1062,7 @@
       "id": "laax-p110",
       "name": "Altes Trasse",
       "kind": "slope",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

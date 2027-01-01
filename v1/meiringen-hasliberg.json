@@ -12,8 +12,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T08:21:41+00:00",
-  "validUntil": "2027-01-08T08:21:41+00:00",
+  "fetchedAt": "2027-01-01T09:24:57+00:00",
+  "validUntil": "2027-01-08T09:24:57+00:00",
   "source": {
     "name": "Meiringen - Hasliberg",
     "url": "https://api.siscontrol.ch/api/webreport/meiringen",
@@ -21,9 +21,9 @@
     "license": "Bergbahnen Meiringen - Hasliberg AG — SISControl-Webreport (meiringen-hasliberg.ch)"
   },
   "counts": {
-    "open": 12,
+    "open": 13,
     "closed": 2,
-    "unknown": 1,
+    "unknown": 0,
     "total": 15
   },
   "lifts": [
@@ -70,7 +70,7 @@
     {
       "id": "meiringen-hasliberg-5",
       "name": "Skilift Käserstatt-Hohbiel",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -149,9 +149,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 10,
+    "open": 12,
     "closed": 11,
-    "unknown": 2,
+    "unknown": 0,
     "total": 23
   },
   "pistes": [
@@ -271,14 +271,14 @@
       "id": "meiringen-hasliberg-p16",
       "name": "Wurf",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "meiringen-hasliberg-p17",
       "name": "Feldmoos",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
