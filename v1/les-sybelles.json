@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Les Sybelles",
     "url": "https://bulletinv3.lumiplan.pro/bulletin.php?station=sybelles&lang=fr&isSoir=false",
@@ -21,9 +21,9 @@
     "license": "Bulletin neige et ouvertures Les Sybelles (Lumiplan)"
   },
   "counts": {
-    "open": 51,
-    "closed": 4,
-    "unknown": 3,
+    "open": 27,
+    "closed": 16,
+    "unknown": 15,
     "total": 58
   },
   "lifts": [
@@ -78,7 +78,7 @@
     {
       "id": "les-sybelles-6",
       "name": "Gaston Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -86,7 +86,7 @@
     {
       "id": "les-sybelles-7",
       "name": "Ourson",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "les-sybelles-11",
       "name": "Nieblais 0",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "les-sybelles-12",
       "name": "Nieblais 1",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "les-sybelles-13",
       "name": "Nieblais 2",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "les-sybelles-14",
       "name": "Nieblais 3",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -150,7 +150,7 @@
     {
       "id": "les-sybelles-15",
       "name": "Charvin Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -174,7 +174,7 @@
     {
       "id": "les-sybelles-18",
       "name": "Alpages",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -190,7 +190,7 @@
     {
       "id": "les-sybelles-20",
       "name": "Pierre du Turc",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -198,7 +198,7 @@
     {
       "id": "les-sybelles-21",
       "name": "Deux Croix",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -206,7 +206,7 @@
     {
       "id": "les-sybelles-22",
       "name": "21-TK 2 CROIX",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -214,7 +214,7 @@
     {
       "id": "les-sybelles-23",
       "name": "Chamois 1",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -222,7 +222,7 @@
     {
       "id": "les-sybelles-24",
       "name": "Chamois 2",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -230,7 +230,7 @@
     {
       "id": "les-sybelles-25",
       "name": "Plan de la Combe",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -238,7 +238,7 @@
     {
       "id": "les-sybelles-26",
       "name": "Côte du Bois",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -246,7 +246,7 @@
     {
       "id": "les-sybelles-27",
       "name": "Médaille d'Or",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -262,7 +262,7 @@
     {
       "id": "les-sybelles-29",
       "name": "Tête de Bellard",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -270,7 +270,7 @@
     {
       "id": "les-sybelles-30",
       "name": "Chaput",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -286,7 +286,7 @@
     {
       "id": "les-sybelles-32",
       "name": "Grand Truc",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -294,7 +294,7 @@
     {
       "id": "les-sybelles-33",
       "name": "Liaison",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -318,7 +318,7 @@
     {
       "id": "les-sybelles-36",
       "name": "Grands Lutins",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -366,7 +366,7 @@
     {
       "id": "les-sybelles-42",
       "name": "Choseaux",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -374,7 +374,7 @@
     {
       "id": "les-sybelles-43",
       "name": "Rouet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -382,7 +382,7 @@
     {
       "id": "les-sybelles-44",
       "name": "Eau d'Olle Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -422,7 +422,7 @@
     {
       "id": "les-sybelles-49",
       "name": "Petit Perron",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -454,7 +454,7 @@
     {
       "id": "les-sybelles-53",
       "name": "Bancs",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -486,16 +486,16 @@
     {
       "id": "les-sybelles-57",
       "name": "67-TAPIS CHOSEAUX",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 91,
-    "closed": 26,
-    "unknown": 4,
+    "open": 59,
+    "closed": 33,
+    "unknown": 29,
     "total": 121
   },
   "pistes": [
@@ -538,7 +538,7 @@
       "id": "les-sybelles-p5",
       "name": "PLAN DE LA GUERRE",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -580,7 +580,7 @@
       "id": "les-sybelles-p11",
       "name": "OUILLON 2",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -727,7 +727,7 @@
       "id": "les-sybelles-p32",
       "name": "ESCARGOT",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -741,28 +741,28 @@
       "id": "les-sybelles-p34",
       "name": "MILOUCH'",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p35",
       "name": "RENARD",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p36",
       "name": "BLEUE",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p37",
       "name": "LAIT",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -797,14 +797,14 @@
       "id": "les-sybelles-p42",
       "name": "CHAMOIS",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p43",
       "name": "COMBE ABBESSE",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -818,21 +818,21 @@
       "id": "les-sybelles-p45",
       "name": "LES DEUX CROIX",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p46",
       "name": "PLAN DE LA COMBE",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p47",
       "name": "GRANDS LUTINS",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -881,7 +881,7 @@
       "id": "les-sybelles-p54",
       "name": "Marolay",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -902,7 +902,7 @@
       "id": "les-sybelles-p57",
       "name": "Mur du Foehn",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -930,77 +930,77 @@
       "id": "les-sybelles-p61",
       "name": "BELLARD",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p62",
       "name": "GRAND TRUC",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p63",
       "name": "LA COTE DU BOIS",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p64",
       "name": "Flèche",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p65",
       "name": "Grande Verdette",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p66",
       "name": "LE CHAPUT",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p67",
       "name": "Coq",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p68",
       "name": "Gorges",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p69",
       "name": "LOUIS BUISSON",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p70",
       "name": "PISTE A PAT",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p71",
       "name": "RENARD",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1021,14 +1021,14 @@
       "id": "les-sybelles-p74",
       "name": "Stéphane et Laurence",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p75",
       "name": "La Villarine",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1147,14 +1147,14 @@
       "id": "les-sybelles-p92",
       "name": "BELLARD",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p93",
       "name": "BLANCHONS",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1182,7 +1182,7 @@
       "id": "les-sybelles-p97",
       "name": "COL DES LACS",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1203,7 +1203,7 @@
       "id": "les-sybelles-p100",
       "name": "LONGE COMBE",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1224,7 +1224,7 @@
       "id": "les-sybelles-p103",
       "name": "Panoramique",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1238,14 +1238,14 @@
       "id": "les-sybelles-p105",
       "name": "VALLONS",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "les-sybelles-p106",
       "name": "AIGUILLE",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1259,7 +1259,7 @@
       "id": "les-sybelles-p108",
       "name": "EDELWEISS",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1273,7 +1273,7 @@
       "id": "les-sybelles-p110",
       "name": "Ouillon",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1294,7 +1294,7 @@
       "id": "les-sybelles-p113",
       "name": "TUFS",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1308,7 +1308,7 @@
       "id": "les-sybelles-p115",
       "name": "ETENDARD",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {

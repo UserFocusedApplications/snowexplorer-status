@@ -11,8 +11,8 @@
   "timezone": "Europe/Madrid",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "La Molina",
     "url": "https://api.pirineu365.cat/api/v1/web/stations/15/report?days_offset=0&format=json&language=ca",
@@ -20,54 +20,38 @@
     "license": "Betreiberbericht FGC / Pirineu365 (La Molina, api.pirineu365.cat)"
   },
   "counts": {
-    "open": 7,
-    "closed": 9,
+    "open": 5,
+    "closed": 11,
     "unknown": 0,
     "total": 16
   },
   "lifts": [
     {
       "id": "la-molina-0",
-      "name": "TS Roc Blanc",
-      "status": "closed",
+      "name": "TSC Pista Llarga",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-1",
-      "name": "TSC Fontcanaleta",
-      "status": "closed",
+      "name": "TSC Trampolí",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
+      "liftType": "boarding_chair_lift"
     },
     {
       "id": "la-molina-2",
-      "name": "TSC Pista Llarga",
-      "status": "open",
+      "name": "TSC Torrent Negre",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
       "id": "la-molina-3",
-      "name": "TSC Trampolí",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-4",
-      "name": "TSC Torrent Negre",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Telecadira cinta d'embarcament"
-    },
-    {
-      "id": "la-molina-5",
       "name": "TSC El Llac",
       "status": "closed",
       "reportedAt": null,
@@ -75,23 +59,23 @@
       "liftType": "Telecadira cinta d'embarcament"
     },
     {
+      "id": "la-molina-4",
+      "name": "TS Roc Blanc",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira cinta d'embarcament"
+    },
+    {
+      "id": "la-molina-5",
+      "name": "TSC Fontcanaleta",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "Telecadira cinta d'embarcament"
+    },
+    {
       "id": "la-molina-6",
-      "name": "CT Debutants",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "la-molina-7",
-      "name": "CT Comabella",
-      "status": "closed",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "Cinta transportadora"
-    },
-    {
-      "id": "la-molina-8",
       "name": "CT Pista Llarga - Jardí de Neu",
       "status": "open",
       "reportedAt": null,
@@ -99,7 +83,7 @@
       "liftType": "Cinta transportadora"
     },
     {
-      "id": "la-molina-9",
+      "id": "la-molina-7",
       "name": "CT Johan Cruyff",
       "status": "open",
       "reportedAt": null,
@@ -107,16 +91,32 @@
       "liftType": "Cinta transportadora"
     },
     {
-      "id": "la-molina-10",
-      "name": "TSD Cap de Comella",
+      "id": "la-molina-8",
+      "name": "CT Debutants",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecadira desembragable"
+      "liftType": "carpet_lift"
+    },
+    {
+      "id": "la-molina-9",
+      "name": "CT Comabella",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "carpet_lift"
+    },
+    {
+      "id": "la-molina-10",
+      "name": "TSD Alabaus",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "disengageable_chairlift"
     },
     {
       "id": "la-molina-11",
-      "name": "TSD Alabaus",
+      "name": "TSD Cap de Comella",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -124,7 +124,7 @@
     },
     {
       "id": "la-molina-12",
-      "name": "TQ Sant Jordi",
+      "name": "TQ Pedró",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -132,15 +132,15 @@
     },
     {
       "id": "la-molina-13",
-      "name": "TQ Set Fonts",
+      "name": "TQ Sant Jordi",
       "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Teleesquí"
+      "liftType": "drag_lift"
     },
     {
       "id": "la-molina-14",
-      "name": "TQ Pedró",
+      "name": "TQ Set Fonts",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -149,15 +149,15 @@
     {
       "id": "la-molina-15",
       "name": "TCB Cadí-Moixeró",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
-      "liftType": "Telecabina"
+      "liftType": "gondola_lift"
     }
   ],
   "pisteCounts": {
-    "open": 18,
-    "closed": 49,
+    "open": 9,
+    "closed": 58,
     "unknown": 0,
     "total": 67
   },
@@ -166,7 +166,7 @@
       "id": "la-molina-p0",
       "name": "Bosquet",
       "kind": "Verda",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -194,7 +194,7 @@
       "id": "la-molina-p4",
       "name": "Debutants II",
       "kind": "Verda",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -341,14 +341,14 @@
       "id": "la-molina-p25",
       "name": "Dues Estacions",
       "kind": "Blava",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-molina-p26",
       "name": "La Connexió",
       "kind": "Blava",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -418,14 +418,14 @@
       "id": "la-molina-p36",
       "name": "Torrent Negre",
       "kind": "Blava",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-molina-p37",
       "name": "Volta Muntanya Sagrada",
       "kind": "Blava",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -474,14 +474,14 @@
       "id": "la-molina-p44",
       "name": "Comella I",
       "kind": "Vermella",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "la-molina-p45",
       "name": "Comella II",
       "kind": "Vermella",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -509,7 +509,7 @@
       "id": "la-molina-p49",
       "name": "Els Plans",
       "kind": "Vermella",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -544,7 +544,7 @@
       "id": "la-molina-p54",
       "name": "Olímpica",
       "kind": "Vermella",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -579,7 +579,7 @@
       "id": "la-molina-p59",
       "name": "Solell",
       "kind": "Vermella",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

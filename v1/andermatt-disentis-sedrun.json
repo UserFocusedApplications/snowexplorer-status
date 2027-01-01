@@ -13,8 +13,8 @@
   "timezone": "Europe/Zurich",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Andermatt+Disentis+Sedrun",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/gemsstock",
@@ -22,9 +22,9 @@
     "license": "Andermatt+Sedrun+Disentis Live Dashboard (ASDM AG)"
   },
   "counts": {
-    "open": 21,
-    "closed": 10,
-    "unknown": 0,
+    "open": 27,
+    "closed": 2,
+    "unknown": 2,
     "total": 31
   },
   "lifts": [
@@ -87,7 +87,7 @@
     {
       "id": "andermatt-disentis-sedrun-7",
       "name": "Lutersee-Flyer",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -95,7 +95,7 @@
     {
       "id": "andermatt-disentis-sedrun-8",
       "name": "Schneehüenerstock-Flyer",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -103,7 +103,7 @@
     {
       "id": "andermatt-disentis-sedrun-9",
       "name": "Schneehüenerstock-Express",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -159,7 +159,7 @@
     {
       "id": "andermatt-disentis-sedrun-16",
       "name": "Gendusas-Dadens",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -191,7 +191,7 @@
     {
       "id": "andermatt-disentis-sedrun-20",
       "name": "Salins - Cuolm da Vi",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Pendelbahn"
@@ -199,7 +199,7 @@
     {
       "id": "andermatt-disentis-sedrun-21",
       "name": "Skilift Cuolm da Vi",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Skilift"
@@ -207,7 +207,7 @@
     {
       "id": "andermatt-disentis-sedrun-22",
       "name": "Parlets",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -263,7 +263,7 @@
     {
       "id": "andermatt-disentis-sedrun-29",
       "name": "Gendusas-Lai Alv",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 4er"
@@ -278,8 +278,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 45,
-    "closed": 31,
+    "open": 56,
+    "closed": 20,
     "unknown": 7,
     "total": 83
   },
@@ -358,21 +358,21 @@
       "id": "andermatt-disentis-sedrun-p10",
       "name": "71 Gletscherabfahrt / Bernhard Russi Run",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p11",
       "name": "Gletscherchele",
       "kind": "Schwarze Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p12",
       "name": "Gurschenstock Abfahrtsroute",
       "kind": "Gelbe Freeride-Piste",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -512,7 +512,7 @@
       "id": "andermatt-disentis-sedrun-p32",
       "name": "Hinter Bördli",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -526,91 +526,91 @@
       "id": "andermatt-disentis-sedrun-p34",
       "name": "Bördli",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p35",
       "name": "Mosaik",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p36",
       "name": "Dunkel Rot",
       "kind": "Schwarze Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p37",
       "name": "Russengraben",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p38",
       "name": "Lutersee-Vorder Felli",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p39",
       "name": "Platten",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p40",
       "name": "Schijenstock Abfahrt",
       "kind": "Gelbe Freeride-Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p41",
       "name": "Steilstufe",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p42",
       "name": "Transit",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p43",
       "name": "Alte Stäfel",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p44",
       "name": "Vorder Felli",
       "kind": "Schwarze Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p45",
       "name": "Harte Plangge",
       "kind": "Gelbe Freeride-Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p46",
       "name": "Hinter Felli",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -757,42 +757,42 @@
       "id": "andermatt-disentis-sedrun-p67",
       "name": "Dadens",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p68",
       "name": "Cuolm da Vi",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p69",
       "name": "161 Cuolm da Vi",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p70",
       "name": "150 Parlets",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p71",
       "name": "Coligiaziun vest",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p72",
       "name": "Coligiaziun ost",
       "kind": "Rote Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -862,7 +862,7 @@
       "id": "andermatt-disentis-sedrun-p82",
       "name": "Scursanida",
       "kind": "Blaue Piste",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ],

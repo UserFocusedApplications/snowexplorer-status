@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Denver",
-  "operatingDay": "2026-12-16",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-16T21:35:06+00:00",
-  "validUntil": "2026-12-23T21:35:06+00:00",
+  "fetchedAt": "2027-01-01T20:28:19+00:00",
+  "validUntil": "2027-01-08T20:28:19+00:00",
   "source": {
     "name": "Breckenridge Resort",
     "url": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -20,9 +20,9 @@
     "license": "Breckenridge terrain and lift status"
   },
   "counts": {
-    "open": 23,
-    "closed": 13,
-    "unknown": 0,
+    "open": 29,
+    "closed": 6,
+    "unknown": 1,
     "total": 36
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "breckenridge-3",
       "name": "Freedom SuperChair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "breckenridge-4",
       "name": "Independence SuperChair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -117,7 +117,7 @@
     {
       "id": "breckenridge-11",
       "name": "Rocky Mountain SuperChair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -221,7 +221,7 @@
     {
       "id": "breckenridge-24",
       "name": "A-Chair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -229,7 +229,7 @@
     {
       "id": "breckenridge-25",
       "name": "C-Chair",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -253,7 +253,7 @@
     {
       "id": "breckenridge-28",
       "name": "El Dorado Platter",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -285,7 +285,7 @@
     {
       "id": "breckenridge-32",
       "name": "El Dorado Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -323,7 +323,7 @@
   },
   "pistes": [],
   "snow": {
-    "newCm": 7,
-    "depthCm": 45
+    "newCm": 0,
+    "depthCm": 50
   }
 }

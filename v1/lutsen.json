@@ -11,8 +11,8 @@
   "timezone": "America/Chicago",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Lutsen Mountains",
     "url": "https://www.lutsen.com/mountain-info/mountain-report",
@@ -20,19 +20,19 @@
     "license": "Mountain Report, Lutsen Mountains (Betreiberbericht)"
   },
   "counts": {
-    "open": 0,
+    "open": 5,
     "closed": 5,
-    "unknown": 5,
+    "unknown": 0,
     "total": 10
   },
   "lifts": [
     {
       "id": "lutsen-0",
       "name": "Conveyor",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "projected"
+      "liftType": "open"
     },
     {
       "id": "lutsen-1",
@@ -45,10 +45,10 @@
     {
       "id": "lutsen-2",
       "name": "Ullr Chair",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "projected"
+      "liftType": "open"
     },
     {
       "id": "lutsen-3",
@@ -61,26 +61,26 @@
     {
       "id": "lutsen-4",
       "name": "Raptor Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "projected"
+      "liftType": "open"
     },
     {
       "id": "lutsen-5",
       "name": "Caribou Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "projected"
+      "liftType": "open"
     },
     {
       "id": "lutsen-6",
       "name": "Summit Express Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "projected"
+      "liftType": "open"
     },
     {
       "id": "lutsen-7",
@@ -108,9 +108,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 24,
-    "closed": 64,
-    "unknown": 0,
+    "open": 27,
+    "closed": 60,
+    "unknown": 1,
     "total": 88
   },
   "pistes": [
@@ -230,7 +230,7 @@
       "id": "lutsen-p16",
       "name": "Timberjack",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -314,28 +314,28 @@
       "id": "lutsen-p28",
       "name": "Split Rock",
       "kind": "Expert",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "lutsen-p29",
       "name": "Charlotte's Web",
       "kind": "Intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "lutsen-p30",
       "name": "Dipsey Doodle",
       "kind": "Intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "lutsen-p31",
       "name": "Fall Line",
       "kind": "Advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -356,7 +356,7 @@
       "id": "lutsen-p34",
       "name": "Caribou",
       "kind": "Intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -447,7 +447,7 @@
       "id": "lutsen-p47",
       "name": "Moose Crossing",
       "kind": "Intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -732,6 +732,6 @@
     }
   ],
   "snow": {
-    "newCm": 36
+    "newCm": 0
   }
 }

@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Les Contamines",
     "url": "https://lescontamines.net/ouverture.html",
@@ -21,16 +21,16 @@
     "license": "Resort's own report (SECMH live map, Les Contamines-Montjoie / Hauteluce)"
   },
   "counts": {
-    "open": 16,
+    "open": 0,
     "closed": 2,
-    "unknown": 0,
+    "unknown": 16,
     "total": 18
   },
   "lifts": [
     {
       "id": "les-contamines-0",
       "name": "Ruelle",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -38,7 +38,7 @@
     {
       "id": "les-contamines-1",
       "name": "TSD DU COL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -46,7 +46,7 @@
     {
       "id": "les-contamines-2",
       "name": "TK DE LA RUELLE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -54,7 +54,7 @@
     {
       "id": "les-contamines-3",
       "name": "Choton",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -62,7 +62,7 @@
     {
       "id": "les-contamines-4",
       "name": "TC DE MONTJOIE LAY",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -70,7 +70,7 @@
     {
       "id": "les-contamines-5",
       "name": "TC DE LA GORGE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -78,7 +78,7 @@
     {
       "id": "les-contamines-6",
       "name": "Signal",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -86,7 +86,7 @@
     {
       "id": "les-contamines-7",
       "name": "Montjoie",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -94,7 +94,7 @@
     {
       "id": "les-contamines-8",
       "name": "Foyères",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -102,7 +102,7 @@
     {
       "id": "les-contamines-9",
       "name": "Olympique",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -110,7 +110,7 @@
     {
       "id": "les-contamines-10",
       "name": "Bûche Croisée",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -118,7 +118,7 @@
     {
       "id": "les-contamines-11",
       "name": "TK DU SIGNAL",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -126,7 +126,7 @@
     {
       "id": "les-contamines-12",
       "name": "Roselette",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -134,7 +134,7 @@
     {
       "id": "les-contamines-13",
       "name": "Pierres Blanches",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -142,7 +142,7 @@
     {
       "id": "les-contamines-14",
       "name": "Nant Rouge",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -150,7 +150,7 @@
     {
       "id": "les-contamines-15",
       "name": "Jonction",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -173,9 +173,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 34,
-    "closed": 13,
-    "unknown": 0,
+    "open": 32,
+    "closed": 14,
+    "unknown": 1,
     "total": 47
   },
   "pistes": [
@@ -253,7 +253,7 @@
       "id": "les-contamines-p10",
       "name": "Prés",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -442,7 +442,7 @@
       "id": "les-contamines-p37",
       "name": "Rhodos",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -510,6 +510,6 @@
     }
   ],
   "snow": {
-    "newCm": 16
+    "newCm": 32
   }
 }

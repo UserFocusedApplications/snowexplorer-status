@@ -13,8 +13,8 @@
   "timezone": "Europe/Berlin",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Skigebiet Heuberg Arena/Walmendingerhorn",
     "url": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
@@ -22,8 +22,8 @@
     "license": "OK Bergbahnen — Anlagen- & Pistenstatus"
   },
   "counts": {
-    "open": 17,
-    "closed": 2,
+    "open": 16,
+    "closed": 3,
     "unknown": 0,
     "total": 19
   },
@@ -70,14 +70,6 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-5",
-      "name": "Doppelsessellift Zaferna",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-6",
       "name": "Förderband Schützabühl",
       "status": "open",
       "reportedAt": null,
@@ -85,7 +77,7 @@
       "liftType": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-7",
+      "id": "heuberg-arena-walmendingerhorn-6",
       "name": "Hubertuslift",
       "status": "closed",
       "reportedAt": null,
@@ -93,8 +85,16 @@
       "liftType": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-8",
+      "id": "heuberg-arena-walmendingerhorn-7",
       "name": "Schlösslellift",
+      "status": "closed",
+      "reportedAt": null,
+      "region": null,
+      "liftType": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-8",
+      "name": "Doppelsessellift Zaferna",
       "status": "closed",
       "reportedAt": null,
       "region": null,
@@ -182,8 +182,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 26,
-    "closed": 18,
+    "open": 22,
+    "closed": 22,
     "unknown": 0,
     "total": 44
   },
@@ -393,65 +393,65 @@
     },
     {
       "id": "heuberg-arena-walmendingerhorn-p29",
-      "name": "Talabfahrt Walmendingerhorn",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p30",
-      "name": "Doppelsessellift Abfahrt",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p31",
       "name": "Muttelberg Abfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p32",
-      "name": "Route Muttelberg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p33",
-      "name": "Route Steilhang",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "heuberg-arena-walmendingerhorn-p34",
+      "id": "heuberg-arena-walmendingerhorn-p30",
       "name": "Moosliftpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p35",
+      "id": "heuberg-arena-walmendingerhorn-p31",
       "name": "Wildental-Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p36",
+      "id": "heuberg-arena-walmendingerhorn-p32",
       "name": "Wildental Waldabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "heuberg-arena-walmendingerhorn-p37",
+      "id": "heuberg-arena-walmendingerhorn-p33",
       "name": "Wildental Panoramaabfahrt",
       "kind": null,
       "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p34",
+      "name": "Talabfahrt Walmendingerhorn",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p35",
+      "name": "Doppelsessellift Abfahrt",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p36",
+      "name": "Route Muttelberg",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
+      "id": "heuberg-arena-walmendingerhorn-p37",
+      "name": "Route Steilhang",
+      "kind": null,
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -498,6 +498,6 @@
     }
   ],
   "snow": {
-    "depthCm": 199
+    "depthCm": 190
   }
 }

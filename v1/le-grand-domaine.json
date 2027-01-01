@@ -12,8 +12,8 @@
   "timezone": "Europe/Paris",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Le Grand Domaine",
     "url": "https://stfrancois.labellemontagne.com/fr/hiver/infos-station/ouverture-des-pistes",
@@ -21,9 +21,9 @@
     "license": "Le Grand Domaine / Labellemontagne et Domaine Skiable de Valmorel, données Lumiplan"
   },
   "counts": {
-    "open": 32,
-    "closed": 13,
-    "unknown": 2,
+    "open": 42,
+    "closed": 5,
+    "unknown": 0,
     "total": 47
   },
   "lifts": [
@@ -70,7 +70,7 @@
     {
       "id": "le-grand-domaine-5",
       "name": "Rocher Blanc",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -110,7 +110,7 @@
     {
       "id": "le-grand-domaine-10",
       "name": "Lauzière",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -134,7 +134,7 @@
     {
       "id": "le-grand-domaine-13",
       "name": "Téléski des fées",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -182,7 +182,7 @@
     {
       "id": "le-grand-domaine-19",
       "name": "ESPACE DEBUTANT BEAUDIN",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "ROPE_TOW"
@@ -262,7 +262,7 @@
     {
       "id": "le-grand-domaine-29",
       "name": "Madeleine",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
@@ -270,7 +270,7 @@
     {
       "id": "le-grand-domaine-30",
       "name": "Roset",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -278,7 +278,7 @@
     {
       "id": "le-grand-domaine-31",
       "name": "Valette",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -286,7 +286,7 @@
     {
       "id": "le-grand-domaine-32",
       "name": "Sources",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -318,7 +318,7 @@
     {
       "id": "le-grand-domaine-36",
       "name": "Côte Soleil",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -350,7 +350,7 @@
     {
       "id": "le-grand-domaine-40",
       "name": "Riondet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -358,7 +358,7 @@
     {
       "id": "le-grand-domaine-41",
       "name": "Rocher",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -390,7 +390,7 @@
     {
       "id": "le-grand-domaine-45",
       "name": "Pélèves",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "ROPE_TOW"
@@ -405,8 +405,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 63,
-    "closed": 28,
+    "open": 79,
+    "closed": 12,
     "unknown": 3,
     "total": 94
   },
@@ -492,7 +492,7 @@
       "id": "le-grand-domaine-p11",
       "name": "Le Dome",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -653,7 +653,7 @@
       "id": "le-grand-domaine-p34",
       "name": "Les Creches",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -667,14 +667,14 @@
       "id": "le-grand-domaine-p36",
       "name": "Le Loup",
       "kind": "DOWNHILL_SKIING",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p37",
       "name": "Zone débutant Beaudin",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -751,7 +751,7 @@
       "id": "le-grand-domaine-p48",
       "name": "PLANCHAMP",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -828,63 +828,63 @@
       "id": "le-grand-domaine-p59",
       "name": "LA GRANDE COMBE",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p60",
       "name": "LA MADELEINE",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p61",
       "name": "LA VALETTE",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p62",
       "name": "Mucillon",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p63",
       "name": "RETOUR DU COL",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p64",
       "name": "CANYON",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p65",
       "name": "L'eau Rousse",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p66",
       "name": "PLANCO",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p67",
       "name": "Free Ride de la Procureuse",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -912,14 +912,14 @@
       "id": "le-grand-domaine-p71",
       "name": "La Praz du Pré",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p72",
       "name": "LeRocher",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -961,7 +961,7 @@
       "id": "le-grand-domaine-p78",
       "name": "COTE SOLEIL",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -989,7 +989,7 @@
       "id": "le-grand-domaine-p82",
       "name": "Fuly",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1017,7 +1017,7 @@
       "id": "le-grand-domaine-p86",
       "name": "COL DU MOTTET",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1052,21 +1052,21 @@
       "id": "le-grand-domaine-p91",
       "name": "FREERIDE DU MOTTET",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p92",
       "name": "Free ride du Riondet",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "le-grand-domaine-p93",
       "name": "RIONDET",
       "kind": "DOWNHILL_SKIING",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]
