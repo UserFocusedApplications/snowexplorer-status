@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2026-12-31",
+  "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2026-12-31T13:39:57+00:00",
-  "validUntil": "2027-01-07T13:39:57+00:00",
+  "fetchedAt": "2027-01-01T08:24:21+00:00",
+  "validUntil": "2027-01-08T08:24:21+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,16 +21,16 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 9,
+    "open": 0,
     "closed": 10,
-    "unknown": 2,
+    "unknown": 11,
     "total": 21
   },
   "lifts": [
     {
       "id": "okemo-mountain-0",
       "name": "Sachem Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -38,7 +38,7 @@
     {
       "id": "okemo-mountain-1",
       "name": "F-10 Carpet",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -62,7 +62,7 @@
     {
       "id": "okemo-mountain-4",
       "name": "Coleman Brook Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -70,7 +70,7 @@
     {
       "id": "okemo-mountain-5",
       "name": "Quantum Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -110,7 +110,7 @@
     {
       "id": "okemo-mountain-10",
       "name": "Sunburst Six",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "six"
@@ -118,7 +118,7 @@
     {
       "id": "okemo-mountain-11",
       "name": "Black Ridge Triple",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -142,7 +142,7 @@
     {
       "id": "okemo-mountain-14",
       "name": "Solitude Express Quad",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -174,7 +174,7 @@
     {
       "id": "okemo-mountain-18",
       "name": "South Ridge Quad A",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -182,7 +182,7 @@
     {
       "id": "okemo-mountain-19",
       "name": "South Ridge Quad B",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -197,8 +197,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 35,
-    "closed": 95,
+    "open": 39,
+    "closed": 91,
     "unknown": 0,
     "total": 130
   },
@@ -487,7 +487,7 @@
       "id": "okemo-mountain-p40",
       "name": "Sachem",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -508,7 +508,7 @@
       "id": "okemo-mountain-p43",
       "name": "Zip",
       "kind": "beginner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -599,7 +599,7 @@
       "id": "okemo-mountain-p56",
       "name": "Lower Tomahawk",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -627,7 +627,7 @@
       "id": "okemo-mountain-p60",
       "name": "Scooter",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -725,7 +725,7 @@
       "id": "okemo-mountain-p74",
       "name": "Muellers' Run",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1019,7 +1019,7 @@
       "id": "okemo-mountain-p116",
       "name": "Moment's Rest",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1115,7 +1115,7 @@
     }
   ],
   "snow": {
-    "newCm": 7,
+    "newCm": 0,
     "depthCm": 0
   }
 }
