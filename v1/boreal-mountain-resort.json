@@ -11,8 +11,8 @@
   "timezone": "America/Los_Angeles",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Boreal Mountain Resort",
     "url": "https://api.rideboreal.com/api/v1/dor/agent-friendly/lifts",
@@ -20,16 +20,16 @@
     "license": "Boreal Mountain Resort's own lift & trail report (DOR agent-facing endpoints on api.rideboreal.com)"
   },
   "counts": {
-    "open": 0,
-    "closed": 8,
-    "unknown": 0,
+    "open": 3,
+    "closed": 1,
+    "unknown": 4,
     "total": 8
   },
   "lifts": [
     {
       "id": "boreal-mountain-resort-0",
       "name": "Accelerator",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -37,7 +37,7 @@
     {
       "id": "boreal-mountain-resort-1",
       "name": "Castle Peak Quad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -45,7 +45,7 @@
     {
       "id": "boreal-mountain-resort-2",
       "name": "California Cruiser",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "quad"
@@ -53,7 +53,7 @@
     {
       "id": "boreal-mountain-resort-3",
       "name": "Discovery Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet"
@@ -61,7 +61,7 @@
     {
       "id": "boreal-mountain-resort-4",
       "name": "Cedar Ridge",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -69,7 +69,7 @@
     {
       "id": "boreal-mountain-resort-5",
       "name": "49er",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "triple"
@@ -85,7 +85,7 @@
     {
       "id": "boreal-mountain-resort-7",
       "name": "Tahoe Tubing Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "carpet"

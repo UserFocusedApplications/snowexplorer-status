@@ -11,8 +11,8 @@
   "timezone": "America/Denver",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Aspen Snowmass",
     "url": "https://www.aspensnowmass.com/AspenSnowmass/LiftStatus/Feed?mountain=Snowmass&areas=&isSummer=False",
@@ -20,9 +20,9 @@
     "license": "Aspen Snowmass's own lift status and grooming report"
   },
   "counts": {
-    "open": 16,
+    "open": 15,
     "closed": 3,
-    "unknown": 0,
+    "unknown": 1,
     "total": 19
   },
   "lifts": [
@@ -53,7 +53,7 @@
     {
       "id": "aspen-snowmass-3",
       "name": "Sheer Bliss",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -180,8 +180,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 72,
-    "closed": 58,
+    "open": 80,
+    "closed": 50,
     "unknown": 0,
     "total": 130
   },
@@ -743,7 +743,7 @@
       "id": "aspen-snowmass-p79",
       "name": "Burnt Mountain Glades",
       "kind": "advanced",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -792,7 +792,7 @@
       "id": "aspen-snowmass-p86",
       "name": "Long Shot",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -820,14 +820,14 @@
       "id": "aspen-snowmass-p90",
       "name": "Hanging Valley Glades",
       "kind": "expert",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "aspen-snowmass-p91",
       "name": "Hanging Vly Headwall",
       "kind": "expert",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -841,7 +841,7 @@
       "id": "aspen-snowmass-p93",
       "name": "Lower Ladder",
       "kind": "expert",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -925,7 +925,7 @@
       "id": "aspen-snowmass-p105",
       "name": "Fanny Hill Park",
       "kind": "terrain-park",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -939,14 +939,14 @@
       "id": "aspen-snowmass-p107",
       "name": "Low Down Park",
       "kind": "terrain-park",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "aspen-snowmass-p108",
       "name": "Makaha Park",
       "kind": "terrain-park",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

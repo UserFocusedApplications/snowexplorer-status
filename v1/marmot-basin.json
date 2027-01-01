@@ -11,8 +11,8 @@
   "timezone": "America/Edmonton",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Marmot Basin",
     "url": "https://skimarmot.com/mountain/trail-map-lift-status",
@@ -84,8 +84,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 54,
-    "closed": 40,
+    "open": 57,
+    "closed": 37,
     "unknown": 0,
     "total": 94
   },
@@ -234,14 +234,14 @@
       "id": "marmot-basin-p20",
       "name": "Lower Park",
       "kind": "orange",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "marmot-basin-p21",
       "name": "Mini Rail Park",
       "kind": "orange",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -465,7 +465,7 @@
       "id": "marmot-basin-p53",
       "name": "Terrain Park",
       "kind": "orange",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -748,5 +748,8 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "newCm": 1
+  }
 }

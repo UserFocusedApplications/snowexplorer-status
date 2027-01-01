@@ -11,8 +11,8 @@
   "timezone": "America/New_York",
   "operatingDay": "2027-01-01",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-01T20:27:56+00:00",
+  "validUntil": "2027-01-08T20:27:56+00:00",
   "source": {
     "name": "Killington Resort",
     "url": "https://killington.com/lifts-and-trails-status",
@@ -20,16 +20,16 @@
     "license": "Killington Resort's own Lifts & Trails Status report"
   },
   "counts": {
-    "open": 0,
-    "closed": 5,
-    "unknown": 14,
+    "open": 10,
+    "closed": 8,
+    "unknown": 1,
     "total": 19
   },
   "lifts": [
     {
       "id": "killington-resort-0",
       "name": "North Ridge Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -45,7 +45,7 @@
     {
       "id": "killington-resort-2",
       "name": "Snowshed Double",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Double"
@@ -53,7 +53,7 @@
     {
       "id": "killington-resort-3",
       "name": "Snowshed Express Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -61,7 +61,7 @@
     {
       "id": "killington-resort-4",
       "name": "Progression Carpet I",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Carpet"
@@ -69,7 +69,7 @@
     {
       "id": "killington-resort-5",
       "name": "Ramshead Express Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -77,7 +77,7 @@
     {
       "id": "killington-resort-6",
       "name": "K-1 Express Gondola",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -101,7 +101,7 @@
     {
       "id": "killington-resort-9",
       "name": "Needle's Eye Express Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -109,7 +109,7 @@
     {
       "id": "killington-resort-10",
       "name": "Northbrook Quad",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -133,7 +133,7 @@
     {
       "id": "killington-resort-13",
       "name": "Skyeship Express Gondola Stage 2",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -141,7 +141,7 @@
     {
       "id": "killington-resort-14",
       "name": "Superstar Six",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Six Person"
@@ -157,7 +157,7 @@
     {
       "id": "killington-resort-16",
       "name": "South Ridge Quad",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -165,7 +165,7 @@
     {
       "id": "killington-resort-17",
       "name": "Snowdon Quad",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -173,15 +173,15 @@
     {
       "id": "killington-resort-18",
       "name": "Snowdon Six Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Bubble"
     }
   ],
   "pisteCounts": {
-    "open": 66,
-    "closed": 89,
+    "open": 70,
+    "closed": 85,
     "unknown": 0,
     "total": 155
   },
@@ -211,7 +211,7 @@
       "id": "killington-resort-p3",
       "name": "Ridge Run - Lower",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -281,7 +281,7 @@
       "id": "killington-resort-p13",
       "name": "Easy Street",
       "kind": "green",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -344,7 +344,7 @@
       "id": "killington-resort-p22",
       "name": "Cascade",
       "kind": "double_black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -372,21 +372,21 @@
       "id": "killington-resort-p26",
       "name": "Escapade",
       "kind": "double_black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "killington-resort-p27",
       "name": "FIS",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "killington-resort-p28",
       "name": "Flume",
       "kind": "double_black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -400,7 +400,7 @@
       "id": "killington-resort-p30",
       "name": "Helter Skelter",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -414,7 +414,7 @@
       "id": "killington-resort-p32",
       "name": "Spillway",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -470,7 +470,7 @@
       "id": "killington-resort-p40",
       "name": "East Fall - Lower",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -918,7 +918,7 @@
       "id": "killington-resort-p104",
       "name": "Superstar - Headwall",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -1016,7 +1016,7 @@
       "id": "killington-resort-p118",
       "name": "Escape",
       "kind": "blue",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1093,7 +1093,7 @@
       "id": "killington-resort-p129",
       "name": "Chop Chop",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
