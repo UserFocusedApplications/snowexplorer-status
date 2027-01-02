@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Killington Resort",
     "url": "https://killington.com/lifts-and-trails-status",
@@ -20,8 +20,8 @@
     "license": "Killington Resort's own Lifts & Trails Status report"
   },
   "counts": {
-    "open": 10,
-    "closed": 8,
+    "open": 15,
+    "closed": 3,
     "unknown": 1,
     "total": 19
   },
@@ -37,7 +37,7 @@
     {
       "id": "killington-resort-1",
       "name": "Learn To Carpet",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Carpet"
@@ -45,7 +45,7 @@
     {
       "id": "killington-resort-2",
       "name": "Snowshed Double",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Double"
@@ -85,7 +85,7 @@
     {
       "id": "killington-resort-7",
       "name": "Canyon Quad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -125,7 +125,7 @@
     {
       "id": "killington-resort-12",
       "name": "Skyeship Express Gondola Stage 1",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondola"
@@ -157,7 +157,7 @@
     {
       "id": "killington-resort-16",
       "name": "South Ridge Quad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -165,7 +165,7 @@
     {
       "id": "killington-resort-17",
       "name": "Snowdon Quad",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Quad"
@@ -180,8 +180,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 70,
-    "closed": 85,
+    "open": 72,
+    "closed": 83,
     "unknown": 0,
     "total": 155
   },
@@ -722,7 +722,7 @@
       "id": "killington-resort-p76",
       "name": "High Road - Lower",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -785,7 +785,7 @@
       "id": "killington-resort-p85",
       "name": "Needles Eye - Middle",
       "kind": "blue",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -848,7 +848,7 @@
       "id": "killington-resort-p94",
       "name": "Panic Button",
       "kind": "black",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -974,7 +974,7 @@
       "id": "killington-resort-p112",
       "name": "Vertigo - Lower",
       "kind": "black",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {

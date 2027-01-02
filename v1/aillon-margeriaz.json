@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Aillon-Margériaz",
     "url": "https://reservation.chamberymontagnes.com/pistes-iframe.html",
@@ -21,16 +21,16 @@
     "license": "SEM des Bauges — Aillons-Margériaz, « Ouverture des pistes » live board (RESADISPO), eingebettet auf aillons-margeriaz.com/plan-pistes"
   },
   "counts": {
-    "open": 9,
-    "closed": 0,
-    "unknown": 1,
+    "open": 8,
+    "closed": 2,
+    "unknown": 0,
     "total": 10
   },
   "lifts": [
     {
       "id": "aillon-margeriaz-0",
       "name": "Le Roc de Balme",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "telesiege"
@@ -46,7 +46,7 @@
     {
       "id": "aillon-margeriaz-2",
       "name": "Golet",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": "teleski"
@@ -109,9 +109,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 28,
-    "closed": 0,
-    "unknown": 0,
+    "open": 25,
+    "closed": 2,
+    "unknown": 1,
     "total": 28
   },
   "pistes": [
@@ -154,7 +154,7 @@
       "id": "aillon-margeriaz-p5",
       "name": "Les Gelinottes",
       "kind": "BLEUE",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -224,7 +224,7 @@
       "id": "aillon-margeriaz-p15",
       "name": "Le Chemin du Berger",
       "kind": "BLEUE",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -294,7 +294,7 @@
       "id": "aillon-margeriaz-p25",
       "name": "Le Mur du Golet",
       "kind": "ROUGE",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

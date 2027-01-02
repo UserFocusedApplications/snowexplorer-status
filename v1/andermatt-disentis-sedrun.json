@@ -11,10 +11,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Andermatt+Disentis+Sedrun",
     "url": "https://live.andermatt-sedrun-disentis.ch/anlagen/gemsstock",
@@ -22,9 +22,9 @@
     "license": "Andermatt+Sedrun+Disentis Live Dashboard (ASDM AG)"
   },
   "counts": {
-    "open": 27,
+    "open": 29,
     "closed": 2,
-    "unknown": 2,
+    "unknown": 0,
     "total": 31
   },
   "lifts": [
@@ -95,7 +95,7 @@
     {
       "id": "andermatt-disentis-sedrun-8",
       "name": "Schneehüenerstock-Flyer",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Sesselbahn 6er"
@@ -103,7 +103,7 @@
     {
       "id": "andermatt-disentis-sedrun-9",
       "name": "Schneehüenerstock-Express",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "Gondelbahn"
@@ -278,9 +278,9 @@
     }
   ],
   "pisteCounts": {
-    "open": 56,
-    "closed": 20,
-    "unknown": 7,
+    "open": 62,
+    "closed": 21,
+    "unknown": 0,
     "total": 83
   },
   "pistes": [
@@ -554,28 +554,28 @@
       "id": "andermatt-disentis-sedrun-p38",
       "name": "Lutersee-Vorder Felli",
       "kind": "Blaue Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p39",
       "name": "Platten",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p40",
       "name": "Schijenstock Abfahrt",
       "kind": "Gelbe Freeride-Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p41",
       "name": "Steilstufe",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -596,21 +596,21 @@
       "id": "andermatt-disentis-sedrun-p44",
       "name": "Vorder Felli",
       "kind": "Schwarze Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p45",
       "name": "Harte Plangge",
       "kind": "Gelbe Freeride-Piste",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "andermatt-disentis-sedrun-p46",
       "name": "Hinter Felli",
       "kind": "Rote Piste",
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -867,7 +867,7 @@
     }
   ],
   "snow": {
-    "newCm": 5,
-    "depthCm": 85
+    "newCm": 10,
+    "depthCm": 90
   }
 }

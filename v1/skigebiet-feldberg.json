@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2027-01-01",
-  "operatorUpdatedAt": "2027-01-01T12:47:34Z",
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "operatingDay": "2027-01-02",
+  "operatorUpdatedAt": "2027-01-02T15:41:05Z",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Skigebiet Feldberg",
     "url": "https://winter.intermaps.com/feldberg/data?lang=de",
@@ -20,9 +20,9 @@
     "license": "Skigebiet Feldberg — intermaps-Winterpanorama (Betreiber-Widget)"
   },
   "counts": {
-    "open": 0,
-    "closed": 13,
-    "unknown": 4,
+    "open": 8,
+    "closed": 3,
+    "unknown": 6,
     "total": 17
   },
   "lifts": [
@@ -30,7 +30,7 @@
       "id": "skigebiet-feldberg-0",
       "name": "2er-Sesselbahn Seebuck",
       "status": "unknown",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "2er Sesselbahn"
     },
@@ -38,7 +38,7 @@
       "id": "skigebiet-feldberg-1",
       "name": "2er-Sesselbahn Fahl",
       "status": "unknown",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "2er Sesselbahn"
     },
@@ -46,39 +46,41 @@
       "id": "skigebiet-feldberg-2",
       "name": "4er-Sessel Herzogenhorn-Bahn",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "4er Sesselbahn"
     },
     {
       "id": "skigebiet-feldberg-3",
       "name": "6er-Sessel Zeigerbahn",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "unknown",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
-      "liftType": "6er Sesselbahn"
+      "liftType": "6er Sesselbahn",
+      "plannedOpen": true
     },
     {
       "id": "skigebiet-feldberg-4",
       "name": "Feldbergbahn",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "6er Sesselbahn"
     },
     {
       "id": "skigebiet-feldberg-5",
       "name": "Zellerlift I",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "unknown",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
-      "liftType": "Skilift"
+      "liftType": "Skilift",
+      "plannedOpen": true
     },
     {
       "id": "skigebiet-feldberg-6",
       "name": "Zellerlift II",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
@@ -86,39 +88,39 @@
       "id": "skigebiet-feldberg-7",
       "name": "Hebelwiesenlift",
       "status": "unknown",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "skigebiet-feldberg-8",
       "name": "G Grafenmattlift II",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "skigebiet-feldberg-9",
       "name": "G Grafenmattlift I",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "skigebiet-feldberg-10",
       "name": "C Resilift II",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "skigebiet-feldberg-11",
       "name": "C Resilift I",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
@@ -126,7 +128,7 @@
       "id": "skigebiet-feldberg-12",
       "name": "H Silberwiesenlift I",
       "status": "unknown",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
@@ -134,39 +136,39 @@
       "id": "skigebiet-feldberg-13",
       "name": "H Silberwiesenlift II",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Skilift"
     },
     {
       "id": "skigebiet-feldberg-14",
       "name": "Förderband Seebuck",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Förderband"
     },
     {
       "id": "skigebiet-feldberg-15",
       "name": "Förderband Seebuck II",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Förderband"
     },
     {
       "id": "skigebiet-feldberg-16",
       "name": "Förderband Seebuck III",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z",
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z",
       "region": null,
       "liftType": "Förderband"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 16,
-    "unknown": 0,
+    "open": 2,
+    "closed": 13,
+    "unknown": 1,
     "total": 16
   },
   "pistes": [
@@ -175,112 +177,112 @@
       "name": "Familienabfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p1",
       "name": "Zeigerabfahrt",
       "kind": "None",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "status": "unknown",
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p2",
       "name": "Grafenmatt Familienabfahrt",
       "kind": "None",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p3",
       "name": "Wiesenquelle-Abfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p4",
       "name": "Leichte Umfahrung",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p5",
       "name": "Seebuck Rennhang",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p6",
       "name": "Seebuck Slalom",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p7",
       "name": "Seebuckabfahrt",
       "kind": "None",
-      "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "status": "open",
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p8",
       "name": "Zeller I Riesenslalomabfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p9",
       "name": "Zeller II Slalomabfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p10",
       "name": "Fahler-Loch",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p11",
       "name": "Fahler-Loch-Slalom",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p12",
       "name": "Ahornbühl Abfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p13",
       "name": "FIS Weltcup Strecke",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p14",
       "name": "Skiroute Klusenwald",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     },
     {
       "id": "skigebiet-feldberg-p15",
       "name": "Hinterwaldabfahrt",
       "kind": "None",
       "status": "closed",
-      "reportedAt": "2027-01-01T12:47:34Z"
+      "reportedAt": "2027-01-02T15:41:05Z"
     }
   ]
 }

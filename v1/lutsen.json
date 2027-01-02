@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Chicago",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Lutsen Mountains",
     "url": "https://www.lutsen.com/mountain-info/mountain-report",
@@ -20,9 +20,9 @@
     "license": "Mountain Report, Lutsen Mountains (Betreiberbericht)"
   },
   "counts": {
-    "open": 5,
+    "open": 3,
     "closed": 5,
-    "unknown": 0,
+    "unknown": 2,
     "total": 10
   },
   "lifts": [
@@ -69,18 +69,18 @@
     {
       "id": "lutsen-5",
       "name": "Caribou Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "open"
+      "liftType": "projected"
     },
     {
       "id": "lutsen-6",
       "name": "Summit Express Gondola",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
-      "liftType": "open"
+      "liftType": "projected"
     },
     {
       "id": "lutsen-7",
@@ -108,8 +108,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 27,
-    "closed": 60,
+    "open": 28,
+    "closed": 59,
     "unknown": 1,
     "total": 88
   },
@@ -230,7 +230,7 @@
       "id": "lutsen-p16",
       "name": "Timberjack",
       "kind": "Intermediate",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -286,7 +286,7 @@
       "id": "lutsen-p24",
       "name": "Lower Hari Kari",
       "kind": "Advanced",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {

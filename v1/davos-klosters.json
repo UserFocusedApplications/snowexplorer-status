@@ -14,10 +14,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Davos Klosters Mountains",
     "url": "https://davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
@@ -25,8 +25,8 @@
     "license": "Davos Klosters Mountains live info"
   },
   "counts": {
-    "open": 42,
-    "closed": 5,
+    "open": 47,
+    "closed": 0,
     "unknown": 0,
     "total": 47
   },
@@ -273,31 +273,31 @@
     },
     {
       "id": "davos-klosters-30",
-      "name": "Schaffürggli",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "chairlift-6"
-    },
-    {
-      "id": "davos-klosters-31",
-      "name": "Madrisabahn",
+      "name": "Glaris – Jatzmeder | 6er Gondelbahn",
       "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "cable-car"
     },
     {
-      "id": "davos-klosters-32",
-      "name": "Zügenhüttli",
+      "id": "davos-klosters-31",
+      "name": "Hubel",
       "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "chairlift-2"
+      "liftType": "t-bar-lift"
+    },
+    {
+      "id": "davos-klosters-32",
+      "name": "Juonli I",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
     },
     {
       "id": "davos-klosters-33",
-      "name": "Albeina I",
+      "name": "Juonli II",
       "status": "open",
       "reportedAt": null,
       "region": null,
@@ -305,46 +305,6 @@
     },
     {
       "id": "davos-klosters-34",
-      "name": "Albeina II",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "davos-klosters-35",
-      "name": "Glatteggen",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "davos-klosters-36",
-      "name": "Heid",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "davos-klosters-37",
-      "name": "Madrisa-Land",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": null
-    },
-    {
-      "id": "davos-klosters-38",
-      "name": "Madrisa",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "t-bar-lift"
-    },
-    {
-      "id": "davos-klosters-39",
       "name": "Nüllisch I",
       "status": "open",
       "reportedAt": null,
@@ -352,7 +312,7 @@
       "liftType": "t-bar-lift"
     },
     {
-      "id": "davos-klosters-40",
+      "id": "davos-klosters-35",
       "name": "Nüllisch II",
       "status": "open",
       "reportedAt": null,
@@ -360,7 +320,7 @@
       "liftType": "t-bar-lift"
     },
     {
-      "id": "davos-klosters-41",
+      "id": "davos-klosters-36",
       "name": "Juonlimeder Trainer",
       "status": "open",
       "reportedAt": null,
@@ -368,51 +328,91 @@
       "liftType": "t-bar-lift"
     },
     {
-      "id": "davos-klosters-42",
-      "name": "Glaris – Jatzmeder | 6er Gondelbahn",
-      "status": "closed",
+      "id": "davos-klosters-37",
+      "name": "Pischabahn",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "gondola-lift-6"
+    },
+    {
+      "id": "davos-klosters-38",
+      "name": "Schaffürggli",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chairlift-6"
+    },
+    {
+      "id": "davos-klosters-39",
+      "name": "Madrisabahn",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "cable-car"
     },
     {
+      "id": "davos-klosters-40",
+      "name": "Zügenhüttli",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "chairlift-2"
+    },
+    {
+      "id": "davos-klosters-41",
+      "name": "Albeina I",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
+    },
+    {
+      "id": "davos-klosters-42",
+      "name": "Albeina II",
+      "status": "open",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "t-bar-lift"
+    },
+    {
       "id": "davos-klosters-43",
-      "name": "Hubel",
-      "status": "closed",
+      "name": "Glatteggen",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar-lift"
     },
     {
       "id": "davos-klosters-44",
-      "name": "Juonli I",
-      "status": "closed",
+      "name": "Heid",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "t-bar-lift"
     },
     {
       "id": "davos-klosters-45",
-      "name": "Juonli II",
-      "status": "closed",
+      "name": "Madrisa-Land",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "t-bar-lift"
+      "liftType": null
     },
     {
       "id": "davos-klosters-46",
-      "name": "Pischabahn",
-      "status": "closed",
+      "name": "Madrisa",
+      "status": "open",
       "reportedAt": null,
       "region": null,
-      "liftType": "gondola-lift-6"
+      "liftType": "t-bar-lift"
     }
   ],
   "pisteCounts": {
-    "open": 53,
-    "closed": 13,
+    "open": 60,
+    "closed": 7,
     "unknown": 0,
-    "total": 66
+    "total": 67
   },
   "pistes": [
     {
@@ -480,398 +480,405 @@
     },
     {
       "id": "davos-klosters-p9",
-      "name": "Gipfel Nord - Kreuzweg",
+      "name": "Bräma (schwarz/rot)",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p10",
-      "name": "Gipfel Ost - Wasserscheide",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p11",
-      "name": "3 Hauptertäli",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p12",
-      "name": "Standard - Höhenweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p13",
-      "name": "Höhenweg - Davos",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p14",
-      "name": "11 Meierhofertäli",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p15",
-      "name": "Meierhof - Wolfgang",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p16",
-      "name": "15 Totalp Weissfluhjoch-Parsennhütte",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p17",
-      "name": "Gruobenalp - Wolfgang",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p18",
-      "name": "Weissfluhjoch - Kreuzweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p19",
-      "name": "Furka - Kreuzweg",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p20",
-      "name": "Furka Rechts",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p21",
-      "name": "Kreuzweg - Klosters",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p22",
-      "name": "Obersäss - Schifer",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p23",
-      "name": "22a Verbindungspiste 22/21 Klosters",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p24",
-      "name": "Casanna Alp - Schifer",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p25",
-      "name": "Kreuzweg - Gauder - Schifer",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p26",
-      "name": "30 Seetäli",
-      "kind": null,
-      "status": "open",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p27",
-      "name": "Skischul Run",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p28",
-      "name": "Furka Links",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p29",
       "name": "Bräma (rot)",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p30",
+      "id": "davos-klosters-p11",
       "name": "Waldabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p31",
+      "id": "davos-klosters-p12",
       "name": "Traverse",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p32",
+      "id": "davos-klosters-p13",
       "name": "Jakobshorn Nord",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p33",
+      "id": "davos-klosters-p14",
       "name": "Usser Isch",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p34",
+      "id": "davos-klosters-p15",
       "name": "7 Usser Isch",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p35",
+      "id": "davos-klosters-p16",
       "name": "Jakobshorn Standard",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p36",
+      "id": "davos-klosters-p17",
       "name": "Clavadeler Piste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p37",
+      "id": "davos-klosters-p18",
       "name": "Gämpen - Davos",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p38",
+      "id": "davos-klosters-p19",
       "name": "Jatzpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p39",
+      "id": "davos-klosters-p20",
       "name": "Davos Vertical",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
+      "id": "davos-klosters-p21",
+      "name": "Gipfel Nord - Kreuzweg",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p22",
+      "name": "Gipfel Ost - Wasserscheide",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p23",
+      "name": "3 Hauptertäli",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p24",
+      "name": "Standard - Höhenweg",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p25",
+      "name": "Höhenweg - Davos",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p26",
+      "name": "11 Meierhofertäli",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p27",
+      "name": "Meierhof - Wolfgang",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p28",
+      "name": "15 Totalp Weissfluhjoch-Parsennhütte",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p29",
+      "name": "Gruobenalp - Wolfgang",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p30",
+      "name": "Weissfluhjoch - Kreuzweg",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p31",
+      "name": "Furka - Kreuzweg",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p32",
+      "name": "Furka Rechts",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p33",
+      "name": "Kreuzweg - Klosters",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p34",
+      "name": "Obersäss - Schifer",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p35",
+      "name": "22a Verbindungspiste 22/21 Klosters",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p36",
+      "name": "Casanna Alp - Schifer",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p37",
+      "name": "Kreuzweg - Gauder - Schifer",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p38",
+      "name": "30 Seetäli",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p39",
+      "name": "Skischul Run",
+      "kind": null,
+      "status": "closed",
+      "reportedAt": null
+    },
+    {
       "id": "davos-klosters-p40",
-      "name": "Bräma (schwarz/rot)",
+      "name": "Furka Links",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p41",
-      "name": "3 Trainer | Kinderpark",
+      "name": "2 Rieder | Talabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p42",
-      "name": "4 Spina | Talabfahrt",
+      "name": "3 Trainer | Kinderpark",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p43",
-      "name": "8 Standard",
+      "name": "4 Spina | Talabfahrt",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p44",
-      "name": "9 Nülli",
+      "name": "5 Juonli",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p45",
-      "name": "18 Rennpiste - Standard",
+      "name": "6 Wang",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p46",
-      "name": "2 Rieder | Talabfahrt",
+      "name": "8 Standard",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p47",
-      "name": "5 Juonli",
+      "name": "9 Nülli",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p48",
-      "name": "6 Wang",
+      "name": "11a Juonli Berg - Hubel Restaurant",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "davos-klosters-p49",
+      "name": "11b Bergstation Hubel - Talstation Hubel",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p50",
+      "name": "13 Hubel",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p51",
+      "name": "18 Rennpiste - Standard",
+      "kind": null,
+      "status": "open",
+      "reportedAt": null
+    },
+    {
+      "id": "davos-klosters-p52",
       "name": "7 Bodma",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p50",
+      "id": "davos-klosters-p53",
       "name": "10 Brand - Rinerhorn | Talabfahrt",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p51",
-      "name": "11 Rügg - Talstation Hubel",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p52",
-      "name": "13 Hubel",
-      "kind": null,
-      "status": "closed",
-      "reportedAt": null
-    },
-    {
-      "id": "davos-klosters-p53",
+      "id": "davos-klosters-p54",
       "name": "1 Standard",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p54",
+      "id": "davos-klosters-p55",
       "name": "3 Trainer",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p55",
+      "id": "davos-klosters-p56",
       "name": "3a Verbindung Glatteggen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p56",
+      "id": "davos-klosters-p57",
       "name": "3b Hofpiste",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p57",
+      "id": "davos-klosters-p58",
       "name": "4 Bärnet",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p58",
+      "id": "davos-klosters-p59",
       "name": "5 Glatteggen",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p59",
+      "id": "davos-klosters-p60",
       "name": "7 Direttissima",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p60",
+      "id": "davos-klosters-p61",
       "name": "Klosters Madrisa",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p61",
+      "id": "davos-klosters-p62",
       "name": "9 Schafcalanda",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p62",
+      "id": "davos-klosters-p63",
       "name": "10 Talabfahrt Schlappin",
       "kind": null,
       "status": "open",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p63",
+      "id": "davos-klosters-p64",
       "name": "2 Fis",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p64",
+      "id": "davos-klosters-p65",
       "name": "5a Glatteggen Rennpiste",
       "kind": null,
       "status": "closed",
       "reportedAt": null
     },
     {
-      "id": "davos-klosters-p65",
+      "id": "davos-klosters-p66",
       "name": "6 Ruchläger",
       "kind": null,
       "status": "closed",

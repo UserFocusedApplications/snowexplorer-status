@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Chabanon",
     "url": "https://selonnetchabanon-tourisme.fr/article-infos-pistes.563543.40147.html",
@@ -117,8 +117,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 13,
-    "closed": 18,
+    "open": 19,
+    "closed": 12,
     "unknown": 0,
     "total": 31
   },
@@ -148,7 +148,7 @@
       "id": "chabanon-p3",
       "name": "Le mur DICI",
       "kind": "bleu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -183,21 +183,21 @@
       "id": "chabanon-p8",
       "name": "Les Ganiayes Rouges",
       "kind": "rouge",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "chabanon-p9",
       "name": "Les Ganiayes noires",
       "kind": "noire",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "chabanon-p10",
       "name": "Le Jas du Sanglier",
       "kind": "noire",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -295,7 +295,7 @@
       "id": "chabanon-p24",
       "name": "Le Berguet",
       "kind": "verte",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -309,7 +309,7 @@
       "id": "chabanon-p26",
       "name": "Les Marmottes",
       "kind": "rouge",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -340,5 +340,9 @@
       "status": "closed",
       "reportedAt": null
     }
-  ]
+  ],
+  "snow": {
+    "valleyCm": 100,
+    "mountainCm": 50
+  }
 }

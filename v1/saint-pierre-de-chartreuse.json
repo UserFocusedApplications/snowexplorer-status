@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Paris",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Saint-Pierre-de-Chartreuse - Le Planolet",
     "url": "https://ski-planolet.fr/les-pistes-du-planolet/",
@@ -21,8 +21,8 @@
   },
   "counts": {
     "open": 4,
-    "closed": 1,
-    "unknown": 0,
+    "closed": 0,
+    "unknown": 1,
     "total": 5
   },
   "lifts": [
@@ -61,15 +61,15 @@
     {
       "id": "saint-pierre-de-chartreuse-4",
       "name": "Écureuils",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 5,
-    "closed": 2,
+    "open": 7,
+    "closed": 0,
     "unknown": 0,
     "total": 7
   },
@@ -113,14 +113,14 @@
       "id": "saint-pierre-de-chartreuse-p5",
       "name": "Chevreuils",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "saint-pierre-de-chartreuse-p6",
       "name": "Col",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     }
   ]

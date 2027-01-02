@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T09:24:57+00:00",
-  "validUntil": "2027-01-08T09:24:57+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Leukerbad Torrent",
     "url": "https://www.infosnow.ch/~apgmontagne/?lang=fr&saison=1&tab=web&xid=135",
@@ -20,9 +20,9 @@
     "license": "Infosnow-Bulletin Leukerbad Torrent (xid=135), publié via infosnow.ch / APG Montagne"
   },
   "counts": {
-    "open": 7,
+    "open": 3,
     "closed": 0,
-    "unknown": 0,
+    "unknown": 4,
     "total": 7
   },
   "lifts": [
@@ -37,7 +37,7 @@
     {
       "id": "leukerbad-torrent-1",
       "name": "Schwalbennest",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "leukerbad-torrent-2",
       "name": "Rinderhütte Kinderland",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "leukerbad-torrent-4",
       "name": "Kumme",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,15 +77,15 @@
     {
       "id": "leukerbad-torrent-6",
       "name": "Rinderhalde",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 14,
-    "closed": 5,
+    "open": 11,
+    "closed": 8,
     "unknown": 0,
     "total": 19
   },
@@ -115,7 +115,7 @@
       "id": "leukerbad-torrent-p3",
       "name": "Lingelen",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -178,7 +178,7 @@
       "id": "leukerbad-torrent-p12",
       "name": "Direttissima",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -213,7 +213,7 @@
       "id": "leukerbad-torrent-p17",
       "name": "Talabfahrt nach Leukerbad",
       "kind": null,
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -225,7 +225,7 @@
     }
   ],
   "snow": {
-    "mountainCm": 150,
-    "newCm": 30
+    "mountainCm": 170,
+    "newCm": 40
   }
 }
