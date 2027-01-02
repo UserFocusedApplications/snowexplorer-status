@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Vienna",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Glungezer",
     "url": "https://www.glungezerbahn.at/winter/oeffnungszeiten/",
@@ -20,8 +20,8 @@
     "license": "Glungezerbahn — Anlagen- und Pistenstatus (Betreiberbericht)"
   },
   "counts": {
-    "open": 4,
-    "closed": 1,
+    "open": 5,
+    "closed": 0,
     "unknown": 0,
     "total": 5
   },
@@ -45,7 +45,7 @@
     {
       "id": "glungezer-2",
       "name": "Schartenkogel-Express",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -68,8 +68,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 2,
-    "closed": 8,
+    "open": 7,
+    "closed": 3,
     "unknown": 0,
     "total": 10
   },
@@ -106,35 +106,35 @@
       "id": "glungezer-p4",
       "name": "3 Zum Schartenkogellift",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "glungezer-p5",
       "name": "Tulfeinalm Abfahrt",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "glungezer-p6",
       "name": "Trainingsstrecke",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "glungezer-p7",
       "name": "Schäferhüttenabfahrt",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "glungezer-p8",
       "name": "Skiweg Schartenkogel",
       "kind": null,
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -147,6 +147,6 @@
   ],
   "snow": {
     "valleyCm": 0,
-    "mountainCm": 150
+    "mountainCm": 160
   }
 }

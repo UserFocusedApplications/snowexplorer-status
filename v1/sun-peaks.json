@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Vancouver",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Sun Peaks Resort",
     "url": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/lifts-trail-status",
@@ -20,8 +20,8 @@
     "license": "Sun Peaks Resort — Lift & Trail Status"
   },
   "counts": {
-    "open": 13,
-    "closed": 0,
+    "open": 1,
+    "closed": 12,
     "unknown": 0,
     "total": 13
   },
@@ -29,7 +29,7 @@
     {
       "id": "sun-peaks-0",
       "name": "Burfield",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "sun-peaks-1",
       "name": "Crystal Quad",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -45,7 +45,7 @@
     {
       "id": "sun-peaks-2",
       "name": "Elevation",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -53,7 +53,7 @@
     {
       "id": "sun-peaks-3",
       "name": "Learning Zone Carpet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -61,7 +61,7 @@
     {
       "id": "sun-peaks-4",
       "name": "Lower Carpet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "sun-peaks-5",
       "name": "Morrisey Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -77,7 +77,7 @@
     {
       "id": "sun-peaks-6",
       "name": "Morrisey Platter Poma Lift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -85,7 +85,7 @@
     {
       "id": "sun-peaks-7",
       "name": "Orient",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "sun-peaks-8",
       "name": "Sunburst Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "sun-peaks-9",
       "name": "Sundance Express Chairlift",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -109,7 +109,7 @@
     {
       "id": "sun-peaks-10",
       "name": "Upper Carpet",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,16 +125,16 @@
     {
       "id": "sun-peaks-12",
       "name": "West Bowl Express",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 104,
-    "closed": 8,
-    "unknown": 45,
+    "open": 105,
+    "closed": 9,
+    "unknown": 43,
     "total": 157
   },
   "pistes": [
@@ -219,7 +219,7 @@
       "id": "sun-peaks-p11",
       "name": "Home Instead",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -303,7 +303,7 @@
       "id": "sun-peaks-p23",
       "name": "Ausfahrt",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -317,14 +317,14 @@
       "id": "sun-peaks-p25",
       "name": "Blazer",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p26",
       "name": "Blue Line",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -345,14 +345,14 @@
       "id": "sun-peaks-p29",
       "name": "Carpe Diem",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p30",
       "name": "Chicamichi",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -366,14 +366,14 @@
       "id": "sun-peaks-p32",
       "name": "Cruiser",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p33",
       "name": "Cruiser Upper",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -408,7 +408,7 @@
       "id": "sun-peaks-p38",
       "name": "Exhibition Upper",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -457,7 +457,7 @@
       "id": "sun-peaks-p45",
       "name": "Hasta La Vista",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -471,14 +471,14 @@
       "id": "sun-peaks-p47",
       "name": "I’Dunno",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p48",
       "name": "Kia Ora",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -499,7 +499,7 @@
       "id": "sun-peaks-p51",
       "name": "Lone Fir West",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -520,7 +520,7 @@
       "id": "sun-peaks-p54",
       "name": "Mid-Life Crisis",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -534,14 +534,14 @@
       "id": "sun-peaks-p56",
       "name": "Munro Ridge Upper",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p57",
       "name": "OSV",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -590,35 +590,35 @@
       "id": "sun-peaks-p64",
       "name": "Second Growth",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p65",
       "name": "Shiner",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p66",
       "name": "Shortcut",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p67",
       "name": "Showboat",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p68",
       "name": "Still Smokin'",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -667,7 +667,7 @@
       "id": "sun-peaks-p75",
       "name": "The Other Way",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -681,21 +681,21 @@
       "id": "sun-peaks-p77",
       "name": "Three Bears",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p78",
       "name": "Three Bears Upper",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p79",
       "name": "Trans Canada",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -758,14 +758,14 @@
       "id": "sun-peaks-p88",
       "name": "Broadway",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "sun-peaks-p89",
       "name": "Cariboo",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -968,7 +968,7 @@
       "id": "sun-peaks-p118",
       "name": "Spillway",
       "kind": null,
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -1239,7 +1239,7 @@
     }
   ],
   "snow": {
-    "newCm": 1,
+    "newCm": 0,
     "depthCm": 33
   }
 }

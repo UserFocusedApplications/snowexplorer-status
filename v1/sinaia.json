@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Bucharest",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Sinaia",
     "url": "https://omgwmwhnmmxevhxhjtfc.supabase.co/rest/v1/instalatii?select=nume,status&statiune=eq.1&order=id",
@@ -20,8 +20,8 @@
     "license": "Transport Urban Sinaia — live status of the lifts and slopes (operator feed behind sinaiago.ro)"
   },
   "counts": {
-    "open": 1,
-    "closed": 11,
+    "open": 3,
+    "closed": 9,
     "unknown": 0,
     "total": 12
   },
@@ -53,7 +53,7 @@
     {
       "id": "sinaia-3",
       "name": "Telecabina Sinaia - Cota 1400",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -101,7 +101,7 @@
     {
       "id": "sinaia-9",
       "name": "Banda incepatori Furnica",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null

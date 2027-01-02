@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "America/Los_Angeles",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Mt. Hood Meadows",
     "url": "https://www.skihood.com/api/weather/poi?include=Lifts",
@@ -20,16 +20,16 @@
     "license": "Mt. Hood Meadows' own mountain report (skihood.com weather API)"
   },
   "counts": {
-    "open": 7,
+    "open": 0,
     "closed": 1,
-    "unknown": 3,
+    "unknown": 10,
     "total": 11
   },
   "lifts": [
     {
       "id": "mt-hood-meadows-0",
       "name": "Hood River Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
@@ -37,7 +37,7 @@
     {
       "id": "mt-hood-meadows-1",
       "name": "Mount Hood Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
@@ -45,45 +45,13 @@
     {
       "id": "mt-hood-meadows-2",
       "name": "Shooting Star Express",
-      "status": "open",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
       "id": "mt-hood-meadows-3",
-      "name": "Vista Express",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "DETACHABLE_CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-4",
-      "name": "Buttercup",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-5",
-      "name": "Easy Rider",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "CHAIRLIFT"
-    },
-    {
-      "id": "mt-hood-meadows-6",
-      "name": "Ballroom Carpet",
-      "status": "open",
-      "reportedAt": null,
-      "region": null,
-      "liftType": "MAGIC_CARPET"
-    },
-    {
-      "id": "mt-hood-meadows-7",
       "name": "Stadium Express",
       "status": "unknown",
       "reportedAt": null,
@@ -91,7 +59,23 @@
       "liftType": "DETACHABLE_CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-8",
+      "id": "mt-hood-meadows-4",
+      "name": "Vista Express",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "DETACHABLE_CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-5",
+      "name": "Buttercup",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-6",
       "name": "Daisy",
       "status": "unknown",
       "reportedAt": null,
@@ -99,12 +83,28 @@
       "liftType": "CHAIRLIFT"
     },
     {
-      "id": "mt-hood-meadows-9",
+      "id": "mt-hood-meadows-7",
+      "name": "Easy Rider",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-8",
       "name": "Heather",
       "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
+    },
+    {
+      "id": "mt-hood-meadows-9",
+      "name": "Ballroom Carpet",
+      "status": "unknown",
+      "reportedAt": null,
+      "region": null,
+      "liftType": "MAGIC_CARPET"
     },
     {
       "id": "mt-hood-meadows-10",
@@ -116,8 +116,8 @@
     }
   ],
   "pisteCounts": {
-    "open": 58,
-    "closed": 130,
+    "open": 49,
+    "closed": 139,
     "unknown": 0,
     "total": 188
   },
@@ -784,14 +784,14 @@
       "id": "mt-hood-meadows-p94",
       "name": "1/2 Moon Bowl",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p95",
       "name": "Absolute Magnitude",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -805,28 +805,28 @@
       "id": "mt-hood-meadows-p97",
       "name": "Heather Lift Line",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p98",
       "name": "Jack's Woods",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p99",
       "name": "Moon Bowl",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p100",
       "name": "Pluto",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1197,14 +1197,14 @@
       "id": "mt-hood-meadows-p153",
       "name": "Elk/Endor",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
       "id": "mt-hood-meadows-p154",
       "name": "Elk/Yoda",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -1218,7 +1218,7 @@
       "id": "mt-hood-meadows-p156",
       "name": "God's Wall",
       "kind": "DOUBLE_BLACK_DIAMOND",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {

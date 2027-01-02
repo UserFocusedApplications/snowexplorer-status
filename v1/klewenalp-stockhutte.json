@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Zurich",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Klewenalp - Stockhütte",
     "url": "https://www.infosnow.ch/~apgmontagne/?tab=web&xid=64&saison=1&lang=de",
@@ -20,16 +20,16 @@
     "license": "Anlagen- und Pistenbericht der Bergbahnen Beckenried-Emmetten AG, veröffentlicht über infosnow.ch / APG Montagne (xid=64)"
   },
   "counts": {
-    "open": 5,
-    "closed": 7,
-    "unknown": 3,
+    "open": 10,
+    "closed": 3,
+    "unknown": 2,
     "total": 15
   },
   "lifts": [
     {
       "id": "klewenalp-stockhutte-0",
       "name": "Luftseilbahn Beckenried-Klewenalp",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -37,7 +37,7 @@
     {
       "id": "klewenalp-stockhutte-1",
       "name": "Zauberteppich Klewenboden",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -69,7 +69,7 @@
     {
       "id": "klewenalp-stockhutte-5",
       "name": "Emmetten-Stockhütte",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -93,7 +93,7 @@
     {
       "id": "klewenalp-stockhutte-8",
       "name": "Verbindungslift Twäregg",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -125,7 +125,7 @@
     {
       "id": "klewenalp-stockhutte-12",
       "name": "Chälen",
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -133,7 +133,7 @@
     {
       "id": "klewenalp-stockhutte-13",
       "name": "Twäregg",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": null
@@ -141,15 +141,15 @@
     {
       "id": "klewenalp-stockhutte-14",
       "name": "Zauberteppich Stockhütte",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": null
     }
   ],
   "pisteCounts": {
-    "open": 5,
-    "closed": 8,
+    "open": 7,
+    "closed": 6,
     "unknown": 3,
     "total": 16
   },
@@ -165,7 +165,7 @@
       "id": "klewenalp-stockhutte-p1",
       "name": "Holderli",
       "kind": null,
-      "status": "unknown",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -207,7 +207,7 @@
       "id": "klewenalp-stockhutte-p7",
       "name": "Büel",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -221,7 +221,7 @@
       "id": "klewenalp-stockhutte-p9",
       "name": "Twäregg",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
@@ -235,7 +235,7 @@
       "id": "klewenalp-stockhutte-p11",
       "name": "Chälen",
       "kind": null,
-      "status": "unknown",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -256,14 +256,14 @@
       "id": "klewenalp-stockhutte-p14",
       "name": "Romantica",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     },
     {
       "id": "klewenalp-stockhutte-p15",
       "name": "Verbindungspiste",
       "kind": null,
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null
     }
   ],

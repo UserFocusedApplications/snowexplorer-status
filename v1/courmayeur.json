@@ -9,10 +9,10 @@
     ]
   },
   "timezone": "Europe/Rome",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:27:56+00:00",
-  "validUntil": "2027-01-08T20:27:56+00:00",
+  "fetchedAt": "2027-01-02T14:38:42+00:00",
+  "validUntil": "2027-01-09T14:38:42+00:00",
   "source": {
     "name": "Courmayeur",
     "url": "https://public.lumiplay.link/bulletin/v1/bulletin/8fc5b81c-4c03-4c9b-8af8-a475e6a990ab?locale=it_IT",
@@ -20,8 +20,8 @@
     "license": "Courmayeur Mont Blanc Funivie — Bollettino invernale «Piste e impianti di risalita» (Lumiplay/PublicSoft bulletin)"
   },
   "counts": {
-    "open": 1,
-    "closed": 21,
+    "open": 18,
+    "closed": 4,
     "unknown": 0,
     "total": 22
   },
@@ -37,7 +37,7 @@
     {
       "id": "courmayeur-1",
       "name": "Val Veny",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "TRAM"
@@ -45,7 +45,7 @@
     {
       "id": "courmayeur-2",
       "name": "Dolonne",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -53,7 +53,7 @@
     {
       "id": "courmayeur-3",
       "name": "Checrouit",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -61,7 +61,7 @@
     {
       "id": "courmayeur-4",
       "name": "Pra Neyron",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -69,7 +69,7 @@
     {
       "id": "courmayeur-5",
       "name": "Maison Vieille",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "GONDOLA"
@@ -77,7 +77,7 @@
     {
       "id": "courmayeur-6",
       "name": "Aretu",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -85,7 +85,7 @@
     {
       "id": "courmayeur-7",
       "name": "Zerotta",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -93,7 +93,7 @@
     {
       "id": "courmayeur-8",
       "name": "Peindeint",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -101,7 +101,7 @@
     {
       "id": "courmayeur-9",
       "name": "Dzeleuna",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -109,7 +109,7 @@
     {
       "id": "courmayeur-10",
       "name": "Bertolini",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "CHAIRLIFT"
@@ -149,7 +149,7 @@
     {
       "id": "courmayeur-15",
       "name": "Chiecco",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -157,7 +157,7 @@
     {
       "id": "courmayeur-16",
       "name": "Tizaly",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "SURFACE_LIFT"
@@ -165,7 +165,7 @@
     {
       "id": "courmayeur-17",
       "name": "Prato",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "MAGIC_CARPET"
@@ -173,7 +173,7 @@
     {
       "id": "courmayeur-18",
       "name": "Tappeto Maison Vieille",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "MAGIC_CARPET"
@@ -181,7 +181,7 @@
     {
       "id": "courmayeur-19",
       "name": "Tappeto Tzaly",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "MAGIC_CARPET"
@@ -189,7 +189,7 @@
     {
       "id": "courmayeur-20",
       "name": "Entreves - Pavillon",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "TRAM"
@@ -197,15 +197,15 @@
     {
       "id": "courmayeur-21",
       "name": "Pavillon - Punta Helbronner",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "TRAM"
     }
   ],
   "pisteCounts": {
-    "open": 0,
-    "closed": 38,
+    "open": 21,
+    "closed": 17,
     "unknown": 0,
     "total": 38
   },
@@ -214,28 +214,28 @@
       "id": "courmayeur-p0",
       "name": "Gigante",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p1",
       "name": "Val Veny",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p2",
       "name": "Chetif",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p3",
       "name": "Campetto Prato",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -249,7 +249,7 @@
       "id": "courmayeur-p5",
       "name": "Pra Neyron",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -263,21 +263,21 @@
       "id": "courmayeur-p7",
       "name": "Diretta",
       "kind": "BLACK",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p8",
       "name": "Diagonale Peindent",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p9",
       "name": "Tzaly",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -291,63 +291,63 @@
       "id": "courmayeur-p11",
       "name": "Lavechon",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p12",
       "name": "Checrouit",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p13",
       "name": "Federica Brignone (ex Aretù)",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p14",
       "name": "14A - F. Brignone",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p15",
       "name": "Maison Vieille",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p16",
       "name": "Stadio Slalom",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p17",
       "name": "16B - Stadio Slalom",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p18",
       "name": "Chiecco",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p19",
       "name": "Internazionale",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -396,14 +396,14 @@
       "id": "courmayeur-p26",
       "name": "Courba",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p27",
       "name": "Des Eves",
       "kind": "BLACK",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -445,14 +445,14 @@
       "id": "courmayeur-p33",
       "name": "Pista del Cervo",
       "kind": "RED",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
       "id": "courmayeur-p34",
       "name": "Raccordo Piste Plan Checrouit",
       "kind": "BLUE",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
