@@ -10,10 +10,10 @@
     ]
   },
   "timezone": "America/New_York",
-  "operatingDay": "2027-01-01",
+  "operatingDay": "2027-01-02",
   "operatorUpdatedAt": null,
-  "fetchedAt": "2027-01-01T20:28:19+00:00",
-  "validUntil": "2027-01-08T20:28:19+00:00",
+  "fetchedAt": "2027-01-02T14:38:51+00:00",
+  "validUntil": "2027-01-09T14:38:51+00:00",
   "source": {
     "name": "Okemo Mountain",
     "url": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
@@ -21,9 +21,9 @@
     "license": "Okemo Mountain lift and terrain status"
   },
   "counts": {
-    "open": 11,
-    "closed": 10,
-    "unknown": 0,
+    "open": 13,
+    "closed": 7,
+    "unknown": 1,
     "total": 21
   },
   "lifts": [
@@ -46,7 +46,7 @@
     {
       "id": "okemo-mountain-2",
       "name": "Skywalker Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -86,7 +86,7 @@
     {
       "id": "okemo-mountain-7",
       "name": "Stargazer Carpet",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
@@ -190,15 +190,15 @@
     {
       "id": "okemo-mountain-20",
       "name": "Ski School Carpet",
-      "status": "closed",
+      "status": "unknown",
       "reportedAt": null,
       "region": null,
       "liftType": "conveyor"
     }
   ],
   "pisteCounts": {
-    "open": 44,
-    "closed": 86,
+    "open": 43,
+    "closed": 87,
     "unknown": 0,
     "total": 130
   },
@@ -487,7 +487,7 @@
       "id": "okemo-mountain-p40",
       "name": "Sachem",
       "kind": "beginner",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -704,7 +704,7 @@
       "id": "okemo-mountain-p71",
       "name": "Fast Lane",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -732,7 +732,7 @@
       "id": "okemo-mountain-p75",
       "name": "Nor'Easter",
       "kind": "mostdifficult",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -774,7 +774,7 @@
       "id": "okemo-mountain-p81",
       "name": "Turkey Shoot",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -893,7 +893,7 @@
       "id": "okemo-mountain-p98",
       "name": "Boomerang",
       "kind": "intermediate",
-      "status": "closed",
+      "status": "open",
       "reportedAt": null
     },
     {
@@ -942,7 +942,7 @@
       "id": "okemo-mountain-p105",
       "name": "Sidewinder",
       "kind": "intermediate",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
@@ -970,7 +970,7 @@
       "id": "okemo-mountain-p109",
       "name": "The Plunge",
       "kind": "mostdifficult",
-      "status": "open",
+      "status": "closed",
       "reportedAt": null
     },
     {
